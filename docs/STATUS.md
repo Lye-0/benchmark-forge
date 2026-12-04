@@ -488,8 +488,8 @@ Linuxでbackend641 passed / 6 skipped、Web47 passed、E2E16 passed、lint/型�
 
 ## 日本語データセットの現行版と履歴管理の再設計
 
-この節が上の履歴にある「同梱3版」「catalog.jsonで管理」という現在の配置説明を置き換えます。到達段階7/7（Phase 6、検証中）。datasets/japanese/直下にja-conversation@0.4.0の現行1,000件だけを置き、形式ごとの20分割JSONLと現行の品質記録を保持します。問題本文・順序・IDは元のja-expanded@0.1.0からバイト単位で変更していません。旧3版は削除前に注釈付きGitタグから全manifest/JSONLの従来SHA-256一致を確認しました。旧ZIP・著述作業のローカル複製はリポジトリ外へ移し、既存ローカルDBは保持しました。
+この節が上の履歴にある「同梱3版」「catalog.jsonで管理」という現在の配置説明を置き換えます。到達段階7/7（Phase 6）。datasets/japanese/直下にja-conversation@0.4.0の現行1,000件だけを置き、形式ごとの20分割JSONLと現行の品質記録を保持します。問題本文・順序・IDは元のja-expanded@0.1.0からバイト単位で変更していません。旧3版は削除前に注釈付きGitタグから全manifest/JSONLの従来SHA-256一致を確認しました。旧ZIP・著述作業のローカル複製はリポジトリ外へ移し、既存ローカルDBは保持しました。
 
 manifestからの直接認識・自動準備へ変更し、重複していたcatalogを廃止。既存Importer、本文hash検証、同一keyの不変制約は維持します。新規環境は現行1版だけを自動利用し、既存DBの旧版・セット・回答・採点履歴は保持して新旧を読み替えません。manifest更新補助は本文を書き換えず新しい版を要求します。共有schema/rubric/tag定義とdocs/development-reportsの配置は維持しています。
 
-[版の対応・旧タグ・復元手順](japanese/DATASET_VERSIONS.md)、[現行構成・分割と更新方針](../datasets/japanese/README.md)、[現行の構造検証記録](../datasets/japanese/quality/validation.json)を参照してください。旧タグ復元・全件schema/本文一致・自動API/CLI・DBと旧set_hash保持・私有結果の保持・改ざん拒否の重点検証は成功。移行後commitの新規clone、全回帰テスト、Windows/Linux CIは最終pushまでに確認します。人手レビュー0・実モデル校正0の制限は継続し、新規問題は生成していません。
+[版の対応・旧タグ・復元手順](japanese/DATASET_VERSIONS.md)、[現行構成・分割と更新方針](../datasets/japanese/README.md)、[現行の構造検証記録](../datasets/japanese/quality/validation.json)を参照してください。旧タグ復元・全件schema/本文一致・自動API/CLI・DBと旧set_hash保持・私有結果の保持・改ざん拒否の重点検証は成功。移行後commitの新規clone（core.autocrlf=true）で自動認識・固定セットの再現も確認。Linuxでbackend644 passed / 6 skipped、Web47 passed、E2E16 passed、lint/format/mypy・TypeScript/build・secret scan成功。Windows/Linux CIは最終push後に確認します。人手レビュー0・実モデル校正0の制限は継続し、新規問題は生成していません。
