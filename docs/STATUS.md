@@ -493,3 +493,11 @@ Linuxでbackend641 passed / 6 skipped、Web47 passed、E2E16 passed、lint/型�
 manifestからの直接認識・自動準備へ変更し、重複していたcatalogを廃止。既存Importer、本文hash検証、同一keyの不変制約は維持します。新規環境は現行1版だけを自動利用し、既存DBの旧版・セット・回答・採点履歴は保持して新旧を読み替えません。manifest更新補助は本文を書き換えず新しい版を要求します。共有schema/rubric/tag定義とdocs/development-reportsの配置は維持しています。
 
 [版の対応・旧タグ・復元手順](japanese/DATASET_VERSIONS.md)、[現行構成・分割と更新方針](../datasets/japanese/README.md)、[現行の構造検証記録](../datasets/japanese/quality/validation.json)を参照してください。旧タグ復元・全件schema/本文一致・自動API/CLI・DBと旧set_hash保持・私有結果の保持・改ざん拒否の重点検証は成功。移行後commitの新規clone（core.autocrlf=true）で自動認識・固定セットの再現も確認。Linuxでbackend644 passed / 6 skipped、Web47 passed、E2E16 passed、lint/format/mypy・TypeScript/build・secret scan成功。Windows/Linux CIは最終push後に確認します。人手レビュー0・実モデル校正0の制限は継続し、新規問題は生成していません。
+
+## 日本語能力を通常のカテゴリ選択へ統合
+
+到達段階7/7（Phase 6）。この節が上の履歴にある「日本語専用タブ・専用作成画面」を置き換えます。通常の「新しいベンチマーク」→「カテゴリと生成器」に17番「日本語能力」の4項目を追加し、専用タブと作成フォームを削除しました。旧/#japaneseは通常の作成画面へ誘導します。固定データは未校正のPreviewとして選択でき、通常生成器と同じセット・同じランに含められます。選択数が問題数を上回った場合は共通画面で最低件数を自動調整し、確定後はMPを含む実際の推論回数と固定/動的件数を表示します。
+
+通常の/setsとCLI generateは選択項目・在庫・指定難易度に従って事前固定します。日本語の問題本文・manifest・版・既存hashを変更せず、既存の決定論生成器だけを選んだ場合は従来のセット作成経路を維持。共通Schedulerが問題ごとの採点方式を使用し、通常問題の正答率・カテゴリ重みと、日本語の品質/MP/RS指標を共通結果画面内で別集計します。日本語の未採点回答を通常の誤答や二値校正データに混ぜません。既存の日本語単独API/CLIと旧結果、採点版・比較、混在ランの全問題・回答・採点履歴のアーカイブ保存/復元を維持しました。
+
+Linuxでbackend全回帰651 passed / 6 skipped、その後の校正分離を含む重点14 passed、Web45 passed、型検査/build、ruff/format/mypy、secret scan成功。E2E18 passedで、PC1440px/スマートフォン390pxの共通カテゴリからの混在評価、同梱1,000論理問/1,150推論ケースの固定、旧3版の採点互換を確認しました。Windows/Linuxの最終CIはpush後に確認します。人手による言語品質確認・実モデル校正は未実施のまま、新しい問題や追加9,000件は生成していません。

@@ -57,6 +57,12 @@ def export_report(report: dict, format: str) -> tuple[str, str]:
             + "\n```\n"
         )
         return content, "text/markdown"
+    if format == "markdown" and "japanese" in report:
+        return "# Benchmark Forge / Preview\n\n通常問題の正答率: " + (
+            f"{report['accuracy']:.1%}" if report["accuracy"] is not None else "N/A"
+        ) + "\n\n日本語能力（品質と正答率は別集計）:\n\n```json\n" + json.dumps(
+            report["japanese"], ensure_ascii=False, indent=2
+        ) + "\n```\n", "text/markdown"
     if format == "markdown":
         model = report.get("model", {})
         counts = report.get("status_counts", {})
@@ -67,7 +73,8 @@ def export_report(report: dict, format: str) -> tuple[str, str]:
             f"Run: `{report['id']}`",
             f"Set SHA-256: `{report['set_hash']}`",
             "",
-            f"カテゴリ均等正答率: {report['accuracy']:.1%}",
+            "カテゴリ均等正答率: "
+            + (f"{report['accuracy']:.1%}" if report["accuracy"] is not None else "N/A"),
             f"処理数: {report['completed']} / {report['total']}",
             f"Mock診断: {'はい（モデル性能ではありません）' if report['test_only'] else 'いいえ'}",
             "",

@@ -523,7 +523,7 @@ class Store:
                 "test_only": json.loads(row["model"])["backend"] == "mock",
                 "export_schema": "forge-stream-v1",
             }
-            if frozen["config"]["evaluation_mode"] == "japanese":
+            if "japanese" in frozen["metadata"]:
                 header["frozen_set_header"] = frozen
             yield {"type": "run", **header}
             # Include the full frozen set even for interrupted/unanswered problems.

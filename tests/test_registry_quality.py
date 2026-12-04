@@ -24,7 +24,9 @@ def test_experimental_verification_is_not_promoted(monkeypatch, store):
     with TestClient(create_app(store.path.parent), base_url="http://127.0.0.1") as client:
         registry = client.get("/api/registry").json()
         assert registry["generator_count"] == len(REGISTRY) - len(selected)
-        assert registry["covered_categories"] == 14
+        assert (
+            registry["covered_categories"] == 15
+        )  # 14 verified categories plus fixed Japanese data.
 
 
 def test_unavailable_generator_cannot_generate_or_mark_category_verified(monkeypatch):

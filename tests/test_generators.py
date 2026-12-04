@@ -96,8 +96,8 @@ def test_missing_fixed_items_never_substitute():
 
 def test_registry_and_preview_presets():
     tree = registry_tree()
-    assert len(tree) == 16
-    assert sum(len(s["generators"]) for c in tree for s in c["subcategories"]) == len(REGISTRY)
+    assert len(tree) == 17
+    assert sum(len(s["generators"]) for c in tree for s in c["subcategories"]) == len(REGISTRY) + 4
     assert tree[11]["status"] == "unavailable"
     for preset in presets():
         assert build_set(SetConfig.model_validate(preset["config"])).profile_version == "Preview v1"

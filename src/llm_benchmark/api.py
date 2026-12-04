@@ -166,13 +166,19 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
 
     @app.get("/api/registry")
     def registry():
+        tree = registry_tree()
         return {
-            "categories": registry_tree(),
+            "categories": tree,
             "generator_count": sum(g.status == "verified" for g in REGISTRY.values()),
-            "covered_categories": len(
-                {g.category_id for g in REGISTRY.values() if g.status == "verified"}
+            "covered_categories": sum(
+                any(
+                    g["status"] in {"verified", "fixed"}
+                    for sub in cat["subcategories"]
+                    for g in sub["generators"]
+                )
+                for cat in tree
             ),
-            "total_categories": 16,
+            "total_categories": len(tree),
             "difficulty_calibrated": False,
         }
 
@@ -317,12 +323,15 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
 
     @app.post("/api/sets")
     def freeze(config: SetConfig):
-        frozen = build_set(config)
+        frozen = build_set(config, store)
         store.save_set(frozen)
         return {
             "set_id": frozen.set_id,
             "set_hash": frozen.set_hash,
             "count": len(frozen.problems),
+            "logical_count": frozen.metadata.get("combined", {}).get(
+                "logical_count", len(frozen.problems)
+            ),
             "fixed_count": sum(p.origin == "fixed" for p in frozen.problems),
             "dynamic_count": sum(p.origin == "dynamic" for p in frozen.problems),
             "warnings": frozen.warnings,
@@ -482,7 +491,7 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
             raise HTTPException(422, "比較するランを2〜10件指定してください")
         reports = [summarize(store, id, detail=False) for id in selected]
         for report in reports:
-            if report.get("measurement_kind") == "japanese":
+            if "japanese" in report:
                 report["japanese"] = japanese_summary(store, report["id"], japanese_edition)
                 report["provisional"] = (
                     report["status"] != "completed" or report["japanese"]["provisional"]

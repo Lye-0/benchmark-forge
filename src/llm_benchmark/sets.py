@@ -8,6 +8,7 @@ from llm_benchmark.domain import FrozenSet, Problem, SetConfig, canonical, diges
 from llm_benchmark.generators import REGISTRY
 from llm_benchmark.grading import GRADER_VERSION
 from llm_benchmark.quality import equivalence_key, quality_report
+from llm_benchmark.storage import Store
 
 
 class SetUnavailable(ValueError):
@@ -53,7 +54,13 @@ def _set_digest(
     return hasher.hexdigest()
 
 
-def build_set(config: SetConfig) -> FrozenSet:
+def build_set(config: SetConfig, store: Store | None = None) -> FrozenSet:
+    if any(key.startswith("japanese.") for key in config.generator_ids):
+        from llm_benchmark.combined import build_combined_set
+
+        if store is None:
+            raise SetUnavailable("日本語を含むセットには保存先を指定してください")
+        return build_combined_set(config, store)
     if config.evaluation_mode != "text":
         raise SetUnavailable("独立したツール/コード評価の作成画面を使用してください")
     if config.profile.lower().startswith("standard"):

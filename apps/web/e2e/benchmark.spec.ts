@@ -68,7 +68,7 @@ test('browser configuration → frozen set → run → logs → comparison', asy
   // The successful response must still reach the UI within the normal five seconds.
   await expect(page.getByRole('heading', { name: '確定した問題セット' })).toBeVisible();
   await expect(page.getByText(frozen.set_hash, { exact: true })).toBeVisible();
-  await expect(page.getByText('100問 · 固定50 / 動的50', { exact: false })).toBeVisible();
+  await expect(page.getByText('100問 · 100回の推論 · 固定50 / 動的50', { exact: false })).toBeVisible();
   // A background refresh must not hold the user on the start form. Keep
   // registry refresh pending until both newly created models are visible.
   let releaseRefresh!: () => void;

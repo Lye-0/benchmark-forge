@@ -51,7 +51,8 @@ def generate(
                 fixed_ratio=fixed_ratio,
                 difficulty_min=difficulty_min,
                 difficulty_max=difficulty_max,
-            )
+            ),
+            store(),
         )
         store().save_set(frozen)
         if output:

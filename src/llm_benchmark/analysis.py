@@ -59,6 +59,7 @@ def calibration_rows(report: dict) -> list[dict]:
         or report["provisional"]
         or report["profile_version"] == "Speed probe v1"
         or report.get("measurement_kind", "text") != "text"
+        or "japanese" in report.get("set_metadata", {})
     ):
         raise ValueError("校正用データには完了した実モデルの能力評価ランが必要です")
     from collections import Counter

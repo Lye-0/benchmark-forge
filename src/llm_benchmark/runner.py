@@ -39,9 +39,18 @@ def summarize(store: Store, id: str, detail: bool = True) -> dict:
     run = store.run(id, include_payloads=detail)
     frozen = store.get_set(run["set_id"], metadata_only=not detail)
     results: list[Result] = run["results"]
+    combined = "combined" in frozen.metadata
+    objective_problems = (
+        [p for p in frozen.problems if not p.grading_type.startswith("japanese.")]
+        if combined
+        else frozen.problems
+    )
     by_id = {r.problem_id: r for r in results}
     total = len(frozen.problems)
-    correct = sum(r.correct for r in results)
+    ordinary_ids = {
+        p.problem_id for p in frozen.problems if not p.grading_type.startswith("japanese.")
+    }
+    correct = sum(r.correct for r in results if not combined or r.problem_id in ordinary_ids)
     status = Counter(r.status for r in results)
     weighted = sum(frozen.weights[r.problem_id] for r in results if r.correct)
     by_origin = {}
@@ -53,29 +62,31 @@ def summarize(store: Store, id: str, detail: bool = True) -> dict:
     def group_summary(problems):
         selected = [by_id[p.problem_id] for p in problems if p.problem_id in by_id]
         n = len(problems)
-        wins = sum(r.correct for r in selected)
+        eligible = [p for p in problems if p.problem_id in ordinary_ids]
+        wins = sum(r.correct for r in selected if r.problem_id in ordinary_ids)
         contribution = sum(frozen.weights[r.problem_id] for r in selected if r.correct)
         return {
             "total": n,
             "completed": len(selected),
             "correct": wins,
-            "accuracy": wins / n if n else None,
+            "accuracy": wins / len(eligible) if eligible else None,
             "weighted_contribution": contribution,
         }
 
     for origin in ["fixed", "dynamic"]:
-        by_origin[origin] = group_summary([p for p in frozen.problems if p.origin == origin])
-    for cat in sorted({p.category_id for p in frozen.problems}):
-        by_category[cat] = group_summary([p for p in frozen.problems if p.category_id == cat])
-    for type in sorted({p.grading_type for p in frozen.problems}):
-        by_format[type] = group_summary([p for p in frozen.problems if p.grading_type == type])
-    for tag in sorted({tag for p in frozen.problems for tag in p.tags}):
-        by_tag[tag] = group_summary([p for p in frozen.problems if tag in p.tags])
+        by_origin[origin] = group_summary([p for p in objective_problems if p.origin == origin])
+    for cat in sorted({p.category_id for p in objective_problems}):
+        by_category[cat] = group_summary([p for p in objective_problems if p.category_id == cat])
+    for type in sorted({p.grading_type for p in objective_problems}):
+        by_format[type] = group_summary([p for p in objective_problems if p.grading_type == type])
+    for tag in sorted({tag for p in objective_problems for tag in p.tags}):
+        by_tag[tag] = group_summary([p for p in objective_problems if tag in p.tags])
     for lower in range(0, 100, 10):
         subset = [
             p
             for p in frozen.problems
-            if lower <= p.target_difficulty
+            if p.problem_id in ordinary_ids
+            and lower <= p.target_difficulty
             and (p.target_difficulty < lower + 10 or (lower == 90 and p.target_difficulty == 100))
         ]
         group = group_summary(subset)
@@ -108,8 +119,14 @@ def summarize(store: Store, id: str, detail: bool = True) -> dict:
         "completed": len(results),
         "correct": correct,
         "accuracy": weighted,
-        "micro_accuracy": correct / total,
-        "completion_rate": sum(r.status in {"correct", "incorrect"} for r in results) / total,
+        "micro_accuracy": correct / len(ordinary_ids) if ordinary_ids else None,
+        "objective_total": len(ordinary_ids),
+        "completion_rate": sum(
+            r.status in {"correct", "incorrect"}
+            or (combined and r.problem_id not in ordinary_ids and r.status == "ungradable")
+            for r in results
+        )
+        / total,
         "status_counts": dict(status),
         "output_diagnostics": output_summary(results),
         "response_text_policies": sorted(
@@ -161,12 +178,13 @@ def summarize(store: Store, id: str, detail: bool = True) -> dict:
                 *report["warnings"],
                 "モデルdigestが未取得の区間があります。同じモデル名でも同じ内容だったかは確認できません。",
             ]
-    if frozen.config.evaluation_mode == "japanese":
+    if "japanese" in frozen.metadata:
         from llm_benchmark.japanese_grading import japanese_summary
 
         report["japanese"] = japanese_summary(store, id)
-        report["accuracy"] = None
-        report["micro_accuracy"] = None
+        if "combined" not in frozen.metadata or frozen.metadata["combined"]["ordinary_count"] == 0:
+            report["accuracy"] = None
+            report["micro_accuracy"] = None
         report["provisional"] = report["provisional"] or report["japanese"]["provisional"]
     if detail:
         report["attempts"] = store.attempts(id)
@@ -185,7 +203,7 @@ def comparison(reports: list[dict]) -> dict:
         and len({r["grader_version"] for r in reports}) <= 1
         and len({r.get("measurement_kind", "ability") for r in reports}) <= 1
     )
-    if any(r.get("measurement_kind") == "japanese" for r in reports):
+    if any(r.get("japanese") for r in reports):
         comparable = (
             comparable and len({r.get("japanese", {}).get("conditions_hash") for r in reports}) <= 1
         )
@@ -319,7 +337,7 @@ class Scheduler:
             raise AdapterError("コード評価の前に隔離検証を実行してください")
         configs = configs if configs is not None else [self.store.get_model(id) for id in models]
         for config in configs:
-            if frozen.config.evaluation_mode == "japanese" and config.backend not in {
+            if "japanese" in frozen.metadata and config.backend not in {
                 "mock",
                 "ollama",
                 "transformers",
@@ -497,7 +515,7 @@ class Scheduler:
                         reason = "隔離コード実行: " + code_result.status
                 elif not answer.strip() and problem.answer_spec.expected != "":
                     outcome, reason = "empty", "無回答"
-                elif frozen["config"]["evaluation_mode"] == "japanese":
+                elif problem.grading_type.startswith("japanese."):
                     from llm_benchmark.japanese_grading import rule_grade
 
                     evaluated = rule_grade(problem, answer)

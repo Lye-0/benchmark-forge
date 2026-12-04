@@ -133,13 +133,15 @@ class HumanScore(StrictModel):
 def human_score(store: Store, run_id: str, index: int, request: HumanScore):
     run = store.run(run_id)
     frozen = store.get_set(run["set_id"])
-    if frozen.config.evaluation_mode != "japanese":
+    if "japanese" not in frozen.metadata:
         raise ValueError("日本語評価専用です")
     result = next((r for r in run["results"] if r.index == index), None)
     if not result or result.status in {"error", "timeout", "empty"}:
         raise ValueError("保存済みの有効な回答が必要です")
     if not 0 <= index < len(frozen.problems):
         raise ValueError("ケース番号が不正です")
+    if not frozen.problems[index].grading_type.startswith("japanese."):
+        raise ValueError("この問題は日本語の品質採点対象ではありません")
     value = validate_judgment(frozen.problems[index], request.judgment)
     value.update(
         answer_hash=digest(
@@ -178,7 +180,7 @@ async def judge_run(store: Store, run_id: str, request: JudgeRequest) -> dict:
         raise ValueError("ruleは自動採点専用の予約版です")
     run = store.run(run_id)
     frozen = store.get_set(run["set_id"])
-    if frozen.config.evaluation_mode != "japanese":
+    if "japanese" not in frozen.metadata:
         raise ValueError("日本語評価専用です")
     judge = store.get_model(request.judge_model_id)
     target = run["model"]
@@ -229,6 +231,8 @@ async def judge_run(store: Store, run_id: str, request: JudgeRequest) -> dict:
         if result.status in {"error", "timeout", "empty"}:
             continue
         problem = frozen.problems[result.index]
+        if not problem.grading_type.startswith("japanese."):
+            continue
         if rule_grade(problem, result.answer)["status"] == "scored":
             continue
         with store.connection() as con:
@@ -283,13 +287,13 @@ async def judge_run(store: Store, run_id: str, request: JudgeRequest) -> dict:
 def japanese_summary(store: Store, run_id: str, edition: str = "rule") -> dict:
     run = store.run(run_id, include_payloads=False)
     header = store.set_header(run["set_id"])
-    if header["config"]["evaluation_mode"] != "japanese":
+    if "japanese" not in header["metadata"]:
         raise ValueError("日本語評価専用です")
     meta = header["metadata"]["japanese"]
     # Aggregation reads only case mapping, never loads corpus text or reference answers.
     with store.connection() as con:
         case_rows = con.execute(
-            "SELECT idx,json_extract(data,'$.features.logical_id'),json_extract(data,'$.features.case_id') FROM set_items WHERE set_id=? ORDER BY idx",
+            "SELECT idx,json_extract(data,'$.features.logical_id'),json_extract(data,'$.features.case_id') FROM set_items WHERE set_id=? AND json_extract(data,'$.grading_type') LIKE 'japanese.%' ORDER BY idx",
             (run["set_id"],),
         ).fetchall()
         rows = con.execute(
@@ -426,7 +430,7 @@ def japanese_summary(store: Store, run_id: str, edition: str = "rule") -> dict:
         "editions": ["rule", *editions],
         "logical_count": meta["logical_count"],
         "inference_count": meta["inference_count"],
-        "inference_completed": len(results),
+        "inference_completed": sum(i in results for i, *_ in case_rows),
         "scoring_states": dict(states),
         "scoring_coverage": states["scored"] / len(case_rows),
         "provisional": any(k in states for k in ("pending", "failed", "inference_pending")),
@@ -453,7 +457,7 @@ def compare_judges(store: Store, run_id: str, left: str, right: str) -> dict:
     """Descriptive agreement on identical saved answers, never evaluator validity."""
     run = store.run(run_id, include_payloads=False)
     header = store.set_header(run["set_id"])
-    if header["config"]["evaluation_mode"] != "japanese":
+    if "japanese" not in header["metadata"]:
         raise ValueError("日本語評価専用です")
     if left == right or "rule" in {left, right}:
         raise ValueError("異なる二つの人手・ローカル採点版を指定してください")

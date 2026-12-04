@@ -64,7 +64,7 @@ def finish(
 
 def test_full_api_flow_set_privacy_sse_compare_export(client):
     assert client.get("/api/health").json()["status"] == "ok"
-    assert len(client.get("/api/registry").json()["categories"]) == 16
+    assert len(client.get("/api/registry").json()["categories"]) == 17
     frozen = client.post("/api/sets", json=config()).json()
     assert frozen["fixed_count"] == 10
     public = client.get("/api/sets/" + frozen["set_id"]).json()

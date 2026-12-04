@@ -15,26 +15,17 @@ test(`private synthetic corpus to frozen inference and independent human scoring
   const inbox = await (await request.get('/api/japanese/inbox')).json();
   const helper = join(process.cwd(), '..', '..', 'tests', v3 ? 'test_japanese_v3.py' : v2 ? 'test_japanese_v2.py' : 'test_japanese.py');
   execFileSync('uv', ['run', '--no-sync', '--project', '../..', 'python', '-c', 'import runpy,sys; from pathlib import Path; sys.path.insert(0,str(Path(sys.argv[1]).parent)); runpy.run_path(sys.argv[1])[sys.argv[3]](Path(sys.argv[2]))', helper, join(inbox.location, directory), v3 ? 'corpus_v3' : v2 ? 'corpus_v2' : 'write_corpus'], { env: { ...process.env, UV_CACHE_DIR: process.env.UV_CACHE_DIR || join(tmpdir(), 'forge-e2e-uv') } });
-  await page.goto('/#japanese');
-  await expect(page.getByRole('heading', { name: '日本語会話能力' })).toBeVisible();
-  await page.getByText('追加のローカルコーパス（任意）', { exact: true }).click();
-  await page.getByLabel('取り込むローカルフォルダー').selectOption(directory);
-  await page.getByRole('button', { name: '検証して取り込む' }).click();
-  await expect(page.getByLabel('コーパス版').getByRole('option', { name: corpusKey })).toBeAttached();
-  await page.getByLabel('コーパス版').selectOption(corpusKey);
-  await page.getByLabel('抽出件数', { exact: true }).fill('4');
-  await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();
-  await page.getByRole('button', { name: '抽出・固定する' }).click();
-  await expect(page.getByRole('status')).toContainText('4件 · 5回の推論');
-  await page.getByLabel('Mock / 参照ソルバー', { exact: true }).check();
-  const started = page.waitForResponse(r => r.url().endsWith('/api/runs') && r.request().method() === 'POST');
-  await page.getByRole('button', { name: '評価を開始', exact: true }).click();
-  const startedResponse = await started;
-  expect(startedResponse.ok()).toBeTruthy();
-  const { run_ids: runIds } = await startedResponse.json();
+  const imported = await request.post('/api/japanese/import', { data: { directory } });
+  expect(imported.ok()).toBeTruthy();
+  const fixed = await request.post('/api/japanese/sets', { data: { corpus_key: corpusKey, count: 4, allow_unreviewed: true } });
+  expect(fixed.ok()).toBeTruthy();
+  const frozen = await fixed.json();
+  const started = await request.post('/api/runs', { data: { set_id: frozen.set_id, model_ids: ['mock-reference'] } });
+  const { run_ids: runIds } = await started.json();
   await waitForCompletedRuns(request, runIds);
+  const runId = runIds[0];
+  await page.goto('/#run/' + runId);
   await expect(page.getByText(/推論 5 \/ 5回/)).toBeVisible();
-  const runId = page.url().split('#run/')[1].split('?')[0];
   const summary = await (await request.get(`/api/japanese/runs/${runId}`)).json();
   expect(summary.scoring_states.pending).toBe(2);
   expect(summary.by_type.single_turn.score).toBeNull();
@@ -64,28 +55,48 @@ test(`private synthetic corpus to frozen inference and independent human scoring
 
 }
 
-test('cloned repository immediately offers the full corpus without import', async ({ page, request }) => {
-  const response = await request.get('/api/japanese/repository');
+test('full Japanese corpus is selected in the ordinary category tree', async ({ page }) => {
+  await page.goto('/#new');
+  await expect(page.getByRole('heading', { name: '新しいベンチマーク', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: '日本語会話評価', exact: true })).toHaveCount(0);
+  await page.getByRole('button', { name: '選択をすべて解除', exact: true }).click();
+  await page.getByRole('checkbox', { name: '日本語能力', exact: true }).check();
+  await page.getByLabel('問題数', { exact: true }).fill('1000');
+  await page.route('**/api/sets', async route => { await new Promise(resolve => setTimeout(resolve, 6000)); await route.continue(); });
+  const ready = page.waitForResponse(r => r.url().endsWith('/api/sets') && r.request().method() === 'POST', { timeout: 30000 });
+  await page.getByRole('button', { name: '問題セットを確定する' }).click();
+  const response = await ready;
   expect(response.ok()).toBeTruthy();
-  expect((await response.json()).map((r: { count: number }) => r.count)).toEqual([1000]);
-  await page.goto('/#japanese');
-  await expect(page.getByRole('button', { name: '同梱データセットを取り込む' })).toHaveCount(0);
-  await expect(page.getByLabel('コーパス版')).toHaveValue('ja-conversation@0.4.0');
-  await expect(page.getByLabel('抽出件数', { exact: true })).toHaveValue('1000');
-  await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();
-  // Persisting 1,150 cases is backend work, separate from UI rendering time.
-  // Exercise that distinction on fast local PCs too.
-  await page.route('**/api/japanese/sets', async route => {
-    await new Promise(resolve => setTimeout(resolve, 6000));
-    await route.continue();
-  });
-  const frozenReady = page.waitForResponse(
-    r => r.url().endsWith('/api/japanese/sets') && r.request().method() === 'POST',
-    { timeout: 30000 },
-  );
-  await page.getByRole('button', { name: '抽出・固定する' }).click();
-  const frozenResponse = await frozenReady;
-  expect(frozenResponse.ok()).toBeTruthy();
-  expect(await frozenResponse.json()).toMatchObject({ logical_count: 1000, inference_count: 1150 });
-  await expect(page.getByRole('status')).toContainText('1000件 · 1150回の推論');
+  expect(await response.json()).toMatchObject({ logical_count: 1000, count: 1150, fixed_count: 1150 });
+  await expect(page.getByText(/1000問 · 1150回の推論/)).toBeVisible();
 });
+
+for (const width of [1440, 390]) {
+  test(`Japanese and ordinary categories share one run at ${width}px`, async ({ page, request }) => {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.goto('/#new');
+    await page.getByRole('button', { name: '選択をすべて解除', exact: true }).click();
+    await page.locator('label.generator').filter({ hasText: 'math.expression' }).getByRole('checkbox').check();
+    await page.getByRole('checkbox', { name: '日本語能力', exact: true }).check();
+    await page.getByLabel('問題数', { exact: true }).fill('10');
+    await page.screenshot({ path: `/tmp/combined-selection-${width}.png`, fullPage: true });
+    const ready = page.waitForResponse(r => r.url().endsWith('/api/sets') && r.request().method() === 'POST', { timeout: 30000 });
+    await page.getByRole('button', { name: '問題セットを確定する' }).click();
+    expect((await ready).ok()).toBeTruthy();
+    await expect(page.getByRole('heading', { name: '確定した問題セット' })).toBeVisible();
+    const started = page.waitForResponse(r => r.url().endsWith('/api/runs') && r.request().method() === 'POST');
+    await page.getByRole('button', { name: '選択した1モデルの評価を開始' }).click();
+    const { run_ids: ids } = await (await started).json();
+    await waitForCompletedRuns(request, ids);
+    const report = await (await request.get(`/api/runs/${ids[0]}`)).json();
+    expect(report.by_category['01'].total).toBeGreaterThan(0);
+    expect(report.japanese.inference_count).toBeGreaterThan(0);
+    expect(report.accuracy).toBe(1);
+    expect(report.japanese.scoring_states.pending).toBeGreaterThan(0);
+    await expect(page.getByRole('heading', { name: '日本語能力：推論と採点の進捗' })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+    await page.screenshot({ path: `/tmp/combined-japanese-${width}.png`, fullPage: true });
+    await page.goto('/#japanese');
+    await expect(page.getByRole('heading', { name: '新しいベンチマーク', exact: true })).toBeVisible();
+  });
+}

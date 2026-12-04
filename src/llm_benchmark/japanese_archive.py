@@ -25,12 +25,18 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
             if header.get("type") != "run" or header.get("export_schema") != "forge-stream-v1":
                 raise ValueError("format")
             frozen = FrozenSet.model_validate({**header["frozen_set_header"], "problems": []})
-            if frozen.config.evaluation_mode != "japanese" or frozen.grader_version not in {
-                "japanese-v1",
-                "japanese-v2",
-                "japanese-v3",
-            }:
-                raise ValueError("mode")
+            combined = (
+                "combined" in frozen.metadata
+                and frozen.config.evaluation_mode == "text"
+                and frozen.grader_version == "1.0.0"
+            )
+            if not combined:
+                if frozen.config.evaluation_mode != "japanese" or frozen.grader_version not in {
+                    "japanese-v1",
+                    "japanese-v2",
+                    "japanese-v3",
+                }:
+                    raise ValueError("mode")
             run_id = header["id"]
             if (
                 not re.fullmatch(r"run-[0-9a-f]{24}", run_id)
@@ -79,6 +85,7 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
             )
             ids: dict[int, str] = {}
             hashes = []
+            restored_problems = []
             result_indices: set[int] = set()
             byte_count = 0
             records = 0
@@ -95,38 +102,53 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
                         type(index) is not int
                         or index != len(ids)
                         or index >= 11500
-                        or not problem.grading_type.startswith("japanese.")
+                        or (not combined and not problem.grading_type.startswith("japanese."))
                     ):
                         raise ValueError("case order")
-                    corpus_record = problem.features["japanese"]
-                    RECORD.validate_python(
-                        {k: v for k, v in corpus_record.items() if k != "display_mapping"},
-                        strict=True,
-                    )
-                    expected_version = {
-                        "japanese-v1": "1.0.0",
-                        "japanese-v2": "1.1.0",
-                        "japanese-v3": "1.2.0",
-                    }[frozen.grader_version]
-                    if (
-                        corpus_record["schema_version"] != expected_version
-                        or frozen.metadata["japanese"]["rubric_version"] != expected_version
-                    ):
-                        raise ValueError("archive schema/rubric version mismatch")
-                    if (
-                        digest({"record": corpus_record, "case": problem.features["case_id"]})
-                        != problem.content_hash
-                        or problem.problem_id != "p-" + problem.content_hash[:24]
-                    ):
-                        raise ValueError("case integrity")
-                    expected_problem = corpus_problem(
-                        corpus_record,
-                        problem.features["case_id"],
-                        frozen.config.seed,
-                        frozen.metadata["japanese"]["config"]["corpus_key"],
-                    )
-                    if expected_problem != problem:
-                        raise ValueError("derived case metadata integrity")
+                    if problem.grading_type.startswith("japanese."):
+                        corpus_record = problem.features["japanese"]
+                        RECORD.validate_python(
+                            {k: v for k, v in corpus_record.items() if k != "display_mapping"},
+                            strict=True,
+                        )
+                        expected_version = (
+                            frozen.metadata["japanese"]["rubric_version"]
+                            if combined
+                            else {
+                                "japanese-v1": "1.0.0",
+                                "japanese-v2": "1.1.0",
+                                "japanese-v3": "1.2.0",
+                            }[frozen.grader_version]
+                        )
+                        if (
+                            corpus_record["schema_version"] != expected_version
+                            or frozen.metadata["japanese"]["rubric_version"] != expected_version
+                        ):
+                            raise ValueError("archive schema/rubric version mismatch")
+                        if (
+                            digest({"record": corpus_record, "case": problem.features["case_id"]})
+                            != problem.content_hash
+                            or problem.problem_id != "p-" + problem.content_hash[:24]
+                        ):
+                            raise ValueError("case integrity")
+                        expected_problem = corpus_problem(
+                            corpus_record,
+                            problem.features["case_id"],
+                            frozen.config.seed,
+                            frozen.metadata["japanese"]["config"]["corpus_key"],
+                        )
+                        if combined:
+                            expected_problem = expected_problem.model_copy(
+                                update={
+                                    "generator_id": "japanese." + corpus_record["type"],
+                                    "category_id": "17",
+                                }
+                            )
+                        if expected_problem != problem:
+                            raise ValueError("derived case metadata integrity")
+                    elif not combined or problem.generator_id not in frozen.config.generator_ids:
+                        raise ValueError("unexpected ordinary problem")
+                    restored_problems.append(problem)
                     ids[index] = problem.problem_id
                     hashes.append(problem.content_hash)
                     if not existing:
@@ -187,17 +209,24 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
                 else:
                     raise ValueError("unknown record type")
                 records += 1
-            expected = digest(
-                {
-                    "config": frozen.config.model_dump(),
-                    "metadata": frozen.metadata,
-                    "contents": hashes,
-                }
-            )
+            if combined:
+                from llm_benchmark.combined import combined_digest
+
+                expected = combined_digest(
+                    frozen.config, restored_problems, frozen.metadata, frozen.weights
+                )
+            else:
+                expected = digest(
+                    {
+                        "config": frozen.config.model_dump(),
+                        "metadata": frozen.metadata,
+                        "contents": hashes,
+                    }
+                )
             if (
                 expected != frozen.set_hash
                 or frozen.set_id != "set-" + expected[:24]
-                or len(ids) != frozen.config.count
+                or len(ids) != (len(frozen.weights) if combined else frozen.config.count)
                 or len(ids) != len(frozen.weights)
                 or set(ids.values()) != set(frozen.weights)
             ):

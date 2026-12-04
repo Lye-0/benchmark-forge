@@ -516,6 +516,9 @@ def registry_tree() -> list[dict[str, Any]]:
                 ],
             }
         )
+    from llm_benchmark.combined import japanese_category
+
+    tree.append(japanese_category())
     return tree
 
 

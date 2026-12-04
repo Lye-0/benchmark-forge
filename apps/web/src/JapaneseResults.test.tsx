@@ -1,6 +1,6 @@
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
-import { JapaneseBenchmarks, JapaneseRun } from './JapaneseBenchmarks';
+import { JapaneseRun } from './JapaneseResults';
 import { api } from './api';
 import type { Model, Run } from './types';
 vi.mock('./api', async () => ({ ...await vi.importActual('./api'), api: vi.fn() }));
@@ -13,38 +13,6 @@ beforeEach(() => { mocked.mockReset(); mocked.mockImplementation(async path => {
   if (path === '/japanese/corpora') return [{ key: 'pilot@v1', report: { count: 100, human_reviewed: 0, types: { single_turn: 25 }, categories: { daily_conversation: 25 }, near_duplicate_candidates: 0 } }] as never;
   return {} as never;
 }); });
-it('freezes evaluation-only unreviewed preview explicitly, then starts the frozen set', async () => {
-  const created = vi.fn();
-  render(<JapaneseBenchmarks models={[model]} onCreated={created} onError={vi.fn()}/>);
-  await screen.findByRole('option', { name: 'pilot@v1' });
-  fireEvent.change(screen.getByLabelText('コーパス版'), { target: { value: 'pilot@v1' } });
-  expect(screen.getByText(/人手確認の記録 0件/)).toBeInTheDocument();
-  fireEvent.click(screen.getByLabelText(/人手未確認の試作を含める/));
-  mocked.mockImplementation(async (path, body) => {
-    if (path === '/japanese/sets') {
-      expect(body).toMatchObject({ corpus_key: 'pilot@v1', count: 100, seed: 42, allow_unreviewed: true });
-      return { set_id: 'set-fixed', set_hash: 'abc', logical_count: 100, inference_count: 125, sample: [{ prompt: 'public' }], warnings: [] } as never;
-    }
-    if (path === '/runs') { expect(body).toEqual({ set_id: 'set-fixed', model_ids: ['mock-reference'] }); return { run_ids: ['run-test'] } as never; }
-    return {} as never;
-  });
-  fireEvent.click(screen.getByRole('button', { name: '抽出・固定する' }));
-  await screen.findByText('100件 · 125回の推論');
-  fireEvent.click(screen.getByLabelText('Mock diagnostic'));
-  fireEvent.click(screen.getByRole('button', { name: '評価を開始' }));
-  await waitFor(() => expect(created).toHaveBeenCalledWith(['run-test']));
-});
-it('displays import errors without offering a frozen evaluation', async () => {
-  const error = vi.fn();
-  render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={error}/>);
-  await screen.findByRole('option', { name: 'pilot', hidden: true });
-  fireEvent.click(screen.getByText('追加のローカルコーパス（任意）'));
-  fireEvent.change(screen.getByLabelText('取り込むローカルフォルダー'), { target: { value: 'pilot' } });
-  mocked.mockRejectedValueOnce(new Error('検証失敗（内容は非表示）'));
-  fireEvent.click(screen.getByRole('button', { name: '検証して取り込む' }));
-  await waitFor(() => expect(error).toHaveBeenCalledWith('検証失敗（内容は非表示）'));
-  expect(screen.queryByRole('button', { name: '評価を開始' })).not.toBeInTheDocument();
-});
 it('keeps pending quality separate from strict accuracy and warns before export', async () => {
   mocked.mockImplementation(async path => {
     if (path === '/japanese/repository') return [] as never;
@@ -108,16 +76,3 @@ it('discards stale comparisons after selection changes and scoring mutations', a
   await waitFor(() => expect(screen.queryByText(/CURRENT_COMPARISON/)).not.toBeInTheDocument());
 });
 
-it('offers the bundled version immediately without a manual import', async () => {
-  mocked.mockImplementation(async path => {
-    if (path === '/japanese/inbox') return { directories: [], location: '/local/inbox' } as never;
-    if (path === '/japanese/corpora') return [{ key: 'ja-conversation@0.4.0', default: true, report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never;
-    return {} as never;
-  });
-  render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={vi.fn()}/>);
-  await waitFor(() => expect(screen.getByLabelText('コーパス版')).toHaveValue('ja-conversation@0.4.0'));
-  expect(screen.getByLabelText('抽出件数', { exact: true })).toHaveValue(1000);
-  expect(screen.queryByRole('button', { name: '同梱データセットを取り込む' })).not.toBeInTheDocument();
-  expect(mocked.mock.calls.some(([path]) => path === '/japanese/repository/import')).toBe(false);
-  expect(screen.getByLabelText(/人手未確認の試作を含める/)).not.toBeChecked();
-});
