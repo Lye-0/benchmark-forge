@@ -4,7 +4,7 @@
 
 ## 固定セットを作る
 
-通常は`uv run forge corpus-repository-import`で同梱最新版を直接取り込みます。別配布物を使う場合はローカルフォルダーへ配置し、`forge corpus-import <manifestのあるフォルダー>` で取り込みます。Webでは `FORGE_DATA_DIR/corpus-inbox/` の下に配置します。ZIPそのものの自動展開機能はありません。
+同梱最新版は自動で利用可能になるため、取り込み操作は不要です。別配布物を使う場合はローカルフォルダーへ配置し、`forge corpus-import <manifestのあるフォルダー>` で取り込みます。Webでは `FORGE_DATA_DIR/corpus-inbox/` の下に配置します。ZIPそのものの自動展開機能はありません。
 
 以下をUTF-8の私有設定ファイルへ保存します。
 

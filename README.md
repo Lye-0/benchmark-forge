@@ -207,11 +207,14 @@ ST/MT/MP/RSの固定コーパス、role付き推論、人手/任意のローカ�
 
 [同梱データセットと公開方針](datasets/japanese/README.md)：最新1,000件（ST400 / MT300 / MP150ペア / RS150）と試作100件・改善100件をGit管理します。git clone / pull後、ZIPや手動コピーなしで使えます。
 
+同梱版の一覧を確認したい場合だけ、次のコマンドを使えます。
+
 ```text
 uv run forge corpus-repository-list
-uv run forge corpus-repository-import
 ```
 
-Webでは「日本語会話能力」→「リポジトリ同梱データセット」から版を選択します。既存のローカルコーパス取り込みも利用できます。DB・回答・採点ログ・モデル重み・認証情報・個人情報は引き続きGit管理外です。
+同梱データは自動で利用可能になり、手動取り込みは不要です。Webの「日本語会話能力」には最新1,000件が最初から選択されています。既存のローカルコーパス取り込みも利用できます。DB・回答・採点ログ・モデル重み・認証情報・個人情報は引き続きGit管理外です。
 
 [評価仕様・CLI/Web手順](docs/JAPANESE_BENCHMARK.md)、[作成・品質確認ガイド](docs/JAPANESE_DATASET_GUIDE.md)、[ローカルモデル評価手順](docs/JAPANESE_LOCAL_EVALUATION.md)を参照してください。人手確認・実モデルによる校正は未実施です。公開問題の得点は、未知問題への汎化性能の証明にはなりません。既存データのハッシュを維持し、追加9,000件の作成は開始していません。
+
+ディレクトリ構成：`src/`は評価基盤、`apps/web/`はUI、`datasets/`は固定データ、`docs/`は仕様・開発資料、`scripts/`は作業用ツール、`tests/`は回帰検証です。[資料の索引](docs/README.md)を参照してください。

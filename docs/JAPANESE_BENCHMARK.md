@@ -111,7 +111,7 @@ uv run forge japanese-restore /absolute/private/run.jsonl
 
 ## 検証と残項目
 
-`uv run python scripts/profile_japanese.py`は人工データ1,000/10,000件で取り込み、freeze、1,150/11,500ケース、保存、全ページ取得、アーカイブ、別DB復元を検証します。MTには約2,000字の人工履歴を含めます。結果は[人工負荷レポート](../dev_reports/2026-12-04-japanese-load.json)。推論は実行せず人工結果を保存する試験で、実モデルの性能・推論時間・採点品質や自然なコーパスの多様性を証明しません。
+`uv run python scripts/profile_japanese.py`は人工データ1,000/10,000件で取り込み、freeze、1,150/11,500ケース、保存、全ページ取得、アーカイブ、別DB復元を検証します。MTには約2,000字の人工履歴を含めます。結果は[人工負荷レポート](development-reports/2026-12-04-japanese-load.json)。推論は実行せず人工結果を保存する試験で、実モデルの性能・推論時間・採点品質や自然なコーパスの多様性を証明しません。
 
 実モデル（小/中/大）、GPU、Windows実機、人手採点とjudgeの一致率、長期耐久、自然な実コーパス1,000/10,000件の検証は未実施です。人手レビューと適法・適規約の大量作成体制を確保する必要があります。品質採用前にコーパスを本番完成と扱わないでください。動的MT、合成スコア、意味的重複の完全検出、採点者間一致の自動分析は未実装です。
 
@@ -130,6 +130,6 @@ MTの履歴長は3発言5件、5〜7発言9件、9〜15発言7件、17〜31発�
 
 ## リポジトリ同梱コーパスの利用
 
-`uv run forge corpus-repository-list`で3版を確認し、`uv run forge corpus-repository-import`で最新1,000件を取り込みます。版を指定する例は`uv run forge corpus-repository-import ja-pilot@0.2.0`です。Webの同梱データセット選択からも同じ検証を利用します。ファイルをinboxへ複写せず、既存ImporterのSHA-256・件数・型・同一版不変検証を使用します。旧manifest/本文は変更せず、同じ設定から同じset_hashを再現します。旧記録のprivateは配布のアクセス制御ではありません。
+同梱3版は自動で利用可能になり、Webでは最新1,000件が初期選択されます。手動取り込みは不要です。CLIのjapanese-setも同梱版を直接指定できます。corpus-repository-importは互換用として残します。ファイルをinboxへ複写せず、既存ImporterのSHA-256・件数・型・同一版不変検証を使用します。旧manifest/本文は変更せず、同じ設定から同じset_hashを再現します。旧記録のprivateは配布のアクセス制御ではありません。
 
 公開に伴う汚染、AI提供元の規約、用途制限は[配布方針](../datasets/japanese/README.md)に記録しています。実際の評価ログを含むエクスポートは公開しません。

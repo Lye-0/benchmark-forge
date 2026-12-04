@@ -14,6 +14,7 @@ test(`private synthetic corpus to frozen inference and independent human scoring
   execFileSync('uv', ['run', '--no-sync', '--project', '../..', 'python', '-c', 'import runpy,sys; from pathlib import Path; sys.path.insert(0,str(Path(sys.argv[1]).parent)); runpy.run_path(sys.argv[1])[sys.argv[3]](Path(sys.argv[2]))', helper, join(inbox.location, directory), v3 ? 'corpus_v3' : v2 ? 'corpus_v2' : 'write_corpus'], { env: { ...process.env, UV_CACHE_DIR: process.env.UV_CACHE_DIR || join(tmpdir(), 'forge-e2e-uv') } });
   await page.goto('/#japanese');
   await expect(page.getByRole('heading', { name: '日本語会話能力' })).toBeVisible();
+  await page.getByText('追加のローカルコーパス（任意）', { exact: true }).click();
   await page.getByLabel('取り込むローカルフォルダー').selectOption(directory);
   await page.getByRole('button', { name: '検証して取り込む' }).click();
   await expect(page.getByLabel('コーパス版').getByRole('option', { name: corpusKey })).toBeAttached();
@@ -55,13 +56,12 @@ test(`private synthetic corpus to frozen inference and independent human scoring
 
 }
 
-test('cloned repository imports the full corpus without inbox setup', async ({ page, request }) => {
+test('cloned repository immediately offers the full corpus without import', async ({ page, request }) => {
   const response = await request.get('/api/japanese/repository');
   expect(response.ok()).toBeTruthy();
   expect((await response.json()).map((r: { count: number }) => r.count)).toEqual([100, 100, 1000]);
   await page.goto('/#japanese');
-  await page.getByLabel('同梱データセットの版').selectOption('ja-expanded@0.1.0');
-  await page.getByRole('button', { name: '同梱データセットを取り込む' }).click();
+  await expect(page.getByRole('button', { name: '同梱データセットを取り込む' })).toHaveCount(0);
   await expect(page.getByLabel('コーパス版')).toHaveValue('ja-expanded@0.1.0');
   await expect(page.getByLabel('抽出件数', { exact: true })).toHaveValue('1000');
   await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();

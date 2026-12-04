@@ -35,7 +35,11 @@ from llm_benchmark.japanese_grading import (
     japanese_summary,
     judge_run,
 )
-from llm_benchmark.japanese_repository import import_repository_corpus, repository_corpora
+from llm_benchmark.japanese_repository import (
+    ensure_repository_corpora,
+    import_repository_corpus,
+    repository_corpora,
+)
 from llm_benchmark.japanese_schema import JapaneseConfig
 from llm_benchmark.ollama_discovery import installed_models
 from llm_benchmark.reports import export_report, stream_jsonl
@@ -73,6 +77,7 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
+        await run_in_threadpool(ensure_repository_corpora, store)
         scheduler.start()
         yield
         await scheduler.close()
@@ -260,7 +265,9 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
 
     @app.get("/api/japanese/corpora")
     def japanese_corpora():
-        return corpora(store)
+        entries = ensure_repository_corpora(store)
+        defaults = {r["key"] for r in entries if r["default"]}
+        return [{**c, "default": c["key"] in defaults} for c in corpora(store)]
 
     @app.post("/api/japanese/import")
     def japanese_import(value: CorpusImport):

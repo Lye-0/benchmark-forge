@@ -29,7 +29,7 @@
 - 作成途中キャンセルで未起動コンテナが残る競合を再現し、作成の完了を待って削除するよう修正。遅延を注入した回帰試験と実Docker削除試験を追加。
 - Docker: non-root / seccomp / no-new-privileges / capabilities削除 / network=none / read-only root / cgroup制限を検査。ホストsentinel不可視、外部通信不可、書込先・ファイル量・PID制限、実OOM、CPU時間/タイムアウト、過大出力、キャンセル後の削除を確認。
 - 同じDocker経路でMockの生成コードを実行し、参照モデル2/2、誤答モデル0/2を確認。実LLMへの回答要求はしていません。
-- 新規astra / medium・履歴なし・ツールなしで公開問題5問を回答診断し、5問で採点一致。`dev_reports/2026-10-12-expanded-generators.json`へ分離。同じworkspaceへのアクセスを機械的に遮断したとは主張しません。
+- 新規astra / medium・履歴なし・ツールなしで公開問題5問を回答診断し、5問で採点一致。`docs/development-reports/2026-10-12-expanded-generators.json`へ分離。同じworkspaceへのアクセスを機械的に遮断したとは主張しません。
 
 警告はStarlette/httpxの将来API変更とテスト用raw dataの非推奨通知です。
 
@@ -371,7 +371,7 @@ P50/P95も元のレイテンシから再計算し一致。Gemmaは11.838/12.111�
 - experimental状態をProblemとカテゴリに正しく伝播し、通常プリセットとカバレッジ数はverifiedだけを対象にする。
 - セット全体の二重JSON化を避けた逐次ハッシュと固定候補の索引化。旧採点版のgolden hashを維持。8,000問生成の単発観測で最大RSS約80.6→52.0MB（約35%削減）。採点版や生成器版の更新による新規hash変更は別途意図したもの。完全な一定メモリfreezeではない。
 - 8,000件の人工結果で保存、復元、再試行、重複投入、50件ページ、圧縮分割出力を検証。8,000確定結果/8,002試行/正答4,000・分母8,000。実モデル・実schedulerの数日耐久ではない。CIは60問でDB途中失敗と巻き戻しも検証。測定条件と限界はSCALING.md。
-- 新規・履歴なしastra/mediumへ公開問題だけを渡した回答診断4問は4問一致。ツール利用なし。dev_reportsへ分離し、正式スコアには含めない。共有workspaceの読み取りを機械的に遮断したとは主張しない。
+- 新規・履歴なしastra/mediumへ公開問題だけを渡した回答診断4問は4問一致。ツール利用なし。docs/development-reports/へ分離し、正式スコアには含めない。共有workspaceの読み取りを機械的に遮断したとは主張しない。
 - Cloud最終検証: pytest **550 passed / 6 skipped**、Vitest **40 passed**、Playwright **12 passed**、Ruff・format・mypy・秘密情報走査・TypeScript/Vite成功。390px/1440pxの画面検証、390px生成器ページを目視確認。追加後のWindows Actions/実Ollamaは未確認。
 - 到達段階7/7（Phase 6、全要件完了ではない）。次の利用者側確認は、更新後のWindows/Ollamaで新しい50問セットを1モデルで評価しレポートを確認すること。既存モデルを使用でき、Docker・WSL再作成・新モデルのダウンロードは不要。Actions結果の共有は利用者の予定どおり後日。正式Standard、知識資料整備、実測校正、数日耐久は残る。
 
@@ -417,7 +417,7 @@ P50/P95も元のレイテンシから再計算し一致。Gemmaは11.838/12.111�
 - `.venv/bin/pytest -q`: **591 passed, 6 skipped**。後続の日本語/既存API・DBの変更は関連56件、日本語35件も再確認。既存の2件の非推奨警告は残ります。
 - `npm --prefix apps/web run test`: **44 passed**。`npm --prefix apps/web run build`: TypeScript・本番build成功。
 - `PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium UV_CACHE_DIR=/tmp/forge-uv-cache npm --prefix apps/web run e2e -- --reporter=line`: **13 passed**。後続の日本語E2Eと1440/390pxの全ルート監査も **3 passed**。
-- `uv run python scripts/profile_japanese.py`: 人工10,000件取り込み11.553秒、freeze/保存2.454秒、人工11,500結果保存19.738秒、全ページ/出力/復元6.189秒、全体40.405秒。約97MBのJSONL、復元11,500結果。モデル推論は0回であり、実性能ではありません。[集計](../dev_reports/2026-12-04-japanese-load.json)。
+- `uv run python scripts/profile_japanese.py`: 人工10,000件取り込み11.553秒、freeze/保存2.454秒、人工11,500結果保存19.738秒、全ページ/出力/復元6.189秒、全体40.405秒。約97MBのJSONL、復元11,500結果。モデル推論は0回であり、実性能ではありません。[集計](development-reports/2026-12-04-japanese-load.json)。
 - 私有試作100件はMockで125ケース実行・保存。25件ルール採点、100ケース採点待ち。Mock値を性能スコアや人手レビュー実績へ流用していません。
 - `scripts/secret_scan.py` / `git diff --check`成功。私有コーパス・私有ZIPのGit除外を確認。
 
@@ -475,3 +475,11 @@ CLIのcorpus-repository-list / corpus-repository-import、Webの同梱データ�
 Linuxでbackend639 passed / 6 skipped、Web47 passed、lint/型検査/buildを確認。公開対象1,200レコードのJSON Schema/Pydantic検証、同一版hashの固定、最新1,000件・1,150ケースのfreeze再現、API/CLI取り込みと不正パス/改ざん拒否を検証しました。ブラウザー操作は全16件成功し、同梱取り込みと旧3採点版の経路も確認しました。Windows/Linux CIは最終pushで確認します。人手校正・実モデル評価の未実施は継続し、追加9,000件の作成は開始しません。
 
 Windowsのcore.autocrlfによる資材のバイト変換を.gitattributesで無効化し、autocrlf=trueでの新規clone/checkoutでも3版のmanifest・本文ハッシュが保たれるテストを追加しました。
+
+## 同梱データの自動利用と開発資料の整理
+
+到達段階7/7（Phase 6）。同梱コーパスを利用者が手動で取り込む工程を撤廃しました。Web起動時に同梱3版を検証して自動で利用可能にし、日本語画面では最新1,000件を初期選択します。日本語CLIも自動で準備し、japanese-setに同梱版を直接指定できます。互換用の取り込みコマンドと、追加のローカルコーパス取り込みは残します。既存版の上書きや繰り返しの再取り込みは行わず、ハッシュ不一致は拒否します。
+
+開発診断・人工負荷試験の資料はdev_reports/からdocs/development-reports/へ移動し、関連リンクを更新。docs/README.mdに資料の索引と、datasets（固定問題・版別品質記録）、docs（仕様・開発資料）、Git管理外の実行ログの区分を明記しました。
+
+Linuxでbackend641 passed / 6 skipped、Web47 passed、E2E16 passed、lint/型検査/build成功。空のデータ領域での自動利用、明示的な取り込みなしのWeb操作・CLI固定、既存版の再利用・改ざん拒否、従来の入力経路を回帰検証しました。本文・manifest・既存freezeのhashは維持しています。Windows/Linux CIは最終pushで確認します。

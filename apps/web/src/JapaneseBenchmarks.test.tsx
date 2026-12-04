@@ -37,7 +37,8 @@ it('freezes evaluation-only unreviewed preview explicitly, then starts the froze
 it('displays import errors without offering a frozen evaluation', async () => {
   const error = vi.fn();
   render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={error}/>);
-  await screen.findByRole('option', { name: 'pilot' });
+  await screen.findByRole('option', { name: 'pilot', hidden: true });
+  fireEvent.click(screen.getByText('追加のローカルコーパス（任意）'));
   fireEvent.change(screen.getByLabelText('取り込むローカルフォルダー'), { target: { value: 'pilot' } });
   mocked.mockRejectedValueOnce(new Error('検証失敗（内容は非表示）'));
   fireEvent.click(screen.getByRole('button', { name: '検証して取り込む' }));
@@ -107,23 +108,16 @@ it('discards stale comparisons after selection changes and scoring mutations', a
   await waitFor(() => expect(screen.queryByText(/CURRENT_COMPARISON/)).not.toBeInTheDocument());
 });
 
-it('imports the bundled version without an inbox copy and selects its count', async () => {
-  let imported = false;
-  mocked.mockImplementation(async (path, body) => {
-    if (path === '/japanese/repository') return [{ key: 'ja-expanded@0.1.0', count: 1000, schema_version: '1.2.0', default: true }] as never;
+it('offers the bundled version immediately without a manual import', async () => {
+  mocked.mockImplementation(async path => {
     if (path === '/japanese/inbox') return { directories: [], location: '/local/inbox' } as never;
-    if (path === '/japanese/repository/import') {
-      expect(body).toEqual({ corpus_key: 'ja-expanded@0.1.0' });
-      imported = true;
-      return {} as never;
-    }
-    if (path === '/japanese/corpora') return imported ? [{ key: 'ja-expanded@0.1.0', report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never : [] as never;
+    if (path === '/japanese/corpora') return [{ key: 'ja-expanded@0.1.0', default: true, report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never;
     return {} as never;
   });
   render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={vi.fn()}/>);
-  await screen.findByRole('option', { name: 'ja-expanded@0.1.0 · 1000件' });
-  fireEvent.click(screen.getByRole('button', { name: '同梱データセットを取り込む' }));
   await waitFor(() => expect(screen.getByLabelText('コーパス版')).toHaveValue('ja-expanded@0.1.0'));
   expect(screen.getByLabelText('抽出件数', { exact: true })).toHaveValue(1000);
+  expect(screen.queryByRole('button', { name: '同梱データセットを取り込む' })).not.toBeInTheDocument();
+  expect(mocked.mock.calls.some(([path]) => path === '/japanese/repository/import')).toBe(false);
   expect(screen.getByLabelText(/人手未確認の試作を含める/)).not.toBeChecked();
 });

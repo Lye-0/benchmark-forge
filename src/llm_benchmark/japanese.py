@@ -227,7 +227,13 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
 
     entries = {c["key"]: c for c in corpora(store)}
     if config.corpus_key not in entries:
-        raise ValueError("コーパスを先に取り込んでください")
+        from llm_benchmark.japanese_repository import import_repository_corpus, repository_corpora
+
+        if any(entry["key"] == config.corpus_key for entry in repository_corpora()):
+            import_repository_corpus(store, config.corpus_key)
+            entries = {c["key"]: c for c in corpora(store)}
+        else:
+            raise ValueError("指定したコーパスがありません")
     corpus = entries[config.corpus_key]
     if corpus["manifest"]["schema_version"] != "1.0.0":
         # Validate defaults before hashing so explicit defaults and saved config agree.

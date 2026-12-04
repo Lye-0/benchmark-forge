@@ -15,8 +15,13 @@ from llm_benchmark.storage import Store
 app = typer.Typer(help="Benchmark Forge / ローカルで再現可能なLLM評価", no_args_is_help=True)
 
 
-def store() -> Store:
-    return Store(Path(os.environ.get("FORGE_DATA_DIR", ".benchmark-forge")))
+def store(*, bundled: bool = False) -> Store:
+    db = Store(Path(os.environ.get("FORGE_DATA_DIR", ".benchmark-forge")))
+    if bundled:
+        from llm_benchmark.japanese_repository import ensure_repository_corpora
+
+        ensure_repository_corpora(db)
+    return db
 
 
 @app.command()
@@ -380,7 +385,7 @@ def corpus_import(path: Path):
     from llm_benchmark.japanese import import_corpus
 
     try:
-        typer.echo(json.dumps(import_corpus(store(), path), ensure_ascii=False))
+        typer.echo(json.dumps(import_corpus(store(bundled=True), path), ensure_ascii=False))
     except ValueError as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(1) from exc
@@ -403,7 +408,11 @@ def corpus_repository_import(corpus_key: str | None = None):
     from llm_benchmark.japanese_repository import import_repository_corpus
 
     try:
-        typer.echo(json.dumps(import_repository_corpus(store(), corpus_key), ensure_ascii=False))
+        typer.echo(
+            json.dumps(
+                import_repository_corpus(store(bundled=True), corpus_key), ensure_ascii=False
+            )
+        )
     except ValueError as exc:
         raise typer.BadParameter(str(exc)) from exc
 
@@ -412,7 +421,8 @@ def corpus_repository_import(corpus_key: str | None = None):
 def corpus_list():
     from llm_benchmark.japanese import corpora
 
-    typer.echo(json.dumps(corpora(store()), ensure_ascii=False))
+    db = store(bundled=True)
+    typer.echo(json.dumps(corpora(db), ensure_ascii=False))
 
 
 @app.command("japanese-set")
@@ -424,7 +434,7 @@ def japanese_set(config: Path):
 
     try:
         value = JapaneseConfig.model_validate(strict_json(config.read_text(encoding="utf-8")))
-        db = store()
+        db = store(bundled=True)
         frozen = build_japanese_set(db, value)
         db.save_set(frozen)
         typer.echo(
@@ -451,7 +461,9 @@ def japanese_score(run_id: str, index: int, path: Path):
 
     try:
         value = HumanScore.model_validate(strict_json(path.read_text(encoding="utf-8")))
-        typer.echo(json.dumps(human_score(store(), run_id, index, value), ensure_ascii=False))
+        typer.echo(
+            json.dumps(human_score(store(bundled=True), run_id, index, value), ensure_ascii=False)
+        )
     except (ValueError, OSError, KeyError) as exc:
         typer.echo("採点データ・回答・採点版を確認してください", err=True)
         raise typer.Exit(1) from exc
@@ -464,7 +476,11 @@ def japanese_judge(run_id: str, judge_model_id: str, edition: str):
 
     try:
         value = JudgeRequest(judge_model_id=judge_model_id, edition=edition)
-        typer.echo(json.dumps(asyncio.run(judge_run(store(), run_id, value)), ensure_ascii=False))
+        typer.echo(
+            json.dumps(
+                asyncio.run(judge_run(store(bundled=True), run_id, value)), ensure_ascii=False
+            )
+        )
     except (ValueError, RuntimeError, KeyError) as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(1) from exc
@@ -477,7 +493,7 @@ def japanese_report(run_id: str, edition: str = "rule", output: Path | None = No
 
     try:
         content = json.dumps(
-            japanese_summary(store(), run_id, edition), ensure_ascii=False, indent=2
+            japanese_summary(store(bundled=True), run_id, edition), ensure_ascii=False, indent=2
         )
         if output:
             with output.open("x", encoding="utf-8") as stream:
@@ -495,7 +511,9 @@ def japanese_restore(path: Path):
     from llm_benchmark.japanese_archive import restore_japanese_archive
 
     try:
-        typer.echo(json.dumps(restore_japanese_archive(store(), path), ensure_ascii=False))
+        typer.echo(
+            json.dumps(restore_japanese_archive(store(bundled=True), path), ensure_ascii=False)
+        )
     except ValueError as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(1) from exc
@@ -507,7 +525,7 @@ def corpus_quality_report(corpus_key: str, output: Path):
     from llm_benchmark.japanese_quality import corpus_quality
 
     try:
-        report = corpus_quality(store(), corpus_key)
+        report = corpus_quality(store(bundled=True), corpus_key)
         with output.open("x", encoding="utf-8") as stream:
             json.dump(report, stream, ensure_ascii=False, indent=2)
             stream.write("\n")
@@ -524,7 +542,11 @@ def japanese_compare_judges(run_id: str, left: str, right: str):
 
     try:
         typer.echo(
-            json.dumps(compare_judges(store(), run_id, left, right), ensure_ascii=False, indent=2)
+            json.dumps(
+                compare_judges(store(bundled=True), run_id, left, right),
+                ensure_ascii=False,
+                indent=2,
+            )
         )
     except ValueError as exc:
         raise typer.BadParameter(str(exc)) from exc

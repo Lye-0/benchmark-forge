@@ -79,3 +79,27 @@ def import_repository_corpus(
     if entry is None:
         raise ValueError("リポジトリに指定したコーパス版がありません")
     return import_corpus(store, safe_file(root, entry["manifest"]))
+
+
+def ensure_repository_corpora(store: Store, root: Path | None = None) -> list[dict]:
+    """Make bundled releases available automatically; never replace a stored version."""
+    from llm_benchmark.japanese import corpora
+
+    root = root if root is not None else dataset_root()
+    entries = repository_corpora(root)
+    known = {c["key"]: c["manifest_hash"] for c in corpora(store)}
+    for entry in entries:
+        if entry["key"] in known:
+            if known[entry["key"]] != entry["manifest_hash"]:
+                raise ValueError("保存済みコーパス版と同梱データのハッシュが異なります")
+            manifest = Manifest.model_validate_json(safe_file(root, entry["manifest"]).read_bytes())
+            for part in manifest.files:
+                path = safe_file((root / entry["manifest"]).parent, part.path)
+                if (
+                    path.stat().st_size != part.bytes
+                    or hashlib.sha256(path.read_bytes()).hexdigest() != part.sha256
+                ):
+                    raise ValueError("同梱データのハッシュを確認してください")
+        else:
+            import_corpus(store, safe_file(root, entry["manifest"]))
+    return entries

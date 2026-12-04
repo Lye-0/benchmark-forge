@@ -161,3 +161,46 @@ def test_windows_autocrlf_checkout_preserves_cataloged_bytes(tmp_path):
                 hashlib.sha256((path.parent / part["path"]).read_bytes()).hexdigest()
                 == part["sha256"]
             )
+
+
+def test_bundled_data_available_on_startup_and_cli_without_import(tmp_path, monkeypatch):
+    data = tmp_path / "web"
+    with TestClient(create_app(data), base_url="http://127.0.0.1") as client:
+        with Store(data).connection() as con:
+            assert con.execute("SELECT count(*) FROM japanese_items").fetchone()[0] == 1200
+        entries = client.get("/api/japanese/corpora").json()
+        assert next(e for e in entries if e["default"])["key"] == "ja-expanded@0.1.0"
+        assert client.get("/api/japanese/corpora").json() == entries
+    cli_data = tmp_path / "cli"
+    monkeypatch.setenv("FORGE_DATA_DIR", str(cli_data))
+    config = tmp_path / "config.json"
+    config.write_text(
+        JapaneseConfig(
+            corpus_key="ja-expanded@0.1.0", count=1000, seed=20261204, allow_unreviewed=True
+        ).model_dump_json(),
+        encoding="utf-8",
+    )
+    result = CliRunner().invoke(app, ["japanese-set", str(config)])
+    assert result.exit_code == 0
+    assert (
+        json.loads(result.stdout)["set_hash"]
+        == "e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd"
+    )
+
+
+def test_automatic_setup_does_not_reimport_or_hide_tampering(tmp_path, monkeypatch):
+    from llm_benchmark.japanese_repository import ensure_repository_corpora
+
+    root, _ = fixture_catalog(tmp_path)
+    db = Store(tmp_path / "db")
+    ensure_repository_corpora(db, root)
+
+    def unexpected(*args, **kwargs):
+        pytest.fail("Already verified corpus must not be reimported")
+
+    monkeypatch.setattr("llm_benchmark.japanese_repository.import_corpus", unexpected)
+    ensure_repository_corpora(db, root)
+    p = root / "fixture/single_turn.jsonl"
+    p.write_bytes(p.read_bytes() + b" ")
+    with pytest.raises(ValueError):
+        ensure_repository_corpora(db, root)
