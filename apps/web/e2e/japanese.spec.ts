@@ -67,10 +67,10 @@ test(`private synthetic corpus to frozen inference and independent human scoring
 test('cloned repository immediately offers the full corpus without import', async ({ page, request }) => {
   const response = await request.get('/api/japanese/repository');
   expect(response.ok()).toBeTruthy();
-  expect((await response.json()).map((r: { count: number }) => r.count)).toEqual([100, 100, 1000]);
+  expect((await response.json()).map((r: { count: number }) => r.count)).toEqual([1000]);
   await page.goto('/#japanese');
   await expect(page.getByRole('button', { name: '同梱データセットを取り込む' })).toHaveCount(0);
-  await expect(page.getByLabel('コーパス版')).toHaveValue('ja-expanded@0.1.0');
+  await expect(page.getByLabel('コーパス版')).toHaveValue('ja-conversation@0.4.0');
   await expect(page.getByLabel('抽出件数', { exact: true })).toHaveValue('1000');
   await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();
   // Persisting 1,150 cases is backend work, separate from UI rendering time.

@@ -1,4 +1,4 @@
-"""Versioned repository corpora, imported in place through the existing validator."""
+"""Current repository release, recognized from its manifest without a catalog."""
 
 import hashlib
 from pathlib import Path
@@ -19,53 +19,30 @@ def repository_corpora(root: Path | None = None) -> list[dict]:
     if not root.exists():
         return []  # A standalone wheel may not be accompanied by the repository.
     try:
-        catalog_path = safe_file(root, "catalog.json")
-        if root.is_symlink() or catalog_path.stat().st_size > 100_000:
-            raise ValueError("catalog path/size")
-        catalog = strict_json(catalog_path.read_text(encoding="utf-8"))
+        path = safe_file(root, "manifest.json")
         if (
-            catalog["format"] != "forge-japanese-repository-v1"
-            or catalog["purpose"] != "evaluation_only"
+            root.is_symlink()
+            or any(p.is_symlink() for p in root.parents)
+            or path.stat().st_size > 100_000
         ):
-            raise ValueError("catalog format")
-        items = catalog["datasets"]
-        if not isinstance(items, list) or not 1 <= len(items) <= 100:
-            raise ValueError("catalog count")
-        result = []
-        for entry in items:
-            path = safe_file(root, entry["manifest"])
-            if path.stat().st_size > 100_000:
-                raise ValueError("manifest size")
-            raw = path.read_bytes()
-            manifest = Manifest.model_validate(strict_json(raw.decode("utf-8")))
-            key = manifest.corpus_id + "@" + manifest.version
-            count = sum(part.count for part in manifest.files)
-            if (
-                key != entry["key"]
-                or count != entry["count"]
-                or manifest.schema_version != entry["schema_version"]
-                or manifest.rubric_version != entry["rubric_version"]
-                or hashlib.sha256(raw).hexdigest() != entry["manifest_sha256"]
-                or digest(manifest.model_dump()) != entry["manifest_hash"]
-            ):
-                raise ValueError("catalog integrity")
-            result.append(
-                {
-                    "key": key,
-                    "count": count,
-                    "manifest": entry["manifest"],
-                    "manifest_hash": entry["manifest_hash"],
-                    "schema_version": manifest.schema_version,
-                    "rubric_version": manifest.rubric_version,
-                    "publication": "repository",
-                    "default": key == catalog["default"],
-                }
-            )
-        if len({r["key"] for r in result}) != len(result) or not any(r["default"] for r in result):
-            raise ValueError("duplicate/default catalog key")
-        return result
+            raise ValueError("manifest path/size")
+        manifest = Manifest.model_validate(strict_json(path.read_text(encoding="utf-8")))
+        # The manifest is the sole inventory. Git identifies the published bytes;
+        # the importer checks every part and enforces immutable stored versions.
+        return [
+            {
+                "key": manifest.corpus_id + "@" + manifest.version,
+                "count": sum(part.count for part in manifest.files),
+                "manifest": "manifest.json",
+                "manifest_hash": digest(manifest.model_dump()),
+                "schema_version": manifest.schema_version,
+                "rubric_version": manifest.rubric_version,
+                "publication": "repository",
+                "default": True,
+            }
+        ]
     except (OSError, ValueError, KeyError, TypeError) as exc:
-        raise ValueError("リポジトリのデータセットカタログを確認してください") from exc
+        raise ValueError("リポジトリのデータセットmanifestを確認してください") from exc
 
 
 def import_repository_corpus(

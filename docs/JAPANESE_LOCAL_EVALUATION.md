@@ -9,12 +9,12 @@
 以下をUTF-8の私有設定ファイルへ保存します。
 
 ```json
-{"corpus_key":"ja-expanded@0.1.0","count":1000,"seed":20261204,"allow_unreviewed":true}
+{"corpus_key":"ja-conversation@0.4.0","count":1000,"seed":20261204,"allow_unreviewed":true}
 ```
 
 ```text
 forge japanese-set private-config.json
-forge corpus-quality ja-expanded@0.1.0 private-quality.json
+forge corpus-quality ja-conversation@0.4.0 private-quality.json
 ```
 
 AIレビュー済みでも人手未確認なので `allow_unreviewed=true` が必要です。生成されたset_id・set_hashと設定を保存します。同じ固定セットを全対象モデルで共有します。全件は1,000論理問題・1,150推論です。MPの二つのケースも独立入力です。

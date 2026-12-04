@@ -111,11 +111,11 @@ it('discards stale comparisons after selection changes and scoring mutations', a
 it('offers the bundled version immediately without a manual import', async () => {
   mocked.mockImplementation(async path => {
     if (path === '/japanese/inbox') return { directories: [], location: '/local/inbox' } as never;
-    if (path === '/japanese/corpora') return [{ key: 'ja-expanded@0.1.0', default: true, report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never;
+    if (path === '/japanese/corpora') return [{ key: 'ja-conversation@0.4.0', default: true, report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never;
     return {} as never;
   });
   render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={vi.fn()}/>);
-  await waitFor(() => expect(screen.getByLabelText('コーパス版')).toHaveValue('ja-expanded@0.1.0'));
+  await waitFor(() => expect(screen.getByLabelText('コーパス版')).toHaveValue('ja-conversation@0.4.0'));
   expect(screen.getByLabelText('抽出件数', { exact: true })).toHaveValue(1000);
   expect(screen.queryByRole('button', { name: '同梱データセットを取り込む' })).not.toBeInTheDocument();
   expect(mocked.mock.calls.some(([path]) => path === '/japanese/repository/import')).toBe(false);

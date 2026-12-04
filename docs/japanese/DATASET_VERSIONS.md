@@ -1,0 +1,51 @@
+# 日本語会話データの版と復元
+
+現在のファイル構造は現在のデータを表し、過去の状態はGitが管理します。公開設定や用途制限は[データセット方針](../../datasets/japanese/README.md)を維持します。
+
+## 対応関係
+
+| 正式コーパス | 件数 | schema / rubric | Gitタグ | タグ内の保存先 |
+|---|---:|---|---|---|
+| ja-pilot@0.2.0 | 100 | 1.0.0 / 1.0.0 | dataset/ja-pilot/v0.2.0 | datasets/japanese/ja-pilot/0.2.0/ |
+| ja-pilot@0.3.0 | 100 | 1.1.0 / 1.1.0 | dataset/ja-pilot/v0.3.0 | datasets/japanese/ja-pilot/0.3.0/ |
+| ja-expanded@0.1.0 | 1,000 | 1.2.0 / 1.2.0 | dataset/ja-expanded/v0.1.0 | datasets/japanese/ja-expanded/0.1.0/ |
+| ja-conversation@0.4.0 | 1,000 | 1.2.0 / 1.2.0 | dataset/ja-conversation/v0.4.0 | datasets/japanese/ |
+
+旧3タグは同じコミット `3412975255a3962304339ccbb33b527949bac452` を指す注釈付きタグです。そのスナップショットには3版が共存しますが、各タグが対象とする正式版は上表の通りです。旧IDを遡って改名しません。新統合版はja-expanded@0.1.0から全レコードと問題IDを継承し、コーパスID・版・manifestのパス・配布メタデータを更新しました。全20本文ファイルは移動のみでバイト列が一致します。以後はja-conversationを一貫したIDとし、将来の改善・拡張は0.5.0以降、10,000件の本番候補は品質確認後に1.0.0を検討します。件数だけで本番版と認定しません。
+
+旧タグにschema/rubric/tag定義も含まれます。共有record/manifest JSON Schemaはschema_versionで旧版を含め検証し、rubricは1.0.0がdocs/japanese/rubrics/、1.1.0がrubrics/v2/、1.2.0がrubrics/v3/です。新統合版でも共有資材を複製しません。品質記録はdatasets、移行仕様はdocs、一般の開発・人工負荷診断はdocs/development-reportsへ置きます。
+
+## ハッシュと既存DB
+
+| 旧正式版 | manifestのファイルSHA-256 | 正規化manifest hash |
+|---|---|---|
+| ja-pilot@0.2.0 | `89722207c14f2bec2f18c40d2c416f4f78631860fb376847ddf82b273a9b9210` | `9ca9eb33e93b1492378945a17bc9c5b0daa3b6d2ea65227cf7264d5385412624` |
+| ja-pilot@0.3.0 | `913457531c607a4777968a907ec41ac03ff138e99c0125eb04cd2a00e3013511` | `94ab50f62efa36d3b28ddac0fdf9cf0e96074e5d252b2aa9e2902658da15775b` |
+| ja-expanded@0.1.0 | `aef0cb282094be1dfc2b755d0c892724ea0bc4dad655289e3fdc1457f4d85edd` | `36bc9b559bb0b04f3ccd12e5b6884681b6e9dd83fa8770ca2667f973096b8178` |
+
+各旧JSONLのSHA-256・件数・バイト数はタグ内の当時のmanifestが正本です。移行前にgit archiveからmanifestと全JSONLのバイト一致を検証し、旧版を現在のツリーから除去しました。通常のコミットによる移行であり、Git履歴・既存タグの書き換えは行いません。
+
+新統合版の正規化manifest hashは `681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da`。seed=20261204、count=1000、allow_unreviewed=trueの固定セットhashは新統合版で `9b6df4b4fbac08dd4030f348b160022e3571f239347aec339e78d9d3e223144f`、旧ja-expanded@0.1.0では従来の `e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd` です。ID・manifestが違うため新旧のセットhashは区別します。
+
+既存SQLiteの旧コーパス、問題ID、manifest hash、抽出seed、固定セットhash、schema、rubric、採点版、推論・採点履歴は変更・削除しません。現在のコーパスだけを自動準備し、同一key/hashなら既存版を再利用、同一keyでhashが異なれば拒否します。旧結果を新IDへ自動的に紐付け直しません。旧版の再現には旧設定を、新統合版の新しい評価には新IDを使います。Gitで追跡しない実行結果は、従来通り自分のDB・私有アーカイブから利用します。
+
+## 過去版が必要な場合だけ復元する
+
+通常はclone/pull・セットアップ・起動だけで現行版を使え、取り込み・登録操作は不要です。DBに保存済みの旧版もそのまま選べます。未保存の過去版を利用するときは、作業ブランチを変更せず、タグからリポジトリの外へ取り出します。例は改善100件です。
+
+```sh
+git fetch origin tag dataset/ja-pilot/v0.3.0
+git archive --format=zip --output=../ja-pilot-v0.3.0.zip dataset/ja-pilot/v0.3.0 datasets/japanese/ja-pilot/0.3.0 docs/japanese
+```
+
+ZIPをリポジトリ外の任意フォルダーへ展開します（WindowsはExpand-Archive、Linuxはunzip等）。展開先を `/path/to/restored` とした例：
+
+```sh
+forge corpus-import /path/to/restored/datasets/japanese/ja-pilot/0.3.0
+```
+
+これは過去版を追加するときだけの既存機能です。通常利用の手順ではありません。tar形式のgit archiveも使用できます。ZIP・復元した旧データ・DBを現在の作業ツリーへ残さず、タグを付け替えずに使ってください。最新タグも `git fetch origin tag dataset/ja-conversation/v0.4.0` で明示取得できます。浅いcloneでタグがない場合は対象タグをfetchします。
+
+## 検証範囲
+
+回帰テストは旧3タグからのSHA-256一致・共有schema検証、新統合版の全1,000件一致、ST400/MT300/MP150ペア/RS150、既存DB保持、新旧の固定hash、空のDBでのWeb/CLI自動利用、改ざん拒否、Windows改行変換を含みます。CIでは履歴・タグを取得し、同じ検査をWindowsとLinuxで実行します。これはソフトウェアと移行の検証であり、日本語話者による人手レビュー・実モデル校正・得点の妥当性確認を意味しません。追加9,000件は生成していません。

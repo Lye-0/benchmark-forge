@@ -1,4 +1,4 @@
-"""Offline credential/result guard; repository corpus data is explicitly cataloged.
+"""Offline credential/result guard; repository corpus data is explicitly manifest-listed.
 
 This catches known formats, not every possible secret or personal detail. It never
 prints matched values. Corpus review/ownership checks remain a separate obligation.
@@ -67,40 +67,49 @@ def local_artifact(value) -> bool:
 def approved_corpus_paths(root: Path) -> set[Path]:
     """Only manifest-listed, hash-verified corpus files qualify for the exception."""
     base = root / "datasets/japanese"
-    catalog = base / "catalog.json"
-    if not catalog.exists():
+    manifest_path = base / "manifest.json"
+    if not manifest_path.exists():
         return set()
-    approved = set()
-    doc = json.loads(catalog.read_text(encoding="utf-8"))
-    if doc["format"] != "forge-japanese-repository-v1" or doc["purpose"] != "evaluation_only":
-        raise ValueError("catalog")
-    for entry in doc["datasets"]:
-        rel = PurePosixPath(entry["manifest"])
-        if rel.is_absolute() or ".." in rel.parts or "\\" in str(rel) or ":" in str(rel):
-            raise ValueError("catalog path")
-        manifest_path = base / str(rel)
-        if manifest_path.is_symlink() or not manifest_path.resolve().is_relative_to(base.resolve()):
-            raise ValueError("manifest boundary")
-        raw = manifest_path.read_bytes()
-        if hashlib.sha256(raw).hexdigest() != entry["manifest_sha256"]:
-            raise ValueError("manifest hash")
-        manifest = json.loads(raw)
-        if manifest["corpus_id"] + "@" + manifest["version"] != entry["key"]:
-            raise ValueError("catalog identity")
-        approved.add(manifest_path)
-        for part in manifest["files"]:
-            rel = PurePosixPath(part["path"])
-            if rel.is_absolute() or ".." in rel.parts or "\\" in str(rel) or ":" in str(rel):
-                raise ValueError("part path")
-            path = manifest_path.parent / str(rel)
-            if not path.resolve().is_relative_to(base.resolve()) or any(
-                p.is_symlink() for p in [path, *path.parents] if p != root.parent
-            ):
-                raise ValueError("part boundary")
-            data = path.read_bytes()
-            if len(data) != part["bytes"] or hashlib.sha256(data).hexdigest() != part["sha256"]:
-                raise ValueError("part hash")
-            approved.add(path)
+    if any(p.is_symlink() for p in [manifest_path, *manifest_path.parents]):
+        raise ValueError("manifest boundary")
+    if manifest_path.stat().st_size > 100_000:
+        raise ValueError("manifest size")
+    manifest = json.loads(manifest_path.read_bytes())
+    if (
+        manifest["format"] != "forge-japanese-corpus-v1"
+        or manifest["purpose"] != "evaluation_only"
+        or manifest["language"] != "ja"
+        or not isinstance(manifest["files"], list)
+        or not 1 <= len(manifest["files"]) <= 100
+    ):
+        raise ValueError("manifest format")
+    approved = {manifest_path}
+    for part in manifest["files"]:
+        rel = PurePosixPath(part["path"])
+        if (
+            rel.is_absolute()
+            or ".." in rel.parts
+            or "\\" in str(rel)
+            or ":" in str(rel)
+            or any(p in {"", "."} for p in part["path"].split("/"))
+        ):
+            raise ValueError("part path")
+        path = base / str(rel)
+        if (
+            path in approved
+            or not path.resolve().is_relative_to(base.resolve())
+            or any(p.is_symlink() for p in [path, *path.parents])
+        ):
+            raise ValueError("part boundary/duplicate")
+        if path.stat().st_size != part["bytes"] or part["type"] not in KINDS:
+            raise ValueError("part size/type")
+        data = path.read_bytes()
+        if (
+            hashlib.sha256(data).hexdigest() != part["sha256"]
+            or len(data.splitlines()) != part["count"]
+        ):
+            raise ValueError("part hash/count")
+        approved.add(path)
     return approved
 
 
@@ -119,7 +128,7 @@ def main() -> int:
     try:
         approved = approved_corpus_paths(root)
     except (ValueError, OSError, KeyError, TypeError):
-        print("Credential/artifact guard failed: datasets/japanese/catalog.json", file=sys.stderr)
+        print("Credential/artifact guard failed: datasets/japanese/manifest.json", file=sys.stderr)
         return 1
     paths = subprocess.check_output(
         ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"], cwd=root

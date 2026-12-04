@@ -5,7 +5,7 @@
 - Japanese conversation benchmarks may use human-authored or AI-authored fixed corpora prepared, validated, versioned and frozen before evaluation. Never generate problems during a run.
 - Allow separate versioned human scoring and optional local LLM judges; keep evaluated model inputs free of references, rubrics and private metadata.
 - Japanese corpora, judgments and evaluation signals are evaluation/research only: no training, fine-tuning, distillation, reinforcement learning or training-data selection.
-- Record real provenance, validation scope, evaluator identity and conditions. Keep cataloged Japanese evaluation corpora and corpus-quality records in datasets/japanese/ under Git; keep actual evaluation logs, judgments, DBs, weights, credentials and personal data outside Git. Do not claim human review without evidence.
+- Record real provenance, validation scope, evaluator identity and conditions. Keep only the current manifest-listed Japanese evaluation corpus and its corpus-quality records in datasets/japanese/ under Git; keep actual evaluation logs, judgments, DBs, weights, credentials and personal data outside Git. Do not claim human review without evidence.
 - Keep grading answers out of model inputs. Freeze and persist complete sets before evaluation.
 - Default to localhost. Never execute submitted code or agent commands on the host.
 - GPU, external accounts and paid APIs are optional. Fail closed if isolation is not verified.
@@ -24,3 +24,5 @@
 - Judge colloquial Japanese and dialect fairly; do not reward length, politeness, empathy or questions by default, or duplicate a penalty without independent evidence per axis.
 
 - Repository Japanese corpora are public evaluation/research data under datasets/japanese/README.md. Preserve legacy corpus/manifest bytes and hashes; historical private markings do not override the current publication authorization. Never package local runs with a dataset release.
+
+- Keep historical corpus releases in immutable Git tags, not version directories. New identity/layout uses a new corpus version; never relabel existing DB records or frozen sets.

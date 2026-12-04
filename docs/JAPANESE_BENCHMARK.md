@@ -32,7 +32,7 @@ URL取得、コード実行、ZIP展開をImporterで行いません。パスト
 
 完全重複は外部IDとNFKC・空白正規化した公開入力で拒否します。近似重複は公開本文の文字5-gram/bottom-64 sketch、Jaccard 0.7以上の候補抽出です。索引の候補数には上限があり、意味重複や人名置換の完全検出ではありません。近似候補数ゼロでも自然さ・多様性を保証しません。
 
-正式コーパスは`datasets/japanese/catalog.json`に登録し、manifestで宣言された本文だけをGit管理します。共有スキーマ・rubric・タグ定義は`docs/japanese/`を参照します。品質記録は各版のquality/に置き、実行・採点ログやDBは含めません。secret_scanはカタログ外の実コーパスと、場所を問わず機密・実行ログを拒否します。`.benchmark-forge/`等のローカル領域は引き続き除外します。旧版の非公開表記は当時の記録として保持し、現在の配布方針は[共通方針](../datasets/japanese/README.md)を参照してください。
+現行コーパスは`datasets/japanese/manifest.json`から直接認識し、宣言された本文だけをGit管理します。旧版は[Gitタグから復元](japanese/DATASET_VERSIONS.md)します。共有スキーマ・rubric・タグ定義は`docs/japanese/`を参照します。品質記録は現行コーパスのquality/に置き、実行・採点ログやDBは含めません。secret_scanはmanifestにない実コーパスと、場所を問わず機密・実行ログを拒否します。`.benchmark-forge/`等のローカル領域は引き続き除外します。旧版の非公開表記は当時の記録として保持し、現在の配布方針は[共通方針](../datasets/japanese/README.md)を参照してください。
 
 ## 抽出・実行
 
@@ -130,6 +130,6 @@ MTの履歴長は3発言5件、5〜7発言9件、9〜15発言7件、17〜31発�
 
 ## リポジトリ同梱コーパスの利用
 
-同梱3版は自動で利用可能になり、Webでは最新1,000件が初期選択されます。手動取り込みは不要です。CLIのjapanese-setも同梱版を直接指定できます。corpus-repository-importは互換用として残します。ファイルをinboxへ複写せず、既存ImporterのSHA-256・件数・型・同一版不変検証を使用します。旧manifest/本文は変更せず、同じ設定から同じset_hashを再現します。旧記録のprivateは配布のアクセス制御ではありません。
+同梱の現行版ja-conversation@0.4.0は自動で利用可能になり、Webでは最新1,000件が初期選択されます。手動取り込みは不要です。CLIのjapanese-setも同梱版を直接指定できます。corpus-repository-importは互換用として残します。ファイルをinboxへ複写せず、既存ImporterのSHA-256・件数・型・同一版不変検証を使用します。旧版はGitタグに保持し、既存DBの旧版と固定set_hashを維持します。新しい統合版は別のID・hashとして扱います。旧記録のprivateは配布のアクセス制御ではありません。
 
 公開に伴う汚染、AI提供元の規約、用途制限は[配布方針](../datasets/japanese/README.md)に記録しています。実際の評価ログを含むエクスポートは公開しません。
