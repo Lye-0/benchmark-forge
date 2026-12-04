@@ -39,3 +39,5 @@ uv run forge corpus-repository-import ja-pilot@0.3.0
 確認先は[OpenAI Services Agreement](https://openai.com/policies/services-agreement/)（2026-01-01発効）、[Terms of Use](https://openai.com/policies/row-terms-of-use/)（2026-01-01発効）、[Service Terms](https://openai.com/policies/service-terms/)（表示更新2026-11-13）、[Sharing & publication policy](https://openai.com/policies/sharing-publication-policy/)（表示更新2022-11-14）です。出力の帰属、第三者の権利、公開時のAI関与表示、内容の適切性確認、抽出・制限回避・競合モデル開発に関する制約を確認しました。コーパスはネイティブCodexによる架空の評価問題の著述で、別サービスの出力をスクレイピングしていません。
 
 これは提供元から個別の公開承認を取得したとの主張ではありません。契約の適用範囲は利用サービス・地域・契約に依存します。共有方針は公開内容の確認とAI関与の明示、公開責任を求めており、用途や第三者の権利を無制限に保証しません。本コーパスの人手確認0という実績はそのまま開示し、公開内容の最終責任は管理者にあります。新たな外部資料や別提供元を追加する場合も、権利と適用規約を確認して記録してください。
+
+Windowsの`core.autocrlf=true`でもmanifestと本文のSHA-256が変わらないよう、`.gitattributes`で同梱資材の自動改行変換を無効にしています。エディターによる本文や改行の変更も同一版の改変になるため、正規版をgitで復元してください。

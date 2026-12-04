@@ -132,3 +132,32 @@ def test_repository_api_and_cli_without_local_corpus_files(tmp_path, monkeypatch
     assert json.loads(result.stdout)["report"]["count"] == 1000
     assert runner.invoke(app, ["corpus-repository-import", "missing@v1"]).exit_code != 0
     assert not (data / "corpus-inbox").exists()
+
+
+def test_windows_autocrlf_checkout_preserves_cataloged_bytes(tmp_path):
+    import subprocess
+
+    root = dataset_root().parents[1]
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    clone = tmp_path / "clone"
+    subprocess.run(
+        ["git", "clone", "--quiet", "--no-checkout", "--no-hardlinks", str(root), str(clone)],
+        check=True,
+        capture_output=True,
+    )
+    subprocess.run(
+        ["git", "-c", "core.autocrlf=true", "checkout", "--quiet", "--detach", commit],
+        cwd=clone,
+        check=True,
+        capture_output=True,
+    )
+    entries = repository_corpora(clone / "datasets/japanese")
+    assert len(entries) == 3
+    for entry in entries:
+        path = clone / "datasets/japanese" / entry["manifest"]
+        manifest = json.loads(path.read_text(encoding="utf-8"))
+        for part in manifest["files"]:
+            assert (
+                hashlib.sha256((path.parent / part["path"]).read_bytes()).hexdigest()
+                == part["sha256"]
+            )

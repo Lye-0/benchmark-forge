@@ -472,4 +472,6 @@ Linuxの検証はbackend 619 passed / 6 skipped、Web 46 passed、型検査・bu
 
 CLIのcorpus-repository-list / corpus-repository-import、Webの同梱データセット選択を追加。ローカルinboxやZIPコピーを介さず、既存Importerで検証してローカルDBへ取り込みます。公開済み問題の汚染、生成元、提供元規約、品質限界を記録しています。実際の評価・採点ログ、DB、モデル重み、認証情報、個人情報は引き続き除外し、secret_scanはカタログに列挙した固定本文だけを例外として許可します。
 
-Linuxでbackend638 passed / 6 skipped、Web47 passed、lint/型検査/buildを確認。公開対象1,200レコードのJSON Schema/Pydantic検証、同一版hashの固定、最新1,000件・1,150ケースのfreeze再現、API/CLI取り込みと不正パス/改ざん拒否を検証しました。ブラウザー操作は全16件成功し、同梱取り込みと旧3採点版の経路も確認しました。Windows/Linux CIは最終pushで確認します。人手校正・実モデル評価の未実施は継続し、追加9,000件の作成は開始しません。
+Linuxでbackend639 passed / 6 skipped、Web47 passed、lint/型検査/buildを確認。公開対象1,200レコードのJSON Schema/Pydantic検証、同一版hashの固定、最新1,000件・1,150ケースのfreeze再現、API/CLI取り込みと不正パス/改ざん拒否を検証しました。ブラウザー操作は全16件成功し、同梱取り込みと旧3採点版の経路も確認しました。Windows/Linux CIは最終pushで確認します。人手校正・実モデル評価の未実施は継続し、追加9,000件の作成は開始しません。
+
+Windowsのcore.autocrlfによる資材のバイト変換を.gitattributesで無効化し、autocrlf=trueでの新規clone/checkoutでも3版のmanifest・本文ハッシュが保たれるテストを追加しました。
