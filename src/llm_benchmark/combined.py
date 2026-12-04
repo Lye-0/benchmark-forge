@@ -93,7 +93,11 @@ def build_combined_set(config: SetConfig, store: Store) -> FrozenSet:
         )
         quotas[key] += 1
         category_counts[category] += 1
+    if config.count + quotas.get("japanese.minimal_pair", 0) > 11500:
+        raise SetUnavailable("日本語を含むセットの推論回数の上限は11500回です")
     ordinary = [key for key in selected if key not in JAPANESE_ITEMS]
+    if sum(quotas[key] for key in ordinary) > 8000:
+        raise SetUnavailable("通常生成器への割り当ての上限は8000問です")
     problems = []
     warnings = []
     ordinary_set = None

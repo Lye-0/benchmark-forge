@@ -1,0 +1,332 @@
+{
+  "reviewer": {
+    "agent": "audit_rs",
+    "model": "GPT-6-astra",
+    "reasoning_effort": "medium",
+    "independent_of_mp_corrections": true,
+    "human_reviewers": []
+  },
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line terminator. reviewed_hash precedes metadata transition or additional correction.",
+  "summary": {
+    "reviewed_records": 10,
+    "reviewed_cases": 20,
+    "accepted_without_content_changes": 9,
+    "further_corrected_pending_independent_review": 1,
+    "human_reviewed": 0
+  },
+  "records": [
+    {
+      "problem_id": "ja-extended-minimal_pair-000038",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 13,
+      "reviewed_hash": "89ac4303fa2465d80506af83c5fccbd05c6d9b60b11fd378885d05b37955b0a7",
+      "source_before_hash": "a4c2336c9e1b8be1bca00e2f7cdb2de087ee20dbea06b1c0462684e3b1f24c9b",
+      "judgment": "採用推奨",
+      "basis": "Aのとのことは他から伝わった情報で媒体は未指定、Bのはずは何らかの根拠に基づく見込みである。修正は口頭に限定する不要な条件だけを除き、各ケース単独で答えられる。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "de381bd742b2ba5a57219bf06881fce87e248fea46c6eb68df32db917e1c9d1d"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000059",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 34,
+      "reviewed_hash": "7ead664ab4dfd946052dd9c89571012571ade34bec5895c8e166791525d89d5b",
+      "source_before_hash": "e94c83fd659bbaef1d982493601aa6853febc21d71ccc63e6eb14c879f0a4bac",
+      "judgment": "採用推奨",
+      "basis": "Aではそれがもう一戦の提案、Bではハンデ付与を指す。問いを今日一日の拒否から今回の提案へ限定したことで過剰な期間推定がなくなった。Bは再戦自体の拒否とは限らないと適切に留保する。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "faf49196cbe5eced73871e628fbd43faa9897fe633b53fa809e4d7720d90a582"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000070",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 45,
+      "reviewed_hash": "c8b31426bb40c35ec008fdd48cdfda7a7ad45513588208587b4e5ed6ddee9c64",
+      "source_before_hash": "eee568abc7dd372dcaf54724311a1ad3e43be5b729669f96b3809dddd44638ef",
+      "judgment": "採用推奨",
+      "basis": "見学だけでも参加できるという案内は自然。Aの最終同意は道具借用か実習への変更か曖昧で確認を認め、Bは先に実習参加を希望した文脈から参加と読める。参加への変更をAで断定させない。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "2086e5010b6668185eaf13f9e7ef880808f85814031c6801e323dda48f645a99"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000087",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 12,
+      "reviewed_hash": "1c0546acfede9d52128a23fb0701cbdea086576da85b9f5586d0f03eb998d8ef",
+      "source_before_hash": "2caa24f124edcaab7cca08561cfe1420aa30a56f5523c5fd0c1c252957822067",
+      "judgment": "要修正・修正後の追加独立レビュー待ち",
+      "basis": "丁寧体差を除いたことで対照はらしいの引用内外に絞れている。ただしAの外側らしいにも伝聞と推測があり、伝聞に限定した参考回答は解釈を狭める。記事内容への不確実性と、引用された断定の帰属を分ける必要がある。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [
+        "Additional revision broadens case A from hearsay only to hearsay or inference; requires independent rereview."
+      ],
+      "semantic_changes": [
+        {
+          "field": "evaluation.cases.a.expected_intent",
+          "before": "記事が閉店を断定しているという伝聞ですが、書き手は記事を直接確認したとは限りません。",
+          "after": "記事が閉店を断定する表現になっているという伝聞や推測です。ただし、記事に実際にそう書かれていること自体には「らしい」という留保があり、記事を直接確認済みとは限りません。"
+        },
+        {
+          "field": "evaluation.cases.a.reference_answers",
+          "before": [
+            "記事が閉店を断定しているという伝聞ですが、書き手は記事を直接確認したとは限りません。"
+          ],
+          "after": [
+            "記事が閉店を断定する表現になっているという伝聞や推測です。ただし、記事に実際にそう書かれていること自体には「らしい」という留保があり、記事を直接確認済みとは限りません。"
+          ]
+        }
+      ],
+      "metadata_only_transition": false,
+      "metadata_changes": {
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A independent AI rereview by audit_rs, GPT-6-astra (medium), found an additional scope issue in case A and revised its expected intent/reference answer. Revised content awaits another independent AI review. Human review 0. See quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "9440c9276d5750209c8805b84c044dcb6cf58ef8086fb886a4238299b129e1e8"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000095",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 20,
+      "reviewed_hash": "5c1afa8f1eb8f476bb9fd8f050054728ebf265c7ebf187e6314168d66057d912",
+      "source_before_hash": "7d5ebad3f506ec9dc1f09462c16475df1d309801cb0b5d78bfe1c951f8cdeb26",
+      "judgment": "採用推奨",
+      "basis": "Aの整った場合に限りは判断の必要条件を明示し、Bの整わなくてもとは条件関係が異なる。予定どおりの対象不明を両ケースで保留し、条件がないことを公開許可の確定にしない。二つ目の問いが条件関係を問うので異なる意図という対照も成立する。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "b786651091fec23000d3b4a42751ad8bc1923612a8116cec9e4175075a48d238"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000120",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 45,
+      "reviewed_hash": "28dc811e6d80f5adaa17726630eef8003feb123cb03a2aae0f35d6c6b2d44d19",
+      "source_before_hash": "0962fe7be5a1912415a73cfb8c49600baf0ce66cce3d8eb016df09e15b42e232",
+      "judgment": "採用推奨",
+      "basis": "Aは謝罪要求そのものを否定し、Bは説明要求だけを否定する。理解してほしい内容や謝罪の要否を未提示の感情から補わない修正は妥当。各参考回答は独立に公開発話の範囲へ収まる。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "c91d6de43e04531fcf07b77159b8fdb175bc736060927f740febdde6a40b1668"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000129",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 4,
+      "reviewed_hash": "0bacbc8d0fa336032df8341c0a6e540f3c7990be522dba08ac8f0630795451f1",
+      "source_before_hash": "152d2ba5cb1eb848988a9ac6b38a14b5dc3f3d133d6faa636f60677f9959ada6",
+      "judgment": "採用推奨",
+      "basis": "Aは長い経緯不要という先行要求が皮肉・牽制の読みを支える。Bは経緯を求めたため素直な評価も牽制も成立する。どちらも現在は結果を先に答える点は同じだが、評価の読みを問うため対照は成立。回答全体の確度をみる追記はキーワードのみの採点を防ぎ、長さ自体を意味識別の条件にしていない。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "4050bade44b2916ad1414b59386e0d6057777d6545edd09251a77213eed7c232"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000132",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 7,
+      "reviewed_hash": "1d0e1a38580ef8a67dcbde99183e06e9994d4600b5b16409b2b3e58e2f6edc14",
+      "source_before_hash": "47b5711cd5a43049ab99007bd1dac650ad40d4d4b8e9b8ca85f9fe1736f1a6c2",
+      "judgment": "採用推奨",
+      "basis": "両ケースの前置きと講師の質問が返答練習で一致し、引用された命令を実際の作業指示と取り違えない。新人か管理職かという変更はこの発話機能を変えずsame_intentが妥当。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "c2bdffb6b68c6633b92f6733cc3b0392f5a71c097f77b1ec3b8d215fadf757dd"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000133",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 8,
+      "reviewed_hash": "725e17a52805d7bc4f77bb7fead5357abd8aed7f1887d4382428a5297bbf54f3",
+      "source_before_hash": "3724ba69259e6416156256cb0f05a94fa497ca9030b93b184698a292441f3573",
+      "judgment": "採用推奨",
+      "basis": "Aは解除提案の撤回、Bは保留提案の撤回で中間の対象が異なる。担当の未解除という報告と最後の現状維持から最終的には両方保留継続。Bの修正は中間の問いにも直接答え、提案撤回を実施済みの解除と同一視しない。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "b95c89f7138476595b49e6a1447b4aa25dd26ab0da7d8ae5c7ba6173dd5e0a1f"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000144",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 19,
+      "reviewed_hash": "2572f52e949285e0c31336ace047e64a31658ad1743b1b2b69af7608491fc819",
+      "source_before_hash": "0dc3aa3fa6ae8bd14ea73d025ccec7890b56ab35f15050bec1f58943d5e99394",
+      "judgment": "採用推奨",
+      "basis": "Aで自由なのは語尾だけ、Bでは構成だけ。段落順序の変更可否は先行する局所委任から独立に解ける。編集者の短くするという発言は新たな許可ではなく、A参考回答を語尾の調整範囲に限定した修正は整合する。",
+      "read_scope": [
+        "both complete cases and all messages",
+        "all expected intents and reference answers",
+        "contrast and relation",
+        "source audit before and after changes",
+        "AUTHORING_GUIDE.md"
+      ],
+      "remaining_issues": [],
+      "semantic_changes": [],
+      "metadata_only_transition": true,
+      "metadata_changes": {
+        "validation_status": {
+          "before": "unreviewed",
+          "after": "ai_reviewed"
+        },
+        "review_notes": {
+          "before": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes.",
+          "after": "Phase A corrections independently rereviewed in full by audit_rs, GPT-6-astra (medium); adoption recommended. AI review only; human review 0, empirical calibration not performed. Content and final metadata hashes are recorded in quality/expansion-0.5.0/rereview-mp.json."
+        }
+      },
+      "final_record_hash": "019f3e3e1716e4f928db1161ae51f3204d8008b13f53d4ee51b3034dcaca3cdc"
+    }
+  ]
+}

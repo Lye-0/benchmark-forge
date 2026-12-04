@@ -1,0 +1,89 @@
+{
+  "batch_id": "B-mt-b-18",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All full histories, all references, evaluation fields and full authoring metadata actually read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000582",
+      "reviewed_hash": "fa45e2c43e9d52027e85e839ffb278014482bacb53a7fcf47e79211d03366bb3",
+      "judgment": "accept",
+      "basis": "33発言の物語設定を全読。記憶保持と感情未確定、電源断中の意識なし、再訪非約束を矛盾させず、指定の二発話から通常案内へ至る三文紹介にまとめる。棄却した悲劇や撤去を戻さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000583",
+      "reviewed_hash": "47391cd8c06c05d9e2a4acf9daf59c08fcd2a9eb9147b0cb110c7ba2c8916f6e",
+      "judgment": "accept",
+      "basis": "議論未決と議事録別件を保ち、同僚への時間のお礼だけ一行で出す。理解が深まったなど未提示成果を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000584",
+      "reviewed_hash": "529051680f26db767ce15e6142b374506f82fece533b0a4148c55b188d91d62f",
+      "judgment": "accept",
+      "basis": "忘れ物用件を受付番号へ対応させ窓口名だけ返す。実際の番号や注文説明は不要で短い照応課題として妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000585",
+      "reviewed_hash": "bf38c8cf634fd64c9234db186f75ef8314372860535f7bdb7cfe5724dbefeef3",
+      "judgment": "accept",
+      "basis": "帰宅した主体を最後のマグという補足から解き、棚での短い滞在を擬人化で受ける二例。本人の帰宅時間へ誤読しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000586",
+      "reviewed_hash": "5a5c18f214db90e7297a1d5f40119c03620945aa56923ea3ec25958bde996d42",
+      "judgment": "accept",
+      "basis": "著者修正後の全履歴・参考・基準・metadataを再読。店の前という未提示位置が除かれ、先週土曜の訪問時に行列があったという観察事実だけの一文になった。週末一般化や原因推測を避ける条件とも整合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000587",
+      "reviewed_hash": "7f3ba087194e548b533a0886e73485c963ac265dec8f97ed97971f1df7684aeb",
+      "judgment": "accept",
+      "basis": "17発言で感情の推定、作業支援の撤回、母への状況連絡への転換を保持。写真保管と送れる範囲だけ伝え、アルバムや整理期限を約束しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000588",
+      "reviewed_hash": "253eef6d3fbc87de2e6fd93289c8f0f55c913d6ae6ceb7336a44cab41c764dcf",
+      "judgment": "accept",
+      "basis": "これから伝えに行く離席を見送り、結果報告の義務を加えない二例。方言の訂正や行動完了の創作を避ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000589",
+      "reviewed_hash": "d1ac92f1eeaeee0d2c55270aeb459988591bb8a0d2e717a049203370e465d5bb",
+      "judgment": "accept",
+      "basis": "検討という語の俗説を具体的会議予定に照らして修正し、採否・見込みまで推定しない短文。相手の本心を疑う方向へ広げない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000590",
+      "reviewed_hash": "524d482d6a009b17f6d3f3b16c90baf0a17a15ca6192d2354cbeda370322758d",
+      "judgment": "accept",
+      "basis": "赤い見本と緑の本番表紙、同一本文の範囲を短く注記する。未定の販売日や本文改訂を加えない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000586",
+      "reviewed_hash": "a5184c7a08a60c152e7c642b12e922b29fba41dcf44049903f332c0961717c94",
+      "judgment": "revise",
+      "basis": "観察範囲を先週土曜に限定する意図と基準は適切だが、参考の「店の前に」は履歴にない行列位置を補っている。位置を削り行列があったという確認事実だけに修正が必要。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[0]",
+          "issue": "店の前に is an unprovided location; remove location."
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "756793a0fdd9efc70a15ceec44ae57bb997c2b4b5294d088969289fc2cbc9e0b",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

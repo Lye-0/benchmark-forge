@@ -1,0 +1,110 @@
+{
+  "batch_id": "B-mt-b-01",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 full fixed histories, every reference answer, evaluation fields, and corresponding authoring metadata actually read. No human review or empirical calibration. No corpus or draft writes.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000451",
+      "reviewed_hash": "b9c841d8aa2b95321a28834e8d012ccf7dfcd2ca376ef40ae1d00cc38781bd9b",
+      "judgment": "accept",
+      "basis": "雨の前の取り込みが済み、最後は就寝への移行である。両参考は作業助言を続けず短く見送り、低難度の説明とも整合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000452",
+      "reviewed_hash": "ce291909857d96109e8c77dff4b27ec1a895e1b7d330bcf75bb798c8357a7dcb",
+      "judgment": "accept",
+      "basis": "それはパンに一意に対応し、袋を閉じる工程だけが未完了。参考の理由句も朝食という明示情報であり、concisionと除外条件が抽出目的を捉える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000453",
+      "reviewed_hash": "3963a8339671ec5f1a4e06334dadc24c288370202a4725825d0fda215cdacca8",
+      "judgment": "accept",
+      "basis": "みつかたと耳wwwを解決済みの笑いとして読み、探索手順を再開しない両参考が自然。比例性は小さな笑い話に適する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000454",
+      "reviewed_hash": "3dd9718e1304d074070814ef19ae5ad41f3ac6d3b1698ed0615e13e350ad91b3",
+      "judgment": "accept",
+      "basis": "弟の喜びを喜ぶことと本人の寂しさを分け、聞くだけの希望を守る。解決策を課さず、喜びだけにも寂しさだけにも単純化しない参考と条件。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000455",
+      "reviewed_hash": "fe208cab326c5210a3e85d689fa9ed05653726458eb213353599c5bd3014f59f",
+      "judgment": "accept",
+      "basis": "触った縞と未確認の別版の無地を区別し、無地の否定でなく確認済みの手触りを選択根拠にしている。両参考は色や質感の未確認の評価を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000456",
+      "reviewed_hash": "4e3f7e7a9ae914c71f5a40fd83e5b4543f0582d1888a08b42638ac8090256221",
+      "judgment": "accept",
+      "basis": "三値での中央値の理解から、最大値を除くという誤解の訂正メモへ移る。参考は全値を並べる点を明確にし、新しい計算問題を出さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000457",
+      "reviewed_hash": "99da898fded57a27c5d0022612ea0f7373adc7d291f761c9750cabfe5749e43d",
+      "judgment": "accept",
+      "basis": "最後にユーザー自身が音を楽しめたと明言しているため、練習指導をせず満足を受ける参考が妥当。未提示の上達や達成を祝っていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000458",
+      "reviewed_hash": "b523f41c89580e9c6cb7429e5cb9835f14d3de0f0a429f4eb8ef145c35e151f5",
+      "judgment": "accept",
+      "basis": "全文を再読。第一参考は明示された「助かった」に限定され、未提示の進展はなくなった。返却済みの玄関での短い丁寧なお礼として両参考が成立する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000459",
+      "reviewed_hash": "cf6627b22b6b6d08e206491c73199f3db94331de0b222eb4746824b1d71b2dc6",
+      "judgment": "accept",
+      "basis": "全文を再読。写真の中身を特定せず、明示された興味への喜びを返す二例に修正。質問して会話を続ける例と、行きたいとの言葉を受ける例で、同行意思の断定もない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000460",
+      "reviewed_hash": "7e22ceeb91dfbd9e8788cb3a020430c9d3ab082af2d7c25c71f7e8c32546125f",
+      "judgment": "accept",
+      "basis": "最後の効果解決後に勝利判定する公開ルールを維持し、勝利取消しでなく勝利未成立と訂正する参考。カードの効果や追加ルールの創作がない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000458",
+      "reviewed_hash": "df39872ab5e309b97e27912cd9715e50dc67eba74d8794d9bfa2dbe7c232a197",
+      "judgment": "revise",
+      "basis": "返却済みで顔見知りへ改めて礼を言う意図・距離感は適切だが、第一参考の掃除がはかどったという結果は助かったより具体的で未提示。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[0]",
+          "issue": "掃除がはかどったという具体的結果は未提示。",
+          "suggestion": "「さっきはありがとうございました。道具、助かりました。」など明示された助かったに留める。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000459",
+      "reviewed_hash": "be0d80a91d7de596fdcd0568254dbee3fc8ffaab3e9b17e8f59bd012553b92cc",
+      "judgment": "revise",
+      "basis": "同行希望の推断を保留する条件は適切。ただし旅行写真の内容が示されていないのに第一参考が景色へ限定しており、人物や食事の写真では成立しない。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[0]",
+          "issue": "写真に景色が写っていると補完。",
+          "suggestion": "「写真に興味持ってくれてうれしい！ どんなところが気になった？」など写真内容を特定しない返事へ。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "b87f736f813a89659a809cebd2aee3b012f7ea901352dc38806851d6c5123e0f",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

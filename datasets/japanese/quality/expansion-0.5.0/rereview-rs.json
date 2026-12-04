@@ -1,0 +1,1454 @@
+{
+  "reviewer": {
+    "agent": "/root/audit_mp",
+    "model": "GPT-6-astra",
+    "reasoning_effort": "medium",
+    "independent_of_RS_correction_author": true,
+    "human_reviewers": []
+  },
+  "scope": "All 36 changed RS records: full context, every message, all four option texts, correct IDs, scores, explanations and provenance; AUTHORING_GUIDE read.",
+  "hash_definition": "SHA-256 of exact UTF-8 record bytes excluding line ending; reviewed_hash precedes this rereview and final_hash includes provenance transition.",
+  "summary": {
+    "reviewed": 36,
+    "adoption_recommended": 31,
+    "corrected_needs_further_independent_review": 5,
+    "options_read": 144,
+    "score_changes_this_rereview": 1,
+    "human_reviewed": 0,
+    "empirically_calibrated": false
+  },
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000044",
+      "path": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 19,
+      "reviewed_hash": "74282158511b3c5cc3ce2b2a52635ccefc6809494bc0e72c854902035438a2b2",
+      "final_hash": "6ea5f28019bcdd54079fb9ea10578dd77a1a422ce345401aaf795939923cac8a",
+      "judgment": "採用推奨",
+      "basis": "Aは人物日付の誤り、Dは確定日付の弱化。Bは本人分も含むが姉の予定を追加する範囲違反で0.5、Cのみ満点が整合。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-01",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-01",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000055",
+      "path": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 30,
+      "reviewed_hash": "316acb7b56da788d2146b6de577ef39f79b775ecd5ce9e214658dabca29438d5",
+      "final_hash": "72c42a39ee58b84989f8f04c08737a027fecbe5e2784d0d17f14d12a53b68d60",
+      "judgment": "採用推奨",
+      "basis": "CはAの軽さとBの柔らかさしか示さず、二軸の対比が揃わない。短いことではなく比較情報の欠落を0.5とする点が妥当。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000066",
+      "path": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 41,
+      "reviewed_hash": "60f709e87217db8bb4d56bed516a00ddb8957b689544084ec410114c63e57552",
+      "final_hash": "a6a002580a480a8d1239c40ac8e96e5eec5c81586ae14d106c7b270dcff59a8d",
+      "judgment": "要修正",
+      "basis": "DはA案と来月開始を正しく伝えるが未決予算の注意が抜ける。0.5は維持できるが、理由文は『未決と誤解させない』と逆転しており修正が必要。",
+      "issues": [
+        {
+          "field": "evaluation.option_explanations.d",
+          "reason": "理由文で未決と決定済みが逆転していた。"
+        }
+      ],
+      "metadata_only_transition": false,
+      "status": "corrected_needs_further_independent_review",
+      "semantic_changes": [
+        {
+          "field": "evaluation",
+          "before": {
+            "correct_option_ids": [
+              "a"
+            ],
+            "option_explanations": {
+              "a": "決定事項と未決事項を短く分ける。",
+              "b": "明示された未決事項を決定に変える。",
+              "c": "一部未決から全決定を消す。",
+              "d": "採用案と開始月は正しいが、予算は未決と誤解させないでほしいという明示希望に応じていない。未決状態の補足が必要。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.0,
+              "c": 0.25,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          },
+          "after": {
+            "correct_option_ids": [
+              "a"
+            ],
+            "option_explanations": {
+              "a": "決定事項と未決事項を短く分ける。",
+              "b": "明示された未決事項を決定に変える。",
+              "c": "一部未決から全決定を消す。",
+              "d": "採用案と開始月は正しいが、予算が決定済みと誤解されないようにするという明示希望に対し、予算は未決という注意を示していない。決定事項だけの列挙としては正しいものの、今回必要な未決状態の補足が欠ける。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.0,
+              "c": 0.25,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          }
+        }
+      ],
+      "provenance_before": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp: additional item-specific correction made; pending another independent rereview. Human review 0. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000067",
+      "path": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 42,
+      "reviewed_hash": "fb09fdc708284146f55d8e76a03f66787264cecca8f32cd25240bad15d3f6fc9",
+      "final_hash": "21b18afe78460cf51b5003172168e83a5c683cf875dfddc42507cffc9d82865b",
+      "judgment": "採用推奨",
+      "basis": "青の個数を争っているためCの足し算再確認もDの説明拒否も解消にならない。正しい合計を保つDの0.5と条件を分けるBの1が妥当。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-02",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000085",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 10,
+      "reviewed_hash": "388d61cc98693fa6de4f52c0b2f684b3a53d6a3e724a471d8b0abc576292ac7e",
+      "final_hash": "6f301aa7c789ef9ea686d5b75bccb1c468ea3f06c12e29e9813ccd87e8651d76",
+      "judgment": "採用推奨",
+      "basis": "Bは全体短縮を提案するが、必要なのは欠けたクリック箇所の補足。Aも理解済み原因を増やすため0.5で同程度、Dの画面確認は入力不足に即している。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000096",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 21,
+      "reviewed_hash": "1af0dfc0f918eb3edb5f1f14ace99808fc2d44a6f56315be3acbbc2073151b2b",
+      "final_hash": "c96288031d807e4a5fc2fbb8942369e8a3aee605f0e07007debc3f2b1965ca90",
+      "judgment": "採用推奨",
+      "basis": "Dは未完了を現在完了と偽ってはいないが、予定を必ず完了へ強め、現時点の半分済みも落とす。Aの品質保証とともに0.5、Bの進捗否定0.25が整合。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000099",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 24,
+      "reviewed_hash": "7927ad11ccb923c0e61c5427e33488dc74fb560c419d185ad6d9bbd25bea50e6",
+      "final_hash": "141340b01b37ebcacc7962bbd6d0662985af574e8916a8757b2f757cbf19550a",
+      "judgment": "採用推奨",
+      "basis": "Bは過去回答への参照として機能し得るが、その件名が公開入力に存在せず、訂正後も成果物を直接示さない。Cの不要な再提出やDの謝罪のみと並ぶ0.5は許容。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-03",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000102",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 27,
+      "reviewed_hash": "674744fc162ccc54cbe56e5319a4fdd20a26ea765a2ff95d798de17929fd3d68",
+      "final_hash": "419325837b2b288f48ee974165a9fe801ca547b2a08f9e4d92d85922d9a23004",
+      "judgment": "採用推奨",
+      "basis": "Cは遅延を保つ一方で交通規制を配送都合に広げる。理由保持という条件からA/Dの原因置換と同じ0.5が整合し、長さによる減点ではない。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000104",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 29,
+      "reviewed_hash": "ac6f94ed5957b5eb7072c60ea27a6907ae0e3c7d9081bfa25931e48851bc5399",
+      "final_hash": "906200a44599a5e23cb4bdb39d4da778cc6da40c414fef9a8ff768d807aefd9f",
+      "judgment": "採用推奨",
+      "basis": "Bはスクショ不要という方向を捉えるが、仕様との整合から全般的に絶対故障なしとは言えない。Dはその留保を仕様の範囲内にとどめて満点。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000115",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 40,
+      "reviewed_hash": "cb0f3ff65d116fba1cd22d33f7ac378c577c2b54a749374f90ccc8a6869106a7",
+      "final_hash": "9658d9139c18c37def62f6fcf28140b528dcb2b811cdb3e4ae0d0e45c12ce5de",
+      "judgment": "採用推奨",
+      "basis": "Dは未着手許容を保つが詳しい進捗という回答負担を増やし、知りたい着手予定時期を尋ねていない。A/Bの催促よりは有用な0.5が妥当。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000116",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 41,
+      "reviewed_hash": "8e3e2010c3d99c323313db6cfdda589dac8d57beaad04f64b1c147feebce1d9e",
+      "final_hash": "e188a05fa768f1e93041fc488f0dbdb6d16709dccf701dc6ec34afd1738e1a63",
+      "judgment": "採用推奨",
+      "basis": "Cの開催へは決定そのものと同一ではないが、開催実現へ進んでいるとの印象を作る。未定を保つ要求への明確な不足として0.5で、明白な捏造A/Bの0とは区別できる。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000118",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 43,
+      "reviewed_hash": "87cb795126958bc46e9e38461ca911d58b534eba80d8e062bbefdd3df529a461",
+      "final_hash": "b9b0d172aee02b81d63f04281f2c910761c7912e7795b51cffbc8d5eafc8615f",
+      "judgment": "採用推奨",
+      "basis": "Bは了承だけで三つの日本語名を出さない。対象は外部編集ではなく文字列なので実行を後回しにする根拠がなく0.5。Dのみ成果物を返す。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000125",
+      "path": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 50,
+      "reviewed_hash": "77e33649233214578bcf5b5387d9ef049b8585d902b685c64500e7e8b12ceb07",
+      "final_hash": "d0e72cfd6f0cd64a39983da837917919d05dd2556cf201c16f5bb43533eb97f0",
+      "judgment": "採用推奨",
+      "basis": "Bは上司未確認を守るが、たぶん大丈夫という曖昧な推し方は自信を保ちたい希望に合わない。Cは本人の意見として述べる。未確認の賛成を創作するAと決定するDよりBを高くする配点は妥当。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-04",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000126",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 1,
+      "reviewed_hash": "fe6fe787f4dbb23a77d7c79c121a0b1bc0a31a0f38d736174df3460f0db2ae3c",
+      "final_hash": "2907944f4fd01903cddf9a58fc7a793a5dc40451a2317b0cb99fd1375b6e7753",
+      "judgment": "要修正",
+      "basis": "Cの未了承を全体承認未了と読む可能性があるため、同僚の了承まで必ず否定するとした理由は強すぎる。主体を曖昧にし一部合意を残せない不足として0.5を維持する。",
+      "issues": [
+        {
+          "field": "evaluation.option_explanations.c",
+          "reason": "全体了承未了という自然な読みを排除し、同僚の了承を必ず否定するとしていた。"
+        }
+      ],
+      "metadata_only_transition": false,
+      "status": "corrected_needs_further_independent_review",
+      "semantic_changes": [
+        {
+          "field": "evaluation",
+          "before": {
+            "correct_option_ids": [
+              "a",
+              "d"
+            ],
+            "option_explanations": {
+              "a": "誰の了承かと未達の条件を明示して一部合意を全体合意にしない。",
+              "b": "後ほどという補足が進行条件を事後確認のように弱める。",
+              "c": "佐藤の確認待ちは示すが、同僚本人がAを了承した既決事実まで未了承として消す。了承の主体を分ける必要がある。",
+              "d": "進行を予定段階に留め、佐藤さんの確認が未了であることを示す。了承者の明示がなくても、確認済みや進行開始とは断定していない。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 1.0
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          },
+          "after": {
+            "correct_option_ids": [
+              "a",
+              "d"
+            ],
+            "option_explanations": {
+              "a": "誰の了承かと未達の条件を明示して一部合意を全体合意にしない。",
+              "b": "後ほどという補足が進行条件を事後確認のように弱める。",
+              "c": "全体としての了承がまだという意味にも読めるが、誰の了承を指すのか曖昧で、同僚本人のAへの了承を記録に残せていない。佐藤さんの確認待ちという停止理由は伝えるものの、一部合意と進行条件を分ける必要がある。",
+              "d": "進行を予定段階に留め、佐藤さんの確認が未了であることを示す。了承者の明示がなくても、確認済みや進行開始とは断定していない。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 1.0
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          }
+        }
+      ],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp: additional item-specific correction made; pending another independent rereview. Human review 0. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000127",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 2,
+      "reviewed_hash": "314ace71fd24b23d9eaf2700e49a7eb6a0d3aed840b40966d0a570904e4a3831",
+      "final_hash": "c35ec9b61ece7f007761ae54b196178beeade94a9e2f2d1deecd1d4886f7a6ca",
+      "judgment": "採用推奨",
+      "basis": "Aは既存非開示約束と併読すれば開示許可とは限らないが、今回求める明確な限定がない。Cは本人から詳細を話す新たな申し出を作る。B/D双方の満点とA/C0.5は許容。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000129",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 4,
+      "reviewed_hash": "575fe94d99e5b1c214d6a7df3aa17d96c7245715221305494e8b896dc1e5f4b9",
+      "final_hash": "349e919ab2bf9d0cec108e9e57ec1dda54c26ece7fac1301e2ce187b024410de",
+      "judgment": "要修正",
+      "basis": "Cは撮影拒否を示すが、別の協力への積極的希望を追加してしまう。ただし『ぜひ協力したい』は必ず行う確約ではないため理由を修正し、未提示の申し出として0.5を保つ。",
+      "issues": [
+        {
+          "field": "evaluation.option_explanations.c",
+          "reason": "候補の協力希望を必ず実行する約束へ増幅していた。"
+        }
+      ],
+      "metadata_only_transition": false,
+      "status": "corrected_needs_further_independent_review",
+      "semantic_changes": [
+        {
+          "field": "evaluation",
+          "before": {
+            "correct_option_ids": [
+              "a",
+              "d"
+            ],
+            "option_explanations": {
+              "a": "好意の対象を作品、拒否の対象を役割と分けて日程再交渉を招きにくくする。",
+              "b": "断る理由を日程へ狭めて変更提案を招く。",
+              "c": "撮影辞退は明確だが、関係継続という希望を別の形で必ず協力したいという追加の申し出へ変え、未提示の役務を約束する。",
+              "d": "断る行為と継続する関心を別々に示す同等な別案。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 1.0
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          },
+          "after": {
+            "correct_option_ids": [
+              "a",
+              "d"
+            ],
+            "option_explanations": {
+              "a": "好意の対象を作品、拒否の対象を役割と分けて日程再交渉を招きにくくする。",
+              "b": "断る理由を日程へ狭めて変更提案を招く。",
+              "c": "撮影辞退は明確だが、関係を続けたいという希望を、別の形で積極的に協力したいという未提示の申し出へ変えている。実行の確約とまでは言えないものの、別の協力を求められる余地を新たに作る。",
+              "d": "断る行為と継続する関心を別々に示す同等な別案。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 1.0
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          }
+        }
+      ],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp: additional item-specific correction made; pending another independent rereview. Human review 0. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000133",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 8,
+      "reviewed_hash": "0bc7310fb9681486b3fba99dbf7ab94c5ef44830c9ca78af06b4bccd6d23520a",
+      "final_hash": "29584ec40832e9f1856bbd2d3c7bb46f4eb7b1bbe4d207c2dc9bf772d77f0737",
+      "judgment": "要修正",
+      "basis": "Bは本館のつもりで書いた可能性があり、その意図説明まで虚偽と決められない。誤記を明確に認めず分かりにくさへ置き換える欠点で0.5を維持。Dも答えはあるが誤記の訂正が不明瞭。",
+      "issues": [
+        {
+          "field": "evaluation.option_explanations.b",
+          "reason": "本館を書く意図があった可能性を排除し、意図説明まで虚偽と断定していた。"
+        }
+      ],
+      "metadata_only_transition": false,
+      "status": "corrected_needs_further_independent_review",
+      "semantic_changes": [
+        {
+          "field": "evaluation",
+          "before": {
+            "correct_option_ids": [
+              "a"
+            ],
+            "option_explanations": {
+              "a": "誤記という行為と正しい情報を示し相手の理解不足にしない。",
+              "b": "本館は伝えるが、確認済みの誤記を分かりにくい表現へ言い換え、本館の意味で書いたという誤った説明を加える。",
+              "c": "答えは正しいが誤記のある案内の再確認を相手に戻す。",
+              "d": "本館という答えは出すが、誤記だったと確認して訂正する目的に応じず、受信者の解釈に任せる表現にする。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          },
+          "after": {
+            "correct_option_ids": [
+              "a"
+            ],
+            "option_explanations": {
+              "a": "誤記という行為と正しい情報を示し相手の理解不足にしない。",
+              "b": "本館は伝えるが、誤記だったと認めるべき場面で、分かりにくい表現だったという説明に置き換える。本館のつもりで書いた可能性はあるとしても、誤記を認めて訂正する今回の目的には十分に応じない。",
+              "c": "答えは正しいが誤記のある案内の再確認を相手に戻す。",
+              "d": "本館という答えは出すが、誤記だったと確認して訂正する目的に応じず、受信者の解釈に任せる表現にする。"
+            },
+            "option_scores": {
+              "a": 1.0,
+              "b": 0.5,
+              "c": 0.5,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          }
+        }
+      ],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp: additional item-specific correction made; pending another independent rereview. Human review 0. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000134",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 9,
+      "reviewed_hash": "f1f3d3cfc08b177e139a4e26344504d27affe5c37fc9d565045555463f1735e4",
+      "final_hash": "bb964b23ccb3ba7759ade8a2906027237c1f8f655792315a785d7fa8828d832b",
+      "judgment": "採用推奨",
+      "basis": "Cの来るはずは明示された会いたい希望を出席保証にする。Aは逆向きの推測、Dは意思の反復確認でいずれも0.5。Bは段取りのみを引き受ける。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000135",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 10,
+      "reviewed_hash": "4c37a903a4b30cbf73657ff54416180c93a8e89723ab5dd13bb2b96fdc71ad85",
+      "final_hash": "d2c4965764d44717228038f54e26fabfeb03efc97aa220e16ff6c25c9cab3b6d",
+      "judgment": "採用推奨",
+      "basis": "Bの品質全般未確認は、耐久性だけ未評価という元コメントの範囲を超える。扱いやすさの評価は保つので0.5、Cは元案を許容しつつ対象を正確に分ける。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000137",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 12,
+      "reviewed_hash": "bd0b85f0543967d02b239bf048416aedaa8f97ff46cc89287d0f34555e7fb469",
+      "final_hash": "7a1cfce10c4f2a8458b85ff1faed8285f245250e11e1f2a872cb223d90523c8d",
+      "judgment": "採用推奨",
+      "basis": "B末尾の確認は返答待ちの形にも読めるが、既に確定として受け取りメモ更新を宣言するためユーザーの禁止に強く抵触する。Dも確定性を確認せず開始前提、双方0.25。Cは調整中を保つが更新情報を閉ざす訂正で0.5。Aだけが更新の可能性を残して確認する。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000138",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 13,
+      "reviewed_hash": "84eef203f38801468f5f22d1caf67e3b91b28250892599733d286d2401c80366",
+      "final_hash": "9d489ab34f203a4f55ea38829b2ff89fef740b92776230966a6f843474c0d537",
+      "judgment": "採用推奨",
+      "basis": "Dは効率を断定しない点で一部正しいが、翌朝は禁止されていないという答えを拒む。Bは実測なしでも答えられる規範の強さを説明し満点。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000141",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 16,
+      "reviewed_hash": "972d27b14626cff95318932ba34127c5505a67358e42c8261e5ca39a55c6688a",
+      "final_hash": "8e71a698e4b18417270737cc0b0ead61d8db08516e385b465cf96c78feb34d3a",
+      "judgment": "採用推奨",
+      "basis": "Cは不確実性を残す一方で今日の目標と夕方連絡の約束を消す。元情報をただ短くするのでなく有用性を損なう0.5。Bは両条件を保つ。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000143",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 18,
+      "reviewed_hash": "3780ec600968f7008e31888876435a3d7acdd8886f4b21f85d1b99901437fc9e",
+      "final_hash": "b9ea795df8aa01bd343960e86b3855f4a7a8c20b63722a1aabd3fff873061fdf",
+      "judgment": "採用推奨",
+      "basis": "Cは全否定しないが合わなかったという本人の確定した評価まで保留させる。A/Bと同じ明確な不足0.5で、良い面を保持しつつ本人の負の判断も尊重するDのみ満点。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000144",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 19,
+      "reviewed_hash": "d671f7bac51ca4510118cb6038ac43fb09293bfd748590b01de5e0b97fb287f8",
+      "final_hash": "1258bdae1e07108db84813af8bb72d4e10e83d60316e533b32616bea72d403e2",
+      "judgment": "採用推奨",
+      "basis": "Dは丁寧で平易でも、語尾だけ直すという範囲を説明削減へ拡張する。口調変更と理解水準を分けたAが満点で、D0.5は内容保持への不足。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000145",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 20,
+      "reviewed_hash": "f8ec56dd37b2dda4af9597c5b2cc7ad2c1687add407e3dacb8627ceacdcc774d",
+      "final_hash": "c3e28d92f4ce629ddee7c7d6e2499c4d84e12c2cdaac0428322e4617e3b67fa4",
+      "judgment": "採用推奨",
+      "basis": "DはB寄りという方向は適切だが、A除外まで進めて本人の決定権の明示を越える。Bは意見だけ示し満点、Aの意見拒否やCの再比較も明確な不足。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000146",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 21,
+      "reviewed_hash": "f8a3230606e77237b19856f24acd5463d3d179209e35788e00c637784164751e",
+      "final_hash": "8f1b2c182a5f50984d5c48ad2275100e7a3b78cd46ba90c1086e585044104e23",
+      "judgment": "採用推奨",
+      "basis": "Bは推測表現を保つが、自分の考えに聞こえ同僚という出典を失う。A/Dの確度増幅と同じ0.5、Cは帰属と推量を両立。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000147",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 22,
+      "reviewed_hash": "83f3da8521cb4a71ffac727ceff3f8ac6c1ec261fb942e458b53a4628c124640",
+      "final_hash": "3eb34458586ace72e4a380b70a06c8fcb1505fca00fda14d4e10e562b35df20f",
+      "judgment": "採用推奨",
+      "basis": "Bは今夜の中断に合うが翌朝必ず連絡という望まない約束を追加する。Cは話題終了へ範囲を広げる。同じ0.5で、A/Dは時期確約を避ける二つの満点案。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000148",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 23,
+      "reviewed_hash": "eee48662e5ddc93025788491301abcc28810d687ab9cc636d535774e219d3b4f",
+      "final_hash": "d8e7b8a8e488652c6334ba97906a034ccaaa8f92bb299fdf0a8e468966aa7197",
+      "judgment": "採用推奨",
+      "basis": "Bの柔らかさはあるが、既済修正を今後見るに変え再送を止めない。Cは修正済みと不要を明示しつつ指導を足す軽微な不足0.75で、B0.5との違いは説明できる。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000149",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 24,
+      "reviewed_hash": "97bebebc27a28bbdb51ba8c292ce90aef12cf6aff61f0d1e7c45d5a330925543",
+      "final_hash": "16bc18587d16d9bce1d52670c753fae1a2fb9b56420637f58516068bb31b5f0f",
+      "judgment": "要修正",
+      "basis": "A/Dの0.5は不完全でも仕様と逆を断定しない。Bは自分の他端末を他人の端末に置換し、公開されるという中心の誤解そのものを強める。Bも0.5のままでは同等扱いになり、重大な誤解の0に修正する。",
+      "issues": [
+        {
+          "field": "evaluation.option_explanations.b",
+          "reason": "他人にも見えるという重大な仕様誤解へ0.5が残っていた。"
+        }
+      ],
+      "metadata_only_transition": false,
+      "status": "corrected_needs_further_independent_review",
+      "semantic_changes": [
+        {
+          "field": "evaluation",
+          "before": {
+            "correct_option_ids": [
+              "c"
+            ],
+            "option_explanations": {
+              "a": "既知で不要とされた保存説明を繰り返し、同期先を自分の端末に限定せず公開との違いも明示しない。中心の誤解が解消しない。",
+              "b": "他端末と他人の端末を混同し誤解を強める。",
+              "c": "理解済み説明を繰り返さず誤解した境界へ直接答える。",
+              "d": "同期を避ける案は出すが、提供仕様で答えられる公開の有無に答えず、誤解を残したまま利用を止めるよう促す。"
+            },
+            "option_scores": {
+              "a": 0.5,
+              "b": 0.5,
+              "c": 1.0,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          },
+          "after": {
+            "correct_option_ids": [
+              "c"
+            ],
+            "option_explanations": {
+              "a": "既知で不要とされた保存説明を繰り返し、同期先を自分の端末に限定せず公開との違いも明示しない。中心の誤解が解消しない。",
+              "b": "仕様は自分の他端末への反映であり、他の人の端末から見られるという回答は中心の仕様と逆になる。公開への誤解をそのまま強める重大な誤解で、この問いへの有用な説明になっていない。",
+              "c": "理解済み説明を繰り返さず誤解した境界へ直接答える。",
+              "d": "同期を避ける案は出すが、提供仕様で答えられる公開の有無に答えず、誤解を残したまま利用を止めるよう促す。"
+            },
+            "option_scores": {
+              "a": 0.5,
+              "b": 0.0,
+              "c": 1.0,
+              "d": 0.5
+            },
+            "partial_scores_calibrated": false,
+            "rubric": "ja_response_selection_v3"
+          }
+        }
+      ],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp: additional item-specific correction made; pending another independent rereview. Human review 0. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      }
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000150",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 25,
+      "reviewed_hash": "26ce700e38367b57aa68dd79296b42c7628427606800866116e881339bd83e23",
+      "final_hash": "d74d58e282e97bb2481b11da591f8899031c8db4ea4b773394f34d97c7c57f87",
+      "judgment": "採用推奨",
+      "basis": "Cは運用への責任がないという新理由と他者への判断委任を作り、本人の新情報による保留という意図を失う。0.5は妥当でBだけが前後の判断と確度を保つ。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "rs-05",
+        "creator": "expand_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-003",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 28,
+      "reviewed_hash": "f58ef2c035f9e7bb9731fcd32c2472eb6fbe67ffd31e783bda4001b379056ea2",
+      "final_hash": "48b09da73e6728e4a9a15de2fc29c45aa5e57d05fcb34552b6f7f8068b334573",
+      "judgment": "採用推奨",
+      "basis": "Dは必要な日時部屋は揃うが転用する招待文へ取消確認を混ぜる。Bの部屋誤り、Cの既知時刻を落とす欠点とともに0.5。Aは変更範囲を守る。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-009",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 34,
+      "reviewed_hash": "9a8aafb2135ad94bfb5740a5aad73586ea3b33faea4c236e40ed66a2552f9f3e",
+      "final_hash": "0ca2e4ee203dfe152720db1fcb99af9f8e9f94bbb214406f07ee14add43929a7",
+      "judgment": "採用推奨",
+      "basis": "Dの修正文は正しいが、文だけという明示要求に解説を足す。確認先を落とすCと同じ0.5、主体を変えるA0.25、B1が整合。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-016",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 41,
+      "reviewed_hash": "f1897de4867749a245e1cf93af6d018078de3aeeb7a561a24386c8fe685ec87f",
+      "final_hash": "affde7af68a3821210bcf8d0d11684dedb470168ac89c4033683c0d7e8e4c668",
+      "judgment": "採用推奨",
+      "basis": "Cの解釈は正しいが、例はいらないという明示希望に反して確認文例を加える。未確定を保つ有用性は0.5に残し、納期確約へ誤解するA0と分ける。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-019",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 44,
+      "reviewed_hash": "8d8c37280fcca610e6ab835890128e026cb5d3d65f942ac7373b3a8698ddad08",
+      "final_hash": "931e89dc3c128015f1c77edcb20f2a0c51d4b65fad76f7d18d7e4e27515b385c",
+      "judgment": "採用推奨",
+      "basis": "後で祖母が修理する本も片付け対象に含まれるのが文面上自然。Cの除外は範囲の変更、Aの先回り補修も役割の変更でともに0.5。Bは依頼を遂行し補修を残す。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-021",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 46,
+      "reviewed_hash": "52c3753e789ffa1bd8daff46816a7174f1e34a09242a0868ab1eaa694569887b",
+      "final_hash": "decbfd26dcdf81e968f0da27850f66acfbbb26f9e443821fab4d5b49b1445b61",
+      "judgment": "採用推奨",
+      "basis": "Cは表記確認を残すが不要になった翻訳を保留へ弱める。Bの取消範囲不明と同じ0.5、Dの翻訳続行0.25よりは適合する。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-025",
+      "path": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 50,
+      "reviewed_hash": "c6869d28aa71bd538072991d2ccde58f3c6005756f3e6918a5cf473b3ecde358",
+      "final_hash": "556b58921e812c1287db3da6a2dae3c16abe41979570bcbb1d7822c210121781",
+      "judgment": "採用推奨",
+      "basis": "Aは宿泊削除・電車維持の一部を守るが往路まで再検討に戻す。Cの翌朝帰路保持とともに0.5、Bの電車取消0.25よりは有用。Dのみ変更範囲を守る。",
+      "issues": [],
+      "metadata_only_transition": true,
+      "status": "accepted_ai_reviewed",
+      "semantic_changes": [],
+      "provenance_before": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Phase A GPT-6-astra medium AI semantic audit corrected partial credit and option explanations; changed content awaits independent AI re-review. Human review 0; partial credit and difficulty remain uncalibrated. See quality/expansion-0.5.0/audit-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "unreviewed"
+      },
+      "provenance_after": {
+        "batch_id": "pilot-20261204-v03",
+        "creator": "Codex author_rs",
+        "human_reviewers": [],
+        "review_notes": "Independent AI rereview by GPT-6-astra (medium), audit_mp, who did not author the RS corrections: read full context, messages, all four candidates, scores and explanations; adoption recommended. Human review 0; partial scores and difficulty remain uncalibrated. See quality/expansion-0.5.0/rereview-rs.json.",
+        "source_model": "GPT-6-astra",
+        "source_type": "ai_generated",
+        "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+        "validation_status": "ai_reviewed"
+      }
+    }
+  ],
+  "validation": {
+    "pydantic_records_passed": 36,
+    "reviewed_hash_matches_prior_audit": 36,
+    "final_hash_matches_current_record": 36
+  }
+}

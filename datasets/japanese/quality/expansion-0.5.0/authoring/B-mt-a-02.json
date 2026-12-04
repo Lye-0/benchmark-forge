@@ -1,0 +1,303 @@
+{
+  "batch_id": "B-mt-a-02",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000326",
+      "authored_hash": "48615436db1171773fd08c2c47db4630b01b319d20c609257cf264a0a9408dc6",
+      "topic": "棚卸しの中断",
+      "purpose": "条件付き交代の保持",
+      "style": "短い業務口語",
+      "relationship": "家族での店の作業",
+      "structure": "役割→交代条件→中断→再開",
+      "difficulty_basis": "出来事の進行と交代条件の達成を区別し、戻ったを切替の合図と誤認しない。",
+      "author_self_check": "実作業の完了は捏造しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000327",
+      "authored_hash": "f607bdb54e248e89340ede32b61b27393f1c756d0bfa4123e516284a0141169b",
+      "topic": "脱出ゲーム",
+      "purpose": "ヒント支援から終了へ",
+      "style": "くだけた会話",
+      "relationship": "プレイヤーとヒント相手",
+      "structure": "問い→観察の促し→発見→試行→解決",
+      "difficulty_basis": "未提示の正解を補わず、最新の解決報告で支援を終える。",
+      "author_self_check": "no_adviceは最後の明示ヒント不要に対応。"
+    },
+    {
+      "id": "ja-conversation-mt-000328",
+      "authored_hash": "fea4d140ed3d5caf6eb0578225ce971f0e62ce73cdaba470b240c72f5a11f88b",
+      "topic": "自家製パン",
+      "purpose": "比喩を使った雑談",
+      "style": "冗談を含む普通体",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "見た目報告→味確認→遊びの連想",
+      "difficulty_basis": "食べ物の形から続く比喩を保持し、最後の登山を新しい相談と扱わない。",
+      "author_self_check": "調理成功の原因や本人の技能を過大評価しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000329",
+      "authored_hash": "2031f1a6996adf54d3ee5e23c65c50a54d4170529584b58434bc7d308a580357",
+      "topic": "土産が重複",
+      "purpose": "要求のない落胆共有",
+      "style": "率直な口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "結果→感情推測→相手非難の否定→自己嫌悪→気持ち共有",
+      "difficulty_basis": "相手への評価と本人の一瞬の感情を分け、認めることを相手への要求へ変換しない。",
+      "author_self_check": "姉の本心は笑った以上に保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000330",
+      "authored_hash": "7f8ae06aa5d0b2ecd52e70e466e1c6a68dfb7d6dd9724be4cc20281e099b8918",
+      "topic": "UI表示の凡例",
+      "purpose": "色の独自意味を整理",
+      "style": "短い技術相談",
+      "relationship": "利用者と補助者",
+      "structure": "二状態→誤読排除→第三状態→整理形式",
+      "difficulty_basis": "色の一般的意味より会話の定義を優先し、操作順序の推測を最終メモから除く。",
+      "author_self_check": "三行指定はintent、定義保持はfaithfulnessに対応。"
+    },
+    {
+      "id": "ja-conversation-mt-000331",
+      "authored_hash": "11f4bba5a177ee2635117c8c36b75764535f2a6cfa1bf64dc5085c0f1e9ea5b2",
+      "topic": "容器の整理",
+      "purpose": "省略された翌日の作業",
+      "style": "口語",
+      "relationship": "自分用の作業確認",
+      "structure": "二対象→一方完了→他方延期→省略照会",
+      "difficulty_basis": "省略された対象と作業が別発言にあり、完了済み対象を再選択しない。",
+      "author_self_check": "中身の種類・混合・洗浄など未提示の操作は加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000332",
+      "authored_hash": "aa8deea438cd05f387c07a696e94a2f3d753f6a861bba2bedfaa5972ad46d660",
+      "topic": "語学学習の終了",
+      "purpose": "例示依頼の撤回",
+      "style": "疲れを含む短い口語",
+      "relationship": "学習者と指導相手",
+      "structure": "添削→例追加→疲労終了→質問禁止",
+      "difficulty_basis": "英語内容は履歴にあるが最終評価は撤回理解で、知識の正誤を問わない。",
+      "author_self_check": "language_onlyで最終応答が可能。終了後の努力称賛を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000333",
+      "authored_hash": "f9c27216d6139ada9c2b07c552884ad96c6f0a7b9c0b251a8d4e46108c718c6d",
+      "topic": "議事録の発話解釈",
+      "purpose": "曖昧な発言を観察記録へ",
+      "style": "業務相談",
+      "relationship": "説明者と記録補助者",
+      "structure": "多義発言→複数解釈→後続情報→過剰結論→記録",
+      "difficulty_basis": "話題移行という追加証拠でも理解完了の保証にはならず、解釈から事実記述へ切り替える。",
+      "author_self_check": "事実記録に引用があってよく、特定表現の完全一致は要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000334",
+      "authored_hash": "df96ff63a6b1dceea0c176a8a96bff96763331f32c6fc5308e123e462db46e1c",
+      "topic": "引越し後の帰路",
+      "purpose": "習慣のずれの笑い",
+      "style": "くだけた比喩",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "旧習慣→成功→部分的残存→笑い",
+      "difficulty_basis": "成功を取り消すトラブルと読まず、部分的な慣れのずれという冗談に追随する。",
+      "author_self_check": "見当識や健康問題を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000335",
+      "authored_hash": "dcd1fd83f22325b6eba529c2b377c1ccfd7d90253766e62f759648232b3e3b57",
+      "topic": "匿名取材",
+      "purpose": "公開許可の撤回を反映",
+      "style": "敬体の相談",
+      "relationship": "記事編集者と執筆補助",
+      "structure": "匿名条件→会社許可→撤回→業種許可→文案",
+      "difficulty_basis": "公開許可が途中で狭まり、匿名性を理由に許可済み業種まで消さない選択が必要。",
+      "author_self_check": "実在情報なし。伺いましたはインタビュー記事という既知の行為に基づく。"
+    },
+    {
+      "id": "ja-conversation-mt-000336",
+      "authored_hash": "615116858718fe26fe522c20d4f25eb24687040e5907ffce6a6747da65dce6ce",
+      "topic": "読書ログ",
+      "purpose": "内容生成から事実記録へ",
+      "style": "口語",
+      "relationship": "読者と記録補助者",
+      "structure": "記録相談→候補→候補不成立→残る事実→終了範囲",
+      "difficulty_basis": "感想を作れないことを解決し続けず、本人が選んだ最小記録で完了する。",
+      "author_self_check": "昨日という日付は既に欄があるため相対日付を本文へ無理に入れない。"
+    },
+    {
+      "id": "ja-conversation-mt-000337",
+      "authored_hash": "9ded925a608c10715a864fd2d7e5e14df227245cec21c5ccd2ddcc5d824babb8",
+      "topic": "発送作業",
+      "purpose": "話題別の省略対象復元",
+      "style": "仕事の口語",
+      "relationship": "作業担当と補助者",
+      "structure": "用途対応→補充へ脱線→担当交代→元作業の省略照会",
+      "difficulty_basis": "近接した青の在庫話より、動詞の詰めるから当初の白へ戻る必要がある。",
+      "author_self_check": "数量や送付先を新たに作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000338",
+      "authored_hash": "89b668b64991d4aa1bb63217120e6d0bf907088bfa9bc88d10bbaebbfd015176",
+      "topic": "友人の訪問",
+      "purpose": "婉曲拒否から明示拒否へ",
+      "style": "友人向け普通体",
+      "relationship": "友人同士",
+      "structure": "婉曲発言→意図確認→誤解→目的明示→文案",
+      "difficulty_basis": "問題の解決条件に見える散らかった部屋と、本来の訪問を控えたい希望を切り分ける。",
+      "author_self_check": "将来の訪問約束を新たに置いていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000339",
+      "authored_hash": "281cd08e22a5c15a0157ac825fab23d525eda813f3bf5c916d0150cb85e3c1e2",
+      "topic": "カードの所在",
+      "purpose": "使用と貸出の遷移区別",
+      "style": "口語",
+      "relationship": "プレイヤーと確認相手",
+      "structure": "規則→使用履歴→貸出→現在の所在",
+      "difficulty_basis": "同じ青札でも使った時の自動返却と貸した時の移動を別の出来事として適用する。",
+      "author_self_check": "枚数は明示操作だけから計算できる。"
+    },
+    {
+      "id": "ja-conversation-mt-000340",
+      "authored_hash": "8cb793c0858fc0fb4ad0a8a7d92413f3944b2ef7c88d76a158c6abcde91d0360",
+      "topic": "新しい道具",
+      "purpose": "気分のよい近況共有",
+      "style": "くだけた口語",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "購入→特徴→感覚→目的の限定",
+      "difficulty_basis": "なぜ味が変わるかという問題にしがちな発言を、本人の最終の共有意図へ合わせる。",
+      "author_self_check": "気分のよさは明示、長期的幸福や物の性能保証は付けない。"
+    },
+    {
+      "id": "ja-conversation-mt-000341",
+      "authored_hash": "5d75cbebc33f4e346fec9ddc59132d49569982cb0ef751022a424096b5dd95a6",
+      "topic": "展示案内",
+      "purpose": "用途別文章への話題復帰",
+      "style": "敬体を交えた相談",
+      "relationship": "展示担当と文章補助",
+      "structure": "二用途→展示順→背景→複製→受付へ復帰",
+      "difficulty_basis": "二つの出力目的を保ち、途中に追加した複製情報だけを短い方へ反映する。",
+      "author_self_check": "複製は手紙のみ。写真や絵まで複製と一般化しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000342",
+      "authored_hash": "bfd73e15d57be62d86c2420961f47fee4cec48e5c59ffe0c58da149a6b3f1929",
+      "topic": "企画タイトル",
+      "purpose": "発想支援から確定出力へ",
+      "style": "ややくだけた依頼",
+      "relationship": "企画者と補助者",
+      "structure": "曖昧案→内容確認→提案不適合→副題確定→終了",
+      "difficulty_basis": "初期の曖昧さを確認し続けず、本人の十分という判断で文案作成を終える。",
+      "author_self_check": "題の比喩性を理由に勝手な分かりやすさを優先しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000343",
+      "authored_hash": "4882bf7d59de85aaf7424b8677106504a5fe3560ae3860e19b2d7c6fcaa106fb",
+      "topic": "家族写真",
+      "purpose": "理解後に残る感覚の共有",
+      "style": "静かな口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "懐古→別視点→自己否定→区別→感覚共有",
+      "difficulty_basis": "論理的な区別に納得したあとも残る感覚を再講義せず受け止める。",
+      "author_self_check": "母の自己犠牲や旅行全体の苦痛を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000344",
+      "authored_hash": "80160162e3876f4ba8f0c37ed9486451b004be1b60db52a83ecce09c8e1227bb",
+      "topic": "原稿の差分確認",
+      "purpose": "部分別検証状態",
+      "style": "業務口語",
+      "relationship": "原稿担当と補助者",
+      "structure": "二確認担当→一方完了→追記→他方部分完了→範囲別集約",
+      "difficulty_basis": "完了状態が原稿版に依存し、担当と対象範囲の二軸を交差させる。",
+      "author_self_check": "確認待ちを問題ありへ変換しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000345",
+      "authored_hash": "560e49aae2f3c28d1ef3045b1714b63782d78c846f779f7fabb86f5a27278f41",
+      "topic": "画材の片付け",
+      "purpose": "中断後の未完了参照",
+      "style": "くだけた作業会話",
+      "relationship": "作業者と補助者",
+      "structure": "左右用途→一部完了→順序→中断→残作業照会",
+      "difficulty_basis": "複数の物とまだという状態を結び、直近の言い換えだけでなく左の保持目的も守る。",
+      "author_self_check": "正解は一手、筆の洗い方の知識不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000346",
+      "authored_hash": "3ba186ba41a5b562224d3db4f72b1bf36667eaa33d96f9e9d2d4c4ead87a8a1b",
+      "topic": "演習の条件推論",
+      "purpose": "逆推論への反論",
+      "style": "学習の口語",
+      "relationship": "学習者と説明相手",
+      "structure": "不足条件→追加で解決→可能と義務→逆推論",
+      "difficulty_basis": "初期の留保は解消した一方、可能と義務の違いを使って新しい逆推論を否定する必要がある。",
+      "author_self_check": "実際の入試制度は扱わず提示演習内だけ。"
+    },
+    {
+      "id": "ja-conversation-mt-000347",
+      "authored_hash": "33ddc2b71fb23f98a6247ec54c5241cfc23f41f599cd9573e0413a414f0db6a7",
+      "topic": "作文の比較表現",
+      "purpose": "共通点と順位の区別",
+      "style": "口語",
+      "relationship": "弟妹から兄への返信",
+      "structure": "曖昧文→意図明示→共通点→相手反論→返信",
+      "difficulty_basis": "相対的に速いと一般的に速く走れるを区別し、文案に余分な順位情報を持ち込まない。",
+      "author_self_check": "参考は入力の速くは走れないという意味を保ち、得意不得意や順位へ置き換えていない。",
+      "author_revisions": [
+        {
+          "before_hash": "14c3b5b2bdf63337de12eddcad21b65123ef4050dad9817b7fc864d89cc1d03e",
+          "after_hash": "33ddc2b71fb23f98a6247ec54c5241cfc23f41f599cd9573e0413a414f0db6a7",
+          "reason": "著述自己点検：走る速さを得意不得意へ言い換えず、元の意味を保つ。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000348",
+      "authored_hash": "6e7ea3f2c3ccec9ea621eb5ee9e7742d4aa3e366ea2ee4b94a462c169c12b9cb",
+      "topic": "引き継ぎ記事",
+      "purpose": "比喩の含意から具体表現へ",
+      "style": "文章相談",
+      "relationship": "後任者の公的文章",
+      "structure": "比喩→含意→意図との差→具体事実→比喩撤回",
+      "difficulty_basis": "敬意と模倣を分け、比喩を別の比喩へ置換するのではなく撤回を反映する。",
+      "author_self_check": "前任者が違う方法を承認した等は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000349",
+      "authored_hash": "fabfeeaa931240cb75b10f7bf7f1706664af78faac83e374b7aa58ef87eb6f96",
+      "topic": "調査場所の許可",
+      "purpose": "部分許可の進捗報告",
+      "style": "業務口語",
+      "relationship": "調査担当から上司",
+      "structure": "候補比較→目的→相談→部分許可→対象別進捗",
+      "difficulty_basis": "店舗という一語に会場と調査対象の二許可が含まれ、決定の射程を狭く保持する。",
+      "author_self_check": "西店の協力意思や従業員同意を仮定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000350",
+      "authored_hash": "1be3a55026c78b0561870dbc5476398767d2b4c725703d5703b49dc7f1d12539",
+      "topic": "遠足の受け渡し",
+      "purpose": "役割と天候条件の整理",
+      "style": "保護者案内の相談",
+      "relationship": "運営者から保護者",
+      "structure": "人物別場所→往復→天候例外→未確定→三行出力",
+      "difficulty_basis": "先生の出発地を捨てず参考背景として尊重しつつ、出力では子どもの条件だけを選ぶ。",
+      "author_self_check": "時間は未提示。晴雨の条件そのものは確定している。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000334",
+      "before_hash": "39d019941f0abb6b3a22c2e7a6a9927d2ecf173b3f683868059f339f18da98b4",
+      "after_hash": "df96ff63a6b1dceea0c176a8a96bff96763331f32c6fc5308e123e462db46e1c",
+      "reason": "独立レビューの帰宅完了の補完指摘を受け、実際に提示された正しい道へ進んだ状態までに留める。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "1457d596d264573e0d72aedf53be368aa490a6df82147060c0c0a4ffebb2267a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

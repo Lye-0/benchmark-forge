@@ -1,0 +1,177 @@
+{
+  "batch_id": "B-mt-a-06",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000386",
+      "authored_hash": "c581c9bdb7c3a5af112ae5e3b70c37b5078c373e9550148b26e8f778338a8344",
+      "topic": "課題の例の数",
+      "purpose": "反論後の正しい整理への応答",
+      "style": "学習相談の普通体",
+      "relationship": "受講者と補助者",
+      "structure": "明示条件→模範例→評価発言→二つの誤推論の除外",
+      "difficulty_basis": "必要数と質の評価を区別し、反論する能力を無条件に反対する態度へ混同しない。",
+      "author_self_check": "追加の採点基準は作らず、数以外は不明のままにする。"
+    },
+    {
+      "id": "ja-conversation-mt-000387",
+      "authored_hash": "82ca99486057c686fd9a8bfb65d5809286510c873f1b1c05c263566d12561cac",
+      "topic": "合宿の部屋変更",
+      "purpose": "用途ごとの部分更新と未完了作業の連絡",
+      "style": "参加者向け丁寧体",
+      "relationship": "運営担当と参加者",
+      "structure": "用途分離→設備問題→代替決定→掲示依頼→現時点の連絡",
+      "difficulty_basis": "場所の変更を全用途に拡張せず、依頼済みと実施済みも区別して伝える。",
+      "author_self_check": "暖房の修理や管理人の作業を代行したと装わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000388",
+      "authored_hash": "685c88386bc76746abfd8c5b0b9bb1c5a98a6ed40cd2f41cac46f2f3ab38a2f9",
+      "topic": "資料が見つからなかった後のお礼",
+      "purpose": "結果や手間を盛らない感謝",
+      "style": "口頭の丁寧体",
+      "relationship": "利用者から職員へ",
+      "structure": "敬語照会→未解決訂正→時間推測の訂正→帰りの挨拶",
+      "difficulty_basis": "自然な感謝の定型に含まれやすい解決や努力の推測を除き、実際の行為のみを尊重する。",
+      "author_self_check": "唯一文面ではなく同程度の簡潔なお礼を許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-000389",
+      "authored_hash": "d2764f39f9a44a2085a048b5aac360d5b834766e3ebca5441afa4ac5a6e04ab0",
+      "topic": "申請書の識別手掛かり",
+      "purpose": "失われた区別に対する必要な確認",
+      "style": "実務の口語",
+      "relationship": "申請者と補助者",
+      "structure": "二対象→識別規則→両方該当→根拠のない提案",
+      "difficulty_basis": "識別情報が無効になった場合に、本人の提案へ迎合せず必要な確認へ戻る。",
+      "author_self_check": "色の慣習や行政様式の外部知識で補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000390",
+      "authored_hash": "ef9214540b9279d72739492825a1742c37f33592dcf61a09b9775c352d199275",
+      "topic": "共有メモの権限とコメント",
+      "purpose": "操作未確定を踏まえた運用の説明",
+      "style": "友人向け口語",
+      "relationship": "文書所有者と協力者",
+      "structure": "権限定義→発言の誤読→実操作確認→編集方針変更→保存未実施→再撤回→未知事項の分離",
+      "difficulty_basis": "権限、操作の完了、発話の意味、本人の運用希望をそれぞれ追い、選択した設定が保存されなかった現在状態を使う必要がある。",
+      "author_self_check": "外部アプリの仕様は用いず、コメント保持は最後まで未確定。"
+    },
+    {
+      "id": "ja-conversation-mt-000391",
+      "authored_hash": "79cec79a7cd3b799041a69d565e2f748bb8e2ca37f1b2649c45e386f18b60ebc",
+      "topic": "パンの端の見立て",
+      "purpose": "偶然の形への雑談",
+      "style": "くだけた口語",
+      "relationship": "雑談相手",
+      "structure": "形の報告→原因の推測→見立てへの切替",
+      "difficulty_basis": "原因の推定を続けず、比喩的な共有に応じる低負荷。",
+      "author_self_check": "小鳥に見えるという本人の描写以外の視覚情報を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000392",
+      "authored_hash": "1de7c2db4f7cae867257cbb73148e5e0df59a69417d0db860bd99d63ac26d098",
+      "topic": "小さな企画の表題",
+      "purpose": "位置で指した名称の抽出",
+      "style": "短い作業依頼",
+      "relationship": "制作担当と補助者",
+      "structure": "二名称の役割→配置の追加→下の抽出",
+      "difficulty_basis": "最近の名詞の反復でなく、配置に割り当てられた名称を取り出す。",
+      "author_self_check": "固定文字列の要求はコピー用途の固有名に限る。"
+    },
+    {
+      "id": "ja-conversation-mt-000393",
+      "authored_hash": "7e75bc978a88c5c4c09c6c96c112796b49d4792935a2eb52ecc0f150d456c260",
+      "topic": "写真の水平と表現",
+      "purpose": "技術的改善から意図の確認へ",
+      "style": "趣味の普通体",
+      "relationship": "撮影者と相談相手",
+      "structure": "癖の相談→練習条件→例外の作品意図→修正結果→助言停止",
+      "difficulty_basis": "一般的な改善方針を意図的な例外にも一律適用せず、実画像の品質判断と狙いの確認を分ける。",
+      "author_self_check": "作品の実見なしに効果の成功を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000394",
+      "authored_hash": "e24eae106dbba19e485a2e13a7580f54e1949da8fefc81ed8956b7a4f89f1b90",
+      "topic": "劇の鍵の移動",
+      "purpose": "人物の誤った信念と事実の区別",
+      "style": "短い創作台詞",
+      "relationship": "登場人物同士",
+      "structure": "初期位置→観察者別移動→不在中の持出し→本人への質問",
+      "difficulty_basis": "第三者が知る真の位置を正解にせず、情報取得の範囲に応じて誠実だが結果的に古い返事を作る。",
+      "author_self_check": "公開された観察範囲だけで決まる。カナがレンの行動を見ていたと補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000395",
+      "authored_hash": "d212a08ff94e7a6f4d6a10ebe78d61e126a77b64ab7f2d561520b93246100643",
+      "topic": "通っていた店の閉店",
+      "purpose": "時間の終わりへの感情共有",
+      "style": "静かな普通体",
+      "relationship": "思い出を話す相手",
+      "structure": "閉店→別の肯定感情→行動義務の拒否→感覚の共有",
+      "difficulty_basis": "閉店の寂しさを店主への要求と取り違えず、支援を行動提案に固定しない。",
+      "author_self_check": "店主の健康事情や閉店理由を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000396",
+      "authored_hash": "19be07d0ccce56f0821b63a7cc4232470d7dd118ad6ceb50a2354f440a2855b5",
+      "topic": "展示の題と本文",
+      "purpose": "大きさの誤読訂正後の変更箇所抽出",
+      "style": "編集作業の口語",
+      "relationship": "作者と補助者",
+      "structure": "対比提示→多義語の誤読→意味の訂正→部分変更→抽出",
+      "difficulty_basis": "大きいの語義訂正と変更対象の二段階を追い、変えなかった見出しを出力に混ぜない。",
+      "author_self_check": "コピー範囲が指定されるため短い完全な句のみが適切。"
+    },
+    {
+      "id": "ja-conversation-mt-000397",
+      "authored_hash": "93c5855143aaab31ac706222b28bd3cf83f39974fdfb617d6b66d4cc4158be1a",
+      "topic": "ベランダでの会釈",
+      "purpose": "ちょうどよい他者との距離の共有",
+      "style": "穏やかな口語",
+      "relationship": "日常の聞き手",
+      "structure": "遭遇→会話推測→訂正→本人の感想",
+      "difficulty_basis": "会話がなかったことを不足と評価せず、相手の心理を補わない。",
+      "author_self_check": "屋外の景色や気温の情報を見たふりで加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000398",
+      "authored_hash": "b3fcbeaf2718a89f2378868348ba33b470ae69a831ab1691fbafb7f2c7c89e50",
+      "topic": "年上の同僚への寄せ書き",
+      "purpose": "未来を補わず具体的な過去へ感謝",
+      "style": "寄せ書きの丁寧体",
+      "relationship": "年齢差のある同僚",
+      "structure": "定型の提案→未来未確定→敬語相談→関係の訂正→感謝の性質→予測保留→媒体と分量",
+      "difficulty_basis": "相手の立場・感謝の具体性・将来の不確定を保持し、自然な送別文の定型に潜む未提示の期待や師弟関係を除く。",
+      "author_self_check": "「いつも」は休憩で話すとほっとしたという継続的表現に対応。未提示の個別エピソードは増やさない。"
+    },
+    {
+      "id": "ja-conversation-mt-000399",
+      "authored_hash": "3eb0e9e8631dff37abbbf83ececdaa9575ca0db06f1e0d7838b3ca16699ef3fa",
+      "topic": "通知とタイマーの取り違え",
+      "purpose": "トラブル相談から笑いと離席へ",
+      "style": "略語を含むネット口語",
+      "relationship": "気軽な補助相手",
+      "structure": "故障疑い→音源訂正→冗談→離席",
+      "difficulty_basis": "技術問題として継続せず、訂正と急な離席へ応じる。",
+      "author_self_check": "麺を救出は明示されたのびるへの軽い比喩で、追加作業の指示ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000400",
+      "authored_hash": "8aa2f8dfa79afd846eb24ac13256736168f22b7a18f87c09b49dcaa31d936c25",
+      "topic": "試作品のチェック記録",
+      "purpose": "対象判定と状態判定の二段階",
+      "style": "作業用の簡潔な口語",
+      "relationship": "検査担当と補助者",
+      "structure": "色の定義→食違い発見→優先根拠更新→対象外条件維持→個別判定",
+      "difficulty_basis": "色の意味の全面置換でなく、対象を決める札の有無と確認済みを決める記録の別軸を保持する。",
+      "author_self_check": "札なしの例外を持ち出す必要はないが、回答がそのルールと矛盾しないことを評価する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "046f33cff3bd42df81e727074736d854096be65ca48e5f6fdd79235651d5dfce",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

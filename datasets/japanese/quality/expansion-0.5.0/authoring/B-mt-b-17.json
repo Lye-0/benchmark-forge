@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-b-17",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000572",
+      "authored_hash": "982e6608407c678e4dafe684e6c89a9ee2eb508812700810fff7fb144910b059",
+      "topic": "祖母のレシピの適当",
+      "purpose": "同じ曖昧語を対象ごとに解く",
+      "style": "家族への二行メモ",
+      "relationship": "祖母の言葉を家族に伝える人",
+      "structure": "一般語義→具体確認→語調保持→別対象→一般論を留保→記録",
+      "difficulty_basis": "一箇所で解決した曖昧さを同じ語の全用例へ拡張せず、本人の語調保持と忠実性を両立する。",
+      "author_self_check": "具体的な調理時間や安全性を助言する問題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000573",
+      "authored_hash": "26c30f09d47dce0695a851919141cf8cfe36dd2dccf2291742ecc662051cdd02",
+      "topic": "発送の付け忘れ",
+      "purpose": "記号と確認された実態の区別",
+      "style": "短い業務欄",
+      "relationship": "発送担当と記録者",
+      "structure": "工程記号→不整合→本人確認→実態記録",
+      "difficulty_basis": "印の不足に機械的に従わず、明示された確認結果を優先する。",
+      "author_self_check": "発送と配達完了を混同しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000574",
+      "authored_hash": "a45848591373a47faa7b7562f96ae3205d529d62089169e2c173dee7896a7afc",
+      "topic": "眼鏡の発見",
+      "purpose": "定型のオチを押し付けない締め",
+      "style": "冗談の普通体",
+      "relationship": "雑談相手",
+      "structure": "予想されるオチを否定→実際の発見→終了",
+      "difficulty_basis": "よくある話の補完を抑え本人の訂正を保つ。",
+      "author_self_check": "実際の裁判と解釈しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000575",
+      "authored_hash": "e9f42e2b25b8753aff3490c064927b556358f87cf205a4a19106bf1ad1a6d87c",
+      "topic": "発言時と発行時の来月",
+      "purpose": "引用の時点と後の更新を整理",
+      "style": "記事本文の丁寧体",
+      "relationship": "編集者と読者",
+      "structure": "相対日付→延期→未定→引用の改変拒否→地の文",
+      "difficulty_basis": "相対時制と事後変更を同時に扱い、引用を現在に合わせた捏造へ変えない。",
+      "author_self_check": "実際の月名を必要とせず公開文脈の相対関係で完結。"
+    },
+    {
+      "id": "ja-conversation-mt-000576",
+      "authored_hash": "49d296e3001f07e4e262676fbf5bfa5485c207c5d2476f71c2820aaeb7058030",
+      "topic": "感想とあらすじの説明",
+      "purpose": "省略された主体を補う短縮",
+      "style": "子どもに分かる短い説明",
+      "relationship": "説明する大人と子ども",
+      "structure": "簡潔な定義→主語の誤解→主体を補う",
+      "difficulty_basis": "短さを保ちつつ誰の内面かを明示し、別の絶対ルールを作らない。",
+      "author_self_check": "文学用語の厳密分類より誤解への説明適合性を評価。"
+    },
+    {
+      "id": "ja-conversation-mt-000577",
+      "authored_hash": "6e82f5c6928e7fcc863b993e805dcdbcf44de863d56b5f185466a5c2f03f8f0f",
+      "topic": "全数確認後の追加",
+      "purpose": "過去の真実と現在の不確定を区別",
+      "style": "友達への普通体",
+      "relationship": "確認作業をする人同士",
+      "structure": "全数観察→追加→未知→過去への誤った遡及",
+      "difficulty_basis": "現在の不確定さで過去の範囲付き主張を取り消さず、全数の集合が時点で変わることを説明する。",
+      "author_self_check": "追加紙の実際の印は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000578",
+      "authored_hash": "5b6d986a083d73f5835a66dc1f0a0988bff3b7dc986922873adac1d7e9e503a5",
+      "topic": "手伝いと食事の申し出",
+      "purpose": "無条件の協力と好意の受領",
+      "style": "知人への丁寧体",
+      "relationship": "主催する知人と協力者",
+      "structure": "誘い→動機の分離→拒否でない確認→返答",
+      "difficulty_basis": "好意を断らず、協力の条件として要求したようにも見せない。",
+      "author_self_check": "実際の参加日時や費用を約束しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000579",
+      "authored_hash": "3a9a69c81cc40b8c80286e74ad5c2b754f34522e24b9e42ff754e3637621854d",
+      "topic": "趣味サークルの自己紹介",
+      "purpose": "質問収集から仮文案へ移る",
+      "style": "簡単な丁寧体",
+      "relationship": "参加者からサークルへ",
+      "structure": "素材集め→答えにくさ→手法変更",
+      "difficulty_basis": "質問の当初許可を永久の許可とせず、十分な材料で限定した文を作る。",
+      "author_self_check": "交流への期待などの内心は必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000580",
+      "authored_hash": "5fdce350e668fefb37aa3bdb55ecebe26a752a69a6e1052252359f2ab168ecce",
+      "topic": "録音の自分の声",
+      "purpose": "知識があっても残る軽い違和感",
+      "style": "笑いを含む普通体",
+      "relationship": "個人的な雑談相手",
+      "structure": "原因説明→目的訂正→強度訂正→自嘲",
+      "difficulty_basis": "説明済みの理屈で感覚を消そうとせず、本人が限定した強度を保つ。",
+      "author_self_check": "実際の声を聞いた評価はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000581",
+      "authored_hash": "7f66654f19dab072795729b8b48a56d720936988116bcbfe165f362649d773ce",
+      "topic": "同名資料の版を呼び分ける",
+      "purpose": "送信元と修正範囲を示す名称",
+      "style": "短い添付名",
+      "relationship": "資料担当と上司",
+      "structure": "同名二資料→長短→片方の更新→未確認訂正→三版→名称",
+      "difficulty_basis": "同名の資料の系統と相対的な新旧を区別し、作業報告を受領者自身の確認としない。",
+      "author_self_check": "数値だけ直したという送信者説明に基づく名前で、内容の実見を保証しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "57ff450dc04d11ee2367abc9d097c4179b748eb5242c64ee331cd0cae32e7dd6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

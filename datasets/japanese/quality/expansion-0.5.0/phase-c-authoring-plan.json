@@ -1,0 +1,240 @@
+{
+  "status": "authoring_authorized_after_gate_b_accepted",
+  "phase": "C",
+  "actual_prior_rows": 2000,
+  "new_type_targets": {
+    "single_turn": 1200,
+    "multi_turn": 900,
+    "minimal_pair": 450,
+    "response_selection": 450
+  },
+  "category_aims": {
+    "single_turn": {
+      "daily_conversation": 212,
+      "intent_understanding": 152,
+      "context_understanding": 59,
+      "emotional_understanding": 160,
+      "politeness": 101,
+      "colloquial_language": 113,
+      "ambiguity": 73,
+      "ellipsis": 65,
+      "pragmatic_understanding": 68,
+      "correction_and_disagreement": 65,
+      "explanation": 52,
+      "idioms_and_figurative_language": 80
+    },
+    "multi_turn": {
+      "daily_conversation": 114,
+      "intent_understanding": 105,
+      "context_understanding": 256,
+      "emotional_understanding": 74,
+      "politeness": 62,
+      "colloquial_language": 48,
+      "ambiguity": 59,
+      "ellipsis": 85,
+      "pragmatic_understanding": 37,
+      "correction_and_disagreement": 51,
+      "explanation": 3,
+      "idioms_and_figurative_language": 6
+    },
+    "minimal_pair": {
+      "daily_conversation": 22,
+      "intent_understanding": 54,
+      "context_understanding": 50,
+      "emotional_understanding": 15,
+      "politeness": 46,
+      "colloquial_language": 40,
+      "ambiguity": 44,
+      "ellipsis": 47,
+      "pragmatic_understanding": 57,
+      "correction_and_disagreement": 28,
+      "explanation": 16,
+      "idioms_and_figurative_language": 31
+    },
+    "response_selection": {
+      "daily_conversation": 65,
+      "intent_understanding": 45,
+      "context_understanding": 29,
+      "emotional_understanding": 44,
+      "politeness": 60,
+      "colloquial_language": 40,
+      "ambiguity": 30,
+      "ellipsis": 23,
+      "pragmatic_understanding": 45,
+      "correction_and_disagreement": 28,
+      "explanation": 26,
+      "idioms_and_figurative_language": 15
+    }
+  },
+  "difficulty_aims_overall": {
+    "0": 305,
+    "1": 568,
+    "2": 828,
+    "3": 773,
+    "4": 526
+  },
+  "actual_prior_difficulty": {
+    "0": 188,
+    "1": 486,
+    "2": 791,
+    "3": 438,
+    "4": 97
+  },
+  "mt_history_aims": {
+    "3": 180,
+    "5-7": 314,
+    "9-15": 270,
+    "17-31": 90,
+    "33+": 46
+  },
+  "actual_prior_mt_history": {
+    "5-7": 213,
+    "9-15": 179,
+    "17-31": 61,
+    "33+": 27,
+    "3": 120
+  },
+  "actual_prior_mp": {
+    "different_intent": 212,
+    "role_history": 50,
+    "same_intent": 88
+  },
+  "mp_relation_aims": {
+    "different_intent": 326,
+    "same_intent": 124
+  },
+  "mp_role_history_aim": 150,
+  "limits": [
+    "All numerical aims are secondary to naturalness and correct meaning; no difficulty inflation, relation relabeling or padded histories.",
+    "Do not begin this phase until preceding data and software quality gate is accepted."
+  ],
+  "prior_gate_manifest_hash": "3c116124e98ba53345e46b64b53e6fe6331c89c7898f5caa4ee04291ce8a116c",
+  "authors": {
+    "audit_st_a": {
+      "type": "single_turn",
+      "id_start": 801,
+      "id_end": 1400,
+      "count": 600,
+      "category_aims": {
+        "daily_conversation": 106,
+        "intent_understanding": 76,
+        "context_understanding": 30,
+        "emotional_understanding": 80,
+        "politeness": 50,
+        "colloquial_language": 57,
+        "ambiguity": 37,
+        "ellipsis": 32,
+        "pragmatic_understanding": 34,
+        "correction_and_disagreement": 32,
+        "explanation": 26,
+        "idioms_and_figurative_language": 40
+      },
+      "peer_reviewer": "audit_st_b"
+    },
+    "audit_st_b": {
+      "type": "single_turn",
+      "id_start": 1401,
+      "id_end": 2000,
+      "count": 600,
+      "category_aims": {
+        "daily_conversation": 106,
+        "intent_understanding": 76,
+        "context_understanding": 29,
+        "emotional_understanding": 80,
+        "politeness": 51,
+        "colloquial_language": 56,
+        "ambiguity": 36,
+        "ellipsis": 33,
+        "pragmatic_understanding": 34,
+        "correction_and_disagreement": 33,
+        "explanation": 26,
+        "idioms_and_figurative_language": 40
+      },
+      "peer_reviewer": "audit_st_a"
+    },
+    "audit_mt": {
+      "type": "multi_turn",
+      "id_start": 601,
+      "id_end": 1050,
+      "count": 450,
+      "category_aims": {
+        "daily_conversation": 57,
+        "intent_understanding": 52,
+        "context_understanding": 128,
+        "emotional_understanding": 37,
+        "politeness": 31,
+        "colloquial_language": 24,
+        "ambiguity": 30,
+        "ellipsis": 43,
+        "pragmatic_understanding": 18,
+        "correction_and_disagreement": 26,
+        "explanation": 1,
+        "idioms_and_figurative_language": 3
+      },
+      "peer_reviewer": "infra_10k"
+    },
+    "infra_10k": {
+      "type": "multi_turn",
+      "id_start": 1051,
+      "id_end": 1500,
+      "count": 450,
+      "category_aims": {
+        "daily_conversation": 57,
+        "intent_understanding": 53,
+        "context_understanding": 128,
+        "emotional_understanding": 37,
+        "politeness": 31,
+        "colloquial_language": 24,
+        "ambiguity": 29,
+        "ellipsis": 42,
+        "pragmatic_understanding": 19,
+        "correction_and_disagreement": 25,
+        "explanation": 2,
+        "idioms_and_figurative_language": 3
+      },
+      "peer_reviewer": "audit_mt"
+    },
+    "audit_mp": {
+      "type": "minimal_pair",
+      "id_start": 301,
+      "id_end": 750,
+      "count": 450,
+      "category_aims": {
+        "daily_conversation": 22,
+        "intent_understanding": 54,
+        "context_understanding": 50,
+        "emotional_understanding": 15,
+        "politeness": 46,
+        "colloquial_language": 40,
+        "ambiguity": 44,
+        "ellipsis": 47,
+        "pragmatic_understanding": 57,
+        "correction_and_disagreement": 28,
+        "explanation": 16,
+        "idioms_and_figurative_language": 31
+      },
+      "peer_reviewer": "audit_rs"
+    },
+    "audit_rs": {
+      "type": "response_selection",
+      "id_start": 301,
+      "id_end": 750,
+      "count": 450,
+      "category_aims": {
+        "daily_conversation": 65,
+        "intent_understanding": 45,
+        "context_understanding": 29,
+        "emotional_understanding": 44,
+        "politeness": 60,
+        "colloquial_language": 40,
+        "ambiguity": 30,
+        "ellipsis": 23,
+        "pragmatic_understanding": 45,
+        "correction_and_disagreement": 28,
+        "explanation": 26,
+        "idioms_and_figurative_language": 15
+      },
+      "peer_reviewer": "audit_mp"
+    }
+  }
+}

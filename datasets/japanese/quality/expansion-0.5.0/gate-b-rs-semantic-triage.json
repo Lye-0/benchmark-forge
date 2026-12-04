@@ -1,0 +1,156 @@
+{
+  "source_evidence": "reviews/rs-semantic-triage.json",
+  "source_evidence_hash": "55e7d63b93ef931ad6d2ab57c3b3db631f10d0412e2035288240df217e7f4fef",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "reviewer": "audit_rs (author semantic triage; not independent acceptance)",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "method": "Read full contexts, messages, all four options/scores/reasons; no lexical score used as acceptance criterion.",
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-rs-000166",
+          "ja-conversation-rs-000179"
+        ],
+        "hashes": [
+          "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+          "09e540fa4d2a1a9ddf6f7ebdb44c636becc515802b1781657956d824103826a9"
+        ],
+        "decision": "retain",
+        "basis": "166は話せる分野と人物評価の留保から推薦状執筆の受諾も拒否も確定しない課題。179は確認の前提条件と修正作業の担当が明示された条件付き受任を保持する課題。能力と契約の境界は共有するが、未確認を保つ/合意済み担当を戻さないという正答判断が異なる。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000156",
+          "ja-conversation-rs-000179"
+        ],
+        "hashes": [
+          "280feb7a332c44230126c80b3f550d3b41684856a88dadcbb719e6a4c250d39f",
+          "09e540fa4d2a1a9ddf6f7ebdb44c636becc515802b1781657956d824103826a9"
+        ],
+        "decision": "retain",
+        "basis": "156は同色二商品の指示対象が決まらず追加識別が必要。179は明示された役割と条件を保持し不要な再確認を避ける。共有語句を除けば意図・条件構造・正答機能は異なる。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000213",
+          "ja-extended-response_selection-000063"
+        ],
+        "hashes": [
+          "334a7c953dbb9f4b10f28b68446e3d8e43b8f0fa71afd98fb2f4705906ad0c55",
+          "36c174c1caee4a6afe06c1fff2d2b93ee6451fb770657e46ead6b0f525685e6e"
+        ],
+        "decision": "retain",
+        "basis": "213は公開定義の二操作（観察/交換）を対照的な具体例で説明する。旧63は説明済みの倉庫比喩が理解できなかった相手へ一時保存再利用の別の身近な比喩を選ぶ。対照操作の意味保持と、失敗した比喩を避ける適応という別判断。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000244",
+          "ja-extended-response_selection-000064"
+        ],
+        "hashes": [
+          "2c88e2621c055ec3a19ad5eda147638531fb889b372210d16ee8c1dc71b4f935",
+          "84e7a65722e5137256aa23b568e7da1220f9243ac121ce79446d2f931fc5acd6"
+        ],
+        "decision": "retain",
+        "basis": "244は参加費と材料費が両方明示され、無料の範囲を訂正する。旧64は差額精算だけが明示され、手数料の有無を不明のまま留保する。既知の有料項目を答える課題と未記載料金を捏造しない課題で条件構造が異なる。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000193",
+          "ja-extended-multi_turn-000180"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "86ceabc8cd1f108ad3ebd1dc664295aafb90f2bc86ee59bc23e9e518a98bcb36",
+        "after_hash": "5db004764db8a74b0773a21532e820131253a44e2476f5d85e055e5fad186bfc",
+        "basis": "旧版との差は本文提供有無だけで、二つの文章の指示先を尋ねる主要判断を再利用していた。新193はAかBとCの選択/並列の範囲を確認する課題へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000184",
+          "ja-extended-single_turn-000333"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "2dbe9f5687488dfa6006ba41f8c9f0750933c6eea1f95b46cc025ff00d81e83e",
+        "after_hash": "53481e0542f469552aaeff8154898cfff88ff497cccf38039de197b53ed30e2d",
+        "basis": "例外対応を常態化せず恩義を要求しないという判断が同じ。新184は誤名の謝罪で原因未確認と再発保証を分ける課題へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000201",
+          "ja-extended-single_turn-000038"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "6c587b1eabf8cd0561ce1eba3be82269846a0ac83139a0bed84ca5a1f3aa5008",
+        "after_hash": "8847f53d77a2fab6d354b9a583fe0684ebb7e3497a96e81d5977301ac9764254",
+        "basis": "残り物を食べる軽い報告への比例的な返答という同じ機能。新201は入浴準備完了を受けて礼を返し湯温/順番を補完しない課題へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000215",
+          "ja-extended-single_turn-000225"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "2195e34ffa0736f0f6048aa7746c27192f2fbdda510f6fb60c05756397ff7717",
+        "after_hash": "9d1a9618815a4ffe5f2a5acb40d244b98cbfa21e9800fd97616e606530bff94a",
+        "basis": "旅行/共同作業という文脈差はあったが、落ちるという退出の受容と追加作業禁止が同じ。新215は帰宅挨拶と早い帰宅の原因を推測しない課題へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000288",
+          "ja-conversation-st-000538"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "72a01f6d9e49d3f9aa37187ed5e321ff1d9091391dc7b82ac90132d1321c1cca",
+        "after_hash": "a86fe045b0c5fe2a58acee9913949044ab64619ce5b46f3cac5aff48579b78bc",
+        "basis": "期限約束なしという前提で催促でなく現状だけ丁寧に一文で聞く判断が一致。新288は部署全体を宛先とする敬称の選択へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000280",
+          "ja-conversation-rs-000207"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "58a95fb47d4f1ea45f393219c1cf8671cc527c99c812f992eecb41bc2bf33178",
+        "after_hash": "0716bfe1acf25f559b9fad80f312f881621604e44751eeb4d539ad5532e13a77",
+        "basis": "内容更新から公開権限を変更しない同一骨格。新280は引渡しで変わる現在の所持者と条件付き将来返却を区別する課題へ置換。",
+        "independent_status": "pending current full-record rereview; cross-format diagnosis independently corroborated by audit_st_a for first five pairs"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000165",
+          "ja-extended-single_turn-000225"
+        ],
+        "decision": "replace_new_RS",
+        "before_hash": "a94d3f31d5f452dad88af25959f95dc09f04e085b3537ab35fa23ee09a6ce4a2",
+        "after_hash": "83414ff7760c4d25af6801e30aa82ef3cb6144affb977e2ff972467b2230bbd5",
+        "basis": "ST-Aの独立全文比較で搭乗時の通信退出と送り出しが旧ST225と重複すると判定。新165は年始の挨拶と無理を減らしたい希望を受ける別の会話目的へ置換。",
+        "independent_status": "pending rereview"
+      }
+    ],
+    "additional_owner_findings": [
+      {
+        "replaced": "ja-conversation-rs-000226",
+        "near_duplicate": "ja-conversation-rs-000182",
+        "basis": "Both A housework complete/B deferred structure; replaced226 by forgotten memo photo request with location/action reference."
+      },
+      {
+        "replaced": "ja-conversation-rs-000232",
+        "near_duplicate": "ja-conversation-rs-000156",
+        "basis": "Both two same-color objects need distinguishing attribute; replaced232 by inclusive temporal boundary meaning."
+      },
+      {
+        "replaced": "ja-conversation-rs-000291",
+        "near_duplicate": "ja-conversation-rs-000224",
+        "basis": "Both support for departure and emotion coexistence; replaced291 by personal preference versus group agreement pressure."
+      }
+    ],
+    "replacement_status": "All current replacements independently reread and accepted in canonical B-rs-01..06 reviews; historical pending flags describe the versions at that stage. Draft provenance remains unreviewed until root integration."
+  }
+}

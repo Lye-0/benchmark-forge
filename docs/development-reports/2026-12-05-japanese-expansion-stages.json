@@ -1,0 +1,287 @@
+{
+  "objective": "10000 actual authored records, staged and independently AI-reviewed",
+  "complete": false,
+  "reached_gate": "B",
+  "software_checks": [
+    {
+      "kind": "software_verification_only",
+      "source": "actual current repository corpus, not synthetic_fixture",
+      "human_review": 0,
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "measurements_seconds": {
+        "automatic_repository_import": 0.546,
+        "reuse_and_hash_verification": 0.005,
+        "quality_aggregation": 0.052,
+        "shared_category_freeze": 0.394,
+        "reproducible_freeze": 0.466,
+        "sqlite_save_set": 0.046,
+        "legacy_api_freeze": 0.163,
+        "fresh_cli_generate": 0.87,
+        "fresh_api_generate": 0.564,
+        "mock_execution": 35.484,
+        "result_aggregation": 0.239,
+        "archive_export": 0.159,
+        "archive_restore": 0.566
+      },
+      "corpus": {
+        "key": "ja-conversation@0.5.0",
+        "count": 1000,
+        "manifest": "manifest.json",
+        "manifest_hash": "64ae8152843b0bbe9d4098411f8ca7c28caa0120c127b8bb7daa1d6888b41934",
+        "schema_version": "1.2.0",
+        "rubric_version": "1.2.0",
+        "publication": "repository",
+        "default": true
+      },
+      "filters": [
+        {
+          "filters": {
+            "types": [
+              "single_turn"
+            ],
+            "categories": [
+              "daily_conversation"
+            ]
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "231d927a0be7a8001ec03c87bac717bec045a97dbd71df548dec3b45a59204bf"
+        },
+        {
+          "filters": {
+            "types": [
+              "single_turn"
+            ],
+            "difficulty_min": 80
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "e4d7aca3e385d018ae93d3614d11ee009e976cf35e14dcabca5245a43edd4bf1"
+        },
+        {
+          "filters": {
+            "types": [
+              "minimal_pair"
+            ]
+          },
+          "logical": 1,
+          "inference": 2,
+          "set_hash": "6cceb449acb5cf238368e68bfe2456410a15a809653584d1a5ca3390336f3f39"
+        },
+        {
+          "filters": {
+            "types": [
+              "response_selection"
+            ]
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "bad68624de2fca72ac2a65e990a42dc39b0ba699643e727977e23ecbead37015"
+        }
+      ],
+      "logical_count": 1000,
+      "inference_cases": 1150,
+      "set_hash": "fb65ca6bffa3c5d4aff8410c475510f4b6b5edd71b70813ba0c717f8106253e9",
+      "sqlite_roundtrip": true,
+      "mock_inferences": 1150,
+      "archive_roundtrip": true,
+      "archive_bytes": 9411468,
+      "total_seconds": 40.783,
+      "peak_rss_kib": 149604,
+      "mock_scoring_states": {
+        "pending": 1000,
+        "scored": 150
+      },
+      "limits": [
+        "This is the audited original1000 development candidate. New9000 and their load checks are not complete.",
+        "Mock-reference verifies software execution and persistence, not target-model conversation ability.",
+        "Free-answer/MinimalPair scoring remains pending without Judge/human evaluations.",
+        "Actual DB, archive and outputs remain outside Git."
+      ]
+    },
+    {
+      "kind": "software_verification_only",
+      "source": "actual current repository corpus, not synthetic_fixture",
+      "human_review": 0,
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "measurements_seconds": {
+        "automatic_repository_import": 1.079,
+        "reuse_and_hash_verification": 0.007,
+        "quality_aggregation": 0.122,
+        "shared_category_freeze": 0.908,
+        "reproducible_freeze": 0.937,
+        "sqlite_save_set": 0.096,
+        "legacy_api_freeze": 0.332,
+        "fresh_cli_generate": 1.96,
+        "fresh_api_generate": 1.079,
+        "mock_execution": 70.066,
+        "result_aggregation": 0.525,
+        "archive_export": 0.416,
+        "archive_restore": 1.178
+      },
+      "corpus": {
+        "key": "ja-conversation@0.5.0",
+        "count": 2000,
+        "manifest": "manifest.json",
+        "manifest_hash": "3c116124e98ba53345e46b64b53e6fe6331c89c7898f5caa4ee04291ce8a116c",
+        "schema_version": "1.2.0",
+        "rubric_version": "1.2.0",
+        "publication": "repository",
+        "default": true
+      },
+      "filters": [
+        {
+          "filters": {
+            "types": [
+              "single_turn"
+            ],
+            "categories": [
+              "daily_conversation"
+            ]
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "5a754a6557b23aa76c48640ca8ecca2a2c11b6428e111c78daf7d8e8713c3fb5"
+        },
+        {
+          "filters": {
+            "types": [
+              "single_turn"
+            ],
+            "difficulty_min": 80
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "a92930b293a422ca6369948f879cf8d40ba53177ce4f29d5208a811d289a4610"
+        },
+        {
+          "filters": {
+            "types": [
+              "minimal_pair"
+            ]
+          },
+          "logical": 1,
+          "inference": 2,
+          "set_hash": "4ceea59a2e0e10441c6fc9b0b1144c06e90fd660f61a2d3b0335a5e574f592af"
+        },
+        {
+          "filters": {
+            "types": [
+              "response_selection"
+            ]
+          },
+          "logical": 1,
+          "inference": 1,
+          "set_hash": "5be7f478ac95272fb3a0ca0c3646d7d712fcfa1ab044b78d69383c0d20ed69c2"
+        }
+      ],
+      "logical_count": 2000,
+      "inference_cases": 2300,
+      "set_hash": "cb92f93748a4ff14feb69510268e4779a924128f56438fbb881b7a5f02427d1b",
+      "sqlite_roundtrip": true,
+      "mock_inferences": 2300,
+      "archive_roundtrip": true,
+      "archive_bytes": 18898420,
+      "total_seconds": 81.223,
+      "peak_rss_kib": 256920,
+      "mock_scoring_states": {
+        "pending": 2000,
+        "scored": 300
+      },
+      "limits": [
+        "Mock software verification only; no target-model/Judge/human evaluation.",
+        "Actual DB/archive/answers remain outside Git."
+      ]
+    },
+    {
+      "kind": "actual-repository-corpus-software-verification",
+      "corpus": {
+        "key": "ja-conversation@0.5.0",
+        "count": 2000,
+        "manifest": "manifest.json",
+        "manifest_hash": "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5",
+        "schema_version": "1.2.0",
+        "rubric_version": "1.2.0",
+        "publication": "repository",
+        "default": true
+      },
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "human_reviewed": 0,
+      "timings_seconds": {
+        "automatic_import": 1.057,
+        "reuse_and_hash_verification": 0.008,
+        "shared_freeze": 0.94,
+        "sqlite_save": 0.097,
+        "legacy_freeze": 0.32,
+        "fresh_cli": 1.93,
+        "fresh_api": 1.139,
+        "restore": 0.961
+      },
+      "logical_count": 2000,
+      "inference_cases": 2300,
+      "mock_inferences": 0,
+      "set_hash": "29c9eb807e4b7247818bce77e73b1fdab2481107d7e21db93bc032526db492ff",
+      "filters": [
+        {
+          "types": [
+            "single_turn"
+          ],
+          "categories": [
+            "daily_conversation"
+          ]
+        },
+        {
+          "types": [
+            "single_turn"
+          ],
+          "difficulty_min": 80
+        },
+        {
+          "types": [
+            "minimal_pair"
+          ]
+        },
+        {
+          "types": [
+            "response_selection"
+          ]
+        }
+      ],
+      "archive_bytes": 8412245,
+      "database_bytes": 17948672,
+      "private_artifacts_retained": false,
+      "passed": true,
+      "total_seconds": 9.767,
+      "scope_note": "Post-gate tag-only correction verification, no additional Mock; prior full Mock record retains its actual manifest hash."
+    }
+  ],
+  "intermediate_regression_checks": [
+    {
+      "scope": "Gate B actual 2000 development candidate; not final 10000 validation",
+      "manifest_hash": "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5",
+      "backend": {
+        "passed": 666,
+        "skipped": 6,
+        "deselected": 1,
+        "seconds": 138.16,
+        "deselected_reason": "The autocrlf fresh-clone test clones committed HEAD; run after this development checkpoint is committed."
+      },
+      "web": {
+        "passed": 46,
+        "typecheck_and_build": "passed"
+      },
+      "e2e": {
+        "full_current_corpus_category_selection": "passed (2000 logical/2300 inference cases)"
+      },
+      "ruff": "passed, 102 files formatted",
+      "mypy": "passed, 49 source files",
+      "credential_artifact_guard": "486 indexed repository files, no known patterns",
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "human_reviewed": 0
+    }
+  ]
+}

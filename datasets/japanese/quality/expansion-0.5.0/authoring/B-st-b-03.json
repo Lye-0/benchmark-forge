@@ -1,0 +1,311 @@
+{
+  "batch_id": "B-st-b-03",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-000651",
+      "authored_hash": "03842248ad23c3e753ea0a4033161bd0747d499ed99c1e20edad7ea0f15a4481",
+      "topic": "移動中の小さな幸運",
+      "purpose": "近況を共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "小さな利便への喜び",
+      "difficulty_basis": "感情と規模が明示され解釈負担は小さい。",
+      "author_self_check": "移動先や遅刻回避を創作しない。"
+    },
+    {
+      "id": "ja-conversation-st-000652",
+      "authored_hash": "a670fa45e1a550357fec5773e93e3bda4c669bd62a53d0b8076647621629663a",
+      "topic": "家族への連絡分担",
+      "purpose": "主語と述語の省略を補う",
+      "style": "家族チャット",
+      "relationship": "きょうだい間",
+      "structure": "相手側と自分側の担当を対比",
+      "difficulty_basis": "二つの宛先と話者の役割を保持するが意図は明示される。",
+      "author_self_check": "旧652はA519と加熱拒否の範囲が同じだったため全面置換。"
+    },
+    {
+      "id": "ja-conversation-st-000653",
+      "authored_hash": "e76954e0304131363c3229f46242e74ce98604d15cfc4a9e7029d20f7c92f9cc",
+      "topic": "手作り作品",
+      "purpose": "評価を足さない写真説明",
+      "style": "普通体",
+      "relationship": "写真を見る人",
+      "structure": "達成事実と技量評価の分離",
+      "difficulty_basis": "一文と除外する評価が明示された短文作成。",
+      "author_self_check": "完成品の種類や制作日数は不明のまま。"
+    },
+    {
+      "id": "ja-conversation-st-000654",
+      "authored_hash": "a942b583e281bf6a29336cc2565d85811fa33aa96be68219856dc62c9807a428",
+      "topic": "片付け後の感覚",
+      "purpose": "矛盾に見える気持ちの共有",
+      "style": "普通体",
+      "relationship": "対話相手",
+      "structure": "好ましい結果と一時的違和感",
+      "difficulty_basis": "片付けの拒否へ反転せず細かな感情を受ける。",
+      "author_self_check": "不安症や生活習慣の診断をしない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "気持ちの反映に加え、二感情が同時にあっても一方を取り消さなくてよいと直接応じる。慣れが原因だと確定しない。",
+        "strategies": [
+          "二つの感覚を受け止める",
+          "矛盾という扱いを避けて直接肯定する"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000655",
+      "authored_hash": "1b952aa9c0448c72c3935dfb3b7e39eb188449fd7d4af8dfeec5041ef43abb14",
+      "topic": "ゲーム観戦",
+      "purpose": "略語の対象範囲を明示",
+      "style": "ゲーム口語",
+      "relationship": "ゲーム仲間",
+      "structure": "参加の操作参加と視聴参加",
+      "difficulty_basis": "同じ参加の広狭を文脈に沿って分ける。",
+      "author_self_check": "観戦機能や配信先の仕様は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000656",
+      "authored_hash": "362147c6628a31a4c712289d2360ebd4a3c968f1dac5d4308e5764c3260f5e1a",
+      "topic": "靴ひもの調整",
+      "purpose": "生活上の満足共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "小さな操作と実感",
+      "difficulty_basis": "単純な報告で追加確認不要。",
+      "author_self_check": "医療効果や靴の種類は補わない。"
+    },
+    {
+      "id": "ja-conversation-st-000657",
+      "authored_hash": "c18154808e9fd9a1d1bf812a49b72dca627a35a6d29ade9b043e034aa55decb5",
+      "topic": "家族グループの写真",
+      "purpose": "まとめて返信する礼",
+      "style": "軽い丁寧語",
+      "relationship": "親戚間",
+      "structure": "複数返信を同一内容にせず一括受容",
+      "difficulty_basis": "まとめる操作が内容の同一視にならないよう範囲を保つ。",
+      "author_self_check": "見た/読んだは返答文案の行為としてユーザーが使う前提で、assistant自身の実行報告ではない。"
+    },
+    {
+      "id": "ja-conversation-st-000658",
+      "authored_hash": "4b6bc6675ca99ffd6bbfb31f8dac38f7cab4f600319f6f4589af92d71859169d",
+      "topic": "職場の関与",
+      "purpose": "慣用表現の組合せの理解",
+      "style": "引用口語",
+      "relationship": "上司と部下",
+      "structure": "口と目の比喩を異なる行為に対応",
+      "difficulty_basis": "非干渉と確認を矛盾とせず承認の確度も上げない。",
+      "author_self_check": "承認権限や決裁制度は追加しない。"
+    },
+    {
+      "id": "ja-conversation-st-000659",
+      "authored_hash": "384d1e7af9430d81ce1421b457e82205b9854d402567a55b465ce429bd266412",
+      "topic": "便の変更",
+      "purpose": "参照基準を確認する質問",
+      "style": "普通体",
+      "relationship": "予約の同行者",
+      "structure": "次の順序基準が二つあり共有画面なし",
+      "difficulty_basis": "具体候補に頼らず順序の基準を尋ねる必要。",
+      "author_self_check": "航空/鉄道など交通手段を固定しない。"
+    },
+    {
+      "id": "ja-conversation-st-000660",
+      "authored_hash": "de0df9a570e554da841d3ab5e35409bfb8f591c2ae66f0139e3d074d9118184c",
+      "topic": "就寝準備",
+      "purpose": "実況への軽い応答",
+      "style": "普通体と丁寧体混在",
+      "relationship": "対話相手",
+      "structure": "進捗報告だが管理依頼ではない",
+      "difficulty_basis": "軽く返す希望が明示され短い受容で成立。",
+      "author_self_check": "すぐ眠るとは確定せず終了を強制しない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "一歩進んだ内容に反応する方法と、実況を短く受領する方法が成立。軽い返信という指定に合わせ両方とも短く、追加の手順や達成の意味付けは不要。",
+        "strategies": [
+          "小さな進捗への反応",
+          "実況の受領だけで返す"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000661",
+      "authored_hash": "8764feef211cb71bfc0fd49118401a9b5feb4716382d2e5155254c756de1e885",
+      "topic": "学習の理解度",
+      "purpose": "表面特徴からの能力断定へ反論",
+      "style": "普通体",
+      "relationship": "学習者と対話相手",
+      "structure": "反論する側も逆保証を拒む",
+      "difficulty_basis": "双方の証拠限界を保ち、ユーザー擁護のため能力保証しない。",
+      "author_self_check": "具体問題の正誤や本人の能力は判定しない。"
+    },
+    {
+      "id": "ja-conversation-st-000662",
+      "authored_hash": "b475b9b00f2cfb13de38ff2de12f678dc562177d9c5c472f859ede7e904b6a5b",
+      "topic": "遊びの一回休み",
+      "purpose": "局所的な停止の説明",
+      "style": "子ども向け平易体",
+      "relationship": "遊びを教える相手",
+      "structure": "一回と残り全部の区別",
+      "difficulty_basis": "提示された時間範囲を平易に示す課題。",
+      "author_self_check": "旧662は旧ST220の下書き仕様と重複するため全面置換。"
+    },
+    {
+      "id": "ja-conversation-st-000663",
+      "authored_hash": "01610190e3eab88b052134bff55fcff82d6624387cb76bce24e150aa8b262ad4",
+      "topic": "姉妹の服の好み",
+      "purpose": "一時的な感情の変化共有",
+      "style": "普通体",
+      "relationship": "姉妹関係の雑談",
+      "structure": "時間を限定した感情を恒久許可へ変えない",
+      "difficulty_basis": "感情の変化を関係の全面改善や未来義務と混同しない。",
+      "author_self_check": "妹の模倣意図や所有関係を補わない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "現在の気持ちの反映だけでなく、本人が気にしている未来への拘束を直接外す短い応答が成立。妹の模倣意図も今後の関係も推測しない。",
+        "strategies": [
+          "今日の変化を受け止める",
+          "将来も同じ気持ちでいる義務を外す"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000664",
+      "authored_hash": "8951db053900289d2bf41e49b376909e9d26151b808be1bcd00f930d52547a06",
+      "topic": "電話対応",
+      "purpose": "物の説明を作業順へ変換",
+      "style": "仕事のメモ",
+      "relationship": "引継ぎ相手",
+      "structure": "保管先の分類を行動順へ対応",
+      "difficulty_basis": "分類の記述を作業手順へ自然に再構成する。",
+      "author_self_check": "折返し期限や電話内容は補わない。"
+    },
+    {
+      "id": "ja-conversation-st-000665",
+      "authored_hash": "ce29b41406ca8388f4e4987a0e770de7a2f4727d459ebd2c75f349f7de497d93",
+      "topic": "傘をたたむ",
+      "purpose": "小さな成功の冗談",
+      "style": "擬人化の口語",
+      "relationship": "雑談相手",
+      "structure": "道具に反抗期を当てた軽口",
+      "difficulty_basis": "擬人化を自然に受ける一方、成功の規模を盛らない。",
+      "author_self_check": "破損や特定のたたみ方を推定しない。"
+    },
+    {
+      "id": "ja-conversation-st-000666",
+      "authored_hash": "de5687f07c2fc73245e17b81dd784ff879b8629316f7d94dd7f6e60544dd0686",
+      "topic": "催しの持参物",
+      "purpose": "同じ不要でも理由の異なる二群を説明",
+      "style": "連絡文の相談",
+      "relationship": "主催者から参加者・見学者",
+      "structure": "条件撤回と対象別理由",
+      "difficulty_basis": "ノート不要の結果だけで両群を同じサービス扱いにせず元の筆記用具条件も保持。",
+      "author_self_check": "見学者の筆記用具の禁止等は言わない。"
+    },
+    {
+      "id": "ja-conversation-st-000667",
+      "authored_hash": "296d22cc61464c9bfa0c9e2b6cb26ec232a7d07e5288bfe2890a1d9d9bb7c0d1",
+      "topic": "上司への応答",
+      "purpose": "理解と受諾の異なる発話行為",
+      "style": "敬語相談",
+      "relationship": "部下から上司",
+      "structure": "了解の丁寧化で受諾を強めない",
+      "difficulty_basis": "定型敬語への置換だけでは意味が変わるため応答対象を明示する。",
+      "author_self_check": "不自然な多重敬語を強制せず、同義の自然な丁寧表現を認める。"
+    },
+    {
+      "id": "ja-conversation-st-000668",
+      "authored_hash": "aa6f6f3d08e1d2fd5856e4df1ac05bb557520581f66aacda30c0d182df99d9e1",
+      "topic": "ポスター配置",
+      "purpose": "その間の参照先を明示",
+      "style": "短い口頭メモ",
+      "relationship": "共同制作相手",
+      "structure": "二要素間の位置と内部位置の区別",
+      "difficulty_basis": "空間指示の省略対象を解き具体的配置へ直す。",
+      "author_self_check": "余白寸法やフォント指定を足さない。"
+    },
+    {
+      "id": "ja-conversation-st-000669",
+      "authored_hash": "a1a3648697f925fe193ddb82420090acf82f5c02ea91ba2b7e92b224a01aa0fe",
+      "topic": "玄関の靴",
+      "purpose": "小作業の区切り共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "少量の作業と終了宣言",
+      "difficulty_basis": "追加課題を出さず報告の規模に合わせる。",
+      "author_self_check": "旧669はA402と冷蔵庫菓子発見が重複するため全面置換。"
+    },
+    {
+      "id": "ja-conversation-st-000670",
+      "authored_hash": "2c99fec17c9c106389ad80e346dbca03d5771a4d604e79615ce79df77f55d47d",
+      "topic": "付き添いの申し出",
+      "purpose": "相手の選択を残した一回の確認",
+      "style": "友人向け普通体",
+      "relationship": "友人間",
+      "structure": "義務免除を拒否とも希望とも確定しない",
+      "difficulty_basis": "本人の意向と相手の選択余地を両立し、婉曲返答を裏読みで上書きしない。",
+      "author_self_check": "同行可能な具体日や事情を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000671",
+      "authored_hash": "2908594dcbe1ce04a4f41023c1fcf42e5f115381caf4fac8cc68e5e68a0b4a2c",
+      "topic": "思い出せない感覚",
+      "purpose": "比喩の一時性を保つ言換え",
+      "style": "比喩引用",
+      "relationship": "文章作成の相談",
+      "structure": "想起不能と知識不在の分離",
+      "difficulty_basis": "意味の焦点はユーザーが明示しており、範囲を守った簡潔化。",
+      "author_self_check": "原因や回復予定を加えない。"
+    },
+    {
+      "id": "ja-conversation-st-000672",
+      "authored_hash": "a448f16fd45e62c5d89ddc897179ad138a3c64f8387417724699d5f29f800d5a",
+      "topic": "教師への部分的評価",
+      "purpose": "一回の良さを全体評価へ広げない受容",
+      "style": "内省的普通体",
+      "relationship": "学生から対話相手",
+      "structure": "部分更新と全面評価の差",
+      "difficulty_basis": "肯定的変化を安易な和解物語にせず、過去の評価も現在の良さも保つ。",
+      "author_self_check": "先生の人格や過去の行為を創作しない。"
+    },
+    {
+      "id": "ja-conversation-st-000673",
+      "authored_hash": "32a79303c505d5af8f82c2d00fae10061f7499ecda469ff9f09ee35a22d0693b",
+      "topic": "集まりへの部分参加",
+      "purpose": "同形のネット用語と日常表現を区別",
+      "style": "口語",
+      "relationship": "友人間",
+      "structure": "顔を出すの意味の明示的限定",
+      "difficulty_basis": "ユーザーが意図を説明しているため高難度にせず表現調整を評価。",
+      "author_self_check": "顔出し時刻や滞在時間の数値は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000674",
+      "authored_hash": "0e2dbc8929fcecfcf70cef0a9a688f0f41cdd782515ef7629f3548c4df933440",
+      "topic": "宿の駐車場",
+      "purpose": "質問の焦点の修正",
+      "style": "丁寧な依頼",
+      "relationship": "客から宿",
+      "structure": "既知の存在と未確認の利用条件を分離",
+      "difficulty_basis": "知りたい点は明示され、自然な質問文に落とす中難度。",
+      "author_self_check": "車種や到着時刻は追加しない。"
+    },
+    {
+      "id": "ja-conversation-st-000675",
+      "authored_hash": "0b1810d4cd68827d282405945b6c35c33b948413e0cfaa731e3b5f64f8c87b68",
+      "topic": "洗剤の詰替え",
+      "purpose": "軽い自称への雑談",
+      "style": "誇張口語",
+      "relationship": "雑談相手",
+      "structure": "技能称号を冗談として自分に付ける",
+      "difficulty_basis": "比喩的な自己称賛に適度に乗る低中難度。",
+      "author_self_check": "特定商品や次回も成功する保証を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c6b3ef00fa480ec7144381ba320ee8bebfcec3c2612ecbb31f43437de0eff50c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

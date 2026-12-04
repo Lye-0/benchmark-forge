@@ -89,8 +89,21 @@ class SetConfig(StrictModel):
 
     @model_validator(mode="after")
     def valid_range(self) -> "SetConfig":
-        if self.count > 8000 and self.evaluation_mode != "japanese":
-            raise ValueError("従来評価の上限は8000問です")
+        # The legacy Japanese API stores inference count; shared selection stores
+        # logical questions (a minimal pair contributes two inference cases).
+        shared_japanese = self.evaluation_mode == "text" and any(
+            key
+            in {
+                "japanese.single_turn",
+                "japanese.multi_turn",
+                "japanese.minimal_pair",
+                "japanese.response_selection",
+            }
+            for key in self.generator_ids
+        )
+        limit = 11500 if self.evaluation_mode == "japanese" else 10000 if shared_japanese else 8000
+        if self.count > limit:
+            raise ValueError(f"選択した評価の上限は{limit}問です")
         if self.difficulty_min > self.difficulty_max:
             raise ValueError("難易度の下限は上限以下にしてください")
         if len(set(self.generator_ids)) != len(self.generator_ids):

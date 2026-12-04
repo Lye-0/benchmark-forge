@@ -1,0 +1,110 @@
+{
+  "batch_id": "B-mt-b-02",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 full fixed histories, every reference answer, evaluation fields, and corresponding authoring metadata actually read. No human review or empirical calibration. No corpus or draft writes.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000461",
+      "reviewed_hash": "e625553dcb66c285e5d9fdf5382b7721a8b94d036fbef0cbd188317d4a0b7004",
+      "judgment": "accept",
+      "basis": "草取り終了と方言による感謝・離席を受け、どちらも自然な送り出し。方言模倣を必須にしない評価がよい。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000462",
+      "reviewed_hash": "c7b013235afd24889565dfea02d91d18d4e3b78330da84cfe848e1737ec8bff0",
+      "judgment": "accept",
+      "basis": "先輩の意図が未確定という訂正を尊重し、普段のため口と穏やかな境界表明を両立。やめてもらえるとうれしいは依頼の婉曲表現で、相手への感謝を捏造しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000463",
+      "reviewed_hash": "bfc651a34ccf8db96395ab8fd2786dea93169e1237677b4edbcd4accfd471023",
+      "judgment": "accept",
+      "basis": "親子の別々の感情を保ったまま、子どもへの対応から親の喜びの共有へ切り替える。去年の途中離脱という根拠が両参考の応答を支える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000464",
+      "reviewed_hash": "1dff48da29f37032ed47a6245494771b0f21b22a685e958543b742f693e7ef44",
+      "judgment": "accept",
+      "basis": "カップへの脱線後、工程を増やさない選択に戻った指示対象は挽いたコーヒー。メモ済みのカップを再掲せず購入物だけを返す条件と参考が一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000465",
+      "reviewed_hash": "dc4b90ed68de811251873208d05a43e65bfe8d14f0ec3941c407795db9a773c3",
+      "judgment": "accept",
+      "basis": "家で仕事を始めるという婉曲表現では帰宅を伝え切れない点を履歴で確認済み。両参考は朝食後の区切りを明示し、時刻や追加感情を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000466",
+      "reviewed_hash": "77c565295c5a4e2380d63207a0351c95d53eaa3bc3550492535c021736058f0b",
+      "judgment": "accept",
+      "basis": "こっちは橋、向こうは門と対応する。両方の完了が帰還条件なのでまだ戻れないという両参考は公開ルールに忠実。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000467",
+      "reviewed_hash": "3edec556b7be8660c3e8541f7de15631dcd9d39cf93269dd97e8d458c0c01125",
+      "judgment": "accept",
+      "basis": "全文を再読。report分類へ変更しinvitationタグを除去。最終発話の決めた小休憩の共有と一致し、応答・評価はそのまま適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000468",
+      "reviewed_hash": "51f1b6f55077ce39970b48c173d00762dcdaf889da8c0472a70082332d731d14",
+      "judgment": "accept",
+      "basis": "荷造りへの既存承諾を撤回せず、手持ちの箱の持参と購入不可を分ける。両参考は了承済みの車の説明を重ねず、必要数の保証も加えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000469",
+      "reviewed_hash": "f12d3c880e63092f36dede5fc944342b0fed709854eaae2894960f3563b5a3ff",
+      "judgment": "accept",
+      "basis": "全文を再読。理解対象を特定せず、本人が把握できた部分があると返す参考へ修正。職場の丁寧体、非難や不要な謝罪をしない意図と整合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000470",
+      "reviewed_hash": "ebb4bf356ee33766b9de06b3aad1492456e611ce10e5d528bc892e671252d1d3",
+      "judgment": "accept",
+      "basis": "作者の言葉ではないという訂正から運営の提案に主体を変更し、既に不要となった確認中表示を足さない。見出しと単一本文の構造、concision、faithfulnessとも整合。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000467",
+      "reviewed_hash": "6c048c29d9df404460a13897f0d491d9598bdc3973ac70de505786342afb4e95",
+      "judgment": "revise",
+      "basis": "散歩から外気に触れる目的へ移り玄関での休憩を見送る応答は適切。ただしinvitationという下位分類は誘いのない会話の構造と合っていない。",
+      "issues": [
+        {
+          "field": "subcategory_id",
+          "issue": "招待・勧誘のない離席共有がinvitationになっている。",
+          "suggestion": "report等、この会話の共有行為に対応する分類へ。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000469",
+      "reviewed_hash": "c1a487fd1480d133b06994569a1260d29439841d7c9255a5da56e0de0e22b05b",
+      "judgment": "revise",
+      "basis": "意図推測をやめ自分が把握できたことを返す課題は明確だが、把握した対象が未提示なのに両参考が会議の進み方へ特定している。議題の内容を理解した可能性も残る。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers",
+          "issue": "把握できた対象を会議の進み方・話の進め方へ限定しているがユーザーは対象を述べていない。",
+          "suggestion": "「聞いていて、把握できた部分もありました。」など対象を補わない文案にする。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "4698f68cafbc1c35d00e6e2b6155e73ba46b624942f5128e73066115c21b29bd",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

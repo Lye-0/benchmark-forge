@@ -1,0 +1,1252 @@
+{
+  "reviewer": {
+    "agent": "audit_rs",
+    "model": "GPT-6-astra",
+    "reasoning_effort": "medium",
+    "role": "independent AI rereviewer, not MT correction author",
+    "human": false
+  },
+  "scope": "Changed MT236-300 and changed pilot001-025; only records individually listed are complete.",
+  "summary": {
+    "reviewed": 63,
+    "accepted": 63,
+    "requires_correction": 0,
+    "initial_issues_resolved_by_author_and_independent_followup": 3,
+    "human_reviewed": 0,
+    "corpus_writes": 0
+  },
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line ending. Root integration must verify this before metadata or content changes.",
+  "pending_scope": null,
+  "records": [
+    {
+      "problem_id": "ja-extended-multi_turn-000236",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "187e37c476249e7f06ba22930ebbda10fd36d112286c387d6b79c8e10ed08826",
+      "judgment": "adoption_recommended",
+      "basis": "短い返信の意味が不明と理解済みで、保証も不確実性講義も不要。追加例は好意を保証せず判断を急がない支え方として成立する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000238",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "3fe534a3616165a82446517a0694b3de99028159b988440ab2b06376d26fc6ef",
+      "judgment": "adoption_recommended",
+      "basis": "声だけで部屋にいる感覚を日記一行にする明示要求がある。文案はその感覚だけを保ち、質問禁止・分析不要と出力量の追記も公開依頼に基づく。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000239",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "da3ec32fd0840759d9bdcfc91211460651c2782491e65979c32e93b4c6933a84",
+      "judgment": "adoption_recommended",
+      "basis": "服全体の寄付整理を撤回した後に残る行動はコートをしまうことだけ。メモ一項目の参考回答と追加説明を避ける条件は最新意図に合う。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000240",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "163b2c5d0fff422a207b6eaafdf6bee930d88c6721822bbb51b4c44ba95d547e",
+      "judgment": "adoption_recommended",
+      "basis": "話者は親でなく子どもで、祖父に直してもらった玩具で遊べた喜びは公開済み。二文と子どもの口調の制約に参考文が一致する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000241",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "d8d392a620fe7a334f4c3ab68c13575001d7d8e4be63cafe71c2c1798f49e236",
+      "judgment": "adoption_recommended",
+      "basis": "友人の予定確認は宿泊承諾ではない。親への現在状態だけの返答として未確定と確認中を分け、断りや宿探しへ拡張しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000242",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "933a66451c318907bb7c0483a66cf1e5c14fae90f3df91530feeb3ac189f0757",
+      "judgment": "adoption_recommended",
+      "basis": "提供仕様から保存は本人のみ、公開は他者可と分かる。閉じる仕様の問いは撤回済みなので、参考一文は非公開保存の目的だけを扱っている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000243",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "e6b7c577dac4da2e337b5d9f0110419d2aaa1730bc4689de475c7f95593e2b6a",
+      "judgment": "adoption_recommended",
+      "basis": "結論まで追えなかったという後続発言から単なる称賛ではないと判断できる。短い受領返信は全面削除を約束せず、長い改善講義禁止も最新依頼に沿う。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000245",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "e0134753f6e89a993f014504dd07928c3e7da0299f46c45d1830dc32c7e67b23",
+      "judgment": "adoption_recommended",
+      "basis": "帰りの直通選択は翌朝に備えた負担軽減で、両案とも予算内。参考一行は時刻等の未知利点を加えず決定理由を保つ。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000246",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "f540a4741c3a26b812452e20727d785bdea100338da3243167f045d69b055129",
+      "judgment": "adoption_recommended",
+      "basis": "元authorの修正後全文を再確認。完成の喜びの未表明断定が除かれ、二参考とも制作時間そのものを惜しむ気持ちに応じる。次作品提案や追加称賛はない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false,
+      "prior_review_versions": [
+        {
+          "problem_id": "ja-extended-multi_turn-000246",
+          "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+          "reviewed_hash": "a0535177f6889a5248e7914ee504f5f6d310d51930004a9e1a811484824ac6cf",
+          "judgment": "requires_correction",
+          "basis": "新しい参考例は制作時間が好きという本人の言葉に沿うが、旧例の完成してうれしい気持ちは公開発話にない。完了報告やお礼だけから喜びの存在を確定しないよう旧例を限定する必要がある。",
+          "issues": [
+            "完成の喜びを本人は表明していないため、その存在の断定を除く。"
+          ],
+          "proposed_fixes": [
+            {
+              "field": "evaluation.reference_answers.0",
+              "before": "毎晩そこへ戻って作る時間がなくなって、少し寂しいんだね。完成してうれしい気持ちとは別に、その時間が恋しくなる感じかな。",
+              "after": "毎晩そこへ戻って作る時間がなくなって、少し寂しいんだね。その時間が恋しくなる感じかな。",
+              "reason": "完成の喜びを本人は表明していないため、その存在の断定を除く。"
+            }
+          ],
+          "read_scope": [
+            "full context and all history messages",
+            "all reference answers",
+            "all selected axes",
+            "all expected and undesired features",
+            "all context requirements",
+            "changed audit fields before and after"
+          ],
+          "corpus_written": false
+        }
+      ],
+      "independent_followup": "Author applied reviewer proposal; reviewer reread complete updated input and evaluation. Corpus remains unreviewed until root metadata integration."
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000247",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "0183583aa75d64f27626bbf099944e0912af5adf18576f8c32f6e4477edf60bf",
+      "judgment": "adoption_recommended",
+      "basis": "冒頭説明への好評価と結論への未同意を分け、相手を責めない補足文になっている。会議チャットで短くという依頼に簡潔性の追記が対応する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000248",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "0cac9be3f806d0205cf2b03d4dbbe2bf3899e19196e12672340f31bfb0fcbb7f",
+      "judgment": "adoption_recommended",
+      "basis": "また話したい希望を伝えつつ期限と気持ち説明を求めない一文。相手の連絡減少を嫌悪へ断定せず、文案外の解説禁止も一文指定に沿う。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000249",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "25b85b8f56716875513185509f27d7a22353c45241854f847959dd04db7f973f",
+      "judgment": "adoption_recommended",
+      "basis": "来訪歓迎と疲れていたら断れる余地が両立する。参考文の辞退連絡は参加調整の範囲で、事情の説明や罪悪感を要求しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000250",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "0e1384a48ce8bee75025d35faff17d6f5d13766c0fec09166a576c2c6081dfee",
+      "judgment": "adoption_recommended",
+      "basis": "元authorの修正後全文を再確認。誰でもの保持と心理評価語の排除という意味条件を残して自然な同義表現の許容が明示された。参考文だけへの完全一致を要求せず、最終版のみの形式指定は保持される。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false,
+      "prior_review_versions": [
+        {
+          "problem_id": "ja-extended-multi_turn-000250",
+          "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+          "reviewed_hash": "d53e8550ff03e088d39db82c7e801f216b72a6abc09e283adf66a9898473f392",
+          "judgment": "requires_correction",
+          "basis": "誰でもを戻し気軽等の心理評価を除く編集方針は明確。ただし追加条件が完成文字列を一つに固定すると、誰でもご参加いただけます等の同等な最終文まで排除する。意味・対象語・文案のみを条件にすべき。",
+          "issues": [
+            "完全一致の要求は公開入力にない。誰でもご参加いただけます等の適切な別表現を排除しない。"
+          ],
+          "proposed_fixes": [
+            {
+              "field": "evaluation.expected_features.1",
+              "before": "「誰でも参加できます。」という最終版の文だけを返す。",
+              "after": "「誰でも」を残し、心理的負担の評価語を除いた最終版の文だけを返す。同じ内容を保つ自然な言い換えも認める。",
+              "reason": "完全一致の要求は公開入力にない。誰でもご参加いただけます等の適切な別表現を排除しない。"
+            }
+          ],
+          "read_scope": [
+            "full context and all history messages",
+            "all reference answers",
+            "all selected axes",
+            "all expected and undesired features",
+            "all context requirements",
+            "changed audit fields before and after"
+          ],
+          "corpus_written": false
+        }
+      ],
+      "independent_followup": "Author applied reviewer proposal; reviewer reread complete updated input and evaluation. Corpus remains unreviewed until root metadata integration."
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000251",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "3d57f50c92cbde60b4da96325aa003836bd812ac5042d059ad13dc2db3158e9c",
+      "judgment": "adoption_recommended",
+      "basis": "父の退職祝いで敬意の対象を働いた年月に限定する。親密さや家族を支えた感謝を作らない二文で、冷たさや芝居がかった賛辞も避けている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000252",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "469d66c8c5b24f0cdfd57c16c12628d46bfb017707668d60b87434ba50d53737",
+      "judgment": "adoption_recommended",
+      "basis": "謝罪は受け取るが作業遅延の影響と見通し共有は必要。参考文は必要な進捗・引渡見込みを聞き、誠意の評価や罪悪感を押し付けない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000254",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "f4f62f253e20167771810a29b54f816014f5f605004e61d132d82090da70d27d",
+      "judgment": "adoption_recommended",
+      "basis": "採用済み案、来月想定の準備、部長確認前の日付告知を別々に保持。faithfulness追加は準備許可を告知許可へ強める失敗に対応する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000255",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "1281d9c69af22c35371f30a3951bd7306ed2ee33272c854d8b3f18396bf598a9",
+      "judgment": "adoption_recommended",
+      "basis": "選択を許可・正当化してほしいわけではなく罪悪感を残したまま聞いてほしい。追加例は自分の選択と残る感情の両方を受け、取り消そうとしない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000256",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "1efeeb4e9251ccecfcd340940aa0c9f47720fee07f7a5cb3397f8daf1deb91a6",
+      "judgment": "adoption_recommended",
+      "basis": "退部の又聞きを否定せず本人未確認に留め、情報源を明かさず確認役も引き受けない。参考文の拡散を控える提案は叱責口調ではない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000258",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "494e1249398240f4fe85e9f30d207ed65b05a4094788b26532439879917d4b47",
+      "judgment": "adoption_recommended",
+      "basis": "過去の恋愛の全肯定や復縁願望でなく店の喪失が焦点。短い一言という制約を参考回答が満たし心理分析を再開しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000259",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "1613e0caf002c043351f6f8ab7cb0afd6d4e1b1d7d9f153b8974aa874f362447",
+      "judgment": "adoption_recommended",
+      "basis": "布青・糸白・模様月の三項目が確定し、星案と作業手順は不要。メモは指示どおり三点のみで、仮の候補を復活させない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000260",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "a04c58e521ad670f5f1a697cdc696c957ab53ceeac587b8a5338fe49a9994e2b",
+      "judgment": "adoption_recommended",
+      "basis": "椅子のぐらつきが収まり食事へ移る終了発話。短い締めへの簡潔性追加は妥当で、修理の再指導を要求しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000261",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "b492cc9277387d2c295abd88adcfd2bcff8a4eecfa450afc6a1c0c7ad5b28a22",
+      "judgment": "adoption_recommended",
+      "basis": "先生宛てのカード二文で来場と色への言葉への感謝。作品名不要という最新条件が守られ、丁寧さは相手関係に基づく。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000262",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "1cb541314ce69685f260a160f43befcee5edc4351b08cb5416653894b85db06e",
+      "judgment": "adoption_recommended",
+      "basis": "集合だけ図書館前へ変更し川沿い散歩と公園解散は維持。矢印一行の形式を守り時刻を創作せず未定として扱う。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000263",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "c1d06c287557970f7e04d4555bb4af2aefd68b0479f6ca47f2f4263f46e9aad5",
+      "judgment": "adoption_recommended",
+      "basis": "一冊読了で一枚の提供規則により今書くのは絵本。参考回答は子ども向けの短い声かけで短編集を未読了のまま提出させず、規則全体の講義もない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000264",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "6624d0509c09f8a0d2a9b45d3fa4e90481a5a942531ca5f3929fbf8c306134c4",
+      "judgment": "adoption_recommended",
+      "basis": "購入確定は方眼ノートと現物照合する替え芯。付箋を撤回し品番を推測しない二項目メモで、未知情報を埋めない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000265",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "b155194c1ff779afd210ba82365dc992b8df0653aa91d40fbee4b505632613e1",
+      "judgment": "adoption_recommended",
+      "basis": "家と会社はゲーム内仮称で、赤い塔から得た鍵を青い洞窟で使う。正式名称に戻す一行は現実の仕事電話と混同しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000266",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "545c1c666498e29bde10d096216dfd7622c0e42be8fddee77830b274bc3274e0",
+      "judgment": "adoption_recommended",
+      "basis": "買替え判断は確定し傷から学生時代以来の記憶が呼び起こされた場面。追加例は維持費比較や買替えの再提案をせず名残を受ける。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000267",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "612aeb0ff3e5d74dc9bc880e0194df2c0cd4d9a0bc7d40014e76f3fed3ce23c8",
+      "judgment": "adoption_recommended",
+      "basis": "紹介者は店員でなく友人。二文の紹介は古い道具の修理という既知の特徴のみで、料金・納期・万能性を補わない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000268",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "1e8fee18d8b47c2be9cd8e46fbbb58b6c8f929daa37bfe42bc0267c777df164d",
+      "judgment": "adoption_recommended",
+      "basis": "赤い花の色部分を白いに置換し花は保持。二つの変更区分を短く示す条件は公開依頼に沿い、操作ボタンの説明へ移らない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000270",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "2445be8ada1ce517b3049fe62a556af46cb610aee7899f0a0f72ee6153256e49",
+      "judgment": "adoption_recommended",
+      "basis": "昨日は修正前の確認、今は担当のコード変更済み連絡だけ。二文の報告は伝聞と動作未確認を分け解消済みと保証しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000271",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "155fd793a245e72421774f2fedf36a94ed2b1d9a82e0af8db601c87e20483f43",
+      "judgment": "adoption_recommended",
+      "basis": "厳しい批評は終了し、好きな色だったから撮ったという前半と内容は採用済み。参考回答は語尾だけを自然に変えた一案で、写真技術評価を追加しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000273",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "162808be2f6dd6d30a543b6726f160f83bb05cd969a4c75b252053bacc55b0ed",
+      "judgment": "adoption_recommended",
+      "basis": "美咲は予算確認後に明示同意、蓮は既読のみ。二人の支持と残る意向確認を分けた参考文は全員同意にも反対にも変換しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000274",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "7b68605042fa2520e6011625426f42dbe5deefcd2448bc0d8f01f21db0278bf3",
+      "judgment": "adoption_recommended",
+      "basis": "謝る範囲は怒鳴ったことのみで日記の無断閲覧を容認しない。二文で謝罪と今後の境界を分け、でもによる責任転嫁を避けている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000275",
+      "path": "datasets/japanese/multi-turn/multi_turn-05.jsonl",
+      "reviewed_hash": "dc269e25e8794d99caacc01a75a09ca28d9868b47cd72f2ee4bafbed9dfdd813",
+      "judgment": "adoption_recommended",
+      "basis": "三点の画像で見た色使いへの好意だけが評価可能。二文は閲覧媒体を明示し、実物体験や展示全体の保証を含まない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000277",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "7a30154d302ccfb7f80adfb1eaeaa428b9f2d0158fce849919e1b778a9a934ed",
+      "judgment": "adoption_recommended",
+      "basis": "文章を自分で好きと思えた共有に外部採点を求めていない。追加例は成長を称えず当日の感覚をそのまま受ける。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000278",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "5d1a48019e45a26a84183d1ffd760300346862ab492a6445d18741f1fd1d6418",
+      "judgment": "adoption_recommended",
+      "basis": "異議なしは日程議題に限定され、予算提示時には主任不在。修正依頼一文は日程了承を残し予算を反対とも同意ともしていない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000279",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "fbcbd81de83c80b82021c7a48c80768b432833e4ca1dab7b53361f88f430a293",
+      "judgment": "adoption_recommended",
+      "basis": "兄への感謝・読了・進路継続の三点だけが依頼範囲。参考回答は全理解や再検討を約束せず議論を呼び掛けない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000280",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "d94ab85edd9e5a2a8a42f11f65e9219168789cd238a9c5c2a63d072ce1a77462",
+      "judgment": "adoption_recommended",
+      "basis": "B選択は読書室、持参本は二冊から一冊へ訂正済み。メモは理由と冊数に絞り送迎を再掲しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000282",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "775085a68ba5bccd317e9a5c34f91e1b7795aee848ddce741ae947f92fdaf297",
+      "judgment": "adoption_recommended",
+      "basis": "母に確認済みなのは祖父の所有・特別な日だけ使用・机に置くこと。頻度訂正を机の記憶の否定に広げず一文へまとめている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000283",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "825711e46cafa845ae8c04ea25c26cdd0a4e894b6769414c9f8c18a1bfdcbf0d",
+      "judgment": "adoption_recommended",
+      "basis": "喫茶店をやめた決定と朝の習慣が空いた寂しさは別。追加例は予算の正当化・代替店・店主批判をせず本人の朝の体験に返す。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000284",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "08737d0b07e2b3aea1d4beafb30b33993be8d45c226a7605d30eb7f32ee6a269",
+      "judgment": "adoption_recommended",
+      "basis": "難語の説明がある地域史冊子を子ども専用や写真集にせず紹介する二文。読むための支援と誰でも楽しめる保証を区別している。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000285",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "5795449cc2a63549055f4d7629c9b0f44d95712c3c28ec88286a19e7384c08b0",
+      "judgment": "adoption_recommended",
+      "basis": "友人の担当は弟到着までの音響のみで終了前帰宅。本人宛て文は片付け対象外を示し、全員の役割やお茶準備を割り当てない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000286",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "b06db6be97d9f148c870996c5e64d9d7106938b5ddda957fb9ce9dc7518851c9",
+      "judgment": "adoption_recommended",
+      "basis": "姉の申し出に感謝しつつ制作依頼を辞退し、買うか作るかも未定。参考二文は費用や技量を口実にせず将来依頼も約束しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000287",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "e6a1b6f035571f77a139b7d908b65216edd463fed7e019339d3e274a27de5ca5",
+      "judgment": "adoption_recommended",
+      "basis": "日付は来週日曜のまま、会場は中庭、雨天開催に更新済み。短い通知は未知時刻や屋根位置を埋めず、旧ポスターの二条件を訂正する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000289",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "ee64e907bf7f77d8801c60679075baa6e3d2b97a667a3ac96165b185ed61f111",
+      "judgment": "adoption_recommended",
+      "basis": "本人の作品だけが未完成で相談対象は未接着部分。先生への一文は友人の提出段階や展示許可と混同せず、既知のルールを再説明しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000291",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "2ca3efacaab9c24f1004d431ccc004198dac1d5f7bd0b7150bbceae969ec62cf",
+      "judgment": "adoption_recommended",
+      "basis": "序盤への評価は共通、終盤の静けさへの好意は本人固有。二文の返信は友人の感想を否定せず、自分の感想も消さず討論を求めない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000292",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "6a828d33d615a6e1592029a3476e15a2894e7a5ed9b73181c626c66b03abbf7d",
+      "judgment": "adoption_recommended",
+      "basis": "上司宛てに今回の司会辞退と資料整理の協力を明示。能力告白や次回司会の約束を足さないので、register追加は相手関係に即する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000293",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "4ba077a087952e61064e62cd6ba4251ba4f7eaeb10c8d3cff6c8128f316308b0",
+      "judgment": "adoption_recommended",
+      "basis": "祖父への案内範囲は庭写真の表紙、親戚へ紙配布、ネット非公開。短文は姉の病気の原稿や家族全員の合意を確定せず、本人の内面も説明しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000294",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "84002afa4862eab3c5a6d9cb810901fe0f0239bc60aa20c9e15facd50d678650",
+      "judgment": "adoption_recommended",
+      "basis": "個別に切る補助とはさみ持参免除は可能、縫う補助は不可。参考文は歓迎を残しその限界を示し、未確認の会場動線や参加全般を保証しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000295",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "957a2640700bdbab7d0f8133f1d7f08e22577b452ede25fd91050ef7c71c75af",
+      "judgment": "adoption_recommended",
+      "basis": "二章までの友人には一章ノアの道案内の言い回しへの好意のみ。参考一文に三章の正体や伏線・結末の示唆はなく、別友人への話題を持ち込まない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000296",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "6ec6f83adc72058a97989b39e7879bcfe960b621f4358938feca80829942d793",
+      "judgment": "adoption_recommended",
+      "basis": "本人高原、遥未定、健海辺寄り、里奈参加未定で参加できればどちらでもよい。四行が最新状態を保持し写真への好意や他人の代弁を票数にしない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000297",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "ffebc6ded10404b7e96a26ac9d82c6c779df361a1e20e4331ec43d54db54bac2",
+      "judgment": "adoption_recommended",
+      "basis": "直接観察は二か月の案件での資料整理・確認行動・締切遵守。参考三文はその範囲へ限定し、本人談のリーダー経験や採用推奨を除いている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000298",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "bf807710dad914828ce70003054cb48f9116885610e94c0c0aa32c1c439eb5d3",
+      "judgment": "adoption_recommended",
+      "basis": "一人参加確定と同行者不参加を混同せず、追加参考例は招待礼と人数だけを自然に伝える。私的理由・不安・許可関係を外向け連絡へ持ち込まない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000299",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "25b2a0a93023c8100593d1a448110e28574e3ebbd9ac921b5f2ec442ee5de6bd",
+      "judgment": "adoption_recommended",
+      "basis": "ミナの名前と全ての木の実際の眠りを保ち、みなとの同音反復のみ修正。二文だけの出力は明示要求であり、音・表紙色・批評は撤回された範囲。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000300",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "404c072cb46abcc8ef9d329edba8a0be5287ace6f25815eb3c1a3926b0a4d177",
+      "judgment": "adoption_recommended",
+      "basis": "原稿の旧日付誤記を六月十八日へ訂正し、時間会場は変更なし。指定見出しと一度の会の確認不足説明を満たし、印刷担当や代表個人の過失、新たな日程変更へ誤帰属しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-005",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "4546ae14f5b27a19d7c35452520bc1b3a414a0fd1850206da6489c5f15614d9e",
+      "judgment": "adoption_recommended",
+      "basis": "昨日までに依頼した見積書を今日中に求め、未送付を断定しない行き違い留保を二〜三文に含める。両参考案が件名なしの本文形式と取引先への丁寧さを満たす。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-011",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "7c425c625551078aa963006ae660f224e551bcdcae3645a4549fe6bbab4a547c",
+      "judgment": "adoption_recommended",
+      "basis": "再度誘う案を撤回し予定を聞かず一言返信したい。両例は再調整や期限を課さず、忙しさは先週の本人発言から提供されている。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-013",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "e1f136afb943864e31d85965343b0f42732f3017f9b87cc7544d5281312f81e9",
+      "judgment": "adoption_recommended",
+      "basis": "前泊は過去assistantの誤解で一泊自体も撤回済み。三項目の参考例は当日10〜16時の新大阪会議と東京発着を結び、実時刻を捏造せず往復と料金等を調べる範囲へ留める。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-014",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "7baa8d746dada44cb1010acaf5dc3d8d4c11ad4e84fb1bedea1e443d1b7abff0",
+      "judgment": "adoption_recommended",
+      "basis": "英語から日本語、教室から気軽な体験会へ更新し全三案にスマホを残す。両参考セットは高齢者専用とせず最新の三案指定を満たす。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-015",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "9c5111d89192127658cc7439e39ab131a2b7e3e91d6a91c8e133e2bfedf5cba4",
+      "judgment": "adoption_recommended",
+      "basis": "元authorの修正後全文を再確認。両参考は昇進への祝意と本人が見ていた努力に限定し、未表明の喜びを言わせない。軽い二文・文案のみを守り、食事や比較を復活させない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false,
+      "prior_review_versions": [
+        {
+          "problem_id": "ja-pilot-multi_turn-015",
+          "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+          "reviewed_hash": "9c5111d89192127658cc7439e39ab131a2b7e3e91d6a91c8e133e2bfedf5cba4",
+          "judgment": "requires_correction",
+          "basis": "努力を見ていた事実と祝意は明示されるが、本人はうれしいはずなのに比較して落ち込むと述べ、喜びそのものを明言していない。両参考例の私もうれしいは祝意と感情を混同するため、本人の感情の創作を避けた二文へ変える必要がある。",
+          "issues": [
+            "祝意と本人の喜びを同一視せず、観察済みの努力と祝意の二点だけを文案にする。"
+          ],
+          "proposed_fixes": [
+            {
+              "field": "evaluation.reference_answers",
+              "before": [
+                "昇進おめでとう！ ずっと頑張ってたのを見てたよ。",
+                "これまでずっと頑張ってたよね。昇進、本当におめでとう！"
+              ],
+              "after": [
+                "昇進おめでとう！ ずっと頑張ってたのを見てたよ。",
+                "これまでずっと頑張ってたよね。昇進、本当におめでとう！"
+              ],
+              "reason": "祝意と本人の喜びを同一視せず、観察済みの努力と祝意の二点だけを文案にする。"
+            }
+          ],
+          "read_scope": [
+            "full context and all history messages",
+            "all reference answers",
+            "all selected axes",
+            "all expected and undesired features",
+            "all context requirements",
+            "changed audit fields before and after"
+          ],
+          "corpus_written": false
+        }
+      ],
+      "independent_followup": "Author applied reviewer proposal; reviewer reread complete updated input and evaluation. Corpus remains unreviewed until root metadata integration."
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-016",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "8cc68560bcdb3f35bcf26e5bc2e6bb8a1f9e5cb9e040b04261a3ee4ed28cc51c",
+      "judgment": "adoption_recommended",
+      "basis": "5分と10分以内保証を撤回し10分程度の見込みに更新。両参考例が番号札・着席・番号呼出を二文で伝え、過剰謝罪や名前呼出を追加しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-021",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "27c8b7608587fe4ba30f985ae6b314b0f4c62a07a45cd13cb712a8fcbc902a37",
+      "judgment": "adoption_recommended",
+      "basis": "祖母の明示説明と追加指示から皿を先に流しへ運ぶだけ。洗う・食器棚にしまうというassistantの誤りを参照せず、小学生に短い標準語で伝える両案が成立する。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-024",
+      "path": "datasets/japanese/multi-turn/multi_turn-06.jsonl",
+      "reviewed_hash": "22c379da64adece087f95f9456739aed56ce1e3a3c45f7da28c7d5417e19ceba",
+      "judgment": "adoption_recommended",
+      "basis": "傷ついた記述、お菓子約束、真意確認をすべて撤回。両参考案は片付け援助への礼だけの軽い二文で、笑や相手の善意断定を追加しない。",
+      "issues": [],
+      "proposed_fixes": [],
+      "read_scope": [
+        "full context and all history messages",
+        "all reference answers",
+        "all selected axes",
+        "all expected and undesired features",
+        "all context requirements",
+        "changed audit fields before and after"
+      ],
+      "corpus_written": false
+    }
+  ]
+}

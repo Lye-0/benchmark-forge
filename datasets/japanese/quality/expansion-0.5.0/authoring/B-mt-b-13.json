@@ -1,0 +1,76 @@
+{
+  "batch_id": "B-mt-b-13",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000539",
+      "authored_hash": "fc013d39127b5b379050d37345cace5bf5595ed9c0be9db327b408005f482fec",
+      "topic": "図書室の受付練習",
+      "purpose": "役割切替と動作の未完了を保持",
+      "style": "利用者の自然な丁寧体",
+      "relationship": "受付係と利用者のロールプレイ",
+      "structure": "場所の曖昧さ→設定補足→受取の未知規則→確認案の修正→利用者役再開→動作進行の制限→確認場面",
+      "difficulty_basis": "公開設定、試した台詞、講評、再開後の役割を分け、予定された動作を完了へ進めず次の自然な発話を作る。",
+      "author_self_check": "33発言のメタ会話は受付の設定や対処方針を更新する。未知の図書制度は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000540",
+      "authored_hash": "98a88ac632b668bdf207a62ebc9572263b13829888045919d4ff25b3eb25fde1",
+      "topic": "一応の控えめ表現",
+      "purpose": "事実と自信の程度を分けた修正",
+      "style": "文章相談の丁寧体",
+      "relationship": "書き手と相談相手",
+      "structure": "語の一般解釈→本人の実態→誤解を避ける改稿",
+      "difficulty_basis": "一般的な含意より本人の実態を優先して慎重さだけ残す。",
+      "author_self_check": "二時間という長さを完全な理解の証拠にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000541",
+      "authored_hash": "03ba13cd05f54145e19826fb41adee8e88824b5d24d5ec379bb9d49c7c254056",
+      "topic": "洗濯機への拍手",
+      "purpose": "家族と生まれた即興の冗談",
+      "style": "気軽な口語",
+      "relationship": "日常の話し相手",
+      "structure": "偶然の拍手→ねぎらいの解釈→家族の同調と式典の見立て",
+      "difficulty_basis": "洗濯の手順ではなく一緒に生まれた小さな冗談を受ける低負荷。",
+      "author_self_check": "家族の内心や実際の表彰制度を補わない。旧541は516との構造類似指摘により全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-000542",
+      "authored_hash": "2a68d2695f12e6b9aa8260ff6f31109e531ffd293f50b26e2b0957479297af39",
+      "topic": "駅の出口変更",
+      "purpose": "途中状態の正確な連絡",
+      "style": "短い友人連絡",
+      "relationship": "待ち合わせる友人",
+      "structure": "当初場所→相手の場所→移動開始→到着前の報告",
+      "difficulty_basis": "予定変更を実行完了とせず、分かる進捗だけ伝える。",
+      "author_self_check": "謝罪禁止の一般論でなく今回の指定に従う。"
+    },
+    {
+      "id": "ja-conversation-mt-000543",
+      "authored_hash": "d9dd539519768fa0cc2307fbd7999f15012db9fff9a6f6ff56273dc68a497102",
+      "topic": "日記の書き出しの反復",
+      "purpose": "改善でなく言葉遊びの共同制作",
+      "style": "軽いタイトル案",
+      "relationship": "日記を書く人と雑談相手",
+      "structure": "反復の発見→改善提案の否定→笑い→見出し遊び",
+      "difficulty_basis": "改善不要を創作提案の拒否と混同せず、現在の遊びの依頼へ応じる。",
+      "author_self_check": "特定の見出しへの完全一致を要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000541",
+      "before_hash": "5fd663b5d3bc63b28d1a30967f3e2b3c2acc933d3b92cd220432fa57fae1e518",
+      "after_hash": "03ba13cd05f54145e19826fb41adee8e88824b5d24d5ec379bb9d49c7c254056",
+      "reason": "独立レビューで516と代替飲食物への満足の構成が近いと指摘され、洗濯機への拍手から家族との即興の式典という別の会話機能へ全面改稿。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "2623e6bbeb6fdbac9ae6b3c2a4422eba530ff90c0d190b1135b8e7bf1b004784",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

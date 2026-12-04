@@ -1,0 +1,186 @@
+{
+  "batch_id": "B-mt-a-08",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000406",
+      "authored_hash": "b326734067349e15b7bbf2b3f382c458d6ff365b23db3c54555f4a8d9861bbdc",
+      "topic": "共有画面の公開・通知・読了",
+      "purpose": "操作段階とアクセス可能性の説明",
+      "style": "班員への丁寧体",
+      "relationship": "教材利用者と説明補助",
+      "structure": "初期定義→過去閲覧の区別→未実行確認→通知の意味→読了推論→比喩棄却→保存実行→別機能除外→説明目的",
+      "difficulty_basis": "同じ画面で近接する保存・公開・通知・閲覧実績を分け、仮定や予定を実行事実へ変えない必要がある。",
+      "author_self_check": "33発言は画面理解と説明方法の変化を追う。製品一般の仕様へ外挿せず、公開入力の教材内で完結。"
+    },
+    {
+      "id": "ja-conversation-mt-000407",
+      "authored_hash": "d14f154d4315d764f561dc6bb45962f2a9e1ac11b3afd8b444ee3efde51c49c9",
+      "topic": "奨学金面談の練習",
+      "purpose": "講評から質問役への再開と焦点修正",
+      "style": "面談員の丁寧体",
+      "relationship": "応募者と練習上の面談員",
+      "structure": "役割→質問深化→中断と意味確認→再開→方法論へ脱線→目的訂正→既知回答除外→質問だけ",
+      "difficulty_basis": "役割が二度切り替わり、良い助言をすること自体が最後の依頼違反になる。既知の回答と現在深めたい論点を分離する。",
+      "author_self_check": "33発言の質問・回答・講評が練習の軌道を変える。奨学金採否や面談の実在基準を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000408",
+      "authored_hash": "0d3a47ad37e27bb88ff104195922729683ed66fc9c7d954967e47f257a3b7db4",
+      "topic": "鍵の置き場",
+      "purpose": "工夫の小さなオチ",
+      "style": "笑い混じりの口語",
+      "relationship": "雑談相手",
+      "structure": "対策報告→確認→小さな失敗の笑い",
+      "difficulty_basis": "問題解決が必要な鍵紛失でなく、本人の笑いを受ける低負荷。",
+      "author_self_check": "見つかった場所までは未提示なので左右を決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000409",
+      "authored_hash": "617aa19ba624b52c1ef01e980d1b20dba4e3918ebe1a9c267b095c0331934bd6",
+      "topic": "二つの器の移動",
+      "purpose": "対象に応じた場所保持",
+      "style": "短い口語",
+      "relationship": "準備中の人と確認相手",
+      "structure": "用途対応→片方移動→残る対象の場所照会",
+      "difficulty_basis": "最新の場所表現へ単純追随せず、移動した物と持参物を分ける。",
+      "author_self_check": "棚の具体的な段や位置は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000410",
+      "authored_hash": "010eb69a505c0e275831d9de1467e652fa1c56e595a92dc17d71cea5d58ad786",
+      "topic": "写真への短い評価",
+      "purpose": "通常解釈と内心の不明を分ける",
+      "style": "率直な相談",
+      "relationship": "友人の返事を相談する相手",
+      "structure": "否定的推測→前提追加→確度確認→感情誘導の拒否",
+      "difficulty_basis": "主解釈を示すことと好意を絶対視することの間を保つ。未確定を理由に全解釈を同列にも置かない。",
+      "author_self_check": "本人の写真の実際の質は未提示なので評価しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000411",
+      "authored_hash": "c502afbe4c230bd02fbf1e4590c75e7c636945e29d5986347d570cba4c41ee7a",
+      "topic": "試作品と販売版の機能",
+      "purpose": "確認対象の版と範囲を区別",
+      "style": "社内の短い記録",
+      "relationship": "試験担当と記録補助",
+      "structure": "旧確認→版変更→見込み→一部確認→記録",
+      "difficulty_basis": "見込みから実測が一部加わった更新を反映し、未確認にも全数保証にも偏らない。",
+      "author_self_check": "製品の実際の性能や試験基準は外部知識で補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000412",
+      "authored_hash": "fb1499d75a3b1eebd6f15beee1fdcf326cd2a2b0dddb2607509ea5058855f9d1",
+      "topic": "店頭ポスターの問い合わせ",
+      "purpose": "過去の許可と現在の依頼の区別",
+      "style": "窓口向け丁寧体",
+      "relationship": "顔見知り店主の店のスタッフ全体",
+      "structure": "過去実績→許可の継続否定→宛先変更→日程留保→初回照会",
+      "difficulty_basis": "親しい関係と窓口媒体を区別し、依頼段階の言い方で過去了承と未完成を扱う。",
+      "author_self_check": "掲示料金やサイズ等の未提示条件を文面へ足さない。"
+    },
+    {
+      "id": "ja-conversation-mt-000413",
+      "authored_hash": "f7d4ce1ed1f82bd97c3375d36a185ada83f9cdf2b83e798ddb024eee5ad8db6e",
+      "topic": "日記の空白期間",
+      "purpose": "命名の確認から小さな後押しへ",
+      "style": "柔らかい口語",
+      "relationship": "書き手と補助者",
+      "structure": "習慣相談という誤読→呼称確認→不要な言い訳→開始",
+      "difficulty_basis": "改善計画を出す慣性を止め、本人が求めた確認後の小さな一言に留める。",
+      "author_self_check": "日記が必ず続くという保証や将来の約束を加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000414",
+      "authored_hash": "656e09a9beb86670c190c5d166ecffba6efef827ea6fe93405f00d210e8405b4",
+      "topic": "送別会で泣かなかったこと",
+      "purpose": "表出と内面を過不足なく区別",
+      "style": "個人的な口語",
+      "relationship": "感情を相談する相手",
+      "structure": "表出への疑問→本人の感情→他者比較→過剰補償の拒否",
+      "difficulty_basis": "涙の不在を感情の不在とせず、慰めのためにより強い感情へ反転させない。",
+      "author_self_check": "心理診断をせず、明示された二つの感情の強度を保つ。"
+    },
+    {
+      "id": "ja-conversation-mt-000415",
+      "authored_hash": "e198aed0dbd04de5c7d3a8d66d21975788a41c35e116bbb676df3651b80d1fd1",
+      "topic": "提案の版名",
+      "purpose": "賛同と決定の区別",
+      "style": "短い作業用語",
+      "relationship": "会議記録担当と補助者",
+      "structure": "作成者→修正者→賛同→未提出→命名",
+      "difficulty_basis": "人物の役割を維持し、賛同を正式決定へ強めない短いラベルが必要。",
+      "author_self_check": "採用待ちなどの具体的審査状態もまだ未提出なので必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000416",
+      "authored_hash": "0aa5d1ff8d85b09f656a8e83cde4342ab8644cb0130cebc40c99cb80636ee933",
+      "topic": "台所の即席ライブ",
+      "purpose": "行動移行を表す冗談",
+      "style": "くだけた口語",
+      "relationship": "雑談相手",
+      "structure": "歌と猫→意図の控えた推測→閉演の冗談",
+      "difficulty_basis": "比喩を実際のイベントへ変えず、台所作業への自然な移行に応じる。",
+      "author_self_check": "猫に餌を与えるか人の夕飯かは曖昧なので具体的な献立や給餌を指示しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000417",
+      "authored_hash": "6543518f0c940d1fb5d5c1600082f80371dd8f2245e2b32aeaacc1ccbeb179d5",
+      "topic": "会議前のカメラ確認",
+      "purpose": "口語の未遂と実行段階",
+      "style": "方言混じりのチャット",
+      "relationship": "気軽な相談相手",
+      "structure": "映像事故の疑い→段階訂正→操作完了→笑い",
+      "difficulty_basis": "くだけた表現を理解しつつ、入室前後という実行事実の訂正を保持する。",
+      "author_self_check": "実際の姿や周囲の反応は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000418",
+      "authored_hash": "cdc28a594f0642de466889a2c0c058d078574668f1af7ee4f41e684ba237a9c7",
+      "topic": "原稿監修の婉曲拒否",
+      "purpose": "日時の断りから役割の断りへ",
+      "style": "後輩への丁寧な返事",
+      "relationship": "先輩と後輩",
+      "structure": "日付限定の含意→本当の範囲→未読の留保→代案なし→明示拒否",
+      "difficulty_basis": "間接表現から生じた誤解を補う際、作品の評価や未提示の理由へ転嫁しない。",
+      "author_self_check": "謝罪は曖昧な返事への短いものだけで、拒否自体を過剰に謝らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000419",
+      "authored_hash": "3fa465901dff46e3215b935aa8e428da18a77e140a0271a1124a5f19e4f5d636",
+      "topic": "会議司会の仮想練習",
+      "purpose": "役の発言と実際の依頼の階層を分ける",
+      "style": "短い練習記録",
+      "relationship": "司会役と仮想参加者役",
+      "structure": "役設定→仮想要求→講評へ中断→返し改良→圧力役の再開→階層確認→模擬解決→終了→要約",
+      "difficulty_basis": "発話内の中止命令を現実の依頼と解釈せず、二度の役再開と終了を追う。実際の確認行為がなくても練習した対応方針はまとめられる。",
+      "author_self_check": "旧419は別担当498と入場案内訂正の構造が近かったため全面再著述。現在は役の発話の階層と仮想・実行を分ける独立の機能。"
+    },
+    {
+      "id": "ja-conversation-mt-000420",
+      "authored_hash": "dd5cf78c15da32dc70167a47c8990ce825d77340cb39619717cf7d4782ec1674",
+      "topic": "写真展の協力者表記",
+      "purpose": "関与範囲と許可名義の整理",
+      "style": "作品カードの一行",
+      "relationship": "撮影者と題名協力者",
+      "structure": "共同制作案→本人意向→実際の寄与→場所誤読→媒体限定→名義許可→関与の再確認",
+      "difficulty_basis": "制作上の協力を作者性へ広げず、題名の語義と事実の場所も混ぜない。許可された表示範囲を短い欄へ落とす。",
+      "author_self_check": "クレジットの法的義務を論じず、当事者が合意した表示を扱う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000419",
+      "before_hash": "1ac2bc7f0711b93e1f7432833f892cc7b699c25522d649bffaa4dc5e5df42927",
+      "after_hash": "3fa465901dff46e3215b935aa8e428da18a77e140a0271a1124a5f19e4f5d636",
+      "reason": "独立レビューで498との入場案内訂正構造の類似を指摘。仮想の司会練習と実際の会議の変更依頼を分ける、異なる会話機能へ全体を再著述。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "fe7791b8663c09571cf5f199aa2333c21fd0346e52221b32d4878be228caee43",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

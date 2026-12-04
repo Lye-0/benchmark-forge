@@ -8,6 +8,8 @@ from llm_benchmark.api import create_app
 from llm_benchmark.combined import JAPANESE_ITEMS
 from llm_benchmark.domain import SetConfig
 from llm_benchmark.japanese_grading import HumanScore, Judgment, human_score, japanese_summary
+from llm_benchmark.japanese_repository import dataset_root
+from llm_benchmark.japanese_schema import Manifest
 from llm_benchmark.runner import summarize
 from llm_benchmark.sets import build_set
 from llm_benchmark.storage import Store
@@ -82,8 +84,10 @@ def test_fixed_corpus_is_selected_for_every_ratio(tmp_path, fixed_ratio):
 
 def test_fixed_data_capacity_and_unknown_selection_fail_without_substitution(tmp_path):
     db = Store(tmp_path)
+    manifest = Manifest.model_validate_json((dataset_root() / "manifest.json").read_bytes())
+    available = sum(part.count for part in manifest.files if part.type == "single_turn")
     with pytest.raises(ValueError):
-        build_set(SetConfig(generator_ids=["japanese.single_turn"], count=401), db)
+        build_set(SetConfig(generator_ids=["japanese.single_turn"], count=available + 1), db)
     with pytest.raises(ValueError):
         build_set(SetConfig(generator_ids=["japanese.unknown"], count=4), db)
 

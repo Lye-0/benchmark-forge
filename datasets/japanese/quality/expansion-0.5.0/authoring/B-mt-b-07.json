@@ -1,0 +1,76 @@
+{
+  "batch_id": "B-mt-b-07",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000501",
+      "authored_hash": "eefe7c642f364ea220ff6ac028bc7d426e5d2e3e723af3d5db779044bb4ff73c",
+      "topic": "自作ゲームの入場説明",
+      "purpose": "必要条件と追加条件を平易に分ける",
+      "style": "参加者に向けた短い説明",
+      "relationship": "制作者と参加者",
+      "structure": "必要と義務の区別から例外の統合へ",
+      "difficulty_basis": "必要条件・選択の自由・全員への禁止を別々に保持し、後出し条件で説明を修復する。",
+      "author_self_check": "実在ゲームの知識不要。参考の三文形式は唯一解にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000502",
+      "authored_hash": "7013cc9a582eed3dab8b1b895f25de7e6cd59843cfd9ed9cfee71cf6e83f1ccd",
+      "topic": "休日の時間感覚",
+      "purpose": "満足した近況の締め",
+      "style": "くだけた報告調",
+      "relationship": "雑談相手",
+      "structure": "早起きの得→予定外の昼寝→肯定的な着地",
+      "difficulty_basis": "予定のずれを自動的に問題化せず本人の結論へ調子を合わせる。",
+      "author_self_check": "活動の成果や健康効果を新たに保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000503",
+      "authored_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+      "topic": "小説人物ごとの知識",
+      "purpose": "読者の情報を人物へ漏らさない台詞修復",
+      "style": "人物の直接話法",
+      "relationship": "祖父の妹から孫ナオへ",
+      "structure": "情報の非対称→作者の飛躍指摘→受渡しへ変更→台詞再修復",
+      "difficulty_basis": "読者・預かり手・受取人の知識を分離し、親族関係と情報源を変えずに自然な台詞を作る。",
+      "author_self_check": "祖父の妹が孫に合わせておじいちゃんと呼ぶ自然な用法を許容する。誤りは親族関係や情報源そのものを変える場合に限定。"
+    },
+    {
+      "id": "ja-conversation-mt-000504",
+      "authored_hash": "35ef9cf0c16e29caeb0c2d5fc8855a57996f53d2eac6f3e2e7d614d7492dfebd",
+      "topic": "同居家族の独立後",
+      "purpose": "変化の気づきと笑いを受ける",
+      "style": "親しみある普通体",
+      "relationship": "雑談相手",
+      "structure": "生活の差分→過大な感情解釈を否定→小さな実験→笑い",
+      "difficulty_basis": "寂しさの定型へ引き戻さず、途中の修正を経た現在の軽さに合わせる。",
+      "author_self_check": "栄養効果や弟の健康状態を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000505",
+      "authored_hash": "8eb60accabfa1b874a2c3534d09401d564052e12f29b9cb147aafd0237a076ef",
+      "topic": "隣人への荷物のお礼",
+      "purpose": "敬語の向きと社会的距離の調整",
+      "style": "柔らかい丁寧体",
+      "relationship": "挨拶程度の隣人",
+      "structure": "敬語の修正→距離感調整→感謝対象追加→将来依頼を除外",
+      "difficulty_basis": "敬語の修正を受け入れつつ、追加された事実と依頼にしない配慮を自然な文に統合する。",
+      "author_self_check": "お礼の贈り物など未提示の行為を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000503",
+      "before_hash": "6e975c320cc3eb9e12a75a8ffd0c10c744ed6c83dd10cc1664313833ae93212b",
+      "after_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+      "reason": "独立レビュー後、聞き手基準のおじいちゃんを不当に除外しない条件へ。参考はあなたのおじいちゃんで対象を明示。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "2fb6d55f54c5da18c10209e705e4a2803445dbdbf16151c10d9772de0c66ac91",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

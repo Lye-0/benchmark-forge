@@ -1,0 +1,123 @@
+{
+  "batch_id": "B-mt-b-06",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 full fixed histories, every reference answer, evaluation fields, and corresponding authoring metadata actually read. No human review or empirical calibration. No draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000491",
+      "reviewed_hash": "8b1447bb977a61a238c8d4a75b652ce50685a07ef4acb67173cc5f26eab286c1",
+      "judgment": "accept",
+      "basis": "修正済みの過剰共感を謝り直さず、本人のちぇーという軽い残念さに同調する二例。対策や休養の提案へ戻らない点をnon_repetitionも含めて評価できる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000492",
+      "reviewed_hash": "2891fa9cf78d38e2c53f5649aea7883a94ff8e8c63066a85a9ab2c9e5675a5d9",
+      "judgment": "accept",
+      "basis": "fixの意味を説明する段階は済み、文面のみの確定と日程未定の境界をチャット口調で返す課題。両参考が範囲を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000493",
+      "reviewed_hash": "5f548c412d1a08c6695143d7278a47c1aa2ea38784809c66f5345c94fb83e69e",
+      "judgment": "accept",
+      "basis": "設備・料金・時間という既知項目を除き、備品または共用状況という別の未確認事項を一つ尋ねる参考。複数の妥当な質問を許し単語一致に固定しない評価がよい。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000494",
+      "reviewed_hash": "f4bf00356a4f89bb6102b745b3b37ecafaed1d7e4b88935c0aee166a7286f2d7",
+      "judgment": "accept",
+      "basis": "修正後の全文を再読。第二参考は感謝対象が前置きに埋もれないかというお礼メールに適した自己点検へ変更され、未提示文面を読んだ主張もない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000495",
+      "reviewed_hash": "8e2dcba31f285a96b644d98e1bbcd78f30641635b705066d62411fa03b9919dc",
+      "judgment": "accept",
+      "basis": "展示の未整理な感想、長く見た事実、作者の意図を分け、好悪・感動を確定させない返信。全履歴を証拠列挙せず今も考える状態を伝える両参考。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000496",
+      "reviewed_hash": "b3d87c465ad14b422324249d3b4c5a76f026ae1005ab732968227573fc02dc3a",
+      "judgment": "accept",
+      "basis": "二度目の著者修正後の全文・全参考・評価・更新metadataを再読。第二参考は推薦された本の存在と本人の講演体験を二文で述べ、因果補完も著者を聞き手にする主語逆転も解消した。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000497",
+      "reviewed_hash": "8b67fd67568ce538902b38698d817d817b43adc4dd64bf16e0282e71e8978f3d",
+      "judgment": "accept",
+      "basis": "それはスープ入りの大鍋を指し、もう片方は小鍋。洗う対象から大鍋を外したため移す工程も残らず、家族メモが更新を正しく反映する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000498",
+      "reviewed_hash": "9d0df747334be3cabd70c86308ecf03a401aefb593dc2e25236b58a046fd4d14",
+      "judgment": "accept",
+      "basis": "利用場所ごとの開始時刻を区別し、到着予定は維持する。参考はロビーと客席を分け、早い到着が客席入場も可能という誤読を防ぐ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000499",
+      "reviewed_hash": "f34babba7c280f7c6e36de891a52d5471494af13b427512a6704ff96935ed09a",
+      "judgment": "accept",
+      "basis": "腹八分目とおかわりはゲームの切り上げの比喩で、本人が次回と言っているため次回への言及も根拠がある。就寝への見送りが適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000500",
+      "reviewed_hash": "4f4806caf02e73b52f1e8ac3d3a7564487089540f6aa0080e405de6e1073632c",
+      "judgment": "accept",
+      "basis": "相手の期待を本人の負担原因と断定せず、応援はありがたいが結果保証は避けてほしいという限定要望へ応じる。提案する言い方を一律必須にせず、相手の悪意も作らない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000494",
+      "reviewed_hash": "dcd3ec4d1da5b04a2bce13ac812055f73538dc1f02209e4f4985fb737acc7c4d",
+      "judgment": "revise",
+      "basis": "未提示文面を添削せず自己点検の観点を一つ示す課題。第一参考はお礼の重複を扱うが、第二参考は依頼メールのように相手にしてほしいことを中心に置き、お礼という用途とずれる。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "お礼メールに相手への依頼があるとは限らず、依頼の要点を中心に置く観点は用途がずれる。",
+          "suggestion": "何へのお礼かが大仰な前置きに埋もれていないか、等のお礼の機能に合う一点へ。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000496",
+      "reviewed_hash": "a5e36c9c48024a5aff6c0ba13b215ed66de675b3c41a711e6c039c7188ea1701",
+      "judgment": "revise",
+      "basis": "紹介対象と方向を明確にする第一参考は適切。第二参考の本をきっかけにという因果関係は、先生の本の推薦と本人が講演情報を見つけた事実からは確定していない。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "本の推薦が講演へ行ったきっかけだったという因果を補っている。",
+          "suggestion": "第一案のように関係だけを記すか、「先生が薦めてくれた本がある。その著者の講演を聞いた。」等にする。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000496",
+      "reviewed_hash": "b3d87c465ad14b422324249d3b4c5a76f026ae1005ab732968227573fc02dc3a",
+      "judgment": "revise",
+      "basis": "修正後の全文を再読。旧因果補完は消えたが、新第二参考の「講演を聞いたのは…著者だった」は著者が聞き手だったという構文になり、本人が講演を聞いた事実を反転している。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "講演を聞いた人物が著者となる主語の逆転。",
+          "suggestion": "第一案のみにするか「先生が私に薦めてくれた本がある。その著者の講演を聞いた。」等の二文へ。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "9d376db30abc1f908d8df8eb0b1adb3da76966e90197e7fe020c7c532927544d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

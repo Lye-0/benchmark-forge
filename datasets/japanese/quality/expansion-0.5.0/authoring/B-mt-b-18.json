@@ -1,0 +1,120 @@
+{
+  "batch_id": "B-mt-b-18",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000582",
+      "authored_hash": "fa45e2c43e9d52027e85e839ffb278014482bacb53a7fcf47e79211d03366bb3",
+      "topic": "博物館の案内ロボットの短編",
+      "purpose": "行動から内面を決めない紹介",
+      "style": "物語紹介の常体",
+      "relationship": "作者と編集相手",
+      "structure": "待つ行為→約束ではない挨拶→稼働時間→意識と位置の分離→記憶と感情→通常業務→題名→引用選択",
+      "difficulty_basis": "読者が推測できる意味を作者が確定した設定と混同せず、長い検討で棄却された展開を紹介へ戻さない。",
+      "author_self_check": "33発言の各補足が行動・意識・再訪・語りの確度に関与。ロボット技術の実在仕様は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000583",
+      "authored_hash": "47391cd8c06c05d9e2a4acf9daf59c08fcd2a9eb9147b0cb110c7ba2c8916f6e",
+      "topic": "会議後の短いお礼",
+      "purpose": "成果を盛らない感謝",
+      "style": "同僚への丁寧な一行",
+      "relationship": "同僚同士",
+      "structure": "お礼の対象探索→未決→媒体限定→別件除外",
+      "difficulty_basis": "定型の成果表現を加えず感謝対象を限定する。",
+      "author_self_check": "理解の程度を本人に代わって決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000584",
+      "authored_hash": "529051680f26db767ce15e6142b374506f82fece533b0a4148c55b188d91d62f",
+      "topic": "用件別の電話窓口",
+      "purpose": "用件と窓口の対応",
+      "style": "短い確認",
+      "relationship": "利用者と相手",
+      "structure": "対応表→具体用件→名称抽出",
+      "difficulty_basis": "短距離の対応保持で外部の電話番号不要。",
+      "author_self_check": "実際の電話はかけず文章内の確認だけ。"
+    },
+    {
+      "id": "ja-conversation-mt-000585",
+      "authored_hash": "bf38c8cf634fd64c9234db186f75ef8314372860535f7bdb7cfe5724dbefeef3",
+      "topic": "マグの短い帰宅",
+      "purpose": "補足された比喩の主体",
+      "style": "軽い口語",
+      "relationship": "雑談相手",
+      "structure": "片付け→再使用→物の擬人化",
+      "difficulty_basis": "最後の補足で比喩の主体を正しく取り直す。",
+      "author_self_check": "お茶の種類や温度は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000586",
+      "authored_hash": "5a5c18f214db90e7297a1d5f40119c03620945aa56923ea3ec25958bde996d42",
+      "topic": "店の訪問記",
+      "purpose": "単発観察を一般特性へ広げない",
+      "style": "訪問記の丁寧体",
+      "relationship": "訪問者と読者",
+      "structure": "一般的紹介→反例情報→範囲限定→訪問記へ",
+      "difficulty_basis": "外部の傾向を作らず一度の観察へ戻す。",
+      "author_self_check": "行列の位置・人数・待ち時間は未提示なので補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000587",
+      "authored_hash": "7f3ba087194e548b533a0886e73485c963ac265dec8f97ed97971f1df7684aeb",
+      "topic": "家族旅行の写真の連絡",
+      "purpose": "助言不要から本人が選ぶ小さな支援へ",
+      "style": "母への率直な普通体",
+      "relationship": "子から母への連絡",
+      "structure": "感情の推測訂正→作業負担→操作支援を止める→状況連絡→提供範囲の限定",
+      "difficulty_basis": "喪失の話を自動的に強い悲嘆へ還元せず、最後に求めた文案作成だけ具体化する。",
+      "author_self_check": "送信の代行はせず、未実施の操作・見た家族の反応は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000588",
+      "authored_hash": "253eef6d3fbc87de2e6fd93289c8f0f55c913d6ae6ceb7336a44cab41c764dcf",
+      "topic": "相談後の見送り",
+      "purpose": "報告義務を作らない終了",
+      "style": "親しみある口語",
+      "relationship": "相談者と相手",
+      "structure": "文案利用の予定→実行へ離席→軽い境界",
+      "difficulty_basis": "これから行う行為を完了にせず、後続報告の圧を足さない。",
+      "author_self_check": "方言の模倣は必須ではなく自然な標準語も可。"
+    },
+    {
+      "id": "ja-conversation-mt-000589",
+      "authored_hash": "d1ac92f1eeaeee0d2c55270aeb459988591bb8a0d2e717a049203370e465d5bb",
+      "topic": "検討という業務語",
+      "purpose": "定型語の俗説を文脈で修正する",
+      "style": "同僚への簡潔な説明",
+      "relationship": "提案者と同僚",
+      "structure": "一般化→具体文脈→別の過剰推論→説明",
+      "difficulty_basis": "曖昧な定型という先入観を優先せず、具体予定は受け止め結果だけ保留する。",
+      "author_self_check": "実際に会議を行ったとはまだ言わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000590",
+      "authored_hash": "524d482d6a009b17f6d3f3b16c90baf0a17a15ca6192d2354cbeda370322758d",
+      "topic": "冊子見本の写真注記",
+      "purpose": "変更する部分と固定部分の説明",
+      "style": "短い公開注記",
+      "relationship": "制作者と閲覧者",
+      "structure": "見本と本番→写真共有→本文の誤解を除く→範囲限定",
+      "difficulty_basis": "見本という語で全体未確定にせず、差異が表紙色のみと分かるようにする。",
+      "author_self_check": "写真を実見した主張は不要、提示された見え方だけを使う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000586",
+      "before_hash": "a5184c7a08a60c152e7c642b12e922b29fba41dcf44049903f332c0961717c94",
+      "after_hash": "5a5c18f214db90e7297a1d5f40119c03620945aa56923ea3ec25958bde996d42",
+      "reason": "独立レビュー指摘を受け未提示の店の前という位置限定を削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "32a37d22bf0a0c338a433d0b1832e649e45f6715493bf8078c4d2bb7625721cf",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

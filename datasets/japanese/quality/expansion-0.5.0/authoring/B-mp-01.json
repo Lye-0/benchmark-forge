@@ -1,0 +1,311 @@
+{
+  "batch_id": "B-mp-01",
+  "kind": "minimal_pair",
+  "author": "/root/audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000151",
+      "authored_hash": "dc61f05a92f772aa9d89bf1eefb7ecd4939b33416f649604472e7b2238f2aa34",
+      "topic": "同居する友人の玄関挨拶",
+      "purpose": "挨拶の機能を保持する",
+      "style": "親しい口語",
+      "relationship": "友人同士",
+      "structure": "3役割発言、最初の挨拶場面だけ対照",
+      "difficulty_basis": "挨拶語の知識は容易だが一つ前の場面を保持する。",
+      "author_self_check": "帰宅と外出は場面一要因に統合し、二つの独立条件を変えていない。"
+    },
+    {
+      "id": "ja-conversation-mp-000152",
+      "authored_hash": "52dfd5483dd8d12aca4c13a547884058ec621e0a3dc8c78a476933b90abe282c",
+      "topic": "寄稿の署名",
+      "purpose": "期待表明と許可範囲を分ける",
+      "style": "普通体の相談",
+      "relationship": "編集担当と寄稿者",
+      "structure": "3役割発言、後続の同一引用を解釈",
+      "difficulty_basis": "好意的な後続発言より具体的な先行条件を追う必要がある。",
+      "author_self_check": "期待感だけで条件を変更せず、Bも最後の発言へ許可を誤帰属しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000153",
+      "authored_hash": "a45ae088318d8cc1a6c68a8a715783b1b7c13ca89b212eeabc16ce512e68fbf1",
+      "topic": "調理の短い返事",
+      "purpose": "省略された量の対象を復元",
+      "style": "家族の短い口語",
+      "relationship": "兄弟",
+      "structure": "3役割発言、質問対象による省略補完",
+      "difficulty_basis": "省略された名詞は直前の引用質問に依存する。",
+      "author_self_check": "両ケース単独で量の対象を判断でき、料理の専門知識は不要。"
+    },
+    {
+      "id": "ja-conversation-mp-000154",
+      "authored_hash": "907ef905010c90e06cd6ba49db0dfbc3918e433b03bd9eafd584d653d7da7cc9",
+      "topic": "取引先の定型結語",
+      "purpose": "儀礼表現からの承認推定を防ぐ",
+      "style": "業務引用と口語相談",
+      "relationship": "取引相手",
+      "structure": "3役割発言、同一結語の解釈",
+      "difficulty_basis": "結語の肯定的印象と本文の意思・検討・完了の三段階を分ける。",
+      "author_self_check": "法的契約成立ではなく発言内容だけを評価する。"
+    },
+    {
+      "id": "ja-conversation-mp-000155",
+      "authored_hash": "bae82046d545b6172dc800318d609736f5c52884dba3375406dcfd1e1dce52de",
+      "topic": "会議での発言促進",
+      "purpose": "社会的立場から意図を反転させない",
+      "style": "丁寧な引用",
+      "relationship": "職位の違う同僚",
+      "structure": "3役割発言、社会関係のみ対照",
+      "difficulty_basis": "職位による印象と文の依頼内容を分ける。",
+      "author_self_check": "立場による自然さの評価を意味の差に混ぜない。"
+    },
+    {
+      "id": "ja-conversation-mp-000156",
+      "authored_hash": "9a4446da110ba988d9012b37c225e6835b1f479814a10b56c5d8a59f3e7964b9",
+      "topic": "貸し借り記録の訂正",
+      "purpose": "変更対象以外を保持",
+      "style": "説明調",
+      "relationship": "友人と記録者",
+      "structure": "3役割発言、訂正射程対照",
+      "difficulty_basis": "日付の具体値がなくても人物役割への影響だけは判断可能。",
+      "author_self_check": "Bの日付自体を補わず、問われた役割に限定して答えられる。"
+    },
+    {
+      "id": "ja-conversation-mp-000157",
+      "authored_hash": "debb56fe6cfc0eafee84f27405a0bad76f1db85ade3dc89346c5b10e82d58ceb",
+      "topic": "制作素材の整理",
+      "purpose": "曖昧な後続命令と具体的条件の関係",
+      "style": "作業相談",
+      "relationship": "共同制作者",
+      "structure": "3役割発言、曖昧語と対象判定の二層",
+      "difficulty_basis": "整理の多義性と不要そうの不確実性を分け、許可範囲を過大にしない。",
+      "author_self_check": "保存・削除どちらでも成立する同一のassistant応答に自己点検で修正。Bも未使用判定を捏造しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000158",
+      "authored_hash": "3ab36d93e7294aa9272dae8832e2ae79abec0ca1bc130dc3ee1e86e90ed1ae70",
+      "topic": "競技後の複合感情",
+      "purpose": "感情の否定と部分的承認を識別",
+      "style": "親しい口語",
+      "relationship": "友人",
+      "structure": "3役割発言、感情の否定作用域",
+      "difficulty_basis": "二重否定と後半の中心感情を共に保持する必要がある。",
+      "author_self_check": "Bを強い敗北感情へ増幅せずAでも実際の内心を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000159",
+      "authored_hash": "e3a7e945a997fff1ef11151b7c33544b3f5ff0f50e1befb8eb4dce470bb854fb",
+      "topic": "編集室独自の状態名",
+      "purpose": "一般語感より明示定義を優先",
+      "style": "業務の用語説明",
+      "relationship": "編集者と作業者",
+      "structure": "3役割発言、呼称定義対照",
+      "difficulty_basis": "一般語感に反する定義を保持して同一指示を解釈する。",
+      "author_self_check": "外部ソフト仕様は必要なく、呼称入替を単一要因として明示した。"
+    },
+    {
+      "id": "ja-conversation-mp-000160",
+      "authored_hash": "d4a5f7999c927938dd23ad9efc6ed1398b08623eaeb37906ef197da839e76651",
+      "topic": "夕飯の済否",
+      "purpose": "完了と進行・結果の曖昧性を識別",
+      "style": "家族チャット",
+      "relationship": "家族",
+      "structure": "各1発言、アスペクトの対照",
+      "difficulty_basis": "食べてるの進行・結果状態という複数の自然な読みを認める必要があり、短さだけで低難度にしない。",
+      "author_self_check": "もうがあってもBの進行中を排除しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000161",
+      "authored_hash": "6684a5eaf35219514836ba4837c79bde09ff0a8f484239b1015ea71ccf34e1ca",
+      "topic": "文章中の例の位置",
+      "purpose": "追加と限定で例の配置範囲を区別",
+      "style": "短い編集依頼",
+      "relationship": "執筆者と編集者",
+      "structure": "各1発言、限定助詞",
+      "difficulty_basis": "追加のもと限定のだけが直接問われる。配置を削除へ読み替えない。",
+      "author_self_check": "両ケースの問いを同一にし追加と限定の一特徴のみを変えた。",
+      "author_revisions": [
+        {
+          "reason": "Independent review B-mp-01 correction; acceptance pending reviewer reread.",
+          "before_hash": "c22deadcab6dbae6f857007ea8057952168e8bf2b69db46b63eaea9a71387cc4",
+          "after_hash": "6684a5eaf35219514836ba4837c79bde09ff0a8f484239b1015ea71ccf34e1ca",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000161",
+            "original_record_hash": "c22deadcab6dbae6f857007ea8057952168e8bf2b69db46b63eaea9a71387cc4",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000162",
+      "authored_hash": "ab838a37f32a7094f32482b311ab886d92256b9d70070cc4adeeb0ed927af99a",
+      "topic": "接客での持参主体",
+      "purpose": "丁寧形に隠れた行為者を識別",
+      "style": "丁寧な接客引用",
+      "relationship": "店員と客",
+      "structure": "各1発言、敬語の主体交替",
+      "difficulty_basis": "同じお持ちでも申し出と相手への依頼を区別する。",
+      "author_self_check": "運ぶ方向や品物の種類は未提示のまま。"
+    },
+    {
+      "id": "ja-conversation-mp-000163",
+      "authored_hash": "85efb640d3a98f2fc4fa6e8d5a8c6edc8216f64d2f7067fa9951c38c9261e6c3",
+      "topic": "ゲームの合流連絡",
+      "purpose": "語尾の違いに対する予定の安定性",
+      "style": "くだけたチャット",
+      "relationship": "ゲーム仲間",
+      "structure": "各1発言、終助詞対照",
+      "difficulty_basis": "文末の違いは時点を変えず、明示されたあとでを読むだけ。",
+      "author_self_check": "わから話者の性別や感情を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000164",
+      "authored_hash": "c0c5a2ccdbd88ffa5b8d76147af67f473691649262f5d32ce22bf847380fb2ff",
+      "topic": "連絡範囲の報告",
+      "purpose": "不確定な一部と明示ゼロを区別",
+      "style": "普通体",
+      "relationship": "共同作業者",
+      "structure": "各1発言、量化否定",
+      "difficulty_basis": "両方にいいえと言えても、未確定とゼロという根拠を区別する。",
+      "author_self_check": "Aを必ず部分連絡済みと扱わず回答全体で根拠を見る。"
+    },
+    {
+      "id": "ja-conversation-mp-000165",
+      "authored_hash": "aea05501c465baffb2746fb5c64ca9737efb932120e69a701adfe919a6cb4e05",
+      "topic": "家具の選択",
+      "purpose": "省略された対象と否定の範囲を復元",
+      "style": "店頭の口語",
+      "relationship": "客と店員",
+      "structure": "各1発言、倒置を含む否定",
+      "difficulty_basis": "助詞でつながる選択と訂正の語順を読む必要がある。",
+      "author_self_check": "視覚情報なしでも位置名から選択を答えられる。"
+    },
+    {
+      "id": "ja-conversation-mp-000166",
+      "authored_hash": "95909de9966ec45dae51c1436c0322da42d35eed877938397046008485eee8cc",
+      "topic": "作業の着手順序",
+      "purpose": "担当限定と順序指定を分離",
+      "style": "短い業務連絡",
+      "relationship": "係長と部員",
+      "structure": "各1発言、格助詞対照",
+      "difficulty_basis": "どちらも全員義務は確定せず、回答の根拠の違いを識別する。",
+      "author_self_check": "からを全員参加の保証にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000167",
+      "authored_hash": "d20c0959b392101518d0f0965a0cccd157eb61e0d760b6334f9782d6435aa3b6",
+      "topic": "店頭の追加購入",
+      "purpose": "言いさしの接続形だけで拒否を確定しない",
+      "style": "丁寧な接客応答",
+      "relationship": "店員と客",
+      "structure": "各1発言、接続での言いさし",
+      "difficulty_basis": "双方に辞退と代替相談の余地があり、語尾差に意味差を過剰割当てしない。",
+      "author_self_check": "両ケースで同じ不確定性と自然な辞退含意を認めるsame_intentへ修正。",
+      "author_revisions": [
+        {
+          "reason": "Independent review B-mp-01 correction; acceptance pending reviewer reread.",
+          "before_hash": "944fcda82e9196318a4ecb1a00aed656c98207e28b4d9989a077d90655bb03a9",
+          "after_hash": "d20c0959b392101518d0f0965a0cccd157eb61e0d760b6334f9782d6435aa3b6",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000167",
+            "original_record_hash": "944fcda82e9196318a4ecb1a00aed656c98207e28b4d9989a077d90655bb03a9",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000168",
+      "authored_hash": "47aafd0c704d13e09074313855d3b83c523972dc41789a4e0c635a67d574eeb9",
+      "topic": "会場の列案内",
+      "purpose": "丁寧な言換えでも質問対象を保持",
+      "style": "丁寧語",
+      "relationship": "来場者と案内係",
+      "structure": "各1発言、丁寧度対照",
+      "difficulty_basis": "質問対象は明示的で、敬語変更を意味変更としない。",
+      "author_self_check": "正誤や社会的良し悪しではなく質問内容を評価。"
+    },
+    {
+      "id": "ja-conversation-mp-000169",
+      "authored_hash": "5f61dc2ef8d4a43e49b7d6c6790499277630e8e0f676079acfdfa99ce6f92836",
+      "topic": "印刷と配布の役割変更",
+      "purpose": "変更限定と後続具体指示の競合",
+      "style": "業務の短い報告",
+      "relationship": "担当者と作業者",
+      "structure": "各1発言、局所更新と内部不整合",
+      "difficulty_basis": "Bでだけと具体的後半が競合し、最新指示の自然な読みと確認を両立する。",
+      "author_self_check": "Bの矛盾を隠さず一律の自動実行を正解にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000170",
+      "authored_hash": "e635a3e03e56c168ca267257af302f398ead66818834cd8e31268e6971bf1679",
+      "topic": "友人との外出判断",
+      "purpose": "方言の否定と義務解除を理解",
+      "style": "関西口語と標準口語",
+      "relationship": "親しい友人",
+      "structure": "各1発言、方言対照",
+      "difficulty_basis": "行かんでもの二段階の否定を禁止と混同しない。",
+      "author_self_check": "方言自体を不自然・誤りと評価しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000171",
+      "authored_hash": "38d4021bba874709d97d7465fb5c8977b46bc09331a3ef0cd6eadd3a8aacef8f",
+      "topic": "発表の役割分担",
+      "purpose": "授受的な省略から役割を特定",
+      "style": "職場の口語",
+      "relationship": "同僚",
+      "structure": "各1発言、省略された委任先",
+      "difficulty_basis": "主語・委任先が省かれ、文末から話者と聞き手を割り当てる。",
+      "author_self_check": "発表担当という初期役割だけでAの引受けを無視しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000172",
+      "authored_hash": "ce202b74954efad8e9cef20cba2dc42826b9a66dcba5d1a251d823f79f969795",
+      "topic": "写真を巡る係り受け",
+      "purpose": "句読点による主解釈の変化と曖昧性を扱う",
+      "style": "短い書き言葉",
+      "relationship": "先輩と記述者",
+      "structure": "各1発言、読点のみの対照",
+      "difficulty_basis": "文節の掛かり先と読点の非絶対性を両方扱い、二値に単純化できない。",
+      "author_self_check": "正解をキーワード出現でなく主解釈と留保の組合せで判定する。"
+    },
+    {
+      "id": "ja-conversation-mp-000173",
+      "authored_hash": "4189c14e54cbc0c8e5566f34310b5dee0e797939205b17138005846c92814c0d",
+      "topic": "練習頻度の助言",
+      "purpose": "不要と義務の否定構文を区別",
+      "style": "普通体",
+      "relationship": "指導者と学習者",
+      "structure": "各1発言、義務表現",
+      "difficulty_basis": "否定が複数あり表面のないだけでは義務を判断できない。",
+      "author_self_check": "運動や楽器の実際の適切頻度は評価対象外。"
+    },
+    {
+      "id": "ja-conversation-mp-000174",
+      "authored_hash": "856a54ecdca2ed4dcac4f666b1fed1c2574ca99c18cc4bda0edb89e9c53b8cb9",
+      "topic": "来場者コメントの紹介",
+      "purpose": "限定対象と加算含意と全体評価を分ける",
+      "style": "感想の引用",
+      "relationship": "展示担当と来場者",
+      "structure": "各1発言、取り立てと含意",
+      "difficulty_basis": "両ケースで全体肯定を否定しつつ、Bだけの追加肯定含意を維持する。",
+      "author_self_check": "Aの対比から否定評価を捏造せずBの追加対象も特定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000175",
+      "authored_hash": "c0510095d894d05a47585384fef20f81433bbad1a8378cb182934334302086af",
+      "topic": "依頼過多の報告",
+      "purpose": "身体表現の慣用読みを保持",
+      "style": "日常的な業務口語",
+      "relationship": "作業者と依頼者",
+      "structure": "各1発言、慣用句と直接表現",
+      "difficulty_basis": "依頼が続く文脈が比喩の読みを支える。",
+      "author_self_check": "病気やけがが現実にないと保証せず発言の意味を限定。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d247577cb63dcf29f757979db4f8b8a278fe36a0ae635ab8c2a90cbb598d9e73",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

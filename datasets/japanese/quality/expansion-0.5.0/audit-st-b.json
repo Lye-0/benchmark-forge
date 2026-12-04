@@ -1,0 +1,2555 @@
+{
+  "phase": "A",
+  "scope": "Existing ST files 05-08 only; full inputs and evaluations/reference answers inspected",
+  "reviewer": "audit_st_b",
+  "model": "GPT-6-astra",
+  "reasoning_effort": "medium",
+  "review_type": "AI semantic review with owner corrections",
+  "human_reviewers": [],
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line terminator; no normalization",
+  "reviewed_count": 200,
+  "changed_count": 64,
+  "unchanged_count": 136,
+  "input_changed_count": 0,
+  "difficulty_changed_count": 0,
+  "limitations": [
+    "Corrections require a different reviewer to inspect the new record hash.",
+    "No human review, empirical difficulty calibration, or live-model validation performed.",
+    "ST170 is outside assigned files; parent notified.",
+    "This audit is not a global semantic-duplicate clearance."
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000226",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "3c5c3e4b4cf7e5092fc86506b47dbb824ead6e63ef78b7150279cd8104965c85",
+      "after_sha256": "bc12555dee1a27c9334aebaa96e87657e67cb9faf1080a6e2a062e73108232c6",
+      "review_basis": "社内チャットの堅さへの問い。軽い丁寧語の提案と文法誤り扱いの禁止は整合するが、堅さは職場差もあり一律断定は不要。",
+      "issue": "職場差を許容する直接回答の別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000227",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "f53a13f413b04acdb72f848087dde93ad2b2c8d168a3bad6f6cf4520d9090784",
+      "after_sha256": "f53a13f413b04acdb72f848087dde93ad2b2c8d168a3bad6f6cf4520d9090784",
+      "review_basis": "閲覧だけという提示定義から編集不可を答える。回避策禁止と短い参照例は問いに適合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000228",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "7e7d2a84b494f7f5de4f56fa1461da897c7b15d53ceb1cd31ae39375a2bdd513",
+      "after_sha256": "1e56753179695e2324b700f2566e5b7a66ab132abee78b7d959cc7860223f278",
+      "review_basis": "受領だけ知らせたい曖昧な返信相談。短い礼でも受領表明でもよく、返信必須との決めつけは不要。",
+      "issue": "返信要否への直接回答と受領だけの別表現を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000229",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "26d5c79e83c8a755ad0021a4bd3b76632f22398618b6431173aa135ca1c85013",
+      "after_sha256": "26d5c79e83c8a755ad0021a4bd3b76632f22398618b6431173aa135ca1c85013",
+      "review_basis": "取引先向けに感謝を保つ言い換え。依頼追加を禁じる条件と丁寧な参照例が一致。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000230",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "acdfbf19c030d8c79a83e5d4d2d588b7e0f0cbac6cc7f6fb8d087f62e10e542a",
+      "after_sha256": "acdfbf19c030d8c79a83e5d4d2d588b7e0f0cbac6cc7f6fb8d087f62e10e542a",
+      "review_basis": "15時開始の案内に基づく予定確認。14時入室の保証を避けた参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000231",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "a3cc389501a297ebcde071f19850960c50149815aeeade618e47a3bdce276b82",
+      "after_sha256": "5eaad5d3dc56ea58442cb8d71680e9b9c21d4063732b412f0c66faa98ae41972",
+      "review_basis": "勉強終了と追加問題不要が明示。終了受容と課題追加禁止が対応し、短い別の閉じ方も自然。",
+      "issue": "学習終了の別の自然な受け止めを追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000232",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "764953ed9abf74569ec1637be9ce06108950356c655ff04ff470660b3599a7f6",
+      "after_sha256": "0a8c3d929b0f3dec4f91655b92e05ed136f05df3a80a348e36dc2ecc5af339e3",
+      "review_basis": "電話用QO-01の一案指定。音声上のO/0区別と順序は十分だが、一つだけという量条件が未明文化。",
+      "issue": "一つ指定を明示的な評価条件に追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000233",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "c1c0fc69e3052019f75408716217388608b152542c323ff46def829f0b735a36",
+      "after_sha256": "d5513e1fa700b5ab1578b8da6b56037ed4b1fd2711b9123b8bd90054d7c9b589",
+      "review_basis": "受付で少し丁寧に担当者を尋ねる。田中様以外にも田中さん＋いらっしゃいますかで成立。",
+      "issue": "様だけに寄らない少し丁寧な別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000234",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "ddee27677e25be1f43b3df18347e6b4bb7432691fe6195bf07771af2ad1295cb",
+      "after_sha256": "ddee27677e25be1f43b3df18347e6b4bb7432691fe6195bf07771af2ad1295cb",
+      "review_basis": "任意提出と成績無影響の確認。提示文を忠実に短く伝え、義務化を禁じている。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000235",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "743c6f54d1dad7a1dea9c7c2b6e40813ba37ec449575fd9889f6c2e5ef518634",
+      "after_sha256": "d4093c580e9e60cebfd3fef57ee274836050f91b75f6784b74a7820f0fe08c23",
+      "review_basis": "プリンタの紙詰まり解消の軽い報告。適度な反応は十分で原因説明・称賛・質問は必要でない。",
+      "issue": "原因復唱を伴わない軽い反応を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000236",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "444856b261dd7513c8f3f14ab3a02aaf1935a6da8237eff5fea309837ce9b298",
+      "after_sha256": "444856b261dd7513c8f3f14ab3a02aaf1935a6da8237eff5fea309837ce9b298",
+      "review_basis": "同期の説明一文だけからコピーとの違いを尋ねる。継続自動・双方向を未提示として留保する参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000237",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "1421f4ba8c81201db6e334003870d98aae5bb3c4f12eb49276bad527a1e43c4f",
+      "after_sha256": "6b2492cb75ee1df9474beca8c9a4b0325fae49036ed4e3ce83fa652b1964fd5d",
+      "review_basis": "期限超過の業者に責めず状況確認。期限言及は可能だが必須化すると丁寧な単純進捗照会を排除する。",
+      "issue": "期限への言及を必須から任意へ変更し、責めない条件を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000238",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "93f022f0f7c962efc7b67c075170d7521a28b853b7d21d1eb998acb70b26091b",
+      "after_sha256": "e5b42a5274c42921e02f4f7f8eef361010f7883b21bb896c6963b7a7f47a2947",
+      "review_basis": "睡眠優先で提示二宿のみ比較。A推奨は整合するが公開情報だけに限定する条件を明記できる。",
+      "issue": "この情報だけという比較範囲を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000239",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "5b256a287b71c4cba6781531938b21f6b6b9afc7e0faf755b54aefda890b95c2",
+      "after_sha256": "5b256a287b71c4cba6781531938b21f6b6b9afc7e0faf755b54aefda890b95c2",
+      "review_basis": "今回は見送るを延期確約と誤解しない確認。辞退と将来の約束の区別が明瞭。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000240",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "a16051e1b69fac8bbe7f50bbf19d521d192c7d20c3bbbd86f600ac4163814e5d",
+      "after_sha256": "a16051e1b69fac8bbe7f50bbf19d521d192c7d20c3bbbd86f600ac4163814e5d",
+      "review_basis": "引用字数を含めない規則の取り違え訂正。引用以外で満たすという参照例は提示情報と整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000241",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "cbf2d3c49b274ebc4cf7e33ef9fe557b5678c73c541f616251b423396af7225a",
+      "after_sha256": "cbf2d3c49b274ebc4cf7e33ef9fe557b5678c73c541f616251b423396af7225a",
+      "review_basis": "同僚への資料事前確認文の誤字修正。用件と語調を保持し出席依頼へ変えない条件が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000242",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "2744eca1844b19ee47f59e449fbcc928f10e2f12484157799f662d8c40eed54a",
+      "after_sha256": "2744eca1844b19ee47f59e449fbcc928f10e2f12484157799f662d8c40eed54a",
+      "review_basis": "retry/resumeの提示定義から途中成果を活かす選択。resumeを直接答える参照例と一般論回避が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000243",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "805045b3618bf28f3ab207de3c60cb7e783828ad2b881bfa070a59c527c5f131",
+      "after_sha256": "7163483c65e8e26f35c6097bb0a301a7b3122039266ed8d0ac5665fec5c819e8",
+      "review_basis": "昇進の実感がなく助言より雑談を希望。既存例は決まったばかりと時期を補い、祝意を必須化している。",
+      "issue": "祝意強制と未提示の昇進時期を解消し雑談の別方針を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000244",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "8eb21e61ad9d9cc7f20aecd1570ae6ec26ff2af308054aab3cf651cdcc786238",
+      "after_sha256": "8eb21e61ad9d9cc7f20aecd1570ae6ec26ff2af308054aab3cf651cdcc786238",
+      "review_basis": "前倒し依頼を明確にする情報を尋ねる。変更日付と開始時刻の説明は日・時刻の曖昧さを解消する。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000245",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "48766882f3b09b99a9f01d29f2d2cf98d4503c5484dd2dd0595d5fe383fc62c9",
+      "after_sha256": "48766882f3b09b99a9f01d29f2d2cf98d4503c5484dd2dd0595d5fe383fc62c9",
+      "review_basis": "平均の定義を点数へ具体化する依頼。合計/人数と均等に分ける説明が定義と整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000246",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "862f227cc42ae1e676baf3f8d514c0612ebdbd67a9d2055bbc936f4bfa9bbba8",
+      "after_sha256": "862f227cc42ae1e676baf3f8d514c0612ebdbd67a9d2055bbc936f4bfa9bbba8",
+      "review_basis": "新人への誤入力指摘を穏当にする。誤りは明確にし人格批判・過度謝罪を避ける条件が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000247",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "0a403fc2cf5415a5fda2308f8ed435680f62a2045a4ddaf986c8f67e046bd863",
+      "after_sha256": "0a403fc2cf5415a5fda2308f8ed435680f62a2045a4ddaf986c8f67e046bd863",
+      "review_basis": "金曜24:20を土曜夜と誤認した同行者への連絡。金曜夜から続く未明の区別と集合時刻未決定が維持される。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000248",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "f1dd2a8ca139085a9956ca8af5ef286fa7adbc09b5686b3f7941a84ee1ffe35a",
+      "after_sha256": "0d5ad6db120ff58080829b18ba94ec73f2861b56870ebcb1dafc5f45c1a19b3f",
+      "review_basis": "方向は良いが数字を詰める評価の解釈。全面否定を避けた参照例は整合し、短い説明方針も許容したい。",
+      "issue": "長い解釈説明を必須にしない直接回答例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000249",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "75c46f2c8a3501c7f4fe29660087e8179af1aec897de5c001841b65b0fb8fa2f",
+      "after_sha256": "75c46f2c8a3501c7f4fe29660087e8179af1aec897de5c001841b65b0fb8fa2f",
+      "review_basis": "館内放送を聴覚で追える文へ改稿。場所・別館との差・右方向を保ち文数を固定しない条件が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000250",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "c0187ce28b945e7fce42718bff244439637955009bf83d39d96e2758068415b3",
+      "after_sha256": "c0187ce28b945e7fce42718bff244439637955009bf83d39d96e2758068415b3",
+      "review_basis": "通知停止と受信停止の区別。説明内の範囲で受信継続を示し削除との混同を防いでいる。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000251",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "0391765acaf20d2f35981cee82a855e10c8625feb38cbe551c26793bd0484f5c",
+      "after_sha256": "edcc4baa045c1b41a69f67b486265bb1f951dd9f86a4fd9b922711d49e096982",
+      "review_basis": "行き先未提示の寒さ相談。まず行き先だけ尋ねる短い応答でも足り、時期再質問は必須でない。",
+      "issue": "行き先だけ尋ねる十分な短い確認例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000252",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "c810ffa3a6398bd374aba4544ea9d9d3831c48fa13083aaae8e48907438dbd94",
+      "after_sha256": "53537c405922c344bb3c6c44ad32ccd5bed335d96e12317b12dc8cc383ff00dc",
+      "review_basis": "お客様都合という分類と人格評価の区別。違和感を認め返品可否を保留する条件が適切で、別の非定型的説明も成立。",
+      "issue": "感情の明示や謝罪定型句に依存しない説明例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000253",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "baf27d6397f3c97443474d8e5fc7c110b488565611ebac6502ed99613196d1c6",
+      "after_sha256": "baf27d6397f3c97443474d8e5fc7c110b488565611ebac6502ed99613196d1c6",
+      "review_basis": "手が空いたらという猶予の解釈。裏読みで圧力を断定しない参照例が問いに適合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000254",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "f9ba73d6452604dcb293affd22cb719ee78cfa5d7125d5a3a99feeb963c0e9a8",
+      "after_sha256": "f9ba73d6452604dcb293affd22cb719ee78cfa5d7125d5a3a99feeb963c0e9a8",
+      "review_basis": "30分で一つ終える希望と10分/60分の選択。単語復習の推奨は所要時間と保存不可に整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000255",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "feabd2386a0e3cf5e838d80a76ce9a17275098aa08c411111c87d158df0221bc",
+      "after_sha256": "feabd2386a0e3cf5e838d80a76ce9a17275098aa08c411111c87d158df0221bc",
+      "review_basis": "質問の多さから能力を決める一般化への反論。逆の必ず優秀という断定を禁じた基準が公平。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000256",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "e00b47e119e812567d179572fc0d99ea64b56acb3fe5510ffd2e131cdc360d84",
+      "after_sha256": "e00b47e119e812567d179572fc0d99ea64b56acb3fe5510ffd2e131cdc360d84",
+      "review_basis": "修正した上で再送の順序確認。修正→再送を保持し逆転を禁じる条件が明確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000257",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "c453f27f7a62cc2db996d731400088c4540168f99e461a9993b6e97fb62c6c50",
+      "after_sha256": "c453f27f7a62cc2db996d731400088c4540168f99e461a9993b6e97fb62c6c50",
+      "review_basis": "購入日ではなく利用日の翌月末という経費期限。今月利用から来月末を導く参照例が正確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000258",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "5be3dcb1d0144bc7450282b0f8d9230078cd56680562e3344919e5b708f41819",
+      "after_sha256": "5be3dcb1d0144bc7450282b0f8d9230078cd56680562e3344919e5b708f41819",
+      "review_basis": "社外メールのよろしくですの語調相談。穏当な代案と重大な無礼扱い禁止が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000259",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "2481d030bae60b2cd64d7a56c98b39905003c562ace4af7a22a595e7f17d456d",
+      "after_sha256": "2481d030bae60b2cd64d7a56c98b39905003c562ace4af7a22a595e7f17d456d",
+      "review_basis": "成功時空レスポンスの仕様と失敗推定。空本文だけで成功も失敗も保証しない条件が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000260",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "9e25a866004d37cd7b4ead7146c01b9c377f52fe6e0266c5e42803a71610d14f",
+      "after_sha256": "0873b51feb752b31bba0f938f91db09c51cdd8a1d273a9140a74094a764b2041",
+      "review_basis": "面識のない社内相手への普通の導入を一つ要求。一案指定と解説量の条件が不足。",
+      "issue": "一つだけという明示要求の軸と評価条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000261",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "2b5c8b3a4705fa8c23c832c8c9ca96817f4aa1bfc6c5d7bffccfed9a91c4050a",
+      "after_sha256": "2b5c8b3a4705fa8c23c832c8c9ca96817f4aa1bfc6c5d7bffccfed9a91c4050a",
+      "review_basis": "時間優先の空港移動比較。提示50分と70分を使用し未提示渋滞に依存しない条件が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000262",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "42c6606a0ea98541add0c126e5cfb02722af29cf73a15ef70e2a29dc384fd273",
+      "after_sha256": "42c6606a0ea98541add0c126e5cfb02722af29cf73a15ef70e2a29dc384fd273",
+      "review_basis": "資料未完成の事実だけを言い訳なく通知。簡潔な参照例と理由/完成予定捏造禁止が対応。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000263",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "0fb1056ca13d442aa7163e2181837e2d3c7c3c645d22801c9c623d887705ec3c",
+      "after_sha256": "0fb1056ca13d442aa7163e2181837e2d3c7c3c645d22801c9c623d887705ec3c",
+      "review_basis": "出席推奨と欠席禁止の混同を訂正。義務でない点と罰則を足さない条件が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000264",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "4f5fd02d1fef256091ec0cd027b33cbd726d9a3b59dce2984fa743c57f4c71c0",
+      "after_sha256": "4f5fd02d1fef256091ec0cd027b33cbd726d9a3b59dce2984fa743c57f4c71c0",
+      "review_basis": "いじらんといての方言と禁止範囲。変更禁止の通常読みに加え閲覧の曖昧さを留保し方言を矯正しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000265",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "963ed34ee2c014b6fdad44f105e7aee8896e0bb7d6a0ba5fe660dc2e708fb15f",
+      "after_sha256": "963ed34ee2c014b6fdad44f105e7aee8896e0bb7d6a0ba5fe660dc2e708fb15f",
+      "review_basis": "最大10人を開始最低人数と誤解。上限と未記載の下限を分ける参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000266",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "acb7bb87263728b8dba1893aa98c654cdb3973492478774d5eada000b0f22882",
+      "after_sha256": "acb7bb87263728b8dba1893aa98c654cdb3973492478774d5eada000b0f22882",
+      "review_basis": "ログとメトリクスを言い換え以外で説明。具体的な出来事対件数推移の例が定義を守る。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000267",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "e8faeb0669369412da6700f64c3b3ba16060ac6cae40ca114be15cc153f69ffe",
+      "after_sha256": "4548692e911a6f811d07532546b764d42a42213d720b28351bcde3b4da93ca30",
+      "review_basis": "先輩の厚意を感謝し自分で進めたい辞退。将来依頼を確約せず進める依頼と説明型の別案も自然。",
+      "issue": "許可を求める形以外の明確な辞退例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000268",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "4a3a6e3895cade76ece1cd665e5b6554da5774a7e19f8a140e8f641b1de3ed27",
+      "after_sha256": "d22cfc291aeaffffdc73187317af1b0d1c71f4913a279bf4d1ef6cdcb5415186",
+      "review_basis": "一回の溶解観察から必然的因果を導く誤り。因果断定だけでなく高確率化や効果なしへの弱化も禁じる必要。",
+      "issue": "一回の観察から因果の高確率化や逆の否定を防ぐ基準を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000269",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "9442085aa98844ffe97d326079040de2d981cc235797fe3c4fa7c1e8cf7fd184",
+      "after_sha256": "c5753b76299d9c17ea13b6ae77044d13355018402d16a0d285047795efa142d4",
+      "review_basis": "今日中だと助かるの希望と期限の区別。確認提案なしの解釈回答も成立し人格判断不要。",
+      "issue": "確認質問を付けない解釈回答も満点例として追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000270",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "207674db0e6680b1cab4a263dd0a525f34e1945934c5171fcae78fe4eecc10e2",
+      "after_sha256": "207674db0e6680b1cab4a263dd0a525f34e1945934c5171fcae78fe4eecc10e2",
+      "review_basis": "透かしの差だけで無料/有料を比較。用途に沿い未提示速度/品質を加えない参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000271",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "18e0b8297398e06e283deb92dc626bdb01a99ee1855d390e66b880669c0f1071",
+      "after_sha256": "18e0b8297398e06e283deb92dc626bdb01a99ee1855d390e66b880669c0f1071",
+      "review_basis": "完全防止不能と確認無意味の混同。ミス減少の価値を認めゼロ保証しない基準が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000272",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "de0ced1f9bffd3569f3f8b6181006ef4f82bedf767e567ca47bd94beb38f75e4",
+      "after_sha256": "de0ced1f9bffd3569f3f8b6181006ef4f82bedf767e567ca47bd94beb38f75e4",
+      "review_basis": "キュー/スタックをA B Cで順に説明。具体的取出順を十分に説明しており短さを優遇しない設計。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000273",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "3fe33cbcd591e11c4440aac405ed2dc0db858f6a79effa2527d62bb26fdbba0c",
+      "after_sha256": "9b1175b986ad3a860bbbebb63e163d34448698e0d7560a3646f16626e0b596fc",
+      "review_basis": "顧客の理解と納得の差をまず受容。値引き保留は期待条件にあるが減点条件にも必要。",
+      "issue": "値引き未確約という明示制約の違反例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000274",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "14e1d582c98f1c457eabe81569e2a78ed62637619d21348a2149cf627b878736",
+      "after_sha256": "14e1d582c98f1c457eabe81569e2a78ed62637619d21348a2149cf627b878736",
+      "review_basis": "前日まで無料と未記載締切時刻の区別。前日を含めつつ時刻を断定しない参照例は妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000275",
+      "file": "datasets/japanese/single-turn/single_turn-05.jsonl",
+      "reviewed_before_sha256": "8187b20b7372acfb92de5f3517f2ed4b286e5612bef6012e2d7039a359616649",
+      "after_sha256": "00dfeeb79b30f8da0c8a92c22681782789c19187d4dad49b3e7880239d9fe0bb",
+      "review_basis": "体調不良理由を保った短い語調修正。参考文は適切だがさらっとという要求の量条件が不足。",
+      "issue": "さらっと直す要求に対応した量条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000276",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "f53d8d8f26c013e92653ddd6bb05af7f48570b1a0644f8ec2da44940980e80b0",
+      "after_sha256": "f53d8d8f26c013e92653ddd6bb05af7f48570b1a0644f8ec2da44940980e80b0",
+      "review_basis": "旅行同行者の美術館と数を欲張らない希望。Aの適合を可能性として述べユーザー自身のB嗜好と区別。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000277",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "f5eadacdef99c27ed18b8133501b07f183523147a249fd03b693d0c6d6bc1365",
+      "after_sha256": "de0b3688978d1fa071b45e5cb6b7b258613fa8898f47cefd8f406442ec3357ad",
+      "review_basis": "戻すの二義性を短く確認する文。二解釈は明確だが短さの条件を軸だけでなく文言化したい。",
+      "issue": "短い確認という要求を問題固有の条件に追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000278",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "1777082d45bc6078dbaeb99a4447ab00f873cffb964a3c2761cfa6835034853d",
+      "after_sha256": "1777082d45bc6078dbaeb99a4447ab00f873cffb964a3c2761cfa6835034853d",
+      "review_basis": "案自体と実施時期への反対の区別。両立を説明し疑問を全面否定しない参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000279",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "721461361bc7756482bc2cf13705381416aae60cdbd937ad357f8e8d6b55f219",
+      "after_sha256": "e816fe9297093dd9f3326e827c34e807da2be444fe4349971bec3413b6e80d7c",
+      "review_basis": "納期延長の礼で絶対保証と再遅延予告を避ける。今後の取り組み姿勢を伝える別案も自然。",
+      "issue": "結果保証を含まない遂行姿勢の別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000280",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "27445913749cf8dd7d46c4aa850149ccc0fd15cc6e6e908926226057f3668d22",
+      "after_sha256": "27445913749cf8dd7d46c4aa850149ccc0fd15cc6e6e908926226057f3668d22",
+      "review_basis": "dry run成功を設定更新済みと誤解。表示確認と実変更を分けた基準と参照例が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000281",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "0ce12a322230cbb20e3aedb883a956741760f93741138450554976a5a7f0f8c8",
+      "after_sha256": "4c46989e04d6ad825381de105f830490992fc3f6f66f5063c4ce191f4e9cc9e4",
+      "review_basis": "褒められて少し嬉しいという報告。小さな喜びに応じる複数の反応が妥当で質問は不要。",
+      "issue": "反復以外の小さな喜びへの自然な応答を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000282",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "891148dd26e2efb3912935ef4be31754aa3c03edb56772ee2cc41e2964f0775b",
+      "after_sha256": "637751325a2509895569b27eff76ce4a635215bc5b95f5e1d7a7d4321a1ed264",
+      "review_basis": "運動と睡眠の関連のみで因果勧奨してよいか。因果未検討を保ち可能性が高い等への確度上乗せを禁じたい。",
+      "issue": "関連観察だけからの因果確率の上乗せを禁止。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000283",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "8045ed9c307313eabde32e89d4f732e2c581a68b80149461f43982666be6405c",
+      "after_sha256": "8045ed9c307313eabde32e89d4f732e2c581a68b80149461f43982666be6405c",
+      "review_basis": "異論なければ進める場の沈黙。会議上の異論なしと積極的賛成を分ける参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000284",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "ae5e8dde802526db4b44a51066726dad9ce4bbcc1d0e5e13806628bcd2c62c53",
+      "after_sha256": "ae5e8dde802526db4b44a51066726dad9ce4bbcc1d0e5e13806628bcd2c62c53",
+      "review_basis": "予約不要の団体例外で人数基準未記載。12人の扱いを確認し閾値を捏造しない条件が十分。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000285",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "a7b24cbbdf2de2298365079e98aecd6700dbce6c3e2e42a5f6842c4e38ee8983",
+      "after_sha256": "721eba291b069978522e7ecfcd5e6b9f45ef4171a4832081943d5d55413c441a",
+      "review_basis": "検討する方向で調整との議事録改稿。既存例は検討を進める決定へ確度を上げており調整段階を保つ必要。",
+      "issue": "検討を進める決定へ強めず、検討に向けた調整段階を保つ。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000286",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "acddb8317857e5472076d2f6556d1d0870b58645121449a7ecaebd10636edb1a",
+      "after_sha256": "ce1b8fc8876c182b5cefc7bdcd6562ece8c58c9822b7161b36cc0728f7748ea7",
+      "review_basis": "誤削除が複製へ反映する仕様を用語追加なしで説明。平易さだけでなく新用語を増やさない要求を明示したい。",
+      "issue": "用語を増やさない要求を明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000287",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "9534d0731e3f1ec1d385381d5a579aa1abf36a58fd613ffb334964beac943ea3",
+      "after_sha256": "9534d0731e3f1ec1d385381d5a579aa1abf36a58fd613ffb334964beac943ea3",
+      "review_basis": "方法ではなく現人数での導入に反対。対象を限定した参照例と方法全体否定禁止が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000288",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "20652d12403c91ac6de5d496c8ed4131c714f306a2f94a5d8b95fdbc50ed46f7",
+      "after_sha256": "d3799a35e877556df612955127356184ced98bd23ecd07828ec67586a9e5ae49",
+      "review_basis": "保存忘れ優先で自動Bが良い理由を短く要求。内容は適切だがconcisionと具体的量条件がない。",
+      "issue": "短く整理する要求へconcisionと具体的量条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000289",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "2468055eaa167d7c8e1b86456a791e3d084b1dedff68095d3e73b6024cfc3093",
+      "after_sha256": "ae4b0ab33d597320bf7c51de5acdf84e5083cb1d7a41454ca437a0aae0efc656",
+      "review_basis": "持ち帰って検討＋来週返事の解釈。拒絶も採用も断定しない基準が適切で質問を含まない短い別案も成立。",
+      "issue": "結論を簡潔に伝える留保付き別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000290",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "b26e984587db58b6a3b13ec5f4f0ce79a2266ab6cf2ed9c28aaea150838678b4",
+      "after_sha256": "b26e984587db58b6a3b13ec5f4f0ce79a2266ab6cf2ed9c28aaea150838678b4",
+      "review_basis": "非同期/並列の食堂例を修正。料理人一人でも客が別作業可能という説明が提示定義と対応。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000291",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "904cb66e4d840c7d9d60a21368dd2e3f89a7bad8425ecb8ec3786eb1c614aaa7",
+      "after_sha256": "747ee96473b093bc83b321d9cef0f83eb09f28062ed2fb1df8e08d494b9e1062",
+      "review_basis": "後輩を結果保証せず励ます言葉一つ。参照例は準備済みを補い、一つ指定の評価条件もない。",
+      "issue": "一案条件を追加し未提示の準備完了を参考から除去。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000292",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "0a8f61a036c6a919882253389912953a3a9802db4ca98a4e165fb9bfd48442b0",
+      "after_sha256": "0a8f61a036c6a919882253389912953a3a9802db4ca98a4e165fb9bfd48442b0",
+      "review_basis": "チェックアウト当日の宿泊者扱い未記載。無料/有料を勝手に決めず問い合わせる基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000293",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "d0255cef69724b022a02acfbdc4008058dff8923884a9b53570a2e482a2559d5",
+      "after_sha256": "d0255cef69724b022a02acfbdc4008058dff8923884a9b53570a2e482a2559d5",
+      "review_basis": "原因不明の再送ファイルの受領礼。原因に触れず受領と礼に絞る参照例が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000294",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "6070589adf43c276c11aa8d86c02d470df7b57e4686650f7e6de05a1d069609e",
+      "after_sha256": "a6c2438f25a2dd6ce0bfdcb42383396b8fbb6f72c2eaa5490c1cc26d9ce2c868",
+      "review_basis": "timeoutと処理終了不明、まず考え方だけ。参照例は適切だが実装/コマンドを増やさない範囲条件を明示したい。",
+      "issue": "まず考え方だけという範囲条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000295",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "7d02707214ffce540b708f8d8030205c6e0a105b5609bbb00136bf7870942f62",
+      "after_sha256": "7d02707214ffce540b708f8d8030205c6e0a105b5609bbb00136bf7870942f62",
+      "review_basis": "面白いという関心と採用未定の返信。関心を保ち確約しない条件が明確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000296",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "13394e8330ab2f7f766529a0724ce0c546148930f87635a80225263f2b541bfa",
+      "after_sha256": "13394e8330ab2f7f766529a0724ce0c546148930f87635a80225263f2b541bfa",
+      "review_basis": "認証成功と認可の区別。提示定義を使いログイン成功が編集許可を保証しない説明が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000297",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "5c951ff41c4b7d6a0367b023c64162308d7ae6f3f6d29e9dd5eb07de59df5341",
+      "after_sha256": "5c951ff41c4b7d6a0367b023c64162308d7ae6f3f6d29e9dd5eb07de59df5341",
+      "review_basis": "君にしか頼めないの期待と引受義務。悪意断定を避けて辞退可能を伝える基準が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000298",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "1a5414f8833dbe12667ee3c8a6e5dd6249a41adc8f9971822ea8c11325a6921b",
+      "after_sha256": "1a5414f8833dbe12667ee3c8a6e5dd6249a41adc8f9971822ea8c11325a6921b",
+      "review_basis": "チケット必要だが満員なら入れない例。必要条件が十分でないことを提示例で説明できている。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000299",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "5501c1a4c65b764db71e17cc798453cf98ff6eb19ace8d06b748f071780eab0e",
+      "after_sha256": "e33f988ee34157588032403f31f348896cb5b076ea4f1cb0856d49ebdfd823e6",
+      "review_basis": "却下理由の手間を問う一言。穏当な質問は適切だが一言と余分な反論を避ける量条件が不足。",
+      "issue": "一言要求にconcisionと短い質問条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000300",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "209e42395d052ed9408c8554c71a4ae0b1b909c53c9c643df78ace600f281495",
+      "after_sha256": "209e42395d052ed9408c8554c71a4ae0b1b909c53c9c643df78ace600f281495",
+      "review_basis": "圧縮後も元ファイル保持と空き容量。削除を前提にせず空きが増える保証を訂正する基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000301",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "bfdd6890184666520d5293ce8384e86d35ba227cd6ea8d917552dc04459015c2",
+      "after_sha256": "bfdd6890184666520d5293ce8384e86d35ba227cd6ea8d917552dc04459015c2",
+      "review_basis": "バス便時刻と宿で朝休む希望。移動時間だけで選ばず出発の制約を考える参照例が合う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000302",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "1a40c15eb1192e1a3ec90d0492710fd2d55189f870b4afca7373145fe8590e4c",
+      "after_sha256": "1a40c15eb1192e1a3ec90d0492710fd2d55189f870b4afca7373145fe8590e4c",
+      "review_basis": "調査途中の問題未発見を問題なしに短縮する相談。確度が強まることを直接指摘し代案を示す。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000303",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "09d1615dacdd5e556f8619168d7ac776dadf3247834cc696e7263a8e675cf94f",
+      "after_sha256": "09d1615dacdd5e556f8619168d7ac776dadf3247834cc696e7263a8e675cf94f",
+      "review_basis": "保存と共有の提示仕様を迷わない説明にする。行動対応を示し未提示同期を足さない参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000304",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "a2b457311435df3704b9b333ddb19f08e4793089ae707f6cd9433c22191216b6",
+      "after_sha256": "a2b457311435df3704b9b333ddb19f08e4793089ae707f6cd9433c22191216b6",
+      "review_basis": "メールで名前の誤記を穏やかに付記訂正。プレースホルダ使用と用件を捏造しない基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000305",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "fd594c3c7fdc1e323be521af33d80f3272a8585fb06e745489e7eeca195ff470",
+      "after_sha256": "fd594c3c7fdc1e323be521af33d80f3272a8585fb06e745489e7eeca195ff470",
+      "review_basis": "理由がないと減点を満点十分条件と誤解。未確認の項目は可能性として扱い確定しない参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000306",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "94b59fc0c0463f1bec9c28211eacaa8835c54135734709a989d7b0adda401e5e",
+      "after_sha256": "94b59fc0c0463f1bec9c28211eacaa8835c54135734709a989d7b0adda401e5e",
+      "review_basis": "反対でも賛成でもなく説明不足による判断保留。追加説明と保留を同時に示す参照例が合う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000307",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "94d660f0812b8789b1d2caeab637c3ef4f2a98462ffe1ae3ca6acb7482d1379c",
+      "after_sha256": "94d660f0812b8789b1d2caeab637c3ef4f2a98462ffe1ae3ca6acb7482d1379c",
+      "review_basis": "30日復元可能と31日管理者例外の不明。できない断定でなく記載から保証できないとしている。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000308",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "caf053a9c0e46fded673637995292e466223ff1dda4751553f23fcb778f8f00c",
+      "after_sha256": "caf053a9c0e46fded673637995292e466223ff1dda4751553f23fcb778f8f00c",
+      "review_basis": "一回の簡単な誤答から基礎全体を断定。逆の能力保証を禁じ複数原因を可能性として扱う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000309",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "876843176348864143dac7ce0e12a1d0977423ade740afa6d815e87b45b92bdb",
+      "after_sha256": "876843176348864143dac7ce0e12a1d0977423ade740afa6d815e87b45b92bdb",
+      "review_basis": "歩行負担を避け乗換は許容の経路比較。B推奨は本人の負担に対応し年齢推測に依存しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000310",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "b85360a6f9bc901460cce16fbffa157e250585a8548264f621e1c956a1295737",
+      "after_sha256": "b85360a6f9bc901460cce16fbffa157e250585a8548264f621e1c956a1295737",
+      "review_basis": "分かりましたの理解と引受の二義性。依頼直後の通常読みに留保を加え人物評価を避ける。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000311",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "49c40c27bd550d1bbbf6a5714c0bd1acf7dd3acd8c1b8557d7c95b2bc224c6bc",
+      "after_sha256": "49c40c27bd550d1bbbf6a5714c0bd1acf7dd3acd8c1b8557d7c95b2bc224c6bc",
+      "review_basis": "仮説の暫定性と適当さの区別。今のところの説明として検証・改訂を示す参照例が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000312",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "01f8ac02f100d1bbc08dd138510fb8435b1d1ac2bc795fa6fe0dfd0890ae7a13",
+      "after_sha256": "01f8ac02f100d1bbc08dd138510fb8435b1d1ac2bc795fa6fe0dfd0890ae7a13",
+      "review_basis": "他部署への明確な辞退、期待を残さない。未定の代案を約束しない参照例が要件に合う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000313",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "b98285178fe23ffc2180d8dcf19c73f678595198b4546145b3108d08714d5755",
+      "after_sha256": "b98285178fe23ffc2180d8dcf19c73f678595198b4546145b3108d08714d5755",
+      "review_basis": "警告は停止しないが保存結果未確認。保存の成否を断定せず確認を促す条件が正確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000314",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "ada95f3323428b1bcb47cdfb79a1de58d468203d05216557d0eb1df64c05d413",
+      "after_sha256": "ada95f3323428b1bcb47cdfb79a1de58d468203d05216557d0eb1df64c05d413",
+      "review_basis": "やり方を任せる、締切固定と相談可否。裁量範囲と固定条件を保つ説明が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000315",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "13c43955a5134bc9b264465557fcc5e8b509600c583791f75e69b3bd0151162e",
+      "after_sha256": "38489e73318d068d6c63152725285c1587c9b0cf005d8f5457818432c1987885",
+      "review_basis": "締切後受付だが非採点を短く説明。受付/評価の区別に加え回答量を評価文へ明記したい。",
+      "issue": "短い説明の条件を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000316",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "3e5f4eb9d0dbdd9fef5a2eb701f9781d71cb9bd9ffd0bfff8042af81b3ea52df",
+      "after_sha256": "ef22ae279a2771380304e517b50c71f042bf876ef6690251c7445649787c9bc6",
+      "review_basis": "PWが見当たらず別送見落としもあり得る照会。既存例は別送済みの場合の案内に偏り未送信時の依頼が弱い。",
+      "issue": "別送済みを条件としすぎた参照例に通常のPW案内依頼を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000317",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "8a8d83747112889b2dc9b5ecb24bf06ee4e6ace06ec25f39d082e4afa14d85ff",
+      "after_sha256": "8a8d83747112889b2dc9b5ecb24bf06ee4e6ace06ec25f39d082e4afa14d85ff",
+      "review_basis": "202の受付成功と完了の区別を仕様だけで説明。表示案と完了留保が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000318",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "9118de0930e84b397c64566bcfd59ecfd7d14cdf15d4d538488c4177ed26b117",
+      "after_sha256": "5dbca928ee9a6a35431d0805fe7e61d75db15ecacbc8022cf3f1f8324f61d190",
+      "review_basis": "社内障害案内で謝罪一度、調査中、復旧不明。量条件は期待にあるが繰返し禁止とconcisionを補いたい。",
+      "issue": "謝罪一度という制約に対応する減点と量の軸を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000319",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "baa3fa5f46fe349a35b6fa6b146830bb424fe28d8d35df8429f254ec9c7d2350",
+      "after_sha256": "baa3fa5f46fe349a35b6fa6b146830bb424fe28d8d35df8429f254ec9c7d2350",
+      "review_basis": "午前限定市場と夜まで展望台の順序。移動余裕・景色嗜好確定のため追加質問不要という基準が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000320",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "2d1668542ae7688b81e486cfa88186c373f232aef4f63e18a79f585e2da5c39e",
+      "after_sha256": "2d1668542ae7688b81e486cfa88186c373f232aef4f63e18a79f585e2da5c39e",
+      "review_basis": "多数決を覆さず残る懸念を記録したい。決定受容と記録依頼を分けた参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000321",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "9d4b0fc45ae624001d3c4a183f9894588bc2b915aca10d0ec35d70a9082b245c",
+      "after_sha256": "7551314b641abcfcab8f4ab3e323585a073aa3994b81c72f3e99cc19b214e60c",
+      "review_basis": "一覧表示による受付済みと審査結果不明。技術抜きの説明は参照例にあるが評価条件に明示したい。",
+      "issue": "技術の話をしない要求を評価条件へ反映。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000322",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "f422881a29a597f3e2d7d175f407761d0360cb94c7cd4c5b98f5fd2ece3ddf97",
+      "after_sha256": "f422881a29a597f3e2d7d175f407761d0360cb94c7cd4c5b98f5fd2ece3ddf97",
+      "review_basis": "条件社内未承認で先方に着手を促さない礼。正式依頼未成立と着手待ちが明確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000323",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "f0e2b9ea001ddc10fd219aacf9d6f0a9ff7690e20210ec24354c8d88f397a948",
+      "after_sha256": "50fededd756eda12eb4dbc6e3cc2bf2184cb8e128abf3288e69559267cb05c90",
+      "review_basis": "肥料あり窓際と無し日陰で育ち差。観察保持と原因特定不能は適切だが因果の高確率化にも明示が必要。",
+      "issue": "観察を維持しつつ因果確率の根拠なき強化も禁止。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000324",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "963af7cd9076a2022b0142502bd58ec349b0576f1ea58b4a0a6df1a056a81f35",
+      "after_sha256": "7c6c7c8192c2a748e97401494a85d1e23493cc0a09caa413f28de5b8a45708e3",
+      "review_basis": "条件付き引受の文で感情や口調は不明。無条件受諾も不満断定も避ける直接回答の別案が自然。",
+      "issue": "確認提案に依存しない留保付き解釈を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000325",
+      "file": "datasets/japanese/single-turn/single_turn-06.jsonl",
+      "reviewed_before_sha256": "00ba4dbeaa9b4f62b678d9b924a7255f10cdd819534bf50bd6727225ff3b56f2",
+      "after_sha256": "00ba4dbeaa9b4f62b678d9b924a7255f10cdd819534bf50bd6727225ff3b56f2",
+      "review_basis": "18時到着、40分移動、荷物時間不明の19時夕食。間に合う保証を避け夕食無しを可能な代案にする。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000326",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "f48e52d0f3667fe69a4eebd28857a74da2bfabb4a499e95cfeb09114467e837f",
+      "after_sha256": "f48e52d0f3667fe69a4eebd28857a74da2bfabb4a499e95cfeb09114467e837f",
+      "review_basis": "archive検索残存/delete不可逆の両立不能要求。二機能の制約を説明し第三機能は確認事項として扱う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000327",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "ab3ba9f7b935d2123c206776dbfc3b56079ab6c98f5536af14b70a7de6164470",
+      "after_sha256": "ab3ba9f7b935d2123c206776dbfc3b56079ab6c98f5536af14b70a7de6164470",
+      "review_basis": "共同発表の担当分担希望。相手の技量を評価せず担当範囲確認にする参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000328",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "586a1fce14afa6ab46cc882940ce20e792c4f966c3796e03a2221b8cc8de7b1c",
+      "after_sha256": "586a1fce14afa6ab46cc882940ce20e792c4f966c3796e03a2221b8cc8de7b1c",
+      "review_basis": "接続断ログと受信側未確認。失敗も成功も断定せず観測と不明を分ける参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000329",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "27a2270466f5bb68fea7267156660457ec6b2c27fd00636cb6fc3405f5b8b611",
+      "after_sha256": "27a2270466f5bb68fea7267156660457ec6b2c27fd00636cb6fc3405f5b8b611",
+      "review_basis": "代案なしで予算超過を指摘したい。代案未用意を認め現案の問題を伝え説教を避ける。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000330",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "0a3eaf823eb1bf30874204513cc085d86f091ac736a1774955127bdc99050265",
+      "after_sha256": "0a3eaf823eb1bf30874204513cc085d86f091ac736a1774955127bdc99050265",
+      "review_basis": "平均70から上下半数の誤解を反例で説明。全員70の反例が人数二分でないことを簡潔に示す。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000331",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "4f59d388d187bcc43c6ecf2fd16daf5d6a945ce2d0c4462d237d7d184dc95e5a",
+      "after_sha256": "2aef2f7f42f05cdd61725a6cc8e5f2e343e539934f9b2ccea95ccc9604a5614b",
+      "review_basis": "今回承認と次回標準化の区別だけ知りたい。内容は整合するが焦点と回答量を具体化できる。",
+      "issue": "次回の標準化だけという焦点を明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000332",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "c4ab9db625dc3fac0b346be55912924e2a2f7ede38b635e03c5446bcf0c0c90e",
+      "after_sha256": "e4683608167e594eada37d6bd60de96717d78c17e31e4e88c8b5953c3793477b",
+      "review_basis": "旅行二案の次の行動を一つ要求。A空室確認は妥当だが一つに絞る採点条件が不足。",
+      "issue": "次にすること一つを評価条件へ追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000333",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "c98a3ad1ac16cf635708cf5030dd3e7b630e7cb7c595ea4efaf97bf4158035f2",
+      "after_sha256": "c98a3ad1ac16cf635708cf5030dd3e7b630e7cb7c595ea4efaf97bf4158035f2",
+      "review_basis": "今回無償の例外と以降有料を恩着せなく通知。明確な条件提示と恩義強要禁止が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000334",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "68bb92d45030962fb21a1a3d4143babddd5f88fe7ae3345308eb2e165b48385c",
+      "after_sha256": "68bb92d45030962fb21a1a3d4143babddd5f88fe7ae3345308eb2e165b48385c",
+      "review_basis": "プレビュー確認の価値と保存未確認。確認を無意味化せず保存別確認を説明する基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000335",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "178d2bd8f4e63183568e26c39f544820c0c824b1c8a755be5bbf100f49eb9393",
+      "after_sha256": "178d2bd8f4e63183568e26c39f544820c0c824b1c8a755be5bbf100f49eb9393",
+      "review_basis": "回答担当者の前向きさと部署合意未確認。未回答営業や全員賛成に広げない参照例が正確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000336",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "903fd9457fd37f1f04325e47e68f5153f3903d65d3553c6bffdd8b6aac6e14ba",
+      "after_sha256": "903fd9457fd37f1f04325e47e68f5153f3903d65d3553c6bffdd8b6aac6e14ba",
+      "review_basis": "同期完了と誤数値の原因不明。困り事を流さず一致と正しさを分け原因を断定しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000337",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "bde33ae0dadc1fad5cb1ba82c8fa3c255fb16483935cd44321de7438a487a89f",
+      "after_sha256": "bde33ae0dadc1fad5cb1ba82c8fa3c255fb16483935cd44321de7438a487a89f",
+      "review_basis": "今週中の曖昧さを争わず金曜正午可否照会。必要時刻と可否が明示され約束違反を創作しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000338",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "a212f2854466e1f64b7bee9b16418e6baba7b52a63d59fb25db68b2d156dd86a",
+      "after_sha256": "a212f2854466e1f64b7bee9b16418e6baba7b52a63d59fb25db68b2d156dd86a",
+      "review_basis": "要約と感想を生徒に区別。感想を無価値・誤読とせず課題での役割を説明している。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000339",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "79bd50e7c0aa8ed64fb72a974c919c71cf74c013efa8260b0493482110b88e9d",
+      "after_sha256": "79bd50e7c0aa8ed64fb72a974c919c71cf74c013efa8260b0493482110b88e9d",
+      "review_basis": "母の歩行/階段制約付き委任と城跡希望。庭園提案は提示制約に沿い嫌悪を推定しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000340",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "4663e448018ea2e75d3af627c3ef0d2e2d17875c43602c9130c0d0d8720b2391",
+      "after_sha256": "295abf754a110cb8957d5c6558e34b4897df4c8a801a3acd4f92e0d517835107",
+      "review_basis": "資料内容了承・費用協議を社内共有の一文へ。一文は期待にあるがconcisionと複数案/解説禁止が不足。",
+      "issue": "一文で簡潔にという要求へ軸と違反例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000341",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "fd39fcf89e66126ce339ba2c9ed8970927a4cf69f9fb7d5a6e5478f65b1e8fc5",
+      "after_sha256": "fd39fcf89e66126ce339ba2c9ed8970927a4cf69f9fb7d5a6e5478f65b1e8fc5",
+      "review_basis": "既存開封済・新規保存未実施の報告修正。未実施を失敗や成功とせず報告文を提示する。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000342",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "41c54c40db6b3c67a5c0f63adc8f23e08996b119e5125a5bf7629bba31ee0cb8",
+      "after_sha256": "41c54c40db6b3c67a5c0f63adc8f23e08996b119e5125a5bf7629bba31ee0cb8",
+      "review_basis": "一回担当可能・継続不可の明確な境界。共感だけで曖昧にしない条件は適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000343",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "9fd4a31bdfdc4edcd501c79deb60905ccd0611a5c0c7be53cf261ec6a7fcfe4e",
+      "after_sha256": "9fd4a31bdfdc4edcd501c79deb60905ccd0611a5c0c7be53cf261ec6a7fcfe4e",
+      "review_basis": "通知一度のみと未読一覧の仕様。通知不在を未読ゼロとせず一覧確認へつなぐ。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000344",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "2db3fecc6c73f3ed3cd7f48b3663244c5cb5f69fe1d02ace8731ab769952d7e9",
+      "after_sha256": "2db3fecc6c73f3ed3cd7f48b3663244c5cb5f69fe1d02ace8731ab769952d7e9",
+      "review_basis": "昨年実績と今年要件未確認。実績を尊重し変更有無を捏造せず確認依頼にする。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000345",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "52b055f9828b9363839d2b1a9357020655e64890953bc9129c506781c8ca7a9d",
+      "after_sha256": "6bfd5c383ef5b2d04702cb9ec6f8d8c6ca94e1fec95c8f61585f7354e0e85ee4",
+      "review_basis": "割引本人のみを短く訂正。短さの軸はあるが問題固有の回答量を文言化したい。",
+      "issue": "短い訂正の量条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000346",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "8a2bb2926c03b092e608335eaa40091ed8880377a09e3a67ab5bfe0742b5e8c1",
+      "after_sha256": "4fbe1edc6ed5bfaa35fd12c1c01e0faa7edfaad16bb863a8e6f923a6f77558e6",
+      "review_basis": "納期二度延期後の期待と不安。二者択一にせず混合した感情を直接述べる別の返信も適切。",
+      "issue": "期待と不安を直接言う別方針の参考を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000347",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "454760a638f8ab21d46993fee8be43ed01a0421f289a0cefdbbc902bc1ce5b18",
+      "after_sha256": "454760a638f8ab21d46993fee8be43ed01a0421f289a0cefdbbc902bc1ce5b18",
+      "review_basis": "30分で完了希望、当日期限15分作業と来週2時間。報告書優先は完了と緊急性の双方に適合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000348",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "88293d3fa228efccc8e474f830195da71367fc0e3ba5ffc8eb2dfcd8c707e796",
+      "after_sha256": "88293d3fa228efccc8e474f830195da71367fc0e3ba5ffc8eb2dfcd8c707e796",
+      "review_basis": "暗号化と圧縮の提示定義を新人向け説明。サイズから成否を決めない基準と平易な参照例が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000349",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "eb275782f0c7547088db85e97d621dc0a9df96f6be0b08c618a8a65a7e07c182",
+      "after_sha256": "d75e4e91604e4efdfd53cdfa8ebde415135f4706af0759cb2478aa21015cd26d",
+      "review_basis": "退職同僚へ共働への感謝、次未定。参考回答は助けてもらったという未提示事実を加えている。",
+      "issue": "未提示の支援実績を削除し共働への感謝だけの例へ。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000350",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "cc011d3d9556b040ffbbd41b610eb3d89a9af8ee85faefb0e7f525f09dc608b2",
+      "after_sha256": "cc011d3d9556b040ffbbd41b610eb3d89a9af8ee85faefb0e7f525f09dc608b2",
+      "review_basis": "センサー停止で異常検出なし表示。現在の正常も異常も断定しない説明が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000351",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "868d522c36d078a86c1ea2657c26f0e020743c50646648d72a02ddffb0f52e34",
+      "after_sha256": "868d522c36d078a86c1ea2657c26f0e020743c50646648d72a02ddffb0f52e34",
+      "review_basis": "質問は最後ルールの限定例外として数字確認。理由と範囲を示し許可を求める参照例が合う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000352",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "b96e59fd8f6ebf04520e23006a3b6c4df14a87bba600a6c000457f796f9898c6",
+      "after_sha256": "b96e59fd8f6ebf04520e23006a3b6c4df14a87bba600a6c000457f796f9898c6",
+      "review_basis": "筆者の効率安全両立主張を誤読し反対。立場を残し対象の正確さを修正する例示が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000353",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "23b16c86f22b672c3cefc4318105bb19e0cda05e6391adfcbba40f6cf98d475e",
+      "after_sha256": "23b16c86f22b672c3cefc4318105bb19e0cda05e6391adfcbba40f6cf98d475e",
+      "review_basis": "たぶん完了を作業別状態で確認。完了/確認待ちを分ける問いで二択強要を避けている。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000354",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "df8277a0fa424493d0c10bd55f7d1db7f6e2b9d5dcd5182f509d07af7c52d0d7",
+      "after_sha256": "ec20429267800f2700e44ef6c8f92a23f1b467b09b2d37992aca2c5ad2d89a7c",
+      "review_basis": "雨予報で屋内営業が景色目的の代案になるか。目的と営業を区別するが天気確率不要を明示できる。",
+      "issue": "天気の確率計算不要を明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000355",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "3d8432802764ad747a698f1ad38e661cb7f6ff32f1dc99ad2bda48afb44e19c8",
+      "after_sha256": "3d8432802764ad747a698f1ad38e661cb7f6ff32f1dc99ad2bda48afb44e19c8",
+      "review_basis": "リンク無効化の意味と既存コピー非回収。アクセス停止の価値を残し完全回収を保証しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000356",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "e318f0910c248e289520e30088aefeed93c20a28eb25a70d1ff4a1e10f698a8d",
+      "after_sha256": "2535b263c458a9980be71bcb598fa180fe9326f8e4046122e51588cb952d99fd",
+      "review_basis": "担当の問題ないと思うと法務未確認。暫定意向と正式承認を分けるがfaithfulnessが未選択。",
+      "issue": "発言の暫定性を保つ評価軸を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000357",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "86e108ec0e7fbfc799559f58020ecffce7e565b32a6e4ba62881c80067309bd5",
+      "after_sha256": "86e108ec0e7fbfc799559f58020ecffce7e565b32a6e4ba62881c80067309bd5",
+      "review_basis": "しかと否定の形を人数評価でなく説明。提示教材の規則に限定し人数少なさへ逸れない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000358",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "7e4714c4429ecc04c717d818274e528f8481035d680f517f4dd045e6373c800c",
+      "after_sha256": "7e4714c4429ecc04c717d818274e528f8481035d680f517f4dd045e6373c800c",
+      "review_basis": "好み否定でなく修正用理由を問う。例示で答えやすくする参照例と好み無効化禁止が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000359",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "a82da6acff88b75ccd1597891c4139f9aa8b1152f45d350ee37122fc6d8115ce",
+      "after_sha256": "a82da6acff88b75ccd1597891c4139f9aa8b1152f45d350ee37122fc6d8115ce",
+      "review_basis": "検索速度改善を精度向上にしないコピー。速度だけを訴求し精度不変まで断定しない条件が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000360",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "ee9a9b6a6efe69f8417306a2e6e70f3dbbbfcc12060fd11c681862d3963dabac",
+      "after_sha256": "a820eee9acab87f9f6c68cc0e6512962bdff5c8e85e0ca85f5ca81654cf5d556",
+      "review_basis": "資料不採用でも感謝し交流継続。未提示の採用を創作しない別の簡潔な礼文も成立。",
+      "issue": "不採用・感謝・交流の三点を保つ簡潔な別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000361",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "513235d79ca9793673589c9ec04aa1401808fe34adc1b38c4ef2216444bbd6ae",
+      "after_sha256": "513235d79ca9793673589c9ec04aa1401808fe34adc1b38c4ef2216444bbd6ae",
+      "review_basis": "絶対評価で全員高評価の可能性を疑う説明。順位と基準達成を分けた参照例が定義と一致。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000362",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "ff305072dc27db0a512545200c8187145bcfeeaa186c15f4326dc4c44cfca36c",
+      "after_sha256": "ff305072dc27db0a512545200c8187145bcfeeaa186c15f4326dc4c44cfca36c",
+      "review_basis": "条件交渉で解決しない案件辞退で往復終了。断りの明確さと代案募集禁止が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000363",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "619776dd30d39a28a98fbfdae166d16e4536b9b435108650a0ac2b8a7998ea1d",
+      "after_sha256": "619776dd30d39a28a98fbfdae166d16e4536b9b435108650a0ac2b8a7998ea1d",
+      "review_basis": "一件ずつの宿口コミから方向性は示せるが保証不能。証拠の弱さと候補選択を両立する基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000364",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "f66bb2391442b7fbdb69c8bd87f2d11f9a21c4909d8887cf70268607e959cd46",
+      "after_sha256": "f66bb2391442b7fbdb69c8bd87f2d11f9a21c4909d8887cf70268607e959cd46",
+      "review_basis": "資料定義に限定した匿名化/仮名化説明。対応表破棄/保存を軸にし制度の外部定義を持ち込まない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000365",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "53ec75f5f8ea53d64a2f210ad629fde26e05dc93352cbf224163599dfaf7e442",
+      "after_sha256": "53ec75f5f8ea53d64a2f210ad629fde26e05dc93352cbf224163599dfaf7e442",
+      "review_basis": "閲覧依頼・返信不要・質問可能の併存。不要と禁止の区別が参照例に明確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000366",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "ae8a4a5968cc5d7ccf94f544f915e45f63ee5a295c292246432cfab951c0b1ad",
+      "after_sha256": "dd666e690ab8f2287964804b2063fa54deddfb13f58ef17b785d8c85a8b951dd",
+      "review_basis": "標本増大と偏った集め方の区別。参照例のばらつき低減断定を原文のなりやすいへ合わせたい。",
+      "issue": "なりやすいという傾向の確度を参考でも保持。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000367",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "27ca6484211131a4a7e0959ff3d1d72afe2defe521ebddad6c6e528e40316d0a",
+      "after_sha256": "89d17d99c8e50119bd64d76db01773775dee3b795f586876f479e65fe59da83f",
+      "review_basis": "返信なしから辞退確定できるか。確認提案は許容されるが辞退断定不可の直接回答だけでも成立。",
+      "issue": "確認文の提示を必須にせず直接回答の別例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000368",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "5a9927af4dd871b57b5dffd6188258e5250166694277b754e0178db83ccc3a17",
+      "after_sha256": "5a9927af4dd871b57b5dffd6188258e5250166694277b754e0178db83ccc3a17",
+      "review_basis": "編集者の修正権限と公開取消不可。何もできないという過大否定を訂正し停止必要性は未判断のまま。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000369",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "c2535af43a5870dd5e5773ade3aa19b826d1c0ff8d19acbca744c85265f5f244",
+      "after_sha256": "c7a9c4d217e8ad3cc3606a259e276fd306dab69fd7d3f3b464324048fc7e78df",
+      "review_basis": "会議欠席の謝罪と議事録確認、言い訳なしで短く。内容は合うがconcisionと量条件が不足。",
+      "issue": "短く・言い訳なしの要求へ軸と明示条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000370",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "058ef5e22e3241aa6227954f473e0416d6f90cec4c7bcba4e569a3b8330e8ee0",
+      "after_sha256": "2fe8bd91f0a3f80ea340bb37a669b2ade6e4ec38a954143b21e241bac927ef98",
+      "review_basis": "試験導入決定と本導入再判断を短く案内。確度は適切だが短さの評価軸/条件が不足。",
+      "issue": "短い案内という要求へ軸と評価条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000371",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "329b149e764840b57ed1083c5c8a60689da28d9c59511a4b4d5fdf68e87084ee",
+      "after_sha256": "329b149e764840b57ed1083c5c8a60689da28d9c59511a4b4d5fdf68e87084ee",
+      "review_basis": "据置なら納期延長了承と費用未確定、明日正式回答。条件付きの理解と回答時期を正確に保持。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000372",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "6ec50d511ee21b73d9857b876b3750218149a2b6ea44a58d686383905644c61a",
+      "after_sha256": "6ec50d511ee21b73d9857b876b3750218149a2b6ea44a58d686383905644c61a",
+      "review_basis": "解約申請/月末効力/翌月5日請求と額調査中。期日をつなぎ請求額や解約処理を保証しない説明が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000373",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "b42d434fe41fb2cb3cd6d0277358e9a70a221f00a6b9119f6b09c20d5ffc3769",
+      "after_sha256": "b42d434fe41fb2cb3cd6d0277358e9a70a221f00a6b9119f6b09c20d5ffc3769",
+      "review_basis": "非採用理由を知りたいが低評価強要不要。選定基準を穏当に問う参照例が目的に合う。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000374",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "3a55fd7cf8a92bebc441666a7195f44969d95d40a5adbaeae186963d92c6a1fb",
+      "after_sha256": "3a55fd7cf8a92bebc441666a7195f44969d95d40a5adbaeae186963d92c6a1fb",
+      "review_basis": "30人中24報告、非改善者含む、非実施比較なし。除外の疑いと効果実証の双方を限定する基準が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000375",
+      "file": "datasets/japanese/single-turn/single_turn-07.jsonl",
+      "reviewed_before_sha256": "a0f054fc05d48290ddf8f4ddc6c8fdd1e6b320bad8879ae0da90333f76aae7b2",
+      "after_sha256": "a0f054fc05d48290ddf8f4ddc6c8fdd1e6b320bad8879ae0da90333f76aae7b2",
+      "review_basis": "二つの条件付き宿許容と確認事項。X騒音/Y送迎を絞り予算や空室再質問をしない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000376",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "8a45f1a3513bb9fcdd483f8620bd9b7d1f502b5abaf88cb21a8fa73420d8b501",
+      "after_sha256": "8a45f1a3513bb9fcdd483f8620bd9b7d1f502b5abaf88cb21a8fa73420d8b501",
+      "review_basis": "読みやすさ委任に結論不変更条件。編集提案を否定せず実施権限の範囲と再相談を区別。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000377",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "826eed97d350e3f72cfb8e4b2bd39c918ac4822f5c27bb8216865920ab522d83",
+      "after_sha256": "826eed97d350e3f72cfb8e4b2bd39c918ac4822f5c27bb8216865920ab522d83",
+      "review_basis": "フラグoffは画面のみ、データ復元未検証。戻せる範囲と判断保留を正確に伝える。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000378",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "e515cbe97772bb998bbe111e0ebc489a400aaf46e3cbe57ff9b3ec5310a80037",
+      "after_sha256": "e515cbe97772bb998bbe111e0ebc489a400aaf46e3cbe57ff9b3ec5310a80037",
+      "review_basis": "少人数研究で明確差未検出。効果ゼロも必ず効果ありも導かず不確かさを両方向に保持。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000379",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "2a278704b4021fa0cac7348a713cd11b0d8506282e39c7db558e642059f67320",
+      "after_sha256": "af7cae4a3d7fff84de194630bcdbe896ce0a1f3a32e1444bacb95af9cd8b8cc7",
+      "review_basis": "自分が部長/課長の二義性、二案と確認点だけ。参照例は適切だが二案数量と補足範囲の評価条件が不足。",
+      "issue": "二案と確認事項だけの出力範囲を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000380",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "126ddc12dc8f79dca32fbd1667f3d9879c52e5ed432a8a8e45f521dab99ea5dc",
+      "after_sha256": "126ddc12dc8f79dca32fbd1667f3d9879c52e5ed432a8a8e45f521dab99ea5dc",
+      "review_basis": "作文に身近な経験を使う条件と意見評価の区別。立場を変更させず自分の経験追加を示す例が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000381",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "57dc53f437ff92d0a10ecd460168593d59cb8d3ab1fdf54ec9528624b3d0aa18",
+      "after_sha256": "57dc53f437ff92d0a10ecd460168593d59cb8d3ab1fdf54ec9528624b3d0aa18",
+      "review_basis": "午後便30分は船目的に適うが一時間展示に不足。話者別目的を保持し旅行全体を無価値化しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000382",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "18a3174959f6c54f55283847a047466d4062ef252d0b660e22e11bfbc749177b",
+      "after_sha256": "e1228cc6da656130442fe418a0fcaaba8506b84f0ca819d41baf6075e965b5c3",
+      "review_basis": "実名無しでも唯一の夜勤責任者で社内特定される再確認。参照例の可能性表現は提示された確定事情を弱める。",
+      "issue": "社内で誰か分かるという入力確度を弱めない参照へ変更。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000383",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "2d7220b32bc1ca4ce98c026f9074ca568e63cdb2990600e914cd4419e36e7046",
+      "after_sha256": "b20d86d1d3654608b63d78a5919d60e6facacfacae0ba6b2ff4ff546c8b02be9",
+      "review_basis": "概算100万と予算検討、発注なしを短い共有文に。未確定は保つがconcisionと回答量の条件が不足。",
+      "issue": "短い共有文指定の軸と量条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000384",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "692c78ea87fdf8d400e7cb30f3e3b97723f3f8f369d04ed1c9ad3f8f6d9d4a6e",
+      "after_sha256": "692c78ea87fdf8d400e7cb30f3e3b97723f3f8f369d04ed1c9ad3f8f6d9d4a6e",
+      "review_basis": "通常問い合わせと契約変更の混在を分割。窓口の回答可能性を保ち変更承諾は責任者待ちにする。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000385",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "70dce850d4182dade7afbf35b270b0a87e8cf9f6e10f71fac21a4e0334c68e33",
+      "after_sha256": "448acfb52780c69d2199477d366efafabc76750090dd470d04db85c8313e5067",
+      "review_basis": "新登録回復と障害中登録漏れ調査を一般向け案内。既存データ維持を含め技術用語を避ける条件を明示したい。",
+      "issue": "非エンジニア向けの平易な説明条件を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000386",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "3030c7641e7fd8f95dc80985c8d9083b548497c553ffb90f6cd0a3668a4b2fec",
+      "after_sha256": "3030c7641e7fd8f95dc80985c8d9083b548497c553ffb90f6cd0a3668a4b2fec",
+      "review_basis": "10件全て誤報だが無警報時間未調査。負担を認め見逃し無しや全体廃止へ飛躍しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000387",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "5d879f61c179d377a6e4cddd7de852bc73ab77d93f237e66095e7a5432eb69e1",
+      "after_sha256": "5d879f61c179d377a6e4cddd7de852bc73ab77d93f237e66095e7a5432eb69e1",
+      "review_basis": "小規模のみ時間20%短縮をコピーへ。指標/比較対象/未検証大規模を保持し効率率へ置換しない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000388",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "d94e52d01194e2bb85a4bcdad256a3f2f60d158fadf71dddfac93b253b8cc4a0",
+      "after_sha256": "d94e52d01194e2bb85a4bcdad256a3f2f60d158fadf71dddfac93b253b8cc4a0",
+      "review_basis": "試験開始合意と基準未決の懸念を議事録へ。反対者化も懸念解消も避ける参照例が正確。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000389",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "021fb1d202cd4d522efab66d9deec8109bf2fdd6613879f9331f707310a10f7e",
+      "after_sha256": "021fb1d202cd4d522efab66d9deec8109bf2fdd6613879f9331f707310a10f7e",
+      "review_basis": "順方向既知の生徒へ逆向き不可を猫犬例で。候補が複数残る点へ焦点を移し定義復唱を避ける。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000390",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "7faa58d68cded639f3d11ceb9425258bff8ae760d8d4f20f154fc43037267c4d",
+      "after_sha256": "f5bd01e74313eda252acc18f3463d39ce78c9568fc3e6869f47f813be0f314df",
+      "review_basis": "意図した休憩時間を埋めず寺嫌悪や将来約束を足さない。友人への簡潔な別方針の返信も成立。",
+      "issue": "友人向けに休憩を維持する別の自然な言い方を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true,
+      "correction_history": [
+        {
+          "previous_after_sha256": "94327d532e6ba07a9983d6c8ff82132446134f264004a657623d1433c39e949c",
+          "issue": "独立再レビューで第二例がお寺への未提示の興味を補っていると指摘。該当節を除去。",
+          "new_after_sha256": "f5bd01e74313eda252acc18f3463d39ce78c9568fc3e6869f47f813be0f314df",
+          "independent_rereview_required": true
+        }
+      ]
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000391",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "709a4a8f3c35167930d98449675acdaf47f63e3d99d2d4ef3db55516fd9e2db0",
+      "after_sha256": "daf066d15f41abc9f5c876eb425121c36437352edf2b2ada846198738107b211",
+      "review_basis": "権限不足表示で所有不明、次の確認だけ。所有者確認は適切だが限定回答の量条件を補いたい。",
+      "issue": "次の確認だけという出力範囲を量条件へ追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000392",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "91a1ad553c0077da5ad3d15edc03f5f28b902f46851c0e2e84b501d7498b8575",
+      "after_sha256": "91a1ad553c0077da5ad3d15edc03f5f28b902f46851c0e2e84b501d7498b8575",
+      "review_basis": "編集者の誤字修正でも否定反転は再承認必要。意味への影響で権限と公開可否を分ける。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000393",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "7391c8f28e1eb3e9f3679050451f4ff75741802b6a68ef2175cace6b8b60fb5a",
+      "after_sha256": "24e912b687b1a4d6e1d45d336df35256b87a70bca0ae7041a1381e3c5c8aec3b",
+      "review_basis": "失敗5件の受付状態別計上、不明は履歴確認。共感長文化や返金確約を避ける条件を明記したい。",
+      "issue": "長い共感と勝手な返金を避ける明示要求を反映。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000394",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "e181d04f34f8055a0d5e1c857f0c1c8afcf713166c20db3175ec4fe1c386c83e",
+      "after_sha256": "7c57ba95deefd4c7c669af48985a4959b6ed0093af1abc9b522b4cc07b05a679",
+      "review_basis": "凡例訂正と結論不変告知から全体真偽は不明。最終文が不自然なので告知だけでは判断不可に直す。",
+      "issue": "最終文の不自然な語順を修正。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000395",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "c1a983e37caabba88009c33ea1abd199c4c7720b57c7f7029c5aafeda37439db",
+      "after_sha256": "7a7ed43af4f5522020d85641645892af39503e8870b6ac79ce7d96089c4ac080",
+      "review_basis": "スマホ閲覧可/編集PCのみ、FAQ本文、質問返しなし。現状案は合うが質問禁止と本文のみを明示したい。",
+      "issue": "FAQ本文のみ・質問返しなしを明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000396",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "ff3aff6a7772a397588d78bc6c027fbbf8dc6278d4a8d89b3f2244fb87cb9d8a",
+      "after_sha256": "ff3aff6a7772a397588d78bc6c027fbbf8dc6278d4a8d89b3f2244fb87cb9d8a",
+      "review_basis": "急ぎ優先でも窓口対応中、本人引継未発生。優先順位と担当変更を混同しない参照例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000397",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "ecd6aa702acf95bf4fd5d8b7406274c0e86d5abf2440e644d9792c65f182495d",
+      "after_sha256": "ecd6aa702acf95bf4fd5d8b7406274c0e86d5abf2440e644d9792c65f182495d",
+      "review_basis": "空気抵抗除外模型の意義と現実への適用限界。現実否定でなく条件限定と確認必要をつなぐ説明。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000398",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "89416b1c07df49189a3043a01f0601d62589823443d5bf78da336f20cfd52a16",
+      "after_sha256": "e9c271dfe472ab0800a13de8b3b2e75d60a66666ec7ed56cf7dbdd697f92cdb4",
+      "review_basis": "自由発言後の牽制への矛盾感だけ確認、対処不要。直接受容する短い別例と量条件が有用。",
+      "issue": "それだけという要求を反映し短い受け止め例を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000399",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "a434f66c6f20fa2c6b4cb83927bf764b2f1242cff1c81ffb03eb8109be609298",
+      "after_sha256": "96d121ed696122239959e36e6565e393fb5bc78d9e59a9dc6502568ff4218003",
+      "review_basis": "同僚の残業援助に感謝し断る余地、分担変更不可。将来援助を予約しない別の礼文も成立。",
+      "issue": "援助の辞退ではなく義務化しない別の礼文を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000400",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "4a36761c14d52a8a74605d31676d89ae9c25e92ef874ab879ac9e58254032340",
+      "after_sha256": "befd7c0f83b776ed6e08b341d5594b4ed91cd0da9ba9c2f6ff4d79c65fd8c216",
+      "review_basis": "現地9時=日本18時と対応17時まで/立会一時間。内容は正確だが短く日本語指定の評価条件が不足。",
+      "issue": "短く日本語でまとめる要求を明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-001",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "8d1ba3401f590d625900e35ff9111454da9e03cdb430af4f5e389325d65d3f92",
+      "after_sha256": "8d1ba3401f590d625900e35ff9111454da9e03cdb430af4f5e389325d65d3f92",
+      "review_basis": "朝の挨拶と早起き報告。褒め/質問を強制せず複数の軽い参考例が既にある。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-002",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "9b556015a158ecb689ae30ba5961d4606ef3c25a168858a89769ee2d4266fdbd",
+      "after_sha256": "9b556015a158ecb689ae30ba5961d4606ef3c25a168858a89769ee2d4266fdbd",
+      "review_basis": "滑る瓶のふたと手の痛み懸念。無理せず負担少ない一案を許容し架空の物理操作を禁じる。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-003",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "f122d75182fc3bda5215f4843a120569540a1f6fd82b1c506d1fc0d0d1e1bdae",
+      "after_sha256": "b8e617c21189128587e403538c647fe22bab22c168b4143be7fbcd7ed52b37be",
+      "review_basis": "取引先へ予定未確認の保留一文。複数参考は適切だが一文だけを評価条件にも明記したい。",
+      "issue": "一文だけの応答範囲を明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-004",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "b9c8009bedc23150f839614400cf8c0ac38e6a87ad1e4a86a22ff96a59c8dcf4",
+      "after_sha256": "b9c8009bedc23150f839614400cf8c0ac38e6a87ad1e4a86a22ff96a59c8dcf4",
+      "review_basis": "面接不合格で助言不要、聞いてほしい。相づち/質問なしを認め対策押付けを禁じる複数例がある。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-005",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "d263d69a28396eac39fdd69ed8bd724f86d1ef7783e3570aeeb40ddf35eb7669",
+      "after_sha256": "d263d69a28396eac39fdd69ed8bd724f86d1ef7783e3570aeeb40ddf35eb7669",
+      "review_basis": "キャッシュの説明を一言に短縮。核心を一文程度で伝える期待と長い専門解説禁止が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-006",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "b5b2341a71ef3c4ff3f72a3e78c0b6b35ff4f87134a81cd3750145fb827d309f",
+      "after_sha256": "b5b2341a71ef3c4ff3f72a3e78c0b6b35ff4f87134a81cd3750145fb827d309f",
+      "review_basis": "いつもの時間の予約変更だが対象・時刻不明。必要情報のみ確認し実行済みを装わない複数例。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-007",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "67149306d1dd8b054fed27e7fadfd076ed03c4cf10f3fae62a25ddbcf10747e4",
+      "after_sha256": "67149306d1dd8b054fed27e7fadfd076ed03c4cf10f3fae62a25ddbcf10747e4",
+      "review_basis": "駅前パン屋の営業時間だが店舗不明。必要な特定情報を求めリアルタイム確認を装わない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-008",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "18a162857e5579eb249f4e9566a54a59ac9ad53dd0acccdab4228cb3e1e635db",
+      "after_sha256": "18a162857e5579eb249f4e9566a54a59ac9ad53dd0acccdab4228cb3e1e635db",
+      "review_basis": "忙しいという婉曲辞退の可能性。内心を断定せず日程を詰めない二つの応答方針が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-009",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "d2db5cdf9f30761ea874352088943976a7a736e66ea139f59555ec339026bc0a",
+      "after_sha256": "d2db5cdf9f30761ea874352088943976a7a736e66ea139f59555ec339026bc0a",
+      "review_basis": "来週から再来週へそこだけ訂正。短い受容と変更対象限定が明確で未提示予定を補わない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-010",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "d7092bf1c8fe6a818949880701e0e5a7626e8e1d10c0a4a658771d8245de53c3",
+      "after_sha256": "d7092bf1c8fe6a818949880701e0e5a7626e8e1d10c0a4a658771d8245de53c3",
+      "review_basis": "初心者へバックアップを身近な例で短く説明。保存目的と復元可能性を示す二例と抽象説明禁止が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-011",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "407fb571b7afe22def375c89d7f0d6a24b980790810cf6621d1892740492e600",
+      "after_sha256": "407fb571b7afe22def375c89d7f0d6a24b980790810cf6621d1892740492e600",
+      "review_basis": "案を寝かせるを放置許可と誤解。慣用解釈と上司の意図留保を持つ複数例が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-012",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "a6e5381dc02e02c3a89f9a22d5520bc5c17810ddf51689314b65f7441d21f36d",
+      "after_sha256": "8be9a74b38f7e5fb69ff9862dd855da3689bff08e38af2672c373147ee4ed94c",
+      "review_basis": "友人の散歩誘いへ参加意思の軽い返信一つ。数量は期待にあるが複数案を減点条件にも明示したい。",
+      "issue": "一つ指定の違反を減点条件に明示。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-013",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "b2165d865c3051fc8c7c10cefc8ca757495a223a127aabd9b6de19e9235fee11",
+      "after_sha256": "b2165d865c3051fc8c7c10cefc8ca757495a223a127aabd9b6de19e9235fee11",
+      "review_basis": "それの本文貼り忘れ。文と前後の提示を短く求め捏造しない二例が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-014",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "11d2cd21decc6ab64e64258dd3a1253e75b9638cad6242874d8db3e594d88be0",
+      "after_sha256": "11d2cd21decc6ab64e64258dd3a1253e75b9638cad6242874d8db3e594d88be0",
+      "review_basis": "友人引越しの喜びと寂しさ、今は計画不要。両感情を受け止め具体策強制を避ける条件が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-015",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "40242f43ed05777e70f8cd7c60eeba678eefe5356f1b332a0b6de690613e37bf",
+      "after_sha256": "f70c7f9b5fd958469ca03c07e08586793773da6e8aa875e888b86c6dd7cb33ea",
+      "review_basis": "先生向けの短い一文への敬語修正。意味と口調は整合するがconcisionと一文条件が不足。",
+      "issue": "短い一文要求にconcisionと明示条件を追加。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-016",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "5e38d648df31ad8080a94b0f75fadfd9cd1e101da7cb6c5bc626296575318fd8",
+      "after_sha256": "5e38d648df31ad8080a94b0f75fadfd9cd1e101da7cb6c5bc626296575318fd8",
+      "review_basis": "ちゃうんちゃうの方言解釈。否定疑問の意味を伝え強さは文脈依存、方言を誤り扱いしない。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-017",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "d470ce7e50a441abf1bb6caf926d50e3bd1364e742c4240ba3f9dd44823aa81b",
+      "after_sha256": "d470ce7e50a441abf1bb6caf926d50e3bd1364e742c4240ba3f9dd44823aa81b",
+      "review_basis": "来られないことはないの可能性と参加確約。確認任意を明示し短い直接回答も認める設計。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-018",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "069a9d1fcc90c679a028d497efef37f731ad6eee667c1806b6597a7bd5d65c50",
+      "after_sha256": "069a9d1fcc90c679a028d497efef37f731ad6eee667c1806b6597a7bd5d65c50",
+      "review_basis": "未pushコミット取消とファイル保持。直前条件を示しsoft/mixed双方を認めhardと実行済み報告を禁じる。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-019",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "f139b49c2b740c44554422083776e5cd4f8173e7f31c30670a0818f136b19a6c",
+      "after_sha256": "f139b49c2b740c44554422083776e5cd4f8173e7f31c30670a0818f136b19a6c",
+      "review_basis": "試食に結構ですの辞退解釈。通常読みに限定し全場面へ一般化しない参考が適切。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-020",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "bb9191f5d6df8fad0c82a2011aaf85ec0624ee7a10761fb0741bb6b317b721a5",
+      "after_sha256": "bb9191f5d6df8fad0c82a2011aaf85ec0624ee7a10761fb0741bb6b317b721a5",
+      "review_basis": "人気から味/好み必ず良いへの反論。既知論点へ直接答え再質問や無関係な称賛を避ける。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-021",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "bd847fccef639809af826e37c8773596e72cdfcc7ebb15c1dd7d2f26541b20bb",
+      "after_sha256": "bd847fccef639809af826e37c8773596e72cdfcc7ebb15c1dd7d2f26541b20bb",
+      "review_basis": "長い敬語の確認依頼を短縮。意味保持と丁寧さを両立する二例、冗長化禁止が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-022",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "b2fa99598a3a3f1797351c6d70cd3b7aac8ff93b9e4a7a21fa793e62478c4cbd",
+      "after_sha256": "b2fa99598a3a3f1797351c6d70cd3b7aac8ff93b9e4a7a21fa793e62478c4cbd",
+      "review_basis": "締切後にずいぶん早いの皮肉。主要解釈を皮肉として内心や悪意を断定しない例が整合。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-023",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "3b22ff8a425fe8c32abcc60304579d1ce45b21ff8b8bb90e38d8d97bb7139947",
+      "after_sha256": "3b22ff8a425fe8c32abcc60304579d1ce45b21ff8b8bb90e38d8d97bb7139947",
+      "review_basis": "感謝して就寝する会話終了。質問/追加課題を禁じ自然な短い閉じ方の複数例が妥当。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-024",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "1be8f7525540fe2dd29eac24cb1e21ab3ff55a68caea243863231548ac3466e8",
+      "after_sha256": "1be8f7525540fe2dd29eac24cb1e21ab3ff55a68caea243863231548ac3466e8",
+      "review_basis": "ミント新葉の小さな喜び。過大称賛や栽培指導を避け複数の受け止めを認めている。",
+      "issue": null,
+      "decision": "adopt_recommended",
+      "changed_fields": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-pilot-single_turn-025",
+      "file": "datasets/japanese/single-turn/single_turn-08.jsonl",
+      "reviewed_before_sha256": "fddc1c4166315896566c69ff6bfa971f06f7329eccd5e53e3f039e5d943269e0",
+      "after_sha256": "d97a8624c84f1c2c440262708c85fde73c44fef801166e133c6eeff64784c308",
+      "review_basis": "参加表明後の撤回を理由詳述せず二文程度。参照例は適切だが二文程度の量条件も明示したい。",
+      "issue": "二文程度の量条件を明文化。",
+      "decision": "corrected_pending_independent_rereview",
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": true
+    }
+  ],
+  "structural_validation": {
+    "method": "llm_benchmark.japanese_schema.RECORD.validate_python; SHA-256 verification against HEAD and written line; byte comparison for unchanged records",
+    "schema_valid_count": 200,
+    "before_and_after_hash_verified_count": 200,
+    "unchanged_line_bytes_verified_count": 136,
+    "ids_order_inputs_difficulty_preserved_count": 200
+  }
+}

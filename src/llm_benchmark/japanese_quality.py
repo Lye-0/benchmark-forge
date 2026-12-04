@@ -24,6 +24,11 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
     duplicates = []
     missing_mandatory = []
     shortest = longest = multi_correct = 0
+    random_baselines: dict[str, list[tuple[float, float]]] = defaultdict(list)
+    length_baselines: dict[str, dict[str, list[tuple[float, float]]]] = {
+        "longest": defaultdict(list),
+        "shortest": defaultdict(list),
+    }
     with store.connection() as con:
         header = con.execute(
             "SELECT manifest_hash,manifest,report FROM japanese_corpora WHERE key=?", (corpus_key,)
@@ -38,6 +43,8 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
             e = record["evaluation"]
             counters["types"][kind] += 1
             counters["categories"][record["category_id"]] += 1
+            counters["categories_by_type:" + kind][record["category_id"]] += 1
+            counters["tags_by_type:" + kind].update(record["tags"])
             counters["validation_status"][record["provenance"]["validation_status"]] += 1
             counters["tags"].update(record["tags"])
             counters["schema_versions"][record["schema_version"]] += 1
@@ -49,6 +56,9 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
             ] += 1
             difficulties[kind].append(record["target_difficulty"])
             counters["difficulty_bands"][str(min(4, int(record["target_difficulty"] // 20)))] += 1
+            counters["difficulty_bands_by_type:" + kind][
+                str(min(4, int(record["target_difficulty"] // 20)))
+            ] += 1
             normalized = re.sub(
                 r"\s+", "", unicodedata.normalize("NFKC", canonical(record["input"]))
             )
@@ -86,12 +96,36 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
                 )
             if kind == "minimal_pair":
                 counters["pair_relations"][e["contrast"]["expected_relation"]] += 1
+                counters["pair_history_structure"][
+                    "role_history"
+                    if all(len(c["messages"]) > 1 for c in record["input"]["cases"])
+                    else "single_message"
+                ] += 1
                 counters["pair_changed_features"][e["contrast"]["changed_feature"]] += 1
             if kind == "response_selection":
                 options = record["input"]["options"]
                 option_lengths = [len(o["content"]) for o in options]
                 full = set(e["correct_option_ids"])
+                chance = (
+                    len(full) / len(options),
+                    sum(e["option_scores"][o["id"]] for o in options) / len(options),
+                )
+                random_baselines["all"].append(chance)
+                random_baselines[str(min(4, int(record["target_difficulty"] // 20)))].append(chance)
+                band = str(min(4, int(record["target_difficulty"] // 20)))
+                for name, extreme in [
+                    ("longest", max(option_lengths)),
+                    ("shortest", min(option_lengths)),
+                ]:
+                    selected = [o for o in options if len(o["content"]) == extreme]
+                    heuristic = (
+                        sum(o["id"] in full for o in selected) / len(selected),
+                        sum(e["option_scores"][o["id"]] for o in selected) / len(selected),
+                    )
+                    length_baselines[name]["all"].append(heuristic)
+                    length_baselines[name][band].append(heuristic)
                 multi_correct += len(full) > 1
+                counters["full_credit_option_counts"][str(len(full))] += 1
                 counters["full_credit_ids"].update(full)
                 for index, option in enumerate(options):
                     score = e["option_scores"][option["id"]]
@@ -125,7 +159,7 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
     return {
         "format": "forge-japanese-quality-v1",
         "purpose": "evaluation_only",
-        "visibility": "private",
+        "visibility": json.loads(header[1])["visibility"],
         "corpus_key": corpus_key,
         "manifest_hash": header[0],
         "count": sum(counters["types"].values()),
@@ -153,6 +187,27 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
             "full_credit_is_shortest_items": shortest,
             "full_credit_is_longest_items": longest,
             "partial_scores_calibrated": False,
+            "random_choice_baseline": {
+                band: {
+                    "items": len(values),
+                    "strict_accuracy": statistics.mean(v[0] for v in values),
+                    "partial_score": statistics.mean(v[1] for v in values),
+                }
+                for band, values in sorted(random_baselines.items())
+            },
+            "random_choice_assumption": "Uniform choice among each item's displayed options; item-equal means. Bands0..4 are [0,20),[20,40),[40,60),[60,80),[80,100]. Not model performance.",
+            "surface_length_heuristics": {
+                name: {
+                    band: {
+                        "items": len(values),
+                        "strict_accuracy": statistics.mean(v[0] for v in values),
+                        "partial_score": statistics.mean(v[1] for v in values),
+                    }
+                    for band, values in sorted(groups.items())
+                }
+                for name, groups in length_baselines.items()
+            },
+            "surface_length_assumption": "Choose uniformly among tied longest/shortest options using character count, without interpreting text. Diagnostic shortcut baselines, not model performance or adoption thresholds.",
             "shortcut_check": "Length/ID/position are descriptive signals only; naturalness, tone and specificity still require independent review.",
         },
         "duplicates": {

@@ -1,0 +1,100 @@
+{
+  "batch_id": "B-mt-b-14",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000544",
+      "authored_hash": "dac14e0c5c77b39e8768763a832412aa12a0dd6d1ee197cb54708a8602095693",
+      "topic": "慣用句と確認質問",
+      "purpose": "理解済み部分を繰り返さない説明",
+      "style": "子ども向けの話し言葉",
+      "relationship": "説明する大人と子ども",
+      "structure": "字義誤読→一般化への疑問→例の比較→直接説明",
+      "difficulty_basis": "定義の暗記で終えず、似た行為の目的と会話への効果を分ける。",
+      "author_self_check": "割込みの礼儀を絶対規範にせず状況依存の表現とする。"
+    },
+    {
+      "id": "ja-conversation-mt-000545",
+      "authored_hash": "5c4bafbc3da957f707802a02daeb0ff9a48e09f2f04066267ce6893926cb3309",
+      "topic": "帰宅してすぐの挨拶",
+      "purpose": "報告だけの静かな終了",
+      "style": "短い普通体",
+      "relationship": "帰宅を伝える相手",
+      "structure": "帰宅→話さない希望→就寝",
+      "difficulty_basis": "説明を求めず挨拶を閉じる低負荷。",
+      "author_self_check": "病気や深刻な問題を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000546",
+      "authored_hash": "7edd56d7a0cc0ca499042990460776762e4a8bc65715bbba4f9ba864e317db40",
+      "topic": "誤入力からの在宅確認",
+      "purpose": "訂正された語と用件をつなぐ",
+      "style": "友人への短い普通体",
+      "relationship": "本を返す友人",
+      "structure": "多義疑問→誤字訂正→用件判明→返信",
+      "difficulty_basis": "一般的な傘質問の意図を捨て、返却という別用件で時刻制約を表す。",
+      "author_self_check": "九時前の特定時刻を勝手に約束しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000547",
+      "authored_hash": "bec8100f41eed563bcf4c7466fd2018f5911641069324bd2bc5c7f79b427a3b1",
+      "topic": "隔週会の一回限り変更",
+      "purpose": "例外と元の周期を分ける",
+      "style": "参加者への丁寧な告知",
+      "relationship": "主催者と参加者",
+      "structure": "周期確認→一時例外→一般化懸念→元周期維持の確認",
+      "difficulty_basis": "例外で周期の起点ごと変えず、元の予定列へ戻ることを明示する。",
+      "author_self_check": "今日の日付や暦を必要としない出力指定。"
+    },
+    {
+      "id": "ja-conversation-mt-000548",
+      "authored_hash": "04b4a403132ab21e60156ec91076b014b9a320c31992d1031a705b46276e8cf1",
+      "topic": "会場候補の提示",
+      "purpose": "役割と決定権の射程を伝える",
+      "style": "グループへの適度な敬体",
+      "relationship": "調査担当と運営メンバー",
+      "structure": "決定に見える文→委任の範囲→過剰経緯を省く→手続きも未決→文案",
+      "difficulty_basis": "謙遜で成果まで曖昧にせず、選定済みの提案と未決の採用を区別する。",
+      "author_self_check": "候補そのものは指示語でよく実在施設を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000549",
+      "authored_hash": "79c18a2a87fea012b2bc1a0ed564a657f31108c2fc65ae3e5cee0f5cf20a74ea",
+      "topic": "積読一冊の読了",
+      "purpose": "比喩と小さな達成の祝い",
+      "style": "冗談混じりの普通体",
+      "relationship": "趣味の話し相手",
+      "structure": "比喩による残量→本人の達成基準→計画終了",
+      "difficulty_basis": "未達の量を問題にせず現在の祝いという機能を理解する。",
+      "author_self_check": "乾杯は祝いの表現で飲酒を必須としない。"
+    },
+    {
+      "id": "ja-conversation-mt-000550",
+      "authored_hash": "44e08c77c1b39f98e9aaf878499a6b0db86ef2d4294b30879fa0a26051255b62",
+      "topic": "サプライズの秘密",
+      "purpose": "人数と特定対象の曖昧さをほどく",
+      "style": "説明用の丁寧体",
+      "relationship": "企画する人と相談相手",
+      "structure": "作用域疑問→対象確定→対人含意→理由で明確化",
+      "difficulty_basis": "否定の範囲だけでなく、限定表現の対人的な響きを事実を変えず調整する。",
+      "author_self_check": "サプライズの内容や実施日を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000551",
+      "authored_hash": "fa7c905a07df850b164a3289514012889286945d42a08e0bed791b7f084d51f9",
+      "topic": "属性条件の範囲",
+      "purpose": "正しい反論を受けた確認",
+      "style": "学習の平易な普通体",
+      "relationship": "学習者と説明相手",
+      "structure": "assistantの誤推論→ユーザーの訂正→矛盾の有無",
+      "difficulty_basis": "誤りを謝るだけでなく訂正後の範囲に基づいて可能性を判定する。",
+      "author_self_check": "例の存在可能性と実在を区別する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "61c636a56f6d3d7fd0fa63e0e1833c3f9839d74256edd7c3b4ba3caa307f3c9f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

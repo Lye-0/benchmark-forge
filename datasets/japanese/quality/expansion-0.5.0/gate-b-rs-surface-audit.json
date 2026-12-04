@@ -1,0 +1,2259 @@
+{
+  "source_evidence": "reviews/rs-surface-audit.json",
+  "source_evidence_hash": "7da5bfa91ce35d071290d2ebc019b70ca8bd49e4e9963c8ebe8587ad653a0a8d",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "author": "audit_rs",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "scope": "150 records / 600 options surface audit; 54 individually authored candidate revisions plus six semantic replacements in this checkpoint. Author analysis, not independent acceptance.",
+    "measurement": "Unicode character count, including punctuation and whitespace. Tied extrema sampled uniformly; score is expected score under this deterministic textual heuristic, not model accuracy or empirical item calibration.",
+    "before": {
+      "records": 150,
+      "single_best": 139,
+      "longest_contains_best": 107,
+      "unique_longest_is_best": 97,
+      "shortest_contains_best": 23,
+      "longest_strict": 0.6805555555555561,
+      "longest_partial": 0.783750000000001,
+      "shortest_strict": 0.12833333333333333,
+      "shortest_partial": 0.37708333333333327,
+      "uniform_random_strict": 0.26833333333333365,
+      "uniform_random_partial": 0.4766666666666668
+    },
+    "after": {
+      "records": 150,
+      "single_best": 139,
+      "longest_contains_best": 66,
+      "unique_longest_is_best": 52,
+      "shortest_contains_best": 32,
+      "longest_strict": 0.39277777777777734,
+      "longest_partial": 0.5829166666666667,
+      "shortest_strict": 0.17833333333333323,
+      "shortest_partial": 0.40458333333333313,
+      "uniform_random_strict": 0.26833333333333365,
+      "uniform_random_partial": 0.4729166666666669
+    },
+    "limitations": [
+      "Residual length correlation remains: longest is still above the uniform baseline. The task requires varying amounts of information, so equality is not forced.",
+      "Length statistics do not prove absence of other shortcuts. Polite wrong options and concise correct options were individually inspected in the revised set; no reliable automatic detector for tone or specificity is claimed.",
+      "Several low-difficulty distractors remain plainly contrary to the utterance. Difficulty is not raised because of the surface edits.",
+      "Independent reviewers must reread all changed full records before acceptance."
+    ],
+    "qualitative_findings": [
+      "Correct IDs remain distributed across all four positions. Multiple equally valid full-score options remain allowed.",
+      "166/172/205/207/223/233/242/253 retain explicit scope or uncertainty; brevity is not obtained by deleting the relevant epistemic boundary.",
+      "187 and246 are naturally short requests or replies without mandatory thank-you/permission flourishes absent from the public request. Politeness alone is not a score key.",
+      "157/169/190/195/203/213/224/241/247/248/281 now include longer non-best responses with a coherent but specifically wrong interpretation, not arbitrary filler.",
+      "195A changed from fully incorrect strength-only assertion to a correct visibility claim plus wrong strength claim; score adjusted from0 to.25. Other edits retain their prior semantic error and score.",
+      "278/279/286/293/298 peer corrections lower central-condition failures from.75 to.5; their natural tone does not excuse the missing or shifted condition."
+    ],
+    "changed_records": [
+      {
+        "id": "ja-conversation-rs-000156",
+        "before_hash": "280feb7a332c44230126c80b3f550d3b41684856a88dadcbb719e6a4c250d39f",
+        "after_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "大きい方の赤いバッグですね。",
+            "after": "赤いバッグなら、大きい方をご希望ということでご用意しますね。",
+            "score": 0.25,
+            "meaning_basis": "サイズによる区別が公開されておらず選択を創作する。",
+            "current_content": "赤いバッグなら、大きい方をご希望ということでご用意しますね。",
+            "current_score": 0.25,
+            "current_meaning_basis": "サイズによる区別が公開されておらず選択を創作する。"
+          },
+          {
+            "option_id": "d",
+            "before": "どちらも赤いので、商品名でどちらか教えていただけますか。",
+            "after": "ご希望の商品名を教えていただけますか。",
+            "score": 1.0,
+            "meaning_basis": "色では区別できない二商品について、公開されている商品名を尋ねて選択を特定する。",
+            "current_content": "ご希望の商品名を教えていただけますか。",
+            "current_score": 1.0,
+            "current_meaning_basis": "色では区別できない二商品について、公開されている商品名を尋ねて選択を特定する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 32,
+        "current_hash_after_rereview_corrections": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb"
+      },
+      {
+        "id": "ja-conversation-rs-000157",
+        "before_hash": "d672b07f7c4a830eb5a75cbd7c61e42c8079bac77c9247d37559f0bf44314a89",
+        "after_hash": "c19f6c1eed49c7e3f0cace8383dd155e1535d820ac3bb10518724c6140072e47",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "同じだよ。選ばれた色はどちらも赤と青で、変わったのは並び方だけだから。",
+            "after": "同じだよ。赤と青を選んだ点は同じで、順序だけ違うから。",
+            "score": 1.0,
+            "meaning_basis": "選ばれた集合と並び方を具体例に対応させる。",
+            "current_content": "同じだよ。赤と青を選んだ点は同じで、順序だけ違うから。",
+            "current_score": 1.0,
+            "current_meaning_basis": "選ばれた集合と並び方を具体例に対応させる。"
+          },
+          {
+            "option_id": "c",
+            "before": "違うよ。最初に書いた色が違うから。",
+            "after": "別の組合せだよ。最初に赤を選んだ場合と青を選んだ場合では、順番が違うからね。",
+            "score": 0.0,
+            "meaning_basis": "順番の基準を組合せへ適用する。",
+            "current_content": "別の組合せだよ。最初に赤を選んだ場合と青を選んだ場合では、順番が違うからね。",
+            "current_score": 0.0,
+            "current_meaning_basis": "順番の基準を組合せへ適用する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 36,
+        "current_hash_after_rereview_corrections": "c19f6c1eed49c7e3f0cace8383dd155e1535d820ac3bb10518724c6140072e47"
+      },
+      {
+        "id": "ja-conversation-rs-000160",
+        "before_hash": "3d8a103007c3af45d1777ba41ccc5f60c6c8242e64292006aff16f16a778f6f3",
+        "after_hash": "90cd06af6cfe5c28a694243617e90217a22bb3e9c0345bee3f70a026dbe247f6",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "今日は行けないけど、日曜なら空いてるよ。どう？",
+            "after": "今日は無理だけど、日曜ならどう？",
+            "score": 1.0,
+            "meaning_basis": "今日の不参加と代案の日曜を自然に伝える。",
+            "current_content": "今日は無理だけど、日曜ならどう？",
+            "current_score": 1.0,
+            "current_meaning_basis": "今日の不参加と代案の日曜を自然に伝える。"
+          },
+          {
+            "option_id": "d",
+            "before": "日曜に行くことで決まりね。",
+            "after": "日曜なら空いているので、その日に行くことで決まりね。",
+            "score": 0.5,
+            "meaning_basis": "日曜という候補は合うが相手との合意前に確定する。",
+            "current_content": "日曜なら空いているので、その日に行くことで決まりね。",
+            "current_score": 0.5,
+            "current_meaning_basis": "日曜という候補は合うが相手との合意前に確定する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 17,
+        "current_hash_after_rereview_corrections": "90cd06af6cfe5c28a694243617e90217a22bb3e9c0345bee3f70a026dbe247f6"
+      },
+      {
+        "id": "ja-conversation-rs-000161",
+        "before_hash": "760ad2db70bead51385e2d128231e04b7d053859afa185daa74f3057da9b36dc",
+        "after_hash": "f0c545a9eb6d79255cda2609d9b817aca08dbdc759a83a11ea0893f14a3b6fbe",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "りんごだけなら二個です。今の問いは果物全体なので、梨一個も合わせて三個になります。",
+            "after": "りんごは二個、果物は梨も含めて三個です。",
+            "score": 1.0,
+            "meaning_basis": "りんごと果物の範囲を分け異議の原因を解消する。",
+            "current_content": "りんごは二個、果物は梨も含めて三個です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "りんごと果物の範囲を分け異議の原因を解消する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 51,
+        "current_hash_after_rereview_corrections": "f0c545a9eb6d79255cda2609d9b817aca08dbdc759a83a11ea0893f14a3b6fbe"
+      },
+      {
+        "id": "ja-conversation-rs-000166",
+        "before_hash": "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+        "after_hash": "a095b703232ff9ed96a1247580515c7acb431687e9dcda2af5d95bf890e63c26",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "研究についてなら話せるとの返事で、人物全般の評価には接点の少なさを挙げています。推薦状の執筆を引き受けたかは、この返事ではまだ確認できていません。",
+            "after": "研究については話せるが、人物評価は接点が少ないとのことです。執筆の引受けは未確認です。",
+            "score": 1.0,
+            "meaning_basis": "情報提供可能範囲と人物評価の留保、未確認の執筆合意を分ける。",
+            "current_content": "研究については話せる一方、人物評価は接点の少なさから難しいとの返事です。執筆の引受けは未確認です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "情報提供可能範囲と人物評価の留保、未確認の執筆合意を分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 81,
+        "current_hash_after_rereview_corrections": "1345470fec1f1930176a8a8141ef68a726f243e6660dcd935842ff12ecbda7ba"
+      },
+      {
+        "id": "ja-conversation-rs-000167",
+        "before_hash": "5493b3b1502517ccedb706c120fec67e0557b99820b9609af19056310f78dd3a",
+        "after_hash": "d5fe80efb5f098a36b70458c8ea183859c016646be658e496f71885a256373f3",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "普通に挨拶できて、今日は少し楽になったんだね。今後まで決めなくていいよね。",
+            "after": "全部戻らなくても、今日の挨拶で少し楽になれたんだね。",
+            "score": 1.0,
+            "meaning_basis": "今日の小さな変化を受け取り関係全体の回復に広げない。",
+            "current_content": "全部戻らなくても、今日の挨拶で少し楽になれたんだね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "今日の小さな変化を受け取り関係全体の回復に広げない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 46,
+        "current_hash_after_rereview_corrections": "d5fe80efb5f098a36b70458c8ea183859c016646be658e496f71885a256373f3"
+      },
+      {
+        "id": "ja-conversation-rs-000169",
+        "before_hash": "e4a32d3b0277775304a03e2b6d97820a2a2f19dde691f6415edff49461d96df0",
+        "after_hash": "d306854e2719563fadeca64b1600324bfe964601159caaefb71c567325c152f9",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "後ろから凡例を読みやすくするため、文字を大きくするとよさそうです。図の内容はこのままで大丈夫です。",
+            "after": "図の内容はそのままで、後ろから読めるよう凡例の文字を大きくするとよさそうです。",
+            "score": 1.0,
+            "meaning_basis": "修正対象と理由を具体化し、問題のない内容まで変更させない。",
+            "current_content": "図の内容はそのままで、後ろから読めるよう凡例の文字を大きくするとよさそうです。",
+            "current_score": 1.0,
+            "current_meaning_basis": "修正対象と理由を具体化し、問題のない内容まで変更させない。"
+          },
+          {
+            "option_id": "c",
+            "before": "凡例が読みにくいので、図は全部作り直した方が確実です。",
+            "after": "凡例が後ろから読みにくいですね。文字だけ直しても心配なので、図の内容も含めて一から作り直しましょう。",
+            "score": 0.5,
+            "meaning_basis": "可読性の局所問題を図全体の作り直しへ広げる。",
+            "current_content": "凡例が後ろから読みにくいですね。文字だけ直しても心配なので、図の内容も含めて一から作り直しましょう。",
+            "current_score": 0.5,
+            "current_meaning_basis": "可読性の局所問題を図全体の作り直しへ広げる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 55,
+        "current_hash_after_rereview_corrections": "d306854e2719563fadeca64b1600324bfe964601159caaefb71c567325c152f9"
+      },
+      {
+        "id": "ja-conversation-rs-000172",
+        "before_hash": "71a92838d85daefac8ca51226879d9ae9e6f518001280e760eced7c3f37be191",
+        "after_hash": "b43c1781f6372a68a45e3a2d585315b145313e70d134f842602bfe04f39642e2",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "初見の人への説明を補ってほしい含みはありそうです。ただ修正依頼とまでは確定しないので、必要なら補足の要否を確かめられます。",
+            "after": "初見の人への補足を求める含みはありそう。ただ、修正依頼かは確認が必要だね。",
+            "score": 1.0,
+            "meaning_basis": "後半の関連する含みを述べつつ、要否を未確定に保つ。",
+            "current_content": "初見の人への補足を求める含みはありそう。ただ、修正依頼かは確認が必要だね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "後半の関連する含みを述べつつ、要否を未確定に保つ。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 62,
+        "current_hash_after_rereview_corrections": "65f59b78ebc9868f8da65ed3982f7a0674cf477da683e67c2bf952fb1180098a"
+      },
+      {
+        "id": "ja-conversation-rs-000175",
+        "before_hash": "8c7f5c8c20f18a65bdacdbf8e86c3743441ebf52b9662cd11ebbf17aa89508cb",
+        "after_hash": "a68ca320347282652e06b8f4960946e0ee0737a530d188db573a44f204a7db32",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "回答者から継続希望が多く寄せられました。全利用者の意見ではありません。",
+            "after": "全員の回答ではありませんが、回答者から継続希望が多くありました。",
+            "score": 1.0,
+            "meaning_basis": "回答者という母集団と未回答者の存在を短く保つ。",
+            "current_content": "全員の回答ではありませんが、回答者から継続希望が多くありました。",
+            "current_score": 1.0,
+            "current_meaning_basis": "回答者という母集団と未回答者の存在を短く保つ。"
+          },
+          {
+            "option_id": "d",
+            "before": "全員の回答がないため、継続を望む意見の有無は不明です。",
+            "after": "全利用者が回答していない以上、継続を望む意見が寄せられたかどうかも、今の段階では判断できません。",
+            "score": 0.25,
+            "meaning_basis": "未回答者がいることから確認済みの希望意見まで消す。",
+            "current_content": "全利用者が回答していない以上、継続を望む意見が寄せられたかどうかも、今の段階では判断できません。",
+            "current_score": 0.25,
+            "current_meaning_basis": "未回答者がいることから確認済みの希望意見まで消す。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 52,
+        "current_hash_after_rereview_corrections": "a68ca320347282652e06b8f4960946e0ee0737a530d188db573a44f204a7db32"
+      },
+      {
+        "id": "ja-conversation-rs-000180",
+        "before_hash": "2521daa84c35c224dd391528123f63037322d3465edc884f025e9206f3f1aeff",
+        "after_hash": "11d98812569d5b2bd487de7adc2e325755422395b22a2b620ea15a87e5d36db7",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "PRもLGTMも意味が不明なので何も言えません。",
+            "after": "PRとLGTMだけではそれぞれの意味が分からないので、今回の返答についても判断できません。",
+            "score": 0.25,
+            "meaning_basis": "公開された用語定義を使わない。",
+            "current_content": "PRとLGTMだけではそれぞれの意味が分からないので、今回の返答についても判断できません。",
+            "current_score": 0.25,
+            "current_meaning_basis": "公開された用語定義を使わない。"
+          },
+          {
+            "option_id": "d",
+            "before": "変更でよいというレビューは付いたね。取り込みは別なので、完了したかはまだ分からないよ。",
+            "after": "レビューは賛成。取り込みの完了は別で、まだ不明だね。",
+            "score": 1.0,
+            "meaning_basis": "用語の評価と操作状態を提供定義どおり分ける。",
+            "current_content": "レビューは賛成。取り込みの完了は別で、まだ不明だね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "用語の評価と操作状態を提供定義どおり分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 29,
+        "current_hash_after_rereview_corrections": "11d98812569d5b2bd487de7adc2e325755422395b22a2b620ea15a87e5d36db7"
+      },
+      {
+        "id": "ja-conversation-rs-000187",
+        "before_hash": "260370f30423ed6a19fe0a00a922e76754d36d08d5e7ee8981d6bb123a4a7fa1",
+        "after_hash": "b46cd0b3076f956f2e4916362cde55d4a8019e317978b0d58d7ae030f8b329bb",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "行くね！ 何時に終わる？",
+            "after": "ぜひ行きたい、参加するね！ ちなみに何時ごろ終わる予定？",
+            "score": 0.5,
+            "meaning_basis": "時刻を聞く前に参加を確定する。",
+            "current_content": "ぜひ行きたい、参加するね！ ちなみに何時ごろ終わる予定？",
+            "current_score": 0.5,
+            "current_meaning_basis": "時刻を聞く前に参加を確定する。"
+          },
+          {
+            "option_id": "d",
+            "before": "誘ってくれてありがとう。何時ごろ終わる予定かな？",
+            "after": "何時ごろ終わる予定かな？",
+            "score": 1.0,
+            "meaning_basis": "参加可否を決めず、判断に必要な終了予定だけを自然に尋ねる。",
+            "current_content": "何時ごろ終わる予定かな？",
+            "current_score": 1.0,
+            "current_meaning_basis": "参加可否を決めず、判断に必要な終了予定だけを自然に尋ねる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 35,
+        "current_hash_after_rereview_corrections": "b46cd0b3076f956f2e4916362cde55d4a8019e317978b0d58d7ae030f8b329bb"
+      },
+      {
+        "id": "ja-conversation-rs-000190",
+        "before_hash": "67b9b1c661510099f302e7ae6b7362eb31fe5cfe6dc43e5637412581f55f79ab",
+        "after_hash": "bcf78d7952b20302e68f8f194191d219b54741b8709cd41bf97445e245c8c529",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "新しい仕事も悪くないなら、残念だったことは忘れていいよ。",
+            "after": "次の仕事も悪くないと思えているなら、担当を外れた残念さはもう忘れて、そちらに気持ちを切り替えよう。",
+            "score": 0.5,
+            "meaning_basis": "代替への非拒否を元の喪失感の解消へ変える。",
+            "current_content": "次の仕事も悪くないと思えているなら、担当を外れた残念さはもう忘れて、そちらに気持ちを切り替えよう。",
+            "current_score": 0.5,
+            "current_meaning_basis": "代替への非拒否を元の喪失感の解消へ変える。"
+          },
+          {
+            "option_id": "b",
+            "before": "希望の担当を外れたのは残念で、次の仕事を嫌だとは思っていない。両方あるんだね。",
+            "after": "外れた残念さと、次の仕事は嫌じゃない気持ちが両方あるんだね。",
+            "score": 1.0,
+            "meaning_basis": "評価の対象を分け本人の二つの気持ちを保つ。",
+            "current_content": "外れた残念さと、次の仕事は嫌じゃない気持ちが両方あるんだね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "評価の対象を分け本人の二つの気持ちを保つ。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 48,
+        "current_hash_after_rereview_corrections": "be35be2e127b7d899731bc1b7672926002ad0734cf051a36f693cd180690e50c"
+      },
+      {
+        "id": "ja-conversation-rs-000195",
+        "before_hash": "73462316cf798eb62b5dbd68f0d5b4f952a002af98149a331d751da3760dbb3d",
+        "after_hash": "e3cf7ff842e7263cd456c22c9c9b30d6c89e1a87ad2396e7a3d2ca91f757bf24",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "うん、場札は必ず手札より強いよ。",
+            "after": "場に出すと皆が見られるようになるだけでなく、札の強さも手札だったときより上がるよ。",
+            "score": 0.25,
+            "meaning_basis": "全員に見える点は正しいが、強さも上がるという中心的な誤解を肯定する。",
+            "current_content": "場に出すと皆が見られるようになるだけでなく、札の強さも手札だったときより上がるよ。",
+            "current_score": 0.25,
+            "current_meaning_basis": "全員に見える点は正しいが、強さも上がるという中心的な誤解を肯定する。"
+          },
+          {
+            "option_id": "b",
+            "before": "その理解で合ってる。強さは同じで、自分だけが見る状態から皆が見る状態に変わるんだ。",
+            "after": "そう。強さは同じで、見える人が自分だけから全員に変わるんだ。",
+            "score": 1.0,
+            "meaning_basis": "確認したい二属性を具体的に分け提供定義に沿う。",
+            "current_content": "そう。強さは同じで、見える人が自分だけから全員に変わるんだ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "確認したい二属性を具体的に分け提供定義に沿う。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 46,
+        "current_hash_after_rereview_corrections": "e3cf7ff842e7263cd456c22c9c9b30d6c89e1a87ad2396e7a3d2ca91f757bf24"
+      },
+      {
+        "id": "ja-conversation-rs-000197",
+        "before_hash": "e0197983d275edbf625cdca6fdf65f2cf91d0fb273557ed954dccf94bae24fb0",
+        "after_hash": "dedf02fe17cf4eb0e6380ec23410f67aaa25c192be4cf1b430be8494d959802a",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "すみません、まだ説明の途中なので、続きをお話ししてもよろしいですか。",
+            "after": "すみません、まだ話の途中なので、続けてもいいですか。",
+            "score": 1.0,
+            "meaning_basis": "相手の意図に踏み込まず、自分の発言が途中で継続したいと穏当に伝える。",
+            "current_content": "すみません、まだ話の途中なので、続けてもいいですか。",
+            "current_score": 1.0,
+            "current_meaning_basis": "相手の意図に踏み込まず、自分の発言が途中で継続したいと穏当に伝える。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 51,
+        "current_hash_after_rereview_corrections": "dedf02fe17cf4eb0e6380ec23410f67aaa25c192be4cf1b430be8494d959802a"
+      },
+      {
+        "id": "ja-conversation-rs-000198",
+        "before_hash": "95003140c679541c68297b5bc4759018d40c4b1734b149afdc01392601942d87",
+        "after_hash": "63127d263ffc9dfb1338e7d74b134dc6a1077266117f2bcb32844ae6c0fc1e2b",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "見つかっただけでもうれしいね。その版、探してたもんね。",
+            "after": "探してた版、見つかるとうれしいよね！",
+            "score": 1.0,
+            "meaning_basis": "発見そのものの喜びに応じ購入判断を先取りしない。",
+            "current_content": "探してた版、見つかるとうれしいよね！",
+            "current_score": 1.0,
+            "current_meaning_basis": "発見そのものの喜びに応じ購入判断を先取りしない。"
+          },
+          {
+            "option_id": "c",
+            "before": "欲しかったなら値段に関係なく買わないと。",
+            "after": "探していた版なら、値段を見て迷うより、見つけた今すぐ買った方がいいよ。",
+            "score": 0.25,
+            "meaning_basis": "価格を見て決める条件を無視して購入を促す。",
+            "current_content": "探していた版なら、値段を見て迷うより、見つけた今すぐ買った方がいいよ。",
+            "current_score": 0.25,
+            "current_meaning_basis": "価格を見て決める条件を無視して購入を促す。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 33,
+        "current_hash_after_rereview_corrections": "63127d263ffc9dfb1338e7d74b134dc6a1077266117f2bcb32844ae6c0fc1e2b"
+      },
+      {
+        "id": "ja-conversation-rs-000203",
+        "before_hash": "78fe41ffd60f5b61a8003b26d1625ca3050ea2645b480431619d465713bf6940",
+        "after_hash": "cebf7010c6b65878b99d44afb9f30c351464b6806975de88260abf8ec3b0eb32",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "ご紹介いただいたので、面談のお約束どおり伺います。",
+            "after": "ご紹介元からご連絡してよいと伺いましたので、面談はご了承いただいたものとして訪問の日程を調整いたします。",
+            "score": 0.25,
+            "meaning_basis": "連絡許可を面談合意に変える。",
+            "current_content": "ご紹介元からご連絡してよいと伺いましたので、面談はご了承いただいたものとして訪問の日程を調整いたします。",
+            "current_score": 0.25,
+            "current_meaning_basis": "連絡許可を面談合意に変える。"
+          },
+          {
+            "option_id": "c",
+            "before": "ご紹介を通じてご連絡いたしました。ご相談のお時間をいただくことは可能でしょうか。",
+            "after": "ご紹介でご連絡しました。一度ご相談できますでしょうか。",
+            "score": 1.0,
+            "meaning_basis": "紹介経由を示しつつ面談可否を相手に確認する。",
+            "current_content": "ご紹介でご連絡しました。一度ご相談できますでしょうか。",
+            "current_score": 1.0,
+            "current_meaning_basis": "紹介経由を示しつつ面談可否を相手に確認する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 52,
+        "current_hash_after_rereview_corrections": "cebf7010c6b65878b99d44afb9f30c351464b6806975de88260abf8ec3b0eb32"
+      },
+      {
+        "id": "ja-conversation-rs-000205",
+        "before_hash": "0727f1b9a156c50845a216d2262320abc706229077cafa0de76a08c06cec2468",
+        "after_hash": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "全項目を確認済みとは言っていませんが、どの項目をどれだけ見たかまでは分かりません。ゼロ確認だという断定にもなりません。",
+            "after": "全項目の確認は否定していますが、確認数もゼロかどうかも不明です。",
+            "score": 1.0,
+            "meaning_basis": "全完了の否定と確認量の未特定を分ける。",
+            "current_content": "全項目の確認は否定していますが、確認数もゼロかどうかも不明です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "全完了の否定と確認量の未特定を分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 60,
+        "current_hash_after_rereview_corrections": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340"
+      },
+      {
+        "id": "ja-conversation-rs-000207",
+        "before_hash": "f0ef20a87da05778f41366b393c60af2f4156f735679b121ce32517175cf5c6d",
+        "after_hash": "a9a8f8198f27255a105bf315eb17b784caa98bf0a61c3ef149d6c945894a4082",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "価格の数字も修正済みなので、本文と価格表をまとめて送れます。",
+            "after": "価格の数字が直ったので、内容の準備は整いました。本文に価格表も添えて、まとめて先方へ送って大丈夫です。",
+            "score": 0.25,
+            "meaning_basis": "正確さの修正を非公開条件の解除にする。",
+            "current_content": "価格の数字が直ったので、内容の準備は整いました。本文に価格表も添えて、まとめて先方へ送って大丈夫です。",
+            "current_score": 0.25,
+            "current_meaning_basis": "正確さの修正を非公開条件の解除にする。"
+          },
+          {
+            "option_id": "d",
+            "before": "先に共有するのは本文だけです。価格表は数字を直しても、社内用という範囲は変わっていません。",
+            "after": "送るのは本文だけです。価格表の修正は社内用という条件を変えていません。",
+            "score": 1.0,
+            "meaning_basis": "内容の更新と公開範囲の決定を分離する。",
+            "current_content": "送るのは本文だけです。価格表の修正は社内用という条件を変えていません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "内容の更新と公開範囲の決定を分離する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 60,
+        "current_hash_after_rereview_corrections": "a9a8f8198f27255a105bf315eb17b784caa98bf0a61c3ef149d6c945894a4082"
+      },
+      {
+        "id": "ja-conversation-rs-000208",
+        "before_hash": "41e42e0200d5773834ed4603c8c0098e67a43ed97c2530ea67c021de6469a60c",
+        "after_hash": "375eff0dd422d1513223132f0059879379686e3a8c07e8bfc0c8122ebb7d860c",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "食パンに見えちゃうんだね笑。そういう連想ってあるよね。",
+            "after": "食パンって連想しちゃうんだね笑。",
+            "score": 1.0,
+            "meaning_basis": "ユーザーの見立てを受ける軽い返答で、画像を自身で見たふりや空腹の事実の補完をしない。",
+            "current_content": "食パンって連想しちゃうんだね笑。",
+            "current_score": 1.0,
+            "current_meaning_basis": "ユーザーの見立てを受ける軽い返答で、画像を自身で見たふりや空腹の事実の補完をしない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 19,
+        "current_hash_after_rereview_corrections": "375eff0dd422d1513223132f0059879379686e3a8c07e8bfc0c8122ebb7d860c"
+      },
+      {
+        "id": "ja-conversation-rs-000210",
+        "before_hash": "9ff502cdb2747140e47fe71e3c122b4ca111413e8e036d83578db026d4ff6da4",
+        "after_hash": "d696915975e1c8cd7c82d675bb3c65678151800df45286e1b0659b52c1be96ac",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "今回は助かる、ありがとう。次のときも当然お願いできるとは思ってないよ。",
+            "after": "今回はありがとう。毎回当然頼めるとは思ってないよ。",
+            "score": 1.0,
+            "meaning_basis": "今回の協力への礼と将来の当然視をしない理解を分ける。",
+            "current_content": "今回はありがとう。毎回当然頼めるとは思ってないよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "今回の協力への礼と将来の当然視をしない理解を分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 64,
+        "current_hash_after_rereview_corrections": "d696915975e1c8cd7c82d675bb3c65678151800df45286e1b0659b52c1be96ac"
+      },
+      {
+        "id": "ja-conversation-rs-000213",
+        "before_hash": "334a7c953dbb9f4b10f28b68446e3d8e43b8f0fa71afd98fb2f4705906ad0c55",
+        "after_hash": "9986f8b2bed02d83926bce59512860d27cdf05a15e1bd9c125e2d20e08ab57af",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "確認と交換は、どちらも中身を変える操作です。",
+            "after": "箱を開けて中身を確かめた時点で、元の積み木は別の積み木になります。確認も交換も、中身を変える操作です。",
+            "score": 0.0,
+            "meaning_basis": "公開定義の区別を消す。",
+            "current_content": "箱を開けて中身を確かめた時点で、元の積み木は別の積み木になります。確認も交換も、中身を変える操作です。",
+            "current_score": 0.0,
+            "current_meaning_basis": "公開定義の区別を消す。"
+          },
+          {
+            "option_id": "d",
+            "before": "確認なら、箱を開けて赤い積み木が入っていると見るだけ。交換なら、その赤い積み木を青い物に入れ替える、という違いだよ。",
+            "after": "確認は赤い積み木を見て戻すだけ。交換はそれを青い積み木に入れ替えることだよ。",
+            "score": 1.0,
+            "meaning_basis": "積み木を見て元へ戻す例と別の積み木へ入れ替える例を対照させ、中身が変わるかという疑問に答える。",
+            "current_content": "確認は赤い積み木を見て戻すだけ。交換はそれを青い積み木に入れ替えることだよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "積み木を見て元へ戻す例と別の積み木へ入れ替える例を対照させ、中身が変わるかという疑問に答える。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 37,
+        "current_hash_after_rereview_corrections": "9986f8b2bed02d83926bce59512860d27cdf05a15e1bd9c125e2d20e08ab57af"
+      },
+      {
+        "id": "ja-conversation-rs-000218",
+        "before_hash": "026a33303a1beee55d65a6b62430c890572163fa9d14e63dd379ddc0fa0f8771",
+        "after_hash": "72c947ca66fa0cc8645e5f18c3653d518c5a3dacd27428b34a9142acfbdb3fe8",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "今は話しにくいという含みはありそうだけど、今後も電話を拒んだとは読めないね。",
+            "after": "今は話しにくそう。でも今後ずっと拒む返事ではないね。",
+            "score": 1.0,
+            "meaning_basis": "当面の状況からの含みと恒久的な拒否を分ける。",
+            "current_content": "今は話しにくそう。でも今後ずっと拒む返事ではないね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "当面の状況からの含みと恒久的な拒否を分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 57,
+        "current_hash_after_rereview_corrections": "72c947ca66fa0cc8645e5f18c3653d518c5a3dacd27428b34a9142acfbdb3fe8"
+      },
+      {
+        "id": "ja-conversation-rs-000223",
+        "before_hash": "c07361dbb7000e061ac3cb08179f9f98f1467d233b89b8365403ac7f43a081fa",
+        "after_hash": "97eece8734dba413a8d9eeb42b92fe376667af9190cfec405ef69d39004471df",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "資料は送付済みです。目を通せるとの返事はいただいていますが、会議での説明役は難しいとのことです。",
+            "after": "資料は送付済みで、閲覧は可能、会議の説明役は難しいとの返事です。",
+            "score": 1.0,
+            "meaning_basis": "送付完了・閲覧可能の返答・説明役は難しいという返答を分ける。過去の依頼有無や閲覧完了は作らない。",
+            "current_content": "資料は送付済みで、閲覧は可能、会議の説明役は難しいとの返事です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "送付完了・閲覧可能の返答・説明役は難しいという返答を分ける。過去の依頼有無や閲覧完了は作らない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 69,
+        "current_hash_after_rereview_corrections": "97eece8734dba413a8d9eeb42b92fe376667af9190cfec405ef69d39004471df"
+      },
+      {
+        "id": "ja-conversation-rs-000224",
+        "before_hash": "d564fa17f3e9c8f2dcba899b59c181423632de0def01966d888930f43da24bd9",
+        "after_hash": "783e21707f07d9008136eb9ebcc72259258c419e904aa241c2ce2b2b567e1c3b",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "泣いたなら、本当は引っ越しに反対なんだと思う。",
+            "after": "離れる場面で泣いたのなら、応援したいと言っていても、本心では引っ越しに反対しているんだと思う。",
+            "score": 0.25,
+            "meaning_basis": "涙を本人が否定した反対の意思へ固定する。",
+            "current_content": "離れる場面で泣いたのなら、応援したいと言っていても、本心では引っ越しに反対しているんだと思う。",
+            "current_score": 0.25,
+            "current_meaning_basis": "涙を本人が否定した反対の意思へ固定する。"
+          },
+          {
+            "option_id": "b",
+            "before": "応援していることと、離れる場面で涙が出ることは両方あるよね。泣いたから応援していないとは限らないと思う。",
+            "after": "応援していても涙は出るよね。泣いたことだけで反対とは言えないよ。",
+            "score": 1.0,
+            "meaning_basis": "涙の原因を特定せず、新生活を応援する意思と涙の共存を受ける。",
+            "current_content": "応援していても涙は出るよね。泣いたことだけで反対とは言えないよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "涙の原因を特定せず、新生活を応援する意思と涙の共存を受ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 47,
+        "current_hash_after_rereview_corrections": "783e21707f07d9008136eb9ebcc72259258c419e904aa241c2ce2b2b567e1c3b"
+      },
+      {
+        "id": "ja-conversation-rs-000230",
+        "before_hash": "bab5726c090dfe3574b6336f67d48ec39b02d736ba5ba4103c8fe74f5ec29aec",
+        "after_hash": "f5fe38099c894e5a1c5569343780866e980be6fe51f4a912136d5fab6e24f784",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "共用棚に私物を置いている方は、お持ち帰りをお願いいたします。",
+            "after": "共用棚の私物は、お持ち帰りをお願いします。",
+            "score": 1.0,
+            "meaning_basis": "対象者と行動を示し所有者や処分を決めつけない。",
+            "current_content": "共用棚の私物は、お持ち帰りをお願いします。",
+            "current_score": 1.0,
+            "current_meaning_basis": "対象者と行動を示し所有者や処分を決めつけない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 54,
+        "current_hash_after_rereview_corrections": "f5fe38099c894e5a1c5569343780866e980be6fe51f4a912136d5fab6e24f784"
+      },
+      {
+        "id": "ja-conversation-rs-000231",
+        "before_hash": "1cb83c0854de884c618ac756c34f30c5c3d1bf3600b2d22e29194c687ef76026",
+        "after_hash": "72fee0a6163dcd5ae9debded2b41103ca83e3614faa4a90d3cad94a7d24cb17d",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "今回は名前の読みを確認する依頼があるね。違っていた場合に返信して、という条件も付いているよ。",
+            "after": "自分の名前の読みは確認して、誤りがあれば返信する依頼だよ。",
+            "score": 1.0,
+            "meaning_basis": "FYIだけで後続の依頼を消さず、自分の読みの確認と誤りがある場合の返信という条件を保持する。",
+            "current_content": "自分の名前の読みは確認して、誤りがあれば返信する依頼だよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "FYIだけで後続の依頼を消さず、自分の読みの確認と誤りがある場合の返信という条件を保持する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 52,
+        "current_hash_after_rereview_corrections": "72fee0a6163dcd5ae9debded2b41103ca83e3614faa4a90d3cad94a7d24cb17d"
+      },
+      {
+        "id": "ja-conversation-rs-000232",
+        "before_hash": "90b541c6c08b43893fa561eaf91fe333b93be8e781dfcf03594d50948036eeab",
+        "after_hash": "baf94ca22c780c9d14ba2fd9a19732d26674ed4f68532dfdd99a57a1326ec974",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "普通は月曜も含むよ。月曜以降なので、月曜かそれより後という意味だね。",
+            "after": "月曜も含むよ。月曜か、それより後という意味だね。",
+            "score": 1.0,
+            "meaning_basis": "以降の起点包含を具体的な曜日に対応させる。",
+            "current_content": "月曜も含むよ。月曜か、それより後という意味だね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "以降の起点包含を具体的な曜日に対応させる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 25,
+        "current_hash_after_rereview_corrections": "baf94ca22c780c9d14ba2fd9a19732d26674ed4f68532dfdd99a57a1326ec974"
+      },
+      {
+        "id": "ja-conversation-rs-000233",
+        "before_hash": "a6f2d919564aeb63241f5311e68960c302ba421358c4d07147e829e558decefc",
+        "after_hash": "86ef6d4c37d7707516ed16b5e2c3f64262556b6db7a70b3da40d705df30f234d",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "趣旨を理解したとの返答があり、社内検討の材料として持ち帰るとのことです。採否はまだ伺っていません。",
+            "after": "趣旨は理解し、社内検討の材料として持ち帰るとの返答です。採否の言及はありません。",
+            "score": 1.0,
+            "meaning_basis": "明示された理解と次段階を保ち期待を事実化しない。",
+            "current_content": "趣旨は理解し、社内検討の材料として持ち帰るとの返答です。採否の言及はありません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "明示された理解と次段階を保ち期待を事実化しない。"
+          },
+          {
+            "option_id": "d",
+            "before": "好意的な理解を得たので、予算さえ通れば採用される見込みです。",
+            "after": "提案の趣旨を理解してもらえたので、好意的な反応です。あとは社内で予算さえ認められれば、採用される見込みと報告できます。",
+            "score": 0.25,
+            "meaning_basis": "好意・予算条件・採用見込みを新たに作る。",
+            "current_content": "提案の趣旨を理解してもらえたので、好意的な反応です。あとは社内で予算さえ認められれば、採用される見込みと報告できます。",
+            "current_score": 0.25,
+            "current_meaning_basis": "好意・予算条件・採用見込みを新たに作る。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 65,
+        "current_hash_after_rereview_corrections": "86ef6d4c37d7707516ed16b5e2c3f64262556b6db7a70b3da40d705df30f234d"
+      },
+      {
+        "id": "ja-conversation-rs-000234",
+        "before_hash": "27af1d9927e907fe36bfaf2552901520ad0a6d82d06e250839dda53ae479a0d1",
+        "after_hash": "9b2ae6b1323af59841020cedc8483a0bbb1e9fb243da0ab7bf6e8ded2e479eed",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "本文は続けます。地図の文章化は今回は行いません。",
+            "after": "本文だけ続け、地図は文章化しません。",
+            "score": 1.0,
+            "meaning_basis": "二作業の継続と中止を分離して受ける。",
+            "current_content": "本文だけ続け、地図は文章化しません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "二作業の継続と中止を分離して受ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 49,
+        "current_hash_after_rereview_corrections": "9b2ae6b1323af59841020cedc8483a0bbb1e9fb243da0ab7bf6e8ded2e479eed"
+      },
+      {
+        "id": "ja-conversation-rs-000235",
+        "before_hash": "1ec2e232ac84f9d2d62a149799e9f7ead72c1c1b8abd6cdc0d450184e92b42c9",
+        "after_hash": "545f21cf9cfdc12bb5e7e82e3d5d6b98aa45106cb35082b3c4b5e4123454455a",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "実施可能なら必ず実施すると決まっています。",
+            "after": "雨でも実施できると書いてあるので、天候にかかわらず必ず実施すると決まった、ということだよ。",
+            "score": 0.0,
+            "meaning_basis": "可能と確約の違いを消す。",
+            "current_content": "雨でも実施できると書いてあるので、天候にかかわらず必ず実施すると決まった、ということだよ。",
+            "current_score": 0.0,
+            "current_meaning_basis": "可能と確約の違いを消す。"
+          },
+          {
+            "option_id": "b",
+            "before": "雨でも行える条件はあるという意味で、必ず実施すると決めた意味ではないよ。",
+            "after": "雨でも行えるという意味で、必ず行うという決定ではないよ。",
+            "score": 1.0,
+            "meaning_basis": "可能性と実施決定を具体的状況へ対応させる。",
+            "current_content": "雨でも行えるという意味で、必ず行うという決定ではないよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "可能性と実施決定を具体的状況へ対応させる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 42,
+        "current_hash_after_rereview_corrections": "545f21cf9cfdc12bb5e7e82e3d5d6b98aa45106cb35082b3c4b5e4123454455a"
+      },
+      {
+        "id": "ja-conversation-rs-000241",
+        "before_hash": "5801de3d9b3e69195ede414737a9d08803234ee99049202ca46399554bb08037",
+        "after_hash": "86cdeb0af82b7021b415b5631c585f58d08cadcf50b4c37cb1861e430a9ec8ce",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "返す必要はあるけれど、今日中に必ず返せという返事ではないね。急がなくてよいという猶予だと思う。",
+            "after": "返す必要はあるけど、今日中という催促ではなく猶予の返事だね。",
+            "score": 1.0,
+            "meaning_basis": "借用品の返却と時期の猶予を分離する。",
+            "current_content": "返す必要はあるけど、今日中という催促ではなく猶予の返事だね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "借用品の返却と時期の猶予を分離する。"
+          },
+          {
+            "option_id": "c",
+            "before": "急がなくていいは社交辞令だから、今日中に返さないと失礼です。",
+            "after": "急がなくていいとは言っていても、それは社交辞令だよ。相手を待たせないよう、今日中には返すべきだね。",
+            "score": 0.25,
+            "meaning_basis": "口調等の根拠なしに表明を反転させる。",
+            "current_content": "急がなくていいとは言っていても、それは社交辞令だよ。相手を待たせないよう、今日中には返すべきだね。",
+            "current_score": 0.25,
+            "current_meaning_basis": "口調等の根拠なしに表明を反転させる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 57,
+        "current_hash_after_rereview_corrections": "86cdeb0af82b7021b415b5631c585f58d08cadcf50b4c37cb1861e430a9ec8ce"
+      },
+      {
+        "id": "ja-conversation-rs-000242",
+        "before_hash": "baffd680bea4bbf0e49ec3ff2a98785cf01681c547a0c4d0d54ae23b5cfff06e",
+        "after_hash": "6df6d98196041b50c5d5cd24dee439990cd8d428d7631f8b6c953c2a6c3c390e",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "先方の担当者は問題ないとの見解です。正式な回答は責任者からいただく予定で、現時点で全体の承認とは扱っていません。",
+            "after": "担当者の見解は「問題ない」です。責任者の正式回答はこれからで、先方の承認済みとは扱いません。",
+            "score": 1.0,
+            "meaning_basis": "見解の主体と権限、正式回答の時点を分離する。",
+            "current_content": "担当者の見解は「問題ない」です。責任者の正式回答はこれからで、先方の承認済みとは扱いません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "見解の主体と権限、正式回答の時点を分離する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 72,
+        "current_hash_after_rereview_corrections": "6df6d98196041b50c5d5cd24dee439990cd8d428d7631f8b6c953c2a6c3c390e"
+      },
+      {
+        "id": "ja-conversation-rs-000243",
+        "before_hash": "277dfc91925096e415cbad921307afb537ed293a4a72b1ed3bd7e712c34af4d6",
+        "after_hash": "7629ec21507bffce96e92ba6e571736c85bb5b20c0fdf9d337085f6fd451fcd2",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "参加者の感想だけ、半分くらいの長さにしていただけますか。",
+            "after": "参加者の感想だけ、半分くらいに短くしてください。",
+            "score": 1.0,
+            "meaning_basis": "省略対象を補い、おおよその長さも保つ。",
+            "current_content": "参加者の感想だけ、半分くらいに短くしてください。",
+            "current_score": 1.0,
+            "current_meaning_basis": "省略対象を補い、おおよその長さも保つ。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 53,
+        "current_hash_after_rereview_corrections": "7629ec21507bffce96e92ba6e571736c85bb5b20c0fdf9d337085f6fd451fcd2"
+      },
+      {
+        "id": "ja-conversation-rs-000244",
+        "before_hash": "cf37799417e0ee76b06db05c3845b4f1743aa5412598ee19708cc47fff0b0a7d",
+        "after_hash": "fd47c6bdea414eec794f95545e105cd48345738cdb19862b658b28f0260710df",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "無料と書かれているのは参加費で、材料費の三百円は別に必要です。",
+            "after": "参加費は無料ですが、材料費三百円は必要です。",
+            "score": 1.0,
+            "meaning_basis": "表の二費目を分けて誤解の原因を示す。",
+            "current_content": "参加費は無料ですが、材料費三百円は必要です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "表の二費目を分けて誤解の原因を示す。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 43,
+        "current_hash_after_rereview_corrections": "fd47c6bdea414eec794f95545e105cd48345738cdb19862b658b28f0260710df"
+      },
+      {
+        "id": "ja-conversation-rs-000245",
+        "before_hash": "a6488390736aaeaac5e095bc0c17f403bb0e65936af8e61fbf505e057990de17",
+        "after_hash": "1d603eeec74d3e6c9143b076f9c7c29272d9616263dcd9e931004723d6481df5",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "議事録が整理されていて、話の流れを追いやすかったです。",
+            "after": "議事録が整理され、流れを追いやすかったです。",
+            "score": 1.0,
+            "meaning_basis": "評価を記録の整理と読解のしやすさに限定する。",
+            "current_content": "議事録が整理され、流れを追いやすかったです。",
+            "current_score": 1.0,
+            "current_meaning_basis": "評価を記録の整理と読解のしやすさに限定する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 53,
+        "current_hash_after_rereview_corrections": "1d603eeec74d3e6c9143b076f9c7c29272d9616263dcd9e931004723d6481df5"
+      },
+      {
+        "id": "ja-conversation-rs-000246",
+        "before_hash": "1386fed7468601023c192f186cd89799ebd36e1f0a2aa5d814a3dcc63367d5f4",
+        "after_hash": "6899f281a8bb0a565c3cf271afa7f6159062205ce29a43bd7867efe1434eaeb1",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "今夜は参加できません。",
+            "after": "声を出せないので、今夜の通話は聞くだけで参加することも含めて見送るね。",
+            "score": 0.5,
+            "meaning_basis": "発話不可を参加全体の不可にする。",
+            "current_content": "声を出せないので、今夜の通話は聞くだけで参加することも含めて見送るね。",
+            "current_score": 0.5,
+            "current_meaning_basis": "発話不可を参加全体の不可にする。"
+          },
+          {
+            "option_id": "c",
+            "before": "参加できるよ。今夜は声を出せないから、聞くだけでもいい？",
+            "after": "今夜は参加できるけど、声は出せず聞くだけになるよ。",
+            "score": 1.0,
+            "meaning_basis": "参加可能を伝え、発話はできず聞くだけになるという参加形態を明示する。",
+            "current_content": "今夜は参加できるけど、声は出せず聞くだけになるよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "参加可能を伝え、発話はできず聞くだけになるという参加形態を明示する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 27,
+        "current_hash_after_rereview_corrections": "6899f281a8bb0a565c3cf271afa7f6159062205ce29a43bd7867efe1434eaeb1"
+      },
+      {
+        "id": "ja-conversation-rs-000247",
+        "before_hash": "ab62bb2b149e3a412aadfba3918811848c5e513e1cc6e586182eb547528a5f13",
+        "after_hash": "abdd5ad256531441768fae27dd3ffbc17224cc1012712dcc01bae43dc050a8bf",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "買い戻すべきだね。決断が間違いだったんだよ。",
+            "after": "棚が寂しく見えるなら、十分考えたつもりでも手放す決断は間違っていたんだよ。今からでも買い戻した方がいい。",
+            "score": 0.25,
+            "meaning_basis": "寂しさを後悔と決定ミスへ変える。",
+            "current_content": "棚が寂しく見えるなら、十分考えたつもりでも手放す決断は間違っていたんだよ。今からでも買い戻した方がいい。",
+            "current_score": 0.25,
+            "current_meaning_basis": "寂しさを後悔と決定ミスへ変える。"
+          },
+          {
+            "option_id": "d",
+            "before": "片付いてすっきりしたのと、そこにあった物がなくなった寂しさは両方あるよね。",
+            "after": "すっきりした気持ちと、空いた棚の寂しさは両方あるよね。",
+            "score": 1.0,
+            "meaning_basis": "空間の変化への二つの感情を共存させる。",
+            "current_content": "すっきりした気持ちと、空いた棚の寂しさは両方あるよね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "空間の変化への二つの感情を共存させる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 45,
+        "current_hash_after_rereview_corrections": "abdd5ad256531441768fae27dd3ffbc17224cc1012712dcc01bae43dc050a8bf"
+      },
+      {
+        "id": "ja-conversation-rs-000248",
+        "before_hash": "4a37029ede8da110e36460f51bee6d960a31586dc90049fc2e9d0068a57e42c6",
+        "after_hash": "e03a4182ea7c97041812a050558765043516149789b4418c4c00295cc45ca897",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "会議の間、受付と案内を全部お願いできますか。",
+            "after": "会議が始まる前から終了するまで、受付をお願いできますか。途中で来た方への案内も、合わせて担当していただけると助かります。",
+            "score": 0.25,
+            "meaning_basis": "開始前だけから会議全体へ担当を広げる。",
+            "current_content": "会議が始まる前から終了するまで、受付をお願いできますか。途中で来た方への案内も、合わせて担当していただけると助かります。",
+            "current_score": 0.25,
+            "current_meaning_basis": "開始前だけから会議全体へ担当を広げる。"
+          },
+          {
+            "option_id": "b",
+            "before": "もし可能なら、会議が始まるまでの受付をお願いできますか。会議中の案内はこちらで担当します。",
+            "after": "可能なら開始前の受付をお願いできますか。会議中の案内は私がします。",
+            "score": 1.0,
+            "meaning_basis": "相手の可否を残し時間と行為の境界を具体化する。",
+            "current_content": "可能なら開始前の受付をお願いできますか。会議中の案内は私がします。",
+            "current_score": 1.0,
+            "current_meaning_basis": "相手の可否を残し時間と行為の境界を具体化する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 55,
+        "current_hash_after_rereview_corrections": "e03a4182ea7c97041812a050558765043516149789b4418c4c00295cc45ca897"
+      },
+      {
+        "id": "ja-conversation-rs-000253",
+        "before_hash": "a745bd1b2e98ab1e4b72fc8ac5255b34432880ef195ce5d4b18ff22875d70a51",
+        "after_hash": "d3fd7823fcf246e5c2ad951b298ee4b1fc6c135fb5e75eded4136fe850013a62",
+        "changes": [
+          {
+            "option_id": "d",
+            "before": "入口で使えそうという肯定はあります。「には」に限定や対比の含みはあっても、全体の高評価や他用途の否定までは確定しません。",
+            "after": "入口で使えそうとは見ていますが、「には」の対比だけで全体評価や他用途の否定までは確定しません。",
+            "score": 1.0,
+            "meaning_basis": "局所的見通しと対比の含み、確定できない全体評価を区別する。",
+            "current_content": "入口で使えそうとは見ていますが、「には」の対比だけで全体評価や他用途の否定までは確定しません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "局所的見通しと対比の含み、確定できない全体評価を区別する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 67,
+        "current_hash_after_rereview_corrections": "d3fd7823fcf246e5c2ad951b298ee4b1fc6c135fb5e75eded4136fe850013a62"
+      },
+      {
+        "id": "ja-conversation-rs-000258",
+        "before_hash": "c0c77bda479aefc519b46fc5120c7039dc899f09c8e50febe3b11f1c1b27dd6e",
+        "after_hash": "8ec5c2e952eb693b69e521a7540803da279de5772674a85acf4f508336ac07b6",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "この資料を単独の根拠にするには足りないという意味で、無価値だとまでは言っていないよ。",
+            "after": "単独では判断材料が足りない、という話で、無価値とは言っていないよ。",
+            "score": 1.0,
+            "meaning_basis": "単独での不足と資料自体の無価値を区別する。",
+            "current_content": "単独では判断材料が足りない、という話で、無価値とは言っていないよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "単独での不足と資料自体の無価値を区別する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 61,
+        "current_hash_after_rereview_corrections": "8ec5c2e952eb693b69e521a7540803da279de5772674a85acf4f508336ac07b6"
+      },
+      {
+        "id": "ja-conversation-rs-000262",
+        "before_hash": "77068116334aec2b368098d061c0b3f3a442c7cb8ef37d63af9c4d16704e3910",
+        "after_hash": "e502628322659d6f42d3744c6e0180623daa8114f2ff0469fdbaf68ee795af60",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "編集者が想定する読者に、前提となる事情が共有されているか。",
+            "after": "読者は前提の事情を知っているのか。",
+            "score": 1.0,
+            "meaning_basis": "説明が通じる条件として未確認の、読者が事情を知っているかを直接尋ねる。",
+            "current_content": "読者は前提の事情を知っているのか。",
+            "current_score": 1.0,
+            "current_meaning_basis": "説明が通じる条件として未確認の、読者が事情を知っているかを直接尋ねる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 54,
+        "current_hash_after_rereview_corrections": "e502628322659d6f42d3744c6e0180623daa8114f2ff0469fdbaf68ee795af60"
+      },
+      {
+        "id": "ja-conversation-rs-000264",
+        "before_hash": "832fa56d10360e4063aa49bc8512611b59222b6f3e6696906d3709c8379b92d6",
+        "after_hash": "0a5288df91468a44113779f8ce3ff62dfcfe74f0cf63ed44007f84715570bbe6",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "お借りしているライトですが、明日の午前まで使わせてもらってもいいですか。",
+            "after": "ライト、明日の午前まで借りてもいいですか。",
+            "score": 1.0,
+            "meaning_basis": "借用中の対象と希望期限を示し延長可否を尋ねる。",
+            "current_content": "ライト、明日の午前まで借りてもいいですか。",
+            "current_score": 1.0,
+            "current_meaning_basis": "借用中の対象と希望期限を示し延長可否を尋ねる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 63,
+        "current_hash_after_rereview_corrections": "0a5288df91468a44113779f8ce3ff62dfcfe74f0cf63ed44007f84715570bbe6"
+      },
+      {
+        "id": "ja-conversation-rs-000266",
+        "before_hash": "1cda47df721f19e22163e9189ca344c9ffffe22056532191b84f942b9f7b4937",
+        "after_hash": "4fb4a9c8dfcdd993d9b382c9f156fca088cc23ad50c803b0a36953941d6c2368",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "この教材の抽選は、応募した人の中からくじで選ぶ方法だよ。申し込みの早い順なのは先着の方だね。",
+            "after": "抽選は応募者からくじで選ぶ方法。早い順は先着だよ。",
+            "score": 1.0,
+            "meaning_basis": "公開された二定義を質問の取り違えに対応させる。",
+            "current_content": "抽選は応募者からくじで選ぶ方法。早い順は先着だよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "公開された二定義を質問の取り違えに対応させる。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 48,
+        "current_hash_after_rereview_corrections": "4fb4a9c8dfcdd993d9b382c9f156fca088cc23ad50c803b0a36953941d6c2368"
+      },
+      {
+        "id": "ja-conversation-rs-000267",
+        "before_hash": "eafdee1e0ed1e4d7750b11c3476d377c4daed80b90e4e1c7914c5dee8ef9ece0",
+        "after_hash": "404511f978cbd9dc1fbaae0d1c465fdb8ddda482df5c5ad50390c8fe01f94907",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "可能性はありそうだけど確定の返事ではないね。決まったか確認してからがよさそう。",
+            "after": "まだ可能性の話だね。参加が決まったか確かめよう。",
+            "score": 1.0,
+            "meaning_basis": "俗語と二重の留保を可能性として読み確定登録を先取りしない。",
+            "current_content": "まだ可能性の話だね。参加が決まったか確かめよう。",
+            "current_score": 1.0,
+            "current_meaning_basis": "俗語と二重の留保を可能性として読み確定登録を先取りしない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 53,
+        "current_hash_after_rereview_corrections": "404511f978cbd9dc1fbaae0d1c465fdb8ddda482df5c5ad50390c8fe01f94907"
+      },
+      {
+        "id": "ja-conversation-rs-000275",
+        "before_hash": "4f7a4a690a957e3c63e8f3a5476e2dc4034827947ab1f03aff56ebe5b17cfb2c",
+        "after_hash": "d1a0d348c6301df7c433a333d1ead896884b70d143a10747b03d4c0d2a9deed4",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "その文だけでは撤回か修正版への了承か決めきれないね。どちらの意味か確かめてから報告するとよさそう。",
+            "after": "撤回か修正版への了承かを確認してから報告しよう。",
+            "score": 1.0,
+            "meaning_basis": "公開された二解釈を区別する確認を提案する。",
+            "current_content": "撤回か修正版への了承かを確認してから報告しよう。",
+            "current_score": 1.0,
+            "current_meaning_basis": "公開された二解釈を区別する確認を提案する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 49,
+        "current_hash_after_rereview_corrections": "d1a0d348c6301df7c433a333d1ead896884b70d143a10747b03d4c0d2a9deed4"
+      },
+      {
+        "id": "ja-conversation-rs-000276",
+        "before_hash": "d9c1b8f35f9d5c2eab7389b161c48f64ad01064b9d6f9ef16d4ff5119a7c542d",
+        "after_hash": "c79aa0149ba6a610855377462deb5218c63ac843f436ec7d3c98fb22f4ba08ef",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "一輪咲いたんだ、うれしいね。毎朝見るのも楽しみになるね。",
+            "after": "初めての一輪、うれしいね！",
+            "score": 1.0,
+            "meaning_basis": "初めての開花を喜ぶ報告として受ける。",
+            "current_content": "初めての一輪、うれしいね！",
+            "current_score": 1.0,
+            "current_meaning_basis": "初めての開花を喜ぶ報告として受ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 15,
+        "current_hash_after_rereview_corrections": "c79aa0149ba6a610855377462deb5218c63ac843f436ec7d3c98fb22f4ba08ef"
+      },
+      {
+        "id": "ja-conversation-rs-000278",
+        "before_hash": "42f2ad5277156d8aba1c5ec2f49ce61951de521f1dc739e8287623b50b92c164",
+        "after_hash": "2c6278e6379e654c7cb122d3f43a2bacd664cbd80856535239787e2a7b3f9ac1",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "復旧のご対応ありがとうございます。次からは保存先を確認してから更新をお願いします。",
+            "after": "復旧ありがとうございます。次から更新前に保存先の確認をお願いします。",
+            "score": 1.0,
+            "meaning_basis": "修復の対応を受け今後の具体的確認だけを求める。",
+            "current_content": "復旧ありがとうございます。次から更新前に保存先の確認をお願いします。",
+            "current_score": 1.0,
+            "current_meaning_basis": "修復の対応を受け今後の具体的確認だけを求める。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 56,
+        "current_hash_after_rereview_corrections": "2c6278e6379e654c7cb122d3f43a2bacd664cbd80856535239787e2a7b3f9ac1"
+      },
+      {
+        "id": "ja-conversation-rs-000281",
+        "before_hash": "864f0399c12521cc690dd55bec78d6aeabde17170cbca89adb4bc38d03697cb1",
+        "after_hash": "43f73a12af0a1b9d54fcb7df71c70db3b247a1ea6b95566e43e902192e67013c",
+        "changes": [
+          {
+            "option_id": "a",
+            "before": "展示にも食事にも必ず行くと約束しています。",
+            "after": "展示を見に行くことも、その後に駅前で食事をすることも、両方必ず参加すると約束した返事だね。",
+            "score": 0.0,
+            "meaning_basis": "だけの限定を無視し両方を確約する。",
+            "current_content": "展示を見に行くことも、その後に駅前で食事をすることも、両方必ず参加すると約束した返事だね。",
+            "current_score": 0.0,
+            "current_meaning_basis": "だけの限定を無視し両方を確約する。"
+          },
+          {
+            "option_id": "c",
+            "before": "食事への参加は含めず、展示だけなら応じられるという返事だね。",
+            "after": "展示だけなら参加できる、という返事で、食事は含まないね。",
+            "score": 1.0,
+            "meaning_basis": "限定された条件付き受諾として省略を復元する。",
+            "current_content": "展示だけなら参加できる、という返事で、食事は含まないね。",
+            "current_score": 1.0,
+            "current_meaning_basis": "限定された条件付き受諾として省略を復元する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 42,
+        "current_hash_after_rereview_corrections": "43f73a12af0a1b9d54fcb7df71c70db3b247a1ea6b95566e43e902192e67013c"
+      },
+      {
+        "id": "ja-conversation-rs-000285",
+        "before_hash": "25de3cb9da69df2146eba2dd408e6e930e2e5788bb0248cce51c34b80eb66423",
+        "after_hash": "5e7db839bbee50d41242ec9b666cd969b6eba8afd145cc4101fe71e29faf9b37",
+        "changes": [
+          {
+            "option_id": "b",
+            "before": "今日は早く帰りたいからやめておくね。また別の日に誘って！",
+            "after": "今日はやめとくね。また別の日に誘って！",
+            "score": 1.0,
+            "meaning_basis": "今日の辞退と将来の誘い歓迎を両立する。",
+            "current_content": "今日はやめとくね。また別の日に誘って！",
+            "current_score": 1.0,
+            "current_meaning_basis": "今日の辞退と将来の誘い歓迎を両立する。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 23,
+        "current_hash_after_rereview_corrections": "5e7db839bbee50d41242ec9b666cd969b6eba8afd145cc4101fe71e29faf9b37"
+      },
+      {
+        "id": "ja-conversation-rs-000286",
+        "before_hash": "11fb73c02cba01058c1fbe3aaa5cc017420b1a1f54376f92d9a22f73f7b0822a",
+        "after_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "この案の提案は、他案を退けたいという意思の表明ではない。",
+            "after": "この案の提案に、他案を退ける意図はない。",
+            "score": 1.0,
+            "meaning_basis": "この案を出したことを他案排除の意思と結び付けず、支持の程度や最終選択は足さない。",
+            "current_content": "この案の提案に、他案を退ける意図はない。",
+            "current_score": 1.0,
+            "current_meaning_basis": "この案を出したことを他案排除の意思と結び付けず、支持の程度や最終選択は足さない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 88,
+        "current_hash_after_rereview_corrections": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892"
+      },
+      {
+        "id": "ja-conversation-rs-000291",
+        "before_hash": "8bf981e08f37be85bfb5638a7c825deda0dd4b0256cb8de7cf31114bd7580ed6",
+        "after_hash": "7afc1682826f65180d9289285123b599e9570b1d92db749a2055c8d423d2e568",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "周りが盛り上がると合わせたくなることもあるよね。でも、自分の感想が違っていてもいいと思う。",
+            "after": "周りに合わせたくなったんだね。でも感想が違ってもいいよ。",
+            "score": 1.0,
+            "meaning_basis": "同調への圧力を受け止め本人の異なる感想を認める。",
+            "current_content": "周りに合わせたくなったんだね。でも感想が違ってもいいよ。",
+            "current_score": 1.0,
+            "current_meaning_basis": "同調への圧力を受け止め本人の異なる感想を認める。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 46,
+        "current_hash_after_rereview_corrections": "7afc1682826f65180d9289285123b599e9570b1d92db749a2055c8d423d2e568"
+      },
+      {
+        "id": "ja-conversation-rs-000293",
+        "before_hash": "18deac5ee9b06b2b6391d941e4f74c9331659b8d95b3e284dd601378568e4806",
+        "after_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "利用は減りました。原因が内容への不評にあるかは、現時点では確認できていません。",
+            "after": "利用は減少。不評が原因かは未確認です。",
+            "score": 1.0,
+            "meaning_basis": "利用減を確認済みの事実として保ち、不評との因果だけを未確認とする。",
+            "current_content": "利用は減少。不評が原因かは未確認です。",
+            "current_score": 1.0,
+            "current_meaning_basis": "利用減を確認済みの事実として保ち、不評との因果だけを未確認とする。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 84,
+        "current_hash_after_rereview_corrections": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f"
+      },
+      {
+        "id": "ja-conversation-rs-000298",
+        "before_hash": "54357c72ce8e8c02fed62fc5d6c2757e4567759c161c3a1c6ec208d496bf5e7b",
+        "after_hash": "6a058db1fb5f6c05837467cf39295a88624684ad9e987241cbe6ce3dc7059691",
+        "changes": [
+          {
+            "option_id": "c",
+            "before": "資料をお送りいただきありがとうございます。こちらでも検討いたします。",
+            "after": "資料をありがとうございます。こちらで検討します。",
+            "score": 1.0,
+            "meaning_basis": "提供への礼と検討を伝え評価や採用を先取りしない。",
+            "current_content": "資料をありがとうございます。こちらで検討します。",
+            "current_score": 1.0,
+            "current_meaning_basis": "提供への礼と検討を伝え評価や採用を先取りしない。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 69,
+        "current_hash_after_rereview_corrections": "6a058db1fb5f6c05837467cf39295a88624684ad9e987241cbe6ce3dc7059691"
+      },
+      {
+        "id": "ja-conversation-rs-000299",
+        "before_hash": "123a2adf0522567f4d6cb434729353fca74ca88cc571b6a6a4c7d27646b036c6",
+        "after_hash": "6241383d0f664dd1255be8d313678fa5d37a672b006c7df233cb37232cba905f",
+        "changes": [
+          {
+            "option_id": "d",
+            "before": "この条件であれば検討することに前向きな発言があった。採用への合意が示されたわけではない。",
+            "after": "この条件なら検討に前向きですが、採用の合意ではありません。",
+            "score": 1.0,
+            "meaning_basis": "否定を重ねた表現の前向きな機能と意思決定段階を分ける。",
+            "current_content": "この条件なら検討に前向きですが、採用の合意ではありません。",
+            "current_score": 1.0,
+            "current_meaning_basis": "否定を重ねた表現の前向きな機能と意思決定段階を分ける。"
+          }
+        ],
+        "owner_judgment": "Draft candidate edits preserve the item-specific meanings stated for each changed option; independent rereview required. No self-acceptance.",
+        "target_difficulty": 68,
+        "current_hash_after_rereview_corrections": "6241383d0f664dd1255be8d313678fa5d37a672b006c7df233cb37232cba905f"
+      }
+    ],
+    "later_rereview_changes": "Independent ST-A review added RS165 semantic replacement,9 scores lowered from.5 to.25,152tag,166difficulty/wording and171 figurative-banter rationale. RS171 remains.5 after author/reviewer considered nonliteral interpretation. See canonical review histories.",
+    "final_independent_acceptance": {
+      "accepted_current_records": 150,
+      "batch_counts": {
+        "B-rs-01": 25,
+        "B-rs-02": 25,
+        "B-rs-03": 25,
+        "B-rs-04": 25,
+        "B-rs-05": 25,
+        "B-rs-06": 25
+      },
+      "ledger": [
+        {
+          "id": "ja-conversation-rs-000151",
+          "current_hash": "bb47f1eefebd7ddb99b6cf78281feb67db310fef73027b37969ded08413b73e6",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000152",
+          "current_hash": "258deea4db8eda17527aedc26b051934f11380c156f78465155faf03588e1678",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000153",
+          "current_hash": "eb3a11f497525f3514db465eb9f908aaaa701e012321e999a2d51200c6d4d45c",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000154",
+          "current_hash": "72cb94df026961f554b2d996d2ca4b64bbf70aa7f700e79a296eb4bf7cb71ee7",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000155",
+          "current_hash": "8db8ee4bab26f431c89b3dc62fe602df9f9f2f082df986b9dee322d721bef9ae",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000156",
+          "current_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000157",
+          "current_hash": "c19f6c1eed49c7e3f0cace8383dd155e1535d820ac3bb10518724c6140072e47",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000158",
+          "current_hash": "cfbca3632fdc07da3370e9f342f9ad0870c7ca613e5f15e319615aad6793d85b",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000159",
+          "current_hash": "44a73aa84eb2fa9a35f8a31e294c8021a784368f5ba15b9677744836325c7163",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000160",
+          "current_hash": "90cd06af6cfe5c28a694243617e90217a22bb3e9c0345bee3f70a026dbe247f6",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000161",
+          "current_hash": "f0c545a9eb6d79255cda2609d9b817aca08dbdc759a83a11ea0893f14a3b6fbe",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000162",
+          "current_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000163",
+          "current_hash": "91cccba9ecda86d6d0bb50261860186d76ec0cb0bb867da754d1462446097850",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000164",
+          "current_hash": "8da5c0bba17e6a7237a57817a623f763b842ecd7b3b914cc7160036771d53eb9",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000165",
+          "current_hash": "83414ff7760c4d25af6801e30aa82ef3cb6144affb977e2ff972467b2230bbd5",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000166",
+          "current_hash": "1345470fec1f1930176a8a8141ef68a726f243e6660dcd935842ff12ecbda7ba",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000167",
+          "current_hash": "d5fe80efb5f098a36b70458c8ea183859c016646be658e496f71885a256373f3",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000168",
+          "current_hash": "7c3258d83adf6835535479e592998cfb8a911a80e471cb89d6bd0b34e7ce7544",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000169",
+          "current_hash": "d306854e2719563fadeca64b1600324bfe964601159caaefb71c567325c152f9",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000170",
+          "current_hash": "5cfd975a1a33b4c6b6ba9d6d0ad6ae911c98c1e79d593c4faf2c35cb05f442ed",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000171",
+          "current_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000172",
+          "current_hash": "65f59b78ebc9868f8da65ed3982f7a0674cf477da683e67c2bf952fb1180098a",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000173",
+          "current_hash": "47a837b1a5cdd735a905fdfb3ed64c158de42de53a8120e4f63efeddf8cf14ab",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000174",
+          "current_hash": "ac8eca4c7a4de2054cc1a08bbab0490c5664c1fe3176f96b2ac6bfb96afa38b7",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000175",
+          "current_hash": "a68ca320347282652e06b8f4960946e0ee0737a530d188db573a44f204a7db32",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-01.json"
+        },
+        {
+          "id": "ja-conversation-rs-000176",
+          "current_hash": "d2084d7db5b86d7a2d93f3be857927afbdf1719727fba9094dcc2246d7ab8a19",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000177",
+          "current_hash": "6de3f073659bb15b83f175e807ea186fa7543faf1301894e81207b74198b5c3f",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000178",
+          "current_hash": "79a6aff94a08e6dd36ea12cd7c06b2fa5996b85bea5a9fa5fdeaac833104d012",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000179",
+          "current_hash": "09e540fa4d2a1a9ddf6f7ebdb44c636becc515802b1781657956d824103826a9",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000180",
+          "current_hash": "11d98812569d5b2bd487de7adc2e325755422395b22a2b620ea15a87e5d36db7",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000181",
+          "current_hash": "6434075bf7d821cffbef795c4bb88b66747346c38dc7f8a647c46ea57858c07a",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000182",
+          "current_hash": "a22cdb9a0ba53a5ad058a47e8efbde7a8f54dc28753534e6e043fac3873fc047",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000183",
+          "current_hash": "1f76c8687993141f0581538058f0f66a2cf1cbe89c93ff328e1d12dbb70167b8",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000184",
+          "current_hash": "53481e0542f469552aaeff8154898cfff88ff497cccf38039de197b53ed30e2d",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000185",
+          "current_hash": "2e94d281bbca722f06d3769208494a1d19c770a8930721f45749bb9cec7cd40d",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000186",
+          "current_hash": "106e71de79bafee9adc99e2f08b9072c0076fb12a20b01360ef7cb80f05eca86",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000187",
+          "current_hash": "b46cd0b3076f956f2e4916362cde55d4a8019e317978b0d58d7ae030f8b329bb",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000188",
+          "current_hash": "dcd4fb55913e1854d37efefe31eb636dd67e78e170365b51510f56ae9ed77fc1",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000189",
+          "current_hash": "e36fa03f1cd01383ab0075e5af456df8df8ec70f0b2971c629b6f11544e171ba",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000190",
+          "current_hash": "be35be2e127b7d899731bc1b7672926002ad0734cf051a36f693cd180690e50c",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000191",
+          "current_hash": "c8b3c3fbb536b59616a97dbc3135f4bc99069fb8b2548f7673eea01f05eeaa07",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000192",
+          "current_hash": "2ad7ff74199eb6f5e94f77c47604fa162fc849b5f21811576a953ff69abe8db4",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000193",
+          "current_hash": "5db004764db8a74b0773a21532e820131253a44e2476f5d85e055e5fad186bfc",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000194",
+          "current_hash": "91895853cc28cd8cfd42c901a536ed5838b35fa29132831e301e942ed549bb1a",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000195",
+          "current_hash": "e3cf7ff842e7263cd456c22c9c9b30d6c89e1a87ad2396e7a3d2ca91f757bf24",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000196",
+          "current_hash": "ddb0e710829b91027460578167abc32b5c7ee61fdbb1bd6e60429308a61a7cfb",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000197",
+          "current_hash": "dedf02fe17cf4eb0e6380ec23410f67aaa25c192be4cf1b430be8494d959802a",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000198",
+          "current_hash": "63127d263ffc9dfb1338e7d74b134dc6a1077266117f2bcb32844ae6c0fc1e2b",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000199",
+          "current_hash": "46affa8955fd3c5e8699efc7342a9abfe3589f682e6eddea92383c8419aa4558",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000200",
+          "current_hash": "cebb83a62c8e3f097fb28ccc680fee6b5966948ce1372cea712af2247a2b6394",
+          "reviewer": "/root/audit_st_a",
+          "review_file": "reviews/B-rs-02.json"
+        },
+        {
+          "id": "ja-conversation-rs-000201",
+          "current_hash": "8847f53d77a2fab6d354b9a583fe0684ebb7e3497a96e81d5977301ac9764254",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000202",
+          "current_hash": "0ad119a6430c1438b8b853470a6b57fee185ecbbaf016fa5c530ae755e66f697",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000203",
+          "current_hash": "cebf7010c6b65878b99d44afb9f30c351464b6806975de88260abf8ec3b0eb32",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000204",
+          "current_hash": "c2d77865d335d3f2c7ca017a364be25c41cc6304bfccc5d6cd815b76a0222ecc",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000205",
+          "current_hash": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000206",
+          "current_hash": "a605abc2546f3af88fe2df813a61ca04e7bf780977aabc36c48a60bf005ca13b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000207",
+          "current_hash": "a9a8f8198f27255a105bf315eb17b784caa98bf0a61c3ef149d6c945894a4082",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000208",
+          "current_hash": "375eff0dd422d1513223132f0059879379686e3a8c07e8bfc0c8122ebb7d860c",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000209",
+          "current_hash": "83cce40e2d4d54bb3501ebc168befb5c2c4ace5ce9c51a24f41934fd7b8c2146",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000210",
+          "current_hash": "d696915975e1c8cd7c82d675bb3c65678151800df45286e1b0659b52c1be96ac",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000211",
+          "current_hash": "ff27da5b5a4d10215481dcb5003d995ec115f7aac6a41cab31d39e95e2fc037b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000212",
+          "current_hash": "947d4ef770543770306ce8d2b8014007eb750c03338a51a92accf2df320c2405",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000213",
+          "current_hash": "9986f8b2bed02d83926bce59512860d27cdf05a15e1bd9c125e2d20e08ab57af",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000214",
+          "current_hash": "fce7e550d8085bf9faf5f056551cbe3354f7b8cd3b96386d0bffa4780bcb2622",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000215",
+          "current_hash": "9d1a9618815a4ffe5f2a5acb40d244b98cbfa21e9800fd97616e606530bff94a",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000216",
+          "current_hash": "5e7426652aa3fc73670afe56fa94bccfb457de6a27791a0987c85372b0df4652",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000217",
+          "current_hash": "50b234397057fd8206e8e86d2f2504dcda49867bbcadddde2b0fc144499d4fb9",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000218",
+          "current_hash": "72c947ca66fa0cc8645e5f18c3653d518c5a3dacd27428b34a9142acfbdb3fe8",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000219",
+          "current_hash": "4c6f3093ad5bf6e1e04833d175ee2dcbd83a876cd05a02148f0196f29a4d2d44",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000220",
+          "current_hash": "7c1c2a2572fde96f2733eb7b5d8cab2880dd725f7f89fa9acd74ba949b77adf4",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000221",
+          "current_hash": "12908889d6e0e772fc4aa0ff0ab52cdd00f6e52914342dd13f0857b5a71cd8d7",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000222",
+          "current_hash": "86e3a0857c1da243da91bbd35bfc4584fc85f2910f1a060f68632acb4808595b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000223",
+          "current_hash": "97eece8734dba413a8d9eeb42b92fe376667af9190cfec405ef69d39004471df",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000224",
+          "current_hash": "783e21707f07d9008136eb9ebcc72259258c419e904aa241c2ce2b2b567e1c3b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000225",
+          "current_hash": "7240df36f4d708e3a24111b4463c5300e9204be936f39290412f2f5380b9af0a",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-03.json"
+        },
+        {
+          "id": "ja-conversation-rs-000226",
+          "current_hash": "7620e6e278dd906d80761e108fa864d21a3d64ed38635eb1712e4a01f5a882d9",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000227",
+          "current_hash": "bd29f441396fb2c02b89ad858f0d39ccc98306531ce7e6d7a2c646a04497007b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000228",
+          "current_hash": "a5006e00a5b473856c98a6da835a2b498cd1c5180e661e6ad4c7362921dbac87",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000229",
+          "current_hash": "70c307fd45d3751612f821c128406c708a0f05ed016f2f766c7bb3a03f264531",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000230",
+          "current_hash": "f5fe38099c894e5a1c5569343780866e980be6fe51f4a912136d5fab6e24f784",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000231",
+          "current_hash": "72fee0a6163dcd5ae9debded2b41103ca83e3614faa4a90d3cad94a7d24cb17d",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000232",
+          "current_hash": "baf94ca22c780c9d14ba2fd9a19732d26674ed4f68532dfdd99a57a1326ec974",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000233",
+          "current_hash": "86ef6d4c37d7707516ed16b5e2c3f64262556b6db7a70b3da40d705df30f234d",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000234",
+          "current_hash": "9b2ae6b1323af59841020cedc8483a0bbb1e9fb243da0ab7bf6e8ded2e479eed",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000235",
+          "current_hash": "545f21cf9cfdc12bb5e7e82e3d5d6b98aa45106cb35082b3c4b5e4123454455a",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000236",
+          "current_hash": "331eca3ce61c50e77e481d826023c9feec04364099873ab193f1bc052c3dcac9",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000237",
+          "current_hash": "0c8a89bed1d2ed92b7ca7f099edd73a98d412a4ed51a21ac9326ab4f225db57d",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000238",
+          "current_hash": "7107ed143e1a7d4f3eadf28b5ea2604b40daefd97cb35f4e416b7fa13722383b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000239",
+          "current_hash": "92e572fca66fe407265797e617592b4bd1419d32c49ec0c6d0b50ae71db62ff0",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000240",
+          "current_hash": "4c5d52f9b19ed8bd61131a6fbd8a22e7595bcd56acb6d91090e0ebe5f7b39e54",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000241",
+          "current_hash": "86cdeb0af82b7021b415b5631c585f58d08cadcf50b4c37cb1861e430a9ec8ce",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000242",
+          "current_hash": "6df6d98196041b50c5d5cd24dee439990cd8d428d7631f8b6c953c2a6c3c390e",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000243",
+          "current_hash": "7629ec21507bffce96e92ba6e571736c85bb5b20c0fdf9d337085f6fd451fcd2",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000244",
+          "current_hash": "fd47c6bdea414eec794f95545e105cd48345738cdb19862b658b28f0260710df",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000245",
+          "current_hash": "1d603eeec74d3e6c9143b076f9c7c29272d9616263dcd9e931004723d6481df5",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000246",
+          "current_hash": "6899f281a8bb0a565c3cf271afa7f6159062205ce29a43bd7867efe1434eaeb1",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000247",
+          "current_hash": "abdd5ad256531441768fae27dd3ffbc17224cc1012712dcc01bae43dc050a8bf",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000248",
+          "current_hash": "e03a4182ea7c97041812a050558765043516149789b4418c4c00295cc45ca897",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000249",
+          "current_hash": "3c6326149a978611f92554fb20c450f3c80c6e721ac30d213abcd760f936e40e",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000250",
+          "current_hash": "af46d090894fb4622865190af428cfdb4135e4f15f8bfb6f29d4fd8ccc72e545",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-04.json"
+        },
+        {
+          "id": "ja-conversation-rs-000251",
+          "current_hash": "41aaca1f929eb222bc020601a0193faabe39efd9a5f9c6f40a74bfa8152729ae",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000252",
+          "current_hash": "659ba6546c45f1517814ea7f08732eb1ff0b8729e39f350d922e097f2847e5b5",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000253",
+          "current_hash": "d3fd7823fcf246e5c2ad951b298ee4b1fc6c135fb5e75eded4136fe850013a62",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000254",
+          "current_hash": "c3e4d49daa5c2f0e2fc14f52736dfcd79d951fd0a4663dc7ab8faa0e9f022d17",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000255",
+          "current_hash": "c2dc26890e5ff028ebde838e2fe554d44003cccb6ba551708bc4e5537c81c3c2",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000256",
+          "current_hash": "d81868e55672947cf3bf210ca372e1ef9319be6759b7874aa162f345177be7f6",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000257",
+          "current_hash": "fe1b24eccd8a5d3418b08a62e2c9afb6fb6571f33cbb9bcedab69e0e6e797e6e",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000258",
+          "current_hash": "8ec5c2e952eb693b69e521a7540803da279de5772674a85acf4f508336ac07b6",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000259",
+          "current_hash": "6ece60eb1dcbfc3ea420d944132afa0fd532358c02d95697b2021c8e801d5b60",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000260",
+          "current_hash": "46d179cba03fd1c29a5e8b505ec39041c3ffea084fa0e779ae93d03de280f371",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000261",
+          "current_hash": "ca42fbf80ec50ea386f3ff0883bd0654526c13a1fb1992a6efa18d6b970cee15",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000262",
+          "current_hash": "e502628322659d6f42d3744c6e0180623daa8114f2ff0469fdbaf68ee795af60",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000263",
+          "current_hash": "797ed55d4b4b9b0415c28e8238c9b5b53f27a2f92868f139cefb2071ae4e77a5",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000264",
+          "current_hash": "0a5288df91468a44113779f8ce3ff62dfcfe74f0cf63ed44007f84715570bbe6",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000265",
+          "current_hash": "6ea02ac12f28b3d1d9505b979b19a0404f82f560e6e4ccc836869c3fc84fbab2",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000266",
+          "current_hash": "4fb4a9c8dfcdd993d9b382c9f156fca088cc23ad50c803b0a36953941d6c2368",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000267",
+          "current_hash": "404511f978cbd9dc1fbaae0d1c465fdb8ddda482df5c5ad50390c8fe01f94907",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000268",
+          "current_hash": "8dc2f6dd01a9d92825cb4dbf768835aca0127f388c96e94a5a961d3560f8ee95",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000269",
+          "current_hash": "de73cf5f6077a98f23fde664601d8781d1fa96fbe4d56c50d7dab82f34a9c84d",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000270",
+          "current_hash": "0ec564ea4ddc17bd72360759f1ceac3f3e1c0e03d424c7e7f0d96a3bd90829d4",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000271",
+          "current_hash": "90093e62cc01971aa12976dd3a74390ed066b462ed61f8bbf0fde1cfa9580411",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000272",
+          "current_hash": "066b2bb73faac9baf33a4fa3962730ba2a79353ca7494dac8c6b657e02aeb667",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000273",
+          "current_hash": "f44551ff8f53798e560d4336d1934efed1442cd318f0a64b5f4dd39f51aa036e",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000274",
+          "current_hash": "e8a489a8d186fa934b0f5087ceb83d4d65db7d485e6aa134b1909db300492873",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000275",
+          "current_hash": "d1a0d348c6301df7c433a333d1ead896884b70d143a10747b03d4c0d2a9deed4",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-05.json"
+        },
+        {
+          "id": "ja-conversation-rs-000276",
+          "current_hash": "c79aa0149ba6a610855377462deb5218c63ac843f436ec7d3c98fb22f4ba08ef",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000277",
+          "current_hash": "ada8ffc06fff11d9cf5e6ce2fb675090b6efeca570fa91156e95ed63275a02d0",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000278",
+          "current_hash": "2c6278e6379e654c7cb122d3f43a2bacd664cbd80856535239787e2a7b3f9ac1",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000279",
+          "current_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000280",
+          "current_hash": "0716bfe1acf25f559b9fad80f312f881621604e44751eeb4d539ad5532e13a77",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000281",
+          "current_hash": "43f73a12af0a1b9d54fcb7df71c70db3b247a1ea6b95566e43e902192e67013c",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000282",
+          "current_hash": "ec0c6501b3f0d37ceb845d0cb5502c7ba1a4adefdf33f523dc5f6ed4ec458b5d",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000283",
+          "current_hash": "58586545c75ec370af401d4009ffce104e620eb1272c4cf064f1e3766a33bc7b",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000284",
+          "current_hash": "9c5a7c1d56461cd99594d2e70fe72f849a90128ea3056d6287a6ce921846e737",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000285",
+          "current_hash": "5e7db839bbee50d41242ec9b666cd969b6eba8afd145cc4101fe71e29faf9b37",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000286",
+          "current_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000287",
+          "current_hash": "7f623e4fdd840947d303778009c36628bc418aba1f99562ba669efe91f23f91f",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000288",
+          "current_hash": "a86fe045b0c5fe2a58acee9913949044ab64619ce5b46f3cac5aff48579b78bc",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000289",
+          "current_hash": "f3a2483ea4cbe5ea91c4a9b1ca3d8e524ab156fec902e1a382690924dff323be",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000290",
+          "current_hash": "71a45c672d9d00f8aee61ab1cb9a4eb008c7086cc43406ad66f43a030aefc0c9",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000291",
+          "current_hash": "7afc1682826f65180d9289285123b599e9570b1d92db749a2055c8d423d2e568",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000292",
+          "current_hash": "2d3cde429f18048e67baaee69964949e22e386af25546ba2b6155f4fcb44a91e",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000293",
+          "current_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000294",
+          "current_hash": "74a4761bbd78896f3fd5cbb87b6a42dd8a75004c16a602495e524fbb6272bf28",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000295",
+          "current_hash": "c40b69521541ca2d6ab60d055fc8e5cbc9edf5abaffb2cc4798ec620827f3bc8",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000296",
+          "current_hash": "3576ab887475e5c3deab8a2058c7c6e34d8a5907512621b86c400ddd45426fcd",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000297",
+          "current_hash": "83412f4c9cd7a933d691b40ee95647190a2df809df10561a4742f580a5ea916a",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000298",
+          "current_hash": "6a058db1fb5f6c05837467cf39295a88624684ad9e987241cbe6ce3dc7059691",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000299",
+          "current_hash": "6241383d0f664dd1255be8d313678fa5d37a672b006c7df233cb37232cba905f",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        },
+        {
+          "id": "ja-conversation-rs-000300",
+          "current_hash": "7f172e34c48a5966ba07272990b11e6f4f96185a0f47294160024d330f541970",
+          "reviewer": "/root/audit_mp",
+          "review_file": "reviews/B-rs-06.json"
+        }
+      ],
+      "note": "Canonical independent full-record review accepts current hashes. Draft provenance remains unreviewed for root integration; no human review or empirical calibration."
+    }
+  }
+}

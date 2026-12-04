@@ -1,0 +1,61 @@
+{
+  "kind": "actual-repository-corpus-software-verification",
+  "corpus": {
+    "key": "ja-conversation@0.5.0",
+    "count": 2000,
+    "manifest": "manifest.json",
+    "manifest_hash": "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5",
+    "schema_version": "1.2.0",
+    "rubric_version": "1.2.0",
+    "publication": "repository",
+    "default": true
+  },
+  "real_model_inferences": 0,
+  "judge_calls": 0,
+  "human_reviewed": 0,
+  "timings_seconds": {
+    "automatic_import": 1.057,
+    "reuse_and_hash_verification": 0.008,
+    "shared_freeze": 0.94,
+    "sqlite_save": 0.097,
+    "legacy_freeze": 0.32,
+    "fresh_cli": 1.93,
+    "fresh_api": 1.139,
+    "restore": 0.961
+  },
+  "logical_count": 2000,
+  "inference_cases": 2300,
+  "mock_inferences": 0,
+  "set_hash": "29c9eb807e4b7247818bce77e73b1fdab2481107d7e21db93bc032526db492ff",
+  "filters": [
+    {
+      "types": [
+        "single_turn"
+      ],
+      "categories": [
+        "daily_conversation"
+      ]
+    },
+    {
+      "types": [
+        "single_turn"
+      ],
+      "difficulty_min": 80
+    },
+    {
+      "types": [
+        "minimal_pair"
+      ]
+    },
+    {
+      "types": [
+        "response_selection"
+      ]
+    }
+  ],
+  "archive_bytes": 8412245,
+  "database_bytes": 17948672,
+  "private_artifacts_retained": false,
+  "passed": true,
+  "total_seconds": 9.767
+}

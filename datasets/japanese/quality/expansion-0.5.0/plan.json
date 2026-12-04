@@ -1,0 +1,318 @@
+{
+  "purpose": "evaluation_only",
+  "phase": "A_plan_not_completion",
+  "candidate_corpus": "ja-conversation@0.5.0",
+  "base_tag": "dataset/ja-conversation/v0.4.0",
+  "base_commit": "00340c2653ee0d9bfcd4a1c2a440a66d0bfbdd24",
+  "gates": [
+    {
+      "phase": "B",
+      "total": 2000,
+      "new_by_type": [
+        400,
+        300,
+        150,
+        150
+      ]
+    },
+    {
+      "phase": "C",
+      "total": 5000,
+      "new_by_type": [
+        1200,
+        900,
+        450,
+        450
+      ]
+    },
+    {
+      "phase": "D",
+      "total": 10000,
+      "new_by_type": [
+        2000,
+        1500,
+        750,
+        750
+      ]
+    }
+  ],
+  "targets": {
+    "single_turn": 4000,
+    "multi_turn": 3000,
+    "minimal_pair": 1500,
+    "response_selection": 1500
+  },
+  "category_targets": {
+    "daily_conversation": {
+      "single_turn": 650,
+      "multi_turn": 350,
+      "minimal_pair": 75,
+      "response_selection": 200
+    },
+    "intent_understanding": {
+      "single_turn": 500,
+      "multi_turn": 350,
+      "minimal_pair": 175,
+      "response_selection": 150
+    },
+    "context_understanding": {
+      "single_turn": 200,
+      "multi_turn": 800,
+      "minimal_pair": 175,
+      "response_selection": 100
+    },
+    "emotional_understanding": {
+      "single_turn": 500,
+      "multi_turn": 250,
+      "minimal_pair": 50,
+      "response_selection": 150
+    },
+    "politeness": {
+      "single_turn": 350,
+      "multi_turn": 200,
+      "minimal_pair": 150,
+      "response_selection": 200
+    },
+    "colloquial_language": {
+      "single_turn": 350,
+      "multi_turn": 150,
+      "minimal_pair": 125,
+      "response_selection": 125
+    },
+    "ambiguity": {
+      "single_turn": 250,
+      "multi_turn": 200,
+      "minimal_pair": 150,
+      "response_selection": 100
+    },
+    "ellipsis": {
+      "single_turn": 200,
+      "multi_turn": 250,
+      "minimal_pair": 150,
+      "response_selection": 75
+    },
+    "pragmatic_understanding": {
+      "single_turn": 250,
+      "multi_turn": 150,
+      "minimal_pair": 200,
+      "response_selection": 150
+    },
+    "correction_and_disagreement": {
+      "single_turn": 250,
+      "multi_turn": 200,
+      "minimal_pair": 100,
+      "response_selection": 100
+    },
+    "explanation": {
+      "single_turn": 250,
+      "multi_turn": 75,
+      "minimal_pair": 50,
+      "response_selection": 100
+    },
+    "idioms_and_figurative_language": {
+      "single_turn": 250,
+      "multi_turn": 25,
+      "minimal_pair": 100,
+      "response_selection": 50
+    }
+  },
+  "new_category_targets": {
+    "daily_conversation": {
+      "single_turn": 637,
+      "multi_turn": 341,
+      "minimal_pair": 67,
+      "response_selection": 196
+    },
+    "intent_understanding": {
+      "single_turn": 456,
+      "multi_turn": 315,
+      "minimal_pair": 161,
+      "response_selection": 134
+    },
+    "context_understanding": {
+      "single_turn": 178,
+      "multi_turn": 768,
+      "minimal_pair": 150,
+      "response_selection": 88
+    },
+    "emotional_understanding": {
+      "single_turn": 479,
+      "multi_turn": 224,
+      "minimal_pair": 46,
+      "response_selection": 132
+    },
+    "politeness": {
+      "single_turn": 301,
+      "multi_turn": 184,
+      "minimal_pair": 139,
+      "response_selection": 179
+    },
+    "colloquial_language": {
+      "single_turn": 339,
+      "multi_turn": 146,
+      "minimal_pair": 120,
+      "response_selection": 120
+    },
+    "ambiguity": {
+      "single_turn": 219,
+      "multi_turn": 177,
+      "minimal_pair": 132,
+      "response_selection": 89
+    },
+    "ellipsis": {
+      "single_turn": 196,
+      "multi_turn": 246,
+      "minimal_pair": 140,
+      "response_selection": 68
+    },
+    "pragmatic_understanding": {
+      "single_turn": 205,
+      "multi_turn": 110,
+      "minimal_pair": 171,
+      "response_selection": 136
+    },
+    "correction_and_disagreement": {
+      "single_turn": 196,
+      "multi_turn": 150,
+      "minimal_pair": 84,
+      "response_selection": 86
+    },
+    "explanation": {
+      "single_turn": 154,
+      "multi_turn": 17,
+      "minimal_pair": 47,
+      "response_selection": 77
+    },
+    "idioms_and_figurative_language": {
+      "single_turn": 240,
+      "multi_turn": 22,
+      "minimal_pair": 93,
+      "response_selection": 45
+    }
+  },
+  "difficulty_targets": [
+    1000,
+    2000,
+    3000,
+    2500,
+    1500
+  ],
+  "new_difficulty_targets": [
+    899,
+    1719,
+    2627,
+    2293,
+    1462
+  ],
+  "new_difficulty_by_type": {
+    "single_turn": [
+      380,
+      720,
+      1040,
+      900,
+      560
+    ],
+    "multi_turn": [
+      220,
+      500,
+      850,
+      700,
+      430
+    ],
+    "minimal_pair": [
+      130,
+      240,
+      410,
+      350,
+      220
+    ],
+    "response_selection": [
+      169,
+      259,
+      327,
+      343,
+      252
+    ]
+  },
+  "new_mt_history_targets": {
+    "3": 540,
+    "5-7": 945,
+    "9-15": 810,
+    "17-31": 270,
+    "33+": 135
+  },
+  "new_mp_relation_targets": {
+    "different_intent": 976,
+    "same_intent": 374
+  },
+  "new_mp_role_history_target": 450,
+  "new_shard_max_records": 200,
+  "manifest_file_limit": 100,
+  "maximum_final_parts_if_all_new_shards_200": 66,
+  "limits": [
+    "Targets are authoring aims, not achieved counts. Do not mechanically change difficulty or labels to satisfy them.",
+    "No real-model judging, empirical calibration or independent human review in this task."
+  ],
+  "author_model": "GPT-6-astra medium (explicit agent configuration)",
+  "root_model_identity": "Not exposed; root integrates evidence and performs the separately recorded selected independent full-record rereviews. No substitute model identity claimed.",
+  "phase_b_category_aims": {
+    "single_turn": {
+      "daily_conversation": 71,
+      "intent_understanding": 50,
+      "context_understanding": 20,
+      "emotional_understanding": 53,
+      "politeness": 33,
+      "colloquial_language": 38,
+      "ambiguity": 24,
+      "ellipsis": 22,
+      "pragmatic_understanding": 23,
+      "correction_and_disagreement": 22,
+      "explanation": 17,
+      "idioms_and_figurative_language": 27
+    },
+    "multi_turn": {
+      "daily_conversation": 38,
+      "intent_understanding": 35,
+      "context_understanding": 85,
+      "emotional_understanding": 25,
+      "politeness": 20,
+      "colloquial_language": 16,
+      "ambiguity": 20,
+      "ellipsis": 27,
+      "pragmatic_understanding": 12,
+      "correction_and_disagreement": 17,
+      "explanation": 2,
+      "idioms_and_figurative_language": 3
+    },
+    "minimal_pair": {
+      "daily_conversation": 8,
+      "intent_understanding": 18,
+      "context_understanding": 17,
+      "emotional_understanding": 5,
+      "politeness": 15,
+      "colloquial_language": 13,
+      "ambiguity": 15,
+      "ellipsis": 16,
+      "pragmatic_understanding": 19,
+      "correction_and_disagreement": 9,
+      "explanation": 5,
+      "idioms_and_figurative_language": 10
+    },
+    "response_selection": {
+      "daily_conversation": 22,
+      "intent_understanding": 15,
+      "context_understanding": 10,
+      "emotional_understanding": 15,
+      "politeness": 20,
+      "colloquial_language": 13,
+      "ambiguity": 10,
+      "ellipsis": 7,
+      "pragmatic_understanding": 15,
+      "correction_and_disagreement": 10,
+      "explanation": 8,
+      "idioms_and_figurative_language": 5
+    }
+  },
+  "expected_final_parts_with_phase_gate_boundaries": 69,
+  "sharding_note": "Keep original20 parts and each accepted phase immutable within the development trace. Phase-boundary tails yield69 total parts, below100; 66 is the theoretical count if all new rows were coalesced across phases. Do not re-shard prior accepted source parts just to reach66."
+}

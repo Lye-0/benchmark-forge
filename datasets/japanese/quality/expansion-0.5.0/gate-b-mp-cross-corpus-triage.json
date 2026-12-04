@@ -1,0 +1,33 @@
+{
+  "source_evidence": "source/mp-cross-corpus-triage.json",
+  "source_evidence_hash": "3eb690d4047398b9e97a6065acb2e66f7aa8ca79246cb6c8c76aa9dc9186cfd0",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "author": "/root/audit_mp",
+    "human_reviewed": 0,
+    "records": [
+      {
+        "id": "ja-conversation-mp-000247",
+        "original_hash": "7469771c566bb6e1293cb89b252cebb4f282b60261d568c47ab35bc7538f0afc",
+        "new_hash": "2f0e2042d92fc0d7f7a9cc30befce4fca3ca4989e1d86fbc65c591513256866d",
+        "judgment": "semantic duplicate replaced; independent rereview pending",
+        "basis": "旧pilot007の状況評価反転から話者帰属へ変更。誰の机かを固定し悪意を断定しない。"
+      },
+      {
+        "id": "ja-conversation-mp-000259",
+        "original_hash": "44ebb92e2440f95e259b9905c2036546bf41f87309bdacb4f51e0105c28d1b3a",
+        "new_hash": "d6b9b8635cfb527622030e1c5fa59800aebf572d9cceca7574ff31b2955dbf21",
+        "judgment": "semantic duplicate replaced; independent rereview pending",
+        "basis": "旧extended068の授受方向対照を除去。通知を出席完了や会議への承認と混同しない。"
+      },
+      {
+        "ids": [
+          "ja-conversation-mp-000177",
+          "ja-conversation-mp-000286"
+        ],
+        "judgment": "retain distinct contrasts after full input/reference comparison",
+        "basis": "177 contrasts a conventional agreement with completed negative それはない, allowing evaluation rejection or refusal of another lap. 286 contrasts agreement with unfinished explanatory topic それはな, requiring suspension of both assent and dissent until the continuation. A-side same colloquial expression is shared; B-side competence is negative scope versus conversational incompleteness, not a topic/name substitution."
+      }
+    ]
+  }
+}

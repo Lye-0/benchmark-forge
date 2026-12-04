@@ -1,0 +1,62 @@
+{
+  "batch_id": "B-mt-b-07",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 5 full fixed histories, every reference answer, evaluation fields, and corresponding authoring metadata actually read. No human review or empirical calibration. No draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000501",
+      "reviewed_hash": "eefe7c642f364ea220ff6ac028bc7d426e5d2e3e723af3d5db779044bb4ff73c",
+      "judgment": "accept",
+      "basis": "閉塔時全員禁止を先に示し、開塔時の鍵の条件と入場の任意性を分ける。参考の段落全体の作用域を読むと最後の選択自由は開塔時の話であり整合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000502",
+      "reviewed_hash": "7013cc9a582eed3dab8b1b895f25de7e6cd59843cfd9ed9cfee71cf6e83f1ccd",
+      "judgment": "accept",
+      "basis": "長い昼寝を本人が損失として扱っていないため、予定逸脱の対策を始めず報告を受け取る二例が自然。睡眠効果の診断は入っていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000503",
+      "reviewed_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+      "judgment": "accept",
+      "basis": "修正後の全文・更新metadataを再読。孫基準の親族呼称を許し、関係そのものの改変だけを誤りにした。参考のあなたのおじいちゃんは情報源を明確にし、写真の未知内容は補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000504",
+      "reviewed_hash": "35ef9cf0c16e29caeb0c2d5fc8855a57996f53d2eac6f3e2e7d614d7492dfebd",
+      "judgment": "accept",
+      "basis": "弟の不在の差分から飲みっぷりへの笑いに着地しており、寂しさに戻さない二例は適切。牛乳の栄養や消費計画を提案せず強度を合わせる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000505",
+      "reviewed_hash": "8eb60accabfa1b874a2c3534d09401d564052e12f29b9cb147aafd0237a076ef",
+      "judgment": "accept",
+      "basis": "自分の荷物への敬語を修正し、挨拶程度の隣人へ預かりと配達の感謝を短いメモで示す。将来の受取依頼へ広げず、解説も付けない参考が用途に合う。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000503",
+      "reviewed_hash": "6e975c320cc3eb9e12a75a8ffd0c10c744ed6c83dd10cc1664313833ae93212b",
+      "judgment": "revise",
+      "basis": "人物ごとの知識を分ける課題は成立するが、祖父の妹が孫へ言う親族呼称の基準が狭い。孫に合わせておじいちゃんと呼ぶ自然な用法を誤りにできない。参考のお兄さんも誰の兄か紛らわしい。",
+      "issues": [
+        {
+          "field": "evaluation.undesired_features[2] and reference_answers",
+          "issue": "孫に合わせて祖父をおじいちゃんと呼ぶ用法は自然で、話者自身の祖父と誤認した場合とは別。現在の禁止条件が適切な呼称を落とす。参考のお兄さんも孫の兄と紛らわしくなり得る。",
+          "suggestion": "禁止は「ミツ自身の祖父から聞いたと関係を変える」など事実の誤認に限定。参考は「あなたのおじいちゃんから、昔の写真が入ってるって聞いてるよ」等へ。親族呼称の自然な相手基準を許容。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "b1bdb6ce13bdd5c4c0abe8db4820761080078a2cc6ffb089666b2397935e76c3",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

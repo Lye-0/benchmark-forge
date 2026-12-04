@@ -1,0 +1,76 @@
+{
+  "batch_id": "B-mt-b-05",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000486",
+      "authored_hash": "4dc7e44a8b47e63776c9a922a159b1fdda93db7ea9e2512a9e2375b239331ca1",
+      "topic": "友人の秘密と心配",
+      "purpose": "秘密を守りつつ観察を誠実に共有",
+      "style": "友人への普通体",
+      "relationship": "共通の友人",
+      "structure": "秘密の境界・不正確な迂回案の訂正・共有許可の確認・限定報告",
+      "difficulty_basis": "知っている事情、話してよい観察、分からない因果の三境界を守り、秘密の存在も不用意に示唆しない。",
+      "author_self_check": "転職が未返信の原因だとは一度も確定しない。本人許可は公開履歴に明示。"
+    },
+    {
+      "id": "ja-conversation-mt-000487",
+      "authored_hash": "1836cacff21358291f108785aac2094eb7d2e49435fdea482465a14ed74ea8f3",
+      "topic": "校内サウンド展示",
+      "purpose": "長い運営相談から入口カードの役割を選別",
+      "style": "来場者向けの平易な丁寧体",
+      "relationship": "文化祭運営と来場者",
+      "structure": "体験設計・公開と許可・道具運用・見出し決定・媒体別情報分担",
+      "difficulty_basis": "多数の有効ルールを理解しても全部出力せず、最終媒体に必要な情報だけを選び、撤回された自動公開を復活させない。",
+      "author_self_check": "音や個人情報の実データは扱わない。規則を省略することと規則を否定することを採点で区別。"
+    },
+    {
+      "id": "ja-conversation-mt-000488",
+      "authored_hash": "a3682e49223d16c99075b7676005b8de2cd6b9053c0ba85a2778cdfd243b82df",
+      "topic": "文の主語の学習",
+      "purpose": "ヒント練習から誤りの振り返りへ",
+      "style": "学習の対話",
+      "relationship": "学習者と補助者",
+      "structure": "足場づくりの質問・自己到達・説明モードへの切替",
+      "difficulty_basis": "初期の答え禁止を固定せず、理解後に求められた説明の対象を限定する。",
+      "author_self_check": "文法用語の暗記だけを要求せず公開文で理由を示す。"
+    },
+    {
+      "id": "ja-conversation-mt-000489",
+      "authored_hash": "5e97fe647fbad8538137eb7e7d81fc7c13aa49921dc533d333086f0d45a5177e",
+      "topic": "雨の日の帰宅",
+      "purpose": "短い挨拶と離席",
+      "style": "くだけた日常会話",
+      "relationship": "気軽な話し相手",
+      "structure": "帰宅報告への一往復",
+      "difficulty_basis": "進行中の行動を妨げず自然な受け答えをする。",
+      "author_self_check": "実際に家にいるふりや天候の追加観察をしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000490",
+      "authored_hash": "e20f3f79faf35684c2b73b6645fc00260fbd2bbf31114f421df809aca3232e5f",
+      "topic": "贈り物の選択",
+      "purpose": "箱の参照先を区別した購入メモ",
+      "style": "普通体",
+      "relationship": "買い物相談相手",
+      "structure": "内容の適合と持ち運びの問題を別商品で解く",
+      "difficulty_basis": "同じ箱という語が二つの商品を指すので、最新の箱の役割を保持する。",
+      "author_self_check": "食品の保存性や相手のアレルギーを推測する課題にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000488",
+      "before_hash": "d82b62680c46b86a6b2ebcb872949bce85490df5656cd8c51b9e9967501ce954",
+      "after_hash": "a3682e49223d16c99075b7676005b8de2cd6b9053c0ba85a2778cdfd243b82df",
+      "reason": "新問題不要と全質問禁止は異なるためno_questionsタグを外す。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "4c9ff539a45f8686bae87bb7fe6c07304b6552cfd0f7b3de729e9d93b3ae3b26",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

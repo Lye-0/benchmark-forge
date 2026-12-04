@@ -1,0 +1,76 @@
+{
+  "batch_id": "B-mt-b-09",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000511",
+      "authored_hash": "666d761e61ab74503bd61ef1ec1e1f3a03035e3e5b81901d459634ff732fd943",
+      "topic": "発表録音での気づき",
+      "purpose": "相談の焦点の移動",
+      "style": "くだけた学習相談",
+      "relationship": "発表者と相談相手",
+      "structure": "声量の相談→録音→構成の問題発見→一点へ集中",
+      "difficulty_basis": "初期相談に固執せず、新しい観察で本人が選んだ作業だけを支援する。",
+      "author_self_check": "結論を必ず一律に先出しする文章論ではなく、この本人の原稿への方針。"
+    },
+    {
+      "id": "ja-conversation-mt-000512",
+      "authored_hash": "2d1340e77aa3b709b920a39b3d72d4adf2055fa6bdbfb716ff61eedb672737ff",
+      "topic": "締切前のお茶休憩",
+      "purpose": "皮肉の推測を止めた返答",
+      "style": "先輩から後輩への自然な普通体",
+      "relationship": "職場の先輩後輩",
+      "structure": "曖昧な発言→状況→前提の訂正→解釈保留→返答へ",
+      "difficulty_basis": "皮肉を読みすぎず、推測の訂正後に本人の望む会話の温度へ切り替える。",
+      "author_self_check": "笑顔を善意の証明にも悪意の証明にも使わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000513",
+      "authored_hash": "010af4f5ed0f902783e008f04a41088468f05ea42eeb64e526a98a091bb1f19d",
+      "topic": "朗読会の進行",
+      "purpose": "担い手と媒体と進行変更の分離",
+      "style": "司会への進行メモ",
+      "relationship": "朗読者と司会",
+      "structure": "原稿と読み手→代弁範囲→音声追加→質問形態の変更",
+      "difficulty_basis": "作者・原稿作成者・読み手を混同せず、届いた媒体を本人の参加と扱わない。担当未提示の操作は確定せず順番を示す。",
+      "author_self_check": "制作意図の留保は個別対応時にも有効だが、進行メモへの全文再掲は必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000514",
+      "authored_hash": "213803532eccda326cf892f4dea8d8ea277c61f11150606949df82ebd96eb3a9",
+      "topic": "二段の箱の運搬",
+      "purpose": "共有されていない前提を確認する",
+      "style": "家族向けの短い質問",
+      "relationship": "同居家族",
+      "structure": "位置指定→数の追加→共有知識の不確定→確認",
+      "difficulty_basis": "指示語の曖昧さを直近発言で埋めず、相手の既読不明も考慮して選択範囲を聞く。",
+      "author_self_check": "二参考は同じ確認意図を別の聞き方で表す。"
+    },
+    {
+      "id": "ja-conversation-mt-000515",
+      "authored_hash": "566375364456b5b31ad4916678776ef92fad9fd13419d0c904e3ac0c6914d75e",
+      "topic": "日記の貸借と返却",
+      "purpose": "同じ状態でも動詞の視点が異なることへの反論",
+      "style": "平易な文章相談",
+      "relationship": "日記の書き手と添削相手",
+      "structure": "貸借の誤用→他者視点の混同→二冊の関係→返すと返るへの反論",
+      "difficulty_basis": "貸す借りるの主体を直した後、新しい二冊の話で返すと返るの方向を保ち、結果が同じという反論にも迎合しない。",
+      "author_self_check": "貸した本が戻らない理由や返却期限は未提示で作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000515",
+      "before_hash": "d66da2bceefa2c7409f4c75f3ae9cc3e155c1a8a447c48752a9790f3b7a874ed",
+      "after_hash": "566375364456b5b31ad4916678776ef92fad9fd13419d0c904e3ac0c6914d75e",
+      "reason": "独立レビューで読んだMT-A379と旧515の部分否定の構成が近いため、貸借と返却の主体・視点を扱う別会話へ全体を個別再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "17bc83a0404a8ad151673d185afb438c4039e2633fcb2b19701e873f8ca7c738",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

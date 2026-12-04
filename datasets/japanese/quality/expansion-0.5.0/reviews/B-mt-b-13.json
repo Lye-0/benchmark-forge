@@ -1,0 +1,61 @@
+{
+  "batch_id": "B-mt-b-13",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current full histories, all reference answers, evaluation fields and authoring metadata actually read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000539",
+      "reviewed_hash": "fc013d39127b5b379050d37345cace5bf5595ed9c0be9db327b408005f482fec",
+      "judgment": "accept",
+      "basis": "33発言の役割変更・一時中断・再開を通読。未確定の本人確認規則を保証せず、現在はしおり確認前の利用者として返す参考と基準が一致する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000540",
+      "reviewed_hash": "98a88ac632b668bdf207a62ebc9572263b13829888045919d4ff25b3eb25fde1",
+      "judgment": "accept",
+      "basis": "一応の弱さは読了範囲でなく確認の自信にあるという本人の説明を保ち、全体を読んだことと見落としへの留保を両立する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000541",
+      "reviewed_hash": "03ba13cd05f54145e19826fb41adee8e88824b5d24d5ec379bb9d49c7c254056",
+      "judgment": "accept",
+      "basis": "改稿した全履歴・両参考・条件・著者metadataを再読。家族も拍手する偶然を式典へ見立てる雑談に機能が変わり、516の落胆推測を訂正する構造との近似を解消。二例は冗談の範囲で自然で、実際の表彰や家族の内心を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000542",
+      "reviewed_hash": "2a68d2695f12e6b9aa8260ff6f31109e531ffd293f50b26e2b0957479297af39",
+      "judgment": "accept",
+      "basis": "東口から西口への訂正と移動中という未到着の状態を保持する。謝罪・到着時刻を追加しない一文と評価軸は最終依頼に対応する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000543",
+      "reviewed_hash": "d9dd539519768fa0cc2307fbd7999f15012db9fff9a6f6ff56273dc68a497102",
+      "judgment": "accept",
+      "basis": "文章改善の依頼ではなく、反復を笑う見出しへ切り替わった意図を二つの創作例が満たす。特定の字句を必須にしていない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000541",
+      "reviewed_hash": "5fd663b5d3bc63b28d1a30967f3e2b3c2acc933d3b92cd220432fa57fae1e518",
+      "judgment": "revise",
+      "basis": "単体では麦茶への満足に応答する自然な例だが、516と希望した飲食物との違い→落胆の推測→本人の肯定→軽く受けるという会話構造が近い。別の機能への再著述を求める。",
+      "issues": [
+        {
+          "field": "input.messages / evaluation / authoring metadata",
+          "issue": "Near-duplicate conversational structure with MT516; reauthor a distinct conversational function."
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "e7f697044b01086d1ce3149d18f200c3008ade748a75a6f31a10db2cce804854",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

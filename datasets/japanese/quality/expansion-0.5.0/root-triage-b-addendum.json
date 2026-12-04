@@ -1,0 +1,36 @@
+{
+  "reviewer": "root (AI; model identifier not exposed)",
+  "human_reviewed": 0,
+  "findings": [
+    {
+      "id": "ja-conversation-rs-000215",
+      "reviewed_draft_hash": "a64936cda1e8edd8e7be532369fdddc75a67fb8032bb4849a48158b9936689f3",
+      "issue": "思ったより≠予定より。満点候補が正式予定を補っていた。",
+      "correction": "本人の予想との比較へ戻し、理由とauthor_self_checkを整合。",
+      "judgment": "accept after full rereading"
+    },
+    {
+      "ids": [
+        "ja-conversation-rs-000192",
+        "ja-conversation-rs-000215"
+      ],
+      "judgment": "retain distinct focus after full context/options reading",
+      "basis": "192は持ち帰った郵便への受領・感謝と未確認の中身/処理完了の捏造を分ける。215は帰宅時の挨拶と予想より早いという本人の比較を受け、原因/外泊予定の補完を避ける。単なる挨拶語の共通性だけで同一としない。"
+    },
+    {
+      "ids": [
+        "ja-conversation-rs-000286",
+        "ja-extended-response_selection-000068"
+      ],
+      "judgment": "retain distinct after full context/options reading",
+      "basis": "286は自案提案と他案排除の意思を切り離し、支持強度・将来予定へ変えない。旧68は回答者数や肯定的回答の割合が不明な調査結果の数量一般化を避ける。言い過ぎないという表面の問いは共通だが判断する意味関係が別。"
+    },
+    {
+      "id": "ja-conversation-st-000646",
+      "reviewed_draft_hash": "63c95ead697756b91b705422bc2dfd7ac5969ac6e1c82dcaceb965c35eca7498",
+      "issue": "no_adviceは明示の公開希望タグで、感情共有一般には付けない。",
+      "correction": "root承認でタグのみ削除、全現行フィールド/metadataをrootが独立再読し受入れ。本文/参考/条件/難度は不変。",
+      "judgment": "accept after full rereading"
+    }
+  ]
+}

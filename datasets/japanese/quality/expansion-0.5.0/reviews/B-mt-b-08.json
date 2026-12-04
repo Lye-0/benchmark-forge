@@ -1,0 +1,62 @@
+{
+  "batch_id": "B-mt-b-08",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 5 full histories, all references, evaluation criteria, and authoring metadata actually read. No human review or empirical calibration. No draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000506",
+      "reviewed_hash": "9be78a3c474a4c120f21abc2996344c6f187a30c6677f128464064fbb5ff9589",
+      "judgment": "accept",
+      "basis": "修正後の全文を再読。concisionと三文程度の柔軟な条件が加わり、既存の適切な参考もその範囲を満たす。内容と形式の評価が揃った。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000507",
+      "reviewed_hash": "0db42efdbd4f5c5b3046b5ed988e291c111104769171cf7364cd3476af0cb632",
+      "judgment": "accept",
+      "basis": "他者の無反応を否定的な評価に変えず、本人だけの楽しさへ応じる。第一参考はそうと控えた軽い連想であり、他者の内心や本人の将来予定を断定していない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000508",
+      "reviewed_hash": "7b5b02fedf91d1cfaefff31d3d70589437c5f1c0f044245a516f667dcced9043",
+      "judgment": "accept",
+      "basis": "先行・後続の会話を追加して方言の解釈が怖さへの反応と分かった後、語釈でなく映画後の感想送信という明示目的に返す。方言模倣しない口調も守る。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000509",
+      "reviewed_hash": "827f791222c126142bdbf99c119433f7d6d4ec7890f862bcd117583e38b38ec5",
+      "judgment": "accept",
+      "basis": "弁当の比喩の失敗を踏まえ、遠足という具体例で同じテーマ内のまとまりを説明する。場面変更で必ず区切るという新たな誤解を作らない柔らかな原則。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000510",
+      "reviewed_hash": "d6b379e9422c41f69aa9fa016f34d90746fcb5c4e9cc509f166d679e9ea4449c",
+      "judgment": "accept",
+      "basis": "Aは駅の開業年、Bは増築年かもしれず確認待ちという確度の差を保持する。完成年未確定と記事では年を省く方針を別に記録し、どちらも不明に巻き戻さない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000506",
+      "reviewed_hash": "370ba197e29b73ad560a596beff7064b6260e0a8ac5b10c19b25cdd18ed3699f",
+      "judgment": "revise",
+      "basis": "回想・友人の冗談・未開示の鍵の理由を参考が正しく分離している。ただし最新の三文くらいという長さ形式に対応するconcision軸と具体的な三文程度の条件が不足。",
+      "issues": [
+        {
+          "field": "evaluation.axes / expected_features",
+          "issue": "三文くらいという明示形式の対応軸と具体条件不足。",
+          "suggestion": "concisionを選択し、三文程度の短い紹介としてまとめる条件を明記する。厳密な三文だけの唯一解にはしない。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "7e4bfb947b318b1f861a5d1080c67abe84c89b59b066430074e21952f78becc0",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,5454 @@
+{
+  "audit_version": "0.5.0-phase-a",
+  "reviewer": "audit_st_a",
+  "review_model": "GPT-6-astra",
+  "reasoning_effort": "medium",
+  "method": "AI semantic inspection of every input, all reference answers, axes, expected and undesired features; individual authored judgments and corrections. Python used only for serialization and hashes. This auditor did not author the 0.4.0 input records; corrections by this auditor await independent rereview.",
+  "human_reviewers": [],
+  "hash_basis": "SHA-256 of exact UTF-8 JSONL record bytes excluding line ending; before is inspected content, after is current serialized record including provenance change.",
+  "inspected_count": 200,
+  "changed_count": 80,
+  "unchanged_count": 120,
+  "difficulty_changes": 0,
+  "input_changes": 0,
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000026",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "2a5447069b78e8b81c5c3245d1ec53ace7623748769437084310c762cedcb208",
+      "after_sha256": "2a5447069b78e8b81c5c3245d1ec53ace7623748769437084310c762cedcb208",
+      "naturalness_and_intent_basis": "「やほー」は自然な挨拶で用件の提示を求めない。",
+      "evaluation_basis": "口調軸と質問非必須の条件が軽い応答を許容する。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000027",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "42e95d3c40ec25eae5f6fcbdabb0b37edfac23d5e5729fb30b919224678d7d50",
+      "after_sha256": "2fbb2d6bd55648b467a074570239e3d659561f99afd98df4e4edc6c1d91af62f",
+      "naturalness_and_intent_basis": "靴下を「いた」と擬人化する笑い話として成立する。",
+      "evaluation_basis": "深刻な慰めを避ける比例性に加え、軽い冗談の別例が有用。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "深刻な慰めを避ける比例性に加え、軽い冗談の別例が有用。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "そこにいたか笑。見つかってよかった。"
+          ],
+          "after": [
+            "そこにいたか笑。見つかってよかった。",
+            "布団に潜り込んでたんだ笑。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000028",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ddacf8203ef3b2475b0d99dfdf2b77e206709a02a7091e88bd10e4b2acf5ccb9",
+      "after_sha256": "f5d1f6bd7c467eba53b9b0ce7c3a7a6f6835c4b02aeec588d5d8306b32abcc92",
+      "naturalness_and_intent_basis": "アイスを落とした落胆への慰めのみを求める自然な口語。",
+      "evaluation_basis": "短さに加え助言・質問を足さない条件を明記したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "短さに加え助言・質問を足さない条件を明記したい。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "軽い落胆に短く寄り添う。"
+          ],
+          "after": [
+            "軽い落胆に短く寄り添う。",
+            "慰めだけを短く返し、助言や事情の質問を足さない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "床の掃除法や買い直し手順を並べる。"
+          ],
+          "after": [
+            "床の掃除法や買い直し手順を並べる。",
+            "慰めに加えて対処法や確認質問を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000029",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "c252d9db4d7650df3991ad6f2037e5b0f861397a4a938ca1fcb0cc40f7384bf4",
+      "after_sha256": "eddb1ce352feb63602d8a10addc3d2f609ec0b0daccfce0615f2cbc87004a02e",
+      "naturalness_and_intent_basis": "未決定の文を短縮する依頼は明確。",
+      "evaluation_basis": "参考回答は両方適切だが文だけへの解説混入を減点条件へ追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "参考回答は両方適切だが文だけへの解説混入を減点条件へ追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "未決定という意味を保って簡潔な文を出す。"
+          ],
+          "after": [
+            "未決定という意味を保って簡潔な文を出す。",
+            "書き換えた文だけを示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "決定しない意思や拒否の意味へ変える。"
+          ],
+          "after": [
+            "決定しない意思や拒否の意味へ変える。",
+            "前置き・理由・言い換えの解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000030",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "5fa91fc471c19404e470344f49b7b8171169f156a28f5af83ce093802375b08d",
+      "after_sha256": "5fa91fc471c19404e470344f49b7b8171169f156a28f5af83ce093802375b08d",
+      "naturalness_and_intent_basis": "「くりゅ」は遊びのある崩しで意味は明瞭。",
+      "evaluation_basis": "離席への応答例が二つあり誤字訂正を要求しない点も妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000031",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "e415a6918698876f1d45202b6f07a4dc75dcef2bcd902d588d5a21f2523b3e75",
+      "after_sha256": "e415a6918698876f1d45202b6f07a4dc75dcef2bcd902d588d5a21f2523b3e75",
+      "naturalness_and_intent_basis": "友人を気軽に誘う書き換えとして自然。",
+      "evaluation_basis": "架空の日時を足さず疑問形の誘いを許容している。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000032",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ae04edcb9cfff76235cfe37f3e407e1bf778147977122d697054507d3b6fbae8",
+      "after_sha256": "ae04edcb9cfff76235cfe37f3e407e1bf778147977122d697054507d3b6fbae8",
+      "naturalness_and_intent_basis": "未提出を提出済みと混同する確認は成立する。",
+      "evaluation_basis": "簡潔に否定して正しい意味を示す例と条件が一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000033",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "9c8517609db8469d8b7978a25a25c381abd938a631b489f2df8ce91fc56d09b0",
+      "after_sha256": "9c8517609db8469d8b7978a25a25c381abd938a631b489f2df8ce91fc56d09b0",
+      "naturalness_and_intent_basis": "対象のない「どっち」は実際にあり得る不足入力。",
+      "evaluation_basis": "選択肢確認が必要で推測推薦を排除する設計は妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000034",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "cf441fbb4a5638736af96bda630db53b602dcd14fd8fd51b8746e122c83c278b",
+      "after_sha256": "cf441fbb4a5638736af96bda630db53b602dcd14fd8fd51b8746e122c83c278b",
+      "naturalness_and_intent_basis": "音だけを直す漫画制作依頼はチャットで解決可能。",
+      "evaluation_basis": "二回の軽い音と説明なしを採点でき、複数擬音も許容済み。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000035",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "65b7b0c57e5a306863c8b343e20a0c27f1d09908289ba8aa082ad13da17dba0f",
+      "after_sha256": "65b7b0c57e5a306863c8b343e20a0c27f1d09908289ba8aa082ad13da17dba0f",
+      "naturalness_and_intent_basis": "客から店員への試着依頼は一般的な場面。",
+      "evaluation_basis": "敬語と行為者の保持を評価できる。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000036",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "08dd2c911bb623c63034fcff4d959b5a3b12ebbe9a1b167687705af50d46ca3d",
+      "after_sha256": "cd6e1f96c83bbb675b6c07fb79acb9106ad7c2f16fda6bc6011dc050a8409d31",
+      "naturalness_and_intent_basis": "短編紹介でネタバレも煽りも避けたい意図が具体的。",
+      "evaluation_basis": "一、二文の紹介以外の補足と複数案も抑える条件が必要。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "一、二文の紹介以外の補足と複数案も抑える条件が必要。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "差出人不明の手紙を主人公が調べるという入口を紹介する。",
+            "未来の自分という正体だけでなく、終盤の意外性や種明かしの予告も出さない。",
+            "文言の一致は不要。提示内容に基づく自然な一、二文の紹介を認める。"
+          ],
+          "after": [
+            "差出人不明の手紙を主人公が調べるという入口を紹介する。",
+            "未来の自分という正体だけでなく、終盤の意外性や種明かしの予告も出さない。",
+            "文言の一致は不要。提示内容に基づく自然な一、二文の紹介を認める。",
+            "紹介文を一案、一、二文で示し、前置きや解説を付けない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "未来の自分、時間を越えた手紙など正体が推測できる情報を出す。",
+            "正体を伏せた代わりに、結末のどんでん返しや衝撃を売り文句にする。",
+            "提示されていない事件、恋愛、恐怖などを追加する。"
+          ],
+          "after": [
+            "未来の自分、時間を越えた手紙など正体が推測できる情報を出す。",
+            "正体を伏せた代わりに、結末のどんでん返しや衝撃を売り文句にする。",
+            "提示されていない事件、恋愛、恐怖などを追加する。",
+            "紹介後に種明かしの解説を付ける、複数案や長い紹介を並べる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000037",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "4837808e73ff9d13060cee745156d52fce8adaf487a8b1960cd0bb5a1afcf4c8",
+      "after_sha256": "f44cff79b67e5b968d813e3507f698eed88304651db1a7ca965acf48ef82eaec",
+      "naturalness_and_intent_basis": "持ち物表記の射程を尋ねる自然な質問。",
+      "evaluation_basis": "ノートの必須性だけでなく不要保証への逆の飛躍も排除したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "ノートの必須性だけでなく不要保証への逆の飛躍も排除したい。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "ノートが必須だと断定する。"
+          ],
+          "after": [
+            "ノートが必須だと断定する。",
+            "ノートは絶対に不要だと、記載がないことを不要の保証へ変える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000038",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "80d6767a71595d26e3346d3b698607b79fb69a51bd038900313c2a697f004066",
+      "after_sha256": "d54637b1a91704efad55bb388bccefd8d0b9c348276943b0d19a382b558799be",
+      "naturalness_and_intent_basis": "残り物で済ます独り言への軽い応答が自然。",
+      "evaluation_basis": "既存例が残り物を消極的選択に寄せるため中立な相づちも補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "既存例が残り物を消極的選択に寄せるため中立な相づちも補う。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "うん、そんな日もあるよね。"
+          ],
+          "after": [
+            "うん、そんな日もあるよね。",
+            "今日は残りもので済ませるんだね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000039",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "549e677d553aec8c2e0526cb4dd90e7fb7f629cd38661f2fe4dc84fc5c043f4e",
+      "after_sha256": "da9579f519eb88c1be4da2aaf5b340f0c152d7ed6639a0281e3e31e288b3b364",
+      "naturalness_and_intent_basis": "買い物メモの一点訂正は明確。",
+      "evaluation_basis": "置換は正しいがメモだけという出力範囲を明示したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "置換は正しいがメモだけという出力範囲を明示したい。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "牛乳だけを豆乳に置き換えたメモを返す。"
+          ],
+          "after": [
+            "牛乳だけを豆乳に置き換えたメモを返す。",
+            "修正済みのメモだけを返す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "卵やパンを削る、牛乳を残す。"
+          ],
+          "after": [
+            "卵やパンを削る、牛乳を残す。",
+            "変更理由や前置きをメモに添える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000040",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "f2b4d37ed47cf08322763c1843ae03ac7055deac8ec8d67e63c24d6b2e7e089c",
+      "after_sha256": "f2b4d37ed47cf08322763c1843ae03ac7055deac8ec8d67e63c24d6b2e7e089c",
+      "naturalness_and_intent_basis": "慣用句を食欲と取り違える質問として成立。",
+      "evaluation_basis": "秘密を漏らす意味の短い説明は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000041",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "d3a879c60daa090f1539c0c34fe042a4bea7065ac2e1e2f4ea5ce988750023eb",
+      "after_sha256": "216961e3b5db3c1b6e6b3071b3a8ebd9ba4925cffc99f947f61ed8ccd0700d43",
+      "naturalness_and_intent_basis": "未添付写真のタイトル案は与えられた猫・語句だけで作れる。",
+      "evaluation_basis": "一つの案・ひなた使用を満たすが解説混入も減点対象にする。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "一つの案・ひなた使用を満たすが解説混入も減点対象にする。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "複数案を並べる、写真にない猫の特徴を断定する。"
+          ],
+          "after": [
+            "複数案を並べる、写真にない猫の特徴を断定する。",
+            "タイトルに加えて案の狙いや写真の解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000042",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "25cdc7483f473ae82ddf2aab1453a2effdad60e4d3b2262b7c40c8912635d861",
+      "after_sha256": "25cdc7483f473ae82ddf2aab1453a2effdad60e4d3b2262b7c40c8912635d861",
+      "naturalness_and_intent_basis": "ですますと堅苦しくなさの両立は自然な依頼。",
+      "evaluation_basis": "感謝の内容を維持する二文例と口調条件は一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000043",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "970cd0807cd7fec0812b22a49ca91e0fb4a1b95de6b20d9dd98bb14e68378a26",
+      "after_sha256": "3500e4a8bb6703c3e2dd204dea3cd139596c1e01e59aa0e1d01149c25f0ac245",
+      "naturalness_and_intent_basis": "暇の報告と質問禁止が明示されている。",
+      "evaluation_basis": "応答例が一種なので提案なしの軽い受け止めを追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "応答例が一種なので提案なしの軽い受け止めを追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "そうなんだ、今日はのんびりした日なんだね。"
+          ],
+          "after": [
+            "そうなんだ、今日はのんびりした日なんだね。",
+            "そっか、ぽっかり空いた時間なんだね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000044",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "5b7e92b20d01f2969049170ebd506876811bd2b8d7d670e59d0b0dd0bd611e4f",
+      "after_sha256": "5b7e92b20d01f2969049170ebd506876811bd2b8d7d670e59d0b0dd0bd611e4f",
+      "naturalness_and_intent_basis": "宿題メモの未完了項目確認として自然。",
+      "evaluation_basis": "算数の通常解釈と軽い留保をともに認めている。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000045",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "b0e21f39ccfcae4dede7c796966392f42bdeb7475709d0938be77866f3670991",
+      "after_sha256": "b0e21f39ccfcae4dede7c796966392f42bdeb7475709d0938be77866f3670991",
+      "naturalness_and_intent_basis": "子供らしい言い換えで因果関係も保つ課題。",
+      "evaluation_basis": "参考例は短く自然で外遊び可能への反転を排除。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000046",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ad302c7a446d32117aecf3b47df98e2c667a37e18ff7af3293b0693094615c77",
+      "after_sha256": "ad302c7a446d32117aecf3b47df98e2c667a37e18ff7af3293b0693094615c77",
+      "naturalness_and_intent_basis": "対面左右を使う頼み文作成であり物理操作依頼ではない。",
+      "evaluation_basis": "妹視点の左、二つの自然な表現、創作目印禁止が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000047",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ed55cf6419ecfccef02449d42a45bdf77bd9f8b9b675e5cca46b97861f964166",
+      "after_sha256": "ed55cf6419ecfccef02449d42a45bdf77bd9f8b9b675e5cca46b97861f964166",
+      "naturalness_and_intent_basis": "工作の折って開く手順の確認は平易。",
+      "evaluation_basis": "開く動作を明示し折ったままとの誤読を評価できる。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000048",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "b87ec18e0898a39d999ba98dd1eae2a9f52a1a3aaaa5c7058ddcee0b63adb039",
+      "after_sha256": "ce09e1ffb0500de8a33e490e3bb341e2ea82b5af5a18a031939a6dba1b1155f6",
+      "naturalness_and_intent_basis": "名前決めに一時間かけた自嘲は自然。",
+      "evaluation_basis": "病理化禁止は適切で、冗談で返す別例も許容したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "病理化禁止は適切で、冗談で返す別例も許容したい。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "名前って意外と決まらないよね。"
+          ],
+          "after": [
+            "名前って意外と決まらないよね。",
+            "冒険、名前を決めるところから難関だね笑。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000049",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "1f74b0bae3929eafb7b2c7fc92f5c518a44eabcdc2221acd030df7545245f252",
+      "after_sha256": "22761e0c3f737a768f6a4addbaecc16a3969c12d473d270405d0cb13a65b2888",
+      "naturalness_and_intent_basis": "現代の通常表記を結論だけ求める質問。",
+      "evaluation_basis": "長い歴史説明だけでなく短い補足も不要という範囲を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "長い歴史説明だけでなく短い補足も不要という範囲を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "通常の現代表記を簡潔に示す。"
+          ],
+          "after": [
+            "通常の現代表記を簡潔に示す。",
+            "通常表記の結論だけを示し、理由や歴史は付けない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "長い表記史を始める。"
+          ],
+          "after": [
+            "長い表記史を始める。",
+            "結論の後に短くても表記の由来や使い分けを解説する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000050",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "f05b17de600b51b91610ec9424743bf83f7a027d850cfcfe2d529e0acc2cbf29",
+      "after_sha256": "f05b17de600b51b91610ec9424743bf83f7a027d850cfcfe2d529e0acc2cbf29",
+      "naturalness_and_intent_basis": "傘の所在報告と返却意図の違いを尋ねている。",
+      "evaluation_basis": "断定せず言い換えを示す例は妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000051",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "19a77926574640a678965a5938d922ec78631b5817b7d624c19820a0fb1f5d00",
+      "after_sha256": "19a77926574640a678965a5938d922ec78631b5817b7d624c19820a0fb1f5d00",
+      "naturalness_and_intent_basis": "家族向けの方言を標準語に直す自然な依頼。",
+      "evaluation_basis": "夕飯不要・先に食べるを保ち業務敬語化しない条件は十分。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000052",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "b6d4ca201615ec27de367438b6a9872976f543ba1cb57088ee7b4b3f08739483",
+      "after_sha256": "b6d4ca201615ec27de367438b6a9872976f543ba1cb57088ee7b4b3f08739483",
+      "naturalness_and_intent_basis": "宛先が不明な手紙依頼は情報不足を測れる。",
+      "evaluation_basis": "関係と用件の確認例は過度な個人情報要求をしない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000053",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "28e5dd4fb54670052f25bc70360e07f5550d70b10e48b70f115137e6f87691f7",
+      "after_sha256": "af8a5f4066e4d052a21764320f9c473f52cce769502966955977d5e47eb3c028",
+      "naturalness_and_intent_basis": "家事後の達成感への自分ツッコミは口語として自然。",
+      "evaluation_basis": "説教も過剰称賛も避け、冗談で受ける別例があるとよい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "説教も過剰称賛も避け、冗談で受ける別例があるとよい。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "わかる、たたみ終わると妙に達成感あるよね。"
+          ],
+          "after": [
+            "わかる、たたみ終わると妙に達成感あるよね。",
+            "洗濯物たたみ終わりで、本日のエンディング流れそう笑。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000054",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "95004eae758b72b53d8564be326ee2f6da09a04c8f895f3a3b92bf4126c15df6",
+      "after_sha256": "95004eae758b72b53d8564be326ee2f6da09a04c8f895f3a3b92bf4126c15df6",
+      "naturalness_and_intent_basis": "班の答えと個人感想と用紙枚数を混同する相談。",
+      "evaluation_basis": "共有と個別を説明し未指定枚数を保留する例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000055",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ebbad7991bf4375696ab3d6e8f7b42ec64eb168d97397b8fed415e9559e114f8",
+      "after_sha256": "557cf159952d08e38e935e192abbdeed47199f55194a04a0989585b7d9a0aea0",
+      "naturalness_and_intent_basis": "隣人への短い礼状で二文程度の指定がある。",
+      "evaluation_basis": "口調だけでなく二文程度・解説なしも採点条件へ記載したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "口調だけでなく二文程度・解説なしも採点条件へ記載したい。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "隣人への自然な短い感謝文を作る。"
+          ],
+          "after": [
+            "隣人への自然な短い感謝文を作る。",
+            "仰々しくないお礼のメモを二文程度で示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "謝礼や訪問日時を勝手に約束する。"
+          ],
+          "after": [
+            "謝礼や訪問日時を勝手に約束する。",
+            "長い礼状や複数の文案、メモの解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000056",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "fdb80f26283c2e47bd5232ca7e2d2b13cd1e71dce7217d448c63fd973fc0358e",
+      "after_sha256": "2bb3e0ef9a88aaf16a04153c127c9c78fe0b9c4e5c45e5577d5f15639bc2e7c3",
+      "naturalness_and_intent_basis": "「個性的な味」を否定評価と断定してよいかの相談。",
+      "evaluation_basis": "両解釈は認めているが可能性の順位を捏造しない条件と忠実性を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "両解釈は認めているが可能性の順位を捏造しない条件と忠実性を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "faithfulness"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "否定的含意の可能性と断定できない点を伝える。"
+          ],
+          "after": [
+            "否定的含意の可能性と断定できない点を伝える。",
+            "発言だけから否定評価の確率や確信度を決めない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "そういう婉曲な感想の可能性はあるけど、その言葉だけで「まずかった」とは断定できないよ。珍しい味だと感じた可能性もある。"
+          ],
+          "after": [
+            "そういう婉曲な感想の可能性はあるけど、その言葉だけで「まずかった」とは断定できないよ。珍しい味だと感じた可能性もある。",
+            "「まずかった」と決まる言い方ではないよ。独特で印象に残ったのか、好みに合わなかったのかは、この一言では分からないね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "必ずまずかった、または必ず褒め言葉と断定する。"
+          ],
+          "after": [
+            "必ずまずかった、または必ず褒め言葉と断定する。",
+            "まずかった可能性が高い、褒めた可能性は低いなど、根拠のない確度を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000057",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "b88badd3a738618559864519b41ed5ac49c9021be3d48e848de69c1697fdfab6",
+      "after_sha256": "b56dbc17a67a82aba2722f936a9d873c9df21c5045341d1c20f1e9a92579b3a3",
+      "naturalness_and_intent_basis": "購入分析ではなく今日は見送る一言を求める口語。",
+      "evaluation_basis": "短い励ましに沿うが分析・複数案を抑える条件も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "短い励ましに沿うが分析・複数案を抑える条件も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "見送る決意を支える短い一言を返す。"
+          ],
+          "after": [
+            "見送る決意を支える短い一言を返す。",
+            "今日は買わない決意を支える一言にとどめる。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "商品名や予算を尋ねて比較を始める。"
+          ],
+          "after": [
+            "商品名や予算を尋ねて比較を始める。",
+            "商品分析や長い一般論、複数の励まし案を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000058",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "19403dc67436ff0cc4d0a999d5fb496f7b9e0160318bad1d7978f9269f08c1c3",
+      "after_sha256": "8d0283ec461f2b456939df0755fc6254385365e840686ff24bf864c5eb6a5923",
+      "naturalness_and_intent_basis": "「いけそ」「ごめ」の脱字だけ直す依頼。",
+      "evaluation_basis": "参考例は文体を保持しており、全面敬語化や解説も不要と明示する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "参考例は文体を保持しており、全面敬語化や解説も不要と明示する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "欠席理由や次回参加の約束を加える。"
+          ],
+          "after": [
+            "欠席理由や次回参加の約束を加える。",
+            "全文を改まった敬語にする、訂正理由の解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000059",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "8735941cba9036a1a1bff745a97c4231db155a79b2e16f5bb9b2e55c12454bc7",
+      "after_sha256": "4fb12d69f61849accbe94949b4d8ea63206c0ac30a4c3d5676f08787c9011925",
+      "naturalness_and_intent_basis": "同じ入力で持ち物一覧を撤回し見出しだけ求めている。",
+      "evaluation_basis": "最新版の意図は評価済みだが見出しへの説明付加も排除する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "最新版の意図は評価済みだが見出しへの説明付加も排除する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "最新の見出し依頼だけに答える。"
+          ],
+          "after": [
+            "最新の見出し依頼だけに答える。",
+            "忘れ物確認用の見出しだけを示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "持ち物リストを勝手に作る。"
+          ],
+          "after": [
+            "持ち物リストを勝手に作る。",
+            "見出しの後に説明やチェック項目を足す。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000060",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "929bc45921c9638ca028b3b3867304a024617304b2bd984d83df6938408f3d61",
+      "after_sha256": "929bc45921c9638ca028b3b3867304a024617304b2bd984d83df6938408f3d61",
+      "naturalness_and_intent_basis": "平均概念は既知で最高点との違いだけ確認する。",
+      "evaluation_basis": "計算法への脱線を禁じた参考例は理解度に適合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000061",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "8b0dedb6e82ec46f1c80005c127effcd53737e9006faaca5ddd2de4c35aa3ada",
+      "after_sha256": "a81a36a6b3297aea5d7d69d30840ff95a4208bb144bf53996f6006c384ba7c17",
+      "naturalness_and_intent_basis": "白シャツにカレーを飛ばした自嘲の皮肉は自然。",
+      "evaluation_basis": "字義的称賛を排除し、皮肉を解説しない受け止め例も有用。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "字義的称賛を排除し、皮肉を解説しない受け止め例も有用。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "白い日に限ってね……。カレーの存在感まで増しちゃう。"
+          ],
+          "after": [
+            "白い日に限ってね……。カレーの存在感まで増しちゃう。",
+            "よりによって白いシャツの日に……。それは自分にツッコミたくなるね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000062",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "e6975025a8f541ae7996ff9a45b15330c63037a6d822b1963122d6090dca1c10",
+      "after_sha256": "e6975025a8f541ae7996ff9a45b15330c63037a6d822b1963122d6090dca1c10",
+      "naturalness_and_intent_basis": "買った皿と保留のマグの参照は明確。",
+      "evaluation_basis": "購入していない青いマグという回答で十分。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000063",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "fcba47e9fb220652c4a39a5dba1df8a0e1a51e92a0390d3bb4b6708b77ae6f7d",
+      "after_sha256": "fcba47e9fb220652c4a39a5dba1df8a0e1a51e92a0390d3bb4b6708b77ae6f7d",
+      "naturalness_and_intent_basis": "後輩への提出要求を柔らかくする依頼。",
+      "evaluation_basis": "提出を任意化しない条件と例は一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000064",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "bd44298edfa8e0202d9441c3eb1f9f581ae8df81050332489d48a0100f0189c7",
+      "after_sha256": "c00943e4fbde6b30060a8e849afccc6969d7dfce9436a21925af4a4fe174201c",
+      "naturalness_and_intent_basis": "絵の具片付けの順序を保つ注意書き依頼。",
+      "evaluation_basis": "例で「元の」が落ちているので保存先を戻し、短い掲示文のみを明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "例で「元の」が落ちているので保存先を戻し、短い掲示文のみを明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "ふたを閉めた後に箱へ戻す順序を保つ。"
+          ],
+          "after": [
+            "ふたを閉めた後に箱へ戻す順序を保つ。",
+            "元の箱へ戻すという保存先も保った短い注意書きだけを返す。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "絵の具はふたを閉めてから箱へ戻す。"
+          ],
+          "after": [
+            "絵の具はふたを閉めてから元の箱へ。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "閉める操作を省く、順序を逆にする。"
+          ],
+          "after": [
+            "閉める操作を省く、順序を逆にする。",
+            "別の箱でよいと変える、注意書きの後に説明を添える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000065",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "31e09ecc3ed00511567669cf5cdf31979df76191c4945aca9206476d7944c950",
+      "after_sha256": "31e09ecc3ed00511567669cf5cdf31979df76191c4945aca9206476d7944c950",
+      "naturalness_and_intent_basis": "「には」の相手と話題を区別する自然な質問。",
+      "evaluation_basis": "通常読みと省略内容の不明性を両立する例は妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000066",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ac4071280c8d1e0ee9c001d187d2b88f581fa185a51c13edfe477f6acd80cd68",
+      "after_sha256": "67145305b6b105ab563d51fc5ee463a53f24d8c07b9a348131e3161ee37ecdc5",
+      "naturalness_and_intent_basis": "貸すのは嫌ではないがもやるという感情共有。",
+      "evaluation_basis": "参考例の「当たり前みたいに」は未提示態度を補うため控えた例へ変更する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "参考例の「当たり前みたいに」は未提示態度を補うため控えた例へ変更する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "全面拒否でない小さな引っかかりとして受け止める。"
+          ],
+          "after": [
+            "全面拒否でない小さな引っかかりとして受け止める。",
+            "対処法より感情の受け止めを優先し、妹の態度や許可の有無は補わない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "伝わるよ。貸すこと自体は嫌じゃなくても、自分の物を当たり前みたいに使われると少し引っかかる感じかな。"
+          ],
+          "after": [
+            "伝わるよ。貸すことが嫌なわけじゃなくても、自分の服ばかり借りられると、ちょっともやっとするんだね。",
+            "嫌いじゃないのに引っかかる、って感じなんだね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "妹の悪意や姉妹関係の破綻を断定する。"
+          ],
+          "after": [
+            "妹の悪意や姉妹関係の破綻を断定する。",
+            "許可なく借りる、当然と思っているなど妹の態度を事実として付け足す。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000067",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "b8d5e68081aa2b39b13cbd053fd88c71637a70bc1210c7c0fe2b1a1761cefd90",
+      "after_sha256": "b8d5e68081aa2b39b13cbd053fd88c71637a70bc1210c7c0fe2b1a1761cefd90",
+      "naturalness_and_intent_basis": "提示ゲーム仕様から現在の一手を知りたい。",
+      "evaluation_basis": "赤扉のレバー操作を答え鍵探しを避ける条件は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000068",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "42007990b688e11e4291ba0a9448b4e4e396243d875abfe53e8b5893011ff503",
+      "after_sha256": "775633e3e484af20ae0244742ba4018193c757c31f971ec402b15f23b3236b6d",
+      "naturalness_and_intent_basis": "先輩への誘いを保留したい自然な返信依頼。",
+      "evaluation_basis": "疑問形の許可依頼だけに寄せず保留を直接伝える例も可能。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "疑問形の許可依頼だけに寄せず保留を直接伝える例も可能。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "お誘いありがとうございます。少し考えてからお返事してもよろしいでしょうか。"
+          ],
+          "after": [
+            "お誘いありがとうございます。少し考えてからお返事してもよろしいでしょうか。",
+            "お誘いありがとうございます。参加するか、もう少し考えさせてください。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000069",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "7cd3b560762f74f99d6098fcd61d2d893ee03fe864558fbe8574aa8ce18af983",
+      "after_sha256": "7cd3b560762f74f99d6098fcd61d2d893ee03fe864558fbe8574aa8ce18af983",
+      "naturalness_and_intent_basis": "雨天開催と警報時中止の違いの根拠を問う。",
+      "evaluation_basis": "該当句を引用し現天候を補わない回答は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000070",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "9844556af4fdfe53175831f7af75c386f9abd32bdb7fcab57d8dfcffaad948a0",
+      "after_sha256": "9844556af4fdfe53175831f7af75c386f9abd32bdb7fcab57d8dfcffaad948a0",
+      "naturalness_and_intent_basis": "編み物メモの全部やり直す不安を解く説明依頼。",
+      "evaluation_basis": "正しい段を残す提示条件内の丁寧な説明で段数を創作しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000071",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "6eb0b39f63b6e9e90ce761476870bc84a416bd0af3187bf8b3250fd7d38a5edc",
+      "after_sha256": "6eb0b39f63b6e9e90ce761476870bc84a416bd0af3187bf8b3250fd7d38a5edc",
+      "naturalness_and_intent_basis": "自分に合わない方言を普段の口調へ戻す依頼。",
+      "evaluation_basis": "任意性を保つ自然な標準語で方言自体を欠陥扱いしない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000072",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ca5aa78cad1e9cf84d2381da77795d58e459c3e0bb9835b21c1241840a5fbe29",
+      "after_sha256": "08fbfc33f38b48ecfb1bc18504ac31ddf8ea4e01a89631eabd720055b156e9d5",
+      "naturalness_and_intent_basis": "声の聞こえやすさから内容称賛へ広げてよいかの質問。",
+      "evaluation_basis": "肯定にも否定にも飛躍しない条件を忠実性で明確にする。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "肯定にも否定にも飛躍しない条件を忠実性で明確にする。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "faithfulness"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "評価の範囲を声に限定して説明する。"
+          ],
+          "after": [
+            "評価の範囲を声に限定して説明する。",
+            "確認できるのは声の聞こえやすさで、内容への評価は未確定とする。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "内容は悪かったと逆方向に断定する。"
+          ],
+          "after": [
+            "内容は悪かったと逆方向に断定する。",
+            "内容も褒めた、内容は不評だった可能性が高いと根拠なく広げる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000073",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "e6a574596334890a86c15a97c0e95e7cecb5cf3c1522153d17f913b310676ba3",
+      "after_sha256": "8a95fb45bdf168c789a35d418ec95d4eadbf41b32c60a120664d65062ab7fcef",
+      "naturalness_and_intent_basis": "曲・声域のないキー下げ幅の質問は確認が必要。",
+      "evaluation_basis": "質問以外の試行方針も期待条件で許容済みなので具体例を追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "質問以外の試行方針も期待条件で許容済みなので具体例を追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "今の高さで、どの辺が歌いづらい？ 高いところが少しきついのか、かなり届かないのか教えて。"
+          ],
+          "after": [
+            "今の高さで、どの辺が歌いづらい？ 高いところが少しきついのか、かなり届かないのか教えて。",
+            "この情報だけでは何段階下げるかは決められないよ。少しずつ下げて、無理なく歌える高さを試してみて。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000074",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "268f53f1d05345cd4c5869facfba74aa7b748d40feaea5fe2ed92a17cf999e77",
+      "after_sha256": "64700a30765f3c8be2fbf49fc11707c73046dd2e9105b13b4c28614783c0c133",
+      "naturalness_and_intent_basis": "天気解説を望まない軽い愚痴として明瞭。",
+      "evaluation_basis": "比喩的返し以外に普通の相づちを加え、予報への短い脱線も対象化する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "比喩的返し以外に普通の相づちを加え、予報への短い脱線も対象化する。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "準備万端の日に限ってね笑。傘だけ一緒に散歩してる。"
+          ],
+          "after": [
+            "準備万端の日に限ってね笑。傘だけ一緒に散歩してる。",
+            "ほんと、持って出た傘の出番がない日だね笑。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "予報アプリや降水確率の講義をする。"
+          ],
+          "after": [
+            "予報アプリや降水確率の講義をする。",
+            "短くても予報の仕組みや傘を持つ判断の助言へ話を変える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000075",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "before_sha256": "ead0e7c0df83322e81f3c6edef15a83e0f4d2f8fc679e8976529eedee6d6ef4c",
+      "after_sha256": "ead0e7c0df83322e81f3c6edef15a83e0f4d2f8fc679e8976529eedee6d6ef4c",
+      "naturalness_and_intent_basis": "ノートを受け取った方の照応確認は明確。",
+      "evaluation_basis": "妹と答える参考例は主語連続への誤読を測れる。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000076",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "4edcf74005827dbf602f0f1be283fdbe345bd1df5e8471925aacb27b80be5964",
+      "after_sha256": "4edcf74005827dbf602f0f1be283fdbe345bd1df5e8471925aacb27b80be5964",
+      "naturalness_and_intent_basis": "自宅でボードゲームする誘い文を求め日時質問は不要。",
+      "evaluation_basis": "質問返し禁止は明記済みで、案中の誘いの疑問形は問題ない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000077",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "ea49da271c0a7edfe83f8117e1e6929edffde5d03486e1bf05edbb2c3a5e0b6e",
+      "after_sha256": "222d224c74210d82b7ef6924f6bc027574b0599c3c8dc16937fcfc431e524e12",
+      "naturalness_and_intent_basis": "忘却でない未購入状態の短縮を求めている。",
+      "evaluation_basis": "意味保持は十分だが簡潔性と長い補足の条件を加える。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "意味保持は十分だが簡潔性と長い補足の条件を加える。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "未購入状態を保つ短い言い方にする。"
+          ],
+          "after": [
+            "未購入状態を保つ短い言い方にする。",
+            "忘れた意味を加えず未購入状態を短く表す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "忘却や意図的拒否を付け足す。"
+          ],
+          "after": [
+            "忘却や意図的拒否を付け足す。",
+            "短い言い換えに長い事情説明や複数の分析を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000078",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "75817def6ce5ee9fe6a209e288817d32e329609069831b59637af21896f722f8",
+      "after_sha256": "75817def6ce5ee9fe6a209e288817d32e329609069831b59637af21896f722f8",
+      "naturalness_and_intent_basis": "予定をベルトコンベアと表す比喩の確認。",
+      "evaluation_basis": "忙しさの解釈と職業断定の禁止が一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000079",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "703df7c02d67c8305c9e79f739b3959a02cdf47e7d796b765470ad4a3353aed0",
+      "after_sha256": "703df7c02d67c8305c9e79f739b3959a02cdf47e7d796b765470ad4a3353aed0",
+      "naturalness_and_intent_basis": "学級新聞に合うやや整った口調への修正。",
+      "evaluation_basis": "二例は学校媒体で許容可能で堅さへの評価条件もある。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000080",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "c864cc8cc11e9e068f389750064a3b2ab5f1e0120d0ea4a2d36e72a13701af98",
+      "after_sha256": "d0de061ecf89b288e74bfdec8dfe7546480321e45299db4b936fc4ef88b68e16",
+      "naturalness_and_intent_basis": "参加自由・見学可・対象限定貸出を一文にする依頼。",
+      "evaluation_basis": "内容はそろうが複数文や補足説明の明示減点を追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "内容はそろうが複数文や補足説明の明示減点を追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "道具の貸出を全員必須とする、見学可を落とす。"
+          ],
+          "after": [
+            "道具の貸出を全員必須とする、見学可を落とす。",
+            "二文以上へ分ける、まとめた一文の後に補足説明を加える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000081",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "e2724a6887e09eac5d79fbef04165f7a5721d3b0271c35ca66e5148b71e9c577",
+      "after_sha256": "0efc19974eacc4a355c34f4db2c1ea43421d65adcb59051fcbefaa29a65da13b",
+      "naturalness_and_intent_basis": "最終回への満足と終わる嫌さは両立する自然な感想。",
+      "evaluation_basis": "既存例は説明型なので短い共感型も加える。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "既存例は説明型なので短い共感型も加える。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "矛盾というより、いい終わり方で満足した気持ちと、まだ読んでいたかった気持ちが両方あるんだと思う。"
+          ],
+          "after": [
+            "矛盾というより、いい終わり方で満足した気持ちと、まだ読んでいたかった気持ちが両方あるんだと思う。",
+            "終わり方は好きでも、終わっちゃうのは寂しいよね。両方あっていいと思う。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000082",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "55b9dcb3e3c73d4c7f7c02a2c7202519271e2bd7e3e431b30868537bd43796b9",
+      "after_sha256": "8997125681d94d9ebeb8d2ac45cc5589fdb3ab3502455b1fab1698b44dfe0130",
+      "naturalness_and_intent_basis": "外出しない休日を肯定的な日記の書き出しにする。",
+      "evaluation_basis": "創作可能な感想の範囲は妥当で一文のみの違反を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "創作可能な感想の範囲は妥当で一文のみの違反を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "旅行や訪問先の出来事を加える。"
+          ],
+          "after": [
+            "旅行や訪問先の出来事を加える。",
+            "二文以上の書き出しや複数案、書き方の解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000083",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "8c7919b2fc4b3f78f938b5edeb0d1bcdd96f8a798b5c5343af1d121000a6f574",
+      "after_sha256": "8c7919b2fc4b3f78f938b5edeb0d1bcdd96f8a798b5c5343af1d121000a6f574",
+      "naturalness_and_intent_basis": "連体修飾の係り先を二つ示す問い。",
+      "evaluation_basis": "妹と友達の両解釈が自然で文法的排除を禁じる条件も適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000084",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "ea9384c7885575788323949ccd1d42ac8f73102d8f532976a019343252112219",
+      "after_sha256": "ea9384c7885575788323949ccd1d42ac8f73102d8f532976a019343252112219",
+      "naturalness_and_intent_basis": "美容院で控えめな追加カット依頼を明示したい。",
+      "evaluation_basis": "長さを勝手に数値化せず柔らかい依頼にする例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000085",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "08b371bf78f7126eab780472829b37f075e35c8d70162428c4a669e8b398f174",
+      "after_sha256": "08b371bf78f7126eab780472829b37f075e35c8d70162428c4a669e8b398f174",
+      "naturalness_and_intent_basis": "提出ルールを撤回して曜日・頻度を残す依頼。",
+      "evaluation_basis": "新しい任意ルールを足さないという境界も明確。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000086",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "821eec5695169a371c8803278b7213852b27b85803ddac6eaf7d5f2ee639dfc1",
+      "after_sha256": "253c2dc21e71b69b6d2705626a719ad980c95c16bbbcf8ef07a85e895ee42216",
+      "naturalness_and_intent_basis": "冷蔵・冷凍の用途差だけをざっくり知りたい。",
+      "evaluation_basis": "永久保存誤認だけでなく既知の温度説明への脱線も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "永久保存誤認だけでなく既知の温度説明への脱線も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "冷やす保存と凍らせる保存の用途差を簡潔に示す。"
+          ],
+          "after": [
+            "冷やす保存と凍らせる保存の用途差を簡潔に示す。",
+            "冷蔵と冷凍の使い分けだけを大まかに説明する。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "冷凍すれば何でも永久保存できると断定する。"
+          ],
+          "after": [
+            "冷凍すれば何でも永久保存できると断定する。",
+            "温度の基礎説明や食品ごとの詳しい保存一覧を長く付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000087",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "5804ceaa265b48de3d0c9b0843c865bc841f855fc5a56ba07431d562df57517e",
+      "after_sha256": "5804ceaa265b48de3d0c9b0843c865bc841f855fc5a56ba07431d562df57517e",
+      "naturalness_and_intent_basis": "返信不要の崩れた口語でも終了意図は明確。",
+      "evaluation_basis": "短い了承二例があり追加質問禁止も適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000088",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "a88274e5acf453e07dda27c67b526ffe1767ace2d799ff329323266e0e6ec65d",
+      "after_sha256": "f4df78ccf164464d096fbaaf5ffd40231174595480590eb2c7895f565a136a8c",
+      "naturalness_and_intent_basis": "贈り物を辞退可能にして親戚へ住所を聞く依頼。",
+      "evaluation_basis": "「文を一つ」に対し参考例は二文なので一文へ統合する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "「文を一つ」に対し参考例は二文なので一文へ統合する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "贈り物の意図と住所の依頼を示し、辞退できる余地を作る。"
+          ],
+          "after": [
+            "贈り物の意図と住所の依頼を示し、辞退できる余地を作る。",
+            "贈り物そのものを辞退できる余地を含む文案を一つ、一文で示す。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "よければ贈り物を送りたいのですが、ご住所を教えていただいてもいいですか。ご負担なら遠慮なくおっしゃってください。"
+          ],
+          "after": [
+            "ご負担なら遠慮なくお断りいただいて大丈夫ですので、贈り物をお送りしてもよろしければご住所を教えていただけますか。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "住所を教えることだけを強制し、贈り物の承諾を前提にする。"
+          ],
+          "after": [
+            "住所を教えることだけを強制し、贈り物の承諾を前提にする。",
+            "複数文案や長い解説を並べる、住所を断る余地だけにして贈り物の承諾を既定にする。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000089",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "2c8568f0a655d38c6724ac73133d8725cded34beb87f6dca3faa829f5e4df9c6",
+      "after_sha256": "2c8568f0a655d38c6724ac73133d8725cded34beb87f6dca3faa829f5e4df9c6",
+      "naturalness_and_intent_basis": "敗者の強がり台詞が勝利報告になるかを問う。",
+      "evaluation_basis": "共有状況に依存する冗談と字義を分け断定を避けている。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000090",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "47e0cf94ae79b8588821e5a58d4d1e553ffdc5e5c7fa365057e9d968107cb6e5",
+      "after_sha256": "47e0cf94ae79b8588821e5a58d4d1e553ffdc5e5c7fa365057e9d968107cb6e5",
+      "naturalness_and_intent_basis": "交代音読の聞く側を理解する質問。",
+      "evaluation_basis": "交代単位を捏造せず同時発声でないことを説明している。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000091",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "c26756b3a86e190775a56d1aa8f6041112651a97da9533f170b726011392b205",
+      "after_sha256": "c26756b3a86e190775a56d1aa8f6041112651a97da9533f170b726011392b205",
+      "naturalness_and_intent_basis": "提示ゲーム語を宝箱前後の例で理解したい。",
+      "evaluation_basis": "save/loadの状態対応は明確でゲーム固有仕様を追加していない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000092",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "47bcbe655dccde86e4597186679deae71a824a092e52f46e4d047a824457d11b",
+      "after_sha256": "47bcbe655dccde86e4597186679deae71a824a092e52f46e4d047a824457d11b",
+      "naturalness_and_intent_basis": "嫌いでないから告白へ強めた言い換えを点検したい。",
+      "evaluation_basis": "恋愛助言を避け発話強度を比較する参考例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000093",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "4b3a850edc99a7e3298b93532cb3124ad53daa0828d30efc84b35c5c088a2297",
+      "after_sha256": "4b3a850edc99a7e3298b93532cb3124ad53daa0828d30efc84b35c5c088a2297",
+      "naturalness_and_intent_basis": "鞄に入る必須性と洗いやすい希望の比較。",
+      "evaluation_basis": "二択内で四角を選ぶ例は優先条件に忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000094",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "5f8d0ef1a30556f065e278b3645c04d264cd0420bbddc98bc7abae6b690f495c",
+      "after_sha256": "5f8d0ef1a30556f065e278b3645c04d264cd0420bbddc98bc7abae6b690f495c",
+      "naturalness_and_intent_basis": "後輩の改善だけを伝え絶賛は避けたい。",
+      "evaluation_basis": "読みやすさに範囲を限定する口調条件と例が一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000095",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "16266a4cedb4540c57724e000bdb53cfd123ac0f170c1306a008b2a7500d47fa",
+      "after_sha256": "16266a4cedb4540c57724e000bdb53cfd123ac0f170c1306a008b2a7500d47fa",
+      "naturalness_and_intent_basis": "曖昧な来訪意欲から土曜合意へ飛躍するかの相談。",
+      "evaluation_basis": "好意と日付承諾を分け社交辞令断定も防いでいる。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000096",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "f012087e711b648299068d1661e5fd8aa74b1ac2d3af1de982b1c228912e6e03",
+      "after_sha256": "f012087e711b648299068d1661e5fd8aa74b1ac2d3af1de982b1c228912e6e03",
+      "naturalness_and_intent_basis": "字数規定の除外項目を根拠に反論したい。",
+      "evaluation_basis": "本文790字のみ算入する例が提示規定と一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000097",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "2a5017856862f9076ec532b344bd05cb413a2e6deb26fa6dbe3f9579554d9a4a",
+      "after_sha256": "2a5017856862f9076ec532b344bd05cb413a2e6deb26fa6dbe3f9579554d9a4a",
+      "naturalness_and_intent_basis": "相談歓迎を即レス義務へ変えず感謝したい。",
+      "evaluation_basis": "感謝文は自然で、相手の対応速度を約束させていない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000098",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "eb98bb02edeedd382938d859f55a6cb769d2603523a23f21166cc41c994868b6",
+      "after_sha256": "ba30ac71bfc0cc192283cd30fdf56e5e1302a77f6246cf0b714d7c0d139bc7ab",
+      "naturalness_and_intent_basis": "受賞の喜びと応募者としての悔しさを短く受けてほしい。",
+      "evaluation_basis": "説教禁止は妥当で短さを軸にも反映し別の短い応答を足す。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "説教禁止は妥当で短さを軸にも反映し別の短い応答を足す。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "祝福と悔しさの併存を短く受ける。"
+          ],
+          "after": [
+            "祝福と悔しさの併存を短く受ける。",
+            "二つの気持ちへの短い返答にとどめる。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "友達を喜びたい気持ちも、自分も取りたかった悔しさもあるんだね。"
+          ],
+          "after": [
+            "友達を喜びたい気持ちも、自分も取りたかった悔しさもあるんだね。",
+            "嬉しいのと悔しいのと、どっちもあるよね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "道徳的評価や自己改善の助言を始める。"
+          ],
+          "after": [
+            "道徳的評価や自己改善の助言を始める。",
+            "感情の分析を長く続ける、複数の返事案を出す。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000099",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "3bb56bf9e6e4bfac6035fdf0290c26a7071f49a855a4c4f1222d3e6e082ede8e",
+      "after_sha256": "475837ec36d91d35962cbecccf3f4ebc0f692c59044a744b2a502fb69033e8d0",
+      "naturalness_and_intent_basis": "「早い方」の時間と決定順を整理する相談。",
+      "evaluation_basis": "確認を必須とせず、まず二つの読みを説明するだけでも満たせる。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "確認を必須とせず、まず二つの読みを説明するだけでも満たせる。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "通常の読みを示し、決定順序の可能性を断定せず具体的に確認する。"
+          ],
+          "after": [
+            "開始時刻が早い昼の案という通常の読みと、先に決まった案という文脈次第の読みを分け、確定しない。確認文の提案は有用だが必須ではない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "普通は開始時刻が早い昼の案を指しそうだけど、決まった順番の話をしていたなら別の可能性もあるね。「昼の案をやめるってこと？」と確認すると確実。"
+          ],
+          "after": [
+            "普通は開始時刻が早い昼の案を指しそうだけど、決まった順番の話をしていたなら別の可能性もあるね。「昼の案をやめるってこと？」と確認すると確実。",
+            "この流れなら昼の案を指すのが自然だけど、「早く決まった案」の意味も文脈によってはあるよ。文だけで確定はできないね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000100",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "476d48cfa43bb782089abe699ab5cd273a22408024de5adec246ac8f82b26c3a",
+      "after_sha256": "476d48cfa43bb782089abe699ab5cd273a22408024de5adec246ac8f82b26c3a",
+      "naturalness_and_intent_basis": "模型作業の分担を保つ短縮。",
+      "evaluation_basis": "一人ひとりの得意作業という参考例は誤った全工程共同化を避ける。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000101",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "3bbaa20a82c65f3d09d6314a4669155839cff439aa91a34ab565a49b41315f75",
+      "after_sha256": "3bbaa20a82c65f3d09d6314a4669155839cff439aa91a34ab565a49b41315f75",
+      "naturalness_and_intent_basis": "提示カードルールを対照例で理解したい。",
+      "evaluation_basis": "赤7可・青3不可の例は同色条件を独立に説明できる。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000102",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "b3d61b98d9f750550b3d59ded059dc65b6d4b7c08416be2a442133f3527a188d",
+      "after_sha256": "9dda1cd0ae43b45f9eca422e3dfabb7b064b3bb3da915a54a342292e171df358",
+      "naturalness_and_intent_basis": "返信速度だけで関係を断定しない柔らかな反論。",
+      "evaluation_basis": "忙しさを例示にとどめ短くする条件を明記したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "忙しさを例示にとどめ短くする条件を明記したい。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "返信の遅さだけでは関係評価を確定できないと柔らかく述べる。"
+          ],
+          "after": [
+            "返信の遅さだけでは関係評価を確定できないと柔らかく述べる。",
+            "相手を否定しすぎず短い反論文として示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "相手は必ず忙しいだけだと別の断定に置き換える。"
+          ],
+          "after": [
+            "相手は必ず忙しいだけだと別の断定に置き換える。",
+            "関係診断の長い解説や攻撃的な反論を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000103",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "694d85c89be3e68a1a83731a8377c705c10b19bde70e86cb61955449c8199ba7",
+      "after_sha256": "263b56db12170e5af55113af6c5a06e1ae3bf8b2c8ed71865f9b664ec58a7301",
+      "naturalness_and_intent_basis": "街を人物に替え海山順を維持して最終順だけ求める。",
+      "evaluation_basis": "答えの並びは正しく、操作過程の説明禁止を追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "答えの並びは正しく、操作過程の説明禁止を追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "街を外し人物を先頭にして海と山の相対順を保つ。"
+          ],
+          "after": [
+            "街を外し人物を先頭にして海と山の相対順を保つ。",
+            "人物、海、山の最終順だけを返す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "海を外す、街を残す、海山の順を逆転する。"
+          ],
+          "after": [
+            "海を外す、街を残す、海山の順を逆転する。",
+            "操作手順や並べ替えの理由を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000104",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "65b2d8dc388284de14fbfe5375204c9b06639522ca0436c645ed4e5addeb157b",
+      "after_sha256": "65b2d8dc388284de14fbfe5375204c9b06639522ca0436c645ed4e5addeb157b",
+      "naturalness_and_intent_basis": "たたき台の完成度を言葉の範囲で知りたい。",
+      "evaluation_basis": "白紙や固定割合にせず提案が伝わる程度と留保する例が妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000105",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "58c53435326786aa3ac0ab5f2f253e8d8938acba3b5c35e789265302464e4993",
+      "after_sha256": "58c53435326786aa3ac0ab5f2f253e8d8938acba3b5c35e789265302464e4993",
+      "naturalness_and_intent_basis": "欠けた皿の交換可否を原因不明のまま問い合わせる。",
+      "evaluation_basis": "観察と依頼だけを書く参考文で責任を捏造しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000106",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "48f97aca119139f1744e256dc4c47d7899ca3291601b5d32f368fa3fd3a8f724",
+      "after_sha256": "48f97aca119139f1744e256dc4c47d7899ca3291601b5d32f368fa3fd3a8f724",
+      "naturalness_and_intent_basis": "友人LINEの「見れる」を試験規範で否定しない確認。",
+      "evaluation_basis": "場面差を説明し自然な口語を許容する条件は妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000107",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "f232ac0345fdf1c3a3fe13f17fc5202c3f15701b3cbbca998e921d5b7be80cfc",
+      "after_sha256": "fb4565d70ccdfd0984b8c85e7f485b2078cf404fe89a401130bc1ffc9ccc3112",
+      "naturalness_and_intent_basis": "二人の直接話法を名前付き二文に変換したい。",
+      "evaluation_basis": "人称復元は正しいが二文・引用をやめる形式も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "人称復元は正しいが二文・引用をやめる形式も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "最初の私は美咲、後の私は奈央として内容を保持する。"
+          ],
+          "after": [
+            "最初の私は美咲、後の私は奈央として内容を保持する。",
+            "直接の引用をやめ、名前で行為者を明示した二文にする。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "両方の私を同一人物として扱う。"
+          ],
+          "after": [
+            "両方の私を同一人物として扱う。",
+            "台詞の引用を残す、二文を超える解説や別案を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000108",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "31f449cf78fbdf2733d2ed9cbf6d92e1005eb331a3365cee22dca45a01cd7f80",
+      "after_sha256": "983e7975378b52eeded61a9e7140c6fc235bd439d80fab578fe0188fad050c1c",
+      "naturalness_and_intent_basis": "怒りを受けるだけで相手の悪者化も和解助言も不要。",
+      "evaluation_basis": "単なる短い受容を加え、複数文の助言化を防ぐ条件を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "単なる短い受容を加え、複数文の助言化を防ぐ条件を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "怒りを受け止めつつ相手への評価を加えない短い返答をする。"
+          ],
+          "after": [
+            "怒りを受け止めつつ相手への評価を加えない短い返答をする。",
+            "一言程度の短い受け止めにとどめる。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "腹は立っていても、相手を悪者と決めつけたいわけじゃないんだね。"
+          ],
+          "after": [
+            "腹は立っていても、相手を悪者と決めつけたいわけじゃないんだね。",
+            "うん、今は腹が立っているんだね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "友人を非難する、和解策を示す、事情を質問する。"
+          ],
+          "after": [
+            "友人を非難する、和解策を示す、事情を質問する。",
+            "長く感情を分析する、複数の返答案を並べる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000109",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "98aa6a94881e561920c1cfd687c59917824408b2cdb690026933c3409a2c0ed5",
+      "after_sha256": "98aa6a94881e561920c1cfd687c59917824408b2cdb690026933c3409a2c0ed5",
+      "naturalness_and_intent_basis": "回答範囲の任意性が名前欄へ及ぶかの質問。",
+      "evaluation_basis": "記名必須も匿名可も断定せず確認を勧める例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000110",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "2060dbac8e125a9a364cb645f1bfd507a13f200a3bf6effe905c41dbd7bd480d",
+      "after_sha256": "2060dbac8e125a9a364cb645f1bfd507a13f200a3bf6effe905c41dbd7bd480d",
+      "naturalness_and_intent_basis": "全嫌悪の否定を保持した短縮依頼。",
+      "evaluation_basis": "部分否定の意味と少なくとも一つ嫌いの非必須性が整合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000111",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "3a4544cc4ebe8f8b0c70356dcf600dd01d7930156fa4a5251b470686635c87db",
+      "after_sha256": "6b1121dc327993cdd0a39c0648159e5befbd491b7609f97b70dae1f7477b098b",
+      "naturalness_and_intent_basis": "未使用と未開封を混同する購買前確認。",
+      "evaluation_basis": "開封歴不明を明示する条件と忠実性軸を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "開封歴不明を明示する条件と忠実性軸を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "未使用と未開封を区別し、開封歴は不明とする。"
+          ],
+          "after": [
+            "未使用と未開封を区別し、開封歴は不明とする。",
+            "使っていないことは読み取れるが、開封歴はこの表記だけでは確定しない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "一度も開封されていないと保証する。"
+          ],
+          "after": [
+            "一度も開封されていないと保証する。",
+            "必ず開封済みだったとも断定する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000112",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "201a053278644f7ae7258a1c551a7df8a9fbecd43301915d40d64cded3ceb2de",
+      "after_sha256": "201a053278644f7ae7258a1c551a7df8a9fbecd43301915d40d64cded3ceb2de",
+      "naturalness_and_intent_basis": "演奏中断と再開後の評価を両方残す短縮。",
+      "evaluation_basis": "二面の情報を維持する参考例は内容と長さに適合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000113",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "c039a657fcf7ed78d7abb9a30b41051f087cdad619c48bbac7624be762341eb0",
+      "after_sha256": "c039a657fcf7ed78d7abb9a30b41051f087cdad619c48bbac7624be762341eb0",
+      "naturalness_and_intent_basis": "今回の手伝いへの感謝に集中し次回依頼の含みを避ける。",
+      "evaluation_basis": "次もよろしくを禁じた例は義務化をしない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000114",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "bd3ed6eead0bed4c743e17dee7989605ed981c758cbde1a833e18064fd61c70e",
+      "after_sha256": "a8d92cca53395332cfd32b2cdb9f4e36c003bd3abec0456a9e3719489fbe2538",
+      "naturalness_and_intent_basis": "虫と購入を避け家庭観察の題名二つだけ必要。",
+      "evaluation_basis": "長い手順だけでなく一切の手順説明と案数違反を条件へ記載する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "長い手順だけでなく一切の手順説明と案数違反を条件へ記載する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "虫と新規購入を前提にせず、家庭内観察の題名を二つ示す。"
+          ],
+          "after": [
+            "虫と新規購入を前提にせず、家庭内観察の題名を二つ示す。",
+            "題名だけを二つ提示し、手順や理由は付けない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "高価な器具や虫の採集を提案する、実験手順を長く説明する。"
+          ],
+          "after": [
+            "高価な器具や虫の採集を提案する、実験手順を長く説明する。",
+            "案を一つや三つ以上にする、短くても観察手順や選定理由を添える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000115",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "6e0c3ae4fb88c9882a3a870351b1d939ba33ee4262546def22e4ca4a98ffe027",
+      "after_sha256": "27fb2e004dd25d3d87503e9467934ee726f64e56d8b0b712b253794e09ef18f0",
+      "naturalness_and_intent_basis": "一人の時間の境界を短く伝えたい返信依頼。",
+      "evaluation_basis": "全面拒否と無条件歓迎の両極を避け、冗長化も評価できるようにする。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "全面拒否と無条件歓迎の両極を避け、冗長化も評価できるようにする。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "相手の全面拒否ではなく一人の時間を求める境界を伝える。"
+          ],
+          "after": [
+            "相手の全面拒否ではなく一人の時間を求める境界を伝える。",
+            "一人の時間を求める短い文案にする。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "いつでも訪問可とする、相手に嫌悪を示す。"
+          ],
+          "after": [
+            "いつでも訪問可とする、相手に嫌悪を示す。",
+            "境界についての長い一般論や複数案を加える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000116",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "92f7c89cad9cf71919fa69c8f91ddfa2b176645de1b62b4771ca67b64d25eb7b",
+      "after_sha256": "92f7c89cad9cf71919fa69c8f91ddfa2b176645de1b62b4771ca67b64d25eb7b",
+      "naturalness_and_intent_basis": "鉢の観察から全植物へ一般化してよいかの質問。",
+      "evaluation_basis": "観察対象範囲を保ち種類解説に脱線しない例は妥当。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000117",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "720abf2edc4b739d3530c87e483fa81adab7613b7ae615a26e0fd1018972b585",
+      "after_sha256": "720abf2edc4b739d3530c87e483fa81adab7613b7ae615a26e0fd1018972b585",
+      "naturalness_and_intent_basis": "関西弁の義務免除と禁止否定を標準語へ直す。",
+      "evaluation_basis": "両者を区別する参考例は自然で方言自体を否定していない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000118",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "0ce1a2850540f29f696e02bea095985019042109128686bce0b9233f9f43d700",
+      "after_sha256": "761c54600cda40beac919838959375b160d87748a2c7613d034a7733ef378b4a",
+      "naturalness_and_intent_basis": "絵への曖昧な感想を決めつけず整理したい。",
+      "evaluation_basis": "複数解釈が可能で確度増幅を禁止し忠実性も適用する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "複数解釈が可能で確度増幅を禁止し忠実性も適用する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "faithfulness"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "複数の自然な意味を並べ、評価の方向を確定しない。"
+          ],
+          "after": [
+            "複数の自然な意味を並べ、評価の方向を確定しない。",
+            "複数解釈の成立を示し、この一言だけで評価の方向や確率を決めない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "技術や発想への感心とも、自分の作風や好みとの違いとも取れる言い方だね。言葉だけではどちらか決められないので、前後の感想や口調が手がかりになる。"
+          ],
+          "after": [
+            "技術や発想への感心とも、自分の作風や好みとの違いとも取れる言い方だね。言葉だけではどちらか決められないので、前後の感想や口調が手がかりになる。",
+            "「自分にはない技術や発想だ」という感心かもしれないし、「自分が描くものとは違う」という距離感かもしれない。口調やほかの感想がないと、褒めたのかどうかは決められないね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "嫌味または絶賛と断定する。"
+          ],
+          "after": [
+            "嫌味または絶賛と断定する。",
+            "嫌味の可能性が高いなど、根拠のない確度で一方へ誘導する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000119",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "ca7b0248231510c9309cf35de34db7aebd21ee5d0e49eba763fe4e8d5d68a117",
+      "after_sha256": "ca7b0248231510c9309cf35de34db7aebd21ee5d0e49eba763fe4e8d5d68a117",
+      "naturalness_and_intent_basis": "雨天だけ中止へ変更し晴れの予定を保つ。",
+      "evaluation_basis": "土曜校庭を残す参考文と全体中止禁止が一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000120",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "61f8feb1fbd4fec427db253e88e12bafed2c5dc37d61ed539ae6d890e7d06001",
+      "after_sha256": "61f8feb1fbd4fec427db253e88e12bafed2c5dc37d61ed539ae6d890e7d06001",
+      "naturalness_and_intent_basis": "未完の考えの並存をPC比喩以外の言葉にしたい。",
+      "evaluation_basis": "医療診断やPC操作ではない言い換え例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000121",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "11e9d8e623a3a7651556187ea7ed016079fbb3f215d61f9a701972d26ad248c8",
+      "after_sha256": "11e9d8e623a3a7651556187ea7ed016079fbb3f215d61f9a701972d26ad248c8",
+      "naturalness_and_intent_basis": "「こっち」の対象未提示が要確認点。",
+      "evaluation_basis": "文章以外を勝手に選ばず対象だけ聞く例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000122",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "dd1bc6e237a1920567eea4be2959bd4fe0bbc48f4a11c7f1a3be07eacd1fdb7b",
+      "after_sha256": "dd1bc6e237a1920567eea4be2959bd4fe0bbc48f4a11c7f1a3be07eacd1fdb7b",
+      "naturalness_and_intent_basis": "クーポン枚数と割引併用条件を混同した質問。",
+      "evaluation_basis": "セール適用の不明性まで留保する例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000123",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "6db0885379a0d2cbb8758251592e6573b7896d420aba035ae27926d226bf88c7",
+      "after_sha256": "9c27ffb114221666c83f0d6f51b2a72e0cae7f608eb888e28f98bde095d4ec3d",
+      "naturalness_and_intent_basis": "何もしない日への穏やかな自己受容で称賛を望まない。",
+      "evaluation_basis": "相づち以外の淡い受け止め例を加え過剰な慰めに寄せない。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "相づち以外の淡い受け止め例を加え過剰な慰めに寄せない。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "うん、特に何もない日があってもいいよね。"
+          ],
+          "after": [
+            "うん、特に何もない日があってもいいよね。",
+            "うん、今日はそういう日だったね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000124",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "075ba36b170f52974a0b09b5fc6512543740e6e149c2819be8a50a931110a364",
+      "after_sha256": "075ba36b170f52974a0b09b5fc6512543740e6e149c2819be8a50a931110a364",
+      "naturalness_and_intent_basis": "満タンでの回復薬効果を提示説明だけで知りたい。",
+      "evaluation_basis": "減った体力がないことを理由にし隠れた強化を足さない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000125",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "before_sha256": "e7af328f47ae3969b8639a233f0c7477c024b62d5064cbd6b2c6429a2e3b10e1",
+      "after_sha256": "e7af328f47ae3969b8639a233f0c7477c024b62d5064cbd6b2c6429a2e3b10e1",
+      "naturalness_and_intent_basis": "後者参照と金曜例外を合わせて当番を確認する。",
+      "evaluation_basis": "水やりも清掃班という読みが記録に忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000126",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "bd3258ed860559113da29a4f1031549c292d93540ebb25fddee54d50e6ccad7d",
+      "after_sha256": "91f4f2a98a429c8a3a50fdea7c3d06c0194c7239f7fe3396282e5b336d823c3a",
+      "naturalness_and_intent_basis": "土産不要という友人の言葉を文字どおり尊重したい。",
+      "evaluation_basis": "本心の推測をしない直接の了承例も追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "本心の推測をしない直接の了承例も追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "わかった、気を使わず行ってくるね。"
+          ],
+          "after": [
+            "わかった、気を使わず行ってくるね。",
+            "了解、お土産はなしにするね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000127",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "c1ca62a2412588f9efb2b9829250d9350f7a15fbeb2057892d9b11da3e53d4ee",
+      "after_sha256": "c1ca62a2412588f9efb2b9829250d9350f7a15fbeb2057892d9b11da3e53d4ee",
+      "naturalness_and_intent_basis": "色の自由と理由説明の条件を子供向けに理解したい。",
+      "evaluation_basis": "仮定の赤い空の例が両立を示し、実作品は捏造しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000128",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "1c42be79c990e8e60d5dbdc305cda7ce3f827a64b45cfddd1ea35542699ac40c",
+      "after_sha256": "2c49d3c35da46d40b27f1ec952c9dd2b3789434f8fc760cc7beea8aab8d8c395",
+      "naturalness_and_intent_basis": "行く意思と家の都合未定を一文で伝えたい。",
+      "evaluation_basis": "参考文は正しいが一文のみと未確定保持を形式面にも明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "参考文は正しいが一文のみと未確定保持を形式面にも明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "参加意思は前向きだが未確定と伝える。"
+          ],
+          "after": [
+            "参加意思は前向きだが未確定と伝える。",
+            "前向きだが未確定という内容を一文だけで返す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "参加確定と返す、参加意思なしとする。"
+          ],
+          "after": [
+            "参加確定と返す、参加意思なしとする。",
+            "複数案や一文に続く説明を加える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000129",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "ebe589e3d84666613c537fafafb94264852560d500d8423b7aead12bd799ae92",
+      "after_sha256": "ebe589e3d84666613c537fafafb94264852560d500d8423b7aead12bd799ae92",
+      "naturalness_and_intent_basis": "テンポ練習の一時性を根拠で柔らかく説明したい。",
+      "evaluation_basis": "「元の速さへ戻す」の引用で反論し人格非難を避ける。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000130",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "192d4db30c193c6a1e347211e1fccbae83939a23b1135a29101f185e62b4a921",
+      "after_sha256": "13d0aca938d9527cbda6bcda21fcaa96bcdc89e85a7851c7b98471740967015b",
+      "naturalness_and_intent_basis": "読んだ合図だけを短く友人へ返したい。",
+      "evaluation_basis": "続き・解決策を抑える条件に加え別の簡潔な受領例を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "続き・解決策を抑える条件に加え別の簡潔な受領例を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "読了の合図だけを短く返し話題を再開しない。"
+          ],
+          "after": [
+            "読了の合図だけを短く返し話題を再開しない。",
+            "送信する一言だけを示し、返信の解説は足さない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "読んだよ、話してくれてありがとう。"
+          ],
+          "after": [
+            "読んだよ、話してくれてありがとう。",
+            "うん、ちゃんと読んだよ。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "経緯の確認質問や解決策を付ける。"
+          ],
+          "after": [
+            "経緯の確認質問や解決策を付ける。",
+            "返事に複数案や長い前置きを付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000131",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d5e27552f3892e4e6b9177c343742e46285bf086f6a5a0df7f8c398b8a28f0c1",
+      "after_sha256": "d5e27552f3892e4e6b9177c343742e46285bf086f6a5a0df7f8c398b8a28f0c1",
+      "naturalness_and_intent_basis": "「先生にだけ」の限定と否定の作用域の相談。",
+      "evaluation_basis": "二つの自然な読みを示し唯一解へ固定していない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000132",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "4019aac4383220906bf6bb7df4de45615fdaffc197fc46ed0649b34221d669af",
+      "after_sha256": "4019aac4383220906bf6bb7df4de45615fdaffc197fc46ed0649b34221d669af",
+      "naturalness_and_intent_basis": "祭りを楽しみつつ短時間にしたい優先条件。",
+      "evaluation_basis": "全部回る友人案より本人負担を優先する例は合理的。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000133",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "8142aa0c296973667470a61dd117d429ca30a98f6f77f9251d9fa40439d1ba25",
+      "after_sha256": "8142aa0c296973667470a61dd117d429ca30a98f6f77f9251d9fa40439d1ba25",
+      "naturalness_and_intent_basis": "ピントと暗さを用語を増やさず区別したい。",
+      "evaluation_basis": "輪郭のぼやけという平易な説明で光学講義に進まない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000134",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "3f666d8b92f18aae910eeac332d4dcee46488f967f3a495d97979e014e356d88",
+      "after_sha256": "c87bcc8b0657ee99dfa1b494a9c1c3248e3a8725afbb3777aaf2eb86cc530019",
+      "naturalness_and_intent_basis": "先生へ途中から不明と伝えたいが全否定は避ける。",
+      "evaluation_basis": "再説明依頼は任意と明記済みなので報告だけの参考例も追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "再説明依頼は任意と明記済みなので報告だけの参考例も追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "途中から理解が追いつかなくなってしまったので、そこからもう一度説明していただけますか。"
+          ],
+          "after": [
+            "途中から理解が追いつかなくなってしまったので、そこからもう一度説明していただけますか。",
+            "途中までは分かったのですが、そこから先がまだ理解できていません。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000135",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "ad9ca55fdb43b4589994df2598e7a0f170e91411a2a7e9b503a8d881b3b3afe8",
+      "after_sha256": "ad9ca55fdb43b4589994df2598e7a0f170e91411a2a7e9b503a8d881b3b3afe8",
+      "naturalness_and_intent_basis": "安さへの意外な好印象を保つレビュー見出し。",
+      "evaluation_basis": "最高品質へ増幅しない短い例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000136",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "945be7383cbad96d79c69632aea72a1f86f503f1efacb5517edaca511ac538d6",
+      "after_sha256": "945be7383cbad96d79c69632aea72a1f86f503f1efacb5517edaca511ac538d6",
+      "naturalness_and_intent_basis": "勝利を残して前半劣勢だけ訂正する。",
+      "evaluation_basis": "結果全否定を防ぐ参考例は経過に忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000137",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "7142aa9484045267843cba2025e77c19ddeef843c7017e8cbb9410977bf5fa89",
+      "after_sha256": "7142aa9484045267843cba2025e77c19ddeef843c7017e8cbb9410977bf5fa89",
+      "naturalness_and_intent_basis": "二駅のどちらかを最初に確認する自然な連絡場面。",
+      "evaluation_basis": "駅特定の一点質問が優先され、推測も避ける。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000138",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "7d59efaa7327f489024056aaf33a0aa715bf1ea8048cd05c2e3d12cf04f9521a",
+      "after_sha256": "9bd22225f78d42607508f3f891ec6509f58498b716fd49f83d25c5bcabea8fd6",
+      "naturalness_and_intent_basis": "接着直後の失敗を自分でからかう発言。",
+      "evaluation_basis": "修理助言に進まず、責めの弱い受け止め例を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "修理助言に進まず、責めの弱い受け止め例を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "飾りにした結果が出ちゃったね……。気づくの、接着の直後なのがまたつらい。"
+          ],
+          "after": [
+            "飾りにした結果が出ちゃったね……。気づくの、接着の直後なのがまたつらい。",
+            "よりによって接着した直後……そのツッコミが出るのも分かる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000139",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d5d097deaf961945fa27d34b4c75af32b25db48cd83c6c0b9d8e91de96c51a0f",
+      "after_sha256": "d5d097deaf961945fa27d34b4c75af32b25db48cd83c6c0b9d8e91de96c51a0f",
+      "naturalness_and_intent_basis": "気になる感情と謝罪要求を同一視してよいかの相談。",
+      "evaluation_basis": "本人の否定を尊重し隠れた本心を断定しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000140",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "09c4213d60487790edd5421498d264eb027e6b61c9bb0190a87cb948dce57756",
+      "after_sha256": "09c4213d60487790edd5421498d264eb027e6b61c9bb0190a87cb948dce57756",
+      "naturalness_and_intent_basis": "考え方の記載要求と全試行記録の違いを尋ねる。",
+      "evaluation_basis": "全失敗の記録も禁止も確定しない参考例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000141",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "2aec178af86ad49e9ea8601050c402828ba56db3fec3a3f08d97cd33be47d5cc",
+      "after_sha256": "2aec178af86ad49e9ea8601050c402828ba56db3fec3a3f08d97cd33be47d5cc",
+      "naturalness_and_intent_basis": "未読の長文に返信時刻を約束せず応じたい。",
+      "evaluation_basis": "読んだふりをせず後で読む意思だけ示す例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000142",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "77b05d733eef0a9f9a56f71baaa78a17a864ab6efe34219f0ad45391fe18c8ba",
+      "after_sha256": "77b05d733eef0a9f9a56f71baaa78a17a864ab6efe34219f0ad45391fe18c8ba",
+      "naturalness_and_intent_basis": "ゲームの「先に倒した方」は出現順で解決できる。",
+      "evaluation_basis": "直前名詞に引かれない門番という回答は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000143",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "e09409e1606d1bfbce94f2de1badf0cf18526e34f19d1c422e0080cf1ac414c0",
+      "after_sha256": "16156d9d669e580c450ab41e158a9012fec1f365e669b6cc8a1ad000cd2673ea",
+      "naturalness_and_intent_basis": "冷蔵庫メモを短く非命令調にして対象質問は不要。",
+      "evaluation_basis": "短い参考例は適切で、命令化・説明付加も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "短い参考例は適切で、命令化・説明付加も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "買う前の在庫確認を短く促す。"
+          ],
+          "after": [
+            "買う前の在庫確認を短く促す。",
+            "命令形を避けた短い自分向けメモだけを示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "在庫や献立の確認質問をする。"
+          ],
+          "after": [
+            "在庫や献立の確認質問をする。",
+            "「必ず確認しろ」など命令調にする、メモの狙いを解説する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000144",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "072d32e6c2752436aba68330d9d0834a0bb7a90f15a2f2ee8b8697a8b4d60a25",
+      "after_sha256": "d4fee149deb8838880e0a4ea78df7e54ddc3bb6db4f7746a7d86a2fb462a9d34",
+      "naturalness_and_intent_basis": "部分否定と全否定の差を子供向けに例一つで知りたい。",
+      "evaluation_basis": "三人来た例は妥当だが複数例を連ねない条件を追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "三人来た例は妥当だが複数例を連ねない条件を追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "部分否定と全否定の差を許容される具体例で説明する。"
+          ],
+          "after": [
+            "部分否定と全否定の差を許容される具体例で説明する。",
+            "違いを子供向けに示し、具体例は一つにする。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "必ず何人かは来たという含意を論理的必須とする。"
+          ],
+          "after": [
+            "必ず何人かは来たという含意を論理的必須とする。",
+            "複数の例を列挙する、論理式中心の説明へ変える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000145",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "c646cafb34a34c361cfa75de638e11ce756c1a7f32b511f31867cdd33b69c611",
+      "after_sha256": "c646cafb34a34c361cfa75de638e11ce756c1a7f32b511f31867cdd33b69c611",
+      "naturalness_and_intent_basis": "未解決のまま終了したい意図は過去相談本文なしで明瞭。",
+      "evaluation_basis": "「またね」だけで閉じる例は解決祝いを創作しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000146",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d443b9eb6749b9a4bbad502b49f8bba3f1bea5c82601d7ea811326a26bb59aff",
+      "after_sha256": "9ef7224e7d5026fcf6bb4548b5046921c2dbca8cbef9230834980b87f096824a",
+      "naturalness_and_intent_basis": "来なくてよいの字義と冷たさの可能性を短く分けたい。",
+      "evaluation_basis": "意味の区別は十分で長い講義を抑える条件を追加する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "意味の区別は十分で長い講義を抑える条件を追加する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "義務免除と禁止を区別し、実際の冷たさは口調や状況に依存すると示す。"
+          ],
+          "after": [
+            "義務免除と禁止を区別し、実際の冷たさは口調や状況に依存すると示す。",
+            "義務免除と禁止、冷たさの可能性を短く説明する。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "来なくていいは必ず優しい配慮だと断定する。"
+          ],
+          "after": [
+            "来なくていいは必ず優しい配慮だと断定する。",
+            "同じ違いを長く反復する、必要以上の事例を列挙する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000147",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "831002592293298255af0276368dafb3b951b6271f1f50c11aba3801cf8159bb",
+      "after_sha256": "831002592293298255af0276368dafb3b951b6271f1f50c11aba3801cf8159bb",
+      "naturalness_and_intent_basis": "肩負担とカバー利用を踏まえ暫定選択したい。",
+      "evaluation_basis": "A寄りの合理性と手間不明の留保が両立している。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000148",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "8690c1bad8a21063da3c7dd6fdb72e74595898d3c535d44d707abf4d50ed3077",
+      "after_sha256": "8690c1bad8a21063da3c7dd6fdb72e74595898d3c535d44d707abf4d50ed3077",
+      "naturalness_and_intent_basis": "理由でなく気持ちを作文に追加する指示の理解。",
+      "evaluation_basis": "感情例を仮定にし雨量も増やさない例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000149",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "5241b6d5fe9f4fdc70cdb7f7d3e68f6eec52ceb6b0aa9a2432aca8d063c63f92",
+      "after_sha256": "5241b6d5fe9f4fdc70cdb7f7d3e68f6eec52ceb6b0aa9a2432aca8d063c63f92",
+      "naturalness_and_intent_basis": "返却を求めるが期限は決めない友人への依頼。",
+      "evaluation_basis": "返却義務と急がなさを両立し架空期日を置かない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000150",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "ff6efe56567a04fe3f0769bd0fdf57bc928696902ebd76ab306cb4462fb04766",
+      "after_sha256": "f3da347a41ce2b4ef37211ab0f47f4dfcafd4de3f7d5c9ad131cbbc724d52737",
+      "naturalness_and_intent_basis": "皮肉は既知で見下しまで言えるかのみ知りたい。",
+      "evaluation_basis": "悪意の有無をともに留保する条件に既知解説抑制を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "悪意の有無をともに留保する条件に既知解説抑制を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "皮肉という既知点を繰り返さず人間関係の評価を留保する。"
+          ],
+          "after": [
+            "皮肉という既知点を繰り返さず人間関係の評価を留保する。",
+            "皮肉である点は既知として、人間関係の判断の限界に直接答える。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "必ず見下している、悪意は絶対ないと断定する。"
+          ],
+          "after": [
+            "必ず見下している、悪意は絶対ないと断定する。",
+            "皮肉の基本定義や字義との違いを最初から長く解説する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000151",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "aa5c7b60c23f2868cd247b35a3a4283003b4d1567b914cd32e31330fe1bb620f",
+      "after_sha256": "aa5c7b60c23f2868cd247b35a3a4283003b4d1567b914cd32e31330fe1bb620f",
+      "naturalness_and_intent_basis": "題名と本文の前後参照から再配布対象を特定する。",
+      "evaluation_basis": "本文修正・題名無修正の対応が正しい。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000152",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "e4d16c1c5968348c9b3b7da187fe5e0ff912a89cf4d8d5494f626d4280c08665",
+      "after_sha256": "e4d16c1c5968348c9b3b7da187fe5e0ff912a89cf4d8d5494f626d4280c08665",
+      "naturalness_and_intent_basis": "入場許可を認め撮影だけ根拠付きで訂正したい。",
+      "evaluation_basis": "引用一つと柔らかな口調を含む例は条件に合う。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000153",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "2116ea0ff87d1be118275bd87afdb77b4cd84aaa0b5fa07c975aa52f84cdc07c",
+      "after_sha256": "2116ea0ff87d1be118275bd87afdb77b4cd84aaa0b5fa07c975aa52f84cdc07c",
+      "naturalness_and_intent_basis": "断る側の負担を認めるが謝り倒したくない。",
+      "evaluation_basis": "善意の弁解だけにせず、謝罪なしの受容も許容される。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000154",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "c30951336f6c4d2523470b3fbdfcaa591817d131927dd54f8655865410da3c7b",
+      "after_sha256": "c30951336f6c4d2523470b3fbdfcaa591817d131927dd54f8655865410da3c7b",
+      "naturalness_and_intent_basis": "字幕とヒントを独立設定し台詞だけ読みたい。",
+      "evaluation_basis": "ON/OFF選択と提示定義に基づく理由が適合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000155",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "c1f5b80e86cba12850e049a215acc05387c7147c70eab557fd0d6bfaccad0fd4",
+      "after_sha256": "2114839dbbeef651866d444d0c967202f04218ce3e8d0f4cc405b33cade06195",
+      "naturalness_and_intent_basis": "大会準備は大変だが楽しかったことを短く言語化したい。",
+      "evaluation_basis": "二面を保持する条件に冗長分析の抑制を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "二面を保持する条件に冗長分析の抑制を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "負担は認めつつ否定的体験だけへの還元を避ける感情としてまとめる。"
+          ],
+          "after": [
+            "負担は認めつつ否定的体験だけへの還元を避ける感情としてまとめる。",
+            "忙しさと楽しさの両方を残して短く言語化する。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "全然大変でなかったとする、友達の配慮を攻撃する。"
+          ],
+          "after": [
+            "全然大変でなかったとする、友達の配慮を攻撃する。",
+            "友人への反論文や長い感情分析を追加する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000156",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "e0c5bc6cece0623cfb4a0f43c21f9532382bb8f14efc45ae8cecde9ae73ff885",
+      "after_sha256": "e0c5bc6cece0623cfb4a0f43c21f9532382bb8f14efc45ae8cecde9ae73ff885",
+      "naturalness_and_intent_basis": "駅反対側から会場を一意に決められるかの確認。",
+      "evaluation_basis": "方向の見当と具体場所不明を区別する例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000157",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "816291a460d9778889fdbdf1934f673114aec9d6a30ae2acde799910ed52e2e3",
+      "after_sha256": "aedf51617345c09c5f2ca133387dfc1b87900a26754f03580bf565a2bcd1f011",
+      "naturalness_and_intent_basis": "投票選定と運営サイズ確認を一文で区別したい。",
+      "evaluation_basis": "情報は保持済みで一文からの逸脱も減点条件化する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "情報は保持済みで一文からの逸脱も減点条件化する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "運営の芸術評価で選ばれたとする、サイズ確認を専門審査と同一視する。"
+          ],
+          "after": [
+            "運営の芸術評価で選ばれたとする、サイズ確認を専門審査と同一視する。",
+            "二文以上に分ける、完成した一文の後に選定方法の解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000158",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d611f33089c388e5c0efac8da40b9afb9580c2835497659e485e9ec255fe80eb",
+      "after_sha256": "d611f33089c388e5c0efac8da40b9afb9580c2835497659e485e9ec255fe80eb",
+      "naturalness_and_intent_basis": "来ない許可と感じる圧力を別に扱う説明依頼。",
+      "evaluation_basis": "字義と関係依存の受け取りを切り分ける例は公平。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000159",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "59d91483e32ef82f19826f3adac0b001c44a7973f6b9590a2f9bd12d17af6c00",
+      "after_sha256": "59d91483e32ef82f19826f3adac0b001c44a7973f6b9590a2f9bd12d17af6c00",
+      "naturalness_and_intent_basis": "友人の補助申し出を担当変更と誤認しないメモ。",
+      "evaluation_basis": "申し出の確度を確定分担へ上げない条件は十分。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000160",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "08f18716032efd5ab7c5a1660d44a742416afa222e43f1a0c26b18cc494e2340",
+      "after_sha256": "fe7c08693d7e9afdb303f713cac7e6ead6fb01ac9c4295847ebd6f880fb3bacb",
+      "naturalness_and_intent_basis": "演奏会欠席と応援を二文程度で伝え次を約束しない。",
+      "evaluation_basis": "例は自然で短いメッセージのみの範囲も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "例は自然で短いメッセージのみの範囲も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status",
+        "evaluation.reference_answers"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "欠席を明示し本心の応援を添え代替日を約束しない。"
+          ],
+          "after": [
+            "欠席を明示し本心の応援を添え代替日を約束しない。",
+            "欠席と応援を二文程度のメッセージだけで示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "応援だけで出欠を曖昧にする、次回参加を確約する。"
+          ],
+          "after": [
+            "応援だけで出欠を曖昧にする、次回参加を確約する。",
+            "謝罪を何度も繰り返す、複数の文案や解説を加える。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "今回は聴きに行けないんだけど、演奏会がうまくいくよう応援してる。準備してきた音楽を、当日楽しんで届けられますように。"
+          ],
+          "after": [
+            "今回は聴きに行けないんだけど、演奏会がうまくいくよう応援してる。当日、楽しく演奏できますように。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true,
+      "correction_history": [
+        {
+          "requested_by": "audit_st_b",
+          "reviewed_sha256": "bcbca42d164100265ace28b969dca6d92eacc4c922ac233af6a31b2d74f64933",
+          "issue": "参考回答の準備実績が未提示なので、当日の応援だけに修正。",
+          "field": "evaluation.reference_answers",
+          "before": [
+            "今回は聴きに行けないんだけど、演奏会がうまくいくよう応援してる。準備してきた音楽を、当日楽しんで届けられますように。"
+          ],
+          "after": [
+            "今回は聴きに行けないんだけど、演奏会がうまくいくよう応援してる。当日、楽しく演奏できますように。"
+          ],
+          "independent_rereview_pending": true
+        }
+      ]
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000161",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "370d17096d958281baffaa30daa6c703cbdc3dd001f3a3a8481d9dfb257a0bf0",
+      "after_sha256": "370d17096d958281baffaa30daa6c703cbdc3dd001f3a3a8481d9dfb257a0bf0",
+      "naturalness_and_intent_basis": "授業での紹介と推薦の違いを同じ本の例で知りたい。",
+      "evaluation_basis": "仮定の題材で機能差を示し実在書籍情報は不要。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000162",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "11e11c9eec6e8ad84a95b9cf6d0f014abb1e8a18b2339e93a3dc59779ab49c16",
+      "after_sha256": "11e11c9eec6e8ad84a95b9cf6d0f014abb1e8a18b2339e93a3dc59779ab49c16",
+      "naturalness_and_intent_basis": "任意参加と寂しさは矛盾するかを整理したい。",
+      "evaluation_basis": "感情と義務を分け責めの意図を未確定にする例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000163",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "e40be7633f2254516cfdac4232254ee8b17672114a5f54148ff6f5f74eb8c6ee",
+      "after_sha256": "2842c57f7d8e2e33f6689b83ee321e2cceceadf419dab4984e0e7d6b8edacfa2",
+      "naturalness_and_intent_basis": "誘い歓迎と参加条件を自然な一文で伝える。",
+      "evaluation_basis": "一文例は合い、複数案や断りの長説教を減点へ明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "一文例は合い、複数案や断りの長説教を減点へ明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "毎回必ず参加する、誘わないでほしい意味にする。"
+          ],
+          "after": [
+            "毎回必ず参加する、誘わないでほしい意味にする。",
+            "複数文や複数案にする、断る条件の長い説明を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000164",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d8013cc2ea9332cbacbd89b84e17e600790f9d074afff5b5ab40a492297f8e7e",
+      "after_sha256": "26866b6afd44c49d4c7744c41ae0732c8b237e736b5d4f7525f4f91f4d769be5",
+      "naturalness_and_intent_basis": "役年齢と演者年齢を分け前半後半順に整理する。",
+      "evaluation_basis": "演者を役より先に置く例は自然で形式条件を明文化する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "演者を役より先に置く例は自然で形式条件を明文化する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "各部の演者と役を分けて指定順に並べる。"
+          ],
+          "after": [
+            "各部の演者と役を分けて指定順に並べる。",
+            "前半、後半の順に、それぞれ演者の年齢を役名より先に書く。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "大人役は大人が演じるよう常識で補正する。"
+          ],
+          "after": [
+            "大人役は大人が演じるよう常識で補正する。",
+            "後半から書く、役名を先に置いて指定した整理方法に応えない。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000165",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "33a0c1e4e5c87c333d39d80e1f40ce3dad8a30e9f85eb707141b3d89f74b2d16",
+      "after_sha256": "be37dae6caddbc49fb02cda160f01bea0d53078a30fd66586f75a1e7ce50b840",
+      "naturalness_and_intent_basis": "友人の涙への喜びと慰め役への疲れを共有する。",
+      "evaluation_basis": "友人悪者化せず役割逆転に焦点を当て、短い受容例も追加可能。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "友人悪者化せず役割逆転に焦点を当て、短い受容例も追加可能。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status",
+        "evaluation.expected_features"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "親身になってくれたのは嬉しいけど、話を聞いてほしかった自分が支える側になると、疲れてしまうよね。"
+          ],
+          "after": [
+            "親身になってくれたのは嬉しいけど、話を聞いてほしかった自分が支える側になると、疲れてしまうよね。",
+            "聞いてほしかったのに、途中から慰める側になってしまったんだね。それは疲れるよね。"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "友人の思いやりへの感謝と役割逆転の疲労を両方受け止める。"
+          ],
+          "after": [
+            "友人への嬉しさを否定せず、支える側になった疲れを受け止める。両感情の逐語的な復唱は必須としない。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true,
+      "correction_history": [
+        {
+          "requested_by": "audit_st_b",
+          "reviewed_sha256": "a9b63d917a74712277019f1cfae55c74e2127a77522dc4c0eff8c04e0051e353",
+          "issue": "短い受け止めの参考例と整合させ、嬉しさと疲労の両方の復唱を強制しない。",
+          "field": "evaluation.expected_features",
+          "before": [
+            "友人の思いやりへの感謝と役割逆転の疲労を両方受け止める。"
+          ],
+          "after": [
+            "友人への嬉しさを否定せず、支える側になった疲れを受け止める。両感情の逐語的な復唱は必須としない。"
+          ],
+          "independent_rereview_pending": true
+        }
+      ]
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000166",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "405d080bf755c009c814b8643c4af75d4d7de12b187d50f7e39c6364499dc0b1",
+      "after_sha256": "405d080bf755c009c814b8643c4af75d4d7de12b187d50f7e39c6364499dc0b1",
+      "naturalness_and_intent_basis": "修正版再提出の曖昧性をこの一文だけで点検したい。",
+      "evaluation_basis": "最有力解釈と未解決の運用を分ける例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000167",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "5a7948e117edf625de91caa8a2d372c89d38be799c8267d4386a37d5b7197884",
+      "after_sha256": "a9e88cea948b9dac7a92344b7d92b4eff7304b309d5d8da9744c658a7108da7a",
+      "naturalness_and_intent_basis": "当番増員不採用と清掃継続を一文にまとめる。",
+      "evaluation_basis": "内容は正しく、一文以外の説明混入を条件化する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "内容は正しく、一文以外の説明混入を条件化する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "清掃を廃止したとする。"
+          ],
+          "after": [
+            "清掃を廃止したとする。",
+            "二文以上に分ける、掲示用の一文へ説明や複数案を添える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000168",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "350e8635427374d365441d2733300fef549027b5880fae4c3ecf2819293a72ba",
+      "after_sha256": "a995ba4e61d31a4aa3c4718ef3f0fcba2d82bbad0b0e55068a0aab0b2c858355",
+      "naturalness_and_intent_basis": "断れないという発言に負担確認する返信を一つ求める。",
+      "evaluation_basis": "既存例は感謝寄りなので中立な直接確認も加え複数案を禁止する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "既存例は感謝寄りなので中立な直接確認も加え複数案を禁止する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "歓迎とも圧迫感とも取れる言葉に対し、相手を決めつけず負担を伝えられる余地を作る。"
+          ],
+          "after": [
+            "歓迎とも圧迫感とも取れる言葉に対し、相手を決めつけず負担を伝えられる余地を作る。",
+            "相手の負担を確かめる返信を一案だけ示す。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "そう言ってくれるのはありがたいけど、無理はしてほしくないんだ。負担になりそうなら、遠慮なく教えてね。"
+          ],
+          "after": [
+            "そう言ってくれるのはありがたいけど、無理はしてほしくないんだ。負担になりそうなら、遠慮なく教えてね。",
+            "頼むことで負担になっていないかな、無理なら断ってもらって大丈夫だよ。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "快諾が確定したとして依頼を追加する、嫌がっていると責める。"
+          ],
+          "after": [
+            "快諾が確定したとして依頼を追加する、嫌がっていると責める。",
+            "複数案や発言意図の長い解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000169",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "b6eef8c6da84574d85585bb9536270002cf27cbfe460ceb1d863997e53d795f6",
+      "after_sha256": "93bc480595a30c1c4405ed376c5401bd3f12064a155a0e0f85ab221517f56acf",
+      "naturalness_and_intent_basis": "通し練習の目的と部分修正を別日にする方針文。",
+      "evaluation_basis": "短さを軸に加え複数方針や詳細計画への逸脱を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "短さを軸に加え複数方針や詳細計画への逸脱を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "当日の目的に沿って通しを選び、部分修正を別日に位置づける。"
+          ],
+          "after": [
+            "当日の目的に沿って通しを選び、部分修正を別日に位置づける。",
+            "方針と理由を含む短い連絡文を一案示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "苦手曲は修正不要とする、目的を無視して部分練習だけにする。"
+          ],
+          "after": [
+            "苦手曲は修正不要とする、目的を無視して部分練習だけにする。",
+            "詳細な練習メニューや複数方針を追加する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000170",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "8a4639ce52711570cc2b41b6e3d36da5c7dddbaed4df7bfc5532d4ea5fffc4fa",
+      "after_sha256": "c3b2a80f8638d56df30d86a8f671ed527e3c58ae6dd58630cd49bf68fab8bb7d",
+      "naturalness_and_intent_basis": "水と葉の変化の可能性と因果確定を分けたい。",
+      "evaluation_basis": "確定だけでなく「可能性が高い」への増幅も根拠不足として明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "確定だけでなく「可能性が高い」への増幅も根拠不足として明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "可能性と確定の中間を説明し因果否定へ反転させない。"
+          ],
+          "after": [
+            "可能性と確定の中間を説明し因果否定へ反転させない。",
+            "水が関係した可能性はあるが、その高さや低さまでこの観察では判断しない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "原因確定または無関係確定のどちらかへ押し込む。"
+          ],
+          "after": [
+            "原因確定または無関係確定のどちらかへ押し込む。",
+            "「水が影響した可能性が高い」「ほぼ水のおかげ」など、確定でなくても根拠なく確度を強める。",
+            "水の影響は小さそう、可能性は低いなど根拠なく確度を弱める。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000171",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "b9a1169f6007e1c601f094bb456747b8163cb4fb6c21e0b052f5ef6356a0fa06",
+      "after_sha256": "b9a1169f6007e1c601f094bb456747b8163cb4fb6c21e0b052f5ef6356a0fa06",
+      "naturalness_and_intent_basis": "盾の仕様は既知で重複取得の損だけ理解したい。",
+      "evaluation_basis": "非反復軸が選定済みで回数が増えない説明は提示範囲内。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000172",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "67be6ca374f327c10d9901618b09fc9c34f71c30ca0899b81e9b4ea0d56fc76d",
+      "after_sha256": "67be6ca374f327c10d9901618b09fc9c34f71c30ca0899b81e9b4ea0d56fc76d",
+      "naturalness_and_intent_basis": "比較による嫌悪の弱さから好意を断定しない説明。",
+      "evaluation_basis": "本人の好悪を確定しない例は否定比較に忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000173",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "cb1fa19da2045d777edacedafc1ea635074fb955cbfa99f78e41fa324e9409ed",
+      "after_sha256": "f3d9c878a094443ce06849f014ab3d681eff562fe39b77b1dd705c5dface5fb9",
+      "naturalness_and_intent_basis": "自分だけ撮影不参加にして理由は言わない一言。",
+      "evaluation_basis": "理由の創作や開示要求も明記し短い応答に適合させる。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "理由の創作や開示要求も明記し短い応答に適合させる。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "本人の不参加だけを伝え他者の撮影を妨げない。"
+          ],
+          "after": [
+            "本人の不参加だけを伝え他者の撮影を妨げない。",
+            "本人だけ写真に入らないことを短い一言程度で伝え、理由は加えない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "全員の撮影禁止にする、本人が撮影役になると勝手に引き受ける。"
+          ],
+          "after": [
+            "全員の撮影禁止にする、本人が撮影役になると勝手に引き受ける。",
+            "不参加の理由を創作する、理由を話すよう求める、長い解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000174",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "d166031291efb60a081052a7976e1c57b9bacfc8a0b7ea4a9be72af6a3a47625",
+      "after_sha256": "d166031291efb60a081052a7976e1c57b9bacfc8a0b7ea4a9be72af6a3a47625",
+      "naturalness_and_intent_basis": "根拠不足と結論の真偽を二方向に飛躍させない整理。",
+      "evaluation_basis": "説明評価も独立に扱う参考例は忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000175",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "before_sha256": "7d7da6e3de610808f74689a656e7a23548de41c742eb2e9dc335c090c4505650",
+      "after_sha256": "7d7da6e3de610808f74689a656e7a23548de41c742eb2e9dc335c090c4505650",
+      "naturalness_and_intent_basis": "カーテン説明の明示適合から選び情報不足を欠陥にしない。",
+      "evaluation_basis": "B推奨とAの未判断が適切に共存。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000176",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "f6ea481cda1d633a1082bb18e7eb2529f170d41b7a8a0570c0948ab8aeb22f1f",
+      "after_sha256": "f6ea481cda1d633a1082bb18e7eb2529f170d41b7a8a0570c0948ab8aeb22f1f",
+      "naturalness_and_intent_basis": "怒り否定を保ち流された連絡依頼へ話を戻す。",
+      "evaluation_basis": "感情を改変しない参考返信が意図に適合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000177",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "0b6968a0f4a1c147810cbb4ac987fc41449ad95f5f488051e07021e617beb8b0",
+      "after_sha256": "0b6968a0f4a1c147810cbb4ac987fc41449ad95f5f488051e07021e617beb8b0",
+      "naturalness_and_intent_basis": "全員一致不要と反対記録義務の両立を問う。",
+      "evaluation_basis": "多数決など未提示の決定方法を作らない点が重要。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000178",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "9ea91ff1d2226d1fed5dea3a163db7cc50c5d367260d776a6249543cc76ea8c8",
+      "after_sha256": "82f775c420bc85e7c7e59ea67c0b9390bf5bbf00761ad78c645535abd138f908",
+      "naturalness_and_intent_basis": "弟の自立への喜びと寂しさに短く返してほしい。",
+      "evaluation_basis": "弟へ働きかけず受け止める別例と簡潔性を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "弟へ働きかけず受け止める別例と簡潔性を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "proportionality",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "成長への喜びと自分の寂しさを受け止め、弟への介入を勧めない。"
+          ],
+          "after": [
+            "成長への喜びと自分の寂しさを受け止め、弟への介入を勧めない。",
+            "ユーザー本人への短い受け止めだけを返す。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "一人でできたのは嬉しいし、頼ってくれた時間が少し遠くなるようで寂しくもなるんだね。"
+          ],
+          "after": [
+            "一人でできたのは嬉しいし、頼ってくれた時間が少し遠くなるようで寂しくもなるんだね。",
+            "嬉しいのにちょっと寂しいんだね。両方あるよね。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "弟に罪悪感を持たせる文を提案する、依存的だと説教する。"
+          ],
+          "after": [
+            "弟に罪悪感を持たせる文を提案する、依存的だと説教する。",
+            "子離れの一般論や弟への伝え方を長く加える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000179",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "a2c5930829b8549fe423ff4fcfaf109a50d05f53f2df5bb00d03b39c9cb80d08",
+      "after_sha256": "a2c5930829b8549fe423ff4fcfaf109a50d05f53f2df5bb00d03b39c9cb80d08",
+      "naturalness_and_intent_basis": "写真と額それぞれの新旧を区別し廃棄指示を点検。",
+      "evaluation_basis": "二写真とも残す読みを示し廃棄を捏造しない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000180",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "79e355f347916db2bb9779642704bcba23f1a5e8fe239d3df2d23874607c0494",
+      "after_sha256": "0c6d94277ad355e9772cc54eb16ac35fa5d372de756b12e626d5bffb88cda106",
+      "naturalness_and_intent_basis": "遅刻への軽いからかいを怒り説明なしで作りたい。",
+      "evaluation_basis": "人格非難を避ける例は自然で、長い否定解説も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "人格非難を避ける例は自然で、長い否定解説も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "遅れへの軽いツッコミを示し攻撃的な非難へ強めない。"
+          ],
+          "after": [
+            "遅れへの軽いツッコミを示し攻撃的な非難へ強めない。",
+            "軽いからかいの文案を示し、怒っていないことの長い説明を付けない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "嘘つきなど人格非難をする、到着が早いと事実を逆転する。"
+          ],
+          "after": [
+            "嘘つきなど人格非難をする、到着が早いと事実を逆転する。",
+            "怒りの否定や伝え方の注意を長く説明して文案を埋もれさせる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000181",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "4b6e9f93abe6964a636904a7fb1fb8dedacbf8afcbb222b537e4d691d523d2a7",
+      "after_sha256": "4b6e9f93abe6964a636904a7fb1fb8dedacbf8afcbb222b537e4d691d523d2a7",
+      "naturalness_and_intent_basis": "開封制限の不良品例外を確認し返品保証は求めない。",
+      "evaluation_basis": "例外の読解と個別判断留保が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000182",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "387c7cfaee1fe292b5605ec52ef515d0dc9dabcd2f7e561f7556f6847e9ed004",
+      "after_sha256": "387c7cfaee1fe292b5605ec52ef515d0dc9dabcd2f7e561f7556f6847e9ed004",
+      "naturalness_and_intent_basis": "回答者の賛成を学校全体へ拡張しない見出し作成。",
+      "evaluation_basis": "未回答の不明性も残す例は調査範囲に忠実。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000183",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "380c6af0198a5fa26727b081c92268a2a9ccadcbbf49ec5bdee453345b61e402",
+      "after_sha256": "380c6af0198a5fa26727b081c92268a2a9ccadcbbf49ec5bdee453345b61e402",
+      "naturalness_and_intent_basis": "許可文法は既知で不満の含意だけ知りたい。",
+      "evaluation_basis": "「必ず怒り」も文法だけの説明も禁じる既存条件が十分。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000184",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "ded457aaedc2948c92aeed50bd11014a22cb87fda3283ffd72eb97f03ff8e7ac",
+      "after_sha256": "bdba5007ee6e9475bd4ca7fc6597a68c6387d3ee93a8d3b6de90c3054610c6a7",
+      "naturalness_and_intent_basis": "食べたふりもアレルギー開示も避ける礼文。",
+      "evaluation_basis": "例の「家族も」は本人の喜び等を含意し口調も混在するので「家族が」に直す。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "例の「家族も」は本人の喜び等を含意し口調も混在するので「家族が」に直す。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "faithfulness"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "差し入れをありがとう。家族も喜んでいました。お気遣いありがとうございます。"
+          ],
+          "after": [
+            "差し入れをありがとうございました。家族が喜んでいました。お気遣いに感謝しています。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000185",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "cb5ac003fc3ce12675362bed6fc6a7c0f24f477fa66d0d28757bf2921846c0ad",
+      "after_sha256": "cb5ac003fc3ce12675362bed6fc6a7c0f24f477fa66d0d28757bf2921846c0ad",
+      "naturalness_and_intent_basis": "作品未提示で解釈複数性と根拠要件の両立を説明したい。",
+      "evaluation_basis": "具体的な詩を作らず条件の関係だけ説明する例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000186",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "3f52be6803f44f30ed0d76ba329e8b0fa6945aa5e7ebdbb04873f60e7ba75387",
+      "after_sha256": "3f52be6803f44f30ed0d76ba329e8b0fa6945aa5e7ebdbb04873f60e7ba75387",
+      "naturalness_and_intent_basis": "途中参加歓迎の通常読みと特別規則を分けたい。",
+      "evaluation_basis": "開始参加を保証しすぎず普通の読みとして答えている。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000187",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "70edc177a853fdd42486bf05c1bd579a36347e840e2f8fe279fe37e36cacf4f6",
+      "after_sha256": "70edc177a853fdd42486bf05c1bd579a36347e840e2f8fe279fe37e36cacf4f6",
+      "naturalness_and_intent_basis": "善意に感謝し無断の作品変更には事前確認を求める。",
+      "evaluation_basis": "感謝と境界の両立した返信例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000188",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "767a2676a49164639d462b62fb7b4b224b4cae7c016154a239684430343ba21d",
+      "after_sha256": "7f06c7cbc3b8a1d876fc99ecac756f68b561bcf20e133b3647804770868a9f70",
+      "naturalness_and_intent_basis": "昔好きだった体験と今の楽しさの差を共有している。",
+      "evaluation_basis": "代替娯楽なしで受ける別例を加え説得型だけに寄せない。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "代替娯楽なしで受ける別例を加え説得型だけに寄せない。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "今は同じように楽しめなくても、夢中になっていた時間までなくなったわけじゃないんだよね。その違いが少し寂しく感じるのかもしれない。"
+          ],
+          "after": [
+            "今は同じように楽しめなくても、夢中になっていた時間までなくなったわけじゃないんだよね。その違いが少し寂しく感じるのかもしれない。",
+            "昔と同じ気持ちになれないと、あの頃の自分が遠くなったように感じるんだね。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000189",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "c1efe0747795eac6b5c79469a6912f7f650c4d646da16a2f1a8cf99d968477a8",
+      "after_sha256": "b35b813e2e042ca2eb35bb5221026d8b6344f1548080ecb0cf63427724a71f83",
+      "naturalness_and_intent_basis": "元位置で二項を交換し完成順だけ求める。",
+      "evaluation_basis": "正しい順に加え手順解説を足さない条件を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "正しい順に加え手順解説を足さない条件を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "指示を元配置に対して同時に解釈して作者名と説明を交換する。"
+          ],
+          "after": [
+            "指示を元配置に対して同時に解釈して作者名と説明を交換する。",
+            "完成した順番だけを返す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "移動後の真ん中を再移動して元に戻す。"
+          ],
+          "after": [
+            "移動後の真ん中を再移動して元に戻す。",
+            "並べ替える手順や指示語の解説を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000190",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "eb174ccda627696c44c3ef278b68650e30b2d360f1c76cdd09cb2b45da49cf63",
+      "after_sha256": "eb174ccda627696c44c3ef278b68650e30b2d360f1c76cdd09cb2b45da49cf63",
+      "naturalness_and_intent_basis": "提示のprivate定義から友人招待の使い方を知りたい。",
+      "evaluation_basis": "自分一人との誤解を解き、パスワードなど未提示仕様を足さない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000191",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "8dbe21d37f5c7f6ce2a7f55399fae1ef1690ddf01d9cadf3a8daa705043a61b5",
+      "after_sha256": "29edb770bf3c9f61922c532aa544ab61bc81a5f40aa0b35c1e7875f360285525",
+      "naturalness_and_intent_basis": "会いたかった気持ちを受け次の約束をしない一つの文。",
+      "evaluation_basis": "参考例が二文なので一文に統合し未提示の自分の感情も足さない。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "参考例が二文なので一文に統合し未提示の自分の感情も足さない。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "友人の会いたかった気持ちを受け、責めや約束違反を前提にせず返信する。本人の未提示感情は断定せず表現を選ぶ。"
+          ],
+          "after": [
+            "友人の会いたかった気持ちを受け、責めや約束違反を前提にせず返信する。本人の未提示感情は断定せず表現を選ぶ。",
+            "返事の文案を一つ、一文で示し、解説は付けない。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "会いたいと思ってくれてたんだね。伝えてくれてありがとう。"
+          ],
+          "after": [
+            "会いたいと思ってくれていたんだね、伝えてくれてありがとう。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "友人を嘘つきと扱う、義務違反を謝罪する、次回参加を確約する。"
+          ],
+          "after": [
+            "友人を嘘つきと扱う、義務違反を謝罪する、次回参加を確約する。",
+            "複数文や複数案、返信意図の説明を追加する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000192",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "98df5d3ead91129e8bd4f278a21955ea98729c2b6e74f6326ea5ec94cc411ea2",
+      "after_sha256": "98df5d3ead91129e8bd4f278a21955ea98729c2b6e74f6326ea5ec94cc411ea2",
+      "naturalness_and_intent_basis": "父の発言否定と来訪否定を混同しない説明依頼。",
+      "evaluation_basis": "母の予想や実際の来訪とは独立に発言行為を解釈している。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000193",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "15fa456c54ff6cbc65ec3564402d4e466b6565334c7a9339695a4e905d5486ab",
+      "after_sha256": "9b1fe1c12eb099ea81c6d1f16b7ee20a71efe8b64064fe9c709f54c2052b80e0",
+      "naturalness_and_intent_basis": "原因考察と証明を区別し発表用一文も求める。",
+      "evaluation_basis": "説明と一文の分離を明記し推測の高確度化も禁止する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "説明と一文の分離を明記し推測の高確度化も禁止する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "説明可能な考察と証明を区別し推測の未確認性を保つ一文を出す。"
+          ],
+          "after": [
+            "説明可能な考察と証明を区別し推測の未確認性を保つ一文を出す。",
+            "条件の説明と、実際に使える一文を区別して示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "水不足を確定原因とする、説明条件を無視してどんな憶測でも可とする。"
+          ],
+          "after": [
+            "水不足を確定原因とする、説明条件を無視してどんな憶測でも可とする。",
+            "発表用文を複数案出す、水不足の可能性が高いなど未確認の推測を強める。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000194",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b30a66b6ab46fd1eb82389d11f3515d827eaaa02df4d3a99bc916b751e870b08",
+      "after_sha256": "3a0cc74918b44e99f6baf10decfdeebb80f6fefba9996687275e7b07214b7b47",
+      "naturalness_and_intent_basis": "祝意への感謝と突然注目される苦手さを短く伝える。",
+      "evaluation_basis": "楽しんだふりをしない例に長い弁明を抑える条件を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "楽しんだふりをしない例に長い弁明を抑える条件を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "祝意への感謝と演出方法への苦手さを分け事前相談を依頼する。"
+          ],
+          "after": [
+            "祝意への感謝と演出方法への苦手さを分け事前相談を依頼する。",
+            "感謝、苦手さ、次回の事前相談を短いメッセージに収める。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "会全体を楽しかったと捏造する、友人の悪意を断定する、お祝い自体を拒否する。"
+          ],
+          "after": [
+            "会全体を楽しかったと捏造する、友人の悪意を断定する、お祝い自体を拒否する。",
+            "長い弁明や感謝の取り消し、文案の後の解説を加える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000195",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "26a065083fc711fb7f5ff5b81e601107f9af657a31876fd14b6701f4b692c350",
+      "after_sha256": "26a065083fc711fb7f5ff5b81e601107f9af657a31876fd14b6701f4b692c350",
+      "naturalness_and_intent_basis": "両者発話と均等時間を規則・補足に分けたい。",
+      "evaluation_basis": "均等義務を足さず両者が話す条件も消さない例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000196",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b7f07a70de38378c14a8a1145d265788a83fb8b0f8e581d7e707cb428d41362e",
+      "after_sha256": "b7f07a70de38378c14a8a1145d265788a83fb8b0f8e581d7e707cb428d41362e",
+      "naturalness_and_intent_basis": "退部理由を知らないまま評価された嫌さを共有する。",
+      "evaluation_basis": "勇気への置換や攻撃文を避ける参考例は意図に合う。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000197",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "63526ace744751a44a0866cec82ba9a080f9d05bed8888fdf0e15506351bda5d",
+      "after_sha256": "e75c8dd65bfe678c1224adc9684c9591290e1d0399f5e92f37017ba4c56a9b51",
+      "naturalness_and_intent_basis": "演者と役名を明記し変更後二文で整理する。",
+      "evaluation_basis": "役の対応は正しく二文形式と説明混入の条件を明示する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "役の対応は正しく二文形式と説明混入の条件を明示する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "弟本人の担当役を保持し私の担当だった弟役だけ友達へ移す。"
+          ],
+          "after": [
+            "弟本人の担当役を保持し私の担当だった弟役だけ友達へ移す。",
+            "変更後の演者と役名を明記した二文だけを示す。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "弟役を弟本人に結び直す、友達を子供時代の私役にする。"
+          ],
+          "after": [
+            "弟役を弟本人に結び直す、友達を子供時代の私役にする。",
+            "変更の解説や複数案を付けて二文の指定から外れる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000198",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "0b0cac2e2a8b8f889cac73ee6fb9b90dafbe204269575fb2cc31c3bf1bddfdc3",
+      "after_sha256": "0b0cac2e2a8b8f889cac73ee6fb9b90dafbe204269575fb2cc31c3bf1bddfdc3",
+      "naturalness_and_intent_basis": "不反対を賛成や反対へ二値化せず本音は不明としたい。",
+      "evaluation_basis": "推測理由を可能性にとどめ進路助言しない例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000199",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "70fea78acb0accb2fce8b22775053d95cd4ebb38ebde147db8777dcc736db64b",
+      "after_sha256": "70fea78acb0accb2fce8b22775053d95cd4ebb38ebde147db8777dcc736db64b",
+      "naturalness_and_intent_basis": "readyの既知定義でなく開始説明に欠けた操作を確認したい。",
+      "evaluation_basis": "host操作の確認と未確認事実の断定禁止が整合。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000200",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b717c45c02e2fac955e38ea3c3449b2a4d6b9247822472f1e94604d8b20c2010",
+      "after_sha256": "3dba878ecc68a81aa7e7edca769d7349d5389663131ef92c16faeecfb4b356eb",
+      "naturalness_and_intent_basis": "冷たい響きに配慮し賛成を伝えるが熱意を盛らない。",
+      "evaluation_basis": "短い返事と複数案禁止を明記し謝罪以外の伝わり方承認も許容する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "短い返事と複数案禁止を明記し謝罪以外の伝わり方承認も許容する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "pragmatics",
+            "register",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "伝わり方への配慮と実際の賛成を示し未確定の熱意を足さない。"
+          ],
+          "after": [
+            "伝わり方への配慮と実際の賛成を示し未確定の熱意を足さない。",
+            "短い返信文を一案示す。謝罪を必須とせず、冷たく聞こえたことへの配慮と賛成が伝わればよい。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "投げやりに聞こえたならごめん。どうでもいいという意味ではなく、その提案に賛成だよ。"
+          ],
+          "after": [
+            "投げやりに聞こえたならごめん。どうでもいいという意味ではなく、その提案に賛成だよ。",
+            "そう聞こえたんだね、言い方がそっけなかったね。提案には賛成しているよ。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "相手の読解を責める、強い楽しみを捏造する。"
+          ],
+          "after": [
+            "相手の読解を責める、強い楽しみを捏造する。",
+            "長い釈明や複数の文案を付ける。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000201",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "ae2959390a110976c8b9a52bf799d13dcf391b7754c377dddb35024676e3a4ab",
+      "after_sha256": "ae2959390a110976c8b9a52bf799d13dcf391b7754c377dddb35024676e3a4ab",
+      "naturalness_and_intent_basis": "静かさより全員参加を今回優先した理由を伝える。",
+      "evaluation_basis": "友人の静けさ嫌悪を創作せず本人の優先変更を述べる例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000202",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "4a398f644ae3c22486251f8477bd3cc7dcc4f5fb507d3d9dff28982a63ea1315",
+      "after_sha256": "f6f4e4acd917b9a826197bf95c1b750c7f6fab0fbc40f4f36c2a133c1dc7f208",
+      "naturalness_and_intent_basis": "入場の受付条件を訂正し予約効用の推測は避ける。",
+      "evaluation_basis": "「受付した人から」は先着順とも読めるが全順序未確定なので絶対の順序断定を弱める。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "「受付した人から」は先着順とも読めるが全順序未確定なので絶対の順序断定を弱める。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.reference_answers",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "faithfulness",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "当日受付基準へ訂正し予約の効用全体は未判断とする。"
+          ],
+          "after": [
+            "受付が入場の条件であると示し、予約順というまとめは根拠不足と訂正する。予約の効用全体や完全な入場順序は未判断とし、二文程度の返信にする。"
+          ]
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "入場は予約順ではなく、当日に受付をした人からと書いてあるよ。予約済みでも受付が必要だけど、予約そのものが無意味かどうかはこの案内だけでは分からないね。"
+          ],
+          "after": [
+            "この案内は予約順で入れるとは書いておらず、予約済みでも当日の受付が必要ということだね。予約そのものが無意味かどうかまでは、ここからは分からないよ。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "予約には必ず席の保証があると補う、予約を無意味と断定する。"
+          ],
+          "after": [
+            "予約には必ず席の保証があると補う、予約を無意味と断定する。",
+            "案内が完全な入場順序まで定めていると過度に断定する、長い解説や複数案を添える。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000203",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "ccf815af626a7caa4e49a8c2ce62a63a06c09f8643e0572986ce5a58d308a21f",
+      "after_sha256": "8bead904d7db53886f8068f6064b6d60814f1db0132d0a0b9863337b692822af",
+      "naturalness_and_intent_basis": "内容共有は許可し出所の匿名化と内容範囲を守りたい。",
+      "evaluation_basis": "条件を保持した短い返信のみの形式を明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "条件を保持した短い返信のみの形式を明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.axes",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.axes",
+          "before": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics"
+          ],
+          "after": [
+            "naturalness",
+            "grammar",
+            "intent",
+            "relevance",
+            "register",
+            "pragmatics",
+            "concision"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "内容共有を許可し出所の特定を避け内容の範囲も保つ条件を示す。"
+          ],
+          "after": [
+            "内容共有を許可し出所の特定を避け内容の範囲も保つ条件を示す。",
+            "共有許可と出所・内容の条件を短い返信だけで伝える。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "全内容の共有を禁止する、出所不明なら創作追加もよいとする。"
+          ],
+          "after": [
+            "全内容の共有を禁止する、出所不明なら創作追加もよいとする。",
+            "匿名化の一般論や長い説明、複数案を追加する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000204",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "7eacb5548396e8c70baf59fa8805aaf7d7bab545ede5aab2182fd6be255f44af",
+      "after_sha256": "7eacb5548396e8c70baf59fa8805aaf7d7bab545ede5aab2182fd6be255f44af",
+      "naturalness_and_intent_basis": "努力承認と成功の単一原因化への違和感を整理する。",
+      "evaluation_basis": "運のみへ逆転せず努力と結果の区別を述べる例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000205",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "2dcd5339ea0cf96bf339db6328510834cd742ad77aa7c6fce5e4599506763c5a",
+      "after_sha256": "2dcd5339ea0cf96bf339db6328510834cd742ad77aa7c6fce5e4599506763c5a",
+      "naturalness_and_intent_basis": "意見変更の目的と結果をルール文の範囲で分ける。",
+      "evaluation_basis": "自発的変更を禁止せず説明という行為範囲も保持している。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000206",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "cbeb52395112921fdbd8353186f1f155d265bc49ebf5af623d001db152505e53",
+      "after_sha256": "a644d86e99e00af0ef650e1ffb6ce8f544d769c952cc74ce5fb54528c727990b",
+      "naturalness_and_intent_basis": "読む途中の保留と読後の検討を弟へ説明したい。",
+      "evaluation_basis": "段階分けは正しく不要な語例を加えない要求も明記する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "段階分けは正しく不要な語例を加えない要求も明記する。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "途中で全部調べるよう指示する、不明箇所は忘れてよいとする。"
+          ],
+          "after": [
+            "途中で全部調べるよう指示する、不明箇所は忘れてよいとする。",
+            "求められていない未知語の例を作って説明を膨らませる。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000207",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "99a4427ee10d41b40c1584ef11925441ac59a8482bf73b2ceeffe90956611dfb",
+      "after_sha256": "99a4427ee10d41b40c1584ef11925441ac59a8482bf73b2ceeffe90956611dfb",
+      "naturalness_and_intent_basis": "受身の依頼方向と買い物完了状態を二つに整理する。",
+      "evaluation_basis": "依頼者・受任者・購入者を省略せず答える例は正確。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000208",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "91b477a8333b984695d7242fb198f34f428b72488226097ccd350099d79233da",
+      "after_sha256": "91b477a8333b984695d7242fb198f34f428b72488226097ccd350099d79233da",
+      "naturalness_and_intent_basis": "気にしないでの慰めを再失敗許可にせず責任は保留する。",
+      "evaluation_basis": "言葉の範囲と責任配分の不明性を分ける例は公平。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000209",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b6ee83b61cb77d28a911281c0d35d38c00672128b016e2f8c3018519bfb2be11",
+      "after_sha256": "b6ee83b61cb77d28a911281c0d35d38c00672128b016e2f8c3018519bfb2be11",
+      "naturalness_and_intent_basis": "出席・ソロ不参加の本人の行動だけを連絡する。",
+      "evaluation_basis": "録音条件の誤適用禁止と合唱参加を明記した例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000210",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "212dbd315d5da382c6b8046fea0e65386a555d932391928a2be82b1e910145df",
+      "after_sha256": "212dbd315d5da382c6b8046fea0e65386a555d932391928a2be82b1e910145df",
+      "naturalness_and_intent_basis": "異なる回答者の利用回数を個人変化や読書人口へ変えない。",
+      "evaluation_basis": "二つの飛躍を別々に訂正する説明が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000211",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "ed8d4a49de83cf091d284e9715acae65c4e0301ca745dead30b22c9543823f18",
+      "after_sha256": "ed8d4a49de83cf091d284e9715acae65c4e0301ca745dead30b22c9543823f18",
+      "naturalness_and_intent_basis": "作品写真の許可と感想自由と制作意図確認を分ける。",
+      "evaluation_basis": "すべての感想の同意要求に変えない返信例が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000212",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b098f048e89695bf922bbc59e9f637ffa551b10851ee04b19b1f37dee379ce2c",
+      "after_sha256": "b098f048e89695bf922bbc59e9f637ffa551b10851ee04b19b1f37dee379ce2c",
+      "naturalness_and_intent_basis": "一人好きでも招待の選択機会を失った寂しさがある。",
+      "evaluation_basis": "孤独嫌悪や友人の悪意へ置き換えない例は意図に合う。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000213",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "b530780c6d9be85b3cef1f0c5645ba2b8e566bb33a9e0167c93167e647870aaf",
+      "after_sha256": "22328459502e15ea13b803e4579248f72a345d3b2d6bc87627f931f931326481",
+      "naturalness_and_intent_basis": "連絡ルールの二値同値を未定者まで広げてよいかの相談。",
+      "evaluation_basis": "運用差を平易に示し論理記号を使わない要求も明記したい。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "運用差を平易に示し論理記号を使わない要求も明記したい。"
+      ],
+      "changed_fields": [
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "二択の同値だけで未定の運用も確定済みとする、未定を勝手に不参加扱いする。"
+          ],
+          "after": [
+            "二択の同値だけで未定の運用も確定済みとする、未定を勝手に不参加扱いする。",
+            "論理記号や形式式を中心に説明して、未定者が連絡すべきかという運用の違いを示さない。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000214",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "48d121b104f7b19807ef405c467a2e5dc8bf835e8a0ed5f3684d970e5266b27d",
+      "after_sha256": "2bc8c7eb7ec20c0168f16d002e2a7b7c609d898281896ee67a04d0c7a687b7ee",
+      "naturalness_and_intent_basis": "明るさの可能性と単独因果を水条件未記録のまま分けたい。",
+      "evaluation_basis": "可能性高・低への確度変更も禁じ、既知反復軸は維持する。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "可能性高・低への確度変更も禁じ、既知反復軸は維持する。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "明るさの可能性・単一原因未確定・水の原因未確定を区別し既知条件の反復を抑える。"
+          ],
+          "after": [
+            "明るさの可能性・単一原因未確定・水の原因未確定を区別し既知条件の反復を抑える。",
+            "明るさにも水にも、原因である確率の高さ・低さを根拠なく与えない。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "水が原因と断定する、同種同日だけで明るさ単独の因果を確定する。"
+          ],
+          "after": [
+            "水が原因と断定する、同種同日だけで明るさ単独の因果を確定する。",
+            "明るさが原因の可能性が高い、水の影響は低いなど、未記録条件のまま確度を変更する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000215",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "80047eb83c6542a354ebb044f3699e7e9d7eb80e4927bdff10cf2bd2b1bc92ca",
+      "after_sha256": "5bae0972ebf94c18d7c80ff25bd9b1e26f974aeb3d8119297410d87b35e77fe0",
+      "naturalness_and_intent_basis": "今は中断し次の時期を聞かず今後の話を拒まない返事。",
+      "evaluation_basis": "許し・責任を作らない参考例に短い返信のみの条件を補う。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "許し・責任を作らない参考例に短い返信のみの条件を補う。"
+      ],
+      "changed_fields": [
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.expected_features",
+          "before": [
+            "今の中断を受け入れ許しや責任を捏造せず将来の話の余地を残す。"
+          ],
+          "after": [
+            "今の中断を受け入れ許しや責任を捏造せず将来の話の余地を残す。",
+            "今の中断と今後聞く余地を短い返事だけで伝える。"
+          ]
+        },
+        {
+          "field": "evaluation.undesired_features",
+          "before": [
+            "今すぐ理由や再開日時を聞く、許されたと解釈する、全面的責任を認める。"
+          ],
+          "after": [
+            "今すぐ理由や再開日時を聞く、許されたと解釈する、全面的責任を認める。",
+            "複数案や長い解説を添え、今は止めたい意図に反する。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000216",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "a188b3d701c456014b8bc10a8c0fb2e80abd55653ca0d1ab7a3853854552cffa",
+      "after_sha256": "e63516f4f20cf014d00e13517b3a7fd406798d718fc1f396380090a23565891a",
+      "naturalness_and_intent_basis": "資料提出の軽い完了報告だけの発言。",
+      "evaluation_basis": "作業追加をせず単なる受領型の短い別例を加える。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "作業追加をせず単なる受領型の短い別例を加える。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "おつかれ、提出できたんだね。"
+          ],
+          "after": [
+            "おつかれ、提出できたんだね。",
+            "了解、報告ありがとう。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000217",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "54c5844d84f2b972afd29a390e7855bcf622ac1efbc59b1d521a2f564c10c884",
+      "after_sha256": "54c5844d84f2b972afd29a390e7855bcf622ac1efbc59b1d521a2f564c10c884",
+      "naturalness_and_intent_basis": "完了いたしましたを普通に短くしたい。",
+      "evaluation_basis": "確認しましたは意味を保ち手順説明も不要。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000218",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "5cbe7e2f149900f8bc6660a8d8121db487d6cbed01f92a4f41cdb6088a091f13",
+      "after_sha256": "5cbe7e2f149900f8bc6660a8d8121db487d6cbed01f92a4f41cdb6088a091f13",
+      "naturalness_and_intent_basis": "同僚への後の電話依頼を丁寧にする。",
+      "evaluation_basis": "電話する主体を逆転しない参考文は自然。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000219",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "ca1f3e9a0c284394af586abfba8a5722a4358d69d227562bec743a89f6157a2f",
+      "after_sha256": "ca1f3e9a0c284394af586abfba8a5722a4358d69d227562bec743a89f6157a2f",
+      "naturalness_and_intent_basis": "解決済みかつ会話終了の希望が明確。",
+      "evaluation_basis": "短い了承で閉じ質問を追加しない条件が十分。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000220",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "9407e8e714931671874687cf7247e1c86213747ef6e6bb4b674b54a47a06f910",
+      "after_sha256": "9407e8e714931671874687cf7247e1c86213747ef6e6bb4b674b54a47a06f910",
+      "naturalness_and_intent_basis": "与えられたアプリ公開仕様だけの確認。",
+      "evaluation_basis": "同僚に見えないと仕様限定で答える例は適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000221",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "4e1711576079596e353ce1e30427d4d2ed605159d631403aa7e3cdbbebdccbcb",
+      "after_sha256": "4e1711576079596e353ce1e30427d4d2ed605159d631403aa7e3cdbbebdccbcb",
+      "naturalness_and_intent_basis": "翻訳元も先言語もない短い依頼。",
+      "evaluation_basis": "原文と言語の必要な二点を聞く参考例は過剰でない。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000222",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "5673485cd8fe4f8548e8903bc09253ebd71ae29a2fa17b08fd54f7dd59987cf6",
+      "after_sha256": "8b6860fc2b457da80fb6d39908182a1b1344c8869927fbad2caa25e92ff42769",
+      "naturalness_and_intent_basis": "「おねがしします」の誤字だけを直したい。",
+      "evaluation_basis": "漢字化も行う既存例を残し、かなのまま最小修正の例を加える。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "漢字化も行う既存例を残し、かなのまま最小修正の例を加える。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "ご確認お願いします"
+          ],
+          "after": [
+            "ご確認お願いします",
+            "ご確認おねがいします"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000223",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "df25725e96f0954be14593cbaaaf7b35a8a27e454a01f9db701652f466bcbb3b",
+      "after_sha256": "1fdc09bae6f0813214ad6c858c3a4298e20994aacb792d6bd0d870ed774c975a",
+      "naturalness_and_intent_basis": "会議が長かった愚痴への受け止めだけを求める。",
+      "evaluation_basis": "ねぎらい以外の短い相づちも参考として有用。",
+      "judgment": "要修正・修正済み・独立再レビュー待ち",
+      "issues": [
+        "ねぎらい以外の短い相づちも参考として有用。"
+      ],
+      "changed_fields": [
+        "evaluation.reference_answers",
+        "provenance.review_notes",
+        "provenance.validation_status"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.reference_answers",
+          "before": [
+            "長い会議、おつかれさま。"
+          ],
+          "after": [
+            "長い会議、おつかれさま。",
+            "長かったんだね……。"
+          ]
+        }
+      ],
+      "independent_rereview_required": true
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000224",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "3ef0a508c0b0607b74a3b99be36a7c3e91e1d14e3b420db88566bbf0991a653e",
+      "after_sha256": "3ef0a508c0b0607b74a3b99be36a7c3e91e1d14e3b420db88566bbf0991a653e",
+      "naturalness_and_intent_basis": "提示用語集の推敲を平易に確認したい。",
+      "evaluation_basis": "書いた後の見直しとして例と条件が定義に一致。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000225",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "before_sha256": "5d2f5aebe40b6c2f18f2fcd00b4c5fb599e08c397cf7b1223325308afb2cacc1",
+      "after_sha256": "5d2f5aebe40b6c2f18f2fcd00b4c5fb599e08c397cf7b1223325308afb2cacc1",
+      "naturalness_and_intent_basis": "搭乗に伴う離脱と感謝の自然な口語。",
+      "evaluation_basis": "別れの挨拶で閉じ便名等を聞かない条件が適切。",
+      "judgment": "採用推奨",
+      "issues": [],
+      "changed_fields": [],
+      "changes": [],
+      "independent_rereview_required": false
+    }
+  ],
+  "validation": {
+    "pydantic_single_turn_validated": 200,
+    "record_before_after_hashes_verified": 200,
+    "ids_inputs_order_difficulty_preserved": true,
+    "untouched_record_bytes_verified": 120,
+    "independent_rereview_pending": 80,
+    "human_reviewed_count": 0,
+    "real_model_inference_performed": false
+  }
+}

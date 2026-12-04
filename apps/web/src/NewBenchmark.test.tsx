@@ -66,3 +66,20 @@ it('selects fixed Japanese data together with ordinary generators in the same re
   expect(fetch.mock.calls[0][0]).toBe('/api/sets');
   expect(screen.queryByRole('button', { name: /取り込む|登録する/ })).not.toBeInTheDocument();
 });
+
+it('allows 10000 logical Japanese questions and shows actual inference count after freezing', async () => {
+  const japaneseConfig = { ...config, generator_ids: ['japanese.single_turn', 'japanese.multi_turn', 'japanese.minimal_pair', 'japanese.response_selection'], count: 10000 };
+  const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ set_id: 'large', set_hash: 'hash', count: 11500, logical_count: 10000, fixed_count: 11500, dynamic_count: 0, warnings: [], duplicate_stats: {}, sample: [] }) });
+  vi.stubGlobal('fetch', fetch);
+  render(<NewBenchmark registry={registry} models={[model]} presets={[{ id: 'preview-quick-v1', name: 'クイック', description: '', config: japaneseConfig }]} onCreated={vi.fn()} refresh={vi.fn()} onError={vi.fn()}/>);
+  expect(screen.getByLabelText('問題数')).toHaveAttribute('max', '10000');
+  expect(screen.getByText('セット確定後に表示')).toBeVisible();
+  const user = userEvent.setup();
+  await user.click(screen.getByRole('button', { name: '問題セットを確定する' }));
+  await screen.findByRole('heading', { name: '確定した問題セット' });
+  expect(JSON.parse(fetch.mock.calls[0][1].body).count).toBe(10000);
+  expect(screen.getByText('推定リクエスト').nextElementSibling).toHaveTextContent('11500');
+  await user.clear(screen.getByLabelText('問題数'));
+  await user.type(screen.getByLabelText('問題数'), '10001');
+  expect(screen.getByRole('button', { name: '問題セットを確定する' })).toBeDisabled();
+});

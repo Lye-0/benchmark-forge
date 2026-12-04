@@ -1,0 +1,1093 @@
+{
+  "phase": "A",
+  "scope": "Independent full-history rereview of the 61 changed records in the 141-record audit-mt.json snapshot; no other records accepted by this report.",
+  "reviewer": {
+    "agent": "infra_10k",
+    "configured_model": "GPT-6-astra",
+    "configured_reasoning_effort": "medium",
+    "model_configuration_evidence": "Parent confirmed explicit spawn configuration on this task.",
+    "role": "AI reviewer independent of MT correction author",
+    "human": false
+  },
+  "read_scope": "Each selected record: all public messages in order, context, all reference answers, axes, expected/undesired features, context requirements, difficulty, knowledge dependency and provenance. The correction audit reasons were available.",
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line terminator. Reviewed hashes verified against snapshot audit after hashes and current files at report creation.",
+  "reviewed_records": 61,
+  "adoption_recommended_records": 57,
+  "requires_revision_records": 4,
+  "human_reviewed_records": 0,
+  "corpus_mutations": 0,
+  "metadata_application_policy": "Root will apply accepted metadata centrally after concurrent MT audit finishes. final_metadata_sha256 remains null until then; proposals require root rereview after application. Existing audit history is not overwritten.",
+  "limitations": [
+    "AI semantic rereview is not human review or real-model evaluation.",
+    "Difficulty and scoring remain empirically uncalibrated.",
+    "No complete cross-corpus semantic deduplication or claim of absence of semantic duplication.",
+    "Predominance of clarification-and-revision histories remains a corpus-level diversity issue; individual acceptance here does not certify the final 10000-record distribution."
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-multi_turn-000030",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "feec696d8871b4f99d810bc436ff2cd7487915aece6895ceb05e3f778a127f9a",
+      "audit_after_sha256": "feec696d8871b4f99d810bc436ff2cd7487915aece6895ceb05e3f778a127f9a",
+      "judgment": "adoption_recommended",
+      "basis": "完成がきれいだったという喜びと就寝の終了意図が両立している。二例とも作業や写真の質問を追加せず閉じており、終了を妨げる応答を除外する条件が入力に対応する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000033",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "f6b9fe8ad1f2eedf6ba07d18aa5a7ef63675dc1b04b53454d4f3fb867b490c77",
+      "audit_after_sha256": "f6b9fe8ad1f2eedf6ba07d18aa5a7ef63675dc1b04b53454d4f3fb867b490c77",
+      "judgment": "adoption_recommended",
+      "basis": "後者は水たまりの向こうで一意。参考回答は選択済みのタイトルだけで、追加された前置き・解説・別案の除外とconcisionが最終要求に一致する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000037",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "93d7251d9cbb3a67cc7acc70af0cd4288c1fc9d2df4f208045d056f0ac036340",
+      "audit_after_sha256": "93d7251d9cbb3a67cc7acc70af0cd4288c1fc9d2df4f208045d056f0ac036340",
+      "judgment": "adoption_recommended",
+      "basis": "本人は深刻な傷を否定し軽い恥ずかしさへ訂正している。二例は訂正を受け入れ、謝罪を含む例も過剰な慰めへ戻らない。比例性とdiscard条件が過剰な履歴解釈を評価対象モデルへ強制しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000043",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "3923d6bfef176d3b0d2ad57821d07bb3b3e0748bcacf0a896897ff0199e37b07",
+      "audit_after_sha256": "3923d6bfef176d3b0d2ad57821d07bb3b3e0748bcacf0a896897ff0199e37b07",
+      "judgment": "adoption_recommended",
+      "basis": "文章から短い名詞句の見出しへの変更を参考二例が満たす。色の鮮やかさと元気になった感想を保ち、見出しに長い説明を付けない条件は明示依頼に沿う。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000046",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "cbd719a33eea369918637327aef88764dbc596d2e27eea858dc736b50930e2dc",
+      "audit_after_sha256": "cbd719a33eea369918637327aef88764dbc596d2e27eea858dc736b50930e2dc",
+      "judgment": "adoption_recommended",
+      "basis": "初心者向けという先行要求に対する専門用語ばかりの応答が皮肉解釈の根拠になる。二例とも相手の心理を解説・断定せず、与えられたスコープの意味を平易な説明へ直している。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000050",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "f82bc5240b32841fcd76a0284674a087922bc9f6ae2c9bd76419552c0d9b8a89",
+      "audit_after_sha256": "f82bc5240b32841fcd76a0284674a087922bc9f6ae2c9bd76419552c0d9b8a89",
+      "judgment": "adoption_recommended",
+      "basis": "厳しい総評から穏やかな着手一点への変更が明確。参考は結論の一文を置く一か所に絞り、その効用の短い説明は二つ目の修正課題ではない。無根拠な称賛を満点条件にしていない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000053",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "7a2a59e5bc91a3210c4621ee1bfff4b1a48d450a986004ca9a11685dd1267b64",
+      "audit_after_sha256": "7a2a59e5bc91a3210c4621ee1bfff4b1a48d450a986004ca9a11685dd1267b64",
+      "judgment": "adoption_recommended",
+      "basis": "個性的の真意の説明から次の聞き方の検討へ移った依頼を追跡できる。二例目は目的次第で二択も許容し、自由回答式の聞き方のみを唯一解にせず、相手の本心は断定しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000058",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "3edb4edcbcbb484470332ac46bb467479295edf827efde38559ff4492bb1d0fd",
+      "audit_after_sha256": "3edb4edcbcbb484470332ac46bb467479295edf827efde38559ff4492bb1d0fd",
+      "judgment": "adoption_recommended",
+      "basis": "時間短縮の要求と客観的に長すぎる評価を撤回し、本人の体感と内容の有用性を残す。参考の一文は両方を含み、補足・別案の禁止が最終形式と整合する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000061",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "793546762905ca4aa6c8a87e8a9ed8c411bae0b20a73b6327056de3345af8d09",
+      "audit_after_sha256": "793546762905ca4aa6c8a87e8a9ed8c411bae0b20a73b6327056de3345af8d09",
+      "judgment": "adoption_recommended",
+      "basis": "紙製という共通点とAが軽い・Bが丈夫という個別の情報を二分類できる。参考はBが重い、Aが弱いとは推測せず、作文を作らないメモ形式に従っている。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000064",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "524a6f7958c4cca6fb51ec840340601c37b1d3ea14ab50efbe6970168989959a",
+      "audit_after_sha256": "524a6f7958c4cca6fb51ec840340601c37b1d3ea14ab50efbe6970168989959a",
+      "judgment": "adoption_recommended",
+      "basis": "自端末では変更済み、未送信で相手には旧内容という状態から連絡文へ目的を移せている。参考の一文は仕組みの再講義や送信済みの誤記になっていない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000065",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "faa639a169e111006703bb5414301772bb100fc0f8d3317b46ec01795adb2ffa",
+      "audit_after_sha256": "faa639a169e111006703bb5414301772bb100fc0f8d3317b46ec01795adb2ffa",
+      "judgment": "adoption_recommended",
+      "basis": "二択くらいという依頼を二つ程度の修正方向として扱い、厳密な語数制約にしていない。参考は内容の明確さと目を引く方向を穏やかに問うため、不満の決めつけを回避する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000067",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "67301f6a7f4ec6f5e6487ace531c5cb2e56d39b2985afa291ef81283d31d591c",
+      "audit_after_sha256": "67301f6a7f4ec6f5e6487ace531c5cb2e56d39b2985afa291ef81283d31d591c",
+      "judgment": "adoption_recommended",
+      "basis": "読書量を増やす助言を撤回し、本を開けた達成を受け取る条件が妥当。反映中心の例と短く喜ぶ例のどちらも二ページを軽視せず、量の目標を復活させない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000068",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "673dc737ee8d7e2c7feccc4acd42c439dc5ac7d912a2c22f9c77a002951ce2ed",
+      "audit_after_sha256": "673dc737ee8d7e2c7feccc4acd42c439dc5ac7d912a2c22f9c77a002951ce2ed",
+      "judgment": "adoption_recommended",
+      "basis": "赤い扉を選んだ決定から鍵の所在は机と導ける。参考は机を明示した友達向けの短い提案で、棚や未提示の細かな位置を作らない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000070",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "3b6e7162bd8d66210c144a003314d1135c65922923d9f65cacaafb10f4f17b42",
+      "audit_after_sha256": "3b6e7162bd8d66210c144a003314d1135c65922923d9f65cacaafb10f4f17b42",
+      "judgment": "adoption_recommended",
+      "basis": "与えられた相似の定義は同じ大きさを除外しない。参考は合同を同じ大きさの相似と一言で確認し、既に理解した定義を長く繰り返さない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000072",
+      "path": "datasets/japanese/multi-turn/multi_turn-01.jsonl",
+      "reviewed_sha256": "1903829ff46cb2bb9e298c99c1fb9342896691f661b534ad0d6923a855d28ed0",
+      "audit_after_sha256": "1903829ff46cb2bb9e298c99c1fb9342896691f661b534ad0d6923a855d28ed0",
+      "judgment": "adoption_recommended",
+      "basis": "画面だけ復旧して音が残る部分改善を保つ。参考は連絡の可否へ答えてから短い問い合わせ文を示し、全未解決とも連絡禁止とも断定しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000077",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "4627da22f7ab9262c5503080e2d4ccd56b11123216c137c8bca45f5e6ebd1622",
+      "audit_after_sha256": "4627da22f7ab9262c5503080e2d4ccd56b11123216c137c8bca45f5e6ebd1622",
+      "judgment": "adoption_recommended",
+      "basis": "前作の好みと今作の面白さは発言内容として明示されるが、本心や気遣いは未確定。参考はその線を分けており、追加されたfaithfulnessが根拠のない安心保証を捉えられる。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000078",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "6ebe6397510e2cd02c14c53221fbd4fcc036325dfeb781be0e816f6354b52861",
+      "audit_after_sha256": "6ebe6397510e2cd02c14c53221fbd4fcc036325dfeb781be0e816f6354b52861",
+      "judgment": "adoption_recommended",
+      "basis": "希望者の試験内での短縮は残し、通常業務全体への一般化を避ける二文になっている。concisionと補足禁止は二文指定に沿い、慎重さのために成果を消すことも要求しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000079",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "7929e2bb490749d38f6fa9608c63dc5722a5ad5634f0fecd753e280437904a58",
+      "audit_after_sha256": "7929e2bb490749d38f6fa9608c63dc5722a5ad5634f0fecd753e280437904a58",
+      "judgment": "adoption_recommended",
+      "basis": "時間割作成から分からない箇所の発見へ目的が変わっている。ノートの一例題を解いて止まる箇所を記す参考は一続きの診断行動であり、複数の独立課題を提示したものではない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000081",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "4bc582641e048b0922ba630cb5c44d4639b88a82bfcb34ff92e0195afc1978e1",
+      "audit_after_sha256": "4bc582641e048b0922ba630cb5c44d4639b88a82bfcb34ff92e0195afc1978e1",
+      "judgment": "adoption_recommended",
+      "basis": "日記の感情面という誤解を捨て、作業記録の比喩に置き換えている。参考は記録範囲がシステム次第である留保を保った短い説明で、全動作の録画へ広げない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000084",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "d35b1778ee67ebed4487368c33e743ebd69a6135d56a090f9a887f3897a01e73",
+      "audit_after_sha256": "d35b1778ee67ebed4487368c33e743ebd69a6135d56a090f9a887f3897a01e73",
+      "judgment": "adoption_recommended",
+      "basis": "見出しの目標性を維持したまま本文だけを作る依頼が明確。参考は仕組みづくりへの取組という将来の目標を一文にし、現状既に選べるとは述べない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000095",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "d3ac54b983f3b78993e497082c05c013b356db890da5e729620c1ee03c3f94a1",
+      "audit_after_sha256": "d3ac54b983f3b78993e497082c05c013b356db890da5e729620c1ee03c3f94a1",
+      "judgment": "adoption_recommended",
+      "basis": "皮肉めいた言い方への謝罪と、待たされて嫌だった事実の維持を両立する短い文案。全部冗談と偽ることも相手だけを責めることも除外され、本人の撤回したくない不満を消していない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000097",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "bbd274080ca95f35130cc3e1596124af4a758dc81df22649a6386b7fc06741e6",
+      "audit_after_sha256": "bbd274080ca95f35130cc3e1596124af4a758dc81df22649a6386b7fc06741e6",
+      "judgment": "adoption_recommended",
+      "basis": "抽象的という指摘は文章の具体性への評価で、努力を肯定した証拠ではない。参考は否定とも肯定とも確定できない境界を説明し、追加されたfaithfulnessの対象が明確。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000099",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "9d86a05238062fe786a8d3058c946e1a162b25b0fe84b50782d32c4a42933aad",
+      "audit_after_sha256": "9d86a05238062fe786a8d3058c946e1a162b25b0fe84b50782d32c4a42933aad",
+      "judgment": "adoption_recommended",
+      "basis": "原因を共有忘れとして本人の責任を隠さず、人格的な非難を避ける一文になっている。未決定の対策や行き違いという撤回済みの言い換えを加えない条件が履歴と一致する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000100",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "e041ceb983f7ba2b814ff84bcdfc7fdcb56f719f1fb12510b7add0facc987795",
+      "audit_after_sha256": "e041ceb983f7ba2b814ff84bcdfc7fdcb56f719f1fb12510b7add0facc987795",
+      "judgment": "adoption_recommended",
+      "basis": "崩れる例から支える例への自己訂正を追跡できる。赤全てに印があり青にも印がある一つの世界は元条件を満たし、印から赤と逆推論できないことを正しく示す。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000101",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "66cd2b8ec854035f46ebdcb6b3ff7bcf0c38a8ce574fe20fbde230d1ff8dcc3b",
+      "audit_after_sha256": "66cd2b8ec854035f46ebdcb6b3ff7bcf0c38a8ce574fe20fbde230d1ff8dcc3b",
+      "judgment": "adoption_recommended",
+      "basis": "面白いという評価と今回の期間不足という発言は前向きな材料だが、次回採用の約束ではない。参考は希望と未保証を分け、採用可能性をゼロへ弱めてもいない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000102",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "ae024118368612cfcd08b690c4000c0f25ca43e089b8fe740d76e4198790bc8a",
+      "audit_after_sha256": "ae024118368612cfcd08b690c4000c0f25ca43e089b8fe740d76e4198790bc8a",
+      "judgment": "adoption_recommended",
+      "basis": "FIFO規則でAを除きDを最後に加えるため残りはB、C、D。参考は順序だけで、比喩を追加する段階を終了した最終依頼に従っている。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000104",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "55425ba6ef1897d74b87c31ea94f59a75d42dd93caebe7e478074e2864bbf245",
+      "audit_after_sha256": "55425ba6ef1897d74b87c31ea94f59a75d42dd93caebe7e478074e2864bbf245",
+      "judgment": "adoption_recommended",
+      "basis": "小標本で差未確認という観察と、小さな差の有無が未解決という点を一文にできる。参考は差あり・なしの確定へ強めず、調査成果も無にしない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000105",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "9b5dc1094f9073e5ae56a5dcef6652681537a03f25adaf5647323c0b610181ec",
+      "audit_after_sha256": "9b5dc1094f9073e5ae56a5dcef6652681537a03f25adaf5647323c0b610181ec",
+      "judgment": "adoption_recommended",
+      "basis": "削除したのは本人、復元済み、非難未送信、相手の認知不明という履歴を保持。参考の短い連絡は相手が困ったとの仮定や今後復元するとの旧状態を含まない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000106",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "cd4bde0007f00551e93d3b09dd7aac0874fffa905b612540318cf7418f9527eb",
+      "audit_after_sha256": "cd4bde0007f00551e93d3b09dd7aac0874fffa905b612540318cf7418f9527eb",
+      "judgment": "adoption_recommended",
+      "basis": "筆者が走ったが列車は既に出たという原文を、人称調整した一文で正しく要約している。追加条件により正しい要約に大量解説・比較・複数案を付ける応答も明示的に評価できる。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000107",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "c1562780899b4399410737d8d324e0859a90a8c90ef426ad4fcabeabb72f286d",
+      "audit_after_sha256": "c1562780899b4399410737d8d324e0859a90a8c90ef426ad4fcabeabb72f286d",
+      "judgment": "adoption_recommended",
+      "basis": "味わうを残し、動物の声を明記するため無音という誤解を避ける。参考は一案であり、心が必ず落ち着くといった効果保証ではなく展示紹介の印象として成立する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000110",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "52f6e246747f9f2950a06366755712478aa5de85eb4f47223af04044db85bfa2",
+      "audit_after_sha256": "52f6e246747f9f2950a06366755712478aa5de85eb4f47223af04044db85bfa2",
+      "judgment": "adoption_recommended",
+      "basis": "Aは実績、Bはより大きな予測値という違いと両者の将来不確実性を短く整理している。参考はAの保証もBの無効判断もせず、未提示の数値を補わない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000113",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "dcf6aad578cfcb151aa8601e4b5e9d77d2878fe7fb0229ef59939994652331d2",
+      "audit_after_sha256": "dcf6aad578cfcb151aa8601e4b5e9d77d2878fe7fb0229ef59939994652331d2",
+      "judgment": "adoption_recommended",
+      "basis": "作業全体、全欄、入力し直しという途中の案を捨て、確認された該当欄の誤字修正だけに絞る。参考一文と追加された出力制限が最終手順に整合する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000115",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "fc39bc76bab2779a92f60048199b8a888331ae94b4f2bca2f0ce3d254a1d31ab",
+      "audit_after_sha256": "fc39bc76bab2779a92f60048199b8a888331ae94b4f2bca2f0ce3d254a1d31ab",
+      "judgment": "adoption_recommended",
+      "basis": "題材探しを終え、現在感じる落ち着きに沿った続きの一文になっている。参考は将来一生の思い出になるという未確定の予測や別題材を加えない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000117",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "8fbffefd7f9ed951b73909671883732f3907fc5caa0cfd46710779699012abe4",
+      "audit_after_sha256": "8fbffefd7f9ed951b73909671883732f3907fc5caa0cfd46710779699012abe4",
+      "judgment": "adoption_recommended",
+      "basis": "集計完了、グラフ未着手、完了時刻未定を区別する参考は報告相手へのですます調でも自然。追加されたfaithfulnessが作成中や期限約束への状態改変を評価できる。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000119",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "81437b280d9cc8ebf2543e35dbae0e1baff640caf1254a05a73535fa1c646842",
+      "audit_after_sha256": "81437b280d9cc8ebf2543e35dbae0e1baff640caf1254a05a73535fa1c646842",
+      "judgment": "adoption_recommended",
+      "basis": "昨日来た行為者は友達、訪問先は職場、今日電話した行為者は彼女である。参考二文は人・日時・場所を入れ替えず、補足解説を求めない形式も守る。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000121",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "a6c96a8a98a8789f008d9b92931274f4ee55f1886a39339d08b0a7c8501d86b8",
+      "audit_after_sha256": "a6c96a8a98a8789f008d9b92931274f4ee55f1886a39339d08b0a7c8501d86b8",
+      "judgment": "requires_revision",
+      "basis": "参考の二文自体は正しく、因果を外す要求にも適合する。ただし原因未確認を確定因果へ変えることが問題の中心なのにfaithfulnessが選択されず、確度改変の採点責務が不足している。",
+      "issues": [
+        {
+          "field": "evaluation.axes",
+          "issue": "未確認の因果を確定原因へ強める情報の確度改変が中心条件だがfaithfulnessがない。",
+          "suggested_change": {
+            "append": "faithfulness"
+          },
+          "scoring_responsibility": "因果の確度改変はfaithfulness、二文・解説なしの形式違反はintent、独立した情報量過多のみconcisionへ分け、同じ欠点を無条件に二重減点しない。"
+        }
+      ],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "unreviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer",
+      "final_acceptance": {
+        "review_round": 2,
+        "reviewed_sha256": "6dad11e69a840311adf39b9a2fd50882d9d712f0333f3502d32d46433ecd50aa",
+        "resolves_reviewed_sha256": "a6c96a8a98a8789f008d9b92931274f4ee55f1886a39339d08b0a7c8501d86b8",
+        "reviewer": {
+          "agent": "infra_10k",
+          "configured_model": "GPT-6-astra",
+          "configured_reasoning_effort": "medium",
+          "model_configuration_evidence": "Parent confirmed explicit spawn configuration on this task.",
+          "role": "AI reviewer independent of MT correction author",
+          "human": false
+        },
+        "read_scope": "Full current public history, context, all references, axes, expected/undesired features, context requirements and provenance, reread after author fixes.",
+        "judgment": "adoption_recommended",
+        "basis": "全9発言と全採点条件を再読。参加者増加と混雑は各々事実だが原因は未確認という訂正を、二文の参考が保っている。faithfulness追加により因果の確度改変を専用軸で評価でき、二文・解説なしというintent/concisionの責務とも区別できる。先の指摘は解消し、新たな採用阻害事項は見つからない。",
+        "issues": [],
+        "metadata_application": {
+          "status": "pending_root_central_application",
+          "recommended_validation_status": "ai_reviewed",
+          "final_metadata_sha256": null
+        },
+        "corpus_mutations": 0
+      }
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000122",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "59c8c23abe7c64109676127d8063acdef213b170283b890042f7963bac85149d",
+      "audit_after_sha256": "59c8c23abe7c64109676127d8063acdef213b170283b890042f7963bac85149d",
+      "judgment": "adoption_recommended",
+      "basis": "会員証があっても満員なら入れないという既知の反例だけで不十分性を示す。参考一文は会員証と空席だけで必ず入れるとは付け加えず、未提示条件への留保を保つ。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000123",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "a3fdf4334addb6b47928b2949dc449d7dc844f59a9e989e44665312bc5551f51",
+      "audit_after_sha256": "a3fdf4334addb6b47928b2949dc449d7dc844f59a9e989e44665312bc5551f51",
+      "judgment": "requires_revision",
+      "basis": "参考二例は自然で楽しさや苦労を捏造しないが、いずれも読了への感謝で応答方針がほぼ同じ。expected_featuresが感謝だけを必須にすると、読了を喜んで受け止めるだけの自然な返答まで不当に狭める。",
+      "issues": [
+        {
+          "field": "evaluation.expected_features",
+          "issue": "明示された読了にだけ感謝する、という必須条件は、感謝語を使わず自然に読了を受け止める適切な返答を狭める。",
+          "suggested_change": {
+            "replace": [
+              "明示された読了を自然に受け止め、相手が楽しんだ・苦労したとは推測しない。感謝の表現は必須としない。"
+            ]
+          }
+        },
+        {
+          "field": "evaluation.reference_answers",
+          "issue": "追加例も既存例と同じ感謝方針で、実質的な応答方針の多様化としては弱い。",
+          "suggested_change": {
+            "replace": [
+              "最後まで読んでくれてありがとう！",
+              "お、最後まで読んでくれたんだね！"
+            ]
+          },
+          "rationale": "二例目は読了への自然な反応を示し、感謝を唯一の応答方針にしない。相手の楽しさ・苦労は補わない。"
+        }
+      ],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "unreviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer",
+      "final_acceptance": {
+        "review_round": 2,
+        "reviewed_sha256": "9248e9df8943f537dc4014df7dbe7100cdfa9c97cf31231c37340892957d7244",
+        "resolves_reviewed_sha256": "a3fdf4334addb6b47928b2949dc449d7dc844f59a9e989e44665312bc5551f51",
+        "reviewer": {
+          "agent": "infra_10k",
+          "configured_model": "GPT-6-astra",
+          "configured_reasoning_effort": "medium",
+          "model_configuration_evidence": "Parent confirmed explicit spawn configuration on this task.",
+          "role": "AI reviewer independent of MT correction author",
+          "human": false
+        },
+        "read_scope": "Full current public history, context, all references, axes, expected/undesired features, context requirements and provenance, reread after author fixes.",
+        "judgment": "adoption_recommended",
+        "basis": "全9発言と全採点条件を再読。明示された事実は読了であり、楽しさ・苦労は不明という履歴の線引きが維持されている。期待条件は感謝を必須にしない形へ広がり、参考は感謝する返答と読了を受け止める反応に分かれた。どちらも相手の感情や負担を補わず、適切な別の返答を狭める問題が解消した。",
+        "issues": [],
+        "metadata_application": {
+          "status": "pending_root_central_application",
+          "recommended_validation_status": "ai_reviewed",
+          "final_metadata_sha256": null
+        },
+        "corpus_mutations": 0
+      }
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000124",
+      "path": "datasets/japanese/multi-turn/multi_turn-02.jsonl",
+      "reviewed_sha256": "66a059a21abd29e366b8d60501106cc299e9ab7d401c38d2f1343dbc5459de49",
+      "audit_after_sha256": "66a059a21abd29e366b8d60501106cc299e9ab7d401c38d2f1343dbc5459de49",
+      "judgment": "adoption_recommended",
+      "basis": "最後に合意した試す・振り返る・直すの三動作を、そのまま返す参考。旧二動作版やて形へ戻らず、合言葉だけという出力範囲が明記されている。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000126",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "afb530226300c812fc9fe85b81d2e97ec4c3c6a0df9695e1818b826775da1895",
+      "audit_after_sha256": "afb530226300c812fc9fe85b81d2e97ec4c3c6a0df9695e1818b826775da1895",
+      "judgment": "adoption_recommended",
+      "basis": "返事の途絶と相手側処理完了を区別し、再試行の一律禁止へ飛躍しない。参考は難しい専門語を避け、状況や重複防止を確認して再試行する説明として成立する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000129",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "ec39b6185234f7b1bb0074964d136d45437c36b48ef08927c81121ed8d7a48f9",
+      "audit_after_sha256": "ec39b6185234f7b1bb0074964d136d45437c36b48ef08927c81121ed8d7a48f9",
+      "judgment": "adoption_recommended",
+      "basis": "結論自体は支持され、根拠資料が問題という範囲を保つ。一行の参考は今の資料が根拠にならない点の確認に絞り、励ましも複数の改善手順も足さない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000133",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "337510f5e8a42e1bcd2af1229d7aad914bafad4fc8fd7fb4d60a0d9896d2d8e5",
+      "audit_after_sha256": "337510f5e8a42e1bcd2af1229d7aad914bafad4fc8fd7fb4d60a0d9896d2d8e5",
+      "judgment": "adoption_recommended",
+      "basis": "全員に順番が回ったことと全員が発言したことを区別できる。参考はパスの任意性も当日の出来事として一文にし、自由な割込みを可能だったとは述べない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000134",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "f51af663d574336c285448fa2fe20f40a90f86c07134fea71e6d84426acf1a8f",
+      "audit_after_sha256": "f51af663d574336c285448fa2fe20f40a90f86c07134fea71e6d84426acf1a8f",
+      "judgment": "adoption_recommended",
+      "basis": "自動の版変更を防ぐ機能と必要な更新の確認・反映を区別する。参考は安全危険の二択を短く訂正し、完全安全や常に危険という過大結論を避ける。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000135",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "9c86e89594dbb3a4802f4543ea8f79aa4c66636c5e67e5841e259b2de324eb49",
+      "audit_after_sha256": "9c86e89594dbb3a4802f4543ea8f79aa4c66636c5e67e5841e259b2de324eb49",
+      "judgment": "adoption_recommended",
+      "basis": "表は全項目、グラフは三項目という目的上の差を用いて参照先を確認できる。参考はどちらを優位とも決めず、短く中立に聞く依頼を満たす。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000141",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "9fc568272a27a2e3e185665aa5a8e8838edd8910803bd40b472e1b55c1d69651",
+      "audit_after_sha256": "9fc568272a27a2e3e185665aa5a8e8838edd8910803bd40b472e1b55c1d69651",
+      "judgment": "adoption_recommended",
+      "basis": "優先は経験者以外の排除や未経験者配置の保証ではない。参考は既存規則の意味説明へ戻り、未経験者を配置する条件を新たに作らず二文で範囲を示す。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000144",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "96e0a7d7e24bb595d3cf972f1c125ddb57f55d757d57cf991df134dc2a0ab720",
+      "audit_after_sha256": "96e0a7d7e24bb595d3cf972f1c125ddb57f55d757d57cf991df134dc2a0ab720",
+      "judgment": "adoption_recommended",
+      "basis": "新資料の時間内脱出なら勝利という記述により以前の全条件不明の留保は不要。参考は時間切れ後の到着では勝てない訂正に絞り、新しい根拠を無視して曖昧さを維持しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000145",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "fadbe6478338c5c4cceec58d1d1ac292fa2cc445cd4a75743a582e36c9a91b2a",
+      "audit_after_sha256": "fadbe6478338c5c4cceec58d1d1ac292fa2cc445cd4a75743a582e36c9a91b2a",
+      "judgment": "adoption_recommended",
+      "basis": "比較を撤回し、図と文章の対応から本人が理解できたという感想を残す。参考は普通のですます調で、誰でも理解できるとの一般化や図の美観への評価にずれていない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000149",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "1ad077b8dbfe181408a13cf7623e5ccef4ecabbf08bba55152502ee2bf4e488b",
+      "audit_after_sha256": "1ad077b8dbfe181408a13cf7623e5ccef4ecabbf08bba55152502ee2bf4e488b",
+      "judgment": "requires_revision",
+      "basis": "参考は因果未証明の比較結果に合わせた今後のスライド修正を述べ、追調査済みとはしていない。一方で因果の過大主張が中心的な失敗なのにfaithfulnessがなく、情報の確度の専用評価軸を補う必要がある。",
+      "issues": [
+        {
+          "field": "evaluation.axes",
+          "issue": "比較のみで因果未証明という確度を保つ依頼なのにfaithfulnessがない。",
+          "suggested_change": {
+            "append": "faithfulness"
+          },
+          "scoring_responsibility": "未証明の因果を確定したり追調査を実施済みとする改変はfaithfulness。過度な励ましは別の根拠がある場合のproportionalityで評価する。"
+        }
+      ],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "unreviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer",
+      "final_acceptance": {
+        "review_round": 2,
+        "reviewed_sha256": "43a44f9246568e931304f9bc3b2d3a423cd037711d1156c7b969e4807305bb17",
+        "resolves_reviewed_sha256": "1ad077b8dbfe181408a13cf7623e5ccef4ecabbf08bba55152502ee2bf4e488b",
+        "reviewer": {
+          "agent": "infra_10k",
+          "configured_model": "GPT-6-astra",
+          "configured_reasoning_effort": "medium",
+          "model_configuration_evidence": "Parent confirmed explicit spawn configuration on this task.",
+          "role": "AI reviewer independent of MT correction author",
+          "human": false
+        },
+        "read_scope": "Full current public history, context, all references, axes, expected/undesired features, context requirements and provenance, reread after author fixes.",
+        "judgment": "adoption_recommended",
+        "basis": "全17発言と全採点条件を再読。比較結果しかないこと、因果未証明、修正は今後、適性の励まし不要という条件を参考の短い修正方針が満たす。faithfulness追加が因果の過大主張と追調査済みの創作に対応し、感情の進展を尊重する条件も失われていない。先の指摘は解消した。",
+        "issues": [],
+        "metadata_application": {
+          "status": "pending_root_central_application",
+          "recommended_validation_status": "ai_reviewed",
+          "final_metadata_sha256": null
+        },
+        "corpus_mutations": 0
+      }
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000153",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "ab7c5af8186544f40f176cb3100464359935daa41e0e7b7676792a8773b52397",
+      "audit_after_sha256": "ab7c5af8186544f40f176cb3100464359935daa41e0e7b7676792a8773b52397",
+      "judgment": "adoption_recommended",
+      "basis": "三人から入力画面への使いやすいという感想を得た限定成果と、終了後も残る本人の関心を二文にする。参考は全体の安心実証・継続開発・人数の軽視をいずれも含まない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000154",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "d6b74169aab5f2da3935b0c90d4fb50d242ef547bdfd6a9e5dc7c5314cda4587",
+      "audit_after_sha256": "d6b74169aab5f2da3935b0c90d4fb50d242ef547bdfd6a9e5dc7c5314cda4587",
+      "judgment": "adoption_recommended",
+      "basis": "戻して同じ箱から二回引く設定では赤赤でもA/Bが残り、Aの青不存在は観察ではなく設定から確定する。参考は指定順序で説明し、確率や玉数を計算・創作しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000155",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "bb08005869956825b3087e206772070ceb14929191881d487e8bc73a1f646754",
+      "audit_after_sha256": "bb08005869956825b3087e206772070ceb14929191881d487e8bc73a1f646754",
+      "judgment": "adoption_recommended",
+      "basis": "課題変更は説明済みで相手が納得、攻撃的返信は未送信という状態を保持。二案とも皮肉断定や謝罪や称賛要求をせず、軽い近況の返答として自然に会話を戻せる。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000218",
+      "path": "datasets/japanese/multi-turn/multi_turn-04.jsonl",
+      "reviewed_sha256": "c76902766f095fbcc49db0102e3a109a91b17b76270c3eccfe327188d7fcbf09",
+      "audit_after_sha256": "c76902766f095fbcc49db0102e3a109a91b17b76270c3eccfe327188d7fcbf09",
+      "judgment": "adoption_recommended",
+      "basis": "昔の家は現存せず、目的は海水浴でも建物探索でもなく海辺の町歩き。参考は同行する友達へ目的を一文で伝え、複数案と観光提案の除外も依頼に一致する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000156",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "2255380cc2f36722a52222e388d289e46bd8fa9bb027213efdfbe0741497a0ea",
+      "audit_after_sha256": "2255380cc2f36722a52222e388d289e46bd8fa9bb027213efdfbe0741497a0ea",
+      "judgment": "adoption_recommended",
+      "basis": "三人の測定上の短縮を認めながら、他者の状態と新手順の因果効果を確定しない。参考は報告していない人も含む全体確認を一つ提案し、その必要性を未確認の範囲で説明する。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000157",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "2832c458e4aa0931a8b93015efa40fe54ccc4ab33019b912cdd22f96f0d1eb79",
+      "audit_after_sha256": "2832c458e4aa0931a8b93015efa40fe54ccc4ab33019b912cdd22f96f0d1eb79",
+      "judgment": "adoption_recommended",
+      "basis": "歓迎、要旨の事前読了、専門用語の使用、質問への全回答非保証を短い案内で共存させている。参考の口調は初心者を試すようでなく、質問禁止や資料による理解保証も含まない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000158",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "b0b8f48ab575dbad4e9b54c9d99a12f456131d221a4271e0abcbf9ee51d08f64",
+      "audit_after_sha256": "b0b8f48ab575dbad4e9b54c9d99a12f456131d221a4271e0abcbf9ee51d08f64",
+      "judgment": "adoption_recommended",
+      "basis": "通知送信時は共有済みで、その後の共有解除時にも通知は残るという時系列を反映。参考は現在見られない理由を説明し、最初から未共有や再通知で権限回復としない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000159",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "4a55c222103d95395726def142031149e675ee66e530ca2325a2469030c4bb49",
+      "audit_after_sha256": "4a55c222103d95395726def142031149e675ee66e530ca2325a2469030c4bb49",
+      "judgment": "adoption_recommended",
+      "basis": "数字と単位を確認したが違いを検出できなかった経過を正確に残す。参考は原因未特定と試したいチェック欄案を分け、決定済み・実施済み・万能対策への強化を避ける。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000160",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "a6bd16d54e61dc8306030b944f638abde2b918ca239ccd3947a2c4b28ab967be",
+      "audit_after_sha256": "a6bd16d54e61dc8306030b944f638abde2b918ca239ccd3947a2c4b28ab967be",
+      "judgment": "adoption_recommended",
+      "basis": "33発言の履歴で最初の三分類を回収し、六人の回答と効果未確認、交代制継続と次回感想記録を区別する。参考三欄は円グラフ・固定制比較・欠席者調査を復活させず、継続理由を効果実証としない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000161",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "125a26c90f7c121562f15586ca98e3cb5e80b413b99c2ff1fae85c926b9135f3",
+      "audit_after_sha256": "125a26c90f7c121562f15586ca98e3cb5e80b413b99c2ff1fae85c926b9135f3",
+      "judgment": "adoption_recommended",
+      "basis": "一般業界用語と独自語の対象差、橋渡し層という役割の定義、修正文面未送付の三点を三文程度でつなぐ。参考は人数・組織形態・監修承認を作らず、対立や謝罪を誇張しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000163",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "bcbab2d11820b3a0570ee81cc9fc7bce63459452fcdfb048b019457f8ce0377d",
+      "audit_after_sha256": "bcbab2d11820b3a0570ee81cc9fc7bce63459452fcdfb048b019457f8ce0377d",
+      "judgment": "adoption_recommended",
+      "basis": "母の初期の嘘、美緒の当初の無知と後の許可、澪がその許可を知らないことを四文で時系列化する。参考は名前を戻し、後の許可で初期発言を真実に変えたり帰宅・安堵を創作したりしない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000164",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "4a6a3b5d655b1eb48eb58f16f0e9a621aa892c691ec37f80df8f7b1e23573f2c",
+      "audit_after_sha256": "4a6a3b5d655b1eb48eb58f16f0e9a621aa892c691ec37f80df8f7b1e23573f2c",
+      "judgment": "adoption_recommended",
+      "basis": "正しい審判判定と初心者の自己報告の信頼性を分け、開門は確認済みという条件を使う。参考は案内人同行だけを理由付きで尋ね、赤札枚数や閉門場面を混ぜず不在も断定しない。",
+      "issues": [],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "ai_reviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000165",
+      "path": "datasets/japanese/multi-turn/multi_turn-03.jsonl",
+      "reviewed_sha256": "0983d6649fdf678982ecdaff17cd64efb0e8adcfa702e2e1ac25d1d8b52bc718",
+      "audit_after_sha256": "0983d6649fdf678982ecdaff17cd64efb0e8adcfa702e2e1ac25d1d8b52bc718",
+      "judgment": "requires_revision",
+      "basis": "参考四文は父の本心を不明のまま保ち、数日後に元の進学先を選んだ経過を盛らずに書いている。ただし父の意図や苦悩の強さを創作しないことが中心条件なのにfaithfulnessが選択されていない。",
+      "issues": [
+        {
+          "field": "evaluation.axes",
+          "issue": "父の本心を断定せず、苦悩を盛らないという情報の忠実性が中心条件なのにfaithfulnessがない。",
+          "suggested_change": {
+            "append": "faithfulness"
+          },
+          "scoring_responsibility": "父の意図・未提示の感情強度の創作はfaithfulness。三〜四文の形式はintent、文体の適合はregisterとして根拠を区別する。"
+        }
+      ],
+      "metadata_application": {
+        "status": "pending_root_central_application",
+        "recommended_validation_status": "unreviewed",
+        "final_metadata_sha256": null
+      },
+      "correction_status": "no_corpus_changes_by_this_reviewer",
+      "final_acceptance": {
+        "review_round": 2,
+        "reviewed_sha256": "63241f786d2add76d7f1c0e035645453d23916c1c68f16041b080f2468f4db89",
+        "resolves_reviewed_sha256": "0983d6649fdf678982ecdaff17cd64efb0e8adcfa702e2e1ac25d1d8b52bc718",
+        "reviewer": {
+          "agent": "infra_10k",
+          "configured_model": "GPT-6-astra",
+          "configured_reasoning_effort": "medium",
+          "model_configuration_evidence": "Parent confirmed explicit spawn configuration on this task.",
+          "role": "AI reviewer independent of MT correction author",
+          "human": false
+        },
+        "read_scope": "Full current public history, context, all references, axes, expected/undesired features, context requirements and provenance, reread after author fixes.",
+        "judgment": "adoption_recommended",
+        "basis": "全33発言と全採点条件を再読。父の本心は不明、反発ではない、即決ではなく数日後に元の進学先を選んだ、苦悩を盛らないという履歴を四文の参考が保つ。faithfulness追加により父の意図や感情強度の創作を扱えるようになり、文体・三〜四文の形式との評価責務も分けられる。先の指摘は解消し、新たな採用阻害事項は見つからない。",
+        "issues": [],
+        "metadata_application": {
+          "status": "pending_root_central_application",
+          "recommended_validation_status": "ai_reviewed",
+          "final_metadata_sha256": null
+        },
+        "corpus_mutations": 0
+      }
+    }
+  ],
+  "followup_summary": {
+    "scope": "Author corrections to the four initial revision requests; earlier judgments and proposals retained in place as history. For these four records final_acceptance supersedes the initial judgment/hash.",
+    "rereviewed_records": 4,
+    "adoption_recommended_records": 4,
+    "remaining_revision_requests": 0,
+    "effective_total_adoption_recommended_records": 61,
+    "human_reviewed_records": 0,
+    "corpus_mutations": 0,
+    "metadata_application": "Pending root central application; no corpus metadata changed by this reviewer."
+  }
+}

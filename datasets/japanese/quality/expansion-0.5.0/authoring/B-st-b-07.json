@@ -1,0 +1,303 @@
+{
+  "batch_id": "B-st-b-07",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-000751",
+      "authored_hash": "d82506152f51310d78dbfed8f96b64d1df5e408d4025c7d7a05690bde1499f13",
+      "topic": "挨拶と口調の希望",
+      "purpose": "気軽な会話の入り口",
+      "style": "短い口語",
+      "relationship": "気軽な相手",
+      "structure": "挨拶に添えた普通体希望",
+      "difficulty_basis": "口調希望が明示された低難度。",
+      "author_self_check": "意味重複を避け全面置換。明示情報を超える行為や状態は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000752",
+      "authored_hash": "1216a00e69b20019b4db2d50a0f06b3e9eda22db8207bfd52529438ecdc797c5",
+      "topic": "家族の送迎",
+      "purpose": "質問者の役割誤読を修正",
+      "style": "引用を含む相談",
+      "relationship": "家族の発話を読む相手",
+      "structure": "目的語と省略疑問の話者交代",
+      "difficulty_basis": "短い引用で迎える側と迎えられる側を分ける。",
+      "author_self_check": "母の最初の発話が往路か復路か未確定なので具体行程を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000753",
+      "authored_hash": "8c2498405f5833b9e504254314e04187223661d7b5e3e524047438e84925f6ce",
+      "topic": "接客後の辞退",
+      "purpose": "感謝と判断を伝える",
+      "style": "自然な丁寧語",
+      "relationship": "客から店員",
+      "structure": "労力への礼と購入意思の分離",
+      "difficulty_basis": "二つの明示目的を簡潔に満たす課題。",
+      "author_self_check": "断る理由や次回来店予定は不要。"
+    },
+    {
+      "id": "ja-conversation-st-000754",
+      "authored_hash": "cd95f9a789401a64476fc2319810592763c6a8f1b6c940a16a5f44963493e698",
+      "topic": "資源回収の掲示",
+      "purpose": "伝達の優先順位を反映",
+      "style": "掲示文の相談",
+      "relationship": "自治会から住民",
+      "structure": "見出しの焦点と本文の補完",
+      "difficulty_basis": "情報全体の保持と強調対象の選択を両立する。",
+      "author_self_check": "回収時刻や場所を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000755",
+      "authored_hash": "7f4d96c03b2786d3f8eb8747b66718fffcd7497720421a1a0562072489181b3f",
+      "topic": "久しぶりの再会の言葉",
+      "purpose": "褒め言葉にも残る違和感共有",
+      "style": "独り言に近い普通体",
+      "relationship": "傾聴相手",
+      "structure": "話者の意図理解と受け手の感情のずれ",
+      "difficulty_basis": "悪意の否定を尊重しつつ違和感を無効化しない。",
+      "author_self_check": "変化の内容や努力の成果は推定しない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "引っかかりを受ける方法に加え、本人の変化について語る余地を開く質問が成立。親戚の意図を詮索せず、変化の内容や努力の成果を作らない。",
+        "strategies": [
+          "見え方のずれを受け止める",
+          "本人が感じる変化を尋ねる"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000756",
+      "authored_hash": "4addd71e7ea8f2b6f2e3c6bc7fa8b3e2e5892d9cf7815e85d47a82233332a5d3",
+      "topic": "移動中の打ち間違い",
+      "purpose": "一か所の脱字修正",
+      "style": "急いだチャット",
+      "relationship": "グループ仲間",
+      "structure": "促音抜けのみの校正",
+      "difficulty_basis": "修正箇所は局所的で意味補完も容易。",
+      "author_self_check": "前の欠席連絡の省略復元とは異なり局所誤字だけ。類似候補は別途確認。"
+    },
+    {
+      "id": "ja-conversation-st-000757",
+      "authored_hash": "6412d95f758b97571fad34c872bfd4e399a8a9a19ca64d2e64619311168d0489",
+      "topic": "名詞修飾の範囲",
+      "purpose": "主解釈と意図の未確定を分け改稿",
+      "style": "短文の意味相談",
+      "relationship": "文章を読む相手",
+      "structure": "古いの修飾先と昔からの慣用義",
+      "difficulty_basis": "同じ曖昧さでも均等確率とせず自然な読みを保持する。",
+      "author_self_check": "友人本人が古いという字義的説明にしない。"
+    },
+    {
+      "id": "ja-conversation-st-000758",
+      "authored_hash": "ccd25061111ef328836052ed655a2b0f0c223db5882dce2598cf190df82ff0f5",
+      "topic": "空き箱を畳む",
+      "purpose": "片づけ後の見え方の冗談",
+      "style": "普通体・擬人化",
+      "relationship": "雑談相手",
+      "structure": "箱を居住者のように扱う小さな笑い",
+      "difficulty_basis": "変化と冗談が直接分かる低難度。",
+      "author_self_check": "意味重複を避け全面置換。明示情報を超える行為や状態は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000759",
+      "authored_hash": "541a671c1c84dc8667e5bc2bdd7d206219c391587030ca95d2c1e18a86a33afa",
+      "topic": "会議の保留比喩",
+      "purpose": "保留と却下と再開保証の区別",
+      "style": "口語で意味を質問",
+      "relationship": "会議参加者",
+      "structure": "比喩の行為と時間的含意",
+      "difficulty_basis": "一時保留を再開の確約に強めない。",
+      "author_self_check": "実際の会議ルールは未提示。"
+    },
+    {
+      "id": "ja-conversation-st-000760",
+      "authored_hash": "fae18060b91b22b63757ca61369fa34dd9944cd1cc23a0ebb634dc2fc8265d4b",
+      "topic": "箱の再利用案内",
+      "purpose": "条件を失わず短文化",
+      "style": "案内文",
+      "relationship": "受付から利用者",
+      "structure": "説明の重複を除き条件と行動を統合",
+      "difficulty_basis": "一文制約と濡れ箱除外を同時に保持する。",
+      "author_self_check": "乾かせば再利用できるかは追加しない。"
+    },
+    {
+      "id": "ja-conversation-st-000761",
+      "authored_hash": "87f1018139460a10b7f0522cce34c6b78bac51857c14820d9c98975c7c8563db",
+      "topic": "練習中の姿勢変更",
+      "purpose": "参加条件への誤った波及を訂正",
+      "style": "案内文の相談",
+      "relationship": "主催者から参加者",
+      "structure": "方法の緩和と対象者の不変",
+      "difficulty_basis": "姿勢選択と参加可否という異なる制約を分離する。",
+      "author_self_check": "全員参加必須という出欠義務は加えない。"
+    },
+    {
+      "id": "ja-conversation-st-000762",
+      "authored_hash": "a960e127c8d80a3a73809f2c50cacbae7316881ec87675f7901684c7b7156fba",
+      "topic": "番組の完結",
+      "purpose": "満足と余韻を共有",
+      "style": "普通体",
+      "relationship": "傾聴相手",
+      "structure": "肯定評価と喪失感の両立",
+      "difficulty_basis": "感情が明示されるので推論負荷は高くない。",
+      "author_self_check": "実際の結末内容や視聴歴を補わない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "満足と寂しさの両立を説明する方法に加え、代替番組を探さず今見終えた作品の感想を任意に聞く方法が成立。満足したから寂しいという因果は追加しない。",
+        "strategies": [
+          "二つの気持ちの両立を示す",
+          "代替探しをせず作品の感想を任意に聞く"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000763",
+      "authored_hash": "264242b3cdaf7ecb541534455f84c376214e1a08208928be8b6d9e58cb8ef795",
+      "topic": "疲労の口語誇張",
+      "purpose": "比喩の誤解修復と感謝",
+      "style": "くだけたチャット",
+      "relationship": "友人間",
+      "structure": "終わったの誇張を字義から戻す",
+      "difficulty_basis": "否定だけで冷たくならず心配への反応を両立する。",
+      "author_self_check": "本文の負傷否定以外の健康保証を加えない。"
+    },
+    {
+      "id": "ja-conversation-st-000764",
+      "authored_hash": "31c8276e6321aa5f066b555f34de896cabf8b765f5415912ff170940d80d06ba",
+      "topic": "期限が曖昧な依頼",
+      "purpose": "予定調整のための照会文",
+      "style": "丁寧な連絡文",
+      "relationship": "依頼先へ確認する人",
+      "structure": "催促ではなく日程情報の依頼",
+      "difficulty_basis": "理由と質問を一文にまとめる通常難度。",
+      "author_self_check": "相手がすでに遅れているとはしない。"
+    },
+    {
+      "id": "ja-conversation-st-000765",
+      "authored_hash": "5c0f9bf717749e7078d455772265bb6a8b6597968425b3d1e0fbe3d5e6253cd1",
+      "topic": "家族への操作案内",
+      "purpose": "対等さを保つ言い方調整",
+      "style": "家族向け普通体",
+      "relationship": "孫から祖父",
+      "structure": "敬体以外でも礼節を保てる案内",
+      "difficulty_basis": "丁寧さを形式敬語だけで評価しない。",
+      "author_self_check": "年齢による能力の決めつけは不要。"
+    },
+    {
+      "id": "ja-conversation-st-000766",
+      "authored_hash": "c355a36328bd5716c6524dbf152ccc58452a59316822c2d3137b9e51c151fef4",
+      "topic": "家事とラジオ",
+      "purpose": "作業後の小休止共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "二つの並行行為の片方だけ完了",
+      "difficulty_basis": "完了対象を読み取るが明瞭な日常報告。",
+      "author_self_check": "リラックスできる可能性以上の気分を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000767",
+      "authored_hash": "06d0574544c005d5fe9b4aaede1c1400942b4c114e368b85ccb01290950431bc",
+      "topic": "提案の根拠への異論",
+      "purpose": "賛成範囲を保ち全称断定を検討",
+      "style": "協働的な社内文",
+      "relationship": "同僚間",
+      "structure": "結論と支持説明の部分的不同意",
+      "difficulty_basis": "否定の対象を狭く保ち反対側の断定にも飛ばない。",
+      "author_self_check": "実際の利用者調査を捏造しない。"
+    },
+    {
+      "id": "ja-conversation-st-000768",
+      "authored_hash": "0112a38575a929da01c8e559c784489890ca93c736a37dd863533722585ae49a",
+      "topic": "訂正の続く案内",
+      "purpose": "皮肉の評価対象を読む",
+      "style": "口語の引用",
+      "relationship": "友人の発言を読む相手",
+      "structure": "肯定形と不安定な説明状況の衝突",
+      "difficulty_basis": "字面に逆らう主解釈と感情推測の限界を両立する。",
+      "author_self_check": "訂正内容自体の正誤は未提示。"
+    },
+    {
+      "id": "ja-conversation-st-000769",
+      "authored_hash": "684c6364232f2e45b8605a0bee786a572673c889fdeb5d5bf032f810df5aa229",
+      "topic": "試着の意味",
+      "purpose": "試す行為と購入の区別",
+      "style": "子ども向け説明",
+      "relationship": "説明を手伝う相手",
+      "structure": "体験と購入義務の非同一",
+      "difficulty_basis": "提示された意味を平易にするだけの課題。",
+      "author_self_check": "どの店でも全商品試着可能とは一般化しない。"
+    },
+    {
+      "id": "ja-conversation-st-000770",
+      "authored_hash": "cf799fb7cc07c3796f0e510fbf7ea64eb0ff7bad5c1ff543f73e90adcaf25d8e",
+      "topic": "異動後の比較",
+      "purpose": "明示しきらない負担を受け止める",
+      "style": "愚痴の普通体",
+      "relationship": "傾聴相手",
+      "structure": "他者評価への譲歩と自分の状況の対比",
+      "difficulty_basis": "本人の着任直後という状況を、前任者の能力否定へ反転せず読む。",
+      "author_self_check": "前任者の在任年数や自分の実力を断定しない。"
+    },
+    {
+      "id": "ja-conversation-st-000771",
+      "authored_hash": "0024e6db3ed478580b8823591b636e6de5d70c8fbfd9907fd46c7945ded32ea6",
+      "topic": "写真への意外な肯定",
+      "purpose": "口語評価と行為要求の差",
+      "style": "くだけた相談",
+      "relationship": "友人発言の解釈",
+      "structure": "逆にによる予想反転とありの許容評価",
+      "difficulty_basis": "肯定を命令に強めず自然な主解釈を示す。",
+      "author_self_check": "実際の画像は見たと主張しない。"
+    },
+    {
+      "id": "ja-conversation-st-000772",
+      "authored_hash": "3760529f1f1d2006f79265360acb8eca70576140cb1b0dc69a70f7e5b7b5d57b",
+      "topic": "借りた本の返却",
+      "purpose": "会う予定を要求しない確認文",
+      "style": "友人チャット",
+      "relationship": "借り手から貸し手",
+      "structure": "返却方法の承認だけを問う",
+      "difficulty_basis": "発送行為と方法確認の段階を分ける明示課題。",
+      "author_self_check": "住所や送料負担はまだ問わなくてもよい。"
+    },
+    {
+      "id": "ja-conversation-st-000773",
+      "authored_hash": "009d81943289ed4f400db901873457e2f35a9e0409172026bf99a68ba4025bc1",
+      "topic": "家族への未伝達",
+      "purpose": "未完了と秘密の意図を区別",
+      "style": "短い口語",
+      "relationship": "会話相手への訂正",
+      "structure": "まだの省略述語と意図への飛躍",
+      "difficulty_basis": "まだ伝えていないという意図と隠す意図の誤読が明示される。未伝達を保つ穏当な訂正の中程度。",
+      "author_self_check": "将来必ず伝えるという予定は補わない。"
+    },
+    {
+      "id": "ja-conversation-st-000774",
+      "authored_hash": "844befd84f05da74e1a2db6fb851e52b45d15bacca494124e1fcb9fe8a6773ed",
+      "topic": "弁当のふた",
+      "purpose": "小さな達成の冗談",
+      "style": "極短口語",
+      "relationship": "雑談相手",
+      "structure": "勝ちという大げさな評価",
+      "difficulty_basis": "短い発話でも軽い報告として応じられる。",
+      "author_self_check": "中身の量や見た目は推測しない。"
+    },
+    {
+      "id": "ja-conversation-st-000775",
+      "authored_hash": "b30534f16b469d61a4cf5b39c646c681bbaa8ebe0455182351865a05838c4dd6",
+      "topic": "選んだ服への短い反応",
+      "purpose": "否定的含意の過読を抑える",
+      "style": "不安を含む普通体",
+      "relationship": "友人の発言相談",
+      "structure": "以前の肯定と評価なしの確認発話",
+      "difficulty_basis": "選択確認が評価とは限らないという典型的な語用判断。以前の肯定もあり否定評価へ飛ばない中高程度。",
+      "author_self_check": "質問を必須にせず不確実性の説明だけでも適切。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "6c8216e63585c82d46ca3bb5eb4efe6e34f4207fdcfb0de739d5d0b8823da0f5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

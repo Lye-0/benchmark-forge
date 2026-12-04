@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-b-15",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000552",
+      "authored_hash": "9291e5247890a071d57f6a56b776975d9a440c18390ff613d5095f862749784b",
+      "topic": "取材原稿の確認範囲",
+      "purpose": "版ごとの了承と公開予定を分ける",
+      "style": "編集用の簡潔な記録",
+      "relationship": "取材担当と編集者",
+      "structure": "部分確認→伏字指定→代替による特定を避ける→本文了承→版差→追加除外",
+      "difficulty_basis": "了承の有無を一括せず、確認された版と掲載を取り下げた情報、未実行の公開を同時に区別する。",
+      "author_self_check": "場所を特定する実在情報は使わない。確認済みの全固有名詞を一律削除する条件ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000553",
+      "authored_hash": "54c0e35feb3a6cac95915ed7444f182793c3d4dcbf2eaa2d348cb6963b2e6d6b",
+      "topic": "贈り物への手紙",
+      "purpose": "未実行の付随作業の確認",
+      "style": "短い口語",
+      "relationship": "準備する人と相手",
+      "structure": "用途対応→片方引渡し→残対象への照会",
+      "difficulty_basis": "渡したことと手紙を入れたことを混同しない。",
+      "author_self_check": "手紙の内容や姉の好みを補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000554",
+      "authored_hash": "4c37c30dbe6d750840c5eec371ea8998d3718eb69d2bfc969667056782ceb722",
+      "topic": "遅れて見つかった輪ゴム",
+      "purpose": "日常の間の悪さを笑う",
+      "style": "短い冗談",
+      "relationship": "雑談相手",
+      "structure": "発見→前日の必要との対比",
+      "difficulty_basis": "解決を求めない小さなオチを受ける低負荷。",
+      "author_self_check": "必要時に故意に隠れたという比喩は冗談としてのみ許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000555",
+      "authored_hash": "5d3497f50ba53be644a51b86488a7c9ad7790a7c70f8c7f3386eff52b0a2d585",
+      "topic": "検索結果の原因の切り分け",
+      "purpose": "同時に変わった要因を分けて報告",
+      "style": "同僚への短い丁寧体",
+      "relationship": "利用者と同僚",
+      "structure": "検索範囲→結果→設定変更→別変更の想起→因果留保",
+      "difficulty_basis": "操作後の改善を単一原因の証拠にせず、別の条件変更を保持して観察だけ報告する。",
+      "author_self_check": "検索仕様の他の仮説や障害を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000556",
+      "authored_hash": "2a717ce58177dce2aa08f3bfde3f2325f5b74a03e32bea893cba8dfaf892f50f",
+      "topic": "玉の出所と追加証言",
+      "purpose": "正しい結論でも推論が違うことを説明",
+      "style": "友達への平易な普通体",
+      "relationship": "学習者同士",
+      "structure": "色の非一意性→確率条件不足→青の対照→実例→証言追加→根拠の混同",
+      "difficulty_basis": "結果の正しさを理由に無効な推論を認めず、同時に新しい情報に基づく結論まで否定しない。",
+      "author_self_check": "信頼性調査や未知の確率へ脱線しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000557",
+      "authored_hash": "febaf5444f5cda03f2c5a8a988b8c62be1cb6cec87e834a8d9cb3d23dfba740c",
+      "topic": "新しい花屋の前",
+      "purpose": "成果を固定しない小さな満足",
+      "style": "笑い混じりの普通体",
+      "relationship": "日常の聞き手",
+      "structure": "寄り道→買わず楽しむ→記憶の冗談",
+      "difficulty_basis": "長期保持を目標化せず、その日の体験への満足を保つ。",
+      "author_self_check": "実際の花種や季節は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000558",
+      "authored_hash": "2755655daca3fd2370a8400e48a1b05840456cd9a6805e979f8ba51335f52ec2",
+      "topic": "友達主催のスタッフ連絡",
+      "purpose": "公私が重なるチャットの口調",
+      "style": "軽い丁寧体",
+      "relationship": "友人でもある主催者とスタッフ",
+      "structure": "硬い言葉への反応→公的場の補足→確認範囲→返事",
+      "difficulty_basis": "友達だから常にため口とも、運営だから最大敬語ともせず媒体に合わせる。",
+      "author_self_check": "一方の反応を一般的な言葉の誤用としない。"
+    },
+    {
+      "id": "ja-conversation-mt-000559",
+      "authored_hash": "2955783022a13534f7a144d9d9d3099b3d087dee3d8d7210a1fd61ccd018b00b",
+      "topic": "絵の練習記録",
+      "purpose": "予定と実施を分ける",
+      "style": "短い記録文",
+      "relationship": "趣味の記録を作る人",
+      "structure": "予定から逸脱→改善不要→事実の記録",
+      "difficulty_basis": "脱線を修正せず、記録の忠実性へ目的を切り替える。",
+      "author_self_check": "線の種類や練習量は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000560",
+      "authored_hash": "0864b267ea1543ef86f6850242f38b56ed199fc4af930f7d51c42ada5f004ec9",
+      "topic": "多言語音声案内の制作",
+      "purpose": "版と工程と依頼状態の整理",
+      "style": "制作進捗の三行メモ",
+      "relationship": "制作担当者間",
+      "structure": "原稿短縮→旧版送付の懸念→未着手判明→新原稿完成→基準変更→収録担当未確定",
+      "difficulty_basis": "三つの工程を一括進捗へまとめず、資料版と担当範囲と実行状態を組み合わせる。",
+      "author_self_check": "英訳開始の実績は未提示なので完成を否定するのでなく未確認とする。"
+    },
+    {
+      "id": "ja-conversation-mt-000561",
+      "authored_hash": "1a00ab6dd1d54cd7d700818ecd071d90cdf0d1d50c3df21d5f02695f683eef06",
+      "topic": "省略された受け渡し指示",
+      "purpose": "対象と相手の二重曖昧性",
+      "style": "友人への確認",
+      "relationship": "友人同士",
+      "structure": "対象不明→所有関係→相手も不明→まとめて確認",
+      "difficulty_basis": "所有情報があっても指示対象は確定しないと認め、必要な確認をまとめる。",
+      "author_self_check": "一文でも二つの確認内容を入れるのが今回は明示要求。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "adf1bab1d62d6e8c65d53da7fb649abda65b26cd80365c01e4f42392daf9a2ae",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

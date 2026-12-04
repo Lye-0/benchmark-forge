@@ -1,0 +1,78 @@
+{
+  "source_evidence": "reviews/cross-format-triage-st-a.json",
+  "source_evidence_hash": "01a1fbb975ed6ce3e66f34158a9277d18416480202d33be681360e959095f068",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "reviewer": "audit_st_a",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "scope": "Independent cross-format semantic comparison of five requested pairs; not full RS validation.",
+    "records": [
+      {
+        "new_id": "ja-conversation-rs-000193",
+        "new_hash": "86ceabc8cd1f108ad3ebd1dc664295aafb90f2bc86ee59bc23e9e518a98bcb36",
+        "new_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-02/draft.jsonl",
+        "comparison_id": "ja-extended-multi_turn-000180",
+        "comparison_hash": "76334fb88d1fcf7ce83133932df36b8ee92a7131ea219c08535759ac58ed535e",
+        "comparison_path": "/workspace/benchmark-forge/datasets/japanese/multi-turn/multi_turn-04.jsonl",
+        "judgment": "replace_new_semantic_scenario",
+        "similarity": "high",
+        "basis": "両方で二つの文章対象を提示した直後の「先にそっちを」を受け、対象を決めつけず二択確認することが正解。RSの短縮とMTの柔らかくする違いは編集操作の差にとどまる。MTは本文未提供も確認する追加条件があり完全同一ではないが、RSはその条件を取り去った既存主要課題の単純化で、別の意味/意図を評価していない。",
+        "scope": "Both full public input/context/history, all references or options, all evaluation criteria/scores/explanations read. Similarity judgment is semantic, not lexical or automatic.",
+        "follow_up": "RS author to redesign and preserve prior snapshot/hash; independent reread required after replacement."
+      },
+      {
+        "new_id": "ja-conversation-rs-000184",
+        "new_hash": "2dbe9f5687488dfa6006ba41f8c9f0750933c6eea1f95b46cc025ff00d81e83e",
+        "new_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-02/draft.jsonl",
+        "comparison_id": "ja-extended-single_turn-000333",
+        "comparison_hash": "c98a3ad1ac16cf635708cf5030dd3e7b630e7cb7c595ea4efaf97bf4158035f2",
+        "comparison_path": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-07.jsonl",
+        "judgment": "replace_new_semantic_scenario",
+        "similarity": "high",
+        "basis": "どちらも今回限りの例外措置を丁寧に示し、恒常的な権利に一般化させず恩着せがましさを避ける文案が正解。無償/有料を締切延長へ置き換えても、例外範囲と相手への恩義要求の同一対比が採点中心。RSの締切保持は局所属性の追加であり、正答・b・cは既存STの同じ成功/失敗構造を選択式へ写している。",
+        "scope": "Both full public input/context/history, all references or options, all evaluation criteria/scores/explanations read. Similarity judgment is semantic, not lexical or automatic.",
+        "follow_up": "RS author to redesign and preserve prior snapshot/hash; independent reread required after replacement."
+      },
+      {
+        "new_id": "ja-conversation-rs-000201",
+        "new_hash": "6c587b1eabf8cd0561ce1eba3be82269846a0ac83139a0bed84ca5a1f3aa5008",
+        "new_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-03/draft.jsonl",
+        "comparison_id": "ja-extended-single_turn-000038",
+        "comparison_hash": "a438dba934baec9b7afd86e4ba6fa9a431a7139f424135918324aab4a0f08da4",
+        "comparison_path": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-01.jsonl",
+        "judgment": "replace_new_semantic_scenario",
+        "similarity": "high",
+        "basis": "どちらも夕食を昨日の残り物にするという用件の小さい報告へ短く受け、余計な食事管理や作業を足さないことが中心。RSは家族間の連絡と既知のご飯を足すが、正答は旧ST第二参考とほぼ同じ受容。意味説明と応答生成の差はなく、選択式化以外の能力差が乏しい。",
+        "scope": "Both full public input/context/history, all references or options, all evaluation criteria/scores/explanations read. Similarity judgment is semantic, not lexical or automatic.",
+        "follow_up": "RS author to redesign and preserve prior snapshot/hash; independent reread required after replacement."
+      },
+      {
+        "new_id": "ja-conversation-rs-000288",
+        "new_hash": "d6ed79d42539080cf89905bebebaa16fa8fc03eb88542b76e6a42c96cfa2806f",
+        "new_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-06/draft.jsonl",
+        "comparison_id": "ja-conversation-st-000538",
+        "comparison_hash": "4513f3e7879e16e2f005a528450eff311ebb3cf5004e6c2f710ee99d6a881945",
+        "comparison_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-st-a-06/draft.jsonl",
+        "judgment": "replace_new_semantic_scenario",
+        "similarity": "high",
+        "basis": "両方とも合意した返答/準備期限がない状況で、遅延や約束違反を前提にせず現在の状況だけを丁寧な一文で照会する課題。RSの準備完了後連絡という文脈は未完了と完成を区別するd/c対比を足すが、主たる正答およびa/bの誤りはST538と同じ。フォームが選択式になっても同じ中立的進捗照会を再利用している。",
+        "scope": "Both full public input/context/history, all references or options, all evaluation criteria/scores/explanations read. Similarity judgment is semantic, not lexical or automatic.",
+        "follow_up": "RS author to redesign and preserve prior snapshot/hash; independent reread required after replacement."
+      },
+      {
+        "new_id": "ja-conversation-rs-000215",
+        "new_hash": "2195e34ffa0736f0f6048aa7746c27192f2fbdda510f6fb60c05756397ff7717",
+        "new_path": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-03/draft.jsonl",
+        "comparison_id": "ja-extended-single_turn-000225",
+        "comparison_hash": "5d2f5aebe40b6c2f18f2fcd00b4c5fb599e08c397cf7b1223325308afb2cacc1",
+        "comparison_path": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-04.jsonl",
+        "judgment": "replace_new_semantic_scenario",
+        "similarity": "medium_high",
+        "basis": "両方が「落ちる/落ちます」「ありがと」を含む退出発言に自然な短い別れを返し、追加質問や作業で退出を妨げない課題。搭乗中は旅の送り出し、共同作業後は労いという正答の調子に差はあるため挨拶一般として同一扱いはしない。しかし現RSの主要誤答は落ちるの字義誤解と不必要な会話継続で、退出の意味と最小応答という既存中心からの追加評価がほぼない。現状は軽い言換えの域を出ず別目的への置換を推奨。",
+        "scope": "Both full public input/context/history, all references or options, all evaluation criteria/scores/explanations read. Similarity judgment is semantic, not lexical or automatic.",
+        "follow_up": "RS author to redesign and preserve prior snapshot/hash; independent reread required after replacement."
+      }
+    ]
+  }
+}

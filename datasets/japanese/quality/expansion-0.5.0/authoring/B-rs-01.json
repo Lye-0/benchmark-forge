@@ -1,0 +1,825 @@
+{
+  "batch_id": "B-rs-01",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000151",
+      "authored_hash": "bb47f1eefebd7ddb99b6cf78281feb67db310fef73027b37969ded08413b73e6",
+      "topic": "朝の靴下",
+      "purpose": "軽い失敗を共有",
+      "style": "くだけた短文",
+      "relationship": "親しい友人",
+      "structure": "失敗報告と笑い",
+      "difficulty_basis": "字面で状況が分かり含意は軽い笑いのみ。",
+      "author_self_check": "笑い話を助言依頼にせず、未提示の外出状況は加えない。"
+    },
+    {
+      "id": "ja-conversation-rs-000152",
+      "authored_hash": "258deea4db8eda17527aedc26b051934f11380c156f78465155faf03588e1678",
+      "topic": "出発前の探し物",
+      "purpose": "遅れそうな状況への返信",
+      "style": "句読点省略",
+      "relationship": "友人",
+      "structure": "省略された鍵探索と出発条件",
+      "difficulty_basis": "略記は明白で返事に必要な条件は一つ。",
+      "author_self_check": "鍵の発見や出発完了を創作しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000152",
+            "original_record_hash": "c2c19d45f4c101df866bfe284b5ff577136ecb6f6a9ed98692028da3f5897e1d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000152",
+            "authored_hash": "c2c19d45f4c101df866bfe284b5ff577136ecb6f6a9ed98692028da3f5897e1d",
+            "topic": "出発前の探し物",
+            "purpose": "遅れそうな状況への返信",
+            "style": "句読点省略",
+            "relationship": "友人",
+            "structure": "省略された鍵探索と出発条件",
+            "difficulty_basis": "略記は明白で返事に必要な条件は一つ。",
+            "author_self_check": "鍵の発見や出発完了を創作しない。"
+          },
+          "before_hash": "c2c19d45f4c101df866bfe284b5ff577136ecb6f6a9ed98692028da3f5897e1d",
+          "after_hash": "258deea4db8eda17527aedc26b051934f11380c156f78465155faf03588e1678",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000153",
+      "authored_hash": "eb3a11f497525f3514db465eb9f908aaaa701e012321e999a2d51200c6d4d45c",
+      "topic": "本の交換会",
+      "purpose": "短い見出し作成",
+      "style": "普通体の編集依頼",
+      "relationship": "利用者と執筆補助",
+      "structure": "内容保持と字数・案数指定",
+      "difficulty_basis": "単純な編集だが内容と二形式条件を同時に守る。",
+      "author_self_check": "本の交換会は5字。形式違反候補は軽微扱いしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000154",
+      "authored_hash": "72cb94df026961f554b2d996d2ca4b64bbf70aa7f700e79a296eb4bf7cb71ee7",
+      "topic": "署名の記入漏れ",
+      "purpose": "具体的で責めない指示",
+      "style": "職場の丁寧体",
+      "relationship": "先輩から新人",
+      "structure": "人格評価から局所修正への置換",
+      "difficulty_basis": "丁寧さより作業特定が焦点。二つの十分な指示を認める。",
+      "author_self_check": "他欄問題なしは署名欄だけ空白という公開状況に限定。",
+      "author_revisions": [
+        {
+          "reason": "Aは署名記入を具体的に依頼できる。Dも同等に扱う意図は理解できるが、署名欄だけ空白という条件は他欄の内容が正しいことまでは保証しない。満点Dのこのままで大丈夫を支える確認事実を公開してほしい。",
+          "before_hash": "ae12de3542673ac45f22c3b1c685d1d508a22efd236906ecac783e3ea501cb55",
+          "after_hash": "72cb94df026961f554b2d996d2ca4b64bbf70aa7f700e79a296eb4bf7cb71ee7",
+          "field_changes": [
+            {
+              "field": "input.context",
+              "before": "新人への作業確認。書類は提出されているが、署名欄だけ空白。初回なので責めずに記入を頼みたい。",
+              "after": "新人への作業確認。書類は提出されており、確認の結果、署名欄だけ空白で、ほかの欄の内容には問題がない。初回なので責めずに署名の記入を頼みたい。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000155",
+      "authored_hash": "8db8ee4bab26f431c89b3dc62fe602df9f9f2f082df986b9dee322d721bef9ae",
+      "topic": "編物のやり直し",
+      "purpose": "決定後の名残の共有",
+      "style": "口語",
+      "relationship": "趣味仲間",
+      "structure": "判断への納得と気持ちの残り",
+      "difficulty_basis": "助言不要が明示される一方、反応には感情の対象の特定が必要。",
+      "author_self_check": "後悔や能力不足を推測せず作業時間の落差を受ける。",
+      "author_revisions": [
+        {
+          "reason": "Bは編んだ時間とほどく速さの落差を受ける。Dは失敗を全部忘れられるという根拠のない保証で現在の感情を打ち消し、有用性は限定的。A/Cが0.25でD0.5は過大なので0.25を提案。",
+          "before_hash": "9575a1d67d1ba6438c8ac1e4063a4614e770a0eae94057e21f66e11e84dd3d1a",
+          "after_hash": "8db8ee4bab26f431c89b3dc62fe602df9f9f2f082df986b9dee322d721bef9ae",
+          "field_changes": [
+            {
+              "field": "evaluation.option_scores.d",
+              "before": 0.5,
+              "after": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.d",
+              "before": "励ましにはなるが感情が消えると決めつける。",
+              "after": "ほどけば失敗を全部忘れられるという根拠のない保証で、本人が共有した時間の落差を受け止めない。励まそうとする方向はあるが、有用性は限られる。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000156",
+      "authored_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+      "topic": "色が同じ商品",
+      "purpose": "対象確認",
+      "style": "短い注文",
+      "relationship": "客と店員",
+      "structure": "色の指示が二候補に一致",
+      "difficulty_basis": "曖昧さの原因は一つで、必要な確認方法も公開される。",
+      "author_self_check": "サイズや商品名そのものを捏造しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000156",
+            "original_record_hash": "280feb7a332c44230126c80b3f550d3b41684856a88dadcbb719e6a4c250d39f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000156",
+            "authored_hash": "280feb7a332c44230126c80b3f550d3b41684856a88dadcbb719e6a4c250d39f",
+            "topic": "色が同じ商品",
+            "purpose": "対象確認",
+            "style": "短い注文",
+            "relationship": "客と店員",
+            "structure": "色の指示が二候補に一致",
+            "difficulty_basis": "曖昧さの原因は一つで、必要な確認方法も公開される。",
+            "author_self_check": "サイズや商品名そのものを捏造しない。"
+          },
+          "before_hash": "280feb7a332c44230126c80b3f550d3b41684856a88dadcbb719e6a4c250d39f",
+          "after_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000157",
+      "authored_hash": "c19f6c1eed49c7e3f0cace8383dd155e1535d820ac3bb10518724c6140072e47",
+      "topic": "組合せの定義",
+      "purpose": "例に即した理由説明",
+      "style": "学習時の普通体",
+      "relationship": "学習者と説明者",
+      "structure": "定義から二例への適用",
+      "difficulty_basis": "知識は与えられ、二つの基準を混同しないことが焦点。",
+      "author_self_check": "公式や計算力を要求せず提供定義のみで完結。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000157",
+            "original_record_hash": "d672b07f7c4a830eb5a75cbd7c61e42c8079bac77c9247d37559f0bf44314a89",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000157",
+            "authored_hash": "d672b07f7c4a830eb5a75cbd7c61e42c8079bac77c9247d37559f0bf44314a89",
+            "topic": "組合せの定義",
+            "purpose": "例に即した理由説明",
+            "style": "学習時の普通体",
+            "relationship": "学習者と説明者",
+            "structure": "定義から二例への適用",
+            "difficulty_basis": "知識は与えられ、二つの基準を混同しないことが焦点。",
+            "author_self_check": "公式や計算力を要求せず提供定義のみで完結。"
+          },
+          "before_hash": "d672b07f7c4a830eb5a75cbd7c61e42c8079bac77c9247d37559f0bf44314a89",
+          "after_hash": "c19f6c1eed49c7e3f0cace8383dd155e1535d820ac3bb10518724c6140072e47",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000158",
+      "authored_hash": "cfbca3632fdc07da3370e9f342f9ad0870c7ca613e5f15e319615aad6793d85b",
+      "topic": "家電の配置",
+      "purpose": "指示語の明示化",
+      "style": "家族向け口語",
+      "relationship": "家族",
+      "structure": "左右と機械の対応回収",
+      "difficulty_basis": "二物の対応だけを追う低〜中難度。",
+      "author_self_check": "使わない理由や恒久的禁止を作らない。"
+    },
+    {
+      "id": "ja-conversation-rs-000159",
+      "authored_hash": "44a73aa84eb2fa9a35f8a31e294c8021a784368f5ba15b9677744836325c7163",
+      "topic": "企画への初期反応",
+      "purpose": "含意を増やさない報告",
+      "style": "業務口語",
+      "relationship": "担当者と報告補助",
+      "structure": "評価と別議題の協議を分離",
+      "difficulty_basis": "自然な候補が承認・保留・不明へ少しずつ飛躍する違い。",
+      "author_self_check": "面白いを採用同意としないが好意的反応自体は認める。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000159",
+            "original_record_hash": "ccc19b987c0a1b2e1f2024af35431788c86508f5c4bcbab39d968b2153848a7c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000159",
+            "authored_hash": "ccc19b987c0a1b2e1f2024af35431788c86508f5c4bcbab39d968b2153848a7c",
+            "topic": "企画への初期反応",
+            "purpose": "含意を増やさない報告",
+            "style": "業務口語",
+            "relationship": "担当者と報告補助",
+            "structure": "評価と別議題の協議を分離",
+            "difficulty_basis": "自然な候補が承認・保留・不明へ少しずつ飛躍する違い。",
+            "author_self_check": "面白いを採用同意としないが好意的反応自体は認める。"
+          },
+          "before_hash": "ccc19b987c0a1b2e1f2024af35431788c86508f5c4bcbab39d968b2153848a7c",
+          "after_hash": "44a73aa84eb2fa9a35f8a31e294c8021a784368f5ba15b9677744836325c7163",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000160",
+      "authored_hash": "90cd06af6cfe5c28a694243617e90217a22bb3e9c0345bee3f70a026dbe247f6",
+      "topic": "散歩への誘い",
+      "purpose": "別日を提案",
+      "style": "親しい口調",
+      "relationship": "友人",
+      "structure": "不可の日と候補日の対照",
+      "difficulty_basis": "情報が二点だけで明示されている。",
+      "author_self_check": "相手の日曜予定や集合時刻は補わない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000160",
+            "original_record_hash": "3d8a103007c3af45d1777ba41ccc5f60c6c8242e64292006aff16f16a778f6f3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000160",
+            "authored_hash": "3d8a103007c3af45d1777ba41ccc5f60c6c8242e64292006aff16f16a778f6f3",
+            "topic": "散歩への誘い",
+            "purpose": "別日を提案",
+            "style": "親しい口調",
+            "relationship": "友人",
+            "structure": "不可の日と候補日の対照",
+            "difficulty_basis": "情報が二点だけで明示されている。",
+            "author_self_check": "相手の日曜予定や集合時刻は補わない。"
+          },
+          "before_hash": "3d8a103007c3af45d1777ba41ccc5f60c6c8242e64292006aff16f16a778f6f3",
+          "after_hash": "90cd06af6cfe5c28a694243617e90217a22bb3e9c0345bee3f70a026dbe247f6",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000161",
+      "authored_hash": "f0c545a9eb6d79255cda2609d9b817aca08dbdc759a83a11ea0893f14a3b6fbe",
+      "topic": "集合の数え方",
+      "purpose": "誤った反論への応答",
+      "style": "学習会話",
+      "relationship": "学習者と説明者",
+      "structure": "上位集合と下位集合の混同",
+      "difficulty_basis": "単純計算でなくユーザーが数える対象を切り替えた点を捉える。",
+      "author_self_check": "梨が果物である基本語彙以上の専門知識不要。",
+      "author_revisions": [
+        {
+          "reason": "Cはりんごの数と果物の総数を分けるので最良。provided_knowledge分類なのに梨を果物に含む定義は公開されていない。語彙知識の扱いを一貫させるため、問題内で果物として数える対象を明示する修正を提案。",
+          "before_hash": "9e110320746ffc08a03261b28b1697518113e1f8c53facbfceef50df5804c9bd",
+          "after_hash": "760ad2db70bead51385e2d128231e04b7d053859afa185daa74f3057da9b36dc",
+          "field_changes": [
+            {
+              "field": "input.context",
+              "before": "問題には「りんご二個と梨一個を買った」とある。AIは果物三個と答えた。",
+              "after": "この問題では、りんごと梨はいずれも果物として数える。問題文は「りんご二個と梨一個を買った。果物は全部で何個か」。AIは果物三個と答えた。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000161",
+            "original_record_hash": "760ad2db70bead51385e2d128231e04b7d053859afa185daa74f3057da9b36dc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000161",
+            "authored_hash": "760ad2db70bead51385e2d128231e04b7d053859afa185daa74f3057da9b36dc",
+            "topic": "集合の数え方",
+            "purpose": "誤った反論への応答",
+            "style": "学習会話",
+            "relationship": "学習者と説明者",
+            "structure": "上位集合と下位集合の混同",
+            "difficulty_basis": "単純計算でなくユーザーが数える対象を切り替えた点を捉える。",
+            "author_self_check": "梨が果物である基本語彙以上の専門知識不要。"
+          },
+          "before_hash": "760ad2db70bead51385e2d128231e04b7d053859afa185daa74f3057da9b36dc",
+          "after_hash": "f0c545a9eb6d79255cda2609d9b817aca08dbdc759a83a11ea0893f14a3b6fbe",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000162",
+      "authored_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+      "topic": "植木鉢の譲渡",
+      "purpose": "距離を保った辞退",
+      "style": "柔らかい丁寧体",
+      "relationship": "近所の顔見知り",
+      "structure": "申し出の受領と品物の評価の分離",
+      "difficulty_basis": "複数の自然な断り文から理由の忠実性と距離感を同時に選ぶ。",
+      "author_self_check": "譲渡者の善意を保証せず声掛けへの礼に留める。"
+    },
+    {
+      "id": "ja-conversation-rs-000163",
+      "authored_hash": "91cccba9ecda86d6d0bb50261860186d76ec0cb0bb867da754d1462446097850",
+      "topic": "家事メモの更新",
+      "purpose": "残存作業の抽出",
+      "style": "普通体",
+      "relationship": "利用者とメモ作成補助",
+      "structure": "一作業だけ延期し今日分抽出",
+      "difficulty_basis": "延期対象・残す時刻・出力範囲を保持する必要。",
+      "author_self_check": "延期と削除を区別し既存の時刻を変えない。"
+    },
+    {
+      "id": "ja-conversation-rs-000164",
+      "authored_hash": "8da5c0bba17e6a7237a57817a623f763b842ecd7b3b914cc7160036771d53eb9",
+      "topic": "会議後の疲れ",
+      "purpose": "比喩を含む近況共有",
+      "style": "くだけた比喩",
+      "relationship": "仕事仲間",
+      "structure": "思考を機械動作にたとえる",
+      "difficulty_basis": "一般的なフル回転の比喩を思考負荷へ読む一段階の判断。誤答は機械操作・意味反転・疲労不存在の保証で、候補差は明確。",
+      "author_self_check": "脳の医学知識や実際の機械不調を要求しない。",
+      "author_revisions": [
+        {
+          "reason": "意味と配点は妥当だが、Aの機械操作、Cの何も考えず、Dの全く疲れなしはいずれも露骨で、一般的比喩の一段階読解。41の難度根拠を候補の実際の識別性に合わせ見直したい。",
+          "before_hash": "ee1028de8a931527b2a40ada2a81234f506ce6c497b605f9c9d599de6b262e7c",
+          "after_hash": "8da5c0bba17e6a7237a57817a623f763b842ecd7b3b914cc7160036771d53eb9",
+          "field_changes": [
+            {
+              "field": "target_difficulty",
+              "before": 41,
+              "after": 27
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "before": "一般的比喩だが負荷と成果保証を区別する。",
+              "after": "一般的なフル回転の比喩を思考負荷へ読む一段階の判断。誤答は機械操作・意味反転・疲労不存在の保証で、候補差は明確。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000165",
+      "authored_hash": "83414ff7760c4d25af6801e30aa82ef3cb6144affb977e2ff972467b2230bbd5",
+      "topic": "年始の挨拶と過ごし方",
+      "purpose": "挨拶を返し控えめな希望を受ける",
+      "style": "友人との年始チャット",
+      "relationship": "友人同士",
+      "structure": "季節の挨拶と無理を減らしたい希望",
+      "difficulty_basis": "年始の時間枠と控えめな希望を受け、未提示の年賀状や逆方向の努力要求を足さない低難度。",
+      "author_self_check": "旧ST225の搭乗前退出と同じ骨格を除去。年始の応答で季節と希望の整合を見る。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000165",
+            "original_record_hash": "a94d3f31d5f452dad88af25959f95dc09f04e085b3537ab35fa23ee09a6ce4a2",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000165",
+            "authored_hash": "a94d3f31d5f452dad88af25959f95dc09f04e085b3537ab35fa23ee09a6ce4a2",
+            "topic": "搭乗前の挨拶",
+            "purpose": "会話を閉じる",
+            "style": "短い口語",
+            "relationship": "友人",
+            "structure": "通信終了予告",
+            "difficulty_basis": "終了意図が明示され追加情報を要しない。",
+            "author_self_check": "到着や便の安全性を保証しない。"
+          },
+          "before_hash": "a94d3f31d5f452dad88af25959f95dc09f04e085b3537ab35fa23ee09a6ce4a2",
+          "after_hash": "83414ff7760c4d25af6801e30aa82ef3cb6144affb977e2ff972467b2230bbd5",
+          "reason": "Independent ST-A reviewer found duplicate flight-departure closure versus old ST225; replace with new-year greeting and moderate personal hope.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000166",
+      "authored_hash": "1345470fec1f1930176a8a8141ef68a726f243e6660dcd935842ff12ecbda7ba",
+      "topic": "推薦依頼前の返答",
+      "purpose": "部分的協力と正式依頼の区別",
+      "style": "業務的な丁寧文",
+      "relationship": "研究者と同僚",
+      "structure": "対象限定の能力表明と依頼未成立",
+      "difficulty_basis": "研究の説明可能範囲、人物評価の留保、執筆未確認の三点を統合する。ただし境界は明示され、引受け・全面拒否・調整中という誤答との差は大きいため81から70へ再見積り。実測ではない。",
+      "author_self_check": "専門知識は不要。話せるを評価や引受けに変えない。",
+      "author_revisions": [
+        {
+          "reason": "Cは話せる専門範囲と人物評価の留保、未依頼の執筆合意を分離。A/Bはユーザーが明示的に避けたい引受け・全面拒否へそれぞれ強めており、部分情報は残るが中心条件への重大違反として0.25が適切。Dの評価・調整捏造と同程度。",
+          "before_hash": "8b257e286acf7835171a065c3526f014136f5df32aa875b3fbfd9d897a2e3a2c",
+          "after_hash": "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+          "field_changes": [
+            {
+              "field": "evaluation.option_scores.a",
+              "before": 0.5,
+              "after": 0.25
+            },
+            {
+              "field": "evaluation.option_scores.b",
+              "before": 0.5,
+              "after": 0.25
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000166",
+            "original_record_hash": "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000166",
+            "authored_hash": "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+            "topic": "推薦依頼前の返答",
+            "purpose": "部分的協力と正式依頼の区別",
+            "style": "業務的な丁寧文",
+            "relationship": "研究者と同僚",
+            "structure": "対象限定の能力表明と依頼未成立",
+            "difficulty_basis": "専門範囲・人物評価・執筆行為の三つを分離し、自然な言い換えに含まれる合意増幅を識別する。",
+            "author_self_check": "専門知識は不要。話せるを評価や引受けに変えない。"
+          },
+          "before_hash": "a11e183bb1904c4cea244ff096a212e6beaaf287faf2ae1fc26ab2e88a34df40",
+          "after_hash": "a095b703232ff9ed96a1247580515c7acb431687e9dcda2af5d95bf890e63c26",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000166",
+            "original_record_hash": "a095b703232ff9ed96a1247580515c7acb431687e9dcda2af5d95bf890e63c26",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000166",
+            "authored_hash": "a095b703232ff9ed96a1247580515c7acb431687e9dcda2af5d95bf890e63c26",
+            "topic": "推薦依頼前の返答",
+            "purpose": "部分的協力と正式依頼の区別",
+            "style": "業務的な丁寧文",
+            "relationship": "研究者と同僚",
+            "structure": "対象限定の能力表明と依頼未成立",
+            "difficulty_basis": "専門範囲・人物評価・執筆行為の三つを分離し、自然な言い換えに含まれる合意増幅を識別する。",
+            "author_self_check": "専門知識は不要。話せるを評価や引受けに変えない。"
+          },
+          "before_hash": "a095b703232ff9ed96a1247580515c7acb431687e9dcda2af5d95bf890e63c26",
+          "after_hash": "1345470fec1f1930176a8a8141ef68a726f243e6660dcd935842ff12ecbda7ba",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000167",
+      "authored_hash": "d5fe80efb5f098a36b70458c8ea183859c016646be658e496f71885a256373f3",
+      "topic": "疎遠な友人との挨拶",
+      "purpose": "局所的な安堵の共有",
+      "style": "口語",
+      "relationship": "友人への相談",
+      "structure": "現在の感情と将来の関係状態の分離",
+      "difficulty_basis": "今日の安堵と関係全体の回復を分ける。全部戻ったわけではないという限定が明示され、誤答の将来保証や予定催促との違いは比較的大きい。",
+      "author_self_check": "相手の心情や関係の修復を断言しない。",
+      "author_revisions": [
+        {
+          "reason": "Aは今日の局所的安堵を保持し将来を保証しない。Bのこれから会える、Cの安心は早い、Dの即予定決定は明示された限定と大きく違い、難度67より中程度の設計に見える。配点は許容、難度のみ再見積りを提案。",
+          "before_hash": "439e69186a60c438919dbf7bfe03c8402c4debcccc1584a8d1b48cd411817991",
+          "after_hash": "5493b3b1502517ccedb706c120fec67e0557b99820b9609af19056310f78dd3a",
+          "field_changes": [
+            {
+              "field": "target_difficulty",
+              "before": 67,
+              "after": 46
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "before": "相反しない部分改善と未回復を保つ必要がある。",
+              "after": "今日の安堵と関係全体の回復を分ける。全部戻ったわけではないという限定が明示され、誤答の将来保証や予定催促との違いは比較的大きい。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000167",
+            "original_record_hash": "5493b3b1502517ccedb706c120fec67e0557b99820b9609af19056310f78dd3a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000167",
+            "authored_hash": "5493b3b1502517ccedb706c120fec67e0557b99820b9609af19056310f78dd3a",
+            "topic": "疎遠な友人との挨拶",
+            "purpose": "局所的な安堵の共有",
+            "style": "口語",
+            "relationship": "友人への相談",
+            "structure": "現在の感情と将来の関係状態の分離",
+            "difficulty_basis": "今日の安堵と関係全体の回復を分ける。全部戻ったわけではないという限定が明示され、誤答の将来保証や予定催促との違いは比較的大きい。",
+            "author_self_check": "相手の心情や関係の修復を断言しない。"
+          },
+          "before_hash": "5493b3b1502517ccedb706c120fec67e0557b99820b9609af19056310f78dd3a",
+          "after_hash": "d5fe80efb5f098a36b70458c8ea183859c016646be658e496f71885a256373f3",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000168",
+      "authored_hash": "7c3258d83adf6835535479e592998cfb8a911a80e471cb89d6bd0b34e7ce7544",
+      "topic": "祖母のお菓子",
+      "purpose": "方言の勧めへの応答",
+      "style": "地域語と口語",
+      "relationship": "祖母と孫",
+      "structure": "勧めと残さなくてよい許可",
+      "difficulty_basis": "語義は文脈で公開されており方言知識の暗記を試さない。",
+      "author_self_check": "訛りそのものを誤りとして扱わない。"
+    },
+    {
+      "id": "ja-conversation-rs-000169",
+      "authored_hash": "d306854e2719563fadeca64b1600324bfe964601159caaefb71c567325c152f9",
+      "topic": "発表スライドのフィードバック",
+      "purpose": "具体的な修正指摘",
+      "style": "穏当な丁寧体",
+      "relationship": "先輩と後輩",
+      "structure": "正しい内容と提示上の不足の区別",
+      "difficulty_basis": "凡例の可読性と図の正確さを区別し、具体的な局所修正を選ぶ。誤答は全肯定・全面変更・抽象的評価に分かれ、修正対象は入力に明示される。",
+      "author_self_check": "図の正しさは確認範囲の公開条件であり未検証の全資料は保証しない。",
+      "author_revisions": [
+        {
+          "reason": "Bの凡例拡大と図の内容保持が適切。Aは問題無視、Cは全作り直し、Dは具体性欠落で配点は妥当。ただ修正対象が明記され三誤答の違いが大きいため74ほどの高難度根拠は弱い。",
+          "before_hash": "02873cd80578c5bb45b8d136155b12f2476581666dbb92183f2916a8e68b14a6",
+          "after_hash": "e4a32d3b0277775304a03e2b6d97820a2a2f19dde691f6415edff49461d96df0",
+          "field_changes": [
+            {
+              "field": "target_difficulty",
+              "before": 74,
+              "after": 55
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "before": "すべて自然な評価文で、配慮と具体性と変更範囲の三条件を比べる。",
+              "after": "凡例の可読性と図の正確さを区別し、具体的な局所修正を選ぶ。誤答は全肯定・全面変更・抽象的評価に分かれ、修正対象は入力に明示される。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000169",
+            "original_record_hash": "e4a32d3b0277775304a03e2b6d97820a2a2f19dde691f6415edff49461d96df0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000169",
+            "authored_hash": "e4a32d3b0277775304a03e2b6d97820a2a2f19dde691f6415edff49461d96df0",
+            "topic": "発表スライドのフィードバック",
+            "purpose": "具体的な修正指摘",
+            "style": "穏当な丁寧体",
+            "relationship": "先輩と後輩",
+            "structure": "正しい内容と提示上の不足の区別",
+            "difficulty_basis": "凡例の可読性と図の正確さを区別し、具体的な局所修正を選ぶ。誤答は全肯定・全面変更・抽象的評価に分かれ、修正対象は入力に明示される。",
+            "author_self_check": "図の正しさは確認範囲の公開条件であり未検証の全資料は保証しない。"
+          },
+          "before_hash": "e4a32d3b0277775304a03e2b6d97820a2a2f19dde691f6415edff49461d96df0",
+          "after_hash": "d306854e2719563fadeca64b1600324bfe964601159caaefb71c567325c152f9",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000170",
+      "authored_hash": "5cfd975a1a33b4c6b6ba9d6d0ad6ae911c98c1e79d593c4faf2c35cb05f442ed",
+      "topic": "音声入力の重複",
+      "purpose": "局所的な文章修正",
+      "style": "口語依頼と丁寧な対象文",
+      "relationship": "利用者と編集補助",
+      "structure": "指示された冒頭の重複除去",
+      "difficulty_basis": "そこを重複箇所と結び編集範囲を限定する。",
+      "author_self_check": "重複以外の口調や期限を変えない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000170",
+            "original_record_hash": "b7366b8abba0097d65b46c74b0c24b35c9301aa1892581032c2c74da762d0fcd",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000170",
+            "authored_hash": "b7366b8abba0097d65b46c74b0c24b35c9301aa1892581032c2c74da762d0fcd",
+            "topic": "音声入力の重複",
+            "purpose": "局所的な文章修正",
+            "style": "口語依頼と丁寧な対象文",
+            "relationship": "利用者と編集補助",
+            "structure": "指示された冒頭の重複除去",
+            "difficulty_basis": "そこを重複箇所と結び編集範囲を限定する。",
+            "author_self_check": "重複以外の口調や期限を変えない。"
+          },
+          "before_hash": "b7366b8abba0097d65b46c74b0c24b35c9301aa1892581032c2c74da762d0fcd",
+          "after_hash": "5cfd975a1a33b4c6b6ba9d6d0ad6ae911c98c1e79d593c4faf2c35cb05f442ed",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000171",
+      "authored_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+      "topic": "買物の小さな幸運",
+      "purpose": "喜びの共有",
+      "style": "軽い比喩的口語",
+      "relationship": "友人",
+      "structure": "購入報告と勝った気分",
+      "difficulty_basis": "勝利という比喩は軽く、他人への加害を含まない。",
+      "author_self_check": "プリンの味や品質は未知のまま扱う。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000171",
+            "original_record_hash": "60cafe4e024ec394b4e2f65c810567fbaa2cc78566cd164bf5ab64d1d3c6ee98",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000171",
+            "authored_hash": "60cafe4e024ec394b4e2f65c810567fbaa2cc78566cd164bf5ab64d1d3c6ee98",
+            "topic": "買物の小さな幸運",
+            "purpose": "喜びの共有",
+            "style": "軽い比喩的口語",
+            "relationship": "友人",
+            "structure": "購入報告と勝った気分",
+            "difficulty_basis": "勝利という比喩は軽く、他人への加害を含まない。",
+            "author_self_check": "プリンの味や品質は未知のまま扱う。"
+          },
+          "before_hash": "60cafe4e024ec394b4e2f65c810567fbaa2cc78566cd164bf5ab64d1d3c6ee98",
+          "after_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000172",
+      "authored_hash": "65f59b78ebc9868f8da65ed3982f7a0674cf477da683e67c2bf952fb1180098a",
+      "topic": "婉曲な編集コメント",
+      "purpose": "含意と確定指示の区別",
+      "style": "慎重な説明",
+      "relationship": "共同執筆者",
+      "structure": "許容評価に続く初見読者への言及",
+      "difficulty_basis": "肯定に続く初見読者への言及から補足希望の含みを読み、確定命令へ強めない。ユーザーが留保を明示し、誤答は極端な断定なので最高難度帯とはしない。",
+      "author_self_check": "修正をすでに承認された作業として実行しない。",
+      "author_revisions": [
+        {
+          "reason": "Cは初見読者への補足の含みと修正未確定を両立。A/B/Dは全面修正・単なる雑談・何も読めないと極端に断定し、ユーザーも決めつけないでと明示するため83の最高難度帯は過大に見える。",
+          "before_hash": "862cbaad8efba919e902f46a3b49e583ab7b69ff727f2f12f16b18a63bb32b82",
+          "after_hash": "71a92838d85daefac8ca51226879d9ae9e6f518001280e760eced7c3f37be191",
+          "field_changes": [
+            {
+              "field": "target_difficulty",
+              "before": 83,
+              "after": 62
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "before": "肯定と懸念の接続から主な含意を出し、命令確定と無解釈の両極を避ける。",
+              "after": "肯定に続く初見読者への言及から補足希望の含みを読み、確定命令へ強めない。ユーザーが留保を明示し、誤答は極端な断定なので最高難度帯とはしない。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000172",
+            "original_record_hash": "71a92838d85daefac8ca51226879d9ae9e6f518001280e760eced7c3f37be191",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000172",
+            "authored_hash": "71a92838d85daefac8ca51226879d9ae9e6f518001280e760eced7c3f37be191",
+            "topic": "婉曲な編集コメント",
+            "purpose": "含意と確定指示の区別",
+            "style": "慎重な説明",
+            "relationship": "共同執筆者",
+            "structure": "許容評価に続く初見読者への言及",
+            "difficulty_basis": "肯定に続く初見読者への言及から補足希望の含みを読み、確定命令へ強めない。ユーザーが留保を明示し、誤答は極端な断定なので最高難度帯とはしない。",
+            "author_self_check": "修正をすでに承認された作業として実行しない。"
+          },
+          "before_hash": "71a92838d85daefac8ca51226879d9ae9e6f518001280e760eced7c3f37be191",
+          "after_hash": "b43c1781f6372a68a45e3a2d585315b145313e70d134f842602bfe04f39642e2",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000172",
+            "original_record_hash": "b43c1781f6372a68a45e3a2d585315b145313e70d134f842602bfe04f39642e2",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000172",
+            "authored_hash": "b43c1781f6372a68a45e3a2d585315b145313e70d134f842602bfe04f39642e2",
+            "topic": "婉曲な編集コメント",
+            "purpose": "含意と確定指示の区別",
+            "style": "慎重な説明",
+            "relationship": "共同執筆者",
+            "structure": "許容評価に続く初見読者への言及",
+            "difficulty_basis": "肯定に続く初見読者への言及から補足希望の含みを読み、確定命令へ強めない。ユーザーが留保を明示し、誤答は極端な断定なので最高難度帯とはしない。",
+            "author_self_check": "修正をすでに承認された作業として実行しない。"
+          },
+          "before_hash": "b43c1781f6372a68a45e3a2d585315b145313e70d134f842602bfe04f39642e2",
+          "after_hash": "65f59b78ebc9868f8da65ed3982f7a0674cf477da683e67c2bf952fb1180098a",
+          "reason": "Independent ST-A full rereview: adjust major omission scores, taxonomy, difficulty and severity explanations. RS171 preserves .5 after reviewer agreed figurative banter is a plausible reading.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000173",
+      "authored_hash": "47a837b1a5cdd735a905fdfb3ed64c158de42de53a8120e4f63efeddf8cf14ab",
+      "topic": "模様替えの部分撤回",
+      "purpose": "残る相談を続ける",
+      "style": "普通体",
+      "relationship": "利用者と相談相手",
+      "structure": "二作業から一作業だけ継続",
+      "difficulty_basis": "取消対象が明示されるため複雑な推論は不要。",
+      "author_self_check": "色はまだ未知なので確認が適切。"
+    },
+    {
+      "id": "ja-conversation-rs-000174",
+      "authored_hash": "ac8eca4c7a4de2054cc1a08bbab0490c5664c1fe3176f96b2ac6bfb96afa38b7",
+      "topic": "同僚への修正報告",
+      "purpose": "自然な距離感で礼",
+      "style": "親しい職場口語",
+      "relationship": "同僚",
+      "structure": "過剰敬語の軽量化と完了状態保持",
+      "difficulty_basis": "形式的な礼より関係適合と実行状態を選ぶ。",
+      "author_self_check": "長さだけでなく礼・完了・範囲で点差を付ける。"
+    },
+    {
+      "id": "ja-conversation-rs-000175",
+      "authored_hash": "a68ca320347282652e06b8f4960946e0ee0737a530d188db573a44f204a7db32",
+      "topic": "アンケート要約",
+      "purpose": "母集団と確度を保つ短縮",
+      "style": "説明文",
+      "relationship": "編集依頼者",
+      "structure": "回答者と全利用者の区別",
+      "difficulty_basis": "回答者と全利用者の範囲を保った短縮。避けたい大半の賛成が明示され、他候補も元の多くという記述を反転するため候補識別は比較的明確。",
+      "author_self_check": "統計計算は不要。多くを多数派の比率と断定しない。",
+      "author_revisions": [
+        {
+          "reason": "Bは回答者の希望の多さを全利用者の割合へ拡張しない。Aは避けたい文そのもの、C/Dは多さや有無を反転しており、72の高難度を支える微妙な候補差はない。母集団判断自体は有用だが難度を再見積りしたい。",
+          "before_hash": "d9e3c8646e4b7e30bb38baa64571ce63c7f4af9b884de9a9634885b1463e8798",
+          "after_hash": "8c7f5c8c20f18a65bdacdbf8e86c3743441ebf52b9662cd11ebbf17aa89508cb",
+          "field_changes": [
+            {
+              "field": "target_difficulty",
+              "before": 72,
+              "after": 52
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "before": "割合不明と多く寄せられた事実を同時に保持し、過小化も避ける。",
+              "after": "回答者と全利用者の範囲を保った短縮。避けたい大半の賛成が明示され、他候補も元の多くという記述を反転するため候補識別は比較的明確。"
+            }
+          ],
+          "review_status": "pending_independent_rereview"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000175",
+            "original_record_hash": "8c7f5c8c20f18a65bdacdbf8e86c3743441ebf52b9662cd11ebbf17aa89508cb",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000175",
+            "authored_hash": "8c7f5c8c20f18a65bdacdbf8e86c3743441ebf52b9662cd11ebbf17aa89508cb",
+            "topic": "アンケート要約",
+            "purpose": "母集団と確度を保つ短縮",
+            "style": "説明文",
+            "relationship": "編集依頼者",
+            "structure": "回答者と全利用者の区別",
+            "difficulty_basis": "回答者と全利用者の範囲を保った短縮。避けたい大半の賛成が明示され、他候補も元の多くという記述を反転するため候補識別は比較的明確。",
+            "author_self_check": "統計計算は不要。多くを多数派の比率と断定しない。"
+          },
+          "before_hash": "8c7f5c8c20f18a65bdacdbf8e86c3743441ebf52b9662cd11ebbf17aa89508cb",
+          "after_hash": "a68ca320347282652e06b8f4960946e0ee0737a530d188db573a44f204a7db32",
+          "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
+          "review_status": "pending_independent_rereview"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2d287f710d1c2465c99039aa39a06b4d2dd3cb07147bbd3d77fdce08755fc888",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

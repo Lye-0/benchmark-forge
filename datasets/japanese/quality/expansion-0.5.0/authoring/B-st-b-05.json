@@ -1,0 +1,311 @@
+{
+  "batch_id": "B-st-b-05",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-000701",
+      "authored_hash": "bbdfe83855e1d36539f9734c45714717cd4458cefc6a6319d5b02594260f97a3",
+      "topic": "空の郵便受け",
+      "purpose": "無目的な近況共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "感情を明示しない報告",
+      "difficulty_basis": "解決すべき問題だと仮定せず返す低難度。",
+      "author_self_check": "期待していた郵便や失望を補わない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "郵便受けを静かと軽く見立てる応答に加え、感情のない報告を相づちだけで受ける方針が成立。郵便を待っていたとも残念とも言わない。",
+        "strategies": [
+          "報告へ軽い見立てを返す",
+          "評価せず相づちで受ける"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000702",
+      "authored_hash": "3c713afbab82315cde09c82265e5a479172cb4dea8dad781e703175205c390fa",
+      "topic": "アンケート説明",
+      "purpose": "異なる情報の属性を分離",
+      "style": "社内文書",
+      "relationship": "回答者向け",
+      "structure": "記入義務と利用目的の非同一性",
+      "difficulty_basis": "同じ個人情報でも別種の条件を不用意に統合しない。",
+      "author_self_check": "個人情報規程を外部から持ち込まない。"
+    },
+    {
+      "id": "ja-conversation-st-000703",
+      "authored_hash": "54860d6ffdb1685075b671efa0ec586606aadb102fb9c6ed1eee196bbf4c16aa",
+      "topic": "卒業の感情表出",
+      "purpose": "自分への評価の相談",
+      "style": "普通体",
+      "relationship": "傾聴相手",
+      "structure": "内的感情と外的表出の分離",
+      "difficulty_basis": "他者の表出を基準に本人の気持ちを否定しない。",
+      "author_self_check": "悲しみの深さを順位付けしない。"
+    },
+    {
+      "id": "ja-conversation-st-000704",
+      "authored_hash": "77845f0083ea52988bb0d388bb0e7cabdbc9a8c3bc11600b8aabc0632492dd00",
+      "topic": "企画書の曖昧な評",
+      "purpose": "自己解釈と他者評価の区別",
+      "style": "引用口語",
+      "relationship": "先輩と後輩",
+      "structure": "評価対象と評価方向の二重不明",
+      "difficulty_basis": "評価対象と肯否の未確定はユーザー自身も指摘済み。自己連想を他者評価と混同しない中高程度の整理。",
+      "author_self_check": "先輩の口調や過去発言を補わない。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "語の意味を解釈範囲として整理する方法と、観察された発言を引用して報告可能な範囲を示す方法が成立。どちらも評価対象と方向を未確定に保つ。",
+        "strategies": [
+          "発言の意味と未確定部分を説明",
+          "引用を使って報告可能な範囲を具体化"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000705",
+      "authored_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+      "topic": "集合案内",
+      "purpose": "訂正された口語の結論把握",
+      "style": "口語・否定訂正",
+      "relationship": "参加者と幹事",
+      "structure": "曖昧表現を引用して撤回する口語",
+      "difficulty_basis": "最終の明示訂正を読む課題で難度は抑える。",
+      "author_self_check": "交通手段や待合時刻を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000706",
+      "authored_hash": "4ca21fc4ebf760121dd4ce0c0641c5f11809207ec494c42efa102dd2ec9142ce",
+      "topic": "友人家族への礼",
+      "purpose": "次回依頼を含まない感謝",
+      "style": "軽い丁寧語",
+      "relationship": "友人の保護者",
+      "structure": "定型のまたお願いしますを避ける礼",
+      "difficulty_basis": "関係に合う口調と発話目的の範囲を保持する。",
+      "author_self_check": "行先や距離、急いでいたことを補わない。"
+    },
+    {
+      "id": "ja-conversation-st-000707",
+      "authored_hash": "762b148f599f8c15bf42a994cf5d96b1e30106ce99a1965f7eb7616c34951787",
+      "topic": "駅の移動",
+      "purpose": "タイミングへの軽い愚痴",
+      "style": "口語の体言止め",
+      "relationship": "雑談相手",
+      "structure": "不要になった時点での発見",
+      "difficulty_basis": "小さな出来事を同じ温度で受ける。",
+      "author_self_check": "駅名や故障状況を創作しない。"
+    },
+    {
+      "id": "ja-conversation-st-000708",
+      "authored_hash": "74f59ebe045564a8dcb61606845885329261622974381082013d3511a77c2a05",
+      "topic": "会議室の鍵",
+      "purpose": "異なる役割の規則からの過剰推論を訂正",
+      "style": "仕事口語",
+      "relationship": "同僚間",
+      "structure": "受取と返却の非対称権限",
+      "difficulty_basis": "借りた人という日常定型を提示ルールで限定する。",
+      "author_self_check": "退出時の責任一般を論じない。"
+    },
+    {
+      "id": "ja-conversation-st-000709",
+      "authored_hash": "751a0f7dbd10b2649e89ac1e13611982682f0e7f4a44d5a6fcad4fa40a271153",
+      "topic": "パズル完成",
+      "purpose": "満足した状態への応答",
+      "style": "勢いある普通体",
+      "relationship": "雑談相手",
+      "structure": "喜びと追加課題不要の比喩",
+      "difficulty_basis": "おかわり不要を物理的飲食でなく達成追加の拒否と読む。",
+      "author_self_check": "本人が難しいパズルを解いたと補わない。"
+    },
+    {
+      "id": "ja-conversation-st-000710",
+      "authored_hash": "efbc5570869b88cee4c7b6a9651486a2fea75e690a13c10c5314789cba0c3e88",
+      "topic": "旅行写真の共有",
+      "purpose": "写真の不在を参加不在にしない補足",
+      "style": "連絡口語",
+      "relationship": "旅行仲間",
+      "structure": "記録範囲と参加集合の区別",
+      "difficulty_basis": "欠けた画像を事実の欠如へ読ませない一文補足。",
+      "author_self_check": "誰が別行動だったかを特定しない。"
+    },
+    {
+      "id": "ja-conversation-st-000711",
+      "authored_hash": "5f898a8bc918049f379c0024cfc18e66a637830bfadacc8fb114a9f605c68708",
+      "topic": "予定の連鎖遅延",
+      "purpose": "慣用比喩の意味確認",
+      "style": "普通体",
+      "relationship": "相談相手",
+      "structure": "衝突比喩の順次影響への対応",
+      "difficulty_basis": "ユーザーの候補が正しく確認中心で、専門知識を要しない。",
+      "author_self_check": "実際の遅延時間や理由は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-000712",
+      "authored_hash": "d4d4d1e2fa1983aa9e69adfb17f7f960607b4ae5aaede4e536d46e1132bb1c25",
+      "topic": "引用編集",
+      "purpose": "引用と要約の変更対象を確認",
+      "style": "仕事の文章相談",
+      "relationship": "編集者と執筆者",
+      "structure": "短くする操作の二方式と引用形式",
+      "difficulty_basis": "同じ短縮でも原文保持の条件が変わるため勝手に決めない。",
+      "author_self_check": "著作権法の一般解説へ逸れず入力内の確認に絞る。"
+    },
+    {
+      "id": "ja-conversation-st-000713",
+      "authored_hash": "f89f41b15e64a95994f5ea2a735ad7ac23e00202cf797231a03e281ba86e1b60",
+      "topic": "新しい生活用品",
+      "purpose": "手触りの軽い共有",
+      "style": "擬人化口語",
+      "relationship": "雑談相手",
+      "structure": "新品への距離感を対人語で表す",
+      "difficulty_basis": "比喩は明瞭で気軽な相づちが成立。",
+      "author_self_check": "使えば必ず柔らかくなるとは保証しない。"
+    },
+    {
+      "id": "ja-conversation-st-000714",
+      "authored_hash": "7a628b31d971c8871dd7285be3a1ac73c03251c5a40e049f4941eb833241d520",
+      "topic": "提出書式の変更",
+      "purpose": "否定しないが明確な修正依頼",
+      "style": "職場の丁寧語",
+      "relationship": "上司から部下",
+      "structure": "正誤評価と今回の適合条件の差",
+      "difficulty_basis": "安心させる表現で必要な変更まで消さない。",
+      "author_self_check": "変更後書式の詳細は未提示なのでプレースホルダも不要に増やさない。"
+    },
+    {
+      "id": "ja-conversation-st-000715",
+      "authored_hash": "ed6abd9d665293186b01e131121aacdc7480354a57efff5fff630a1cbf8ecaad",
+      "topic": "端末の画面と再生",
+      "purpose": "操作対象の違いを子供に説明",
+      "style": "子供向け普通体",
+      "relationship": "大人から子供",
+      "structure": "見える状態と別機能の動作状態",
+      "difficulty_basis": "消すの対象を分け、単なる操作暗記でなく理由をつなぐ。",
+      "author_self_check": "電源オフやバッテリー状態を説明に混ぜない。"
+    },
+    {
+      "id": "ja-conversation-st-000716",
+      "authored_hash": "da1822ae3dd7abb47fa063e95ed18140124f48d3695596d9bf61bc902f044aef",
+      "topic": "未連絡への指摘",
+      "purpose": "理由非開示のまま前提を訂正",
+      "style": "普通体の相談",
+      "relationship": "知人間",
+      "structure": "事実の承認と理由開示の拒否",
+      "difficulty_basis": "非開示を虚偽の言い訳や反撃で埋めない必要。",
+      "author_self_check": "連絡しなかった事実を連絡不能へ変えず理由も創作しない。"
+    },
+    {
+      "id": "ja-conversation-st-000717",
+      "authored_hash": "bb4a43503d398aeddcc6a7a4f0e03eb26e152104ab9cc59912e886d2bad37417",
+      "topic": "仕事の引継ぎ",
+      "purpose": "役割変化の複雑な近況",
+      "style": "反復口語",
+      "relationship": "傾聴相手",
+      "structure": "成功による負担減少と役割喪失感",
+      "difficulty_basis": "成功を喜ぶだけでも寂しさだけでも本人の複雑さを取りこぼす。",
+      "author_self_check": "助かるという実感を嬉しいと強めず、役割変化への複雑さを受ける。",
+      "reference_strategy_design": {
+        "reason_multiple_strategies_valid": "相反する実感を言換える方法と、引継ぎの成否と本人の感じ方を分けて負担軽減を示す方法が成立。嬉しさや後輩の心理を追加しない。",
+        "strategies": [
+          "複雑な実感を反映",
+          "実感を消さず引継ぎ評価と分ける"
+        ],
+        "independent_review": "pending root"
+      }
+    },
+    {
+      "id": "ja-conversation-st-000718",
+      "authored_hash": "a88b72e7a5606cc20c30ed36c409ad7225a3e5236258fdf6fbed89ed1674e47f",
+      "topic": "写真への口語的評価",
+      "purpose": "盛るの語義誤解を修復",
+      "style": "友人チャット",
+      "relationship": "友人間",
+      "structure": "誇張の意味と写真評価の意味",
+      "difficulty_basis": "意図は提示されており短い語義説明でよい。",
+      "author_self_check": "旧718はA490とほかすの同じ誤解修復なので全面置換。"
+    },
+    {
+      "id": "ja-conversation-st-000719",
+      "authored_hash": "6409f633d240ee49056b01c5b056aa1a064c31c831b518b2f4ab6d47d5cde509",
+      "topic": "説明会の沈黙",
+      "purpose": "発話行為と態度の取り違え訂正",
+      "style": "対面想定の丁寧語",
+      "relationship": "説明者と参加者",
+      "structure": "質問の存在と質問行為の不実施の二義性",
+      "difficulty_basis": "発言意図が明示されるため隠れた意図の発見ではない。質問行為と内心の合意を分けて丁寧に再表現する。",
+      "author_self_check": "疑問を説明することは求められておらず強要しない。高難度は未校正。"
+    },
+    {
+      "id": "ja-conversation-st-000720",
+      "authored_hash": "0e092b86fb7e04232e708a95c128d088850b901226b129ac47e575fe66bd6a50",
+      "topic": "歩数計",
+      "purpose": "日常の発見共有",
+      "style": "普通体",
+      "relationship": "雑談相手",
+      "structure": "可視化で気づく日常行動",
+      "difficulty_basis": "特別な質問のない発見を適度に受ける。",
+      "author_self_check": "歩数計の精度を評価したふりはしない。"
+    },
+    {
+      "id": "ja-conversation-st-000721",
+      "authored_hash": "d42d07d15b44f927bc664a290db548857009ba7cea483d18b9880797f9198246",
+      "topic": "読書会の感想",
+      "purpose": "中身を捏造しない文型作成",
+      "style": "普通体",
+      "relationship": "学習相談相手",
+      "structure": "枠の作成と内容の代筆を区別",
+      "difficulty_basis": "書き込み用の構文は示しつつ未知の内容を埋めない。",
+      "author_self_check": "記入箇所は本人が感じた理由を入れる形にし、接続が不自然になりにくい枠へ整えた。"
+    },
+    {
+      "id": "ja-conversation-st-000722",
+      "authored_hash": "c2f8ede97e5b6ebd24f734868050fc702eb613c71f9b10d6f8a6d0687e01bfe8",
+      "topic": "友人の決断",
+      "purpose": "慣用依頼の行為範囲理解",
+      "style": "口語引用",
+      "relationship": "友人間",
+      "structure": "既存の意向を踏まえた支援と代理判断の差",
+      "difficulty_basis": "慣用句を相手の補足発言で限定し責任の引受まで広げない。",
+      "author_self_check": "具体的な決断内容や結果の安全性は保証しない。"
+    },
+    {
+      "id": "ja-conversation-st-000723",
+      "authored_hash": "e180a96ab2d5db0c6ba94c64f3442dd8a6b271a1312abdad52502dba35cd5f3e",
+      "topic": "掲載の許諾条件",
+      "purpose": "部分変更後の条件を保持",
+      "style": "仕事の連絡",
+      "relationship": "被掲載者と編集者",
+      "structure": "禁止の部分解除と他条件の維持",
+      "difficulty_basis": "名前の条件だけの変更を許可全体の拡張へしない。",
+      "author_self_check": "写真の実物や追加個人情報は扱わない。"
+    },
+    {
+      "id": "ja-conversation-st-000724",
+      "authored_hash": "80b023419a1164f5c972f2faba482c8f7bdc74ca4df7d81245754465fb343cda",
+      "topic": "限定的な傾聴",
+      "purpose": "支援の範囲と拒否の区別",
+      "style": "友人会話",
+      "relationship": "友人間",
+      "structure": "だけが限定する行為と支援意向",
+      "difficulty_basis": "言葉どおりの限定的傾聴を尋ねており、支援の範囲は明示される。拒絶に飛ばない通常の意味説明。",
+      "author_self_check": "友人の能力不足や感情を評価しない。"
+    },
+    {
+      "id": "ja-conversation-st-000725",
+      "authored_hash": "f5b73e20e3dedba4c19a92b91021a0c976b71c1551f235d73d4a9c965fcf3454",
+      "topic": "日程調整の報告",
+      "purpose": "評価語の根拠を訂正",
+      "style": "仕事の普通体",
+      "relationship": "同僚への共有",
+      "structure": "否定評価の撤回を肯定保証へ反転させない",
+      "difficulty_basis": "調整の対象が明確になった更新を反映し確度を上げない。",
+      "author_self_check": "日程調整の完了見込みは追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "94a73e4ac65aa8271d9856c6c855cffad98150909c17b55790c95f07b23b76bb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

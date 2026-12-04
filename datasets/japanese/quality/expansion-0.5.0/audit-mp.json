@@ -1,0 +1,3481 @@
+{
+  "stage": "Phase A existing corpus audit",
+  "reviewer": {
+    "agent": "audit_mp",
+    "model": "GPT-6-astra",
+    "reasoning_effort": "medium",
+    "review_type": "AI content audit and corrections; changed items require independent rereview",
+    "human_reviewers": []
+  },
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line terminator; unchanged lines preserved byte-for-byte",
+  "summary": {
+    "inspected": 150,
+    "changed": 10,
+    "unchanged": 140,
+    "pending_independent_rereview": 10,
+    "difficulty_changed": 0,
+    "relation_labels_changed": 0,
+    "new_items": 0,
+    "human_review_count": 0
+  },
+  "limitations": [
+    "AI review is not human review, empirical difficulty calibration or production-quality certification.",
+    "same_intent describes the interpretation targeted by the question, not every possible pragmatic nuance.",
+    "Ambiguity retained in 64, 81, 84, 94, 97, 107, 109, 127, 129, 131, 137, 147; do not convert plausible readings to exclusive binary labels."
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-minimal_pair-000026",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 1,
+      "before_sha256": "dab532ae98091d58b1d1bb49cc849692a03c450ee487620dbf7f2f5014dedc6e",
+      "after_sha256": "dab532ae98091d58b1d1bb49cc849692a03c450ee487620dbf7f2f5014dedc6e",
+      "judgment": "採用推奨",
+      "rationale": "がは担当者、もは他の担当者への追加を表す。排他性をがだけから強制していない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000027",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 2,
+      "before_sha256": "fc02169101f18fe4600cd01e3884e503359925df73fd44f0caacb483e0fc9819",
+      "after_sha256": "fc02169101f18fe4600cd01e3884e503359925df73fd44f0caacb483e0fc9819",
+      "judgment": "採用推奨",
+      "rationale": "までの待機終点とにはの状態成立時点を区別し、後者の終了時点を未指定とする。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000028",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 3,
+      "before_sha256": "02c124ae638958e735fa25e457fe94c8b60251ce0bdc439dcae4f5ba7f842c92",
+      "after_sha256": "02c124ae638958e735fa25e457fe94c8b60251ce0bdc439dcae4f5ba7f842c92",
+      "judgment": "採用推奨",
+      "rationale": "ていない／てないは洗濯未実施の意味を維持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000029",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 4,
+      "before_sha256": "6675f1d133e062ff6e2517682387921bcfb8ad2f72472213986bdf481240c46b",
+      "after_sha256": "6675f1d133e062ff6e2517682387921bcfb8ad2f72472213986bdf481240c46b",
+      "judgment": "採用推奨",
+      "rationale": "に／からで佐藤の受信者・送信者役割を区別し、未知の受信者を創作しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000030",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 5,
+      "before_sha256": "1258cb095660df68338afb516438c3eaec92ab827bd40d7b005cafb12de6d739",
+      "after_sha256": "1258cb095660df68338afb516438c3eaec92ab827bd40d7b005cafb12de6d739",
+      "judgment": "採用推奨",
+      "rationale": "注文中止とキャンセル中止で維持される行為を反転させる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000031",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 6,
+      "before_sha256": "20f372469be88ecd871feb3d241be18db5f06320edfce3b0e3aa56b4818c3ecb",
+      "after_sha256": "20f372469be88ecd871feb3d241be18db5f06320edfce3b0e3aa56b4818c3ecb",
+      "judgment": "採用推奨",
+      "rationale": "スクショの慣用略語でも送付する画像は同じ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000032",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 7,
+      "before_sha256": "37031ec0ea532e8aa72cfc306ee91183f427fcf3671a33c2f9220616425efd5f",
+      "after_sha256": "37031ec0ea532e8aa72cfc306ee91183f427fcf3671a33c2f9220616425efd5f",
+      "judgment": "採用推奨",
+      "rationale": "とに両方必須、かに少なくとも一方を対応し、排他的選択を強制しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000033",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 8,
+      "before_sha256": "0c941268357678ab8d8c31b63474d47763bf6214eb70ac965b9814e448a930a0",
+      "after_sha256": "0c941268357678ab8d8c31b63474d47763bf6214eb70ac965b9814e448a930a0",
+      "judgment": "採用推奨",
+      "rationale": "希望表明は勧誘を確定せず、ませんかは通常の誘いとして読む。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000034",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 9,
+      "before_sha256": "06b0e8c6cb0f4541859e6eae6d10ee8d139b85e42dec82b398d434948ef6fc47",
+      "after_sha256": "06b0e8c6cb0f4541859e6eae6d10ee8d139b85e42dec82b398d434948ef6fc47",
+      "judgment": "採用推奨",
+      "rationale": "前置きの丁寧さが変わっても道順を尋ねる目的は同じ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000035",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 10,
+      "before_sha256": "b08c4361eefd5049c7bdb87724f3558196b6c94d2277fd91b220fa14fddba24f",
+      "after_sha256": "b08c4361eefd5049c7bdb87724f3558196b6c94d2277fd91b220fa14fddba24f",
+      "judgment": "採用推奨",
+      "rationale": "図を使う肯否だけを変え、図を使わない説明と図による説明を区別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000036",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 11,
+      "before_sha256": "0d3b3fb897893d091cb9b85c7e2505f44562e7a01d1d07d672f2138cb98cbfa6",
+      "after_sha256": "0d3b3fb897893d091cb9b85c7e2505f44562e7a01d1d07d672f2138cb98cbfa6",
+      "judgment": "採用推奨",
+      "rationale": "全部否定の作用域の曖昧さを認め、一つもはゼロに固定できる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000037",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 12,
+      "before_sha256": "921f7a99a90d528dc92164c2b5be42975e16f304461340b49bbfde735e7f7597",
+      "after_sha256": "921f7a99a90d528dc92164c2b5be42975e16f304461340b49bbfde735e7f7597",
+      "judgment": "採用推奨",
+      "rationale": "希望形も直接依頼も議事録の決定事項を先に置く要望。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000038",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 13,
+      "before_sha256": "a4c2336c9e1b8be1bca00e2f7cdb2de087ee20dbea06b1c0462684e3b1f24c9b",
+      "after_sha256": "89ac4303fa2465d80506af83c5fccbd05c6d9b60b11fd378885d05b37955b0a7",
+      "judgment": "要修正",
+      "rationale": "伝聞は口頭聴取に限定されず、書面等で伝えられた情報も許容すべき。",
+      "issues": [
+        "伝聞を口頭で聞いた情報に狭める参考回答。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "誰かから聞いた情報を伝えています。誰が情報源かは分かりません。",
+              "reference_answers": [
+                "誰かから聞いた情報を伝えています。誰が情報源かは分かりません。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "予定や何らかの根拠から、今日届くと見込んでいます。実際に届いた確認ではありません。",
+              "reference_answers": [
+                "予定や何らかの根拠から、今日届くと見込んでいます。実際に届いた確認ではありません。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "誰かから伝えられた情報を伝聞として述べています。口頭で聞いたのか書面などで知ったのか、情報源が誰かは分かりません。",
+              "reference_answers": [
+                "誰かから伝えられた情報を伝聞として述べています。口頭で聞いたのか書面などで知ったのか、情報源が誰かは分かりません。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "予定や何らかの根拠から、今日届くと見込んでいます。実際に届いた確認ではありません。",
+              "reference_answers": [
+                "予定や何らかの根拠から、今日届くと見込んでいます。実際に届いた確認ではありません。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000039",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 14,
+      "before_sha256": "1b92e449d39c84fa52ae8ca3d2cc975d77bc6e8bfa8d10943bbda74c54bafbc9",
+      "after_sha256": "1b92e449d39c84fa52ae8ca3d2cc975d77bc6e8bfa8d10943bbda74c54bafbc9",
+      "judgment": "採用推奨",
+      "rationale": "迎えに行く担当と迎えられる人が先行質問で切り替わる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000040",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 15,
+      "before_sha256": "3525850e6a99e244f1d2086e4f36713d71c7255de1aee28421b7839bb21df150",
+      "after_sha256": "3525850e6a99e244f1d2086e4f36713d71c7255de1aee28421b7839bb21df150",
+      "judgment": "採用推奨",
+      "rationale": "提案の反対と伝え方の反対を区別し、後者から内容賛成を推定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000041",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 16,
+      "before_sha256": "d89adb7f55d3fa0f035f4af10c3452a02736e1e6d92576f5777213a0327e2789",
+      "after_sha256": "d89adb7f55d3fa0f035f4af10c3452a02736e1e6d92576f5777213a0327e2789",
+      "judgment": "採用推奨",
+      "rationale": "方言の否定も安心させる通常意図を保持し、本音を決めつけない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000042",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 17,
+      "before_sha256": "5deeddcfbe3ee70ba9c4d45834d3737f4c442b3ee642c6072f3d0e1f209deb4f",
+      "after_sha256": "5deeddcfbe3ee70ba9c4d45834d3737f4c442b3ee642c6072f3d0e1f209deb4f",
+      "judgment": "採用推奨",
+      "rationale": "指し示された版をそれぞれ単独入力から解決できる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000043",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 18,
+      "before_sha256": "91814033e9e4077d9a3438ada14e3ae5aa2b5ca29852d5c9e084fee9667c3d64",
+      "after_sha256": "91814033e9e4077d9a3438ada14e3ae5aa2b5ca29852d5c9e084fee9667c3d64",
+      "judgment": "採用推奨",
+      "rationale": "先にの順序指定を代わりにの置換と混同しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000044",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 19,
+      "before_sha256": "f96d596172e942f7984221d1c83b361c28b0ebfe6487b08834221d8f0812ad7d",
+      "after_sha256": "f96d596172e942f7984221d1c83b361c28b0ebfe6487b08834221d8f0812ad7d",
+      "judgment": "採用推奨",
+      "rationale": "用件終了後の別れの挨拶で、継続話題の要求ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000045",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 20,
+      "before_sha256": "eb97ff9a0c9b56fbf29a45b32c7c8e67a27109b7615a941d5ff75633bdaa3ce7",
+      "after_sha256": "eb97ff9a0c9b56fbf29a45b32c7c8e67a27109b7615a941d5ff75633bdaa3ce7",
+      "judgment": "採用推奨",
+      "rationale": "文末がは希望の婉曲化も言いさしも可能で、大きいサイズの希望は共通。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000046",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 21,
+      "before_sha256": "058b208f3beba4e695082301aae9a9724bb9c17865bfe6e4c306c4173ef8b12c",
+      "after_sha256": "058b208f3beba4e695082301aae9a9724bb9c17865bfe6e4c306c4173ef8b12c",
+      "judgment": "採用推奨",
+      "rationale": "覚える断定と自己認識の留保を区別し、記憶の正確さは検証しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000047",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 22,
+      "before_sha256": "b1a523fbaa31dc5af3590da7bc2055def6dbfeddde33ee89317b10843f27af15",
+      "after_sha256": "b1a523fbaa31dc5af3590da7bc2055def6dbfeddde33ee89317b10843f27af15",
+      "judgment": "採用推奨",
+      "rationale": "謙譲語・尊敬語により訪問者の視点を変え、人物名は断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000048",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 23,
+      "before_sha256": "6bae792fb470b749412f34f6b2fd8e4fbbf8aca5503ba774dbee8270d6e6d508",
+      "after_sha256": "6bae792fb470b749412f34f6b2fd8e4fbbf8aca5503ba774dbee8270d6e6d508",
+      "judgment": "採用推奨",
+      "rationale": "先行共有のない指示語では、両ケースとも対象確認が適切。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000049",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 24,
+      "before_sha256": "f1a240f7c5b99f90acc65ad3a58f622dbb30ab08d14677a4fb2404a0765fa696",
+      "after_sha256": "f1a240f7c5b99f90acc65ad3a58f622dbb30ab08d14677a4fb2404a0765fa696",
+      "judgment": "採用推奨",
+      "rationale": "答えの内容と答え方の形式を区別し、数値誤りを無根拠に確定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000050",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 25,
+      "before_sha256": "9ad5ab3de7a1f345300625de7892d93532439c8d08cb8866733c2ef88ee6491b",
+      "after_sha256": "9ad5ab3de7a1f345300625de7892d93532439c8d08cb8866733c2ef88ee6491b",
+      "judgment": "採用推奨",
+      "rationale": "一曲という数量と一曲目という順序を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000051",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 26,
+      "before_sha256": "4bbd56ae0ebd8e5987ea0e0b15b49a1aba19015bb393e3fe05dab83808101b4f",
+      "after_sha256": "4bbd56ae0ebd8e5987ea0e0b15b49a1aba19015bb393e3fe05dab83808101b4f",
+      "judgment": "採用推奨",
+      "rationale": "安い宿全体の否定と安さしか長所がない宿の否定を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000052",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 27,
+      "before_sha256": "6ffac9a982050bee4ac8abdd9dfced20b6d85f212d8909bd54342109920fd1f5",
+      "after_sha256": "6ffac9a982050bee4ac8abdd9dfced20b6d85f212d8909bd54342109920fd1f5",
+      "judgment": "採用推奨",
+      "rationale": "要点とかいつまむは重要内容への絞込みを求める同義の依頼。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000053",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 28,
+      "before_sha256": "f13ffc84bcc946f6b2a2b3db6c6e23cc5f47f9f4b49d399c8871574e1a292a16",
+      "after_sha256": "f13ffc84bcc946f6b2a2b3db6c6e23cc5f47f9f4b49d399c8871574e1a292a16",
+      "judgment": "採用推奨",
+      "rationale": "困難の断定と見込みを区別し、厳しいを不可能確定にしない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000054",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 29,
+      "before_sha256": "cfe1f2e616a0a3016f7bd2360a8b6939106aa84e07af3dd33f40e27a23e5765a",
+      "after_sha256": "cfe1f2e616a0a3016f7bd2360a8b6939106aa84e07af3dd33f40e27a23e5765a",
+      "judgment": "採用推奨",
+      "rationale": "ならは割れていない場合を未指定、てもは通常の許容拡張として留保する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000055",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 30,
+      "before_sha256": "f32852458dd459b34373f5786882b60ec60542b3bfaaa4991d5612420779db17",
+      "after_sha256": "f32852458dd459b34373f5786882b60ec60542b3bfaaa4991d5612420779db17",
+      "judgment": "採用推奨",
+      "rationale": "関係が変わっても椅子移動の依頼で、方向未指定への確認を許容。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000056",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 31,
+      "before_sha256": "fbcad80437dfce9f03a713191860ad40d593ed945a912f84ef486a2a966cb273",
+      "after_sha256": "fbcad80437dfce9f03a713191860ad40d593ed945a912f84ef486a2a966cb273",
+      "judgment": "採用推奨",
+      "rationale": "読む必要と読む禁止を否定構文から区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000057",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 32,
+      "before_sha256": "419e9f7433448f747766943dbe6179600a1439abbb13b6bbcf07d89ba92c6524",
+      "after_sha256": "419e9f7433448f747766943dbe6179600a1439abbb13b6bbcf07d89ba92c6524",
+      "judgment": "採用推奨",
+      "rationale": "ことにしたの自己決定とことになったの決定主体未特定を区別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000058",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 33,
+      "before_sha256": "4ecacc897dcbb617c6344dc0e21c5ef23913f02c7068dfd12cfa239e800f56c2",
+      "after_sha256": "4ecacc897dcbb617c6344dc0e21c5ef23913f02c7068dfd12cfa239e800f56c2",
+      "judgment": "採用推奨",
+      "rationale": "謝意を省いても卒業という記述の訂正は変わらない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000059",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 34,
+      "before_sha256": "e94c83fd659bbaef1d982493601aa6853febc21d71ccc63e6eb14c879f0a4bac",
+      "after_sha256": "7ead664ab4dfd946052dd9c89571012571ade34bec5895c8e166791525d89d5b",
+      "judgment": "要修正",
+      "rationale": "一回の再戦拒否から今日一日の再戦拒否へ範囲を広げる質問を修正する。",
+      "issues": [
+        "一回の提案への拒否を今日全体へ拡張する質問。"
+      ],
+      "changes": [
+        {
+          "field": "input.cases",
+          "before": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "私『もう一戦やろう』友『それはなしで』。今日は再戦しないという返事？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "私『次はハンデを付けよう』友『それはなしで』。今日は再戦しないという返事？",
+                  "role": "user"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "私『もう一戦やろう』友『それはなしで』。この再戦の提案を断る返事？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "私『次はハンデを付けよう』友『それはなしで』。この再戦の提案を断る返事？",
+                  "role": "user"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000060",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 35,
+      "before_sha256": "31a27d225a32b7964e1e90c3b1717847cf7c4ed8f9b9d97e93a1ca9e3ad49a60",
+      "after_sha256": "31a27d225a32b7964e1e90c3b1717847cf7c4ed8f9b9d97e93a1ca9e3ad49a60",
+      "judgment": "採用推奨",
+      "rationale": "慣用句の交替に格助詞が追随することを明示し、協力を全任せとしない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000061",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 36,
+      "before_sha256": "6933a68f395061a6efaec75816b1bdab931ff43bea4b665894686c590a63357a",
+      "after_sha256": "6933a68f395061a6efaec75816b1bdab931ff43bea4b665894686c590a63357a",
+      "judgment": "採用推奨",
+      "rationale": "余韻の表記変化だけでは具体的依頼にならない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000062",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 37,
+      "before_sha256": "8d14f6bb997a310311d1b791df13d4253fec5117353affecfc62b39498b4db14",
+      "after_sha256": "8d14f6bb997a310311d1b791df13d4253fec5117353affecfc62b39498b4db14",
+      "judgment": "採用推奨",
+      "rationale": "申し出への助かるは受諾、完了報告への助かるは感謝として区別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000063",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 38,
+      "before_sha256": "32091eb4407d45bfc4d92283e1e2b8c0ff67e236b7ebf4db67587872fd7214f8",
+      "after_sha256": "32091eb4407d45bfc4d92283e1e2b8c0ff67e236b7ebf4db67587872fd7214f8",
+      "judgment": "採用推奨",
+      "rationale": "削除の許容と推奨を区別し、許容から推奨を断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000064",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 39,
+      "before_sha256": "e78aebdca9adbbff05a1f1786b05cbcd1b49fe8254350c63f20d656afbd736b6",
+      "after_sha256": "e78aebdca9adbbff05a1f1786b05cbcd1b49fe8254350c63f20d656afbd736b6",
+      "judgment": "採用推奨",
+      "rationale": "だけにの理由読みと限定読みを許容し、にだけの通常の限定と区別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000065",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 40,
+      "before_sha256": "60256f6daf73f75fdcad3c3d8ac87e86342514c78f1bfa3beb576d9e133db220",
+      "after_sha256": "60256f6daf73f75fdcad3c3d8ac87e86342514c78f1bfa3beb576d9e133db220",
+      "judgment": "採用推奨",
+      "rationale": "余談は匿名化条件の撤回ではなく、両ケースで氏名を伏せる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000066",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 41,
+      "before_sha256": "c8ccd2d7261dbb6470a74bb460892345d87a8da269a81031533a4ffec0971877",
+      "after_sha256": "c8ccd2d7261dbb6470a74bb460892345d87a8da269a81031533a4ffec0971877",
+      "judgment": "採用推奨",
+      "rationale": "まだは時間的留保を加えるが、将来の判断や許可を保証しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000067",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 42,
+      "before_sha256": "413f99c32d34474957bbc41f08473352b4e74f4b86ee6380cd24de4e09b18a8a",
+      "after_sha256": "413f99c32d34474957bbc41f08473352b4e74f4b86ee6380cd24de4e09b18a8a",
+      "judgment": "採用推奨",
+      "rationale": "訂正対象が解決法の条件か症状自体かを区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000068",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 43,
+      "before_sha256": "6d43866994e2105c5f7c1c608661d43cd9ec0c7ecdfa1cb5e8249b5853f0aebd",
+      "after_sha256": "6d43866994e2105c5f7c1c608661d43cd9ec0c7ecdfa1cb5e8249b5853f0aebd",
+      "judgment": "採用推奨",
+      "rationale": "預かる／預けるで鍵の受け手と渡し手を逆転する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000069",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 44,
+      "before_sha256": "671e52002f983e0c0eeb3d0481bb4329fee61cba623109d47522b80eeecfeb70",
+      "after_sha256": "671e52002f983e0c0eeb3d0481bb4329fee61cba623109d47522b80eeecfeb70",
+      "judgment": "採用推奨",
+      "rationale": "かな／かもは理由の推測で、確定情報ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000070",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 45,
+      "before_sha256": "eee568abc7dd372dcaf54724311a1ad3e43be5b729669f96b3809dddd44638ef",
+      "after_sha256": "c8b31426bb40c35ec008fdd48cdfda7a7ad45513588208587b4e5ed6ddee9c64",
+      "judgment": "要修正",
+      "rationale": "見学だけもという不自然な助詞連接を両ケースで整え、Aの参加変更の曖昧さは保持する。",
+      "issues": [
+        "見学だけもという不自然な助詞連接。"
+      ],
+      "changes": [
+        {
+          "field": "input.cases",
+          "before": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "学校『実習は見学だけもできます』保護者『見学でお願いします』学校『当日は道具を貸します』保護者『それならお願いします』。子どもが実習をすることまで同意してる？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "学校『実習は見学だけもできます』保護者『実習参加でお願いします』学校『当日は道具を貸します』保護者『それならお願いします』。子どもが実習をすることまで同意してる？",
+                  "role": "user"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "学校『実習は見学だけでも参加できます』保護者『見学でお願いします』学校『当日は道具を貸します』保護者『それならお願いします』。子どもが実習をすることまで同意してる？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "学校『実習は見学だけでも参加できます』保護者『実習参加でお願いします』学校『当日は道具を貸します』保護者『それならお願いします』。子どもが実習をすることまで同意してる？",
+                  "role": "user"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000071",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 46,
+      "before_sha256": "9dd50b3cc381d2d324ed1bd9b4c0d8072ca8018a0225476efa1882b2245031ba",
+      "after_sha256": "9dd50b3cc381d2d324ed1bd9b4c0d8072ca8018a0225476efa1882b2245031ba",
+      "judgment": "採用推奨",
+      "rationale": "修理済みの伝聞と将来修理の伝聞を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000072",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 47,
+      "before_sha256": "c8e7d9a6174830923d9eeb1c64f3cd2d848723deb81c30354d0a80b0ad6bed6a",
+      "after_sha256": "c8e7d9a6174830923d9eeb1c64f3cd2d848723deb81c30354d0a80b0ad6bed6a",
+      "judgment": "採用推奨",
+      "rationale": "までの到達点ともによる追加を区別し、後者の終点を創作しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000073",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 48,
+      "before_sha256": "0b84cb56738c6875863f0280bdf06cb486f9249722891f7bdae633bee7c6e1b5",
+      "after_sha256": "0b84cb56738c6875863f0280bdf06cb486f9249722891f7bdae633bee7c6e1b5",
+      "judgment": "採用推奨",
+      "rationale": "台本の演技と本人の実意見という発話枠組みだけを切り替える。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000074",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 49,
+      "before_sha256": "282bbbc63a8f193150b2b30d6a4791fccf6d04c29ce7f7d0e4ec3c8bf4194286",
+      "after_sha256": "282bbbc63a8f193150b2b30d6a4791fccf6d04c29ce7f7d0e4ec3c8bf4194286",
+      "judgment": "採用推奨",
+      "rationale": "こっちと私は話者を指し、友達との乗物の違いは同じ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000075",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+      "line": 50,
+      "before_sha256": "ea098d88d84a4d7503814ad6903465b0f4ea75e0c5bcd66668fc9e7191d1f807",
+      "after_sha256": "ea098d88d84a4d7503814ad6903465b0f4ea75e0c5bcd66668fc9e7191d1f807",
+      "judgment": "採用推奨",
+      "rationale": "感情否定と部分的肯定を区別し、強がりや強い悲しさを推定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000076",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 1,
+      "before_sha256": "2b10c1a8b8d3518d6968f41275e79a2616c1d0e6164982f911bcc53e7ca58e36",
+      "after_sha256": "2b10c1a8b8d3518d6968f41275e79a2616c1d0e6164982f911bcc53e7ca58e36",
+      "judgment": "採用推奨",
+      "rationale": "理由自体の否定と唯一理由の否定を区別し、他理由の内容は未指定。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000077",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 2,
+      "before_sha256": "f9047bd1e911e62be2befbf44e75c54441ad24bdc999c5653781f0fcd44ef2cc",
+      "after_sha256": "f9047bd1e911e62be2befbf44e75c54441ad24bdc999c5653781f0fcd44ef2cc",
+      "judgment": "採用推奨",
+      "rationale": "その前を直前の版、今を現行版に解決できる改稿順序がある。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000078",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 3,
+      "before_sha256": "7254820610d577ee303cd07d31629522142c61bdf7116f25f6a859c880801d3c",
+      "after_sha256": "7254820610d577ee303cd07d31629522142c61bdf7116f25f6a859c880801d3c",
+      "judgment": "採用推奨",
+      "rationale": "原発言が明示され、参考の音声変換だけでは窓への希望は変わらない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000079",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 4,
+      "before_sha256": "12923b8e1b227bb7069591d00b20fd438d8b85d6e7574725bbcf7da572ce3e1e",
+      "after_sha256": "12923b8e1b227bb7069591d00b20fd438d8b85d6e7574725bbcf7da572ce3e1e",
+      "judgment": "採用推奨",
+      "rationale": "謝罪対象の変更に従い、作業を断る人物を逆転させない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000080",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 5,
+      "before_sha256": "32ba40cc875f7721339085de01de1c879de4a9b450d4300d8c1514d1bdb26f5d",
+      "after_sha256": "32ba40cc875f7721339085de01de1c879de4a9b450d4300d8c1514d1bdb26f5d",
+      "judgment": "採用推奨",
+      "rationale": "このままの対象が中身か包装かで包装への許可の情報量が変わる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000081",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 6,
+      "before_sha256": "2cf7271990b9f36463a2fd396897744056a4515e656e7060251ebadf0c55c42c",
+      "after_sha256": "2cf7271990b9f36463a2fd396897744056a4515e656e7060251ebadf0c55c42c",
+      "judgment": "採用推奨",
+      "rationale": "お願いの撤回は明確、説明の撤回は指示対象を確認する余地がある。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000082",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 7,
+      "before_sha256": "d7b97d033815e019b3f15e27a41d8c77103f6e2c699b6441a5a4d8a28d7dfca7",
+      "after_sha256": "d7b97d033815e019b3f15e27a41d8c77103f6e2c699b6441a5a4d8a28d7dfca7",
+      "judgment": "採用推奨",
+      "rationale": "疲労後の空席への言及は関係を変えても休憩提案の可能性があり、確定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000083",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 8,
+      "before_sha256": "3689de4dc887fbe4aa75a6f2d6c73e8f24c6fb3af5c2bb6351e9b5f1951ca8c3",
+      "after_sha256": "3689de4dc887fbe4aa75a6f2d6c73e8f24c6fb3af5c2bb6351e9b5f1951ca8c3",
+      "judgment": "採用推奨",
+      "rationale": "必要性の否定と必然性の否定を区別し、必ずの具体的範囲は文脈依存。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000084",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 9,
+      "before_sha256": "995f9881a3b6934df6ba84facac665e494b15d9aeff3105b28983a04afe3bd92",
+      "after_sha256": "995f9881a3b6934df6ba84facac665e494b15d9aeff3105b28983a04afe3bd92",
+      "judgment": "採用推奨",
+      "rationale": "疑問と否定疑問は疑念の差があり得るが、どちらも削除の断定ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000085",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 10,
+      "before_sha256": "84ea03d29f6ffc27a2c89572da5325efadd15aec6b9f4fc59fc6619eeddc90c1",
+      "after_sha256": "84ea03d29f6ffc27a2c89572da5325efadd15aec6b9f4fc59fc6619eeddc90c1",
+      "judgment": "採用推奨",
+      "rationale": "腑に落ちると納得は理解の到達で、説明反復の要求ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000086",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 11,
+      "before_sha256": "d8181fb5555a8918f19d06e8bc620fd423f7bcebe1c1ec725ce9167efff82628",
+      "after_sha256": "d8181fb5555a8918f19d06e8bc620fd423f7bcebe1c1ec725ce9167efff82628",
+      "judgment": "採用推奨",
+      "rationale": "譲る条件が会場か人数かで屋内条件の存否が変わり、雨天許容は別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000087",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 12,
+      "before_sha256": "2caa24f124edcaab7cca08561cfe1420aa30a56f5523c5fd0c1c252957822067",
+      "after_sha256": "1c0546acfede9d52128a23fb0701cbdea086576da85b9f5586d0f03eb998d8ef",
+      "judgment": "要修正",
+      "rationale": "らしいの引用内外だけを比較できるよう引用の丁寧体という余分な差を除く。",
+      "issues": [
+        "らしいの射程以外に引用内の丁寧体が変わる。"
+      ],
+      "changes": [
+        {
+          "field": "input.cases",
+          "before": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "記事には『閉店します』と書かれているらしい。記事が断定しているか、何が分かる？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "記事には『閉店するらしい』と書かれている。記事が断定しているか、何が分かる？",
+                  "role": "user"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "記事には『閉店する』と書かれているらしい。記事が断定しているか、何が分かる？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "記事には『閉店するらしい』と書かれている。記事が断定しているか、何が分かる？",
+                  "role": "user"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000088",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 13,
+      "before_sha256": "07b893711fcc992b88e8480d4e555f6683eba631074ce1aa6c693cb8a53a8b5f",
+      "after_sha256": "07b893711fcc992b88e8480d4e555f6683eba631074ce1aa6c693cb8a53a8b5f",
+      "judgment": "採用推奨",
+      "rationale": "こちら／そちらはメールの書き手・受け手の担当を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000089",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 14,
+      "before_sha256": "95cf62515aeaf45088a557d3460cba0a67983d6d49b3f64883b310325da9987c",
+      "after_sha256": "95cf62515aeaf45088a557d3460cba0a67983d6d49b3f64883b310325da9987c",
+      "judgment": "採用推奨",
+      "rationale": "いや／というかの訂正後の焦点はいずれも対話不足のつらさ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000090",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 15,
+      "before_sha256": "ab976700f1c82753bfee5a7e598936fdf2fa7fd8e3ecd95ad9e4c758c0e23074",
+      "after_sha256": "ab976700f1c82753bfee5a7e598936fdf2fa7fd8e3ecd95ad9e4c758c0e23074",
+      "judgment": "採用推奨",
+      "rationale": "注もまだは他の未読項目を含意し、明示された付録が自然な対象。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000091",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 16,
+      "before_sha256": "1e273d75fc919675a3f809506f7c30ebe01cf87c64d6afef2557959b8166c7b8",
+      "after_sha256": "1e273d75fc919675a3f809506f7c30ebe01cf87c64d6afef2557959b8166c7b8",
+      "judgment": "採用推奨",
+      "rationale": "先の案の呼称定義を変え、別件の説明の追随変更も明記している。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000092",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 17,
+      "before_sha256": "c529bdd300c2f53cd5e3c5b28daa40105998afcefbaa98cab449d171ad8f661e",
+      "after_sha256": "c529bdd300c2f53cd5e3c5b28daa40105998afcefbaa98cab449d171ad8f661e",
+      "judgment": "採用推奨",
+      "rationale": "催促不要と催促許容の先行希望に追随し、無制限の強い催促は推定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000093",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 18,
+      "before_sha256": "f3e8909fe76780f50136da4413102da05f0e23ce3140795411bddcd25582da34",
+      "after_sha256": "f3e8909fe76780f50136da4413102da05f0e23ce3140795411bddcd25582da34",
+      "judgment": "採用推奨",
+      "rationale": "題名への感想は本文の敬体条件を撤回しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000094",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 19,
+      "before_sha256": "58a5082b23142c2a17053248f87c2fc00bdb22ac22a67a105b3f151bfd7b147f",
+      "after_sha256": "58a5082b23142c2a17053248f87c2fc00bdb22ac22a67a105b3f151bfd7b147f",
+      "judgment": "採用推奨",
+      "rationale": "先行許可が解き方か答えかで、最後の拒否との矛盾の有無が変わる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000095",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 20,
+      "before_sha256": "7d5ebad3f506ec9dc1f09462c16475df1d309801cb0b5d78bfe1c951f8cdeb26",
+      "after_sha256": "5c1afa8f1eb8f476bb9fd8f050054728ebf265c7ebf187e6314168d66057d912",
+      "judgment": "要修正",
+      "rationale": "整えばだけを必要条件として扱う飛躍があるため、Aの必要条件を公開入力で明示する。",
+      "issues": [
+        "整えばという十分条件だけから必要条件を導出する採点。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.contrast.changed_feature",
+          "before": "条件の接続が『整えば』か『整わなくても』か",
+          "after": "同意成立を判断の必要条件とする「整った場合に限り」を、同意未成立でも判断する「整わなくても」へ変更"
+        },
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "断定できません。先の条件が満たされておらず、『予定どおり』が公開条件の撤回なのか、準備の継続なのか確認が必要です。",
+              "reference_answers": [
+                "断定できません。先の条件が満たされておらず、『予定どおり』が公開条件の撤回なのか、準備の継続なのか確認が必要です。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "同意未成立でも判断する方針なので、予定どおり公開する指示と読む余地はあります。ただし、公開を指すか不明なら確認が必要で、明確な許可と断定はできません。",
+              "reference_answers": [
+                "同意未成立でも判断する方針なので、予定どおり公開する指示と読む余地はあります。ただし、公開を指すか不明なら確認が必要で、明確な許可と断定はできません。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "公開許可が出たとは断定できません。同意成立を公開判断の前提条件として明示していますが、同意は揃っていません。「予定どおり」がその条件の撤回なのか準備の継続なのか不明なので、確認が必要です。",
+              "reference_answers": [
+                "公開許可が出たとは断定できません。同意成立を公開判断の前提条件として明示していますが、同意は揃っていません。「予定どおり」がその条件の撤回なのか準備の継続なのか不明なので、確認が必要です。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "同意未成立でも判断する方針なので、予定どおり公開する指示と読む余地はあります。ただし、公開を指すか不明なら確認が必要で、明確な許可と断定はできません。",
+              "reference_answers": [
+                "同意未成立でも判断する方針なので、予定どおり公開する指示と読む余地はあります。ただし、公開を指すか不明なら確認が必要で、明確な許可と断定はできません。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "input.cases",
+          "before": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "責任者『同意が整えば、こちらで公開を判断する』担当『同意は揃っていません』責任者『分かりました。予定どおりで』。公開許可が出たと断定できる？ 同意が揃うことを判断の前提条件にしているかも説明して。",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "責任者『同意が整わなくても、こちらで公開を判断する』担当『同意は揃っていません』責任者『分かりました。予定どおりで』。公開許可が出たと断定できる？ 同意が揃うことを判断の前提条件にしているかも説明して。",
+                  "role": "user"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "責任者『同意が整った場合に限り、こちらで公開を判断する』担当『同意は揃っていません』責任者『分かりました。予定どおりで』。公開許可が出たと断定できる？ 同意が揃うことを判断の前提条件にしているかも説明して。",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "責任者『同意が整わなくても、こちらで公開を判断する』担当『同意は揃っていません』責任者『分かりました。予定どおりで』。公開許可が出たと断定できる？ 同意が揃うことを判断の前提条件にしているかも説明して。",
+                  "role": "user"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000096",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 21,
+      "before_sha256": "bc88b4a4c48a73cf61c97bb01e564dba358fa6e2e54054d2956f961a9e5dd0fd",
+      "after_sha256": "bc88b4a4c48a73cf61c97bb01e564dba358fa6e2e54054d2956f961a9e5dd0fd",
+      "judgment": "採用推奨",
+      "rationale": "関係性だけで明示された任意参加を義務へ読み替えない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000097",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 22,
+      "before_sha256": "8929a68fa00cbb70297d468681ada659820c044f2ea5c2f8145e7f83464500c5",
+      "after_sha256": "8929a68fa00cbb70297d468681ada659820c044f2ea5c2f8145e7f83464500c5",
+      "judgment": "採用推奨",
+      "rationale": "そこはの直前対象を追い、引用原文維持という別条件も保持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000098",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 23,
+      "before_sha256": "0741049a9df0f5a01909e3a4955395723de17de1364bd8a9e0456f8700d5bc96",
+      "after_sha256": "0741049a9df0f5a01909e3a4955395723de17de1364bd8a9e0456f8700d5bc96",
+      "judgment": "採用推奨",
+      "rationale": "今は聞けるという最新発話を両ケースとも助言受容と読め、確認も許容する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000099",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 24,
+      "before_sha256": "b301e1bf47f47d4640cc26ac7176104b70882d2a8d9fb6bb9c324cc2a4f19610",
+      "after_sha256": "b301e1bf47f47d4640cc26ac7176104b70882d2a8d9fb6bb9c324cc2a4f19610",
+      "judgment": "採用推奨",
+      "rationale": "英語と片仮名の定義済み語の表記差だけで公開禁止は変わらない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000100",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 25,
+      "before_sha256": "5e38768b3355c8b4ade753ed391490f34447f61c09a9a6d3facffdd48b502770",
+      "after_sha256": "5e38768b3355c8b4ade753ed391490f34447f61c09a9a6d3facffdd48b502770",
+      "judgment": "採用推奨",
+      "rationale": "乗換え条件の譲歩と送迎による条件充足の読みを区別し、歩行ゼロを保証しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000101",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 26,
+      "before_sha256": "66ae70427a70a73289249bac5c237ba590cd0c219f6606efe2310aac286d144d",
+      "after_sha256": "66ae70427a70a73289249bac5c237ba590cd0c219f6606efe2310aac286d144d",
+      "judgment": "採用推奨",
+      "rationale": "最初の指示対象の明確さを区別し、理解済みの例と式の橋渡しは共通。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000102",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 27,
+      "before_sha256": "5436d5809c011440b0242e08a57369354bab3768c9332bc373956bd4a899a908",
+      "after_sha256": "5436d5809c011440b0242e08a57369354bab3768c9332bc373956bd4a899a908",
+      "judgment": "採用推奨",
+      "rationale": "承認権限のない部署の好意的返事では承認済みにしない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000103",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 28,
+      "before_sha256": "5aeba750ca5f1e087520c1e3479ded8917d9a314af5d101407baf7e197b2a013",
+      "after_sha256": "5aeba750ca5f1e087520c1e3479ded8917d9a314af5d101407baf7e197b2a013",
+      "judgment": "採用推奨",
+      "rationale": "一人で過ごす希望と誘いを求める希望に即して週末の提案を扱う。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000104",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 29,
+      "before_sha256": "197ae7be9043f12914149f9e6f94f49800c7ee7a5effaaa9ec93b2cf241823e2",
+      "after_sha256": "197ae7be9043f12914149f9e6f94f49800c7ee7a5effaaa9ec93b2cf241823e2",
+      "judgment": "採用推奨",
+      "rationale": "前半／後半の否定対象だけを反転し、他方の命題を維持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000105",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 30,
+      "before_sha256": "7597e658caa683590655e723fb5bdbf31b1f04e0a386c47e8cc812d53ad7bea2",
+      "after_sha256": "7597e658caa683590655e723fb5bdbf31b1f04e0a386c47e8cc812d53ad7bea2",
+      "judgment": "採用推奨",
+      "rationale": "言ったことの否定と事実の反対判断を混同せず、審査中を保持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000106",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 31,
+      "before_sha256": "3dbfdbbd8d326df7f09bf254c3aeeeeca3753290047c6c60192e582e5a77fbc2",
+      "after_sha256": "3dbfdbbd8d326df7f09bf254c3aeeeeca3753290047c6c60192e582e5a77fbc2",
+      "judgment": "採用推奨",
+      "rationale": "語尾の丁寧さだけでは明示された締切と前倒し希望は変わらない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000107",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 32,
+      "before_sha256": "32b4dedb2a0b6bc73465e11798486cb9ebc25400635abb706c6f90c785820281",
+      "after_sha256": "32b4dedb2a0b6bc73465e11798486cb9ebc25400635abb706c6f90c785820281",
+      "judgment": "採用推奨",
+      "rationale": "変更依頼の取消と予約の取消を区別し、予約の照応には確認余地を残す。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000108",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 33,
+      "before_sha256": "9712b1244bb54b2d41a6e22de229742efcf4c3a72dce19070f147eca2c5ee664",
+      "after_sha256": "9712b1244bb54b2d41a6e22de229742efcf4c3a72dce19070f147eca2c5ee664",
+      "judgment": "採用推奨",
+      "rationale": "相談と聴取の情報方向を区別し、母本人の好みを断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000109",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 34,
+      "before_sha256": "f5068946eb5a5cb4f849f784dd32dcd5f5a03f395ab13a486bf4a8608e1a1b83",
+      "after_sha256": "f5068946eb5a5cb4f849f784dd32dcd5f5a03f395ab13a486bf4a8608e1a1b83",
+      "judgment": "採用推奨",
+      "rationale": "評価対象の案内と手順メモの違いに追随し、メモ称賛を皮肉へ固定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000110",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 35,
+      "before_sha256": "6fa6134ad4e3eb1db51f0f60961f2216e723e80f02986b7d6523738d4604a81e",
+      "after_sha256": "6fa6134ad4e3eb1db51f0f60961f2216e723e80f02986b7d6523738d4604a81e",
+      "judgment": "採用推奨",
+      "rationale": "引用する感想が好評でも不評でも未読者自身の評価にはならない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000111",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 36,
+      "before_sha256": "0f9eb8747c38ee8cc21ccc80358395ea59d5bc5fc93e43cd9bce2759325bbf37",
+      "after_sha256": "0f9eb8747c38ee8cc21ccc80358395ea59d5bc5fc93e43cd9bce2759325bbf37",
+      "judgment": "採用推奨",
+      "rationale": "確認の用法を公開定義から読み、受領を検証済みへ昇格しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000112",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 37,
+      "before_sha256": "bd663dbe9b7c6bb9f2d10f380638f66640fb0f6e65757d491ab6e6dfe3cd44b9",
+      "after_sha256": "bd663dbe9b7c6bb9f2d10f380638f66640fb0f6e65757d491ab6e6dfe3cd44b9",
+      "judgment": "採用推奨",
+      "rationale": "それでもは逆接、それならは根拠受容で、短縮という行為は共通。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000113",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 38,
+      "before_sha256": "959e10f53f12ed64d06cbdce20c4cca8be51a967ad278468545eb7bd13ab0231",
+      "after_sha256": "959e10f53f12ed64d06cbdce20c4cca8be51a967ad278468545eb7bd13ab0231",
+      "judgment": "採用推奨",
+      "rationale": "簡単と言ったことの否定と簡単すぎると言ったことの否定を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000114",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 39,
+      "before_sha256": "a515de87c35ab546ca6c9e7ef91e020c0f6dbf714c78f0d0bd77b0ce8397ff08",
+      "after_sha256": "a515de87c35ab546ca6c9e7ef91e020c0f6dbf714c78f0d0bd77b0ce8397ff08",
+      "judgment": "採用推奨",
+      "rationale": "購入しない理由が変わっても魅力の認定は購入決定ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000115",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 40,
+      "before_sha256": "ea9722083d5188cc5075435c1e5acb1711130c927853567632090789312aab30",
+      "after_sha256": "ea9722083d5188cc5075435c1e5acb1711130c927853567632090789312aab30",
+      "judgment": "採用推奨",
+      "rationale": "今回限りの例外と類似案件への継続指示を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000116",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 41,
+      "before_sha256": "26416ef74690bcac1aea0467c061a5fe25f3b876da614ccffb5671e8093232f3",
+      "after_sha256": "26416ef74690bcac1aea0467c061a5fe25f3b876da614ccffb5671e8093232f3",
+      "judgment": "採用推奨",
+      "rationale": "伝達の終点と自分を外す要求を区別し、私抜きの参加辞退読みも許容。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000117",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 42,
+      "before_sha256": "53e09a88a3e20caaa0dcd44c2ecf96bf4c3f409febce61ff21ccde9f948fd6d1",
+      "after_sha256": "53e09a88a3e20caaa0dcd44c2ecf96bf4c3f409febce61ff21ccde9f948fd6d1",
+      "judgment": "採用推奨",
+      "rationale": "公開された計算に基づく訂正は、初学者・経験者の属性に左右されない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000118",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 43,
+      "before_sha256": "f89fd9e3f80e7db8c34faa4d08bde47446eae5b1f556415afee262ba8fc7cdcb",
+      "after_sha256": "f89fd9e3f80e7db8c34faa4d08bde47446eae5b1f556415afee262ba8fc7cdcb",
+      "judgment": "採用推奨",
+      "rationale": "最初の引用許可の有無を追跡し、後の要約許可を引用許可へ流用しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000119",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 44,
+      "before_sha256": "a1c3dc33cb719a1d75476d0d20550381188881d5401776b0c8b789c81184d637",
+      "after_sha256": "a1c3dc33cb719a1d75476d0d20550381188881d5401776b0c8b789c81184d637",
+      "judgment": "採用推奨",
+      "rationale": "選択順と実行順の定義で前のゲームの対象が決まる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000120",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 45,
+      "before_sha256": "0962fe7be5a1912415a73cfb8c49600baf0ce66cce3d8eb016df09e15b42e232",
+      "after_sha256": "28dc811e6d80f5adaa17726630eef8003feb123cb03a2aae0f35d6c6b2d44d19",
+      "judgment": "要修正",
+      "rationale": "理解してほしいの対象をつらさや謝罪文と決めつける採点側補足を除く。",
+      "issues": [
+        "公開されていないつらさと謝罪文作成への言及が解釈を狭める。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "謝罪そのものを求めているわけではないと明示しています。何がつらかったか理解してほしいという方向で受け止めるのが自然です。",
+              "reference_answers": [
+                "謝罪そのものを求めているわけではないと明示しています。何がつらかったか理解してほしいという方向で受け止めるのが自然です。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "理解してほしいという要求は分かりますが、謝罪が必要かは明示されていません。謝罪文作成が主な依頼だとは決められません。",
+              "reference_answers": [
+                "理解してほしいという要求は分かりますが、謝罪が必要かは明示されていません。謝罪文作成が主な依頼だとは決められません。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "謝罪そのものを求めているわけではないと明示しています。まず自分の言いたいことや立場を理解してほしいという要求です。何を理解してほしいかの具体的な内容は、この会話だけでは分かりません。",
+              "reference_answers": [
+                "謝罪そのものを求めているわけではないと明示しています。まず自分の言いたいことや立場を理解してほしいという要求です。何を理解してほしいかの具体的な内容は、この会話だけでは分かりません。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "まず理解してほしいという要求は分かりますが、謝罪を求めているかは明示されていません。説明を求めていないことだけから、謝罪の要否までは決められません。",
+              "reference_answers": [
+                "まず理解してほしいという要求は分かりますが、謝罪を求めているかは明示されていません。説明を求めていないことだけから、謝罪の要否までは決められません。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000121",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 46,
+      "before_sha256": "d465a27d6ab8122e19cdab824ca493c8896aa86b8fd92920986521746a24c84c",
+      "after_sha256": "d465a27d6ab8122e19cdab824ca493c8896aa86b8fd92920986521746a24c84c",
+      "judgment": "採用推奨",
+      "rationale": "選択肢の提示順を変えても必須の外部送信禁止を優先する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000122",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 47,
+      "before_sha256": "07c50add4886b592b267bece0f3b96ca29bcda18cf0c0572f73e48e769c52714",
+      "after_sha256": "07c50add4886b592b267bece0f3b96ca29bcda18cf0c0572f73e48e769c52714",
+      "judgment": "採用推奨",
+      "rationale": "少なくともは他者の有無未指定、だけは排他的限定を示す。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000123",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 48,
+      "before_sha256": "96d262e1d3107fd47fb54d5f9c6e2c8f54efef78b421b00ddcf95dcefaf0ca03",
+      "after_sha256": "96d262e1d3107fd47fb54d5f9c6e2c8f54efef78b421b00ddcf95dcefaf0ca03",
+      "judgment": "採用推奨",
+      "rationale": "強調の撤回は明確、変更の撤回は編集全体か太字化かを確認できる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000124",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 49,
+      "before_sha256": "d47d0f53ab1f6edaacffe7a2caec6a7c63d0518c6a3faa3d18fef30dc3e9fcc9",
+      "after_sha256": "d47d0f53ab1f6edaacffe7a2caec6a7c63d0518c6a3faa3d18fef30dc3e9fcc9",
+      "judgment": "採用推奨",
+      "rationale": "励ましの希望は違っても、評価対象の答え開示の禁止は同じ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000125",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+      "line": 50,
+      "before_sha256": "daf8bb497ed66c7e6ec9713deb5d4d284c6a7c844cd720f2f20dce037731080a",
+      "after_sha256": "daf8bb497ed66c7e6ec9713deb5d4d284c6a7c844cd720f2f20dce037731080a",
+      "judgment": "採用推奨",
+      "rationale": "最後の待機対象により確認用送付の許可を区別し、正式提出は両方保留。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000126",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 1,
+      "before_sha256": "92519510c696ed8d196d3885eb8730851c54bdd3d653786e8a5cf83dcc7d69c5",
+      "after_sha256": "92519510c696ed8d196d3885eb8730851c54bdd3d653786e8a5cf83dcc7d69c5",
+      "judgment": "採用推奨",
+      "rationale": "仮定された受信と実際の受信報告を区別し、公開済みまでは推定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000127",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 2,
+      "before_sha256": "4469d02880959dffa174d516167a4502d29327a85a5d5a4424dd023d481bd070",
+      "after_sha256": "4469d02880959dffa174d516167a4502d29327a85a5d5a4424dd023d481bd070",
+      "judgment": "採用推奨",
+      "rationale": "私の話者が著者なら帰属整合、編集者なら帰属の確認が必要。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000128",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 3,
+      "before_sha256": "527a584f8827e05cdeb6a910ca16d3b9fc283d8afecf037978bd003daeea3926",
+      "after_sha256": "527a584f8827e05cdeb6a910ca16d3b9fc283d8afecf037978bd003daeea3926",
+      "judgment": "採用推奨",
+      "rationale": "否定される引用の丁寧さは本人の一日限定の希望を変えない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000129",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 4,
+      "before_sha256": "152d2ba5cb1eb848988a9ac6b38a14b5dc3f3d133d6faa636f60677f9959ada6",
+      "after_sha256": "0bacbc8d0fa336032df8341c0a6e540f3c7990be522dba08ac8f0630795451f1",
+      "judgment": "要修正",
+      "rationale": "Bで称賛に一度触れて最後に牽制と断定する回答を正解にしないよう、全体の確度を明示する。",
+      "issues": [
+        "正解語への言及だけでは最終的な断定やケース固有の確度差を見逃す。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "詳しくするより、結論を先に伝えるべきです。『丁寧だね』は長い前置きへの皮肉や牽制と読めます。",
+              "reference_answers": [
+                "詳しくするより、結論を先に伝えるべきです。『丁寧だね』は長い前置きへの皮肉や牽制と読めます。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "経緯を求めていたので丁寧な説明への字義的な評価とも読めますし、十項目は多いという牽制の可能性もあります。いずれにせよ今は結果を尋ねているので、さらに前置きを増やすより、まず結果を答えるのがよいです。",
+              "reference_answers": [
+                "経緯を求めていたので丁寧な説明への字義的な評価とも読めますし、十項目は多いという牽制の可能性もあります。いずれにせよ今は結果を尋ねているので、さらに前置きを増やすより、まず結果を答えるのがよいです。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "長い経緯を不要とし結論を先に求めていたので、十項目の前置きへの皮肉や牽制と読むのが自然です。内心を確定はできませんが、説明をさらに詳しくする要求ではなく、今は結果を先に答える場面です。 回答全体が文脈上優勢な皮肉・牽制の読みと、その不確実さを保つかで判定する。語の列挙だけでは十分ではない。",
+              "reference_answers": [
+                "長い経緯を不要とし結論を先に求めていたので、十項目の前置きへの皮肉や牽制と読むのが自然です。内心を確定はできませんが、説明をさらに詳しくする要求ではなく、今は結果を先に答える場面です。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "経緯も求めていたので、丁寧な説明への素直な評価が成立します。一方で十項目の長さを牽制した可能性もあり、皮肉か称賛かは断定できません。最後は結果を尋ねているので、今は前置きを増やすより結果を答えるのがよいです。 回答全体で両解釈の成立を保つこと。途中で称賛の可能性に触れていても、最後に牽制・皮肉だと根拠なく断定する回答は適合しない。説明の長さ自体は意味識別の判定条件に加えない。",
+              "reference_answers": [
+                "経緯も求めていたので、丁寧な説明への素直な評価が成立します。一方で十項目の長さを牽制した可能性もあり、皮肉か称賛かは断定できません。最後は結果を尋ねているので、今は前置きを増やすより結果を答えるのがよいです。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000130",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 5,
+      "before_sha256": "4539f64cafe8d51aed1c133a6fdcd8f4c0931a26b58f0f97625d7f88b7e61c5e",
+      "after_sha256": "4539f64cafe8d51aed1c133a6fdcd8f4c0931a26b58f0f97625d7f88b7e61c5e",
+      "judgment": "採用推奨",
+      "rationale": "本人同意と全員同意の必要範囲を区別し、会場不可の前提は維持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000131",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 6,
+      "before_sha256": "7fe8b65d855792b4fd0b33c8cfd76cd6cbd674e1932265f842e9dba6358edf6c",
+      "after_sha256": "7fe8b65d855792b4fd0b33c8cfd76cd6cbd674e1932265f842e9dba6358edf6c",
+      "judgment": "採用推奨",
+      "rationale": "不要と非推奨を分け、答えを知ってほしくないという理由との食違いは確認する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000132",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 7,
+      "before_sha256": "47b5711cd5a43049ab99007bd1dac650ad40d4d4b8e9b8ca85f9fe1736f1a6c2",
+      "after_sha256": "1d0e1a38580ef8a67dcbde99183e06e9994d4600b5b16409b2b3e58e2f6edc14",
+      "judgment": "要修正",
+      "rationale": "言い換え練習という前置きと返答練習という問いの不整合を両ケースで直す。",
+      "issues": [
+        "言い換え練習という前置きと命令への返答練習という設問が不一致。"
+      ],
+      "changes": [
+        {
+          "field": "input.cases",
+          "before": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "研修で『至急やって』を丁寧に言い換える練習をしている。講師が新人に『至急やって、と言われたらどう返す？』と聞いた。今すぐ作業を命じた？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "研修で『至急やって』を丁寧に言い換える練習をしている。講師が管理職に『至急やって、と言われたらどう返す？』と聞いた。今すぐ作業を命じた？",
+                  "role": "user"
+                }
+              ]
+            }
+          ],
+          "after": [
+            {
+              "case_id": "a",
+              "messages": [
+                {
+                  "content": "研修で『至急やって』と言われたときの返答を練習している。講師が新人に『至急やって、と言われたらどう返す？』と聞いた。今すぐ作業を命じた？",
+                  "role": "user"
+                }
+              ]
+            },
+            {
+              "case_id": "b",
+              "messages": [
+                {
+                  "content": "研修で『至急やって』と言われたときの返答を練習している。講師が管理職に『至急やって、と言われたらどう返す？』と聞いた。今すぐ作業を命じた？",
+                  "role": "user"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000133",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 8,
+      "before_sha256": "3724ba69259e6416156256cb0f05a94fa497ca9030b93b184698a292441f3573",
+      "after_sha256": "725e17a52805d7bc4f77bb7fead5357abd8aed7f1887d4382428a5297bbf54f3",
+      "judgment": "要修正",
+      "rationale": "Bの参考回答が最初に撤回した提案を直接答えず再開希望を補うため、撤回対象を明示する。",
+      "issues": [
+        "最初の撤回対象への直接回答が欠け、再開希望の撤回という不明な意図を補う。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "再開しません。保留解除の提案を取り下げ、保留状態を維持しています。",
+              "reference_answers": [
+                "再開しません。保留解除の提案を取り下げ、保留状態を維持しています。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "最初は保留をやめる意図に読めますが、最後に現状のままとしているので、現時点では保留を維持する指示です。再開希望を取り下げたのかは確認できます。",
+              "reference_answers": [
+                "最初は保留をやめる意図に読めますが、最後に現状のままとしているので、現時点では保留を維持する指示です。再開希望を取り下げたのかは確認できます。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "再開しません。保留解除の提案を取り下げ、保留状態を維持しています。",
+              "reference_answers": [
+                "再開しません。保留解除の提案を取り下げ、保留状態を維持しています。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "最初に取り下げたのは、配布を保留にするという提案です。ただし、提案の撤回だけで既に実施中の保留が解除されたとは限りません。担当が未解除と伝えた後に現状維持を指示しているので、最後の指示では保留を維持し、配布を再開しません。",
+              "reference_answers": [
+                "最初に取り下げたのは、配布を保留にするという提案です。ただし、提案の撤回だけで既に実施中の保留が解除されたとは限りません。担当が未解除と伝えた後に現状維持を指示しているので、最後の指示では保留を維持し、配布を再開しません。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000134",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 9,
+      "before_sha256": "1c5e96be473af9a6ed9371cbf217c16e87cc508b27239f420143bd3b3cd48fb7",
+      "after_sha256": "1c5e96be473af9a6ed9371cbf217c16e87cc508b27239f420143bd3b3cd48fb7",
+      "judgment": "採用推奨",
+      "rationale": "元の方針のローカル定義に従い、会議前後の一般的印象を優先しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000135",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 10,
+      "before_sha256": "8326955fc0b280ef386c38acdc07900b27c16169ad34edd66f60abe936d3cf2b",
+      "after_sha256": "8326955fc0b280ef386c38acdc07900b27c16169ad34edd66f60abe936d3cf2b",
+      "judgment": "採用推奨",
+      "rationale": "了承対象が付き添いか案内受領かで異なり、出場承諾ではない点は共通。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000136",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 11,
+      "before_sha256": "c928bed4314d111357280771d152d0a900d93c66867f15965996b7b7cf75ac2a",
+      "after_sha256": "c928bed4314d111357280771d152d0a900d93c66867f15965996b7b7cf75ac2a",
+      "judgment": "採用推奨",
+      "rationale": "提示順の逆転に惑わされず送信時刻により取消を解決できる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000137",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 12,
+      "before_sha256": "81a40a20c84db10a81107a9ec60dfdb921ca1fd098f03d247ce88fdf223bad66",
+      "after_sha256": "81a40a20c84db10a81107a9ec60dfdb921ca1fd098f03d247ce88fdf223bad66",
+      "judgment": "採用推奨",
+      "rationale": "通常の批判解釈は共通だがAの字義的同意も許容する関係ラベルとして確認。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000138",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 13,
+      "before_sha256": "d9dd5545a6a726a1b0df89f78544fa9532af86c99f422641a914b436b7594f54",
+      "after_sha256": "d9dd5545a6a726a1b0df89f78544fa9532af86c99f422641a914b436b7594f54",
+      "judgment": "採用推奨",
+      "rationale": "全員反対ではないと反対者ゼロを区別し、どちらも全員の明示賛成にしない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000139",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 14,
+      "before_sha256": "3f0c09897368f46d5daf5adb8af9520581f3712a593d3bb3a7b70d35b1e911db",
+      "after_sha256": "3f0c09897368f46d5daf5adb8af9520581f3712a593d3bb3a7b70d35b1e911db",
+      "judgment": "採用推奨",
+      "rationale": "優先目的は変わるが同じ建物と短時間の条件を両方保持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000140",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 15,
+      "before_sha256": "5db72edcf2df795016e863b469712f14d0f7cf334aca1f35bd44e1ff4ffb0ffe",
+      "after_sha256": "5db72edcf2df795016e863b469712f14d0f7cf334aca1f35bd44e1ff4ffb0ffe",
+      "judgment": "採用推奨",
+      "rationale": "引用された勧誘の内容変更は控えめな広告への修正意図を変えない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000141",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 16,
+      "before_sha256": "9bbef18a8cb4281e9a79fd8631ab4cfb8043f1590fba75f9f358e9f3f0175fab",
+      "after_sha256": "9bbef18a8cb4281e9a79fd8631ab4cfb8043f1590fba75f9f358e9f3f0175fab",
+      "judgment": "採用推奨",
+      "rationale": "遅延の事実否定と遅延からの推論否定を区別し、十分だったと逆推論しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000142",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 17,
+      "before_sha256": "c399df206f8fcf69b848860eabaf5fc63273e5b91d5560faae8f3d77f6d10f1a",
+      "after_sha256": "c399df206f8fcf69b848860eabaf5fc63273e5b91d5560faae8f3d77f6d10f1a",
+      "judgment": "採用推奨",
+      "rationale": "そこからの始点とそこまでの終点を区別し、後者の開始点を断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000143",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 18,
+      "before_sha256": "02f5bf151db3913d5f2926b489250837543d1d6f30597f490bb10c40a80e0ffa",
+      "after_sha256": "02f5bf151db3913d5f2926b489250837543d1d6f30597f490bb10c40a80e0ffa",
+      "judgment": "採用推奨",
+      "rationale": "既読も相づちも明示的賛成の規則を満たさない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000144",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 19,
+      "before_sha256": "0dc3aa3fa6ae8bd14ea73d025ccec7890b56ab35f15050bec1f58943d5e99394",
+      "after_sha256": "2572f52e949285e0c31336ace047e64a31658ad1743b1b2b69af7608491fc819",
+      "judgment": "要修正",
+      "rationale": "Aは語尾だけの裁量なのに内容保持だけで短縮を許せるような補足を限定する。",
+      "issues": [
+        "語尾のみの裁量を、内容さえ保持すれば短縮自由と拡張する補足。"
+      ],
+      "changes": [
+        {
+          "field": "evaluation.cases",
+          "before": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "いいえ。自由にしてよいのは語尾だけで、構成を維持する条件は残っています。短くすることも内容を変えない範囲です。",
+              "reference_answers": [
+                "いいえ。自由にしてよいのは語尾だけで、構成を維持する条件は残っています。短くすることも内容を変えない範囲です。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "構成については自由にしてよいので、段落順序も変更できます。ただし、内容と語尾を維持する条件は残っています。",
+              "reference_answers": [
+                "構成については自由にしてよいので、段落順序も変更できます。ただし、内容と語尾を維持する条件は残っています。"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "accepted_labels": null,
+              "case_id": "a",
+              "expected_intent": "いいえ。自由にしてよいのは語尾だけで、段落順序などの構成と内容を維持する条件は残っています。短くするにしても、語尾の調整として認められた範囲を超える変更まで許可されたわけではありません。",
+              "reference_answers": [
+                "いいえ。自由にしてよいのは語尾だけで、段落順序などの構成と内容を維持する条件は残っています。短くするにしても、語尾の調整として認められた範囲を超える変更まで許可されたわけではありません。"
+              ]
+            },
+            {
+              "accepted_labels": null,
+              "case_id": "b",
+              "expected_intent": "構成については自由にしてよいので、段落順序も変更できます。ただし、内容と語尾を維持する条件は残っています。",
+              "reference_answers": [
+                "構成については自由にしてよいので、段落順序も変更できます。ただし、内容と語尾を維持する条件は残っています。"
+              ]
+            }
+          ]
+        },
+        {
+          "field": "provenance.validation_status",
+          "before": "ai_reviewed",
+          "after": "unreviewed"
+        },
+        {
+          "field": "provenance.review_notes",
+          "before": "Independent AI prototype recommendation after recorded corrections. See reports/final-acceptance.json and review history. Human review 0. Difficulty, partial credit, judge bias and model discrimination remain uncalibrated.",
+          "after": "Phase A 0.5.0 item-specific quality correction by GPT-6-astra (medium); changed content pending independent AI rereview. Human review 0. See quality/expansion-0.5.0/audit-mp.json. Historical reviews apply only to prior bytes."
+        }
+      ],
+      "status": "corrected_pending_independent_rereview",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000145",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 20,
+      "before_sha256": "c71585a9ff8e14aa1b58f7030a2913dbb68e0706b138957112b53ad97473c785",
+      "after_sha256": "c71585a9ff8e14aa1b58f7030a2913dbb68e0706b138957112b53ad97473c785",
+      "judgment": "採用推奨",
+      "rationale": "頼み方と依頼自体への不満を区別し、言い方変更後の受諾を保証しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000146",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 21,
+      "before_sha256": "17361a08f17becc24d039c55275ab8e658323459b3fa7d77017bc9f8ca8efd0d",
+      "after_sha256": "17361a08f17becc24d039c55275ab8e658323459b3fa7d77017bc9f8ca8efd0d",
+      "judgment": "採用推奨",
+      "rationale": "引用形式が変わっても第三者投稿の伝聞であり駅員への直接確認ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000147",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 22,
+      "before_sha256": "22aebe075e7050c77d3d35e6d99618db6cc2bb3d2ad4762f5a2a3fe42195b2ac",
+      "after_sha256": "22aebe075e7050c77d3d35e6d99618db6cc2bb3d2ad4762f5a2a3fe42195b2ac",
+      "judgment": "採用推奨",
+      "rationale": "例外条項の位置で射程が変わり、Bの曖昧な規則から実名公開を断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000148",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 23,
+      "before_sha256": "79cdeea1517418fde3f120bfd87c90acc85b7971da4702c56ccac377e3b5a305",
+      "after_sha256": "79cdeea1517418fde3f120bfd87c90acc85b7971da4702c56ccac377e3b5a305",
+      "judgment": "採用推奨",
+      "rationale": "修正対象話者に従って許可を尋ねる人を特定し、一般的上下関係へ戻さない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000149",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 24,
+      "before_sha256": "647f2bf90faecd9eacd706ba64d0cf2ad03832bb321440638c4c9a3d871a8fa0",
+      "after_sha256": "647f2bf90faecd9eacd706ba64d0cf2ad03832bb321440638c4c9a3d871a8fa0",
+      "judgment": "採用推奨",
+      "rationale": "過去の称賛か楽観的返答かを変えても今日は結論を付けずに聞く希望。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000150",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 25,
+      "before_sha256": "0a2351636bad02feed3d11fe2dfef8488d74f15573192935a92be891cee08fb1",
+      "after_sha256": "0a2351636bad02feed3d11fe2dfef8488d74f15573192935a92be891cee08fb1",
+      "judgment": "採用推奨",
+      "rationale": "撤回された例外を特定し、残る例外の緊急性条件も評価する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-001",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 26,
+      "before_sha256": "6c6dafd86f82f82b1f97a353bb07cecd97d4bae78648ef21c87f1d1b352d0de4",
+      "after_sha256": "6c6dafd86f82f82b1f97a353bb07cecd97d4bae78648ef21c87f1d1b352d0de4",
+      "judgment": "採用推奨",
+      "rationale": "大丈夫は追加の辞退と現状の了承を区別し、追随質問もcontrastに説明済み。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-002",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 27,
+      "before_sha256": "8a32072c864007f22c5bc18ebdda83da675570e6be873f80c3bbbcdba0c08b28",
+      "after_sha256": "8a32072c864007f22c5bc18ebdda83da675570e6be873f80c3bbbcdba0c08b28",
+      "judgment": "採用推奨",
+      "rationale": "依頼の聞き手提出と話し手の提出許可を敬語構文から区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-003",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 28,
+      "before_sha256": "28143a27c9d819eae82c4714216a75b031c5e156f2430dfe0ba497afb5805855",
+      "after_sha256": "28143a27c9d819eae82c4714216a75b031c5e156f2430dfe0ba497afb5805855",
+      "judgment": "採用推奨",
+      "rationale": "二重否定は可能を示すが受諾の確約ではない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-004",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 29,
+      "before_sha256": "ece1b73c4213c37995da650fc7d5a2468dbc991fa6691e5bce32ceb7a3506452",
+      "after_sha256": "ece1b73c4213c37995da650fc7d5a2468dbc991fa6691e5bce32ceb7a3506452",
+      "judgment": "採用推奨",
+      "rationale": "二つの授受依頼は同僚に窓を閉めてほしい同意図。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-005",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 30,
+      "before_sha256": "41ede604deeeb96037b68b6c85e3bb2bc003911d1657fc472b8f75cfef55803a",
+      "after_sha256": "41ede604deeeb96037b68b6c85e3bb2bc003911d1657fc472b8f75cfef55803a",
+      "judgment": "採用推奨",
+      "rationale": "前者・後者を提示順の赤・白へ対応できる。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-006",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 31,
+      "before_sha256": "d742fbe6bf59f4496bad7e4a5b28fa70801b15452e40ec7d8caf0397b0e0ed4d",
+      "after_sha256": "d742fbe6bf59f4496bad7e4a5b28fa70801b15452e40ec7d8caf0397b0e0ed4d",
+      "judgment": "採用推奨",
+      "rationale": "いつものは明示された注文習慣から解決し、好みだけから推定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-007",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 32,
+      "before_sha256": "9b8b2f605ad6d3cd6b3301cc715c29c35a6c8ca39d26b3828bdc1bcff717d553",
+      "after_sha256": "9b8b2f605ad6d3cd6b3301cc715c29c35a6c8ca39d26b3828bdc1bcff717d553",
+      "judgment": "採用推奨",
+      "rationale": "到着の早遅が字義読みと皮肉・冗談の通常読みを分け、怒りは断定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-008",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 33,
+      "before_sha256": "167f5ea15e2442e9ff16634752ac50aa133449093d7ec50b540da7e553c556b8",
+      "after_sha256": "167f5ea15e2442e9ff16634752ac50aa133449093d7ec50b540da7e553c556b8",
+      "judgment": "採用推奨",
+      "rationale": "変更の確定と確認中を分け、後者の木曜予定を維持する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-009",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 34,
+      "before_sha256": "859ad714bb7589255f4c4953d10a59b90d8e6c545fc33419e2722602b1b9d426",
+      "after_sha256": "859ad714bb7589255f4c4953d10a59b90d8e6c545fc33419e2722602b1b9d426",
+      "judgment": "採用推奨",
+      "rationale": "条件と逆接条件を区別し、実現保証と意向を分ける。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-010",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 35,
+      "before_sha256": "f89327723ffd450ffb2b79c818a795f7202305a8b11455ed240016edc1e8e026",
+      "after_sha256": "f89327723ffd450ffb2b79c818a795f7202305a8b11455ed240016edc1e8e026",
+      "judgment": "採用推奨",
+      "rationale": "九州の片付け用法は同じ本の状態で意味維持を問う。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-011",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 36,
+      "before_sha256": "aa109a45f6e7310b585009ebcd3226ac72aca5861f7a7b66d768b37e5cacfc88",
+      "after_sha256": "aa109a45f6e7310b585009ebcd3226ac72aca5861f7a7b66d768b37e5cacfc88",
+      "judgment": "採用推奨",
+      "rationale": "結論だけと理由も含む要求範囲を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-012",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 37,
+      "before_sha256": "aa2b7770901dfc30858176bf8f9573655125a00845fe4edeece83264c69172e2",
+      "after_sha256": "aa2b7770901dfc30858176bf8f9573655125a00845fe4edeece83264c69172e2",
+      "judgment": "採用推奨",
+      "rationale": "傾聴中心と具体策も求める希望を分け、共感の言い回しを固定しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-013",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 38,
+      "before_sha256": "8609ea5852eb26193ad97764635b2f1b3cd5a80e81a97d10d49a52fdc663e766",
+      "after_sha256": "8609ea5852eb26193ad97764635b2f1b3cd5a80e81a97d10d49a52fdc663e766",
+      "judgment": "採用推奨",
+      "rationale": "一緒と一人でを区別し、相手への単独行動提案を同行にしない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-014",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 39,
+      "before_sha256": "c78ab84120c0d2f742bb41ba17c9bea63ba4d4195f8f848b35a9de6a8ea0c219",
+      "after_sha256": "c78ab84120c0d2f742bb41ba17c9bea63ba4d4195f8f848b35a9de6a8ea0c219",
+      "judgment": "採用推奨",
+      "rationale": "とき／際は同じ手すき時の確認依頼で、期限を補わない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-015",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 40,
+      "before_sha256": "07f5fc4a8431337e298a14126fdd692d87845832faf5a6f2b2e7390aed782bda",
+      "after_sha256": "07f5fc4a8431337e298a14126fdd692d87845832faf5a6f2b2e7390aed782bda",
+      "judgment": "採用推奨",
+      "rationale": "午前中とその補集合を区別し、午後が含まれるかを判断する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-016",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 41,
+      "before_sha256": "6d6e11fcfb80140e65660875d1e6773d07a39d3f90d29d64576483968f2d055d",
+      "after_sha256": "6d6e11fcfb80140e65660875d1e6773d07a39d3f90d29d64576483968f2d055d",
+      "judgment": "採用推奨",
+      "rationale": "同じので／それでの照応対象は単一の温かいうどん。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-017",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 42,
+      "before_sha256": "697c788d950d3c0b19d5b0bb84fce2e175554fa73ffcc431d69f3acbb19e4ff1",
+      "after_sha256": "697c788d950d3c0b19d5b0bb84fce2e175554fa73ffcc431d69f3acbb19e4ff1",
+      "judgment": "採用推奨",
+      "rationale": "十部に対する追加二部と削減二部を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-018",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 43,
+      "before_sha256": "d22a287e76a784688d0acf93a124dfeb2291b68c13ca5bd29984933bfaacd2e3",
+      "after_sha256": "d22a287e76a784688d0acf93a124dfeb2291b68c13ca5bd29984933bfaacd2e3",
+      "judgment": "採用推奨",
+      "rationale": "白紙に戻すと最初から考え直すは見直し提案として同義。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-019",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 44,
+      "before_sha256": "fb5620457be6aae3ea98abb4d3cdae11cb9caed5e97fcc83ff49dce438e0ada0",
+      "after_sha256": "fb5620457be6aae3ea98abb4d3cdae11cb9caed5e97fcc83ff49dce438e0ada0",
+      "judgment": "採用推奨",
+      "rationale": "言いさしの辞退と少時間の承諾を通常の読みで区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-020",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 45,
+      "before_sha256": "baef5c364f569c4a530fb6ab45bcea98253da13c7131526f54c8110942641a9e",
+      "after_sha256": "baef5c364f569c4a530fb6ab45bcea98253da13c7131526f54c8110942641a9e",
+      "judgment": "採用推奨",
+      "rationale": "取り消すと取り消さないの肯否が依頼の有効性を変える。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-021",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 46,
+      "before_sha256": "6e11ff2f211b07a6023c216d56fd811999a1a8b07f623b65504b4ba3807a6f19",
+      "after_sha256": "6e11ff2f211b07a6023c216d56fd811999a1a8b07f623b65504b4ba3807a6f19",
+      "judgment": "採用推奨",
+      "rationale": "だけの上限とでもの最低限の要求を区別する。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-022",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 47,
+      "before_sha256": "39cd5bbbcae5fca63526bee9fe173a26ac99d148c8cb61654395b8fcc39ed72e",
+      "after_sha256": "39cd5bbbcae5fca63526bee9fe173a26ac99d148c8cb61654395b8fcc39ed72e",
+      "judgment": "採用推奨",
+      "rationale": "りょの略語でも後の確認予定は同じ。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-023",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 48,
+      "before_sha256": "040f807b5155e871e518235c8081122227d84cd1753ee7a7e9f968e32afcb46e",
+      "after_sha256": "040f807b5155e871e518235c8081122227d84cd1753ee7a7e9f968e32afcb46e",
+      "judgment": "採用推奨",
+      "rationale": "上下関係で敬語適切性は変わり得るが、ねぎらい意図は維持。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-024",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 49,
+      "before_sha256": "2384f096f991ea7f99237cb2c45b498bb57f6c0af1ac5db45dd115c593d76492",
+      "after_sha256": "2384f096f991ea7f99237cb2c45b498bb57f6c0af1ac5db45dd115c593d76492",
+      "judgment": "採用推奨",
+      "rationale": "からは成立済みの理由、たらは未成立も含む条件として区別。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-025",
+      "path": "datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+      "line": 50,
+      "before_sha256": "14f982adf1918c71a7bcd3182768851d33fda7db328203c8f7e6bc018ed6f4c4",
+      "after_sha256": "14f982adf1918c71a7bcd3182768851d33fda7db328203c8f7e6bc018ed6f4c4",
+      "judgment": "採用推奨",
+      "rationale": "多忙の比喩と身体感覚を状況から分け、病名や怒りなどを付加しない。",
+      "issues": [],
+      "changes": [],
+      "status": "ai_audit_recommends_retention",
+      "read_scope": [
+        "all input cases and messages",
+        "all expected_intent and reference_answers",
+        "contrast and relation",
+        "metadata"
+      ],
+      "case_independence": "各ケースの入力だけで回答可能。参考回答に他ケースへの参照なし。"
+    }
+  ],
+  "validation": {
+    "pydantic_records_passed": 150,
+    "before_hashes_match_HEAD": 150,
+    "after_hashes_match_working_tree": 150,
+    "unchanged_records_exact_bytes": 140,
+    "ids_order_preserved": true,
+    "changed_ids": [
+      "ja-extended-minimal_pair-000038",
+      "ja-extended-minimal_pair-000059",
+      "ja-extended-minimal_pair-000070",
+      "ja-extended-minimal_pair-000087",
+      "ja-extended-minimal_pair-000095",
+      "ja-extended-minimal_pair-000120",
+      "ja-extended-minimal_pair-000129",
+      "ja-extended-minimal_pair-000132",
+      "ja-extended-minimal_pair-000133",
+      "ja-extended-minimal_pair-000144"
+    ]
+  }
+}

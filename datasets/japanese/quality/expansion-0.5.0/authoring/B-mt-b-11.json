@@ -1,0 +1,61 @@
+{
+  "batch_id": "B-mt-b-11",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000526",
+      "authored_hash": "effa8ba9d65db8b72d9bf650a27950695e7a897cde1c8cdfdd44f7a7f5e31161",
+      "topic": "親へのスマホ説明の役割練習",
+      "purpose": "役割の停止と再開を追う",
+      "style": "父の自然な普通体",
+      "relationship": "説明練習中の父役と子役",
+      "structure": "役割設定→画面訂正→理解確認→講評へ中断→言い方改善→役割再開",
+      "difficulty_basis": "長履歴の途中で講評へ切り替わり再び演技へ戻るため、最後のユーザーが説明している相手として応答する必要がある。",
+      "author_self_check": "実在OSの操作手順を保証する問題ではない。指定された架空画面の現在状態に限定。"
+    },
+    {
+      "id": "ja-conversation-mt-000527",
+      "authored_hash": "ba254ad58ef2fc2b7bdc53ef6a8008ca0df1ae9778c0f6975675595286fa70a8",
+      "topic": "乗車できたのに間に合わなかった短編",
+      "purpose": "曖昧な結語を具体的文脈で支える",
+      "style": "抑えた小説の常体",
+      "relationship": "作者と文章相談相手",
+      "structure": "表面的矛盾→遅れの対象→死別誤読排除→実務解決との区別→比喩修正→動作選択→結び",
+      "difficulty_basis": "列車に間に合うと対人の機会に間に合わないを共存させ、実務的な解決や悲劇設定を足さず感情の余白を残す。",
+      "author_self_check": "手紙の文面や相手の感情は未提示で作らない。三文程度は柔軟な長さ指定。"
+    },
+    {
+      "id": "ja-conversation-mt-000528",
+      "authored_hash": "61cf382c5ca53996e2d44e35a7d1c64525a2e8a58fe5093c2be69677afeea7f7",
+      "topic": "共同制作を一人で続ける",
+      "purpose": "複数の感情と限定した希望の返信",
+      "style": "友達への率直な普通体",
+      "relationship": "共同制作者だった友人",
+      "structure": "別れの感情→作品に残るもの→美談化を否定→話す相手の選択→表紙への希望→負担を戻さない返信",
+      "difficulty_basis": "寂しさを消すことも相手への要求にすることも避け、残したい制作物の希望を関係の拘束へ変えない。",
+      "author_self_check": "友達が罪悪感を持っているとは未提示なので断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000527",
+      "before_hash": "28977727ab130e860821888795177f44658497e346a3108b00e6eb245d8ebdd8",
+      "after_hash": "fa78ea4ee8d568acdda2b43a9335a58645762095efd12406000f57c7ba6ac2c1",
+      "reason": "自己点検で旧527の口述史・親族伝聞修正がMT-A361と近いと判断し、列車には間に合うが手渡しには遅れた創作の結語へ全体を個別再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000527",
+      "before_hash": "fa78ea4ee8d568acdda2b43a9335a58645762095efd12406000f57c7ba6ac2c1",
+      "after_hash": "ba254ad58ef2fc2b7bdc53ef6a8008ca0df1ae9778c0f6975675595286fa70a8",
+      "reason": "独立レビューにより、撤回済みの比喩でなく間に合わない対象の曖昧さを扱う主分類へ修正。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "7dc4e432feb9dd4504d27ea6724168afb1ad09c29c2e18293ddd6658bb6fff6e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

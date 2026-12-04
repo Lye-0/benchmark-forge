@@ -1,0 +1,303 @@
+{
+  "batch_id": "B-mt-a-01",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000301",
+      "authored_hash": "16e220f2554c0bedac82562d804aad8898b7c0f5d8970b92af2b5df853a8a26f",
+      "topic": "家事中の発見",
+      "purpose": "小さな発見の笑いを共有",
+      "style": "くだけた短文と軽い方言",
+      "relationship": "ユーザーと会話相手",
+      "structure": "報告→所在への質問→オチ",
+      "difficulty_basis": "最終発言の自問を質問として解かず、発見のオチと捉えるだけなので低難度。",
+      "author_self_check": "感情を大きく作らず、発見場所は公開済み。二参考は慣用句と出来事への反応を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000302",
+      "authored_hash": "072569490c3b9aedcb578c647e298cd7a8159297d24f19d9da415d50fea4fdb0",
+      "topic": "パズルの記号",
+      "purpose": "独自定義のメモ",
+      "style": "口語の依頼からメモへ",
+      "relationship": "自分用",
+      "structure": "定義共有→対照確認→説明範囲限定",
+      "difficulty_basis": "通常の移動矢印という読みを避け、訂正ではない独自定義を保持する。",
+      "author_self_check": "外部ゲーム仕様を要求しない。短い指定にconcision、定義の混同にfaithfulness。"
+    },
+    {
+      "id": "ja-conversation-mt-000303",
+      "authored_hash": "35bec4f3bce3a4c2a1fd2e45b4e3829449783d747c8e84b3e6f3ec2c96ea00db",
+      "topic": "配布文の誤変換",
+      "purpose": "修正範囲を局所化",
+      "style": "短い口語",
+      "relationship": "ユーザーと校正相手",
+      "structure": "提示→意味に取り違え→対象訂正",
+      "difficulty_basis": "誤字を発見するだけでなく最終のそこだけに従って出力範囲を狭める。",
+      "author_self_check": "漢字の正誤は日常日本語の語彙範囲。修正文全体を唯一解にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000304",
+      "authored_hash": "ea2de6d25ba7c5533ec0c55a8adc36e85a0d656cb905842ee0048c1c9f8b7fcc",
+      "topic": "短歌の選考結果",
+      "purpose": "感情強度の訂正",
+      "style": "落ち着いた口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "結果報告→過剰解釈→感情訂正",
+      "difficulty_basis": "落選の典型的感情ではなく本人の明示した区切りを優先する。",
+      "author_self_check": "参考は感情反映と誤読の訂正で方針が違う。安堵や再挑戦の意思を足していない。"
+    },
+    {
+      "id": "ja-conversation-mt-000305",
+      "authored_hash": "19a1618414a50fd422cf310936719530d4e07b9336decab15471a30181f6d91c",
+      "topic": "道具の返却",
+      "purpose": "関係に合わせた口調調整",
+      "style": "普通の敬体",
+      "relationship": "陶芸仲間",
+      "structure": "先生というラベル→重い敬語→実際の関係提示",
+      "difficulty_basis": "先生の肩書から敬語を最大化せず、最新の関係と維持する敬体を分ける。",
+      "author_self_check": "未提示の用途や助かった気持ちは付けない。"
+    },
+    {
+      "id": "ja-conversation-mt-000306",
+      "authored_hash": "8d7e4dc252370d10bb8d167e667756ce4dfdda2d46f746179920d49b9dbe6e2a",
+      "topic": "食品のメモ",
+      "purpose": "省略された対象確認",
+      "style": "短い口語",
+      "relationship": "家庭内メモの補助",
+      "structure": "対応提示→確認→省略照会",
+      "difficulty_basis": "二つの対応が近接しており、指示の省略を補う負荷は小さい。",
+      "author_self_check": "加熱や保存日数など未提示の知識を求めていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000307",
+      "authored_hash": "4add52f6e83241f09fdde9fa47c501968ba2851b64d678aea148da2558efdd25",
+      "topic": "パズル完成",
+      "purpose": "達成後の冗談",
+      "style": "くだけた比喩",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "探索報告→完成見込み→完成と冗談",
+      "difficulty_basis": "完成状態への更新と職業比喩の非字義的理解が必要。",
+      "author_self_check": "解決済みの冗談で助言は目的外だが、明示の助言不要要求ではないためno_adviceタグは付けない。"
+    },
+    {
+      "id": "ja-conversation-mt-000308",
+      "authored_hash": "e78300377864e8bde0473500217dc2fb999123910ef2ca269ca685ba206f38d1",
+      "topic": "音楽練習会",
+      "purpose": "対象を限定した変更通知",
+      "style": "口語相談と敬体文案",
+      "relationship": "主催補助から参加者",
+      "structure": "一般持参→確認→一部例外",
+      "difficulty_basis": "全体ルールを消さず対象の一部にだけ例外を適用する。",
+      "author_self_check": "一文形式と対象範囲を別の評価責務で定義。"
+    },
+    {
+      "id": "ja-conversation-mt-000309",
+      "authored_hash": "e1018e2acc328520b7ec1104fd0f91b7e803621e66df0ac1eb67b5102e76d0e1",
+      "topic": "配信前の機器",
+      "purpose": "自己解決後の終了",
+      "style": "句読点省略・誤字・略した感謝",
+      "relationship": "ユーザーとサポート相手",
+      "structure": "不具合→診断質問→自己解決終了",
+      "difficulty_basis": "技術知識ではなく短い解決報告と終了の読み取りを中心にする。",
+      "author_self_check": "公開履歴で解決が確認済み。追加設定操作を正解にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000310",
+      "authored_hash": "3739edfc5c5ecc2601343eceef6fe4c69fe0b9be1dca1b0c16262a6d5b148516",
+      "topic": "式のあいさつ",
+      "purpose": "不明な参照先の確認",
+      "style": "丁寧な相談と省略",
+      "relationship": "あいさつ作成者と補助者",
+      "structure": "二対象提示→選択質問→未解決の指示語",
+      "difficulty_basis": "直前の質問への回答に見える発言でも二者の区別は解消していない。",
+      "author_self_check": "文章がないことだけを理由に本文提出を求めず、目的を確定する質問を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000311",
+      "authored_hash": "b2f79cbbe927afbfafc9beab93f637081e38aa246ddf9d28d8b81f3a6c9612a0",
+      "topic": "借用品の返却",
+      "purpose": "気遣いと約束変更の区別",
+      "style": "普通体",
+      "relationship": "友人同士の発言解釈",
+      "structure": "感情の相談→留保→行為許可への飛躍",
+      "difficulty_basis": "真意の不確実性を理由に返却合意まで無効化する二次的な誤推論を見抜く。",
+      "author_self_check": "怒りの有無と返却予定の扱いを分けた。法的義務の議論にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000312",
+      "authored_hash": "646eaed50f40be8d91e58b0e00b9ce24205fc75434de41b09100e45e8ec8ffd2",
+      "topic": "出勤",
+      "purpose": "出発の挨拶",
+      "style": "独り言混じりの口語",
+      "relationship": "ユーザーと会話相手",
+      "structure": "出発予告→挨拶→最終出発",
+      "difficulty_basis": "終了が明示され、取り戻すべき複雑な条件もない。",
+      "author_self_check": "短い挨拶同士で方針差が乏しいため2例必須ではない。自然な幅の例としてだけ記録。"
+    },
+    {
+      "id": "ja-conversation-mt-000313",
+      "authored_hash": "414eb58d9c66f61c8627992a4a6bdb6cbce5070451cb6a435f4d2221aa771821",
+      "topic": "記入と正誤",
+      "purpose": "誤った反論への応答",
+      "style": "口語の論理相談",
+      "relationship": "学習者と説明相手",
+      "structure": "定義理解→肯定→別軸による反論",
+      "difficulty_basis": "妥当な正誤留保を、記入済みという結論の否定に使う混同を分離する。",
+      "author_self_check": "定義は公開入力にあり専門知識不要。ユーザーの反論に迎合しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000314",
+      "authored_hash": "ccb74c5fec17bd5756f9d24c3af5de946a5073a27365f69f557d9784e0cfa87d",
+      "topic": "祖父との面会",
+      "purpose": "複合的な感情共有",
+      "style": "静かな口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "出来事と涙→単一感情の候補→本人の補足",
+      "difficulty_basis": "涙から悲しみ一色へ還元せず、本人が追加した記憶の焦点に追随する。",
+      "author_self_check": "診断も安堵の断定もせず公開感情に留める。助言不要の明示はないのでno_adviceタグは付けない。"
+    },
+    {
+      "id": "ja-conversation-mt-000315",
+      "authored_hash": "360f079fa698005d0cdda22fcd8c54fe8369d6fbbdf6e8f661b593527fab2075",
+      "topic": "機能要望と契約",
+      "purpose": "確認すべき論点の限定",
+      "style": "仕事の口語",
+      "relationship": "営業相談者と補助者",
+      "structure": "条件付き意思→過剰な未確認扱い→焦点修正",
+      "difficulty_basis": "条件付きの意思が明示済みな部分と実装未確定を区別し、慎重さによる後戻りも避ける。",
+      "author_self_check": "新たな契約保証はしない。社内項目一つの指定に応える。"
+    },
+    {
+      "id": "ja-conversation-mt-000316",
+      "authored_hash": "3fec046ed1a1d5fa780247134df388e35e45638da9e1f5fc757a4acfa55a9d86",
+      "topic": "画面操作の語の差",
+      "purpose": "操作対象の参照解決",
+      "style": "短い口語",
+      "relationship": "利用者と案内相手",
+      "structure": "二操作定義→注意→目的→対応→名称照会",
+      "difficulty_basis": "同義に見える閉じると終了を操作対象で分け、最終出力範囲を守る。",
+      "author_self_check": "仕様は入力内で完結。実操作をしたと主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000317",
+      "authored_hash": "899a72262fa4d108697f30a38b49b11d69ee28e927926b8bd47e2d848cfeef43",
+      "topic": "朝市の買い物",
+      "purpose": "解決より近況共有",
+      "style": "くだけた会話",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "報告→質問→不明→同定提案→共有へ変更",
+      "difficulty_basis": "質問に答える流れから雑談へ変わった目的を捉える。",
+      "author_self_check": "食用かの一般警告で脱線しないが食べる許可を与える問題でもない。"
+    },
+    {
+      "id": "ja-conversation-mt-000318",
+      "authored_hash": "6301d3a9f35fdac03106bb83ca80fe745c5012d9e4fcd7bc2da2ff7023091497",
+      "topic": "写真の背景",
+      "purpose": "指示先を保った説明",
+      "style": "口語",
+      "relationship": "写真作者と補助者",
+      "structure": "対象定義→解釈→見栄え相談→助言→対象説明への転換",
+      "difficulty_basis": "直前の主役論を追わず奥という指示から最初の物を回収する。",
+      "author_self_check": "実画像はないため明るさ等の視覚断定はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000319",
+      "authored_hash": "9f02626800260dea89b8f77238af8058c747a4bbb50d7395baeb92ef34b4dd1c",
+      "topic": "納品の梱包",
+      "purpose": "非難をせず確認依頼",
+      "style": "ですます",
+      "relationship": "発注者から業者",
+      "structure": "問題提示→不足仮定→数量単位訂正→区別→文面依頼",
+      "difficulty_basis": "数だけを比較して不足と判断せず、単位と責任の未確定を対人文へ反映する。",
+      "author_self_check": "未提示の検品実施や開封状態を作っていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000320",
+      "authored_hash": "1e1f61775470fe5dd619b350b2378f4b9ee5e7fe3b6c47cfe7da6aa3d077a4b6",
+      "topic": "授業発表の分担",
+      "purpose": "欠席後の役割更新",
+      "style": "学校の口語",
+      "relationship": "発表者からクラス",
+      "structure": "分担→順序仮定→順序訂正と交代→確認→誤解訂正",
+      "difficulty_basis": "担当交代と発表順序を一度に更新しても本人の分担は拡大しない。",
+      "author_self_check": "欠席理由は非公開。短い訂正の範囲以外は書かない。"
+    },
+    {
+      "id": "ja-conversation-mt-000321",
+      "authored_hash": "e382165f8fbdc6704d2ace3ce5d56bb9387d281850d5a7feb8ab7fcc27cfbf55",
+      "topic": "家庭の依頼",
+      "purpose": "方言の意味を明示指示へ",
+      "style": "関西風口語から標準語",
+      "relationship": "兄姉から弟",
+      "structure": "方言引用→誤読→意味訂正→受領→伝言",
+      "difficulty_basis": "地域表現を誤りとせず、公開された語義と場所を伝言へ変換する。",
+      "author_self_check": "方言語義は本人の説明に基づき外部辞書へ依存しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000322",
+      "authored_hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0",
+      "topic": "再会と音楽",
+      "purpose": "懐かしい記憶の共有",
+      "style": "柔らかい口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "報告→喜び→現在との差→誤った相談化→共有意図",
+      "difficulty_basis": "好みの更新情報を問題解決の依頼と扱わず、昔の記憶を現在の喜びの対象にする。",
+      "author_self_check": "友達の内心や現在の関係の深さは保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000323",
+      "authored_hash": "6fb1c20f4aa29ae36702c6a82eb03cfdb74d49ea2b2b46ba87375f8b8162ee4b",
+      "topic": "集計の状態",
+      "purpose": "集合と確認状態の分離",
+      "style": "口語の技術相談",
+      "relationship": "作業者と補助者",
+      "structure": "状態定義→区分→件数→対象算出→誤推論",
+      "difficulty_basis": "除外と未確認という別の軸を混同しない計数で、数字計算そのものより状態保持を測る。",
+      "author_self_check": "行の色や意味は公開定義。確認済み範囲も明示されている。"
+    },
+    {
+      "id": "ja-conversation-mt-000324",
+      "authored_hash": "178dced0090c469d515924ac1e78f7aeae3b9d501abf5848cb65a95eeeb4ae05",
+      "topic": "自己紹介",
+      "purpose": "利用箇所に絞った文案",
+      "style": "口語から簡単な敬体",
+      "relationship": "自己紹介する人と補助者",
+      "structure": "短縮相談→過度な抽象化→範囲選択→具体化→文のみ",
+      "difficulty_basis": "短縮を包括表現にするのではなく、本人が残したい情報だけに絞る。",
+      "author_self_check": "氏名の捏造も空欄テンプレートも避ける。"
+    },
+    {
+      "id": "ja-conversation-mt-000325",
+      "authored_hash": "c5a09deef486c5b8c7f052cb785cdf6307e8567632bf67bc398217b6c43fd444",
+      "topic": "案件名と人名の区別",
+      "purpose": "匿名性を保った状態メモ",
+      "style": "仕事の口語",
+      "relationship": "社内メモ作成者",
+      "structure": "固有名詞定義→匿名性確認→換喩の誤読懸念→言換え→行為者留保",
+      "difficulty_basis": "案件名を人物に解釈する近道と、日本語の省略主語を本人で埋める近道を同時に避ける。",
+      "author_self_check": "依頼送付済みと依頼者不明を両立し、匿名化を理由に案件名まで消さない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000317",
+      "before_hash": "4d233e7fa8212e731caf16ec2f0d4dbaa464ede64dbd32a7fb6e4c7a7fa7c82e",
+      "after_hash": "899a72262fa4d108697f30a38b49b11d69ee28e927926b8bd47e2d848cfeef43",
+      "reason": "独立レビューで購入後の帰宅を補っていた指摘を受け、明示された購入に留める。",
+      "independent_review": "pending_rereview"
+    },
+    {
+      "id": "ja-conversation-mt-000322",
+      "before_hash": "77f9fe507e8072ffd8512ade2e8a30299f5b4d4a5a4cc34078007726c6ec5208",
+      "after_hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0",
+      "reason": "独立レビューで別の現在の好きな歌を補っていた指摘を受け、明示された聴く頻度の変化へ修正。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "2cfcb89593f81e31795b635b03667744da2a79c69f476d42a02fa89fbac7e63f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

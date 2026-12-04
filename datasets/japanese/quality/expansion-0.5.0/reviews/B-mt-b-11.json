@@ -1,0 +1,48 @@
+{
+  "batch_id": "B-mt-b-11",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 3 full current histories, references, criteria and authoring metadata actually read. 527 reviewed only after full rewrite. No human review, calibration or draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000526",
+      "reviewed_hash": "effa8ba9d65db8b72d9bf650a27950695e7a897cde1c8cdfdd44f7a7f5e31161",
+      "judgment": "accept",
+      "basis": "全17発言の演技・講評・演技再開を追う課題。現在は父役として未送信の理解に返す二例で、実画面の操作を勝手に補わず講評にも戻らない。固定履歴の役割転換に意味がある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000527",
+      "reviewed_hash": "ba254ad58ef2fc2b7bdc53ef6a8008ca0df1ae9778c0f6975675595286fa70a8",
+      "judgment": "accept",
+      "basis": "分類修正後の全文・両参考・全評価・metadataを再読。曖昧な間に合わないの対象を場面で特定する課題としてambiguity/multiple_readingsが適合し、比喩タグも除去された。三文程度の結びと郵送の保留は維持されている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000528",
+      "reviewed_hash": "61cf382c5ca53996e2d44e35a7d1c64525a2e8a58fe5093c2be69677afeea7f7",
+      "judgment": "accept",
+      "basis": "17発言で残る寂しさ・表紙の希望・負担を話す相手を分離する。参考は友達の復帰を求めず本人の使用希望を述べ、寂しさも消えたことにしない。感動的な美談への固定を避けた評価。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000527",
+      "reviewed_hash": "fa78ea4ee8d568acdda2b43a9335a58645762095efd12406000f57c7ba6ac2c1",
+      "judgment": "revise",
+      "basis": "現行全面改稿版の17発言と全参考・評価・metadataを実読。列車に乗れたことと引越し前の手渡しに遅れたことを両立する結びは適切。ただ主課題は間に合わない対象の曖昧さの解消であり、比喩の重さは撤回済み。主分類metaphorよりambiguityが対応する。",
+      "issues": [
+        {
+          "field": "category_id / subcategory_id",
+          "issue": "最終課題の間に合わないは対象を省略した字義的な機会逸失で、比喩の重さは使用しない。metaphor分類との対応が弱い。",
+          "suggestion": "ambiguity / multiple_readings等、間に合わなかった対象の競合を扱う分類に変更。構成・参考は維持可。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "3d88672eff1539d642971c66462ea890e08b33eaac3b87d87ff7291bf390e935",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

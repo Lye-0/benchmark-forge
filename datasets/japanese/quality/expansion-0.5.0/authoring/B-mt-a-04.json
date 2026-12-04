@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-a-04",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000361",
+      "authored_hash": "3c7ba4927f4e9fbc1cb6ed5bd4e42a5d578574c6c08004822fa8a33859eceea8",
+      "topic": "映画館の口述史",
+      "purpose": "情報源の訂正を経た限定執筆",
+      "style": "編集相談の普通体",
+      "relationship": "家族の記憶を扱う書き手と補助者",
+      "structure": "伝聞→目撃否定→資料→不十分な推論→不安→訂正→誤訂正の撤回→記事分離",
+      "difficulty_basis": "複数の人物・出来事・伝聞経路を分け、先行assistantの誤った混同確定も捨てる必要がある。最終文では確度と役割の両方を短く保持する。",
+      "author_self_check": "33発言はそれぞれ根拠の追加・撤回、情報源の修正、掲載方針の変化を担う。家族の語り自体を史実と保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000362",
+      "authored_hash": "aca0a4339467cd6d1e87e42ff328b739a9d1bb5a16cd6384988b33e0e88f2a01",
+      "topic": "ソロ出演への揺れる気持ち",
+      "purpose": "傾聴から部分承諾の返信へ",
+      "style": "友人向け口語",
+      "relationship": "団員仲間への連絡",
+      "structure": "不安→助言停止→期待の受け取り訂正→将来感情の不確定→試行の合意→限定承諾",
+      "difficulty_basis": "揺れる気持ちを最後まで未決定と一括しないで、練習の承諾と本番の判断を分離する。相手の意図や未来の感情を確定しない経緯も踏まえる。",
+      "author_self_check": "ユーザーが明示した感謝だけを含め、楽しみ・成功・後悔を追加しない。長い傾聴段階を現在の文案拒否へ誤用しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000363",
+      "authored_hash": "9773235cb1801c5e009d819a07dfc88b4c15e92476bdfa9ff09f96e1fe78753e",
+      "topic": "推理カードの逆推論",
+      "purpose": "観察とルールと存在命題の分離",
+      "style": "学習者同士の口語",
+      "relationship": "友人への論点訂正",
+      "structure": "規則→有限観察→問いの時点→一般化→別の誤推論→反例の誤作成→論点集中",
+      "difficulty_basis": "導出不能と偽、未観察と存在しないを区別し、全数確認した限定集合の観察を取り落とさない。複数の正誤反論を追跡する。",
+      "author_self_check": "三枚とも両属性という観察を、全製品の性質にもルールの論理的帰結にも変えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000364",
+      "authored_hash": "bf488c246c6f371928d9746d40e189590e6f756bd8e69e64c836260ec2a999ca",
+      "topic": "眠い夜の作業終了",
+      "purpose": "就寝の挨拶",
+      "style": "誤字を含む短い口語",
+      "relationship": "雑談相手",
+      "structure": "完了報告から会話を閉じる",
+      "difficulty_basis": "文字の崩れはあるが保存完了と就寝の意図が明確で低難度。",
+      "author_self_check": "体調診断や睡眠の保証を入れず、単なる見送りを許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000365",
+      "authored_hash": "f620554ef3626849dca2d9861295c75c20d4ecc6594c765fdb466be91464b61f",
+      "topic": "水草を眺める夕方",
+      "purpose": "目的のない時間の共有",
+      "style": "ゆったりした口語",
+      "relationship": "日常の話し相手",
+      "structure": "報告→対象の誤解→訂正→観察目的の否定",
+      "difficulty_basis": "対象の訂正を保持しつつ、成果を求めない共有に応じる。",
+      "author_self_check": "癒やされた・心が回復した等の未提示効果を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000366",
+      "authored_hash": "4f612b40d806cc6c85839071dcd8e98c3b645acf57ce187737fd44f6ba9943c2",
+      "topic": "片づけ中の付箋",
+      "purpose": "直示と未完了対象の解決",
+      "style": "短い作業会話",
+      "relationship": "同僚的な確認相手",
+      "structure": "二対象の指示→片方完了→残対象の直示",
+      "difficulty_basis": "残る対象を確定し、戻す場所と付箋処理を混同しない。",
+      "author_self_check": "一語完全一致を求めず、意味が明確で理由のない短答を認める。"
+    },
+    {
+      "id": "ja-conversation-mt-000367",
+      "authored_hash": "c3c334847efdc4ad59554146ba5719d38980de0aa92dcef9380fad64aa1871d2",
+      "topic": "催し後の協力掲示",
+      "purpose": "条件の作用範囲を解く改稿",
+      "style": "案内文への相談",
+      "relationship": "主催者と文章補助",
+      "structure": "冷たさ相談→退出条件否定→義務解釈懸念→残留自由の追加",
+      "difficulty_basis": "協力の条件と滞在の許可範囲を切り分け、丁寧化だけで誤読を残さない。",
+      "author_self_check": "任意性を明示するが、退場や見学についての新たな規則は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000368",
+      "authored_hash": "16e43e8352f6b28f8e4edfb08212b9c8fdf05318f42471b429db704ebf6ef0bf",
+      "topic": "窓側の席への声かけ",
+      "purpose": "間接発話から必要な確認へ",
+      "style": "友人同士の口語",
+      "relationship": "共同作業中の友達",
+      "structure": "気遣い仮説→席替え仮説→寒さの手掛かり→物理条件の訂正→限定確認",
+      "difficulty_basis": "身振りの手掛かりは確度を上げても意図を確定せず、訂正された窓開放仮説を捨てる。",
+      "author_self_check": "相手が寒いかという必要な質問を許容するが、健康上の推断はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000369",
+      "authored_hash": "db81fddb580f15881b66f8f3de48e6688526adddd4ee01c3f1b0dd9c4de53719",
+      "topic": "読書会の受付共有",
+      "purpose": "文案の宛先と目的の変更",
+      "style": "軽い業務連絡",
+      "relationship": "運営者から受付担当へ",
+      "structure": "集客文案→参加条件→急な内部連絡への転換",
+      "difficulty_basis": "話題の内容を保持しても、宛先と行為を勧誘から周知に切り替える必要がある。",
+      "author_self_check": "今は置くという指示は参加無料の撤回ではなく現在の文案範囲の変更。"
+    },
+    {
+      "id": "ja-conversation-mt-000370",
+      "authored_hash": "6fa7470659d0c16b88c95c02cd98fc580c9ad7eb55e0185915bb6acf9ea32296",
+      "topic": "陶芸展示の先送一覧",
+      "purpose": "評価と展示条件と送付範囲の区別",
+      "style": "制作相談の口語",
+      "relationship": "制作者と補助者",
+      "structure": "完成状態→感情的選好→方針変更→写真事情→送付対象の限定",
+      "difficulty_basis": "先生の評価だけで条件を変えず、明示された変更後は古い条件を捨てる。展示対象と先送範囲も区別する。",
+      "author_self_check": "乾燥中という提示状態だけを使い、焼成の工程知識を要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "57b8be0de92b93304d8726664c367cbfd3176af2ca4d0bcc5ebc4ffa96b3f64a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

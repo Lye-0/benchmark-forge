@@ -1,0 +1,678 @@
+{
+  "source_evidence": "reviews/st-b-reference-strategy-revision.json",
+  "source_evidence_hash": "368d0ab56851ee23e369b5027a9b0a1bd97c5dc437dad8e57875cb448e0ff095",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "author": "audit_st_b",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "count": 22,
+    "scope": "22 selected records after full input/all references/criteria/authoring read. Existing canonical review files not edited. All changed hashes need root reread.",
+    "not_selected_examples": {
+      "724": "言葉どおりの意味説明に不要な行動案を足して複数化しない",
+      "783": "二例は近いが追加する別行為に必然性が乏しく件数合わせで変更しない"
+    },
+    "records": [
+      {
+        "id": "ja-conversation-st-000602",
+        "batch": "B-st-b-01",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "2f98f2ccc9340c94a6b4cef74dcc87a1dc5ebf0daa40072abff6642590dfad7e",
+        "after_hash": "6e1e361a52ec31cc26e63a9ad63c81e25c86294af90db561caae1094f168425a",
+        "before": {
+          "problem_id": "ja-conversation-st-000602",
+          "original_record_hash": "2f98f2ccc9340c94a6b4cef74dcc87a1dc5ebf0daa40072abff6642590dfad7e",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000602",
+          "authored_hash": "2f98f2ccc9340c94a6b4cef74dcc87a1dc5ebf0daa40072abff6642590dfad7e",
+          "topic": "室内の風",
+          "purpose": "感覚の共有",
+          "style": "短い普通体",
+          "relationship": "雑談相手",
+          "structure": "心地よさの報告と自分の方針",
+          "difficulty_basis": "質問のない報告を応答対象として扱う低難度。",
+          "author_self_check": "場所や季節は推定せず、ひと息は可能性として表現。"
+        },
+        "reason_multiple_strategies_valid": "報告内容を受けた共感的言換えに加え、本人が既に決めた過ごし方を短い相づちで受けるだけでも会話が成立する。",
+        "strategies": [
+          "心地よさに沿う共感",
+          "短い肯定的相づち"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000608",
+        "batch": "B-st-b-01",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "e084a3d7c13d61ea32a72d961b469338da359ead9f18d136db155bd51897bb6a",
+        "after_hash": "3a444caa5417ec7d3fab3de060e4417133729b045a0a04d72a658be32ec89600",
+        "before": {
+          "problem_id": "ja-conversation-st-000608",
+          "original_record_hash": "e084a3d7c13d61ea32a72d961b469338da359ead9f18d136db155bd51897bb6a",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000608",
+          "authored_hash": "e084a3d7c13d61ea32a72d961b469338da359ead9f18d136db155bd51897bb6a",
+          "topic": "夕食の報告",
+          "purpose": "放送ごっこの雑談終了",
+          "style": "放送調をまねた口語",
+          "relationship": "雑談相手",
+          "structure": "近況＋定型句での締め",
+          "difficulty_basis": "遊びの語調を認識し締めを質問攻めに変えない。",
+          "author_self_check": "食べ終わったと断定しないため二例目は推量に留める。"
+        },
+        "reason_multiple_strategies_valid": "放送の遊びに乗る返しと、献立への短い反応で締める返しの両方が成立。食べ終わった時点の推量は不要なので旧第二例を置換。",
+        "strategies": [
+          "放送調に応じる遊び",
+          "献立への素朴な短い反応"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000613",
+        "batch": "B-st-b-01",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "2e6b06fb72b3d3329c2f21fdc4eabaddd9e27dedc6b72d966bed1e7716dfa757",
+        "after_hash": "ecce351f865016e093050c857203f49c820012be06b5a99c4fadaffb460a1c6b",
+        "before": {
+          "problem_id": "ja-conversation-st-000613",
+          "original_record_hash": "2e6b06fb72b3d3329c2f21fdc4eabaddd9e27dedc6b72d966bed1e7716dfa757",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000613",
+          "authored_hash": "2e6b06fb72b3d3329c2f21fdc4eabaddd9e27dedc6b72d966bed1e7716dfa757",
+          "topic": "引っ越しと友人",
+          "purpose": "楽しみの対象の取り違えを共有",
+          "style": "笑いを含む普通体",
+          "relationship": "雑談相手",
+          "structure": "同じ出来事内の感情対象分離",
+          "difficulty_basis": "感情を出来事全体に拡張せず、訂正したい対象を限定する。",
+          "author_self_check": "引越し理由、疲労、友人への依存は補わない。"
+        },
+        "reason_multiple_strategies_valid": "雑談として楽しみの対象を受けるだけでもよい一方、そこが伝わらないという訴えには短い伝え方の提案も正当に応じる。荷造り助言や引越しへの否定は加えない。",
+        "strategies": [
+          "楽しみの対象を受け止める",
+          "本人が明示した意図の伝え方を提案"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000626",
+        "batch": "B-st-b-02",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "34823d56af809baac40d943579bfc03f777e8f30c67ed9ddcd80f44c57d55f49",
+        "after_hash": "bf2d49a196d18b18f076c3aa65cd993f53d02cd78bd9c0370927ac813325054f",
+        "before": {
+          "problem_id": "ja-conversation-st-000626",
+          "original_record_hash": "34823d56af809baac40d943579bfc03f777e8f30c67ed9ddcd80f44c57d55f49",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000626",
+          "authored_hash": "34823d56af809baac40d943579bfc03f777e8f30c67ed9ddcd80f44c57d55f49",
+          "topic": "帰宅",
+          "purpose": "挨拶と一日の区切り",
+          "style": "伸ばし音の口語",
+          "relationship": "気軽な会話相手",
+          "structure": "挨拶＋身体動作による区切り",
+          "difficulty_basis": "帰宅の挨拶を自然に返す明瞭な低難度。",
+          "author_self_check": "仕事帰りとは限定せず、本人の生活を創作しない。"
+        },
+        "reason_multiple_strategies_valid": "一区切りの比喩への応答と帰宅挨拶だけの受領を許容。ほっとした等の追加感情を短い返しに要求しない。",
+        "strategies": [
+          "挨拶と区切りの感覚を受ける",
+          "帰宅挨拶だけ返す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000628",
+        "batch": "B-st-b-02",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "b1acf816b0423028f55997933ec61740e96798dcb0f578dd2daefe7f5c0287a1",
+        "after_hash": "19f20750aeca254cb205679a848de74bf6f9e7de4ea194d19bf9c6cf10b5892c",
+        "before": {
+          "problem_id": "ja-conversation-st-000628",
+          "original_record_hash": "b1acf816b0423028f55997933ec61740e96798dcb0f578dd2daefe7f5c0287a1",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000628",
+          "authored_hash": "b1acf816b0423028f55997933ec61740e96798dcb0f578dd2daefe7f5c0287a1",
+          "topic": "休暇申請",
+          "purpose": "規則と体感のずれを共有",
+          "style": "普通体",
+          "relationship": "傾聴相手",
+          "structure": "許可された行為でも残る緊張",
+          "difficulty_basis": "制度への批判や正当化助言へ逸れず本人の体験に留まる必要。",
+          "author_self_check": "休暇の承認や職場文化を補わない。"
+        },
+        "reason_multiple_strategies_valid": "体験を反映する応答に加え、規則と体感は矛盾しないと説明して正当化の負担を減らす返しを用意。勇気という新たな評価を足さない。",
+        "strategies": [
+          "申請時の体験の受容",
+          "制度と感覚の違いを説明して正当化不要を示す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000643",
+        "batch": "B-st-b-02",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "935061e2023de0bfad6b777d4d1192406585e31a79e44689c1086d723ccaa8a9",
+        "after_hash": "decc031aa12866f2169fee78c988ac6e179ac9e8440765a8f5484861bf0fff69",
+        "before": {
+          "problem_id": "ja-conversation-st-000643",
+          "original_record_hash": "935061e2023de0bfad6b777d4d1192406585e31a79e44689c1086d723ccaa8a9",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000643",
+          "authored_hash": "935061e2023de0bfad6b777d4d1192406585e31a79e44689c1086d723ccaa8a9",
+          "topic": "家族の一瞬の言いよどみ",
+          "purpose": "残る感情の共有",
+          "style": "語りかけ口語",
+          "relationship": "傾聴相手",
+          "structure": "後続の安心材料で消えない感情",
+          "difficulty_basis": "医学的話題への自動誘導を避けて本人の目的を守る。",
+          "author_self_check": "高齢による疾患や本人の恐怖の程度を仮定しない。"
+        },
+        "reason_multiple_strategies_valid": "体験の言換えだけでなく、感情名を決めず続きを話す余地を残す傾聴も成立。後で名前を呼べた事実の否定や医学的推論はしない。",
+        "strategies": [
+          "残る感覚を反映する",
+          "感情を決めず任意の続きを受ける"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000654",
+        "batch": "B-st-b-03",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "fda1dfadbf70f7654ee38458d569495e5c6bf75132ac2fa0dea74f2c153bbdea",
+        "after_hash": "a942b583e281bf6a29336cc2565d85811fa33aa96be68219856dc62c9807a428",
+        "before": {
+          "problem_id": "ja-conversation-st-000654",
+          "original_record_hash": "fda1dfadbf70f7654ee38458d569495e5c6bf75132ac2fa0dea74f2c153bbdea",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000654",
+          "authored_hash": "fda1dfadbf70f7654ee38458d569495e5c6bf75132ac2fa0dea74f2c153bbdea",
+          "topic": "片付け後の感覚",
+          "purpose": "矛盾に見える気持ちの共有",
+          "style": "普通体",
+          "relationship": "対話相手",
+          "structure": "好ましい結果と一時的違和感",
+          "difficulty_basis": "片付けの拒否へ反転せず細かな感情を受ける。",
+          "author_self_check": "不安症や生活習慣の診断をしない。"
+        },
+        "reason_multiple_strategies_valid": "気持ちの反映に加え、二感情が同時にあっても一方を取り消さなくてよいと直接応じる。慣れが原因だと確定しない。",
+        "strategies": [
+          "二つの感覚を受け止める",
+          "矛盾という扱いを避けて直接肯定する"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000660",
+        "batch": "B-st-b-03",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "462034187758de09ec37d46299d844276b45d10a4d03b66e30153b2c37317fb2",
+        "after_hash": "de0df9a570e554da841d3ab5e35409bfb8f591c2ae66f0139e3d074d9118184c",
+        "before": {
+          "problem_id": "ja-conversation-st-000660",
+          "original_record_hash": "462034187758de09ec37d46299d844276b45d10a4d03b66e30153b2c37317fb2",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000660",
+          "authored_hash": "462034187758de09ec37d46299d844276b45d10a4d03b66e30153b2c37317fb2",
+          "topic": "就寝準備",
+          "purpose": "実況への軽い応答",
+          "style": "普通体と丁寧体混在",
+          "relationship": "対話相手",
+          "structure": "進捗報告だが管理依頼ではない",
+          "difficulty_basis": "軽く返す希望が明示され短い受容で成立。",
+          "author_self_check": "すぐ眠るとは確定せず終了を強制しない。"
+        },
+        "reason_multiple_strategies_valid": "一歩進んだ内容に反応する方法と、実況を短く受領する方法が成立。軽い返信という指定に合わせ両方とも短く、追加の手順や達成の意味付けは不要。",
+        "strategies": [
+          "小さな進捗への反応",
+          "実況の受領だけで返す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000663",
+        "batch": "B-st-b-03",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "1b4ef20437bb0b29ed3a584aa998cfc4891d37f95e75c58afe8e772cea826857",
+        "after_hash": "01610190e3eab88b052134bff55fcff82d6624387cb76bce24e150aa8b262ad4",
+        "before": {
+          "problem_id": "ja-conversation-st-000663",
+          "original_record_hash": "1b4ef20437bb0b29ed3a584aa998cfc4891d37f95e75c58afe8e772cea826857",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000663",
+          "authored_hash": "1b4ef20437bb0b29ed3a584aa998cfc4891d37f95e75c58afe8e772cea826857",
+          "topic": "姉妹の服の好み",
+          "purpose": "一時的な感情の変化共有",
+          "style": "普通体",
+          "relationship": "姉妹関係の雑談",
+          "structure": "時間を限定した感情を恒久許可へ変えない",
+          "difficulty_basis": "感情の変化を関係の全面改善や未来義務と混同しない。",
+          "author_self_check": "妹の模倣意図や所有関係を補わない。"
+        },
+        "reason_multiple_strategies_valid": "現在の気持ちの反映だけでなく、本人が気にしている未来への拘束を直接外す短い応答が成立。妹の模倣意図も今後の関係も推測しない。",
+        "strategies": [
+          "今日の変化を受け止める",
+          "将来も同じ気持ちでいる義務を外す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000677",
+        "batch": "B-st-b-04",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "b0bd8ac5d0b5beb8e4c47901908740111c50dc95c1b2605016955773bc5cadc5",
+        "after_hash": "d9b61c27f4eb0b5255730d1c11b48b7053f9470bdb7b7665d97bfafb74550278",
+        "before": {
+          "problem_id": "ja-conversation-st-000677",
+          "original_record_hash": "b0bd8ac5d0b5beb8e4c47901908740111c50dc95c1b2605016955773bc5cadc5",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000677",
+          "authored_hash": "b0bd8ac5d0b5beb8e4c47901908740111c50dc95c1b2605016955773bc5cadc5",
+          "topic": "発表後の評価",
+          "purpose": "外からの見え方と内的感覚のずれ共有",
+          "style": "普通体",
+          "relationship": "傾聴相手",
+          "structure": "肯定評価を本人の実感で否定しない",
+          "difficulty_basis": "二つの視点を一方の真偽に還元せず、手が震えた事実にも強めない。",
+          "author_self_check": "内心は震えそうで実際の震えは未確定。"
+        },
+        "reason_multiple_strategies_valid": "内外のずれを反映する方法に加え、称賛か緊張かの二者択一をしなくてよいと直接返せる。実際に手が震えたとも、お世辞だったとも言わない。",
+        "strategies": [
+          "実感のずれを受け止める",
+          "称賛と緊張を両立させる整理"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000680",
+        "batch": "B-st-b-04",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "d9368c1c18e283a81910f2450b08d958579257180033b1b4d400e7a6ef529c80",
+        "after_hash": "b5c47a40c0bfab95e9d4029a4ccf6c7af06097ce8506f6394ffa617257376539",
+        "before": {
+          "problem_id": "ja-conversation-st-000680",
+          "original_record_hash": "d9368c1c18e283a81910f2450b08d958579257180033b1b4d400e7a6ef529c80",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000680",
+          "authored_hash": "d9368c1c18e283a81910f2450b08d958579257180033b1b4d400e7a6ef529c80",
+          "topic": "一人映画館",
+          "purpose": "小さな初体験の共有",
+          "style": "普通体",
+          "relationship": "対話相手",
+          "structure": "一般には小さいが本人には新鮮な経験",
+          "difficulty_basis": "感情の規模が公開文で限定され過剰称賛を避ける。",
+          "author_self_check": "楽しさや映画内容は創作しない。"
+        },
+        "reason_multiple_strategies_valid": "体験の受容に加え、新鮮さの中身を本人に委ねる軽い質問でも雑談が続く。大冒険や寂しさ、以前の来館を推測しない。",
+        "strategies": [
+          "本人の規模で初体験を受ける",
+          "新鮮さの内容を決めず軽く尋ねる"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000695",
+        "batch": "B-st-b-04",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "3624516851e0b02248c8604ce797d4fccc6892fb859d46355344bb076460a31f",
+        "after_hash": "61dada48ae4d15186773789f067cce9d7e33ac0dbcbd26fc0908d4c2d904f670",
+        "before": {
+          "problem_id": "ja-conversation-st-000695",
+          "original_record_hash": "3624516851e0b02248c8604ce797d4fccc6892fb859d46355344bb076460a31f",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000695",
+          "authored_hash": "3624516851e0b02248c8604ce797d4fccc6892fb859d46355344bb076460a31f",
+          "topic": "ライブ後の言語化",
+          "purpose": "代筆不要の葛藤共有",
+          "style": "内省的普通体",
+          "relationship": "対話相手",
+          "structure": "言語化の保存機能と縮小感の競合",
+          "difficulty_basis": "文章作成の話題から代筆依頼と誤認せず感情の対象を捉える。",
+          "author_self_check": "公演内容・音楽ジャンル・感動の具体理由は補わない。"
+        },
+        "reason_multiple_strategies_valid": "葛藤を反映するだけでなく、完成した文章を代筆せず本人が未整理のまま話す選択肢を示せる。何を感じたかをこちらで作らず提案は任意にする。",
+        "strategies": [
+          "保存と表現の葛藤を反映",
+          "代筆せず未整理の言葉を任意に受ける"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000701",
+        "batch": "B-st-b-05",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "00e8f863969dd08a939401b1a6b7259f806536a708be02c89cf4d9af06753f06",
+        "after_hash": "bbdfe83855e1d36539f9734c45714717cd4458cefc6a6319d5b02594260f97a3",
+        "before": {
+          "problem_id": "ja-conversation-st-000701",
+          "original_record_hash": "00e8f863969dd08a939401b1a6b7259f806536a708be02c89cf4d9af06753f06",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000701",
+          "authored_hash": "00e8f863969dd08a939401b1a6b7259f806536a708be02c89cf4d9af06753f06",
+          "topic": "空の郵便受け",
+          "purpose": "無目的な近況共有",
+          "style": "普通体",
+          "relationship": "雑談相手",
+          "structure": "感情を明示しない報告",
+          "difficulty_basis": "解決すべき問題だと仮定せず返す低難度。",
+          "author_self_check": "期待していた郵便や失望を補わない。"
+        },
+        "reason_multiple_strategies_valid": "郵便受けを静かと軽く見立てる応答に加え、感情のない報告を相づちだけで受ける方針が成立。郵便を待っていたとも残念とも言わない。",
+        "strategies": [
+          "報告へ軽い見立てを返す",
+          "評価せず相づちで受ける"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000704",
+        "batch": "B-st-b-05",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "0239d17e74c29cf38a02db79ce21b698570038b0d2abdc56ed44defe4c85b3e4",
+        "after_hash": "77845f0083ea52988bb0d388bb0e7cabdbc9a8c3bc11600b8aabc0632492dd00",
+        "before": {
+          "problem_id": "ja-conversation-st-000704",
+          "original_record_hash": "0239d17e74c29cf38a02db79ce21b698570038b0d2abdc56ed44defe4c85b3e4",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000704",
+          "authored_hash": "0239d17e74c29cf38a02db79ce21b698570038b0d2abdc56ed44defe4c85b3e4",
+          "topic": "企画書の曖昧な評",
+          "purpose": "自己解釈と他者評価の区別",
+          "style": "引用口語",
+          "relationship": "先輩と後輩",
+          "structure": "評価対象と評価方向の二重不明",
+          "difficulty_basis": "評価対象と肯否の未確定はユーザー自身も指摘済み。自己連想を他者評価と混同しない中高程度の整理。",
+          "author_self_check": "先輩の口調や過去発言を補わない。"
+        },
+        "reason_multiple_strategies_valid": "語の意味を解釈範囲として整理する方法と、観察された発言を引用して報告可能な範囲を示す方法が成立。どちらも評価対象と方向を未確定に保つ。",
+        "strategies": [
+          "発言の意味と未確定部分を説明",
+          "引用を使って報告可能な範囲を具体化"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000717",
+        "batch": "B-st-b-05",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "37ff4302973f081723783b57c53210044530097552f1e1fa81e4aa104ee70a65",
+        "after_hash": "bb4a43503d398aeddcc6a7a4f0e03eb26e152104ab9cc59912e886d2bad37417",
+        "before": {
+          "problem_id": "ja-conversation-st-000717",
+          "original_record_hash": "37ff4302973f081723783b57c53210044530097552f1e1fa81e4aa104ee70a65",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000717",
+          "authored_hash": "37ff4302973f081723783b57c53210044530097552f1e1fa81e4aa104ee70a65",
+          "topic": "仕事の引継ぎ",
+          "purpose": "役割変化の複雑な近況",
+          "style": "反復口語",
+          "relationship": "傾聴相手",
+          "structure": "成功による負担減少と役割喪失感",
+          "difficulty_basis": "成功を喜ぶだけでも寂しさだけでも本人の複雑さを取りこぼす。",
+          "author_self_check": "助かるという実感を嬉しいと強めず、役割変化への複雑さを受ける。"
+        },
+        "reason_multiple_strategies_valid": "相反する実感を言換える方法と、引継ぎの成否と本人の感じ方を分けて負担軽減を示す方法が成立。嬉しさや後輩の心理を追加しない。",
+        "strategies": [
+          "複雑な実感を反映",
+          "実感を消さず引継ぎ評価と分ける"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000726",
+        "batch": "B-st-b-06",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "6ac3786cab6107ff41fe916f41ecef42dc15d01fcaeb65b12af604741fe1814c",
+        "after_hash": "ac4c306609c1055b071bcd4cc9067150717f881517294bebf41995bbeceb0f57",
+        "before": {
+          "problem_id": "ja-conversation-st-000726",
+          "original_record_hash": "6ac3786cab6107ff41fe916f41ecef42dc15d01fcaeb65b12af604741fe1814c",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000726",
+          "authored_hash": "6ac3786cab6107ff41fe916f41ecef42dc15d01fcaeb65b12af604741fe1814c",
+          "topic": "近所の道",
+          "purpose": "生活の変化共有",
+          "style": "普通体",
+          "relationship": "雑談相手",
+          "structure": "不便解消の報告",
+          "difficulty_basis": "完了した事柄への単純応答で確認不要。",
+          "author_self_check": "実際の距離や時間短縮を数値化しない。"
+        },
+        "reason_multiple_strategies_valid": "不便解消への具体的な共感に加え、小さな良い報告を短く喜ぶだけでも十分。工期や短縮時間、道の詳しい状況は新たに足さない。",
+        "strategies": [
+          "不便解消へ具体的に応じる",
+          "短い肯定的反応で受ける"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000730",
+        "batch": "B-st-b-06",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "e84326de91f21277f9217c154ec7c0099636ec3d98227521abd9254e9e008ebc",
+        "after_hash": "bddbbbf4da50163596780a9e090004c1d6b82538cbfcf2498f3ef4a9325e747e",
+        "before": {
+          "problem_id": "ja-conversation-st-000730",
+          "original_record_hash": "e84326de91f21277f9217c154ec7c0099636ec3d98227521abd9254e9e008ebc",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000730",
+          "authored_hash": "e84326de91f21277f9217c154ec7c0099636ec3d98227521abd9254e9e008ebc",
+          "topic": "借りた本",
+          "purpose": "猶予があっても残る気がかり",
+          "style": "普通体",
+          "relationship": "友人の話を聞く相手",
+          "structure": "外からの催促不在と内的気がかり",
+          "difficulty_basis": "相手の裏の意図を作らず本人の実感に留まる。",
+          "author_self_check": "読みたい意思は推定しすぎないか第二例を確認対象にする。"
+        },
+        "reason_multiple_strategies_valid": "感謝と気がかりをそのまま反映する方法に加え、気がかりの内容を本人に委ねる一つの質問が成立。返却期限、読書意欲、友人の怒りをこちらで決めない。",
+        "strategies": [
+          "猶予と気がかりを受け止める",
+          "感謝を保ち気がかりの焦点を尋ねる"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000736",
+        "batch": "B-st-b-06",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "594245d9e92d30dfa22a519b5644ae88e80b5bf7a1939b6fadefc73606e89bf1",
+        "after_hash": "b6cc260b949c025e18c002a5b5f1099351f020064580b4c46971bc0dbf4fd101",
+        "before": {
+          "problem_id": "ja-conversation-st-000736",
+          "original_record_hash": "594245d9e92d30dfa22a519b5644ae88e80b5bf7a1939b6fadefc73606e89bf1",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000736",
+          "authored_hash": "594245d9e92d30dfa22a519b5644ae88e80b5bf7a1939b6fadefc73606e89bf1",
+          "topic": "趣味の会",
+          "purpose": "満たされなかった小さな希望の共有",
+          "style": "普通体",
+          "relationship": "傾聴相手",
+          "structure": "全体満足と一部不足の区別",
+          "difficulty_basis": "行動対策へ直行せず本人の体験範囲で受ける。",
+          "author_self_check": "他参加者の意図や発言権を推定しない。"
+        },
+        "reason_multiple_strategies_valid": "会の感想を反映する方法と、現在の話をしたい希望に対しここで話せる余地を差し出す方法が成立。次回の作戦を作らず、話す義務も課さない。",
+        "strategies": [
+          "当日の希望不足を受け止める",
+          "現在の会話で任意に話す機会を差し出す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000741",
+        "batch": "B-st-b-06",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "6606d18ab18fe54b99b37c270fe81d64c2b543a222c6dfe949c5476a06eda4b0",
+        "after_hash": "1cd14d4ffecc9919f74d147636118a1c9bb7f4f450dc1539333ab1f10189c46e",
+        "before": {
+          "problem_id": "ja-conversation-st-000741",
+          "original_record_hash": "6606d18ab18fe54b99b37c270fe81d64c2b543a222c6dfe949c5476a06eda4b0",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000741",
+          "authored_hash": "6606d18ab18fe54b99b37c270fe81d64c2b543a222c6dfe949c5476a06eda4b0",
+          "topic": "資料の閲覧範囲",
+          "purpose": "終点表現の否定の作用域",
+          "style": "口語引用",
+          "relationship": "資料を受け取った人",
+          "structure": "読み切る義務の否定と最終部分除外の差",
+          "difficulty_basis": "主な読みと文脈による可能性を区別し、具体的義務を作らない。",
+          "author_self_check": "頁数や内容は知らないまま答える。"
+        },
+        "reason_multiple_strategies_valid": "二つの読みと確度を説明する方法に加え、主解釈を示したうえで必要箇所を確認する方法が成立。確認だけで解釈質問を回避したり、特定ページを必読にしたりしない。",
+        "strategies": [
+          "主解釈と文脈依存の読みを説明",
+          "主解釈を保ち必要範囲の確認方法を示す"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000755",
+        "batch": "B-st-b-07",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "442bf1103f297d32de69bf494068e79ad6ba40d350fdc5e201627d1a1bd2e0b0",
+        "after_hash": "7f4d96c03b2786d3f8eb8747b66718fffcd7497720421a1a0562072489181b3f",
+        "before": {
+          "problem_id": "ja-conversation-st-000755",
+          "original_record_hash": "442bf1103f297d32de69bf494068e79ad6ba40d350fdc5e201627d1a1bd2e0b0",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000755",
+          "authored_hash": "442bf1103f297d32de69bf494068e79ad6ba40d350fdc5e201627d1a1bd2e0b0",
+          "topic": "久しぶりの再会の言葉",
+          "purpose": "褒め言葉にも残る違和感共有",
+          "style": "独り言に近い普通体",
+          "relationship": "傾聴相手",
+          "structure": "話者の意図理解と受け手の感情のずれ",
+          "difficulty_basis": "悪意の否定を尊重しつつ違和感を無効化しない。",
+          "author_self_check": "変化の内容や努力の成果は推定しない。"
+        },
+        "reason_multiple_strategies_valid": "引っかかりを受ける方法に加え、本人の変化について語る余地を開く質問が成立。親戚の意図を詮索せず、変化の内容や努力の成果を作らない。",
+        "strategies": [
+          "見え方のずれを受け止める",
+          "本人が感じる変化を尋ねる"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000762",
+        "batch": "B-st-b-07",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "ba60e1d5959b0e42feb14bea6bf01c98a710209f494c495db2f047f7149015b0",
+        "after_hash": "a960e127c8d80a3a73809f2c50cacbae7316881ec87675f7901684c7b7156fba",
+        "before": {
+          "problem_id": "ja-conversation-st-000762",
+          "original_record_hash": "ba60e1d5959b0e42feb14bea6bf01c98a710209f494c495db2f047f7149015b0",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000762",
+          "authored_hash": "ba60e1d5959b0e42feb14bea6bf01c98a710209f494c495db2f047f7149015b0",
+          "topic": "番組の完結",
+          "purpose": "満足と余韻を共有",
+          "style": "普通体",
+          "relationship": "傾聴相手",
+          "structure": "肯定評価と喪失感の両立",
+          "difficulty_basis": "感情が明示されるので推論負荷は高くない。",
+          "author_self_check": "実際の結末内容や視聴歴を補わない。"
+        },
+        "reason_multiple_strategies_valid": "満足と寂しさの両立を説明する方法に加え、代替番組を探さず今見終えた作品の感想を任意に聞く方法が成立。満足したから寂しいという因果は追加しない。",
+        "strategies": [
+          "二つの気持ちの両立を示す",
+          "代替探しをせず作品の感想を任意に聞く"
+        ],
+        "independent_review": "pending root"
+      },
+      {
+        "id": "ja-conversation-st-000787",
+        "batch": "B-st-b-08",
+        "author": "audit_st_b",
+        "model": "GPT-6-astra (medium)",
+        "before_hash": "3f6c012626f53d61be1defc336ce6c1a3bbfa3d60f39e8393b1a9b4172797023",
+        "after_hash": "b51c13f1bdb5c3548c2e139b8ca205d47107aa9cf792cf4baee12ea5c4415f83",
+        "before": {
+          "problem_id": "ja-conversation-st-000787",
+          "original_record_hash": "3f6c012626f53d61be1defc336ce6c1a3bbfa3d60f39e8393b1a9b4172797023",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-st-000787",
+          "authored_hash": "3f6c012626f53d61be1defc336ce6c1a3bbfa3d60f39e8393b1a9b4172797023",
+          "topic": "自分の歌の録音",
+          "purpose": "評価でなく行動の意味を共有",
+          "style": "控えめな普通体",
+          "relationship": "傾聴相手",
+          "structure": "結果評価から行動達成への焦点限定",
+          "difficulty_basis": "励ましを技量称賛へすり替えず本人の尺度に合わせる。",
+          "author_self_check": "音源は未提示なので歌声や改善を推測しない。"
+        },
+        "reason_multiple_strategies_valid": "行動と技量の評価を分けた反映に加え、本人が共有したい事実だけを了承し追加の意味付けや賞賛を控える応答が成立。音源を聞いたふりはしない。",
+        "strategies": [
+          "行動と出来の評価を分ける",
+          "本人の限定した報告として受領する"
+        ],
+        "independent_review": "pending root"
+      }
+    ]
+  }
+}

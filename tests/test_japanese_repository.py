@@ -25,9 +25,11 @@ from llm_benchmark.japanese_repository import (
 from llm_benchmark.japanese_schema import JapaneseConfig, Manifest
 from llm_benchmark.storage import Store
 
-CURRENT = "ja-conversation@0.4.0"
-CURRENT_MANIFEST = "681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da"
-CURRENT_FREEZE = "9b6df4b4fbac08dd4030f348b160022e3571f239347aec339e78d9d3e223144f"
+CURRENT = "ja-conversation@0.5.0"
+CURRENT_COUNT = 2000
+CURRENT_INFERENCE_CASES = 2300
+CURRENT_MANIFEST = "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5"
+CURRENT_FREEZE = "51fe2099f8a4e31e2f281949af1f5e669d868e69819f67b202deb2de970912ae"
 OLD_FREEZE = "e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd"
 LEGACY = [
     (
@@ -94,7 +96,7 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
     root = dataset_root()
     entries = repository_corpora()
     assert [(e["key"], e["count"], e["manifest_hash"]) for e in entries] == [
-        (CURRENT, 1000, CURRENT_MANIFEST)
+        (CURRENT, CURRENT_COUNT, CURRENT_MANIFEST)
     ]
     assert not (root / "catalog.json").exists()
     assert not (root / "ja-expanded").exists()
@@ -106,25 +108,39 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
         (root.parents[1] / "docs/japanese/schemas/record.schema.json").read_text(encoding="utf-8")
     )
     validator = jsonschema.Draft202012Validator(schema)
-    for part, old_part in zip(manifest.files, previous.files, strict=True):
-        data = (root / part.path).read_bytes()
-        assert data == (old / old_part.path).read_bytes()  # All fields, IDs and order.
-        for line in data.splitlines():
+    # The 20 original shards retain their IDs, order and design difficulty.
+    # This release intentionally repairs the audited fields in 362 of the old 1,000 rows.
+    changed = 0
+    for part, old_part in zip(manifest.files[:20], previous.files, strict=True):
+        data = (root / part.path).read_bytes().splitlines()
+        old_data = (old / old_part.path).read_bytes().splitlines()
+        assert len(data) == len(old_data)
+        for line, old_line in zip(data, old_data, strict=True):
+            row, old_row = json.loads(line), json.loads(old_line)
+            assert row["problem_id"] == old_row["problem_id"]
+            assert row["target_difficulty"] == old_row["target_difficulty"]
+            changed += line != old_line
+    assert changed == 362
+    for part in manifest.files:
+        for line in (root / part.path).read_bytes().splitlines():
             validator.validate(json.loads(line))
     db = Store(tmp_path / "db")
     result = import_repository_corpus(db)
     assert result == import_repository_corpus(db)
     assert result["report"]["types"] == {
-        "single_turn": 400,
-        "multi_turn": 300,
-        "minimal_pair": 150,
-        "response_selection": 150,
+        "single_turn": 800,
+        "multi_turn": 600,
+        "minimal_pair": 300,
+        "response_selection": 300,
     }
     frozen = build_japanese_set(
-        db, JapaneseConfig(corpus_key=CURRENT, count=1000, seed=20261204, allow_unreviewed=True)
+        db,
+        JapaneseConfig(
+            corpus_key=CURRENT, count=CURRENT_COUNT, seed=20261204, allow_unreviewed=True
+        ),
     )
     assert frozen.set_hash == CURRENT_FREEZE
-    assert len(frozen.problems) == 1150
+    assert len(frozen.problems) == CURRENT_INFERENCE_CASES
 
 
 def fixture_release(tmp_path):
@@ -170,7 +186,7 @@ def test_repository_api_cli_and_automatic_startup(tmp_path, monkeypatch):
     with TestClient(create_app(data), base_url="http://127.0.0.1") as client:
         assert len(client.get("/api/japanese/repository").json()) == 1
         with Store(data).connection() as con:
-            assert con.execute("SELECT count(*) FROM japanese_items").fetchone()[0] == 1000
+            assert con.execute("SELECT count(*) FROM japanese_items").fetchone()[0] == CURRENT_COUNT
         entries = client.get("/api/japanese/corpora").json()
         assert next(e for e in entries if e["default"])["key"] == CURRENT
         assert client.get("/api/japanese/corpora").json() == entries
@@ -193,7 +209,7 @@ def test_repository_api_cli_and_automatic_startup(tmp_path, monkeypatch):
     config = tmp_path / "config.json"
     config.write_text(
         JapaneseConfig(
-            corpus_key=CURRENT, count=1000, seed=20261204, allow_unreviewed=True
+            corpus_key=CURRENT, count=CURRENT_COUNT, seed=20261204, allow_unreviewed=True
         ).model_dump_json(),
         encoding="utf-8",
     )
@@ -233,7 +249,7 @@ def test_existing_db_versions_and_sets_survive(tmp_path, historical_releases):
             con.execute(
                 "SELECT count(*) FROM japanese_items WHERE corpus_key=?", (CURRENT,)
             ).fetchone()[0]
-            == 1000
+            == CURRENT_COUNT
         )
     assert db.get_set(old.set_id) == old
     assert (
@@ -286,10 +302,12 @@ def test_autocrlf_fresh_clone_automatically_builds_set(tmp_path):
     )
     root = clone / "datasets/japanese"
     entries = ensure_repository_corpora(Store(tmp_path / "clone-db"), root)
-    assert [(e["key"], e["count"]) for e in entries] == [(CURRENT, 1000)]
+    assert [(e["key"], e["count"]) for e in entries] == [(CURRENT, CURRENT_COUNT)]
     frozen = build_japanese_set(
         Store(tmp_path / "clone-db"),
-        JapaneseConfig(corpus_key=CURRENT, count=1000, seed=20261204, allow_unreviewed=True),
+        JapaneseConfig(
+            corpus_key=CURRENT, count=CURRENT_COUNT, seed=20261204, allow_unreviewed=True
+        ),
     )
     assert frozen.set_hash == CURRENT_FREEZE
     manifest = Manifest.model_validate_json((root / entries[-1]["manifest"]).read_bytes())
@@ -355,8 +373,41 @@ def test_manifest_maintenance_requires_new_version_and_keeps_other_shards(tmp_pa
         update(root)
     with pytest.raises(ValueError, match="immutable"):
         update(root, current.version)
-    revised = update(root, "0.5.0")
+    revised = update(root, "0.6.0")
     assert revised.files[0].sha256 != current.files[0].sha256
     assert [p.path for p in revised.files] == [p.path for p in current.files]
     assert all((root / p.path).read_bytes() == before[p.path] for p in revised.files[1:])
     assert update(root) == revised
+
+
+def test_published_04_tag_preserves_bytes_and_frozen_identity(tmp_path):
+    """The audited 0.5 corpus must never relabel an existing 0.4 stored set."""
+    archive = subprocess.check_output(
+        ["git", "archive", "dataset/ja-conversation/v0.4.0", "datasets/japanese"],
+        cwd=dataset_root().parents[1],
+    )
+    with tarfile.open(fileobj=io.BytesIO(archive)) as tf:
+        tf.extractall(tmp_path / "published", filter="data")
+    root = tmp_path / "published/datasets/japanese"
+    raw = (root / "manifest.json").read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == (
+        "8887ea59ac3e0b9de140dfead4ec7d964a58ca7353df872fc6771d199909ae52"
+    )
+    manifest = Manifest.model_validate_json(raw)
+    assert digest(manifest.model_dump()) == (
+        "681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da"
+    )
+    db = Store(tmp_path / "db")
+    import_corpus(db, root)
+    config = JapaneseConfig(
+        corpus_key="ja-conversation@0.4.0", count=1000, seed=20261204, allow_unreviewed=True
+    )
+    frozen = build_japanese_set(db, config)
+    assert frozen.set_hash == ("9b6df4b4fbac08dd4030f348b160022e3571f239347aec339e78d9d3e223144f")
+    db.save_set(frozen)
+    ensure_repository_corpora(db)
+    assert db.get_set(frozen.set_id) == frozen
+    assert build_japanese_set(db, config).set_hash == frozen.set_hash
+    assert next(c for c in corpora(db) if c["key"] == config.corpus_key)["manifest_hash"] == (
+        "681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da"
+    )

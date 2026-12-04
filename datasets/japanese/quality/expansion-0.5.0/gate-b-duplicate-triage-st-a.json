@@ -1,0 +1,149 @@
+{
+  "source_evidence": "reviews/duplicate-triage-st-a.json",
+  "source_evidence_hash": "806bce81ec7ad30a1b646f58adac190b66cd20cd9950c2fa0dd844a05ba8af87",
+  "publication_note": "Evidence applies to the individually recorded hashes, including earlier findings corrected later. Historical full record payloads are omitted to avoid duplicate corpora; their canonical hashes and review rationale are retained. Final current acceptance is authoritative in the phase review index.",
+  "evidence": {
+    "author": "audit_st_a",
+    "human_reviewed": 0,
+    "records": [
+      {
+        "id": "ja-conversation-st-000401",
+        "before_hash": "49adc07c46dfdced9455d3359a2b297ba4b724a92206ff8e632c45ae25dea49e",
+        "after_hash": "20ec1d98ee503b66e8df8093d2161eb52488f7c36ce6aacd60efe87a612905f5",
+        "reason": "旧ST024と植物成長の小さな喜びが重なるため、髪の分け目の軽い冗談へ題材と発話目的を置換。"
+      },
+      {
+        "id": "ja-conversation-st-000457",
+        "before_hash": "7635d5d7c6097470f493ef891c7278fe7192c837695f8df3d12e243e10713e98",
+        "after_hash": "d9230ebce5f6fe694d9542ff9c6e2d1d901afe1366bb9d45d58407bd5746b56f",
+        "reason": "明示役割の直接改稿として64から52へ校正。"
+      },
+      {
+        "id": "ja-conversation-st-000458",
+        "before_hash": "ed1aac869e91296ed772cf4cbc101a2738703e9cfcd280becb0751b8d1a51ac4",
+        "after_hash": "9e6399d81e874532c3835ada1209aab5a678d49c36995015e4d6a847a77f5302",
+        "reason": "旧ST197との役名交差構造の重複を避け、生活上の制限更新と対象限定へ全面置換。"
+      },
+      {
+        "id": "ja-conversation-st-000464",
+        "before_hash": "d1e77a0659d958b85242cdd9ec0e175f6f48882975149e8ea5a4cf71dc8a1a3e",
+        "after_hash": "b1e771177ce5afdf94235aa4870e03907a2983cdd6cd4196415cf68d470924e9",
+        "reason": "未提示の程度弱化「少し」を除去。"
+      },
+      {
+        "id": "ja-conversation-st-000468",
+        "before_hash": "f45440e433f31d64ef40bfd7ee8ee2f40bfe4607c2ef7599944b011cbc1e7aa7",
+        "after_hash": "01ee786dfca7d0ebf3860171034a6acc1c438854f604fefef1daeafe0343f28d",
+        "reason": "共有相手への確認を必須化せず対象だけの質問も許容。"
+      },
+      {
+        "id": "ja-conversation-st-000498",
+        "before_hash": "04d3c1517a930828ba211474543957a95f0151cb51ef73e4b78b89796c64f5a3",
+        "after_hash": "217976a64550b56f843e204f56cb6c082ca9cb20cf1571ec8eb3244ef7c0fb79",
+        "reason": "旧ST250と通知offと受信継続の同一機能対比が重複するため、閉架資料の利用方法と未指定の貸出可否へ置換。"
+      }
+    ],
+    "note": "All listed original/current pair public input and evaluation read; own replacements independently reviewed in canonical peer files. This file is author comparison evidence, not independent acceptance.",
+    "semantic_pairs": [
+      {
+        "id": "ja-conversation-st-000401",
+        "compared_draft_hash": "49adc07c46dfdced9455d3359a2b297ba4b724a92206ff8e632c45ae25dea49e",
+        "comparison_id": "ja-pilot-single_turn-024",
+        "comparison_hash": "1be8f7525540fe2dd29eac24cb1e21ab3ff55a68caea243863231548ac3466e8",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "植物の新葉/開花の喜び共有が採点目的まで共通。髪の分け目を形状記憶にたとえる冗談へ目的ごと変更。",
+        "replacement_id": "ja-conversation-st-000401",
+        "replacement_hash": "20ec1d98ee503b66e8df8093d2161eb52488f7c36ce6aacd60efe87a612905f5",
+        "original_evidence": "batches/B-st-a-01/review-revision-03.json"
+      },
+      {
+        "id": "ja-conversation-st-000458",
+        "compared_draft_hash": "ed1aac869e91296ed772cf4cbc101a2738703e9cfcd280becb0751b8d1a51ac4",
+        "comparison_id": "ja-extended-single_turn-000197",
+        "comparison_hash": "88f5fcd1f66448af5aae13389896755dc3a3f943f130c26d89bef441e7a9d6d9",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "実際の兄弟と演じる役名を交差対応させる構造が共通。ケーキの撮影待機解除と対象限定の取り置きへ変更。",
+        "replacement_id": "ja-conversation-st-000458",
+        "replacement_hash": "9e6399d81e874532c3835ada1209aab5a678d49c36995015e4d6a847a77f5302",
+        "original_evidence": "batches/B-st-a-03/review-revision-03.json"
+      },
+      {
+        "id": "ja-conversation-st-000498",
+        "compared_draft_hash": "04d3c1517a930828ba211474543957a95f0151cb51ef73e4b78b89796c64f5a3",
+        "comparison_id": "ja-extended-single_turn-000250",
+        "comparison_hash": "c0187ce28b945e7fce42718bff244439637955009bf83d39d96e2758068415b3",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "通知offと受信継続の同じ機能対比。閉架の利用方法と館外貸出可否の未確定へ変更。",
+        "replacement_id": "ja-conversation-st-000498",
+        "replacement_hash": "217976a64550b56f843e204f56cb6c082ca9cb20cf1571ec8eb3244ef7c0fb79",
+        "original_evidence": "batches/B-st-a-04/review-revision-03.json"
+      },
+      {
+        "id": "ja-conversation-st-000553",
+        "compared_draft_hash": "3ae93c5b05e68035a3345491c118089637f65e6de7345f2fa79be7c1da471116",
+        "comparison_id": "ja-conversation-st-000689",
+        "comparison_hash": "3388c2ab96ba80ddfa78ab542a5c29ddd1c419cdf593920bb6e0d2bb15bc25f9",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "新品の冊子の最初のページだけ書き出しに緊張する構造が共通。地元駅の音による帰還の実感へ変更。",
+        "replacement_id": "ja-conversation-st-000553",
+        "replacement_hash": "04814eda78b0252c2f32daa13cb9f6db248547f60f3c7268a5fae7e8e6d909c6",
+        "original_evidence": "batches/B-st-a-07/self-review-revision-04.json"
+      },
+      {
+        "id": "ja-conversation-st-000561",
+        "compared_draft_hash": "e92c64995c27639c26651454b372b27cae32afa60b096a44c5844b0afae80331",
+        "comparison_id": "ja-conversation-st-000411",
+        "comparison_hash": "18eaf770e524bc8a38069c6a02e3195e3406aba759325f530bb5fa4981032220",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "最後のパズル片が自分の身にあった発見という同じ自己ツッコミ。猫が膝に来た足止めを肯定する冗談へ変更。",
+        "replacement_id": "ja-conversation-st-000561",
+        "replacement_hash": "5c8168e2f82f12e542c8a3cc744cd3db975aa690535bc20cb63ffd086a122bbe",
+        "original_evidence": "batches/B-st-a-07/self-review-revision-04.json"
+      },
+      {
+        "id": "ja-conversation-st-000575",
+        "compared_draft_hash": "92427432348e8d8ff14f778cbaf73e88c1ed70e3c4e29806b60827e7930a9dd6",
+        "comparison_id": "ja-conversation-st-000479",
+        "comparison_hash": "7024c71a08f151647c24770f897509c3747799f24ea660c4ac6441a402c1a112",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "任意再開の終話を尊重する同じ要求と禁止。初回置換も503と重なったため最終は誤送信の自己説明を受ける課題。",
+        "replacement_id": "ja-conversation-st-000575",
+        "replacement_hash": "7e02e0a8db34bcd0020f34dd33457ac185bb37a25cc7e126fe4cd35f19aeac2c",
+        "original_evidence": "batches/B-st-a-07/review-revision-06.json"
+      },
+      {
+        "id": "ja-conversation-st-000575",
+        "compared_draft_hash": "17bc0d136fe6a29bcc45dd0ed114688738346ad8511f8123d98fd631d3c0bd97",
+        "comparison_id": "ja-conversation-st-000503",
+        "comparison_hash": "e30972bd462f71afe0e8f3823f5fe4a988285d0c9ddb7fcdb43d756de38b867b",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "第一置換の昼休み立寄りは503の顔出し挨拶と時刻差中心。最終は家族宛て質問の誤送信に応じ引用質問へ答えない別目的。",
+        "replacement_id": "ja-conversation-st-000575",
+        "replacement_hash": "7e02e0a8db34bcd0020f34dd33457ac185bb37a25cc7e126fe4cd35f19aeac2c",
+        "original_evidence": "batches/B-st-a-07/review-revision-07.json"
+      },
+      {
+        "id": "ja-conversation-st-000576",
+        "compared_draft_hash": "3fbb5656d9c4361f0975edf4959b1d09bc2fff95caa170f403a9fd3a2c47fda1",
+        "comparison_id": "ja-conversation-st-000766",
+        "comparison_hash": "c355a36328bd5716c6524dbf152ccc58452a59316822c2d3137b9e51c151fef4",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "洗濯物をたたみながらラジオを聞く二活動の近況が集中するため、靴の音を位置通知とする冗談へ題材も機構も変更。",
+        "replacement_id": "ja-conversation-st-000576",
+        "replacement_hash": "4bae3bb717c3a23deac0fb0f000d2a6162240243c6523e0b921b7c81abb640c0",
+        "original_evidence": "batches/B-st-a-08/review-revision-06.json"
+      },
+      {
+        "id": "ja-conversation-st-000589",
+        "compared_draft_hash": "0b779b7abfdfe15a75ec0ab3565856eb56d8f2b87c7eef66f769c175318e6775",
+        "comparison_id": "ja-conversation-st-000753",
+        "comparison_hash": "8c2498405f5833b9e504254314e04187223661d7b5e3e524047438e84925f6ce",
+        "judgment": "replaced_after_full_semantic_comparison",
+        "basis": "接客への礼を保ち購入辞退し理由を創作しない同じ対人行為。棚前の場所を空けてもらう依頼へ変更。",
+        "replacement_id": "ja-conversation-st-000589",
+        "replacement_hash": "c0c3865cfb6160b1b5f5ffd7d7739f2897ee8958e588f6c38af7f3baea13a4cf",
+        "original_evidence": "batches/B-st-a-08/review-revision-06.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "phase": "B",
+  "status": "accepted_internal_gate_not_final_release",
+  "corpus": "ja-conversation@0.5.0 unpublished candidate",
+  "logical_records": 2000,
+  "inference_cases": 2300,
+  "new_individually_authored": 1000,
+  "new_current_hash_independent_ai_acceptances": 1000,
+  "existing_full_ai_audits": 1000,
+  "schema_validated": 2000,
+  "manifest_hash": "3c116124e98ba53345e46b64b53e6fe6331c89c7898f5caa4ee04291ce8a116c",
+  "software_report": "docs/development-reports/2026-12-05-japanese-expansion-stages.json",
+  "quality_report": "gate-b-distribution.json",
+  "known_blocking_issues": [],
+  "known_limits": [
+    {
+      "finding": "High difficulty below provisional whole-release goal",
+      "actual_bands": [
+        188,
+        486,
+        791,
+        438,
+        97
+      ],
+      "action_for_c": "Design real interpretation/context interactions, especially ST/MP/RS; no quota inflation."
+    },
+    {
+      "finding": "MT33+ is27/600; new12 versus aim15",
+      "action_for_c": "Aim46 meaningful33+ histories in next900; no filler."
+    },
+    {
+      "finding": "New RS longest-choice strict39.28% vs uniform random26.83%",
+      "action_for_c": "Natural alternatives with appropriate information volume; inspect length/tone/specificity without filler or unfair scores."
+    },
+    {
+      "finding": "ST polished rewriting and echo-like references overrepresented",
+      "action_for_c": "Vary conversation purposes/styles and genuine answer strategies;22 selected B cases improved and independently reread."
+    }
+  ],
+  "review_method": "Separate AI author/reviewer contexts; full current record reading, fixes and actual rereading; hashes verified. Not proof of complete semantic uniqueness.",
+  "duplicate_method": "Normalized exact inputs, bounded importer/lexical/cross-format candidates and full-reading comparisons/replacements; known blocking similarities resolved.",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "real_model_inferences": 0,
+  "next": "C adds3000 individually authored and independently reviewed records to total5000; not yet generated.",
+  "post_gate_corrections": [
+    {
+      "id": "ja-conversation-st-000646",
+      "change": "Only erroneous no_advice user-requirement tag removed after full independent rereading; input/reference/criteria/difficulty unchanged.",
+      "current_manifest_hash": "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5",
+      "verification": "Full schema/count/review-chain rebuild plus latest-source CLI/API/all public problems/freeze/SQLite/archive restore. No additional Mock in this metadata-only correction; final10k Mock remains required."
+    }
+  ]
+}

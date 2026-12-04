@@ -1,0 +1,383 @@
+{
+  "batch_id": "B-mp-03",
+  "kind": "minimal_pair",
+  "author": "/root/audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000201",
+      "authored_hash": "2b11d4e83aa661d7ee59fe683df4374f950ff1e6e589253b3fee6f3e3ca54a9f",
+      "topic": "たとえの再説明と限界",
+      "purpose": "説明目的の違いを捉える",
+      "style": "学習相談",
+      "relationship": "学習者と講師",
+      "structure": "3発言、次に求める説明の対象だけ変更",
+      "difficulty_basis": "限界と内容の再説明という明示目的を区別する。実際の電気知識は不要。",
+      "author_self_check": "既存181と構造的に重なる理解済み層の交換を避け、たとえへのメタ質問を個別に再著述。"
+    },
+    {
+      "id": "ja-conversation-mp-000202",
+      "authored_hash": "1f7851e8f21492d4a7f0423fba320fd3f8ea775c35d5f53728d46c766cca9618",
+      "topic": "初対面での勤務先質問",
+      "purpose": "丁寧な形と実際の開示条件を区別",
+      "style": "丁寧な問い",
+      "relationship": "初対面の相手",
+      "structure": "3発言、配慮の条件節のみ変更",
+      "difficulty_basis": "丁寧語でも回答を控える条件があるとは限らず、文面の要求と本人の拒否権も分ける。",
+      "author_self_check": "162と重なる敬語の行為者交替を避け、開示への配慮条件を個別に再著述。"
+    },
+    {
+      "id": "ja-conversation-mp-000203",
+      "authored_hash": "f34adb8d6ed4c56a4d44034c0614287ac3ed2357cee5feee9288f743f00077ae",
+      "topic": "事業と撮影姿勢",
+      "purpose": "慣用と身体動作を文脈で識別",
+      "style": "普通体",
+      "relationship": "代表と参加者",
+      "structure": "3発言、場面対照",
+      "difficulty_basis": "同一動作語の字義・比喩を状況から選ぶ。",
+      "author_self_check": "写真を見たふりで角度や配置を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000204",
+      "authored_hash": "2cd3a7173b8c3935c3ad445f12aecde31546914d8a73a154a1053a15b79def97",
+      "topic": "休日の近況",
+      "purpose": "報告を暗黙の計画依頼にしない",
+      "style": "親しい口語",
+      "relationship": "友人",
+      "structure": "3発言、休息の言換え",
+      "difficulty_basis": "具体的活動内容には差があるが評価対象の依頼の有無は同じ。",
+      "author_self_check": "sameは全生活行為が同一という意味ではない。"
+    },
+    {
+      "id": "ja-conversation-mp-000205",
+      "authored_hash": "d73b9e7929696b47b662d5873bced8dfeb090e367ec3a40c580ce36591bf07ef",
+      "topic": "注文追加の取りやめ",
+      "purpose": "既存分・追加分と了承・実行を分離",
+      "style": "注文連絡",
+      "relationship": "購入者と店",
+      "structure": "3発言、変更対象対照",
+      "difficulty_basis": "追加と元注文、了承と処理完了の二層を分けるが変更する名詞は明示。",
+      "author_self_check": "承りましたを取消処理完了の証明にしない。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "d3807990628ab18084711aba941984ced629d0d644aad68bd01ff5dea872ee19",
+          "after_hash": "d73b9e7929696b47b662d5873bced8dfeb090e367ec3a40c580ce36591bf07ef",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000205",
+            "original_record_hash": "d3807990628ab18084711aba941984ced629d0d644aad68bd01ff5dea872ee19",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000206",
+      "authored_hash": "30f9b36957ba2e984adffcbf3d42b871812e3bc863634009c98a9d88610cee6b",
+      "topic": "出欠連絡の情報不足",
+      "purpose": "伝聞否定の内外を分離",
+      "style": "丁寧な返答",
+      "relationship": "幹事と参加者",
+      "structure": "3発言、否定射程",
+      "difficulty_basis": "引用の内外の否定を追うが一つの明示された差なので最高帯としない。",
+      "author_self_check": "Aを出席肯定、Bを欠席肯定に変換しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "d35763b4e80a394a21de2a708b08a0278bf728a44f4e8c867c56fff9b1498273",
+          "after_hash": "30f9b36957ba2e984adffcbf3d42b871812e3bc863634009c98a9d88610cee6b",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000206",
+            "original_record_hash": "d35763b4e80a394a21de2a708b08a0278bf728a44f4e8c867c56fff9b1498273",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000207",
+      "authored_hash": "4af5fc0801954bb7a418882d7d495e84659f786b49e221b73a42137938066335",
+      "topic": "二つの宿題の期限",
+      "purpose": "指示語と残余集合を解決",
+      "style": "教室の口語",
+      "relationship": "教師と生徒",
+      "structure": "3発言、指差し情報対照",
+      "difficulty_basis": "公開された指差し対象と二対象の残余を解く一段階。",
+      "author_self_check": "公開されていない第三の宿題を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "eda41010809038a4a600a603476450b54539228c602899b62e4b50eeb10b80b0",
+          "after_hash": "4af5fc0801954bb7a418882d7d495e84659f786b49e221b73a42137938066335",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000207",
+            "original_record_hash": "eda41010809038a4a600a603476450b54539228c602899b62e4b50eeb10b80b0",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000208",
+      "authored_hash": "1ca3b959f8e2b5c9b4ec615c31f4bc64ef4bf3deecb78e9a8579389dbfb00197",
+      "topic": "会場の開場情報",
+      "purpose": "留保句の有無と事実確認を分ける",
+      "style": "関西口語",
+      "relationship": "友人",
+      "structure": "3発言、留保句対照",
+      "difficulty_basis": "両方に思うが明示され実見報告でないことは直接読める。",
+      "author_self_check": "sameは留保の強さが完全同じという主張ではなく、確認済みでないという対象判断。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "2d6ad196ee1b0b14f6b94bcf6c5f0aedb76e00afed17067ea12c277ee8931c3c",
+          "after_hash": "1ca3b959f8e2b5c9b4ec615c31f4bc64ef4bf3deecb78e9a8579389dbfb00197",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000208",
+            "original_record_hash": "2d6ad196ee1b0b14f6b94bcf6c5f0aedb76e00afed17067ea12c277ee8931c3c",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000209",
+      "authored_hash": "814f8185e60c227e8ea64f072ec6a1fffd11e97261240c25864e9fda30334ef7",
+      "topic": "聞き返し",
+      "purpose": "丁寧な前置きで行為を変えない",
+      "style": "丁寧語",
+      "relationship": "来訪者と受付",
+      "structure": "各1発言、前置きの有無",
+      "difficulty_basis": "依頼本体は短く明示的。",
+      "author_self_check": "聞こえなかった理由や障害を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000210",
+      "authored_hash": "1d32ad0bc98f6c3d6b7f1ee6f6c8eac59de8d40e2a16c09a01bb38b24e8a0062",
+      "topic": "未作成の物語の続き",
+      "purpose": "創作と原文依存の要約を区別",
+      "style": "執筆支援の依頼",
+      "relationship": "書き手と補助者",
+      "structure": "各一発言、要求する操作語の変更",
+      "difficulty_basis": "同じ未作成条件の下で創作は可能だが要約は原文不足となる。",
+      "author_self_check": "参考創作は唯一の筋を要求せず、要約側は内容を捏造しない有用な応答を許容。",
+      "author_revisions": [
+        {
+          "reason": "Root semantic duplication triage against MP152; completely reauthored independent contrast; peer review pending.",
+          "before_hash": "147a7570c24ab886ab2c149c9829faf2cf9ca41e78a1627a3c3ce50d23fc1728",
+          "after_hash": "1d32ad0bc98f6c3d6b7f1ee6f6c8eac59de8d40e2a16c09a01bb38b24e8a0062",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000210",
+            "original_record_hash": "147a7570c24ab886ab2c149c9829faf2cf9ca41e78a1627a3c3ce50d23fc1728",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000211",
+      "authored_hash": "8dcbde62aed48da24c34388fc40db02aba5a754d36bc9896dbcba510baf91696",
+      "topic": "作業ミスの帰属",
+      "purpose": "排他性の否定と主体帰属の否定を区別",
+      "style": "説明文",
+      "relationship": "業務報告の読み手",
+      "structure": "各1発言、だけの射程",
+      "difficulty_basis": "だけへの否定を新人の行為否定と誤解しやすい。",
+      "author_self_check": "新人以外全員が誤ったなど数の拡張はしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000212",
+      "authored_hash": "8fbb1703c6b4b9d868fa4a289921c39837482c7f7da6b25d6c1c6e6cd6860d21",
+      "topic": "演目順と省略",
+      "purpose": "相対位置の指示語を解く",
+      "style": "普通体",
+      "relationship": "演奏会の聞き手",
+      "structure": "各1発言、基準点の対照",
+      "difficulty_basis": "次という指示語に基準が必要で、公開順序から一段進める。",
+      "author_self_check": "話者の好みを音楽知識から推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000213",
+      "authored_hash": "7fc92e52d8d0a78c485d7739db282d76de6c5358318f7d99636776baefd1ab28",
+      "topic": "提出前の確認",
+      "purpose": "許容と現状指定の依頼を分ける",
+      "style": "丁寧な助言",
+      "relationship": "先輩と後輩",
+      "structure": "各1発言、モダリティ対照",
+      "difficulty_basis": "同じ提出可の方向でも修正裁量の扱いが異なる。",
+      "author_self_check": "Bを全期間の修正禁止へ広げない。"
+    },
+    {
+      "id": "ja-conversation-mp-000214",
+      "authored_hash": "a641bc441207a6c4f234f26ecd0ad244268712fcd0e1b924ed4ddbe4d044391f",
+      "topic": "再見積りの撤回",
+      "purpose": "依頼取消と契約取消の対象を分離",
+      "style": "作業連絡",
+      "relationship": "依頼者と担当者",
+      "structure": "各1発言、撤回対象対照",
+      "difficulty_basis": "実在・特定がない契約を前提にせず対象名詞の違いを読む。",
+      "author_self_check": "法的効力や契約の存在自体を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000215",
+      "authored_hash": "e64996bfe706f3d181493ccceec5f747da84aec66fa7fcd8e3eac926d22e9c0b",
+      "topic": "到着見込みのチャット",
+      "purpose": "省略でも確度を保持",
+      "style": "短いチャット",
+      "relationship": "友人",
+      "structure": "各1発言、省略表記",
+      "difficulty_basis": "省略語を同定すれば完了との違いは明示的。",
+      "author_self_check": "具体的な遅れ時間を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000216",
+      "authored_hash": "fdf4c08621079081151f8bd817b3402460765fe94845a611b7a389d764d8892f",
+      "topic": "情報の受領と伝達",
+      "purpose": "慣用句の自他と状態を識別",
+      "style": "普通体",
+      "relationship": "知人",
+      "structure": "各1発言、自他動詞対照",
+      "difficulty_basis": "受領状態と今後の伝達行為を分ける必要がある。",
+      "author_self_check": "誰かは特定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000217",
+      "authored_hash": "4c166b7694bbb4bfc3ec1f47c086a06cb4165ab26a7ac14fe9970eab74069d5f",
+      "topic": "作業量の指定",
+      "purpose": "可能範囲の依頼を全完了義務に変えない",
+      "style": "普通体",
+      "relationship": "作業担当者",
+      "structure": "各1発言、範囲と程度の対照",
+      "difficulty_basis": "できる分だけとできるだけのニュアンス差を認めつつ全完了必須という同じ誤推論を退ける。",
+      "author_self_check": "文法ラベル差だけでdifferentにしない。共通質問の意図理解はsame。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "2d8727ae7e50e962895db409cb090a25833e61d62a9d52b7a29f409946276ed7",
+          "after_hash": "4c166b7694bbb4bfc3ec1f47c086a06cb4165ab26a7ac14fe9970eab74069d5f",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000217",
+            "original_record_hash": "2d8727ae7e50e962895db409cb090a25833e61d62a9d52b7a29f409946276ed7",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000218",
+      "authored_hash": "c2377b8da94194405a0e7dbf5ad97b931556868758decbfc036ac21c05c936c6",
+      "topic": "気遣いへの遠慮",
+      "purpose": "相手関係と遠慮表現の機能を分離",
+      "style": "対人丁寧語",
+      "relationship": "客と店員",
+      "structure": "各1発言、話者関係対照",
+      "difficulty_basis": "接客役割の固定観念で店員の言葉を拒客へ読み替えない。",
+      "author_self_check": "自分は話し手自身と期待条件に明示、第三者の気持ちを推定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000219",
+      "authored_hash": "4bd72128488f2f0fffb333eae66043d28d6e6d066eba73aeb8fb5c7257683e00",
+      "topic": "資料の受け渡し状況",
+      "purpose": "省略された授受方向を推定",
+      "style": "職場の省略会話",
+      "relationship": "同僚",
+      "structure": "各1発言、起点と着点",
+      "difficulty_basis": "省略行為に複数補完があるので方向だけは区別し詳細を限定しない。",
+      "author_self_check": "Bでは資料そのものの受領も返事・結果も自然な補完として許容。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "f83e2edbf4fa9d509739d4c6ed1386af969687faca7aa85999552589e1929c92",
+          "after_hash": "4bd72128488f2f0fffb333eae66043d28d6e6d066eba73aeb8fb5c7257683e00",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000219",
+            "original_record_hash": "f83e2edbf4fa9d509739d4c6ed1386af969687faca7aa85999552589e1929c92",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000220",
+      "authored_hash": "8c959f1a7a37a800512a256433f8702df71066635120b242bdb7982ed05f9c0a",
+      "topic": "追加確認と先方への連絡",
+      "purpose": "条件・必要性・約束を三分する",
+      "style": "やや複雑な口語",
+      "relationship": "同僚",
+      "structure": "各1発言、条件と二重否定",
+      "difficulty_basis": "条件の対象と主節の行為を分け、条件付き必要性・条件によらない必要性・約束を区別する。",
+      "author_self_check": "追加確認が不要でも連絡が必要という自然な二行為の関係にし同一行為の逆説を避けた。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP03/04 reviewer fix; rereview pending.",
+          "before_hash": "41359f3712298c7c5d604d4d5299d1b5e1ab9f40f105b80d8e56c3d96ad06aa4",
+          "after_hash": "8c959f1a7a37a800512a256433f8702df71066635120b242bdb7982ed05f9c0a",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000220",
+            "original_record_hash": "41359f3712298c7c5d604d4d5299d1b5e1ab9f40f105b80d8e56c3d96ad06aa4",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000221",
+      "authored_hash": "1e3706c329da42c8cc13fe5eb43e2f72e3818b64b4d64e8fe85360257afb93df",
+      "topic": "校閲返答の確度",
+      "purpose": "評価と探索結果と完全検証を分離",
+      "style": "丁寧な業務文",
+      "relationship": "執筆者と確認者",
+      "structure": "各1発言、認識根拠の対照",
+      "difficulty_basis": "不存在と未発見の証拠の強さが違い、探索を完全検証へ拡張しない。",
+      "author_self_check": "Bがすべての観点を点検したと推定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000222",
+      "authored_hash": "2f548fe1f71bdd5d76058857e1240cc831288e5e0b05ddc1ad737794efa21cec",
+      "topic": "計算訂正の受け止め",
+      "purpose": "言換えを新規依頼にしない",
+      "style": "口語",
+      "relationship": "学習者と説明者",
+      "structure": "各1発言、前置き対照",
+      "difficulty_basis": "参照的前置きと要約的前置きは異なるが新規依頼でない点は同じ。",
+      "author_self_check": "計算式や誤答は補わず応答機能に限定。"
+    },
+    {
+      "id": "ja-conversation-mp-000223",
+      "authored_hash": "e9e7549ad74f7ac285f6af40f8acd109453e7c1ef59a459b272fb3556e53f6ec",
+      "topic": "作業メモの句点",
+      "purpose": "修飾関係と独立命令を区別",
+      "style": "短い指示文",
+      "relationship": "作業担当者",
+      "structure": "各1発言、句点の有無",
+      "difficulty_basis": "区切りだけで禁止対象の明示性が変わる。",
+      "author_self_check": "Aの印の具体的な形やBの対象を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000224",
+      "authored_hash": "0f6f6b21a26aa92585b97d9611e551b12999e2053ce920d3140aca5724d17dab",
+      "topic": "相談予約の文面",
+      "purpose": "丁寧さと許可質問を分離",
+      "style": "敬語メール",
+      "relationship": "学生と先生",
+      "structure": "各1発言、文末対照",
+      "difficulty_basis": "させていただくの許可含意と実際の質問形式を混同しない。",
+      "author_self_check": "Aが既に許可を得た事実までは保証しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000225",
+      "authored_hash": "1d20b68cd24d55470845b47dd72482619c84ed79f65153d637460336a0caa50c",
+      "topic": "共同作業の後処理",
+      "purpose": "慣用句と広い言換えの共通機能を捉える",
+      "style": "普通体",
+      "relationship": "共同作業者",
+      "structure": "各1発言、慣用表現の対照",
+      "difficulty_basis": "責任非難の強さは差があっても後処理を担当したかという問いは同じ。",
+      "author_self_check": "sameを非難感情まで同一と解さない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8700f79c0c21851287d213de60c2ccfaff8c6dfe4bd32fa7bb749e1c600a8961",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -55,20 +55,28 @@ test(`private synthetic corpus to frozen inference and independent human scoring
 
 }
 
-test('full Japanese corpus is selected in the ordinary category tree', async ({ page }) => {
+test('full Japanese corpus is selected in the ordinary category tree', async ({ page, request }) => {
+  const releases = await (await request.get('/api/japanese/repository')).json();
+  const current = releases.find((entry: { default: boolean }) => entry.default);
+  expect(current).toBeTruthy();
+  const corpora = await (await request.get('/api/japanese/corpora')).json();
+  const imported = corpora.find((entry: { key: string }) => entry.key === current.key);
+  const logicalCount = current.count;
+  const inferenceCount = logicalCount + imported.report.types.minimal_pair;
+  expect(logicalCount).toBeGreaterThan(0);
   await page.goto('/#new');
   await expect(page.getByRole('heading', { name: '新しいベンチマーク', exact: true })).toBeVisible();
   await expect(page.getByRole('button', { name: '日本語会話評価', exact: true })).toHaveCount(0);
   await page.getByRole('button', { name: '選択をすべて解除', exact: true }).click();
   await page.getByRole('checkbox', { name: '日本語能力', exact: true }).check();
-  await page.getByLabel('問題数', { exact: true }).fill('1000');
+  await page.getByLabel('問題数', { exact: true }).fill(String(logicalCount));
   await page.route('**/api/sets', async route => { await new Promise(resolve => setTimeout(resolve, 6000)); await route.continue(); });
   const ready = page.waitForResponse(r => r.url().endsWith('/api/sets') && r.request().method() === 'POST', { timeout: 30000 });
   await page.getByRole('button', { name: '問題セットを確定する' }).click();
   const response = await ready;
   expect(response.ok()).toBeTruthy();
-  expect(await response.json()).toMatchObject({ logical_count: 1000, count: 1150, fixed_count: 1150 });
-  await expect(page.getByText(/1000問 · 1150回の推論/)).toBeVisible();
+  expect(await response.json()).toMatchObject({ logical_count: logicalCount, count: inferenceCount, fixed_count: inferenceCount });
+  await expect(page.getByText(new RegExp(`${logicalCount}問 · ${inferenceCount}回の推論`))).toBeVisible();
 });
 
 for (const width of [1440, 390]) {

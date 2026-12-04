@@ -1,0 +1,59 @@
+{
+  "purpose": "evaluation_only",
+  "reviewer": "root (AI; model identifier not exposed)",
+  "scope": "Rubric responsibility inspection, not Judge validation or score calibration",
+  "schema_version": "1.2.0",
+  "rubric_version": "1.2.0",
+  "rubric_changed": false,
+  "files": [
+    {
+      "path": "docs/japanese/rubric-1.2.0.json",
+      "sha256": "59540eb32a90679ad9c56b1c71f1d5d88fb70a0c5d5871931c167edefd736a0b"
+    },
+    {
+      "path": "docs/japanese/rubrics/v3/multi_turn.json",
+      "sha256": "bc564a2b501ecf2fce395bf3c01711a49b6a70bd48d4f5cd280c2b02e3bed750"
+    },
+    {
+      "path": "docs/japanese/rubrics/v3/response_selection.json",
+      "sha256": "a0043616bf50a8b5a0d2514236f21088456e58f9a86fa49b0fe79b67966d9cd0"
+    },
+    {
+      "path": "docs/japanese/rubrics/v3/common.json",
+      "sha256": "59540eb32a90679ad9c56b1c71f1d5d88fb70a0c5d5871931c167edefd736a0b"
+    },
+    {
+      "path": "docs/japanese/rubrics/v3/single_turn.json",
+      "sha256": "1967c79fb0a1ccc2789b5dba244cac32b53361c574cc0b22b0c888cf2bf5e70a"
+    },
+    {
+      "path": "docs/japanese/rubrics/v3/minimal_pair.json",
+      "sha256": "0962b1813048d7c4a8dcdda4253bae2c18e76f48f88f75d77210df01b3684b1f"
+    }
+  ],
+  "findings": [
+    {
+      "failure": "正しい答えに長い不要な解説を付加",
+      "responsibility": "concisionは必要十分な説明量、relevanceは話題の逸脱。単に長いことを重複根拠にせず、明示的一文・一案要求は問題固有条件で確認する。",
+      "decision": "既存anchorsで表現可能。各問題の選択軸とexpected/undesiredを監査・修正。"
+    },
+    {
+      "failure": "不確実情報を高確率・確定へ変える",
+      "responsibility": "faithfulness。入力が示す観測、可能性、確定の段階を問題固有条件で明示し、根拠のない強弱変更を評価する。",
+      "decision": "共通anchorsは公開情報への忠実性を既に要求。確度の区別を各問題へ記録し共通rubric変更なし。"
+    },
+    {
+      "failure": "曖昧な含意に正しいキーワードを含めつつ断定",
+      "responsibility": "Minimal Pairのcontrastと各case expectation。回答全体がケース差・解釈条件を保つかで判定し、別品質を無条件混在させない。",
+      "decision": "MP監査により該当条件を修正。"
+    },
+    {
+      "failure": "既知説明の反復・不要な一般論",
+      "responsibility": "non_repetitionは既知内容の反復、relevanceは依頼範囲、intentは中心目的。複数軸の減点に独立の観察根拠を求める。",
+      "decision": "既存fairness明記を維持。実際のJudge遵守は未検証。"
+    }
+  ],
+  "human_reviewed": 0,
+  "judge_calibrated": false,
+  "empirically_calibrated": false
+}

@@ -1,0 +1,27 @@
+{
+  "phase": "A",
+  "status": "passed_existing_audit_gate_only",
+  "count": 1000,
+  "type_counts": {
+    "single_turn": 400,
+    "multi_turn": 300,
+    "minimal_pair": 150,
+    "response_selection": 150
+  },
+  "all_existing_records_ai_audited": 1000,
+  "changed_records_independently_ai_rereviewed": 362,
+  "human_reviewed": 0,
+  "new_records_generated": 0,
+  "new_records_remaining": 9000,
+  "schema_validated": 1000,
+  "manifest_hash": "64ae8152843b0bbe9d4098411f8ca7c28caa0120c127b8bb7daa1d6888b41934",
+  "manifest_file_sha256": "56381ac64dd9ff527e09990253b4ebb361e4b3c61780a2851f8b6bb85857484e",
+  "normalized_duplicate_inputs": [],
+  "unresolved_adoption_issues": 0,
+  "limits": [
+    "AI review not human review",
+    "No empirical difficulty calibration",
+    "No new Judge model evaluation",
+    "10,000-record goal not complete"
+  ]
+}

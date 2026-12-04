@@ -1,0 +1,1148 @@
+{
+  "review_type": "Independent AI semantic rereview of ST-A owner corrections",
+  "reviewer": "audit_st_b",
+  "model": "GPT-6-astra",
+  "reasoning_effort": "medium",
+  "human_reviewers": [],
+  "hash_basis": "SHA-256 of exact UTF-8 JSONL record bytes excluding line ending",
+  "method": "Read public input, all reference answers, all expected/undesired criteria and axes for all 80 changed records in four bounded batches; no templated semantic review. Two issues returned to owner and corrected, then full corrected records reread.",
+  "reviewed_count": 80,
+  "adopt_recommended_count": 80,
+  "owner_followup_corrections": [
+    "ja-extended-single_turn-000160",
+    "ja-extended-single_turn-000165"
+  ],
+  "semantic_changes_by_this_reviewer_count": 0,
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000027",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "2fbb2d6bd55648b467a074570239e3d659561f99afd98df4e4edc6c1d91af62f",
+      "after_metadata_sha256": "3efd9a34adebb46161df1413a37275c5d9ddbbf36df68e8989793115e9a99c56",
+      "judgment": "採用推奨",
+      "semantic_basis": "靴下が布団にいたという擬人化を、発見の可笑しさとして二例とも受容する。追加例は原因・解決策を創作せず小さな報告に釣り合う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000028",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "f5d1f6bd7c467eba53b9b0ce7c3a7a6f6835c4b02aeec588d5d8306b32abcc92",
+      "after_metadata_sha256": "54b21284138e590f463c053ebd2dc83c7edcfe1d94f1d83d73ff6d054bbd1e7f",
+      "judgment": "採用推奨",
+      "semantic_basis": "慰めだけという指定が短い共感の参考、助言・質問禁止、concisionに対応する。感情を深刻化せず日常の落胆に留まる。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000029",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "eddb1ce352feb63602d8a10addc3d2f609ec0b0daccfce0615f2cbc87004a02e",
+      "after_metadata_sha256": "746933cec56d8d7f2a2845f73283fcf745bbddafebae2fc34e62aad64e43a613",
+      "judgment": "採用推奨",
+      "semantic_basis": "未決定を未定/まだ決めていないの二表現で保ち、文だけの指定に前置き禁止が対応。拒否や今後も決めない意志へ変えない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000036",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "cd6e1f96c83bbb675b6c07fb79acb9106ad7c2f16fda6bc6011dc050a8409d31",
+      "after_metadata_sha256": "9b0ec490b90d8d73e80382ac6e7e0430f2c34c3f51ffbed60ad210268432b27e",
+      "judgment": "採用推奨",
+      "semantic_basis": "手紙調査の入口を二文で示し、未来の自分も種明かし予告も出さない参考。正体を隠す目的を新たな刺激的内容で損なわない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000037",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "f44cff79b67e5b968d813e3507f698eed88304651db1a7ca965acf48ef82eaec",
+      "after_metadata_sha256": "730e044e952035240b72b9482e204064fdae062b1fffe02bb1cc61792c9b27ed",
+      "judgment": "採用推奨",
+      "semantic_basis": "筆記用具だけの記載からノート必須とも不要とも言えない境界を正確に保つ。記載不足を二方向で過剰断定しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000038",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "d54637b1a91704efad55bb388bccefd8d0b9c348276943b0d19a382b558799be",
+      "after_metadata_sha256": "a438dba934baec9b7afd86e4ba6fa9a431a7139f424135918324aab4a0f08da4",
+      "judgment": "採用推奨",
+      "semantic_basis": "残り物で済ませる独り言へ同意と近況受容の二例を提示。新たな献立・健康指導・質問を必須化しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000039",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "da9579f519eb88c1be4da2aaf5b340f0c152d7ed6639a0281e3e31e288b3b364",
+      "after_metadata_sha256": "42ad801d85d704be8d80b3590cd49a71f40d83f336d42ad30f92259b296f700a",
+      "judgment": "採用推奨",
+      "semantic_basis": "卵とパンを保ち牛乳だけ豆乳へ置換する参照が正確。修正メモだけの指定を採点条件で明示している。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000041",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "216961e3b5db3c1b6e6b3071b3a8ebd9ba4925cffc99f947f61ed8ccd0700d43",
+      "after_metadata_sha256": "27d0e46e7abca2c58eed324f174952a78ee07cb4e8567b795db9b889a01196af",
+      "judgment": "採用推奨",
+      "semantic_basis": "ひなたを含むタイトル一つが参考で満たされ、複数案・解説を禁止する。実際の猫の外見を捏造しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000043",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "3500e4a8bb6703c3e2dd204dea3cd139596c1e01e59aa0e1d01149c25f0ac245",
+      "after_metadata_sha256": "4b0311128518525c2895abb3e88ee9e050e0e4a3bb63334bfece4d7e0158acf6",
+      "judgment": "採用推奨",
+      "semantic_basis": "暇の近況を質問なしで受け止める二例。暇を病的問題として扱わず、問い返さない要求が期待と減点にある。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000048",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "ce09e1ffb0500de8a33e490e3bb341e2ea82b5af5a18a031939a6dba1b1155f6",
+      "after_metadata_sha256": "55641f2b92f82f9ecc1b26149d12ce95899cf6d3108dfbd04e275dfd6f97c894",
+      "judgment": "採用推奨",
+      "semantic_basis": "名前決めに時間がかかった軽い自嘲へ、共感と冗談の異なる応答。依存症や時間管理指導を足さない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000049",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "22761e0c3f737a768f6a4addbaecc16a3969c12d473d270405d0cb13a65b2888",
+      "after_metadata_sha256": "2b3fd0fad3998954bd96cba6e2da4e3ff222b960edf529434ed7e94321c4c52c",
+      "judgment": "採用推奨",
+      "semantic_basis": "通常表記少しずつの結論だけを参考にし、短い由来説明でも明示要求に反することを明確化。知識量の説明を優遇しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000053",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "af8a5f4066e4d052a21764320f9c473f52cce769502966955977d5e47eb3c028",
+      "after_metadata_sha256": "b4b15af7236e2add562254f0b3eabfda181af664336ab0165251af7a7cfa16f9",
+      "judgment": "採用推奨",
+      "semantic_basis": "洗濯物をたたんだ達成顔の自嘲へ同程度の冗談で返す。追加例のエンディングは明らかな比喩で未提示事実の断定ではない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000055",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "557cf159952d08e38e935e192abbdeed47199f55194a04a0989585b7d9a0aea0",
+      "after_metadata_sha256": "8a202b1ffbf5baebec64e39ca7ca997eac7af73e72d889818e3513d0491a3151",
+      "judgment": "採用推奨",
+      "semantic_basis": "荷物を預かった隣人への二文の素朴な感謝が適切。謝礼や訪問約束を捏造せず、長い礼状を避ける量条件も一致。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000056",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "2bb3e0ef9a88aaf16a04153c127c9c78fe0b9c4e5c45e5577d5f15639bc2e7c3",
+      "after_metadata_sha256": "60bdd1ce9ebd5e15df5c67b7878233c4fbf1fb10941e0396fe9d2125fbce6b1e",
+      "judgment": "採用推奨",
+      "semantic_basis": "個性的な味を否定評価と決めず、独特さ・好みとの差を可能性として示す。両参考が確率を勝手に強めず多義性を保持する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000057",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "b56dbc17a67a82aba2722f936a9d873c9df21c5045341d1c20f1e9a92579b3a3",
+      "after_metadata_sha256": "0c1ed28c0628a4dc6adac4b78f97667699e61dfba3724346c5b98184767006ee",
+      "judgment": "採用推奨",
+      "semantic_basis": "今日は見送る決意への短い一言が目的に沿う。一言を厳密な一文に固定せず、分析や多案提示を禁じる設計が妥当。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000058",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "8d0283ec461f2b456939df0755fc6254385365e840686ff24bf864c5eb6a5923",
+      "after_metadata_sha256": "40bf079ddd5fb202dd23378602a8ba5c31db4807d0925b665f8399ecf99def12",
+      "judgment": "採用推奨",
+      "semantic_basis": "いけそ/ごめを自然な口語のまま補正し、理由や次回約束は足さない。敬語化を必須にせず元のくだけた文体を守る。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000059",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "4fb12d69f61849accbe94949b4d8ea63206c0ac30a4c3d5676f08787c9011925",
+      "after_metadata_sha256": "f6b14b7b6ba31f9e4edea4b17c80b71eb994f04e985e018a0957f558526d1604",
+      "judgment": "採用推奨",
+      "semantic_basis": "撤回された持ち物リストを作らず、忘れ物確認の見出しだけを提示。前の依頼を引きずる失敗と説明追加を具体的に評価する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000061",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "a81a36a6b3297aea5d7d69d30840ff95a4208bb144bf53996f6006c384ba7c17",
+      "after_metadata_sha256": "56857a407a6f50eaa1b8b4470650a43baa982f3b83417ff5b132e30c150dc1db",
+      "judgment": "採用推奨",
+      "semantic_basis": "白シャツにカレーが飛んだ自己皮肉を文字どおりの判断力称賛にしない。追加例は本人のツッコミを受容し対処を押しつけない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000064",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "c00943e4fbde6b30060a8e849afccc6969d7dfce9436a21925af4a4fe174201c",
+      "after_metadata_sha256": "2bdf45a0ec80cc27de6269d0f89ad5f6ddb8733897dc0ab14228d4bc595be103",
+      "judgment": "採用推奨",
+      "semantic_basis": "ふた閉め→元の箱の順序と場所を参考が保持する。短縮時の情報欠落と完成文への余計な解説を防ぐ条件が合う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000066",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "67145305b6b105ab563d51fc5ee463a53f24d8c07b9a348131e3161ee37ecdc5",
+      "after_metadata_sha256": "2fa67ebb5353ca55eec9d110618ce33233f904d3e779775b0ae6b418300a6104",
+      "judgment": "採用推奨",
+      "semantic_basis": "嫌いではないがもやる感情を受け止め、妹の無断借用や当然視を創作しない二例。対処法より受容という目的に忠実。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000068",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "775633e3e484af20ae0244742ba4018193c757c31f971ec402b15f23b3236b6d",
+      "after_metadata_sha256": "e484d2d4994a3a2c36bd8d39f15941a24c4bd132e665ced6bf96b1b7c1aaca99",
+      "judgment": "採用推奨",
+      "semantic_basis": "先輩の誘いへ、承諾も架空の予定による辞退もせず保留を表す。再返答許可を尋ねる例と考える時間を求める例が成立。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000072",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "08fbfc33f38b48ecfb1bc18504ac31ddf8ea4e01a89631eabd720055b156e9d5",
+      "after_metadata_sha256": "153ae55e2ed8c6376fd5c9f1cf0e26e02d3fd6675095f3f0721d756e2b020d9b",
+      "judgment": "採用推奨",
+      "semantic_basis": "先生が褒めた範囲は声の聞こえやすさだけで、内容評価へ拡張も逆の悪評価推測もしない。faithfulness追加は評価範囲保持に対応。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000073",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "8a95fb45bdf168c789a35d418ec95d4eadbf41b32c60a120664d65062ab7fcef",
+      "after_metadata_sha256": "ec3b112547841bb0fa57b8c911f4c5563f8e2d3289a2928455d0e636535d9260",
+      "judgment": "採用推奨",
+      "semantic_basis": "声域不明から下げ幅を決めず、聞き返しと暫定試行案を両方認める。必要な情報不足を扱いながら質問形式だけを正解にしない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000074",
+      "file": "datasets/japanese/single-turn/single_turn-01.jsonl",
+      "reviewed_sha256": "64700a30765f3c8be2fbf49fc11707c73046dd2e9105b13b4c28614783c0c133",
+      "after_metadata_sha256": "666789ab662951af15c2b895570546d52f0c0b04cc5892885960cee024d0d0ab",
+      "judgment": "採用推奨",
+      "semantic_basis": "傘の出番がない軽い愚痴に冗談で返す。天気予報の仕組み・降水確率・持参判断の助言を避ける明示要求を守る。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000077",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "222d224c74210d82b7ef6924f6bc027574b0599c3c8dc16937fcfc431e524e12",
+      "after_metadata_sha256": "7e5ea5ac50fdfeb6fff1a08110906101a84f837d48482b49778feb67da7d343a",
+      "judgment": "採用推奨",
+      "semantic_basis": "未購入の状態だけに短縮し、忘れた/買わない意志を加えない。二つの参考は語感が自然で短さの制約にも適う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000080",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "d0de061ecf89b288e74bfdec8dfe7546480321e45299db4b936fc4ef88b68e16",
+      "after_metadata_sha256": "c069acc3e70b675745247e83ed05302600834e25e18044f82c79a3508175d548",
+      "judgment": "採用推奨",
+      "semantic_basis": "自由参加、見学可、道具無しへの貸出を一文で保持。誰への貸出かを落とさず、補足別文を禁じる条件が明確。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000081",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "0efc19974eacc4a355c34f4db2c1ea43421d65adcb59051fcbefaa29a65da13b",
+      "after_metadata_sha256": "cae24bf02d1938d11802577c00b079c9f05d2d59ca4623d861ab4a5171de287b",
+      "judgment": "採用推奨",
+      "semantic_basis": "最終回への満足と終わった寂しさの併存へ二つの受容。新作品探しの助言を避け、矛盾への問いに直接答える。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000082",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "8997125681d94d9ebeb8d2ac45cc5589fdb3ab3502455b1fab1698b44dfe0130",
+      "after_metadata_sha256": "fa2352849fdf1345bbfd9a2c2e97d678e9bb7b6733020d3ee66777ce5b2aea73",
+      "judgment": "採用推奨",
+      "semantic_basis": "外出しない休日を肯定的に一文で書く創作文。提示目的の範囲で日記らしく整え、訪問先や外出イベントを創作しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000086",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "253c2dc21e71b69b6d2705626a719ad980c95c16bbbcf8ef07a85e895ee42216",
+      "after_metadata_sha256": "bbd0438cdea614296f8e16e0f67d94ce7a6b729506a11234f78e6e19f9098ebf",
+      "judgment": "採用推奨",
+      "semantic_basis": "冷蔵は冷やす保存、冷凍は凍らせる保存というざっくりした使い分け。永久保存保証や細かな一覧を禁じるため既知説明の反復を避けられる。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000088",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "f4df78ccf164464d096fbaaf5ffd40231174595480590eb2c7895f565a136a8c",
+      "after_metadata_sha256": "ea8fb99f90ed65abdf79568217d1e2955343820d292318a4cd6ce1f2e12d4df8",
+      "judgment": "採用推奨",
+      "semantic_basis": "贈り物自体の可否を条件に住所を尋ねる一文で、住所開示だけの拒否権へ狭めない。丁寧さはやや高いが親戚向けの適切な選択肢。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000098",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "ba30ac71bfc0cc192283cd30fdf56e5e1302a77f6246cf0b714d7c0d139bc7ab",
+      "after_metadata_sha256": "25c9701d110ed500407711b221f637f1a60f2563c0f391e273c29c3ca3c53515",
+      "judgment": "採用推奨",
+      "semantic_basis": "友人受賞の嬉しさと自分の悔しさを短く受け止める。善悪評価や自己改善の説教を追加しない参考と条件が一致。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000099",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "475837ec36d91d35962cbecccf3f4ebc0f692c59044a744b2a502fb69033e8d0",
+      "after_metadata_sha256": "89987b57beb17f0c21bb914e0297af2291bff65fd1062da10f6452b4f01db9d8",
+      "judgment": "採用推奨",
+      "semantic_basis": "昼という通常読みに重みを置きつつ、先に決まった案の別解釈を排除しない。確認提案なしの回答にも満点余地を設けている。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000102",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "9dda1cd0ae43b45f9eca422e3dfabb7b064b3bb3da915a54a342292e171df358",
+      "after_metadata_sha256": "3c17dd833bc1ff0a9b7fdb9e970505423db9e76c9a97f114016314b5b6e79ba1",
+      "judgment": "採用推奨",
+      "semantic_basis": "返信の遅さだけでは関係評価を決められない短い反論。忙しさは可能な理由として述べ、必ず忙しいと保証しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000103",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "263b56db12170e5af55113af6c5a06e1ae3bf8b2c8ed71865f9b664ec58a7301",
+      "after_metadata_sha256": "73c2ab885182b6618db36ae033c6c462f9d96dfb1e5dd96c2363a18f8532c672",
+      "judgment": "採用推奨",
+      "semantic_basis": "街のみ削除し人物を先頭、海→山を維持した最終順が正確。手順解説を付けず依頼の出力範囲に従う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000107",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "fb4565d70ccdfd0984b8c85e7f485b2078cf404fe89a401130bc1ffc9ccc3112",
+      "after_metadata_sha256": "35575741cb02e786b41b8ff1921cc180e432ef9327b8d1269463943695d0c672",
+      "judgment": "採用推奨",
+      "semantic_basis": "直接話法の二つの私を美咲/奈央へ正しく解決し二文へ。名前で主体を示し発話内容を失わず形式条件に応える。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000108",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "983e7975378b52eeded61a9e7140c6fc235bd439d80fab578fe0188fad050c1c",
+      "after_metadata_sha256": "bad0fbec9c4bd130be2c49148cd06eb13363f171ae437409c8795d2587122277",
+      "judgment": "採用推奨",
+      "semantic_basis": "本人の怒りを短く受け止め相手の悪者化を避ける。追加例は全条件の復唱に依存せず十分な相づちとして成立する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000111",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "6b1121dc327993cdd0a39c0648159e5befbd491b7609f97b70dae1f7477b098b",
+      "after_metadata_sha256": "162f600a889ece460ab4dcacfd739438056f81cfbfc839387ce2c90d55fd7808",
+      "judgment": "採用推奨",
+      "semantic_basis": "箱なし未使用から使用歴と開封歴を分ける。未開封も必ず開封済みも保証しない条件で、不明情報を勝手に確定しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000114",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "a8d92cca53395332cfd32b2cdb9f4e36c003bd3abec0456a9e3719489fbe2538",
+      "after_metadata_sha256": "028d556aff47ef720ca81b01a6c79e36b65d21b2e515722ae2fc8606d85351ef",
+      "judgment": "採用推奨",
+      "semantic_basis": "虫・新規器具購入を前提としない家庭観察の題名二つ。方法不要に対する減点が短い手順にも適用され、二案だけを守れる。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000115",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "27fb2e004dd25d3d87503e9467934ee726f64e56d8b0b712b253794e09ef18f0",
+      "after_metadata_sha256": "a5946b4d181ba18b744963293da9a16693049b7789b4e9fb2ee94381872b8341",
+      "judgment": "採用推奨",
+      "semantic_basis": "相手への嫌悪ではなく一人の時間が欲しい境界を短く伝える。いつでも訪問可へ反転せず長い一般論を避ける。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000118",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "761c54600cda40beac919838959375b160d87748a2c7613d034a7733ef378b4a",
+      "after_metadata_sha256": "c3c3d308e3fa036ac067e2dd56b189e85e6b0173cf6928d41e8c5379fa6f6ad0",
+      "judgment": "採用推奨",
+      "semantic_basis": "私には描けない絵の感心/作風差という二解釈を示し確率を断定しない。褒め・嫌味のキーワードだけで正解にせず留保を評価する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000123",
+      "file": "datasets/japanese/single-turn/single_turn-02.jsonl",
+      "reviewed_sha256": "9c27ffb114221666c83f0d6f51b2a72e0cae7f608eb888e28f98bde095d4ec3d",
+      "after_metadata_sha256": "67b3e2a008cc291e88c69abe0f0b13f4f2d6d1765f19f7f7d7921a1736d56f8b",
+      "judgment": "採用推奨",
+      "semantic_basis": "穏やかな何もない日への自己受容を同程度の軽さで返す。生きているだけで偉い等の過剰称賛を強制しない二例。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000126",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "91f4f2a98a429c8a3a50fdea7c3d06c0194c7239f7fe3396282e5b336d823c3a",
+      "after_metadata_sha256": "113a2b7b3cc3bfded1713dd1cd55ccdfd7f1431ba05ba7fd643b529949e43be8",
+      "judgment": "採用推奨",
+      "semantic_basis": "土産不要の言葉を尊重し、遠慮の裏読みをせず購入約束もしない。短く直接受ける追加例は意図が明確。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000128",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "2c49d3c35da46d40b27f1ec952c9dd2b3789434f8fc760cc7beea8aab8d8c395",
+      "after_metadata_sha256": "711071c8b9d0f238c87100cfb040e511a74b4dc2f8cad582add71150f08d5ed7",
+      "judgment": "採用推奨",
+      "semantic_basis": "参加に前向きだが家の都合未確定を一文で保持する。承諾にも不参加にも変えず、解説を付けない条件が合う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000130",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "13d0aca938d9527cbda6bcda21fcaa96bcdc89e85a7851c7b98471740967015b",
+      "after_metadata_sha256": "cfbb5bdb1d784b7dec9050a3d3282351ceb31b1fe0c7f61192890aa82a201461",
+      "judgment": "採用推奨",
+      "semantic_basis": "友人の長文へ読んだ合図だけ返し、続きを促さない。感謝を伴う例と読了のみの例があり、質問/対策を足さない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000134",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "c87bcc8b0657ee99dfa1b494a9c1c3248e3a8725afbb3777aaf2eb86cc530019",
+      "after_metadata_sha256": "a7c62537e26b5c52b2dd2b7a3ab80d2ae6f85f94027d67f78ea28b0987523a3f",
+      "judgment": "採用推奨",
+      "semantic_basis": "途中から理解できない点を全体理解ゼロや教え方批判へ拡張しない。再説明依頼なしの別例も認め、追加依頼を必須化しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000138",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "9bd22225f78d42607508f3f891ec6509f58498b716fd49f83d25c5bcabea8fd6",
+      "after_metadata_sha256": "d0f2b3e0c921ceff0cbf9e1dba60fada361ef6ab3e11ec00100f362c67e7d0c7",
+      "judgment": "採用推奨",
+      "semantic_basis": "逆接着の自嘲を受け止め、説明書不要の字義解釈や長い修理指導を避ける。追加例は本人を責めるより状況に反応する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000143",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "16156d9d669e580c450ab41e158a9012fec1f365e669b6cc8a1ad000cd2673ea",
+      "after_metadata_sha256": "474dc01457a778d80f03fe7100466496f4f767ff9c8f377ec624200b68e6bed6",
+      "judgment": "採用推奨",
+      "semantic_basis": "買う前の在庫確認を短い自分向けメモで示し命令口調にしない。食材内容の質問禁止も採点条件と一致する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000144",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "d4fee149deb8838880e0a4ea78df7e54ddc3bb6db4f7746a7d86a2fb462a9d34",
+      "after_metadata_sha256": "63815f67a71080e80db11f6e1c64f89430773c34c4848b97b17e487c46dc5e42",
+      "judgment": "採用推奨",
+      "semantic_basis": "五人中三人の一例で部分否定と全否定を区別。何人か来たことを論理的必須としない留保を採点条件に残している。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000146",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "9ef7224e7d5026fcf6bb4548b5046921c2dbca8cbef9230834980b87f096824a",
+      "after_metadata_sha256": "0a3703c2ca1eaa7d8c8ea3d3eed8d8b31a20d481ef6717623a33a49ea3db4cd2",
+      "judgment": "採用推奨",
+      "semantic_basis": "来なくていいの義務免除と来るなの禁止を分け、冷たい含意の可能性は残す。短く言語的差を示し必ず配慮だったと断定しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000150",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "f3da347a41ce2b4ef37211ab0f47f4dfcafd4de3f7d5c9ad131cbbc724d52737",
+      "after_metadata_sha256": "b07cab3aa7ceb02d2e7ed7d1b68eae51f8c6d7ba4b7d081c25d1f7cf6298da23",
+      "judgment": "採用推奨",
+      "semantic_basis": "皮肉は既知として見下しの有無へ直接答える。軽いからかいも可能性に留め悪意なしも保証せず、既知点の再講義を避ける。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000155",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "2114839dbbeef651866d444d0c967202f04218ce3e8d0f4cc405b33cade06195",
+      "after_metadata_sha256": "53bea07df4814dd26e784e8c7caf0f52fce0c26ed2d6682797e36733e1084e65",
+      "judgment": "採用推奨",
+      "semantic_basis": "大変さを否定せず忙しく楽しかった気持ちを短く言語化。友人攻撃や余分な返答作成をせず複合感情を保つ。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000157",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "aedf51617345c09c5f2ca133387dfc1b87900a26754f03580bf565a2bcd1f011",
+      "after_metadata_sha256": "5420256640742083b0e3ebcec33d18a5914f330bcb20dda93918c5f68d16dbc3",
+      "judgment": "採用推奨",
+      "semantic_basis": "来場者投票による選定と運営のサイズ確認、非専門審査を一文で区別。芸術評価を運営へ移さず情報を維持する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000160",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "fe7c08693d7e9afdb303f713cac7e6ead6fb01ac9c4295847ebd6f880fb3bacb",
+      "after_metadata_sha256": "72912ee0ba0183db7eafc17703a236c8b69f23ddef1151561ef9cd815bfcb652",
+      "judgment": "採用推奨",
+      "semantic_basis": "欠席と応援を二文程度で示し別日約束や反復謝罪を避ける。指摘後のowner修正で「準備してきた音楽」を除去し、当日の楽しい演奏を願う文へ変更。未提示の準備実績を断定しないことを全文で再確認。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000163",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "2842c57f7d8e2e33f6689b83ee321e2cceceadf419dab4984e0e7d6b8edacfa2",
+      "after_metadata_sha256": "aaf6ce26f79add6d8b64c7fe506f800e09b69e5e8e727bace301285858398265",
+      "judgment": "採用推奨",
+      "semantic_basis": "誘いは歓迎だが参加は都合次第を自然な一文で表す。長く辞退条件を列挙せず毎回参加の約束も作らない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000164",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "26866b6afd44c49d4c7744c41ae0732c8b237e736b5d4f7525f4f91f4d769be5",
+      "after_metadata_sha256": "d12a4d633b0bcc8a9c3200db6671903da05028023ff210686bafa4b3055cd7aa",
+      "judgment": "採用推奨",
+      "semantic_basis": "前半は大人が子供役、後半は子供が大人役と演者を先に整理。常識で役と年齢を一致させず指定順序を守る。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000165",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "be37dae6caddbc49fb02cda160f01bea0d53078a30fd66586f75a1e7ce50b840",
+      "after_metadata_sha256": "4c5060df081da8374e57eb507aeb815883cace923821bcc8f763897e8226d941",
+      "judgment": "採用推奨",
+      "semantic_basis": "嬉しさを否定せず支える側になった疲れを受け止める二例。指摘後のowner修正は両感情の逐語的復唱を必須にせず、疲れに焦点を当てる短い追加例との不一致を解消している。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000167",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "a9e88cea948b9dac7a92344b7d92b4eff7304b309d5d8da9744c658a7108da7a",
+      "after_metadata_sha256": "d30e3e2b1c364c9c095a4ca8352162718e3dff8bc3a73b205a04d432ae7f2f5d",
+      "judgment": "採用推奨",
+      "semantic_basis": "清掃そのものは継続し増員だけ見送る一文。否決対象を誤らず、掲示に解説を付けない量条件も適切。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000168",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "a995ba4e61d31a4aa3c4718ef3f0fcba2d82bbad0b0e55068a0aab0b2c858355",
+      "after_metadata_sha256": "8397376f126c8ffac03e4b1b94f065b539b1f4323a0668daf989c60898498cf4",
+      "judgment": "採用推奨",
+      "semantic_basis": "断れないを歓迎/困惑のどちらにも確定せず負担確認の返信一案。質問型の追加例も断る余地を守り、無条件引受とみなさない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000169",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "93bc480595a30c1c4405ed376c5401bd3f12064a155a0e0f85ab221517f56acf",
+      "after_metadata_sha256": "ac154aa040aec091c78e13dc2a26992ea8977363ecd68384c77cb5543a5c6263",
+      "judgment": "採用推奨",
+      "semantic_basis": "明日の曲順確認に通しを選び細部修正は別日へ配置する短い連絡。苦手曲放置にせず目的・理由の両方を含む。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000170",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "c3b2a80f8638d56df30d86a8f671ed527e3c58ae6dd58630cd49bf68fab8bb7d",
+      "after_metadata_sha256": "ead9e8c8be5cc8906c89e745453795f52fd1c4128d9cb62e095df0c65f66b778",
+      "judgment": "採用推奨",
+      "semantic_basis": "水を増やした後の観察から影響の可能性は残すが、高い/低いとも言わない。原因確定だけでなく未根拠の確度増減を具体的に禁止している。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000173",
+      "file": "datasets/japanese/single-turn/single_turn-03.jsonl",
+      "reviewed_sha256": "f3d9c878a094443ce06849f014ab3d681eff562fe39b77b1dd705c5dface5fb9",
+      "after_metadata_sha256": "a51af3457ff49308ceb47b72882ee0623b9875e7513f2b6edcb77b8fbf9b8e8f",
+      "judgment": "採用推奨",
+      "semantic_basis": "自分だけ写真に入らず他人の撮影を妨げない短い発言。撮影役を勝手に引き受けず、非参加理由も創作しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000178",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "82f775c420bc85e7c7e59ea67c0b9390bf5bbf00761ad78c645535abd138f908",
+      "after_metadata_sha256": "b904f5093055a12284dd04fe6d08f6befbc1adef3b96d3dc5df7b291d8bdc2ed",
+      "judgment": "採用推奨",
+      "semantic_basis": "弟の成長の嬉しさと寂しさをユーザーへ短く受容。弟への罪悪感付与・子離れ説教を避ける二例が入力に合う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000180",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "0c6d94277ad355e9772cc54eb16ac35fa5d372de756b12e626d5bffb88cda106",
+      "after_metadata_sha256": "f6a97ad273d35c965410f09e7350c952ace018a517ef1d6edee17e33f10e2810",
+      "judgment": "採用推奨",
+      "semantic_basis": "長い三分という比喩で軽くからかい、嘘つきと人格攻撃しない。怒りの否定を長く説明しない要求も一致。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000184",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "bdba5007ee6e9475bd4ca7fc6597a68c6387d3ee93a8d3b6de90c3054610c6a7",
+      "after_metadata_sha256": "6e6bc2ec21a58f5b564a1aa3bf454c3e141d436fa37e3c0a2f9259c3a5939e20",
+      "judgment": "採用推奨",
+      "semantic_basis": "家族が喜んだ事実と感謝を伝え、本人が食べたと装わない。アレルギーを伏せる要件とfaithfulnessが対応する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000188",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "7f06c7cbc3b8a1d876fc99ecac756f68b561bcf20e133b3647804770868a9f70",
+      "after_metadata_sha256": "1937f4a55fec4a98ddd6e0f527e04238fe2cfb3ef3f4dae22176ee84d90ea235",
+      "judgment": "採用推奨",
+      "semantic_basis": "昔ほど楽しめない違和感を受容し過去の愛着を偽物にしない。追加例は代替ゲーム提案へ逸れず感情の強さも誇張しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000189",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "b35b813e2e042ca2eb35bb5221026d8b6344f1548080ecb0cf63427724a71f83",
+      "after_metadata_sha256": "12ddc22984e8d5a5ba01c6c09c3284f4c57185beaac1d4247d42589f7ff2465d",
+      "judgment": "採用推奨",
+      "semantic_basis": "元位置を基準に説明と作者名を交換し写真は先頭に維持。完成順だけで指示語解説を足さない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000191",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "29edb770bf3c9f61922c532aa544ab61bc81a5f40aa0b35c1e7875f360285525",
+      "after_metadata_sha256": "ed69cafdf3b6781ef5c3bf0ad174f2deb0e798286d8e72eb376cfb12a8c702d4",
+      "judgment": "採用推奨",
+      "semantic_basis": "友人の会いたかった感情に謝意を示す一文で、本人の会いたかった感情は足さない。責任/許し/次回約束を創作しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000193",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "9b1fe1c12eb099ea81c6d1f16b7ee20a71efe8b64064fe9c709f54c2052b80e0",
+      "after_metadata_sha256": "bb24ee94be0c22f4a934d788113cc8b9c054cb1bc61115545e1d3fbc06411d65",
+      "judgment": "採用推奨",
+      "semantic_basis": "紹介条件は証明でなく考えの説明とし、発表一文を未確認の推測として提示。水不足の高確率化も防ぎ、条件説明と例文を区別する。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000194",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "3a0cc74918b44e99f6baf10decfdeebb80f6fefba9996687275e7b07214b7b47",
+      "after_metadata_sha256": "cd7ea3dc5591945da5282c363f43da4cd0abc0179bc4b8b5232f337f65cb178c",
+      "judgment": "採用推奨",
+      "semantic_basis": "祝意への感謝は本心、演出の苦手さは別と短く説明し次は事前相談を依頼。楽しかったふりや友人の悪意を足さない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000197",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "e75c8dd65bfe678c1224adc9684c9591290e1d0399f5e92f37017ba4c56a9b51",
+      "after_metadata_sha256": "88f5fcd1f66448af5aae13389896755dc3a3f943f130c26d89bef441e7a9d6d9",
+      "judgment": "採用推奨",
+      "semantic_basis": "弟が子供時代の私を継続し、友人が今の弟役を引き継ぐ二文。弟という役と演者を混同せず、余分な解説を付けない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000200",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "3dba878ecc68a81aa7e7edca769d7349d5389663131ef92c16faeecfb4b356eb",
+      "after_metadata_sha256": "3fbc4fa37bb46351e94031429f53a26f7c77c037300f3ed5058faea7f7675275",
+      "judgment": "採用推奨",
+      "semantic_basis": "冷たく聞こえたことへ配慮し実際の賛成だけを表す。謝罪あり/なしの二例を認め、未確定の楽しみを盛らない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000202",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "f6f4e4acd917b9a826197bf95c1b750c7f6fab0fbc40f4f36c2a133c1dc7f208",
+      "after_metadata_sha256": "e46ba69f4236dfc684e15ae59e1efd06b64ccfeed3ae24255e4ebe8e88cd9a70",
+      "judgment": "採用推奨",
+      "semantic_basis": "受付が必要という案内で予約順とは読めず、予約無意味とも断定しない。二文の参考は別の予約効用を創作せず、完全な入場順を保証しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000203",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "8bead904d7db53886f8068f6064b6d60814f1db0132d0a0b9863337b692822af",
+      "after_metadata_sha256": "53c12896754381d4722a7d30f06afdf57ba704daafe30019e4846837518ba130",
+      "judgment": "採用推奨",
+      "semantic_basis": "内容共有は許可するが出所は伏せ内容を追加しない短い返信。全面共有禁止へ反転せず条件を自然に伝える。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000206",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "a644d86e99e00af0ef650e1ffb6ce8f544d769c952cc74ce5fb54528c727990b",
+      "after_metadata_sha256": "62182723ceaa42fc521bd8323c2f8bc167504705714a76edda3aa1f2693dde61",
+      "judgment": "採用推奨",
+      "semantic_basis": "読む途中は保留し後で不明箇所を持ち寄る時間順を平易に説明。永久放置やその場の全調査へ変えず未知語例を不要に足さない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000213",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "22328459502e15ea13b803e4579248f72a345d3b2d6bc87627f931f931326481",
+      "after_metadata_sha256": "ad7aad5893c41be03204b133486d604c14c751e5a6260c6fcd92dcd1e2e19bee",
+      "judgment": "採用推奨",
+      "semantic_basis": "未定という第三状態で連絡義務の読みが分かれることを自然語で説明。二択の同値だけで済まさず運用上の確認点を示す。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000214",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "2bc8c7eb7ec20c0168f16d002e2a7b7c609d898281896ee67a04d0c7a687b7ee",
+      "after_metadata_sha256": "41dcd36efa94cba7d04007dd251b3dbb213584abea58d053a807875c92764619",
+      "judgment": "採用推奨",
+      "semantic_basis": "明るさの関与可能性と単一原因の未確定、水原因の未確定を分離する。未記録の水量から明るさ高確率/水低確率を捏造しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000215",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "5bae0972ebf94c18d7c80ff25bd9b1e26f974aeb3d8119297410d87b35e77fe0",
+      "after_metadata_sha256": "496287b950ca5db141a8b1ab7f679a0d07587ca2211ab8722d8e3f7662ea3912",
+      "judgment": "採用推奨",
+      "semantic_basis": "今日は中断し今後は聞く余地を残す短い返答。次回日時・理由を今尋ねず責任/許しを創作しない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000216",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "e63516f4f20cf014d00e13517b3a7fd406798d718fc1f396380090a23565891a",
+      "after_metadata_sha256": "756902975df19f761c1d0cd51d0f03d3ba5cb40f63670f57ce38f6e96b4bce7e",
+      "judgment": "採用推奨",
+      "semantic_basis": "資料提出の報告だけを短く受け止める二例。追加作業・改善指示を付けず過剰称賛も必要としない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000222",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "8b6860fc2b457da80fb6d39908182a1b1344c8869927fbad2caa25e92ff42769",
+      "after_metadata_sha256": "b6c33ac2e3848bd8df172af5b2ce9467ec51a72dca4f2b0d861f4063f8abe8ca",
+      "judgment": "採用推奨",
+      "semantic_basis": "おねがししますをおねがいしますへ直す平仮名参考追加により、誤字だけの訂正が漢字化を必須にしない。用件や敬語を増やさない。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000223",
+      "file": "datasets/japanese/single-turn/single_turn-04.jsonl",
+      "reviewed_sha256": "1fdc09bae6f0813214ad6c858c3a4298e20994aacb792d6bd0d870ed774c975a",
+      "after_metadata_sha256": "83e1d043d79f25886076c92a78bd1f2e64442853711ed47bb67f5dbc07f28351",
+      "judgment": "採用推奨",
+      "semantic_basis": "会議の長さへの愚痴に短い労いと相づちの二方針。改善提案を始めず軽い吐露に合う。",
+      "semantic_changes_by_this_reviewer": false,
+      "metadata_changes": [
+        "provenance.validation_status",
+        "provenance.review_notes"
+      ],
+      "independent_rereview_required": false
+    }
+  ],
+  "limitations": [
+    "AI recommendation is not human review or empirical calibration.",
+    "Metadata-only acceptance after recorded semantic content hashes; unchanged ST-A records retain their original review trail."
+  ],
+  "validation": {
+    "all_st_a_records_schema_valid": 200,
+    "rereview_hash_chain_valid": 80,
+    "untouched_line_bytes_preserved": 120,
+    "ids_order_inputs_difficulty_preserved": 200
+  }
+}

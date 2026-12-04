@@ -1,0 +1,76 @@
+{
+  "batch_id": "B-mt-b-08",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000506",
+      "authored_hash": "9be78a3c474a4c120f21abc2996344c6f187a30c6677f128464064fbb5ff9589",
+      "topic": "閉店した喫茶店の短編",
+      "purpose": "作者の確定設定と未決部分を守る紹介",
+      "style": "物語紹介の常体",
+      "relationship": "作者と編集相手",
+      "structure": "未開示理由→誤読の除外→冗談→回想設計→現在の感情→紹介",
+      "difficulty_basis": "複数の推測や検討案を確定設定から除外し、時制・人物の知識・伏せる情報を同時に整理する。",
+      "author_self_check": "回想の台詞全文や友人名は紹介に必須としない。読者向け文章として取捨選択可。"
+    },
+    {
+      "id": "ja-conversation-mt-000507",
+      "authored_hash": "0db42efdbd4f5c5b3046b5ed988e291c111104769171cf7364cd3476af0cb632",
+      "topic": "柄違いの靴下",
+      "purpose": "私的な小さな楽しみの共有",
+      "style": "柔らかい口語",
+      "relationship": "雑談相手",
+      "structure": "他人の視線への懸念から自分の楽しみへ",
+      "difficulty_basis": "周囲の無反応を拒絶や失敗に変えず、最終の肯定的感情を読む。",
+      "author_self_check": "他人の内心や注目度の保証はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000508",
+      "authored_hash": "7b5b02fedf91d1cfaefff31d3d70589437c5f1c0f044245a516f667dcced9043",
+      "topic": "方言チャットの意図",
+      "purpose": "語の解釈から自然な返信へ",
+      "style": "標準的な友人チャット",
+      "relationship": "方言を使う友人への返信",
+      "structure": "方言の多義→先行文脈→後続依頼→返信",
+      "difficulty_basis": "方言の意味説明で止まらず、後続発話によって確定した会話行為へ応じる。",
+      "author_self_check": "方言を誤字として直さず、話者が望まない模倣も避ける。"
+    },
+    {
+      "id": "ja-conversation-mt-000509",
+      "authored_hash": "827f791222c126142bdbf99c119433f7d6d4ec7890f862bcd117583e38b38ec5",
+      "topic": "段落の教え方",
+      "purpose": "誤解を修復する具体的説明",
+      "style": "子どもへの平易な話し言葉",
+      "relationship": "説明する大人と小学生",
+      "structure": "比喩の誤解→同テーマ内の例→絶対化を避ける→直接説明",
+      "difficulty_basis": "相手の誤解を解きながら別の過剰一般化を作らず、具体例と柔らかな原則を両立する。",
+      "author_self_check": "段落の唯一の定義や厳密な作文規範を要求せず説明の適合性を見る。"
+    },
+    {
+      "id": "ja-conversation-mt-000510",
+      "authored_hash": "d6b379e9422c41f69aa9fa016f34d90746fcb5c4e9cc509f166d679e9ea4449c",
+      "topic": "旧駅舎の記事資料",
+      "purpose": "情報の訂正と不確実性の段階を記録",
+      "style": "引継ぎ用の丁寧なメモ",
+      "relationship": "記事担当と確認担当",
+      "structure": "見かけの対立→対象の違い判明→別資料も保留→掲載方針→確認メモ",
+      "difficulty_basis": "資料の数値自体を消すのでなく指す出来事と確実性を更新し、本文方針と確認記録を分ける。",
+      "author_self_check": "実在駅の年代に依存しない。Aの情報を全部誤り扱いしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000506",
+      "before_hash": "370ba197e29b73ad560a596beff7064b6260e0a8ac5b10c19b25cdd18ed3699f",
+      "after_hash": "9be78a3c474a4c120f21abc2996344c6f187a30c6677f128464064fbb5ff9589",
+      "reason": "独立レビュー後、三文くらいという出力量をconcision軸と柔軟な目安として明記。",
+      "independent_review": "pending_rereview"
+    }
+  ],
+  "source_evidence_hash": "93c3a96bfa13d462122c7ce6607c280ca077b76fd290b755290b67d83f08f92d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

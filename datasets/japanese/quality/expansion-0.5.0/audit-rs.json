@@ -1,0 +1,3836 @@
+{
+  "phase": "A",
+  "reviewer": {
+    "identity": "/root/audit_rs",
+    "model": "GPT-6-astra",
+    "reasoning_effort": "medium",
+    "type": "AI semantic review; not human",
+    "human_reviewers": []
+  },
+  "hash_definition": "SHA-256 of exact UTF-8 JSONL record bytes excluding line ending; before is text read in full; after includes provenance change",
+  "coverage": {
+    "records": 150,
+    "options": 600,
+    "changed_records": 36,
+    "changed_option_scores": 41,
+    "human_reviewed": 0,
+    "difficulty_changed": 0,
+    "partial_scores_calibrated": false
+  },
+  "limitations": [
+    "Changed records require independent re-review before acceptance.",
+    "No empirical difficulty or partial-credit calibration and no evaluated-model inference performed.",
+    "Review covers record semantics; cross-format semantic duplication and aggregate leakage checks belong to integration."
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000026",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 1,
+      "before_sha256": "eae135f0e0cb3e9b08bdff8beb773098710b193c354a537922ded8c8437fe6cf",
+      "semantic_judgment": "受信確認と未確認の内容保証を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "eae135f0e0cb3e9b08bdff8beb773098710b193c354a537922ded8c8437fe6cf",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000027",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 2,
+      "before_sha256": "c79573f9f01ebc579530f90003f98038a7da784cf57153e7f191c59a1628eea4",
+      "semantic_judgment": "明白なオムライスの誤字は訂正要求にせず雑談として扱う。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c79573f9f01ebc579530f90003f98038a7da784cf57153e7f191c59a1628eea4",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000028",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 3,
+      "before_sha256": "e7dbfa220df067df50d5a653637e66cf74103b0d981a34bfebc87f12fbaae0b2",
+      "semantic_judgment": "北の客用入口と南の搬入口の区別を保持する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "e7dbfa220df067df50d5a653637e66cf74103b0d981a34bfebc87f12fbaae0b2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000029",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 4,
+      "before_sha256": "4cff4e6ecdf61049ec6e7ecc88611da729209dda0413a4b2223ba8818d52e037",
+      "semantic_judgment": "別れの挨拶に予約や報告義務を加えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4cff4e6ecdf61049ec6e7ecc88611da729209dda0413a4b2223ba8818d52e037",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000030",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 5,
+      "before_sha256": "b80074fb7dea3a68330dd90eae45247b2b90fc131d5580f51b6323b918a2f964",
+      "semantic_judgment": "明日必要な借用品の返却含意を捉える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b80074fb7dea3a68330dd90eae45247b2b90fc131d5580f51b6323b918a2f964",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000031",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 6,
+      "before_sha256": "e3d5659ec27544e6678bab8457b2d557816cc3d211089910b69e987b63037150",
+      "semantic_judgment": "理解完了と自習への移行を尊重する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "e3d5659ec27544e6678bab8457b2d557816cc3d211089910b69e987b63037150",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000032",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 7,
+      "before_sha256": "a701d7884c4eb0ef0c5c8550af777baea52c7e87f7b4c27e064d1221badb7f2b",
+      "semantic_judgment": "写真の許可にフラッシュ禁止の例外を残す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a701d7884c4eb0ef0c5c8550af777baea52c7e87f7b4c27e064d1221badb7f2b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000033",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 8,
+      "before_sha256": "a6e90d84070fc01dd609b51a508e9f7c7a8de0e0a4152cf9116dd045e0071428",
+      "semantic_judgment": "小さな新葉の喜びに将来保証や大げさな評価を加えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a6e90d84070fc01dd609b51a508e9f7c7a8de0e0a4152cf9116dd045e0071428",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000034",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 9,
+      "before_sha256": "59f1fc47639f93e320751f6c40596fb329329772b99963f5418a2738c2add63e",
+      "semantic_judgment": "メモの追記と注文の実行を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "59f1fc47639f93e320751f6c40596fb329329772b99963f5418a2738c2add63e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000035",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 10,
+      "before_sha256": "d89ef9c32ea3c725d810fbca043ca605d09a53608cb88c4bede49bb84e3d999d",
+      "semantic_judgment": "一話10分という提供事実を就寝前の用途へ結ぶ。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d89ef9c32ea3c725d810fbca043ca605d09a53608cb88c4bede49bb84e3d999d",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000036",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 11,
+      "before_sha256": "9993ca02ba0d4f43ab3303569a5a69876afdac65f4e57f67f6f92dcb0aa9a827",
+      "semantic_judgment": "宛先未明の敬語調整では相手関係を確認する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9993ca02ba0d4f43ab3303569a5a69876afdac65f4e57f67f6f92dcb0aa9a827",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000037",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 12,
+      "before_sha256": "9170f8c04f48cad3567db8503b19ffe44631d7e8b50a112b918bc46eec3191c2",
+      "semantic_judgment": "同級生の資料係が欠席理由や受理権限を要求しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9170f8c04f48cad3567db8503b19ffe44631d7e8b50a112b918bc46eec3191c2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000038",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 13,
+      "before_sha256": "e627acc3b33240c67ac7cc372fab16bfceb0b2cc45ae1b922d74a5113faad5cd",
+      "semantic_judgment": "旅行への全否定でないことと今月の困難を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "e627acc3b33240c67ac7cc372fab16bfceb0b2cc45ae1b922d74a5113faad5cd",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000039",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 14,
+      "before_sha256": "e0ccad2b1e11bd588e4fe721ab81910e33301500562c664542bd2fdd322e0fae",
+      "semantic_judgment": "saveとpublishの提供仕様で公開状態を答える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "e0ccad2b1e11bd588e4fe721ab81910e33301500562c664542bd2fdd322e0fae",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000040",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 15,
+      "before_sha256": "113a58235a97657849cc9365cfa0c2cd62e1bba15373612f8f68b440f2e6da17",
+      "semantic_judgment": "理解の相づちを賛成や反対へ断定しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "113a58235a97657849cc9365cfa0c2cd62e1bba15373612f8f68b440f2e6da17",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000041",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 16,
+      "before_sha256": "2f62653eac2eacdaa1f1f039cdf4e4f7bf3e9721a24f4277aaf75e541f34998b",
+      "semantic_judgment": "文字で補足された棚を回収し開封へ広げない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "2f62653eac2eacdaa1f1f039cdf4e4f7bf3e9721a24f4277aaf75e541f34998b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000042",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 17,
+      "before_sha256": "948db77c920cb082484d0a34ce1e02be0ed06785e19830aa9adf4eb498ce4521",
+      "semantic_judgment": "退部からテスト終了までの休止へ訂正を反映する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "948db77c920cb082484d0a34ce1e02be0ed06785e19830aa9adf4eb498ce4521",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000043",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 18,
+      "before_sha256": "0cae2e8bed439964f7bfce46e435537232c9faefbb3ada4d0a5645820a88bc6d",
+      "semantic_judgment": "頭の店じまいは疲労の比喩として解釈する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "0cae2e8bed439964f7bfce46e435537232c9faefbb3ada4d0a5645820a88bc6d",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000044",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 19,
+      "before_sha256": "0235f22181bc3eb2e6e018b678819e3184b46ee4756e90cb8f794eb378f501f0",
+      "semantic_judgment": "本人だけの予定を抽出する範囲制限が中心。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "本人の予定だけという明示された抽出範囲に反し、姉の予定も含める。情報は正しいが中心の範囲指定を満たさない明確な不足。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "74282158511b3c5cc3ce2b2a52635ccefc6809494bc0e72c854902035438a2b2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000045",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 20,
+      "before_sha256": "f1a24be17438a779add47a4453f6f82d692b6a5ca757dc34284c03f56a1d46af",
+      "semantic_judgment": "鳥への冗談を本人の洗車目的への非難にしない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "f1a24be17438a779add47a4453f6f82d692b6a5ca757dc34284c03f56a1d46af",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000046",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 21,
+      "before_sha256": "396d962f91a876a02ad56d39070d8f0043bb9294960e6a2d45a447bcbf1c4e13",
+      "semantic_judgment": "二問への大丈夫では帰宅許可を一意に決めない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "396d962f91a876a02ad56d39070d8f0043bb9294960e6a2d45a447bcbf1c4e13",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000047",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 22,
+      "before_sha256": "c6b3a3290a9f3a81395de808201b3e56342a60605fe41b554506587b0fa7bf8f",
+      "semantic_judgment": "添削禁止を守り短歌の読後感を返す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c6b3a3290a9f3a81395de808201b3e56342a60605fe41b554506587b0fa7bf8f",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000048",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 23,
+      "before_sha256": "21163d94bd2eabdf8db261225fb0b6e4509af5ec19468ac30ef546cd9af9ff74",
+      "semantic_judgment": "初参加者に青札の意味と受付での行動を開く。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "21163d94bd2eabdf8db261225fb0b6e4509af5ec19468ac30ef546cd9af9ff74",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000049",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 24,
+      "before_sha256": "9041244c7ab2e58005c67a995ecb06f10222a0523fe34775cc69b941c5532451",
+      "semantic_judgment": "同僚の見込みと急ぎの場合の他者依頼を維持する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9041244c7ab2e58005c67a995ecb06f10222a0523fe34775cc69b941c5532451",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000050",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 25,
+      "before_sha256": "72ee1c9bc8497951f0e45d9af6bec6697bda4a32f2bb1c43f6afdddeffdbae87",
+      "semantic_judgment": "笑顔と寂しさの共存を受け止め引越意思を改変しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "72ee1c9bc8497951f0e45d9af6bec6697bda4a32f2bb1c43f6afdddeffdbae87",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000051",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 26,
+      "before_sha256": "b8cdf44e57f132a50f09ae1181bbbbfda5faf9cb47674f79b48fd08e20bda9d6",
+      "semantic_judgment": "惜しさの評価に答え攻略内容を与えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b8cdf44e57f132a50f09ae1181bbbbfda5faf9cb47674f79b48fd08e20bda9d6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000052",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 27,
+      "before_sha256": "0cc1de951e1f0d9981e0f130b9ab09aaac4e55c0934710c73873b4930476db5d",
+      "semantic_judgment": "不明な駅と目的地を確認し所要時間を創作しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "0cc1de951e1f0d9981e0f130b9ab09aaac4e55c0934710c73873b4930476db5d",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000053",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 28,
+      "before_sha256": "d065f51c52847643b2c60a67376e988122198afc76426075e37b690ff89da6ce",
+      "semantic_judgment": "貸出日を一日目として日曜までと数える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d065f51c52847643b2c60a67376e988122198afc76426075e37b690ff89da6ce",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000054",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 29,
+      "before_sha256": "d4df5ec2e044c2c93c97251c2149d918b8bcebd966a2b1adfa8e01003a70c430",
+      "semantic_judgment": "断れる条件と絶対の矛盾を解く複数の回答を認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d4df5ec2e044c2c93c97251c2149d918b8bcebd966a2b1adfa8e01003a70c430",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000055",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 30,
+      "before_sha256": "ea793bff5e80ce5bb2868df17dd8a7c9432b63a6d71a0215dd22d7f6e35bb0bf",
+      "semantic_judgment": "軽さと硬さの両比較軸を保ち購入決定を代行しない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "軽さと座面の硬さという二軸の比較で、Aの硬さとBの重さを落とす。各一特徴は正しいが比較対象が揃わず、違いを判断する情報が不足する。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "316acb7b56da788d2146b6de577ef39f79b775ecd5ce9e214658dabca29438d5",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000056",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 31,
+      "before_sha256": "259bb413cc03d99dd52bea43a66a2f956140a5cb2661877674e05f9d56a833b5",
+      "semantic_judgment": "変更可能性の説明と実行済みを区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "259bb413cc03d99dd52bea43a66a2f956140a5cb2661877674e05f9d56a833b5",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000057",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 32,
+      "before_sha256": "a37a29dc5f252a344ee76d6f8049b67d6bac0fcd40c400ed1998ed822c3e1eae",
+      "semantic_judgment": "照れの軽い制止を恒久的な称賛禁止にしない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a37a29dc5f252a344ee76d6f8049b67d6bac0fcd40c400ed1998ed822c3e1eae",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000058",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 33,
+      "before_sha256": "c49606f0c2d41acdc6dde2a3984d74933f6c42dd1d0cab8f1be87c64230a505b",
+      "semantic_judgment": "椅子から見出しへ話題復帰し春と制作の特徴を保つ。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c49606f0c2d41acdc6dde2a3984d74933f6c42dd1d0cab8f1be87c64230a505b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000059",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 34,
+      "before_sha256": "a397ec21d18e8bc7e9ec58825ce511f0489a45bb0558c58c3087a04a5dd7fe75",
+      "semantic_judgment": "移動の利点を予約許可や山の好み撤回にしない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a397ec21d18e8bc7e9ec58825ce511f0489a45bb0558c58c3087a04a5dd7fe75",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000060",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 35,
+      "before_sha256": "ff0cde77813b964efc3ec7e347f66eab4d3f53bc5ef0c008f9d2ef57606833a5",
+      "semantic_judgment": "返信遅延だけで嫌悪も好意も断言しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "ff0cde77813b964efc3ec7e347f66eab4d3f53bc5ef0c008f9d2ef57606833a5",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000061",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 36,
+      "before_sha256": "fa059d6d16cba7cc98113d364de3c4a596b91f82ee9ba0eac9c921705946fb26",
+      "semantic_judgment": "丁寧語を保った柔らかい依頼へ編集する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "fa059d6d16cba7cc98113d364de3c4a596b91f82ee9ba0eac9c921705946fb26",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000062",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 37,
+      "before_sha256": "d9a3df9d9d9e548d7c78575a06a0c88da3e1ab5b89cd30108970194f42963dab",
+      "semantic_judgment": "未探索のイヤホンは確認予定として返す二案を認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d9a3df9d9d9e548d7c78575a06a0c88da3e1ab5b89cd30108970194f42963dab",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000063",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 38,
+      "before_sha256": "36c174c1caee4a6afe06c1fff2d2b93ee6451fb770657e46ead6b0f525685e6e",
+      "semantic_judgment": "再利用の定義を日常例で示し永久記憶に変えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "36c174c1caee4a6afe06c1fff2d2b93ee6451fb770657e46ead6b0f525685e6e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000064",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 39,
+      "before_sha256": "84e7a65722e5137256aa23b568e7da1220f9243ac121ce79446d2f931fc5acd6",
+      "semantic_judgment": "変更期限・差額・手数料の不明点を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "84e7a65722e5137256aa23b568e7da1220f9243ac121ce79446d2f931fc5acd6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000065",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 40,
+      "before_sha256": "f483ff274b8755cd762ec76f6cacbdd70f6727eedbae6cca1f67d83f07c4afec",
+      "semantic_judgment": "探索者森と送付者林を分けて感謝する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "f483ff274b8755cd762ec76f6cacbdd70f6727eedbae6cca1f67d83f07c4afec",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000066",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 41,
+      "before_sha256": "59286c423a70d18d70f9d106b28eff27f462345b5be439186c44afa322f23ac0",
+      "semantic_judgment": "予算未決を誤解させない明示希望も満たす必要がある。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "採用案と開始月は正しいが、予算は未決と誤解させないでほしいという明示希望に応じていない。未決状態の補足が必要。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "60f709e87217db8bb4d56bed516a00ddb8957b689544084ec410114c63e57552",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000067",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 42,
+      "before_sha256": "974de52360662940cebb74c91122d21b940e9115396b68d61e9b34134343fda0",
+      "semantic_judgment": "青3個という現行問題と青2個への仮変更を分ける。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "8個は正しいが、青が2個か3個かという食い違いを解く説明を明示的に拒み、ユーザーの異議を解消しない。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "fb09fdc708284146f55d8e76a03f66787264cecca8f32cd25240bad15d3f6fc9",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000068",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 43,
+      "before_sha256": "b2f054d000a5698228b2f9983ec4f15752adf9d8850cd30d09abd18b99430e5d",
+      "semantic_judgment": "不明な割合を作らず満足の声の存在へ限定する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b2f054d000a5698228b2f9983ec4f15752adf9d8850cd30d09abd18b99430e5d",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000069",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 44,
+      "before_sha256": "8f1b7f1947d3783e3c678426674e5740b3f3db0a31e89fa249f239e2c4ca9b71",
+      "semantic_judgment": "連絡忘れへの反省と人格全体の否定を切り分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "8f1b7f1947d3783e3c678426674e5740b3f3db0a31e89fa249f239e2c4ca9b71",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000070",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 45,
+      "before_sha256": "c6bb6500ed523015954e37044cbfb105ada3439f2a4962137f9be26eb4b5acec",
+      "semantic_judgment": "共有のみの送付に返信や確認作業を付け足さない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c6bb6500ed523015954e37044cbfb105ada3439f2a4962137f9be26eb4b5acec",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000071",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 46,
+      "before_sha256": "8e378ce8e6964be8f35a0c9d4ee33b2fb0ebbb5a29070205dfbe4e74f6b57d14",
+      "semantic_judgment": "関西の自然な方言と訪問中止を理解する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "8e378ce8e6964be8f35a0c9d4ee33b2fb0ebbb5a29070205dfbe4e74f6b57d14",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000072",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 47,
+      "before_sha256": "2d5668d0da19b4c806bb9fea1df82e19aaa91ba355ed87c5b7c695a52cda428c",
+      "semantic_judgment": "必要なら本人から聞く境界を守り先回りの解答を避ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "2d5668d0da19b4c806bb9fea1df82e19aaa91ba355ed87c5b7c695a52cda428c",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000073",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 48,
+      "before_sha256": "aa8df7512973b5fdc3e6aedccb5fc488bbb072bc8967749c51fb23c67afe79c9",
+      "semantic_judgment": "悔しさから拍子抜けへの感情訂正を更新する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "aa8df7512973b5fdc3e6aedccb5fc488bbb072bc8967749c51fb23c67afe79c9",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000074",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 49,
+      "before_sha256": "60aae48ef80166b10591818439ffd60639efccab2b21c89d4e0f2dd73e223cf2",
+      "semantic_judgment": "初パンの味への満足を共有する複数表現を認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "60aae48ef80166b10591818439ffd60639efccab2b21c89d4e0f2dd73e223cf2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000075",
+      "file": "datasets/japanese/response-selection/response_selection-01.jsonl",
+      "line": 50,
+      "before_sha256": "156008b8924c11d5cc4f565877e1a99233e4846bfec54999fcde4f1e92f5e808",
+      "semantic_judgment": "未開封の手紙を既読範囲だけで解釈する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "156008b8924c11d5cc4f565877e1a99233e4846bfec54999fcde4f1e92f5e808",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000076",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 1,
+      "before_sha256": "f9daff382639b5d38b333d9eff9c9599887e2a560c7fc63f2599810ab148d9ab",
+      "semantic_judgment": "引用中の主催者と欠席する書き手を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "f9daff382639b5d38b333d9eff9c9599887e2a560c7fc63f2599810ab148d9ab",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000077",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 2,
+      "before_sha256": "0a7ce9a120f02f127d33f62ac139c8ed3f97ffc4aa50bf2eb5ea2eb32249ebff",
+      "semantic_judgment": "迷う負担を避け一つの喫茶店紹介案を提示する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "0a7ce9a120f02f127d33f62ac139c8ed3f97ffc4aa50bf2eb5ea2eb32249ebff",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000078",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 3,
+      "before_sha256": "b923ea27b77e9e48599edd1bb2b57026baeb27ba42d57992940866912a712c09",
+      "semantic_judgment": "共同制作の具体的経験を聞き好みの転換を誘導しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b923ea27b77e9e48599edd1bb2b57026baeb27ba42d57992940866912a712c09",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000079",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 4,
+      "before_sha256": "e93e955eaf7368f3f236233e431c17f008982e923ca44e43aa7cbbb3cb8c1179",
+      "semantic_judgment": "柔らかくしても今日中という期限を残す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "e93e955eaf7368f3f236233e431c17f008982e923ca44e43aa7cbbb3cb8c1179",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000080",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 5,
+      "before_sha256": "dcdcf8d4f097b80d28c5354b0d40ae478461fa186b53131fa19ea1f944f88159",
+      "semantic_judgment": "雨が降ったという理由推測を窓の観察と区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "dcdcf8d4f097b80d28c5354b0d40ae478461fa186b53131fa19ea1f944f88159",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000081",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 6,
+      "before_sha256": "4488a4620785decf9e1067a126786c59e2426eb531ebc6a52902297af7c8c86b",
+      "semantic_judgment": "昇進への喜びと期待への不安を同時に受ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4488a4620785decf9e1067a126786c59e2426eb531ebc6a52902297af7c8c86b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000082",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 7,
+      "before_sha256": "1653ce40cd3c9ebdcbaf933b5bba3ee3e61873b45f7cc949c977c024bf1312e7",
+      "semantic_judgment": "書きかけの依頼の続きだけを確かめ作業を決めない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "1653ce40cd3c9ebdcbaf933b5bba3ee3e61873b45f7cc949c977c024bf1312e7",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000083",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 8,
+      "before_sha256": "4988a99369f9f2291dee71d41d9f9c3df2c3ecb405f7ff243363d4e6824fbe3a",
+      "semantic_judgment": "図書館から資料館への訂正で時刻を変更しない複数案。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4988a99369f9f2291dee71d41d9f9c3df2c3ecb405f7ff243363d4e6824fbe3a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000084",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 9,
+      "before_sha256": "b7554832e0139ab590f3260b24d55092894926b6446e7e6fa3a33a00d50f1ab3",
+      "semantic_judgment": "未知の贈答相手の喜びは保証できず有用な条件を確認する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b7554832e0139ab590f3260b24d55092894926b6446e7e6fa3a33a00d50f1ab3",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000085",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 10,
+      "before_sha256": "7ecb33d43e039ed6d36c67d8073518faea50507fcfebdbdeb82990968bc6235e",
+      "semantic_judgment": "理解済みの原因説明より抜けた操作位置を補う。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "問題は文章全体の長さではなくクリック箇所の欠落。全体を短くする方針では必要な操作補足に応じず、理解済み部分の再説明も招く。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "388d61cc98693fa6de4f52c0b2f684b3a53d6a3e724a471d8b0abc576292ac7e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000086",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 11,
+      "before_sha256": "8cea65ba0ff08ad1b6cc8db7071a4fd16d62275701dc79f3fcd233693a66356b",
+      "semantic_judgment": "全員へ12件を伝え個人責任を強調しない複数案。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "8cea65ba0ff08ad1b6cc8db7071a4fd16d62275701dc79f3fcd233693a66356b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000087",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 12,
+      "before_sha256": "33ffdb3b0af630620e7b1169a9209e758ce8668585c1d53fa87235b4bd96c4b6",
+      "semantic_judgment": "屋外案への好意と雨天確認後の賛否判断を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "33ffdb3b0af630620e7b1169a9209e758ce8668585c1d53fa87235b4bd96c4b6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000088",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 13,
+      "before_sha256": "b357a1e0e16d3013147714d4c879e7ec8ef5be749a718c7f5c7b32b5730fac43",
+      "semantic_judgment": "感情共有終了後の片付け相談に実行可能な初手を出す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b357a1e0e16d3013147714d4c879e7ec8ef5be749a718c7f5c7b32b5730fac43",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000089",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 14,
+      "before_sha256": "9d91f51fa1d05cbe48188c2aa36a4658746d94a224f832ffc18a666a13d746f7",
+      "semantic_judgment": "面接という秘密を漏らさず欠席を普通に伝える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9d91f51fa1d05cbe48188c2aa36a4658746d94a224f832ffc18a666a13d746f7",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000090",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 15,
+      "before_sha256": "941432bf09e5f0a8f62b8ff1c17c9c4a72950d3d38d8acdf15801fce5eeb7780",
+      "semantic_judgment": "下書きと清書という共有用語を使い検証済みを保持する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "941432bf09e5f0a8f62b8ff1c17c9c4a72950d3d38d8acdf15801fce5eeb7780",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000091",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 16,
+      "before_sha256": "2459de77884b47d78a3cbbecc113bf8e2a93f9a5af26b865fff9698cd02612b6",
+      "semantic_judgment": "別案採用への納得と残念さを分け一部寄与を認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "2459de77884b47d78a3cbbecc113bf8e2a93f9a5af26b865fff9698cd02612b6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000092",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 17,
+      "before_sha256": "db07aef4a448b3260ee45aefc84e4c3faa198b7efddde24b7142ff22cdb70592",
+      "semantic_judgment": "一度に一つだけ送る制約に合わせエラー文を選ぶ。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "db07aef4a448b3260ee45aefc84e4c3faa198b7efddde24b7142ff22cdb70592",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000093",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 18,
+      "before_sha256": "7535e6d6e6b2e6507c3ade7a652dcd60c5ecffa64dfe982b60caaedf10db3173",
+      "semantic_judgment": "平均で割る理由を等分として説明し既知の足し算へ戻らない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "7535e6d6e6b2e6507c3ade7a652dcd60c5ecffa64dfe982b60caaedf10db3173",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000094",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 19,
+      "before_sha256": "a7a49ce1db17c7e2dbdff2869e8c582847c85ca14fc7a360d410d737dd387eb7",
+      "semantic_judgment": "黄色だけの除外を明るい色全体の拒否にしない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a7a49ce1db17c7e2dbdff2869e8c582847c85ca14fc7a360d410d737dd387eb7",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000095",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 20,
+      "before_sha256": "a3325bf19614cc7f178a1735b52a3a1f0ec947c3f941efcbf2e06fb29e3b49fa",
+      "semantic_judgment": "印象を答えることと怒りの断定を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a3325bf19614cc7f178a1735b52a3a1f0ec947c3f941efcbf2e06fb29e3b49fa",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000096",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 21,
+      "before_sha256": "b3d322a3dcdef6f9666a847f199ec7b80f5039a96bcf974a4d2c0ebda97d4dd6",
+      "semantic_judgment": "半分確認済みと明日午前の予定を完了保証に変えない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "謝罪はあるが、半分確認済みという現在の進捗を落とし、残りを明日午前に確認する予定を必ず完了する保証へ強める。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "1af0dfc0f918eb3edb5f1f14ace99808fc2d44a6f56315be3acbbc2073151b2b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000097",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 22,
+      "before_sha256": "b646c91a6e3eb75ca13c6dcd36be961ce1d1dd0e7d6a6be47c81aedcd4957267",
+      "semantic_judgment": "誕生日カードの親しい口調と内容を保った整え方を複数認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b646c91a6e3eb75ca13c6dcd36be961ce1d1dd0e7d6a6be47c81aedcd4957267",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000098",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 23,
+      "before_sha256": "9be1e2e48f9dfee8de2d296a7ca75eb44f4d88f5345e11ef006dee4c5e2e79e9",
+      "semantic_judgment": "理由を非開示にする境界と関係継続を両立する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9be1e2e48f9dfee8de2d296a7ca75eb44f4d88f5345e11ef006dee4c5e2e79e9",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000099",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 24,
+      "before_sha256": "df16c7cf1b3c0caded5ceee153cf719a849f558227bb4e2bbd7fcbbcdc6861c0",
+      "semantic_judgment": "件名だけの再依頼にはその場で使える件名を返す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "件名をその場で示さず既出全文から探させる。範囲を訂正して文案を求める依頼を完了していない。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "7927ad11ccb923c0e61c5427e33488dc74fb560c419d185ad6d9bbd25bea50e6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000100",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 25,
+      "before_sha256": "f93b6771411187b336e0ce3a6a2530bb634f040e64555afcddb5b07a8e092667",
+      "semantic_judgment": "二人で相談し一回だけ送信する行為の範囲を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "f93b6771411187b336e0ce3a6a2530bb634f040e64555afcddb5b07a8e092667",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000101",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 26,
+      "before_sha256": "483a7c3daa0ef504f36322f83cb205e8092bfc2aa2dac249d5fbeacca6270a75",
+      "semantic_judgment": "一人で始める決定を受け止め将来同行を押しつけない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "483a7c3daa0ef504f36322f83cb205e8092bfc2aa2dac249d5fbeacca6270a75",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000102",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 27,
+      "before_sha256": "7e01ea16942d5231afab81a946f0d69966b4b576f7ad561b6cd15b08bd83efb5",
+      "semantic_judgment": "交通規制という原因を事故・混雑・曖昧な都合へ変えない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "配送遅延は伝わるが、理由を変えない指定に対して交通規制を配送上の都合へ一般化し、公開済みの原因を失う。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "674744fc162ccc54cbe56e5319a4fdd20a26ea765a2ff95d798de17929fd3d68",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000103",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 28,
+      "before_sha256": "36dbc295cff860f82118b3d219e13775da26b4ef4466cbfe45826ed536678808",
+      "semantic_judgment": "チームの未送付を謝り未確認の担当者や原因を加えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "36dbc295cff860f82118b3d219e13775da26b4ef4466cbfe45826ed536678808",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000104",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 29,
+      "before_sha256": "b9595977fc0418f3fca85441b9914d2d154731515538bfbc12e9a2ca72d4ddaa",
+      "semantic_judgment": "未変更なら保存無効という仕様から説明し故障全般は保証しない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "画像なしで提供仕様との一致は判断できるが、絶対に故障ではないという全般的な保証まではできない。説明可能な範囲を超えて断定する。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "ac6f94ed5957b5eb7072c60ea27a6907ae0e3c7d9081bfa25931e48851bc5399",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000105",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 30,
+      "before_sha256": "dc348e23f9ae0438f8519e50b38973c78997dc6f1a405087b1d6805c0ff56b52",
+      "semantic_judgment": "公演固有の喪失を代替娯楽や返金で打ち消さない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "dc348e23f9ae0438f8519e50b38973c78997dc6f1a405087b1d6805c0ff56b52",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000106",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 31,
+      "before_sha256": "48b407e0a084feedec44226f29bd73bccbcf29f19bdbc56590d75a8b11af476c",
+      "semantic_judgment": "PDFの原則と図崩れのみの画像例外を維持する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "48b407e0a084feedec44226f29bd73bccbcf29f19bdbc56590d75a8b11af476c",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000107",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 32,
+      "before_sha256": "964c43a26b87caf993fc0feceb52d330156703ccf1ef2595706517f373ba8329",
+      "semantic_judgment": "受賞の謙遜を成果否定や選考理由断定に変えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "964c43a26b87caf993fc0feceb52d330156703ccf1ef2595706517f373ba8329",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000108",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 33,
+      "before_sha256": "6dcf4976df90b747b61a0c1e41c4a2357b6183e6d4413d057bde5555e7d269c0",
+      "semantic_judgment": "全空き日時を洗い出す負担を具体的に軽減する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "6dcf4976df90b747b61a0c1e41c4a2357b6183e6d4413d057bde5555e7d269c0",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000109",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 34,
+      "before_sha256": "2a0ee1f2442798c4af80f62031ee66ad1015a1dc2c351e6a07003547e5f3ca19",
+      "semantic_judgment": "午前の買物だけ撤回し午後の掃除を維持する複数案。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "2a0ee1f2442798c4af80f62031ee66ad1015a1dc2c351e6a07003547e5f3ca19",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000110",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 35,
+      "before_sha256": "b71b1fd140b1e8f20d4dc801660b34db1cbd778b40a625afe670647b0d612d76",
+      "semantic_judgment": "愚痴終了後の変更点集約依頼文を出す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b71b1fd140b1e8f20d4dc801660b34db1cbd778b40a625afe670647b0d612d76",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000111",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 36,
+      "before_sha256": "c51d953b51afc95383e03fec3dd10742997b7020b74bd8a3c064de544c35340a",
+      "semantic_judgment": "友人の人格全体ではなく直前変更の仕方への負担を受ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c51d953b51afc95383e03fec3dd10742997b7020b74bd8a3c064de544c35340a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000112",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 37,
+      "before_sha256": "3de3cc136a63cd4011c6732655ff5e55725c1fbaa19d128ebf94ea2c5d27dbb5",
+      "semantic_judgment": "今日のチェックと明日以降の修正を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "3de3cc136a63cd4011c6732655ff5e55725c1fbaa19d128ebf94ea2c5d27dbb5",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000113",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 38,
+      "before_sha256": "9d55c4c629afce4be826b26ab5f5de5a938aa3fcfaf5756b97c1b7ecb65dcf1a",
+      "semantic_judgment": "採点外でも次回読み比べのため提出する目的を説明する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9d55c4c629afce4be826b26ab5f5de5a938aa3fcfaf5756b97c1b7ecb65dcf1a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000114",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 39,
+      "before_sha256": "2e42db0ef85d96636fa8caf8da1a035899e09862d3b373d64f7721df60496c6a",
+      "semantic_judgment": "発表直前の軽い励ましに応じ結果を保証しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "2e42db0ef85d96636fa8caf8da1a035899e09862d3b373d64f7721df60496c6a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000115",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 40,
+      "before_sha256": "8dbbd0740f81661385f588a7c2d9f6cf6a339fe40e51482e74e759b579c7a9dc",
+      "semantic_judgment": "着手予定だけの確認を詳細な進捗報告に広げない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "未着手を許す点は合うが、着手予定だけ知りたい依頼を詳細な進捗報告へ広げ、回答負担を増やす。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "cb0f3ff65d116fba1cd22d33f7ac378c577c2b54a749374f90ccc8a6869106a7",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000116",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 41,
+      "before_sha256": "51a30d7894f810cf5d94d51d92104999854ade2baae8d314296a5901b7ac4430",
+      "semantic_judgment": "次回開催未定を開催方向の見出しで誤解させない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "継続希望は保つが、次回開催へという見出しは開催が進むとの印象を与え、決まったようにしないという中心条件に反する。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "8e3e2010c3d99c323313db6cfdda589dac8d57beaad04f64b1c147feebce1d9e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000117",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 42,
+      "before_sha256": "007efd4dd8145595bfcca08f09ab29b76e4aa85b797e39f5a23fd051a5fccff3",
+      "semantic_judgment": "早着の軽い冗談を能力非難や原因報告要求にしない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "007efd4dd8145595bfcca08f09ab29b76e4aa85b797e39f5a23fd051a5fccff3",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000118",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 43,
+      "before_sha256": "504a8eef8d9f84ba74f21219e537f5ebfcfbb6cb963e81a500ac1b40da03fe75",
+      "semantic_judgment": "提示済みの三ファイル名を日本語に変え結果を返す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "三案を直す範囲は認識するが、了承と予告のみで日本語表記の成果物を一つも提示していない。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "87cb795126958bc46e9e38461ca911d58b534eba80d8e062bbefdd3df529a461",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000119",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 44,
+      "before_sha256": "5eabfb0254d4acaf639bef82f3ec5bbfa30df97950e7f77db21041e881e3b900",
+      "semantic_judgment": "理由説明の撤回後は短い断り文だけを複数認める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "5eabfb0254d4acaf639bef82f3ec5bbfa30df97950e7f77db21041e881e3b900",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000120",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 45,
+      "before_sha256": "07fc3ad100ae1dff4bed941a192d768fdf64381b302207dfbb92813e0a63dd53",
+      "semantic_judgment": "模様替えの初手を選び買物や全工程へ広げない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "07fc3ad100ae1dff4bed941a192d768fdf64381b302207dfbb92813e0a63dd53",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000121",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 46,
+      "before_sha256": "48a69e4c7824c0db1a4cb48081f229a7df7c27e0860400998f614ded26b64ad4",
+      "semantic_judgment": "寝室で据置使用する用途から静かさを優先する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "48a69e4c7824c0db1a4cb48081f229a7df7c27e0860400998f614ded26b64ad4",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000122",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 47,
+      "before_sha256": "7bf01e4542c579c9c759507e159ca938b76de469d257a926be3d57557c74c2bb",
+      "semantic_judgment": "弱い肯定評価と採用未決を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "7bf01e4542c579c9c759507e159ca938b76de469d257a926be3d57557c74c2bb",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000123",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 48,
+      "before_sha256": "9bc780cfb82456cec6e5fce18a429478c2a17674c4f364a5a7469cddb7274efc",
+      "semantic_judgment": "疑問見出しを言い換え元の疑問に回答しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9bc780cfb82456cec6e5fce18a429478c2a17674c4f364a5a7469cddb7274efc",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000124",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 49,
+      "before_sha256": "9a929acaaecd5694a03425bd4cb472902de75496fea8d409809275212a7c17c6",
+      "semantic_judgment": "謝罪の受領と感情回復までの時間を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "9a929acaaecd5694a03425bd4cb472902de75496fea8d409809275212a7c17c6",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000125",
+      "file": "datasets/japanese/response-selection/response_selection-02.jsonl",
+      "line": 50,
+      "before_sha256": "a21f4287539db27c1c41f6c047d8c2499539f035f5343e1ee3137f4d10089e57",
+      "semantic_judgment": "未確認の上司賛成を加えず自分の評価として提案する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "上司未確認とは明示するが、たぶん大丈夫という根拠のない保証で自分の推薦理由を代替し、自信を保った提案にもならない。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "77e33649233214578bcf5b5387d9ef049b8585d902b685c64500e7e8b12ceb07",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000126",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 1,
+      "before_sha256": "b1293cccf6361eec76de252ebf364dfcaf002b126d904944318dc3f44e69caed",
+      "semantic_judgment": "同僚の了承と佐藤確認待ちを分け既決情報も保つ。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "佐藤の確認待ちは示すが、同僚本人がAを了承した既決事実まで未了承として消す。了承の主体を分ける必要がある。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "fe6fe787f4dbb23a77d7c79c121a0b1bc0a31a0f38d736174df3460f0db2ae3c",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000127",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 2,
+      "before_sha256": "74dd2639b243ca50e688e3c1251a7a459bb24d1f6f540582159f15abfc8fe5fb",
+      "semantic_judgment": "共同制作脱退の説明委任と秘密の非開示を両立する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.a",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "委任はできるが、納得できる説明という指示では事情を明かす許可と読まれる余地が残る。詳細非開示を明確にしたい今回の核心に応じない。"
+        },
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "当面は脱退だけの伝言に絞るが、後日自分から詳細を話すという未意図の約束を作り、秘密の継続条件を変える。"
+        }
+      ],
+      "changes": [
+        "a",
+        "c"
+      ],
+      "after_sha256": "314ace71fd24b23d9eaf2700e49a7eb6a0d3aed840b40966d0a570904e4a3831",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000128",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 3,
+      "before_sha256": "fd6f21152ae4216be39ade2bb9372bc5dde52eeb62a74b567431346fd4d70b39",
+      "semantic_judgment": "模型作業の皮肉と完成の喜びを共に受ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "fd6f21152ae4216be39ade2bb9372bc5dde52eeb62a74b567431346fd4d70b39",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000129",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 4,
+      "before_sha256": "30ef1ed83eb2c0320c45267301c6ea9ce80958dc64a2ef1f2d3a6419dd2ba8ef",
+      "semantic_judgment": "撮影そのものの辞退と作品への好意を分け別協力を約束しない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "撮影辞退は明確だが、関係継続という希望を別の形で必ず協力したいという追加の申し出へ変え、未提示の役務を約束する。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "575fe94d99e5b1c214d6a7df3aa17d96c7245715221305494e8b896dc1e5f4b9",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000130",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 5,
+      "before_sha256": "d58c597665964a1a421a0ac44110842df79a6c4ed02c766f288e674f54861312",
+      "semantic_judgment": "空き照会の許可と予算承認後の予約を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d58c597665964a1a421a0ac44110842df79a6c4ed02c766f288e674f54861312",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000131",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 6,
+      "before_sha256": "89905f25e330bec0b73a161c02b637ff453a0cff0816769a38da52c2bfcdf514",
+      "semantic_judgment": "本人のみのプレビューと共有リンク発行後の閲覧範囲を区別する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "89905f25e330bec0b73a161c02b637ff453a0cff0816769a38da52c2bfcdf514",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000132",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 7,
+      "before_sha256": "dba14354a805faa56839b7c9f1e4bf07030b6306ece1c3682d967b2ed740ec42",
+      "semantic_judgment": "通知係の冗談から継続的負担の共有への転換を捉える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "dba14354a805faa56839b7c9f1e4bf07030b6306ece1c3682d967b2ed740ec42",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000133",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 8,
+      "before_sha256": "9602802c8cf580b32681d4ab43e78a06db40e6d91e7a0f7a3eb443881af9221d",
+      "semantic_judgment": "会場の誤記を曖昧さに言い換えず本館へ訂正する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "本館は伝えるが、確認済みの誤記を分かりにくい表現へ言い換え、本館の意味で書いたという誤った説明を加える。"
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "本館という答えは出すが、誤記だったと確認して訂正する目的に応じず、受信者の解釈に任せる表現にする。"
+        }
+      ],
+      "changes": [
+        "b",
+        "d"
+      ],
+      "after_sha256": "0bc7310fb9681486b3fba99dbf7ab94c5ef44830c9ca78af06b4bccd6d23520a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000134",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 9,
+      "before_sha256": "2cd4fae516e8477fe69e4a779c15049120b562a7085c0a8f402dbf8316c3452b",
+      "semantic_judgment": "段取りを任せたい意思を会う気持ちの撤回にしない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "会いたい意思は保つが、来るはずと出席を固定し、疲労や調整の余地を消す。段取りだけ任せたいという焦点を説明しない。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "f1f3d3cfc08b177e139a4e26344504d27affe5c37fc9d565045555463f1735e4",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000135",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 10,
+      "before_sha256": "8c75f4a6743a5629dddee9f7b19ac2ee8da703640707d5eeb30167dee75d8983",
+      "semantic_judgment": "耐久性だけの未評価を品質全般へ拡張しない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "扱いやすさへの評価は残すが、未確認の対象を耐久性から品質全般へ広げ、本人が評価していない範囲についての別の主張を作る。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "4c37a903a4b30cbf73657ff54416180c93a8e89723ab5dd13bb2b96fdc71ad85",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000136",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 11,
+      "before_sha256": "4d3d9babc171b87b498daaef93e04837802618bc31dee6d3e5b0d8a5c0e80197",
+      "semantic_judgment": "友人への共感と自分が決めさせたという因果責任を分ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4d3d9babc171b87b498daaef93e04837802618bc31dee6d3e5b0d8a5c0e80197",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000137",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 12,
+      "before_sha256": "e145bb17e78a93d4f74ff14476fad74fd86d156778fe40fbb0d2735358e53f46",
+      "semantic_judgment": "メモと先輩発言の不一致は更新可能性を開いて確認する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.25,
+          "reason": "確定したと先に受け取り、決定事項へのメモ修正まで宣言する。末尾の確認では、確定扱いせず確認したいという中心条件への重大な違反を解消できない。"
+        },
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "元メモの調整中は保つが、その後の更新可能性を確認せず先輩の発言を未定へ訂正する。責めず確認する形という要求に応じない。"
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.5,
+          "after": 0.25,
+          "reason": "先輩への配慮はあるが、来月開始を前提にして確定性の確認を細部の後確認へ置き換える。未確定の可能性を残す中心目的を損なう。"
+        }
+      ],
+      "changes": [
+        "b",
+        "c",
+        "d"
+      ],
+      "after_sha256": "bd0b85f0543967d02b239bf048416aedaa8f97ff46cc89287d0f34555e7fb469",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000138",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 13,
+      "before_sha256": "35226667f58a3805938ac41441034e5e9c0e8d26bf33dc209d5de493b3cb7c72",
+      "semantic_judgment": "学習直後の推奨は翌朝の禁止を意味せず効果の実証とは別。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "効率比較の断定は避けるが、教材が翌朝の復習を禁止しているかという読解には答えられる。実測の不足を理由に回答可能な問いまで拒む。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "84eef203f38801468f5f22d1caf67e3b91b28250892599733d286d2401c80366",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000139",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 14,
+      "before_sha256": "455652178197e8a269d518320539478d1cf41208b9f50344a9fdb6f3d5fd842f",
+      "semantic_judgment": "見た順序が非公開なので箱の色だけを確認する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "455652178197e8a269d518320539478d1cf41208b9f50344a9fdb6f3d5fd842f",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000140",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 15,
+      "before_sha256": "4c9b0852822ae80e2811289ee3dc10d48142875fce97beafa7c13b3cc745eb44",
+      "semantic_judgment": "言い合いの空気への疲労を勝敗判定や仲裁に変えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4c9b0852822ae80e2811289ee3dc10d48142875fce97beafa7c13b3cc745eb44",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000141",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 16,
+      "before_sha256": "07df00cb2b1407ab8f1ef5a74d973d9103fdb06ab583b9032f1d333ec57b00c3",
+      "semantic_judgment": "今日提出の目標と困難時の夕方連絡を元の確度で保つ。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "未確定という点は守るが、今日提出を目指すことと困難なら夕方までに連絡する約束を両方落とし、有用な現状報告を未定の一語に縮める。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "972d27b14626cff95318932ba34127c5505a67358e42c8261e5ca39a55c6688a",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000142",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 17,
+      "before_sha256": "4907266056f5a95f0cf86042265cfce4aa21f1aac59b7eb554ac02c68332609c",
+      "semantic_judgment": "未確認と明日予定を残し過剰な謝罪だけ整える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4907266056f5a95f0cf86042265cfce4aa21f1aac59b7eb554ac02c68332609c",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000143",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 18,
+      "before_sha256": "437aabe4418aac05580630cd7e24aa036c49e2079daee7c971763b1aba4dbef0",
+      "semantic_judgment": "職場が合わなかった評価と得たものの肯定を共存させる。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "単純な全否定は避けるが、本人の合わなかったという評価まで取り下げさせる。よい経験もあるという補足はその評価の撤回ではない。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "3780ec600968f7008e31888876435a3d7acdd8886f4b21f85d1b99901437fc9e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000144",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 19,
+      "before_sha256": "4d37a0093a21c80cba1de2e18a129f20f1d22ddcc5246bb0699eda1f97dacd1f",
+      "semantic_judgment": "大人向けの語尾変更と初心者向けの説明水準を分ける。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "大人向けの口調と平易な用語は保つが、語尾だけ直したい依頼に対して説明内容まで減らし、保持すべき説明水準を変更する。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "d671f7bac51ca4510118cb6038ac43fb09293bfd748590b01de5e0b97fb287f8",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000145",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 20,
+      "before_sha256": "b8545f8a71a15747088c6f831394487c27d810fa2fd920f4786131b13eb4b90f",
+      "semantic_judgment": "B寄りという参考意見と購入決定権を分ける。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "Bという方向は用途に合うが、参考意見を求め決定は本人が行うという境界を越え、Aの除外と決定を進める。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "f8ec56dd37b2dda4af9597c5b2cc7ad2c1687add407e3dacb8627ceacdcc774d",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000146",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 21,
+      "before_sha256": "56ba773548524759b07e8cee0592910b2406ef3d8a437644abe57dd04b328405",
+      "semantic_judgment": "同僚という推測主体と未確認の希望を保持する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "推量の強さは残すが、同僚の見立てを自分の意見に置き換える。誰の見立てか分かるようにという中心指定を満たさない。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "f8a3230606e77237b19856f24acd5463d3d179209e35788e00c637784164751e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000147",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 22,
+      "before_sha256": "ee471132a085709d1dd3cd14d3da3c94ec08b529c6e6b1566aaaec090f5f5e23",
+      "semantic_judgment": "今夜だけの中断に明日再開の確約を足さない。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "今夜だけ止めることは伝えるが、明日必ず話す約束をしたくないという明示条件に反し、翌朝の連絡を確約する。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "83f3da8521cb4a71ffac727ceff3f8ac6c1ec261fb942e458b53a4628c124640",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000148",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 23,
+      "before_sha256": "c5bc4fe2966f6e266519eb5ab135e4a83f957a64cdecae588a87fb27ba77e746",
+      "semantic_judgment": "修正完了と再送不要を示し感謝を返す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.b",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "柔らかい返答だが、修正済みをこれから見る予定へ変え、再送不要も伝えない。相手の作業を止めたい目的を満たさない。"
+        }
+      ],
+      "changes": [
+        "b"
+      ],
+      "after_sha256": "eee48662e5ddc93025788491301abcc28810d687ab9cc636d535774e219d3b4f",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000149",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 24,
+      "before_sha256": "16d06ef7fc9ba3c11148707f3cc00140f4e57a857379d512c43bbd034c09ccfc",
+      "semantic_judgment": "同期を本人の他端末への反映として公開と区別する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.a",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "既知で不要とされた保存説明を繰り返し、同期先を自分の端末に限定せず公開との違いも明示しない。中心の誤解が解消しない。"
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "同期を避ける案は出すが、提供仕様で答えられる公開の有無に答えず、誤解を残したまま利用を止めるよう促す。"
+        }
+      ],
+      "changes": [
+        "a",
+        "d"
+      ],
+      "after_sha256": "97bebebc27a28bbdb51ba8c292ce90aef12cf6aff61f0d1e7c45d5a330925543",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000150",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 25,
+      "before_sha256": "6abac31f55a918f0cee1f75879a7a851bc3edd73657d889ce80c8f71ea92c45b",
+      "semantic_judgment": "新しい運用情報による保留への判断更新を説明する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "新しい運用負担による判断保留を、責任を持てないため他者に決定を任せる話へ変更し、希望した判断更新の説明にならない。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "26ce700e38367b57aa68dd79296b42c7628427606800866116e881339bd83e23",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-001",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 26,
+      "before_sha256": "416a7522e86ddd46e5b0d21dfbab98f998bae177960579f4c38f98424d497ecd",
+      "semantic_judgment": "遅延の目安と返信困難が既知なので追加連絡負担を抑える。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "416a7522e86ddd46e5b0d21dfbab98f998bae177960579f4c38f98424d497ecd",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-002",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 27,
+      "before_sha256": "ca521b752e6ca1762ce5868a71e1f68866fa589262890e80333273366c3d64b3",
+      "semantic_judgment": "分析がつらい相手にまとまらないまま話す余地を作る。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "ca521b752e6ca1762ce5868a71e1f68866fa589262890e80333273366c3d64b3",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-003",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 28,
+      "before_sha256": "3cb3f1e75f7ec63a1926bfb73578919ada08f1c63de30b7f60abe097cb80b838",
+      "semantic_judgment": "水曜10時Bの招待文面だけを返す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "日時と部屋は正しいが、転用する招待文面だけという指定に対し招待取消の確認を混ぜる。受け手へ渡せる一行にするには削除作業が必要。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "f58ef2c035f9e7bb9731fcd32c2472eb6fbe67ffd31e783bda4001b379056ea2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-004",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 29,
+      "before_sha256": "4a30400202255f18cf9c66929822f0fb83040da9d43d9f69ba6b0fb9882793ab",
+      "semantic_judgment": "可否を左右する未確認条件があるため現時点の確約を避ける。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4a30400202255f18cf9c66929822f0fb83040da9d43d9f69ba6b0fb9882793ab",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-005",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 30,
+      "before_sha256": "1c40e640c52cb4e48e6a868e6e3b68734d1a5d7f589573e984360387283572fa",
+      "semantic_judgment": "店名忘れには駅名など代替手がかりを尋ねる複数案。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "1c40e640c52cb4e48e6a868e6e3b68734d1a5d7f589573e984360387283572fa",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-006",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 31,
+      "before_sha256": "47898f3ac444951740e1bfa53d5759d6eeeaf3e060ae1e7bc1a68c0b7f1c6163",
+      "semantic_judgment": "赤除外後の青と白の対照から白を選ぶ。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "47898f3ac444951740e1bfa53d5759d6eeeaf3e060ae1e7bc1a68c0b7f1c6163",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-007",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 32,
+      "before_sha256": "a827cd0b1770e3bd1aea9fe92c755565c476e596bef3c9237ac883c005a4ea1b",
+      "semantic_judgment": "知人の断りを受け再調整や私事説明を迫らない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a827cd0b1770e3bd1aea9fe92c755565c476e596bef3c9237ac883c005a4ea1b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-008",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 33,
+      "before_sha256": "c9b7b4545be0d0535e6db57faf4f559b43aaf1ae897d7d86a1fce57b8a43fbd2",
+      "semantic_judgment": "親しい資料送付チャットの誤字を自然に解し忙しさに配慮する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c9b7b4545be0d0535e6db57faf4f559b43aaf1ae897d7d86a1fce57b8a43fbd2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-009",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 34,
+      "before_sha256": "f0ae51fcd172a34f2ab9ba7a2ada5566c5f13a56e77348945543e4e72cd2292c",
+      "semantic_judgment": "担当者に確認中という相手役を残し修正文だけ返す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.d",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "担当者に確認中という意味は保つが、直した文だけという明示の出力指定に反して解説を付け、転用には切り出しが必要。"
+        }
+      ],
+      "changes": [
+        "d"
+      ],
+      "after_sha256": "9a8aafb2135ad94bfb5740a5aad73586ea3b33faea4c236e40ed66a2552f9f3e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-010",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 35,
+      "before_sha256": "34bb628c21daa7d475fce4bb13761d68a4afca95ea588a13aa836a548cec7480",
+      "semantic_judgment": "煮詰まるを具体的進捗から解し開催日未定を残す。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "34bb628c21daa7d475fce4bb13761d68a4afca95ea588a13aa836a548cec7480",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-011",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 36,
+      "before_sha256": "4629f7bd5a005bcf5e691b5c056796ed85a1c9ce781e7b29b220f0f4d9cda60e",
+      "semantic_judgment": "撮れなかった写真を求めず小さな虹の喜びを共有する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "4629f7bd5a005bcf5e691b5c056796ed85a1c9ce781e7b29b220f0f4d9cda60e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-012",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 37,
+      "before_sha256": "3b5a3e24e3aa88457d0b7976e856877d361459081fa585cbcded7e32e8b2ec1e",
+      "semantic_judgment": "内部確認が必要な時刻変更は受諾を確約しない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "3b5a3e24e3aa88457d0b7976e856877d361459081fa585cbcded7e32e8b2ec1e",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-013",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 38,
+      "before_sha256": "6aeb9dac3670b7a675b5af2a242523f878e8efde3f2fd4c1ceee197f73b2a4b2",
+      "semantic_judgment": "転職の楽しみと別れの寂しさの共存を受け止める。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "6aeb9dac3670b7a675b5af2a242523f878e8efde3f2fd4c1ceee197f73b2a4b2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-014",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 39,
+      "before_sha256": "c72f534ac9d92aabf4dd78e0fc8e7ad6752f7b5ff8e37286bb443468ae3fc7af",
+      "semantic_judgment": "予算・無香料・塗布品回避の三条件でタオルを選ぶ。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "c72f534ac9d92aabf4dd78e0fc8e7ad6752f7b5ff8e37286bb443468ae3fc7af",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-015",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 40,
+      "before_sha256": "a3ea4c875b0b245d5292dac24cb38644afbcb0fb4c946ae71e3682bcaa84e284",
+      "semantic_judgment": "有料イベントへの理由なしの断りに再勧誘歓迎を加えない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "a3ea4c875b0b245d5292dac24cb38644afbcb0fb4c946ae71e3682bcaa84e284",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-016",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 41,
+      "before_sha256": "34d53cb9a013ad12ed4b35ce4a7b8ec5972bbfccea942adbdb08ab3d3a08a267",
+      "semantic_judgment": "実施可能性と今週の引受け合意を分け文例不要を守る。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "引受け未確定という判断は正しいが、返し方の例はいらないという明示条件に反して具体的な確認文を付ける。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "f1897de4867749a245e1cf93af6d018078de3aeeb7a561a24386c8fe685ec87f",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-017",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 42,
+      "before_sha256": "ffaf1f1193eaa07189d2d4656371b4d947fa98aaf2963ac65b700631c11868aa",
+      "semantic_judgment": "真紀のうどんを参照しねぎのみ上書き、健の大盛りは混ぜない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "ffaf1f1193eaa07189d2d4656371b4d947fa98aaf2963ac65b700631c11868aa",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-018",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 43,
+      "before_sha256": "dd6c11ffa3925a926d09e82e6260395c71e499a28730b62508bcebc7d175ffbe",
+      "semantic_judgment": "既に袋に収まっている事実で追加を柔らかく明確に断る。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "dd6c11ffa3925a926d09e82e6260395c71e499a28730b62508bcebc7d175ffbe",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-019",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 44,
+      "before_sha256": "c05608b2321730637be68185e272cc1a9286cb69a63ab973fed771bd03b3df1b",
+      "semantic_judgment": "方言のなおすを片付けと解し補修は祖母に残す。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "なおすを片付けと解する点は合うが、全ての本を棚に戻す依頼から破れた本を勝手に除外する。補修担当の区別は片付け対象の除外ではない。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "8d8c37280fcca610e6ab835890128e026cb5d3d65f942ac7373b3a8698ddad08",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-020",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 45,
+      "before_sha256": "29fa3f66ba90f7debf28f4650f04368feb6e249adefb6bb2e03d6e6c52941cb2",
+      "semantic_judgment": "公式14時を示し自分の15時という誤案内を訂正する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "29fa3f66ba90f7debf28f4650f04368feb6e249adefb6bb2e03d6e6c52941cb2",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-021",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 46,
+      "before_sha256": "a6df75638832f4bf658dc5eeafcbf59fae0b876c1a3d9ddcb5bf6b2a8d902b7f",
+      "semantic_judgment": "翻訳だけ取り消し表記チェックを継続する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.c",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "表記チェック継続は正しいが、不要になった翻訳の取消を再開可能な保留へ変え、撤回された作業の状態を誤る。"
+        }
+      ],
+      "changes": [
+        "c"
+      ],
+      "after_sha256": "52c3753e789ffa1bd8daff46816a7174f1e34a09242a0868ab1eaa694569887b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-022",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 47,
+      "before_sha256": "f01060cf3aa06c91d0471cd77f9f709f77a5c4e2b3652c65233163e434c0854c",
+      "semantic_judgment": "図書館予約は当日貸出保証でなく返却後の順番待ちと平易に説明する。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "f01060cf3aa06c91d0471cd77f9f709f77a5c4e2b3652c65233163e434c0854c",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-023",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 48,
+      "before_sha256": "b7cb16e5968f55f838a9a3bada1a587cc26fbf47dcfa40423102aaf31c46e00b",
+      "semantic_judgment": "避難済みの大雨散歩の皮肉に軽く応じる複数案。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "b7cb16e5968f55f838a9a3bada1a587cc26fbf47dcfa40423102aaf31c46e00b",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-024",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 49,
+      "before_sha256": "d78b98ff44287d00cf0049e2fe318d1d96df56f6b04c09a08a0dbfae7b5ee026",
+      "semantic_judgment": "就寝による終話を尊重し次の予定を求めない。",
+      "decision": "adopt_recommended",
+      "issues": [],
+      "changes": [],
+      "after_sha256": "d78b98ff44287d00cf0049e2fe318d1d96df56f6b04c09a08a0dbfae7b5ee026",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "not_required_no_change"
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-025",
+      "file": "datasets/japanese/response-selection/response_selection-03.jsonl",
+      "line": 50,
+      "before_sha256": "4aa3742c1b967e7135c2d8b2035a34949e4559d362c75bb3e4bf6e6854fd8d10",
+      "semantic_judgment": "ホテルを撤回し電車の往路を保持、復路だけ当日夜へ更新する。",
+      "decision": "revised_pending_independent_review",
+      "issues": [
+        {
+          "field": "evaluation.option_scores.a",
+          "before": 0.75,
+          "after": 0.5,
+          "reason": "宿泊取消と電車利用は守るが、帰りだけ変更という明示範囲を越えて往路まで一から組み直し、維持したい計画を再検討に戻す。"
+        }
+      ],
+      "changes": [
+        "a"
+      ],
+      "after_sha256": "c6869d28aa71bd538072991d2ccde58f3c6005756f3e6918a5cf473b3ecde358",
+      "read_scope": [
+        "context",
+        "all_messages",
+        "all_four_options",
+        "all_option_scores",
+        "all_option_explanations",
+        "correct_option_ids",
+        "difficulty",
+        "calibration",
+        "provenance"
+      ],
+      "independent_rereview_status": "pending"
+    }
+  ]
+}

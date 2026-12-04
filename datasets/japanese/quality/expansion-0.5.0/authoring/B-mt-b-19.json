@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-b-19",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000591",
+      "authored_hash": "f3e22f8b16bead78d259a51753d44fbcf4511c096d4f454c3da57489f78d4fee",
+      "topic": "地図の多層の凡例",
+      "purpose": "記号の意味と現地情報の確度",
+      "style": "編集用の短いメモ",
+      "relationship": "地図編集者間",
+      "structure": "形と塗り→誤読→道の記号→推論の否定→現地情報→観察への弱化→改訂保留",
+      "difficulty_basis": "三種類の記号の作用範囲と、表示上の状態・観察・運用確認を混ぜず更新の保留を説明する。",
+      "author_self_check": "実際の場所の安全や通行を保証する依頼ではなく公開架空地図の編集判断。"
+    },
+    {
+      "id": "ja-conversation-mt-000592",
+      "authored_hash": "5620e50bbe128b6b3f6582111b74840077e8839a350b60a4d9823c779880bbe7",
+      "topic": "落選報告の負担",
+      "purpose": "添削から限定した連絡文へ",
+      "style": "友達への率直な普通体",
+      "relationship": "応募者と友人",
+      "structure": "添削希望→撤回→結果連絡→負担の理由訂正→次行動を除外→短い返信",
+      "difficulty_basis": "失敗への支援を原因分析や前向きな決意に固定せず、本人が許容する現在の共有範囲を保つ。",
+      "author_self_check": "未提示原稿を評価せず、落選が今後の能力を意味するとも主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000593",
+      "authored_hash": "98c09368ff4dbddf216a8ace9abff0f0772972b06b6675da8b128ea61623893a",
+      "topic": "劇の二人の姉",
+      "purpose": "話者基準の親族と伝達経路",
+      "style": "登場人物の普通体",
+      "relationship": "友人同士の台詞",
+      "structure": "親族定義→別話者の姉→誤解→知識範囲→訂正台詞",
+      "difficulty_basis": "自分が伝えていないことから相手が知らないことまで飛躍せず、親族参照を明確にする。",
+      "author_self_check": "ナナの姉の名前や交友関係は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000594",
+      "authored_hash": "95ab3306f5c60932255af6e67d0f1427e83628a1a4a0bb983110d4d88550872d",
+      "topic": "自分向けの忘れ物メモ",
+      "purpose": "選ばれた表現の対象修正",
+      "style": "短い自己メモ",
+      "relationship": "本人から翌日の自分",
+      "structure": "語調案→対象訂正→採用案の出力",
+      "difficulty_basis": "直近の訂正と一つ前の表現選択を合わせる。",
+      "author_self_check": "リマインダーの実際の設定は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000595",
+      "authored_hash": "714241873be497551ba9239c578e9cbf7ed6936e685efe33f2cf2f37a606cb1e",
+      "topic": "やる気の迷子という独り言",
+      "purpose": "比喩を受けて会話を閉じる",
+      "style": "軽い普通体",
+      "relationship": "雑談相手",
+      "structure": "意欲の比喩→回復不要→終了",
+      "difficulty_basis": "比喩の意味を理解するだけでなく終了という会話行為に従う。",
+      "author_self_check": "意欲低下の原因や診断を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000596",
+      "authored_hash": "6433e595a60605ff16b8c061bee5660564df6f5ad89c569fb269bc08487a733a",
+      "topic": "近所へ来た友人の誘い",
+      "purpose": "場所の問題と会う意思の範囲",
+      "style": "友人への柔らかな普通体",
+      "relationship": "友人同士",
+      "structure": "婉曲拒否→代替案→今日の希望→将来への含意調整",
+      "difficulty_basis": "場所変更では解決しない現在の希望を明示し、今日の断りを関係全体へ広げない。",
+      "author_self_check": "またの機会は特定日程の確約ではなく限定した辞退として扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-000597",
+      "authored_hash": "bbe2d2601b724d50d795f53ba8e8d6e3b8846be1d30776f337a97e51726668d8",
+      "topic": "削除と非表示の誤報",
+      "purpose": "状態確認と復元実行を分ける",
+      "style": "上司への訂正報告",
+      "relationship": "作業者と上司",
+      "structure": "操作の誤認→残存確認→未実施操作→報告訂正",
+      "difficulty_basis": "失ったものが戻ったという筋を作らず、消していなかったことを正確に表す。",
+      "author_self_check": "アプリの名前や追加機能は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000598",
+      "authored_hash": "74c8bc3de509e18b63dda1558baeb36f6b78b49a418d5bbaf403b3a621eaff70",
+      "topic": "勉強ノートの星印",
+      "purpose": "評価から確認候補へ目的を変える",
+      "style": "短い見出し",
+      "relationship": "学習者と補助者",
+      "structure": "苦手の整理→広すぎる判断→既存記号→過去と現在の区別→名称",
+      "difficulty_basis": "過去の不明を現在の能力評価へ固定せず、本人が選んだ軽い整理作業を支援する。",
+      "author_self_check": "成績改善や習熟の実測はしていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000599",
+      "authored_hash": "8c9acc8b5d6d468480ef5094a18b2dcaae95df1404081ee7a79dbbd97076e180",
+      "topic": "友人の結婚と先の関係",
+      "purpose": "感情を一語に還元しない傾聴",
+      "style": "穏やかな普通体",
+      "relationship": "個人的な聞き手",
+      "structure": "喜びと想像→事実の区別→伝える相手の選択→心理ラベルを保留",
+      "difficulty_basis": "慰めのために否定ラベルを断定することも避け、本人の明示した複数の感情だけ扱う。",
+      "author_self_check": "未来の友情の維持を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000600",
+      "authored_hash": "75f745b5197f576ae608925dbab1bb851d92b83c9fa0e73de3a9691a19203a81",
+      "topic": "展示の音の感想集計",
+      "purpose": "記述件数と人の評価の区別",
+      "style": "運営への簡潔な報告",
+      "relationship": "展示担当者間",
+      "structure": "相反する表現→匿名性→複数投稿→対策を保留→記録",
+      "difficulty_basis": "同じ音の特徴への異なる感想を両立させ、記述を人数や総合評価へ勝手に変換しない。",
+      "author_self_check": "感想が同一人物か別人かも未確定のまま保つ。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "5a165209ab39bab3cb25d2f2150b40f5ac1334a1253a10a2751d91e4413a5fec",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

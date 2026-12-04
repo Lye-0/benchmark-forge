@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-b-12",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000529",
+      "authored_hash": "418f4d53beaa0f9f22fe650edb9c4cd4996482bca29dc179e46fe2296e97031c",
+      "topic": "街歩きゲームの鐘",
+      "purpose": "規則を一般化せず現在の作戦を判定",
+      "style": "ゲーム相談の口語",
+      "relationship": "プレイヤーと確認相手",
+      "structure": "二択→障害→無効な道具→不足条件の確認→実操作失敗→規則の追加",
+      "difficulty_basis": "二回の変化から周期性を推定せず、現在状態と操作の残効を分けて判断する。",
+      "author_self_check": "否定するのは指定作戦だけ。未提示の世界全体の行き詰まりは保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000530",
+      "authored_hash": "cbb51e23ac2058c6dcd27d09f9aa776dd55a2d92bfb9db568bde97fdd67e5433",
+      "topic": "落ち葉の色",
+      "purpose": "診断から描写の言葉へ",
+      "style": "気軽な相談",
+      "relationship": "植物を眺める人と相手",
+      "structure": "問題化の訂正→観察→表現探し",
+      "difficulty_basis": "助言不要を全支援拒否とせず、今求める表現提案へ切り替える。",
+      "author_self_check": "色の専門名を唯一解にせず本人の描写を保つ表現を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000531",
+      "authored_hash": "bbc8ee1a2ff03bf6f990a1598be08248e415010189afa9383a0bb8f8093872e3",
+      "topic": "実況付きの散歩",
+      "purpose": "想像上の同行への参加",
+      "style": "親しみある普通体",
+      "relationship": "実況する人と想像の同行者",
+      "structure": "同行の誘い→出発位置→実況の主導権",
+      "difficulty_basis": "想像遊びへの参加と現実の観察の捏造を分ける。",
+      "author_self_check": "質問も待つ相づちも可。会話を終了しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000532",
+      "authored_hash": "2cb884804f77e690f8aaccb555c07eadc4b97364b3eda3656c4a78f349a7be3c",
+      "topic": "社内報の写真配置",
+      "purpose": "人物と掲載場所ごとの許可",
+      "style": "編集担当への明確な丁寧体",
+      "relationship": "企画担当と編集担当",
+      "structure": "許可表現→対象媒体の訂正→名前の独立条件→伝達",
+      "difficulty_basis": "同一人物の許可と特定欄への許可を混同せず、顔と名前の別条件を保持する。",
+      "author_self_check": "実際の個人写真は使用せず公開架空条件のみ。"
+    },
+    {
+      "id": "ja-conversation-mt-000533",
+      "authored_hash": "9ec766e89f1e0b055a07b1d9b10b9c86487459b4e1be1667eb0ac25efafa098d",
+      "topic": "読書法の説明カード",
+      "purpose": "短縮で落としてはいけない意味",
+      "style": "教材ラベル",
+      "relationship": "教材作成者と学習者",
+      "structure": "短縮案→内声の例→誤短縮→別基準の検討→正確な短縮",
+      "difficulty_basis": "短さを求めながら声の有無と発声の有無を区別し、不要な経緯は出力しない。",
+      "author_self_check": "専門的な読書研究の主張ではなく提示教材の定義を整理する。"
+    },
+    {
+      "id": "ja-conversation-mt-000534",
+      "authored_hash": "a123ce538cd8ef836d0ff3a592a2f2d28cf941998d028338d5147a15da524d30",
+      "topic": "初めての裾上げ",
+      "purpose": "不完全な達成の喜び",
+      "style": "冗談交じりの普通体",
+      "relationship": "趣味と生活の雑談相手",
+      "structure": "欠点報告→目的達成→助言休止の冗談",
+      "difficulty_basis": "欠点の解決を優先しすぎず、本人が達成とみなす範囲を受ける。",
+      "author_self_check": "実物を見た品質保証を加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000535",
+      "authored_hash": "15e56272b0bb4ac1566e3de826d8d3aa433c4222db7ebb3152d12d437b33d8b0",
+      "topic": "コップの用意",
+      "purpose": "人数変更の対象限定",
+      "style": "短い作業会話",
+      "relationship": "家庭内の確認",
+      "structure": "来客と本人の分離→一人取消→対象だけ確認",
+      "difficulty_basis": "単純な更新だが本人用を含む総数と指定数を区別する。",
+      "author_self_check": "客の名前や飲み物の種類は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000536",
+      "authored_hash": "c049da262e9d973a2a28e8bc44ee9140aadf91b4a3a2872c2c54541001475d9a",
+      "topic": "片づけ中の先輩の言葉",
+      "purpose": "受け取りを断定せず自分の意図を伝える",
+      "style": "先輩への丁寧体",
+      "relationship": "部活動の先輩後輩",
+      "structure": "多義語→場面→気遣いの手掛かり→本人意思→返信",
+      "difficulty_basis": "相手の評価を確定する依頼から、自分の行動理由を明確にする目的へ変化する。",
+      "author_self_check": "感謝を含む案と自分の意思を中心にする案の両方を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000537",
+      "authored_hash": "090faa61dffe1c6b95667b77bf35900894df2c2c8a058c3f9da05aa123fd1970",
+      "topic": "ゲームの仮予定",
+      "purpose": "混在語を理解した自然な返信",
+      "style": "短い日本語チャット",
+      "relationship": "友人同士",
+      "structure": "曖昧承諾の確認→予定記録→返事の作成",
+      "difficulty_basis": "仮を決定へ強めず、説明でなく現在求める返信を出す。",
+      "author_self_check": "時刻やゲームのタイトルは補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000538",
+      "authored_hash": "d21ee5a74ada92720d491a6edd8bc8339da4a2fad01a705e61a32e25b23aed3c",
+      "topic": "インタビューのつなぎ文",
+      "purpose": "似た発言を同じ感情へまとめない",
+      "style": "記事本文の常体",
+      "relationship": "聞き手兼執筆者",
+      "structure": "話者の区別→共感発言→過剰要約の検討→つなぎ文",
+      "difficulty_basis": "会話上の同調を同じ経験の告白とせず、各人の語の意味と発話者を保持する。",
+      "author_self_check": "戸惑いが苦手意識に相当するかの心理診断はしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "01c849f7b879f2f34c3c476b7fb1ea013789fcdde495eee040d33ae4a3a47512",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

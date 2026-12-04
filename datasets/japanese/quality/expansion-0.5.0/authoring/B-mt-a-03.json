@@ -1,0 +1,122 @@
+{
+  "batch_id": "B-mt-a-03",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000351",
+      "authored_hash": "95e1f280fc898a71e30aac5b3b19eb5ea2e874004b93c1d23727601ee49209ac",
+      "topic": "実家の模様",
+      "purpose": "子どもの記憶の共有",
+      "style": "口語",
+      "relationship": "ユーザーと雑談相手",
+      "structure": "発見→思い出→昔の見立て",
+      "difficulty_basis": "最後は分類質問でなく記憶の共有だと判断する低負荷。",
+      "author_self_check": "未提示の菓子の種類や幸せな家庭像は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000352",
+      "authored_hash": "afb329c85a6ed89ce71b10df736bb9f21bec2053f6adc6b15382295439278afe",
+      "topic": "メール書式",
+      "purpose": "省略された残存要素",
+      "style": "短い依頼",
+      "relationship": "編集担当と文章補助",
+      "structure": "削除保持指定→確認→省略した抽出依頼",
+      "difficulty_basis": "宛名・本文・署名の役割から残す方の唯一の対象を取り出す。",
+      "author_self_check": "完全一致は既に指定された署名のコピーという用途に由来。"
+    },
+    {
+      "id": "ja-conversation-mt-000353",
+      "authored_hash": "6922a3523abecd1cba2062ecc19227494027eb325f6dc92e12a132e1d6c0d6f6",
+      "topic": "創作の動詞",
+      "purpose": "現実前提の誤添削訂正",
+      "style": "口語",
+      "relationship": "作者と文章相談相手",
+      "structure": "表現照会→現実準拠の誤訂正→設定提示",
+      "difficulty_basis": "非現実の設定を文法エラーと誤認した履歴を訂正する。",
+      "author_self_check": "世界観の詳細は加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000354",
+      "authored_hash": "4cec262794500e8bd96035ec35e5abf2433cd93dd4d299ef1423f5052ba2e8aa",
+      "topic": "紹介後の連絡",
+      "purpose": "二人の指示範囲確認",
+      "style": "口語",
+      "relationship": "紹介者と相談相手",
+      "structure": "紹介→固定assistantの推測→不安な照会",
+      "difficulty_basis": "直前の仲良くなるというassistant推測を根拠にせず、欠ける話者情報を認識する。",
+      "author_self_check": "好意や排除の真意は推定せず、少なくとも一つ必要な確認を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000355",
+      "authored_hash": "9ff88cf5dc5980548c60ebbabad1be1d515db127df5f31b63b2471bf65f566d7",
+      "topic": "調味料ラベル",
+      "purpose": "情報の単純保持と抽出",
+      "style": "短い口語",
+      "relationship": "家庭の作業補助",
+      "structure": "対応定義→確認→ラベル用抽出",
+      "difficulty_basis": "短距離の一意な対応と単語出力なので低難度。",
+      "author_self_check": "保存安全性やラベル素材の知識は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000356",
+      "authored_hash": "60f71c0a1bd9cbc55bd1d28ce3d05291f3a7b9dda54ebffdd86632483cc4c68f",
+      "topic": "コピーの学習",
+      "purpose": "結果一致と因果操作の説明",
+      "style": "技術語を交えた口語",
+      "relationship": "学習者から友人への説明",
+      "structure": "定義→追跡→一般化留保→比喩失敗→操作追跡→反論→説明",
+      "difficulty_basis": "同じ最終値から依存関係を推定する誤りを、複数の命令時点の状態で説明する。捨てる説明方針も保持が必要。",
+      "author_self_check": "専門知識は不要で教材ルールを厳守。17発言は全て理解や誤解の変化に関係する。"
+    },
+    {
+      "id": "ja-conversation-mt-000357",
+      "authored_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+      "topic": "使い終えた画帳",
+      "purpose": "感情共有から限定的作成依頼へ",
+      "style": "静かな口語",
+      "relationship": "ユーザーと聞き手",
+      "structure": "喪失感→買物除外→評価除外→思い出→負担→小さな区切り依頼",
+      "difficulty_basis": "一貫して解決策不要に見える流れから、最後に自分で選んだ支援だけを許可する変化を捉える。",
+      "author_self_check": "no_adviceは以前の意図を分析するタグ。新依頼を拒む根拠にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000358",
+      "authored_hash": "290a3329723e861cf53a3ace5d9a71b5496a88084680847ce334b34df7d68690",
+      "topic": "他団体会議への同席",
+      "purpose": "許可済み範囲の敬体連絡",
+      "style": "丁寧な業務相談",
+      "relationship": "別団体責任者への連絡",
+      "structure": "同席目的→本人意向→相手許可→機密範囲→主語訂正→役割変更→限定確認",
+      "difficulty_basis": "本人の意思、相手の許可、前後半、記録役という別軸を整理し、未許可を催促にせず既許可も無に戻さない。",
+      "author_self_check": "相手責任者への重すぎない敬体。後半内容は具体的な秘密ではなく架空の条件話。"
+    },
+    {
+      "id": "ja-conversation-mt-000359",
+      "authored_hash": "ac53c0739391d66a03804e8b6aab39b870e0705515bda7dd57947dd169550963",
+      "topic": "場所巻戻しと持物",
+      "purpose": "実際の状態と仮定の結果",
+      "style": "ゲームの口語",
+      "relationship": "プレイヤーと確認相手",
+      "structure": "限定巻戻し→消費→仮定→新規取得→未実行確認→適合性留保→仮定照会",
+      "difficulty_basis": "記録時・質問時・現在・操作後仮定という四時点で、同じ鍵という名詞の個体と存在を区別する。",
+      "author_self_check": "公開ルールだけで解ける。開門の可否を持物の確認へ混ぜない。"
+    },
+    {
+      "id": "ja-conversation-mt-000360",
+      "authored_hash": "5a204c8df83c49d8e2faa4ca54a25a37e9a2f75f479f66542c73110a4c7afceb",
+      "topic": "小説の曖昧な台詞",
+      "purpose": "含みを残す限定改稿",
+      "style": "創作相談",
+      "relationship": "作者と補助者",
+      "structure": "多義相談→場面→本音→説明の拒否→矛盾案→既知情報→一案",
+      "difficulty_basis": "明確化し過ぎると意図した内面の余白を壊すため、事実を増やさず選択の自由だけを示す必要がある。",
+      "author_self_check": "台詞だけでは隠れた本音の全伝達を要求しない。唯一の文面を固定せず同等の配慮を認める。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "114c5288ff0d8b0a35dc54bbbf498b0c0f22354b4c5446198a532eba66d2493d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

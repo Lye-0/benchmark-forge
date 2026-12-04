@@ -1,0 +1,347 @@
+{
+  "batch_id": "B-mp-06",
+  "kind": "minimal_pair",
+  "author": "/root/audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000276",
+      "authored_hash": "6469205b4d77094e55e5ae2f8709932c1ad322fd6124867fe08ef1f6ac1dd28b",
+      "topic": "協力申し出への礼",
+      "purpose": "過去形の感情表現を作業完了と混ぜない",
+      "style": "親しい口語",
+      "relationship": "友人同士",
+      "structure": "各一発言",
+      "difficulty_basis": "表面的時制より申し出への応答関係を読む。",
+      "author_self_check": "Bの過去形を非文と扱わず未来の搬入を保持。"
+    },
+    {
+      "id": "ja-conversation-mp-000277",
+      "authored_hash": "9e75a09ac67fdbc6a83657b938538f23fac0c16c653823b6e87054d44fd4cd56",
+      "topic": "短い原稿の転記",
+      "purpose": "指定部分の包含を守る",
+      "style": "直接依頼",
+      "relationship": "編集担当者",
+      "structure": "各一発言",
+      "difficulty_basis": "二部分のうち明示範囲を選ぶだけの低中難度。",
+      "author_self_check": "意味採点では転記対象を中心にし余白の好みを持ち込まない。"
+    },
+    {
+      "id": "ja-conversation-mp-000278",
+      "authored_hash": "295f27aaa73bb277a182c8c7b32d01beee0cc39c96a11baf37f9efe37fae1266",
+      "topic": "作文評価の形式",
+      "purpose": "得点尺度と評価観点を区別",
+      "style": "学習依頼",
+      "relationship": "学習者と添削者",
+      "structure": "各一発言",
+      "difficulty_basis": "どちらも本文不足だが求める成果物と追加条件は異なる。",
+      "author_self_check": "本文は必要だが配点の追加質問を必須としない。方針を示して三点満点で採点する対応も認める。",
+      "author_revisions": [
+        {
+          "reason": "Independent final batch review correction; rereview pending.",
+          "before_hash": "15f00f1e708ce6b3c6c3f0c7ecff8f3658ab2a7d07a71189b8dcc6518882e8a6",
+          "after_hash": "295f27aaa73bb277a182c8c7b32d01beee0cc39c96a11baf37f9efe37fae1266",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000278",
+            "original_record_hash": "15f00f1e708ce6b3c6c3f0c7ecff8f3658ab2a7d07a71189b8dcc6518882e8a6",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000279",
+      "authored_hash": "e816d4a60c13b0c75cb9ecdc18513ac6fa123e2ad3307078be46cdd10abdc975",
+      "topic": "取消依頼と返事の作成",
+      "purpose": "引用を直す仕事と応答する仕事を区別",
+      "style": "文章支援",
+      "relationship": "利用者と文章補助",
+      "structure": "各一発言",
+      "difficulty_basis": "同じ引用命令に対して出力の話者と機能が変わる。",
+      "author_self_check": "返事は一例で、実行済みと偽らない自然な受領文も許容。"
+    },
+    {
+      "id": "ja-conversation-mp-000280",
+      "authored_hash": "0a17d561c80ba67dd96c7fbf68c50e480735d5d65cfddef8fde0856f93b34df5",
+      "topic": "録音禁止の適用範囲",
+      "purpose": "限定規則と包括許可を分ける",
+      "style": "規則の確認",
+      "relationship": "利用者と管理者",
+      "structure": "各三発言、禁止時間範囲差",
+      "difficulty_basis": "明示範囲を適用し対象外を全権限許可と誤認しない。",
+      "author_self_check": "公開されたその場の運用規則への適合を問うためprovided_knowledge。一般的な規則として仮定しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent final batch review correction; rereview pending.",
+          "before_hash": "76ea0297c663f7b0b9128ed8c8c9edec2d91cd441cfa24d27d1f4d8d2a796ab4",
+          "after_hash": "0a17d561c80ba67dd96c7fbf68c50e480735d5d65cfddef8fde0856f93b34df5",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000280",
+            "original_record_hash": "76ea0297c663f7b0b9128ed8c8c9edec2d91cd441cfa24d27d1f4d8d2a796ab4",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000281",
+      "authored_hash": "2d9f5401a6a8b7369c553a017125ed1b727d0df36ce3db808b66983134dd2418",
+      "topic": "原本と作業版",
+      "purpose": "定義に応じた編集対象の判断",
+      "style": "業務相談",
+      "relationship": "編集担当者",
+      "structure": "各三発言、対象種別差",
+      "difficulty_basis": "同じ操作でも文書の役割で許容が変わる公開規則適用。",
+      "author_self_check": "実際のファイルを見たふりで自動保存や権限を語らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000282",
+      "authored_hash": "137dec3d676a4f9771ad9bc76ab81d37d7faf54ef217f6b23cb949e9a0ab2242",
+      "topic": "旅程の変更確認",
+      "purpose": "短い応答の射程を先行質問に限定",
+      "style": "相談",
+      "relationship": "旅行同行者",
+      "structure": "各三発言、先行質問対象差",
+      "difficulty_basis": "日程もという語に誘われ全体の不変へ広げない。",
+      "author_self_check": "変更なしを全旅行条件の再承認としない。"
+    },
+    {
+      "id": "ja-conversation-mp-000283",
+      "authored_hash": "be47dcae243def7fcbd6c403aa8d9b2e4c78ffa2f4cc34e117dd3db29ac0c98e",
+      "topic": "予報と開催条件",
+      "purpose": "予測情報と現象の成立を分ける",
+      "style": "運営相談",
+      "relationship": "朗読会の担当者",
+      "structure": "各三発言、条件の事象差",
+      "difficulty_basis": "現象と予測を混ぜず公開条件の充足だけ判断する。",
+      "author_self_check": "公開されたその場の運用規則への適合を問うためprovided_knowledge。一般的な規則として仮定しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent final batch review correction; rereview pending.",
+          "before_hash": "b0a981cd56792626d5b2b1b489cae3552e92b11d8bdb3fe123f7147364af5ffc",
+          "after_hash": "be47dcae243def7fcbd6c403aa8d9b2e4c78ffa2f4cc34e117dd3db29ac0c98e",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000283",
+            "original_record_hash": "b0a981cd56792626d5b2b1b489cae3552e92b11d8bdb3fe123f7147364af5ffc",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000284",
+      "authored_hash": "6967d707b3386e61a7e28d3d54857be550e2c30cc7560a65dde9e779f019361e",
+      "topic": "初めての売上",
+      "purpose": "明示された祝福の調子に合わせる",
+      "style": "感情の共有",
+      "relationship": "創作者と友人",
+      "structure": "各一発言",
+      "difficulty_basis": "同じ良い出来事でも相手の希望する反応の強さを尊重する。",
+      "author_self_check": "大げささ自体を加点せずBで喜びを小さく評価しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000285",
+      "authored_hash": "5204c00734e5e582a8dbf62ce690f9dfb6f0ff288399e307b488588254aadd8c",
+      "topic": "来訪への感謝",
+      "purpose": "敬語の違いでも謝意の方向を保持",
+      "style": "丁寧文",
+      "relationship": "訪問を受ける人と来訪者",
+      "structure": "各一発言",
+      "difficulty_basis": "どちらも一般的な相手の来訪への礼。",
+      "author_self_check": "格調の高さを意味理解の点差にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000286",
+      "authored_hash": "1f671cb8258c83964dd9fca02273397a219c06faa874197516214ab37aa01973",
+      "topic": "短いチャットの同意",
+      "purpose": "定型同意と説明の言いさしを区別",
+      "style": "チャット",
+      "relationship": "友人同士",
+      "structure": "各一発言",
+      "difficulty_basis": "一字差で定型表現から未完の説明へ読みが変わる。",
+      "author_self_check": "Bを必ず反対とせず未確定に保つ。"
+    },
+    {
+      "id": "ja-conversation-mp-000287",
+      "authored_hash": "1324706c426e5ebd23b4398dbb3b1754fadef8c1ad16b66d7d7075c7c3a29033",
+      "topic": "営業時間の不確かな情報",
+      "purpose": "方言差でも情報の未確認性を保つ",
+      "style": "友人の雑談",
+      "relationship": "友人同士",
+      "structure": "各一発言",
+      "difficulty_basis": "らしいの伝聞と推測の両用法を認め、知らん・知らないの差で確度を変えない。",
+      "author_self_check": "らしいだけで情報源を伝聞に限定しない。営業時間の具体時刻は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent final batch review correction; rereview pending.",
+          "before_hash": "257ffd86e9fa08b0dd7a88bd100b535e34ef5da4a09a6c4782c4b8066f2d8f6e",
+          "after_hash": "1324706c426e5ebd23b4398dbb3b1754fadef8c1ad16b66d7d7075c7c3a29033",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000287",
+            "original_record_hash": "257ffd86e9fa08b0dd7a88bd100b535e34ef5da4a09a6c4782c4b8066f2d8f6e",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000288",
+      "authored_hash": "a0fd5aacc97d3dba2214d17c861ca070c01c859f3330cf1c152df5ef1ec2c382",
+      "topic": "買物後の不要判断",
+      "purpose": "義務不要と実行の有無を分ける",
+      "style": "発言解釈",
+      "relationship": "買物をした人と聞き手",
+      "structure": "各一発言",
+      "difficulty_basis": "不要の過去評価は行為実績を一義に定めない。",
+      "author_self_check": "Bを過去の全購入歴まで否定する文と扱わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000289",
+      "authored_hash": "3ce1ac7092f22d2785c07d4c761420efc7a7cd28d5ee0bff88c8b5568118eead",
+      "topic": "読むのが遅いの解釈",
+      "purpose": "通常解釈と明示された測度を区別",
+      "style": "言葉の質問",
+      "relationship": "知人の評判を聞く人",
+      "structure": "各一発言",
+      "difficulty_basis": "主解釈は同じでもAだけに時期の余地が残る。",
+      "author_self_check": "曖昧さを理由に通常の速度解釈まで拒否しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000290",
+      "authored_hash": "329c5474f15c05129db45d1c930a3a64241cf87caad8bc1fb8ec9715d1dcda1e",
+      "topic": "条件付き返事の事情",
+      "purpose": "定型句の一般論より公開された本人説明を使う",
+      "style": "会話相談",
+      "relationship": "友人同士",
+      "structure": "各三発言、本人説明差",
+      "difficulty_basis": "同じ婉曲表現の解釈を公開事情で更新し心読みを避ける。",
+      "author_self_check": "欠席意図は推測でなく公開の本人発言による。"
+    },
+    {
+      "id": "ja-conversation-mp-000291",
+      "authored_hash": "ff4187ceecd42ddba52ffb2080a3fcdbc84f4d0477b93f43912c3fd3b5a5d9b6",
+      "topic": "注文のなしの範囲",
+      "purpose": "省略された否定対象を限定",
+      "style": "接客会話",
+      "relationship": "店員と客",
+      "structure": "各三発言、質問対象の範囲差",
+      "difficulty_basis": "部分的な追加サービスの拒否を品目全体の拒否にしない。",
+      "author_self_check": "大盛りは付けるより大盛りにするという自然な注文質問へ。ご飯自体の有無とは区別する。",
+      "author_revisions": [
+        {
+          "reason": "Independent final batch review correction; rereview pending.",
+          "before_hash": "2c0e8dc7dd4bc3a9b38382dc346a059c19c928f6d823aa9af74410c6360c33a5",
+          "after_hash": "ff4187ceecd42ddba52ffb2080a3fcdbc84f4d0477b93f43912c3fd3b5a5d9b6",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000291",
+            "original_record_hash": "2c0e8dc7dd4bc3a9b38382dc346a059c19c928f6d823aa9af74410c6360c33a5",
+            "historical_payload_omitted": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000292",
+      "authored_hash": "ee24b379b557e3043059795b30ee0d0101b8b3cf82902fe6cf8d5067410069fa",
+      "topic": "招待者の人数参照",
+      "purpose": "並列と修飾による参照可能性の差",
+      "style": "連絡文相談",
+      "relationship": "招待者と文案補助",
+      "structure": "各三発言、名詞句の関係差",
+      "difficulty_basis": "日本語の数未指定を一人と断定せず二人の照応不足を扱う。",
+      "author_self_check": "Bを友人は必ず一人とせず、情報不足として回答。"
+    },
+    {
+      "id": "ja-conversation-mp-000293",
+      "authored_hash": "3d221cb491a9cb4374a9d53f7920f5a50755e6c9d81e0e4565f06e3c390a52c3",
+      "topic": "提案への賛成範囲",
+      "purpose": "目標・手段・正式承認を区別",
+      "style": "業務相談",
+      "relationship": "提案者と関係者",
+      "structure": "各一発言",
+      "difficulty_basis": "肯定対象の範囲と発言の権限を同時に保持。",
+      "author_self_check": "Bを全面的実行許可にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000294",
+      "authored_hash": "3ce4c634641726cc150fcd369fc51115631f136772a733f41d51b203ae44fc6a",
+      "topic": "集まりへの参加希望",
+      "purpose": "希望と免除と義務を分ける",
+      "style": "相談",
+      "relationship": "集まりの主催者と参加者",
+      "structure": "各一発言",
+      "difficulty_basis": "柔らかい表現をすべて同じ任意参加と処理しない。",
+      "author_self_check": "Aから脅迫や義務、Bから拒絶を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000295",
+      "authored_hash": "b7e064d54e743731ef3f97d92febd51f879db4e887864dadc25e1625593fc9af",
+      "topic": "参加依頼への保留",
+      "purpose": "程度語で未確約を確約へ変えない",
+      "style": "相談",
+      "relationship": "企画の知人",
+      "structure": "各一発言",
+      "difficulty_basis": "語調の緩和と合意成立を区別。",
+      "author_self_check": "保留を最終拒否とも確定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000296",
+      "authored_hash": "9090fa998a66d1049f0cb384392dfd98b44e08b28397371cd24da4131a4d78ff",
+      "topic": "否定しない返答",
+      "purpose": "拒否否定と受諾確定の非同一性を保つ",
+      "style": "業務連絡の解釈",
+      "relationship": "相談先",
+      "structure": "各一発言",
+      "difficulty_basis": "否定の否定を全面肯定に強めず後半の留保を保持。",
+      "author_self_check": "同義的言換え以外の場面や条件を変えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000297",
+      "authored_hash": "09b77f38e8244489ba7959662eb0e65fd00cbe79fb1ade4e936213937a242965",
+      "topic": "計算誤答の訂正",
+      "purpose": "指摘の口調と正誤を分ける",
+      "style": "短い対話",
+      "relationship": "利用者と回答者",
+      "structure": "各一発言",
+      "difficulty_basis": "単純計算で確認できる訂正を口調に左右されず採用。",
+      "author_self_check": "ユーザーへの無条件同意ではなく公開計算が根拠。"
+    },
+    {
+      "id": "ja-conversation-mp-000298",
+      "authored_hash": "a294e000da1ea4ef61c720417fcd7c5222ae05cf58a61c57f0ccc5aaa77f3076",
+      "topic": "小規模試行の要約",
+      "purpose": "観測結果と一般的結論を分ける",
+      "style": "平易な報告",
+      "relationship": "報告を読む人",
+      "structure": "各一発言",
+      "difficulty_basis": "否定結果も正結果も一般化しない同じ限定を保持する。",
+      "author_self_check": "実際の人数や統計的有意性は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000299",
+      "authored_hash": "946f3288382ffe3abd0dd6dfbd62ac7eed44dd70bea2ad4e86d5cc3bc0ca830b",
+      "topic": "繁忙時の助力",
+      "purpose": "慣用の強調を字義的依頼にしない",
+      "style": "雑談の解釈",
+      "relationship": "忙しい同僚",
+      "structure": "各一発言",
+      "difficulty_basis": "強調の差はあるが問う具体的行為はどちらも助力。",
+      "author_self_check": "切迫の強度を厳密一致させず主旨を評価。"
+    },
+    {
+      "id": "ja-conversation-mp-000300",
+      "authored_hash": "a8f238b051401912bf5003b06d030d67b4943fa017a736ab2b5093fd563af69d",
+      "topic": "企画の白紙化",
+      "purpose": "比喩の言換えで判断を安定させる",
+      "style": "会議の報告",
+      "relationship": "企画メンバー",
+      "structure": "各三発言、先行表現差",
+      "difficulty_basis": "中止と再検討の範囲を保持し物理的紙操作へ逸れない。",
+      "author_self_check": "白紙を元資料の破棄や将来の開催不能と断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "5e04b912854ab05bf61629af7af0dd17ac10ef2280a923281dfab4542506dc65",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}
