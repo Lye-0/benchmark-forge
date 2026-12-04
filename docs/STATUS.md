@@ -453,3 +453,11 @@ Linuxで日本語関連37件、全体593 passed / 6 skipped、ruff/lint/型検�
 私有保存先`.benchmark-forge/corpus-inbox/pilot-100-v03/`にmanifest、全100件、schema/rubric、各件レビューと指摘履歴、hash対応、分布、重複候補、旧版との差分、未検証事項、テスト結果を保存。manifest canonical hashは`94ab50f62efa36d3b28ddac0fdf9cf0e96074e5d252b2aa9e2902658da15775b`。受渡しZIPは`.benchmark-forge/private-delivery/ja-pilot-0.3.0.zip`（SHA-256 `7dd14b9de362e0313e8a97553b370dbe07f10337366c1903afe12eb609ef1805`）。ZIPを開き全51ファイルのSHAと全JSONLのmanifest整合を検証。データ本体・私有レビュー・ZIPはGit対象外です。
 
 到達段階7/7（Phase 6）。今回の改善版100件はAIレビューとソフトウェア検証まで実施済みです。独立した日本語話者による自然さ・正解・部分点の確認、採点者間一致、実モデルの識別力、長文対応、定量的な文体偏り確認は未実施。これを本番品質認定と呼ばず、人手確認前に量産しません。
+
+## 日本語会話評価 schema / rubric 1.2.0
+
+到達段階7/7（Phase 6）。既存1.0.0 / 1.1.0を保持し、ST共通4軸・MT共通5軸、全選定軸のN/A禁止、標準タグレジストリ、知識依存度とMT履歴長の別集計を追加しました。同一保存回答のhashを確認する採点版比較をAPI・CLI・Webに実装し、軸別差と一致率を分母付きで表示します。人手一致度や採点の正確性を実証する指標ではありません。
+
+Linuxの検証はbackend 619 passed / 6 skipped、Web 45 passed、型検査・build成功。人工fixtureのE2Eで旧版と新版の取り込み・freeze・推論・採点・保存復元を確認し、全15件成功。新版では二つの採点版のUI比較も追加検証済みです。JSON Schemaの実検証を開発用依存に追加しました。Windows/Linuxの最終push CIはActionsで別確認します。
+
+私有拡張試作は `ja-expanded@0.1.0` として旧100件を継承し新規900件を作成する工程です。作成・独立AIレビュー・修正履歴・最終品質分布は私有受け渡しZIPにまとめ、公開Gitへ本文を含めません。人手校正、実モデルの規模別比較、採点者バイアス、高性能モデル間の識別力は未検証です。Mockは動作検証のみです。10,000件への拡張は開始せず、実モデル手順を `JAPANESE_LOCAL_EVALUATION.md` に用意しました。

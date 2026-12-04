@@ -19,3 +19,6 @@
 
 - Continue across phase boundaries without waiting for confirmation. Stop only for a necessary user decision/action, after completing independent work.
 - When stopping, report the reached stage as N/7 (Phase 0–6), distinguish it from completed phases, and state the outstanding condition and required user action.
+- For schema 1.2.0 Japanese corpora, require naturalness/grammar/intent/relevance for all ST/MT and context for MT; score every selected axis without N/A.
+- Use the versioned canonical tag registry and explicit knowledge_dependency; keep knowledge and MT-history-length groups separate in reports. Never silently migrate legacy corpus hashes or scoring editions.
+- Judge colloquial Japanese and dialect fairly; do not reward length, politeness, empathy or questions by default, or duplicate a penalty without independent evidence per axis.

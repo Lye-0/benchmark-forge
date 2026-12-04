@@ -179,9 +179,29 @@ RUBRIC_V2 = {
 }
 
 
+# A separate version leaves legacy anchors and judge hashes immutable.
+RUBRIC_V3 = {
+    **RUBRIC_V2,
+    "version": "1.2.0",
+    "mandatory_axes": {
+        "single_turn": ["naturalness", "grammar", "intent", "relevance"],
+        "multi_turn": ["naturalness", "grammar", "intent", "relevance", "context"],
+    },
+    "fairness": [
+        "自然な口語・方言・省略を標準的な書き言葉と同等に扱う。",
+        "長短・敬語・共感・質問を一律に加点しない。要求と公開文脈への適合で判定する。",
+        "参考回答以外の適切な表現・解釈も認める。隠された条件を要求しない。",
+        "同一の欠点だけを根拠に重複減点しない。複数軸への影響は独立した観察根拠を示す。",
+        "知識の正誤と日本語会話能力を混同せず、知識依存度別の結果を併記する。",
+    ],
+}
+
+
 def rubric_for_version(version: str) -> dict:
     if version == "1.0.0":
         return RUBRIC
     if version == "1.1.0":
         return RUBRIC_V2
+    if version == "1.2.0":
+        return RUBRIC_V3
     raise ValueError("unsupported rubric version")

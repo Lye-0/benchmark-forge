@@ -2,12 +2,14 @@
 
 from typing import Annotated, Any, Literal, cast
 
-from pydantic import Field, TypeAdapter, model_validator
+from pydantic import Field, TypeAdapter, model_serializer, model_validator
 
 from llm_benchmark.domain import StrictModel
+from llm_benchmark.japanese_tags import KNOWLEDGE_DEPENDENCIES, TAG_REGISTRY
 
 VERSION = "1.0.0"
-SUPPORTED_VERSIONS = ("1.0.0", "1.1.0")
+SUPPORTED_VERSIONS = ("1.0.0", "1.1.0", "1.2.0")
+CORE_AXES = {"naturalness", "grammar", "intent", "relevance"}
 
 
 def rubric_version(schema_version: str) -> str:
@@ -18,7 +20,7 @@ def rubric_version(schema_version: str) -> str:
 
 def rubric_id(kind: str, schema_version: str) -> str:
     rubric_version(schema_version)
-    return f"ja_{kind}_v{1 if schema_version == VERSION else 2}"
+    return f"ja_{kind}_v{SUPPORTED_VERSIONS.index(schema_version) + 1}"
 
 
 CATEGORIES = {
@@ -151,14 +153,16 @@ class Contrast(StrictModel):
 class PairEvaluation(StrictModel):
     cases: list[CaseEvaluation] = Field(min_length=2, max_length=2)
     contrast: Contrast
-    rubric: Literal["ja_minimal_pair_v1", "ja_minimal_pair_v2"]
+    rubric: Literal["ja_minimal_pair_v1", "ja_minimal_pair_v2", "ja_minimal_pair_v3"]
 
 
 class SelectionEvaluation(StrictModel):
     correct_option_ids: list[Identifier] = Field(min_length=1, max_length=4)
     option_scores: dict[str, Annotated[float, Field(ge=0, le=1)]]
     option_explanations: dict[str, Text]
-    rubric: Literal["ja_response_selection_v1", "ja_response_selection_v2"]
+    rubric: Literal[
+        "ja_response_selection_v1", "ja_response_selection_v2", "ja_response_selection_v3"
+    ]
     partial_scores_calibrated: bool = False
 
 
@@ -184,7 +188,7 @@ class Provenance(StrictModel):
 
 
 class Common(StrictModel):
-    schema_version: Literal["1.0.0", "1.1.0"]
+    schema_version: Literal["1.0.0", "1.1.0", "1.2.0"]
     problem_id: Identifier
     language: Literal["ja"]
     category_id: str
@@ -194,6 +198,17 @@ class Common(StrictModel):
     empirical_difficulty: None = None
     provenance: Provenance
     purpose: Literal["evaluation_only"]
+    knowledge_dependency: (
+        Literal["language_only", "provided_knowledge", "common_knowledge", "domain_knowledge"]
+        | None
+    ) = None
+
+    @model_serializer(mode="wrap")
+    def preserve_legacy_dump(self, handler):
+        value = handler(self)
+        if self.knowledge_dependency is None:
+            value.pop("knowledge_dependency", None)
+        return value
 
     @model_validator(mode="after")
     def version_contract(self):
@@ -201,9 +216,26 @@ class Common(StrictModel):
         if evaluation is not None:
             if evaluation.rubric != rubric_id(getattr(self, "type", ""), self.schema_version):
                 raise ValueError("schema/type/rubric mismatch")
-            if self.schema_version == "1.1.0" and isinstance(evaluation, FreeEvaluation):
+            if self.schema_version != "1.0.0" and isinstance(evaluation, FreeEvaluation):
                 if "axes" not in evaluation.model_fields_set:
-                    raise ValueError("schema 1.1 requires explicit applicable axes")
+                    raise ValueError("schema 1.1+ requires explicit applicable axes")
+        if self.schema_version == "1.2.0":
+            if self.knowledge_dependency is None:
+                raise ValueError("knowledge dependency is required")
+            if (
+                not self.tags
+                or len(self.tags) != len(set(self.tags))
+                or set(self.tags) - TAG_REGISTRY.keys()
+            ):
+                raise ValueError("unknown, empty or duplicate registered tags")
+            if isinstance(evaluation, FreeEvaluation):
+                required = CORE_AXES | (
+                    {"context"} if getattr(self, "type", "") == "multi_turn" else set()
+                )
+                if not required <= set(evaluation.axes):
+                    raise ValueError("missing mandatory conversational axes")
+        elif self.knowledge_dependency is not None:
+            raise ValueError("knowledge dependency requires schema 1.2")
         return self
 
     @classmethod
@@ -220,7 +252,7 @@ class Common(StrictModel):
                                 "properties": {"rubric": {"const": rubric_id(kind, version)}},
                                 **(
                                     {"required": ["axes"]}
-                                    if version == "1.1.0" and kind in {"single_turn", "multi_turn"}
+                                    if version != "1.0.0" and kind in {"single_turn", "multi_turn"}
                                     else {}
                                 ),
                             }
@@ -229,6 +261,21 @@ class Common(StrictModel):
                 }
                 for version in SUPPORTED_VERSIONS
             ]
+        if kind:
+            latest = schema["allOf"][-1]["then"]
+            latest["required"] = ["knowledge_dependency"]
+            latest["properties"]["knowledge_dependency"] = {"enum": list(KNOWLEDGE_DEPENDENCIES)}
+            latest["properties"]["tags"] = {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": True,
+                "items": {"enum": sorted(TAG_REGISTRY)},
+            }
+            if kind in {"single_turn", "multi_turn"}:
+                required_axes = CORE_AXES | ({"context"} if kind == "multi_turn" else set())
+                latest["properties"]["evaluation"]["properties"]["axes"] = {
+                    "allOf": [{"contains": {"const": axis}} for axis in sorted(required_axes)]
+                }
         return schema
 
     @model_validator(mode="after")
@@ -327,8 +374,8 @@ class Manifest(StrictModel):
     purpose: Literal["evaluation_only"]
     visibility: Literal["private"]
     language: Literal["ja"]
-    schema_version: Literal["1.0.0", "1.1.0"]
-    rubric_version: Literal["1.0.0", "1.1.0"]
+    schema_version: Literal["1.0.0", "1.1.0", "1.2.0"]
+    rubric_version: Literal["1.0.0", "1.1.0", "1.2.0"]
     source: Text
     validation_status: Literal["unreviewed", "ai_reviewed", "human_reviewed"]
     files: list[Part] = Field(min_length=1, max_length=100)

@@ -98,7 +98,8 @@
     "schema_version": {
       "enum": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.2.0"
       ],
       "title": "Schema Version",
       "type": "string"
@@ -148,6 +149,24 @@
       "const": "evaluation_only",
       "title": "Purpose",
       "type": "string"
+    },
+    "knowledge_dependency": {
+      "anyOf": [
+        {
+          "enum": [
+            "language_only",
+            "provided_knowledge",
+            "common_knowledge",
+            "domain_knowledge"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Knowledge Dependency"
     }
   },
   "required": [

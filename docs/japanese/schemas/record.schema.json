@@ -279,13 +279,124 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "schema_version": {
+                "const": "1.2.0"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evaluation": {
+                "properties": {
+                  "rubric": {
+                    "const": "ja_minimal_pair_v3"
+                  }
+                }
+              },
+              "knowledge_dependency": {
+                "enum": [
+                  "language_only",
+                  "provided_knowledge",
+                  "common_knowledge",
+                  "domain_knowledge"
+                ]
+              },
+              "tags": {
+                "items": {
+                  "enum": [
+                    "abbreviation",
+                    "ambiguity_resolution",
+                    "brief_answer",
+                    "casual_speech",
+                    "code_switching",
+                    "condition_update",
+                    "conditional_acceptance",
+                    "connective",
+                    "constraint_retention",
+                    "context_understanding",
+                    "conversation_closure",
+                    "correction",
+                    "daily_life",
+                    "demonstrative",
+                    "detailed_answer",
+                    "dialect",
+                    "education",
+                    "ellipsis",
+                    "emotional_disclosure",
+                    "explanation_adaptation",
+                    "factual_faithfulness",
+                    "figurative_language",
+                    "format_constraint",
+                    "games",
+                    "gratitude",
+                    "greeting",
+                    "hobbies",
+                    "indirect_expression",
+                    "intent_understanding",
+                    "invitation",
+                    "irony",
+                    "knowledge_boundary",
+                    "long_context",
+                    "long_input",
+                    "misplaced_register",
+                    "naturalness",
+                    "negation_scope",
+                    "no_advice",
+                    "no_questions",
+                    "off_topic",
+                    "overreaction",
+                    "paraphrase_stability",
+                    "particle",
+                    "planning",
+                    "polite_speech",
+                    "politeness",
+                    "pragmatics",
+                    "privacy",
+                    "reference_resolution",
+                    "relationships",
+                    "repetition",
+                    "request_for_evidence",
+                    "sentence_ending",
+                    "shopping",
+                    "short_input",
+                    "social_relation",
+                    "staged_understanding",
+                    "technology",
+                    "tone_constraint",
+                    "topic_return",
+                    "topic_shift",
+                    "travel",
+                    "typo",
+                    "uncertainty",
+                    "unnecessary_question",
+                    "unsupported_assumption",
+                    "unwanted_advice",
+                    "withdrawal",
+                    "work",
+                    "writing"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "knowledge_dependency"
+            ]
+          }
         }
       ],
       "properties": {
         "schema_version": {
           "enum": [
             "1.0.0",
-            "1.1.0"
+            "1.1.0",
+            "1.2.0"
           ],
           "title": "Schema Version",
           "type": "string"
@@ -335,6 +446,24 @@
           "const": "evaluation_only",
           "title": "Purpose",
           "type": "string"
+        },
+        "knowledge_dependency": {
+          "anyOf": [
+            {
+              "enum": [
+                "language_only",
+                "provided_knowledge",
+                "common_knowledge",
+                "domain_knowledge"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Knowledge Dependency"
         },
         "type": {
           "const": "minimal_pair",
@@ -535,13 +664,156 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "schema_version": {
+                "const": "1.2.0"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evaluation": {
+                "properties": {
+                  "rubric": {
+                    "const": "ja_multi_turn_v3"
+                  },
+                  "axes": {
+                    "allOf": [
+                      {
+                        "contains": {
+                          "const": "context"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "grammar"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "intent"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "naturalness"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "relevance"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "axes"
+                ]
+              },
+              "knowledge_dependency": {
+                "enum": [
+                  "language_only",
+                  "provided_knowledge",
+                  "common_knowledge",
+                  "domain_knowledge"
+                ]
+              },
+              "tags": {
+                "items": {
+                  "enum": [
+                    "abbreviation",
+                    "ambiguity_resolution",
+                    "brief_answer",
+                    "casual_speech",
+                    "code_switching",
+                    "condition_update",
+                    "conditional_acceptance",
+                    "connective",
+                    "constraint_retention",
+                    "context_understanding",
+                    "conversation_closure",
+                    "correction",
+                    "daily_life",
+                    "demonstrative",
+                    "detailed_answer",
+                    "dialect",
+                    "education",
+                    "ellipsis",
+                    "emotional_disclosure",
+                    "explanation_adaptation",
+                    "factual_faithfulness",
+                    "figurative_language",
+                    "format_constraint",
+                    "games",
+                    "gratitude",
+                    "greeting",
+                    "hobbies",
+                    "indirect_expression",
+                    "intent_understanding",
+                    "invitation",
+                    "irony",
+                    "knowledge_boundary",
+                    "long_context",
+                    "long_input",
+                    "misplaced_register",
+                    "naturalness",
+                    "negation_scope",
+                    "no_advice",
+                    "no_questions",
+                    "off_topic",
+                    "overreaction",
+                    "paraphrase_stability",
+                    "particle",
+                    "planning",
+                    "polite_speech",
+                    "politeness",
+                    "pragmatics",
+                    "privacy",
+                    "reference_resolution",
+                    "relationships",
+                    "repetition",
+                    "request_for_evidence",
+                    "sentence_ending",
+                    "shopping",
+                    "short_input",
+                    "social_relation",
+                    "staged_understanding",
+                    "technology",
+                    "tone_constraint",
+                    "topic_return",
+                    "topic_shift",
+                    "travel",
+                    "typo",
+                    "uncertainty",
+                    "unnecessary_question",
+                    "unsupported_assumption",
+                    "unwanted_advice",
+                    "withdrawal",
+                    "work",
+                    "writing"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "knowledge_dependency"
+            ]
+          }
         }
       ],
       "properties": {
         "schema_version": {
           "enum": [
             "1.0.0",
-            "1.1.0"
+            "1.1.0",
+            "1.2.0"
           ],
           "title": "Schema Version",
           "type": "string"
@@ -591,6 +863,24 @@
           "const": "evaluation_only",
           "title": "Purpose",
           "type": "string"
+        },
+        "knowledge_dependency": {
+          "anyOf": [
+            {
+              "enum": [
+                "language_only",
+                "provided_knowledge",
+                "common_knowledge",
+                "domain_knowledge"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Knowledge Dependency"
         },
         "type": {
           "const": "multi_turn",
@@ -662,7 +952,8 @@
         "rubric": {
           "enum": [
             "ja_minimal_pair_v1",
-            "ja_minimal_pair_v2"
+            "ja_minimal_pair_v2",
+            "ja_minimal_pair_v3"
           ],
           "title": "Rubric",
           "type": "string"
@@ -856,13 +1147,124 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "schema_version": {
+                "const": "1.2.0"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evaluation": {
+                "properties": {
+                  "rubric": {
+                    "const": "ja_response_selection_v3"
+                  }
+                }
+              },
+              "knowledge_dependency": {
+                "enum": [
+                  "language_only",
+                  "provided_knowledge",
+                  "common_knowledge",
+                  "domain_knowledge"
+                ]
+              },
+              "tags": {
+                "items": {
+                  "enum": [
+                    "abbreviation",
+                    "ambiguity_resolution",
+                    "brief_answer",
+                    "casual_speech",
+                    "code_switching",
+                    "condition_update",
+                    "conditional_acceptance",
+                    "connective",
+                    "constraint_retention",
+                    "context_understanding",
+                    "conversation_closure",
+                    "correction",
+                    "daily_life",
+                    "demonstrative",
+                    "detailed_answer",
+                    "dialect",
+                    "education",
+                    "ellipsis",
+                    "emotional_disclosure",
+                    "explanation_adaptation",
+                    "factual_faithfulness",
+                    "figurative_language",
+                    "format_constraint",
+                    "games",
+                    "gratitude",
+                    "greeting",
+                    "hobbies",
+                    "indirect_expression",
+                    "intent_understanding",
+                    "invitation",
+                    "irony",
+                    "knowledge_boundary",
+                    "long_context",
+                    "long_input",
+                    "misplaced_register",
+                    "naturalness",
+                    "negation_scope",
+                    "no_advice",
+                    "no_questions",
+                    "off_topic",
+                    "overreaction",
+                    "paraphrase_stability",
+                    "particle",
+                    "planning",
+                    "polite_speech",
+                    "politeness",
+                    "pragmatics",
+                    "privacy",
+                    "reference_resolution",
+                    "relationships",
+                    "repetition",
+                    "request_for_evidence",
+                    "sentence_ending",
+                    "shopping",
+                    "short_input",
+                    "social_relation",
+                    "staged_understanding",
+                    "technology",
+                    "tone_constraint",
+                    "topic_return",
+                    "topic_shift",
+                    "travel",
+                    "typo",
+                    "uncertainty",
+                    "unnecessary_question",
+                    "unsupported_assumption",
+                    "unwanted_advice",
+                    "withdrawal",
+                    "work",
+                    "writing"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "knowledge_dependency"
+            ]
+          }
         }
       ],
       "properties": {
         "schema_version": {
           "enum": [
             "1.0.0",
-            "1.1.0"
+            "1.1.0",
+            "1.2.0"
           ],
           "title": "Schema Version",
           "type": "string"
@@ -912,6 +1314,24 @@
           "const": "evaluation_only",
           "title": "Purpose",
           "type": "string"
+        },
+        "knowledge_dependency": {
+          "anyOf": [
+            {
+              "enum": [
+                "language_only",
+                "provided_knowledge",
+                "common_knowledge",
+                "domain_knowledge"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Knowledge Dependency"
         },
         "type": {
           "const": "response_selection",
@@ -977,7 +1397,8 @@
         "rubric": {
           "enum": [
             "ja_response_selection_v1",
-            "ja_response_selection_v2"
+            "ja_response_selection_v2",
+            "ja_response_selection_v3"
           ],
           "title": "Rubric",
           "type": "string"
@@ -1120,13 +1541,151 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "schema_version": {
+                "const": "1.2.0"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evaluation": {
+                "properties": {
+                  "rubric": {
+                    "const": "ja_single_turn_v3"
+                  },
+                  "axes": {
+                    "allOf": [
+                      {
+                        "contains": {
+                          "const": "grammar"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "intent"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "naturalness"
+                        }
+                      },
+                      {
+                        "contains": {
+                          "const": "relevance"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "axes"
+                ]
+              },
+              "knowledge_dependency": {
+                "enum": [
+                  "language_only",
+                  "provided_knowledge",
+                  "common_knowledge",
+                  "domain_knowledge"
+                ]
+              },
+              "tags": {
+                "items": {
+                  "enum": [
+                    "abbreviation",
+                    "ambiguity_resolution",
+                    "brief_answer",
+                    "casual_speech",
+                    "code_switching",
+                    "condition_update",
+                    "conditional_acceptance",
+                    "connective",
+                    "constraint_retention",
+                    "context_understanding",
+                    "conversation_closure",
+                    "correction",
+                    "daily_life",
+                    "demonstrative",
+                    "detailed_answer",
+                    "dialect",
+                    "education",
+                    "ellipsis",
+                    "emotional_disclosure",
+                    "explanation_adaptation",
+                    "factual_faithfulness",
+                    "figurative_language",
+                    "format_constraint",
+                    "games",
+                    "gratitude",
+                    "greeting",
+                    "hobbies",
+                    "indirect_expression",
+                    "intent_understanding",
+                    "invitation",
+                    "irony",
+                    "knowledge_boundary",
+                    "long_context",
+                    "long_input",
+                    "misplaced_register",
+                    "naturalness",
+                    "negation_scope",
+                    "no_advice",
+                    "no_questions",
+                    "off_topic",
+                    "overreaction",
+                    "paraphrase_stability",
+                    "particle",
+                    "planning",
+                    "polite_speech",
+                    "politeness",
+                    "pragmatics",
+                    "privacy",
+                    "reference_resolution",
+                    "relationships",
+                    "repetition",
+                    "request_for_evidence",
+                    "sentence_ending",
+                    "shopping",
+                    "short_input",
+                    "social_relation",
+                    "staged_understanding",
+                    "technology",
+                    "tone_constraint",
+                    "topic_return",
+                    "topic_shift",
+                    "travel",
+                    "typo",
+                    "uncertainty",
+                    "unnecessary_question",
+                    "unsupported_assumption",
+                    "unwanted_advice",
+                    "withdrawal",
+                    "work",
+                    "writing"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "knowledge_dependency"
+            ]
+          }
         }
       ],
       "properties": {
         "schema_version": {
           "enum": [
             "1.0.0",
-            "1.1.0"
+            "1.1.0",
+            "1.2.0"
           ],
           "title": "Schema Version",
           "type": "string"
@@ -1176,6 +1735,24 @@
           "const": "evaluation_only",
           "title": "Purpose",
           "type": "string"
+        },
+        "knowledge_dependency": {
+          "anyOf": [
+            {
+              "enum": [
+                "language_only",
+                "provided_knowledge",
+                "common_knowledge",
+                "domain_knowledge"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Knowledge Dependency"
         },
         "type": {
           "const": "single_turn",

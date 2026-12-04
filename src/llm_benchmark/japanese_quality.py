@@ -7,6 +7,8 @@ import unicodedata
 from collections import Counter, defaultdict
 
 from llm_benchmark.domain import canonical, digest
+from llm_benchmark.japanese_schema import CORE_AXES
+from llm_benchmark.japanese_tags import TAG_REGISTRY_VERSION
 from llm_benchmark.storage import Store
 
 
@@ -20,6 +22,7 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
     other_lengths: list[int] = []
     seen: dict[str, str] = {}
     duplicates = []
+    missing_mandatory = []
     shortest = longest = multi_correct = 0
     with store.connection() as con:
         header = con.execute(
@@ -38,6 +41,12 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
             counters["validation_status"][record["provenance"]["validation_status"]] += 1
             counters["tags"].update(record["tags"])
             counters["schema_versions"][record["schema_version"]] += 1
+            counters["knowledge_dependency"][
+                record.get("knowledge_dependency", "unclassified_legacy")
+            ] += 1
+            counters["knowledge_by_type:" + kind][
+                record.get("knowledge_dependency", "unclassified_legacy")
+            ] += 1
             difficulties[kind].append(record["target_difficulty"])
             counters["difficulty_bands"][str(min(4, int(record["target_difficulty"] // 20)))] += 1
             normalized = re.sub(
@@ -50,6 +59,11 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
             if kind in {"single_turn", "multi_turn"}:
                 references[kind][str(len(e["reference_answers"]))] += 1
                 axes[kind].update(e["axes"])
+                mandatory = CORE_AXES | ({"context"} if kind == "multi_turn" else set())
+                if not mandatory <= set(e["axes"]):
+                    missing_mandatory.append(record["problem_id"])
+                else:
+                    counters["mandatory_axes_complete"][kind] += 1
                 counters["axis_counts"][str(len(e["axes"]))] += 1
                 lengths[kind].append(sum(len(m["content"]) for m in record["input"]["messages"]))
             if kind == "multi_turn":
@@ -115,6 +129,10 @@ def corpus_quality(store: Store, corpus_key: str) -> dict:
         "corpus_key": corpus_key,
         "manifest_hash": header[0],
         "count": sum(counters["types"].values()),
+        "tag_registry_version": TAG_REGISTRY_VERSION
+        if counters["schema_versions"].get("1.2.0")
+        else None,
+        "missing_mandatory_axes": missing_mandatory,
         "distributions": {
             key: dict(sorted(value.items())) for key, value in sorted(counters.items())
         },

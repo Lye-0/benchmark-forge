@@ -28,6 +28,7 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
             if frozen.config.evaluation_mode != "japanese" or frozen.grader_version not in {
                 "japanese-v1",
                 "japanese-v2",
+                "japanese-v3",
             }:
                 raise ValueError("mode")
             run_id = header["id"]
@@ -102,9 +103,11 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
                         {k: v for k, v in corpus_record.items() if k != "display_mapping"},
                         strict=True,
                     )
-                    expected_version = (
-                        "1.0.0" if frozen.grader_version == "japanese-v1" else "1.1.0"
-                    )
+                    expected_version = {
+                        "japanese-v1": "1.0.0",
+                        "japanese-v2": "1.1.0",
+                        "japanese-v3": "1.2.0",
+                    }[frozen.grader_version]
                     if (
                         corpus_record["schema_version"] != expected_version
                         or frozen.metadata["japanese"]["rubric_version"] != expected_version

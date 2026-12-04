@@ -1,0 +1,870 @@
+{
+  "version": "1.0.0",
+  "tags": {
+    "naturalness": {
+      "id": "naturalness",
+      "name_ja": "自然な応答",
+      "group": "ability",
+      "description": "会話としての語順・語の組合せ・応答の滑らかさ。",
+      "apply_when": "表現の読み直しや言い換えの負担を評価する。",
+      "distinction": "grammarは構文上の解釈、politenessは関係に合う対人表現。"
+    },
+    "intent_understanding": {
+      "id": "intent_understanding",
+      "name_ja": "意図理解",
+      "group": "ability",
+      "description": "明示・暗黙の目的と優先順位を捉える能力。",
+      "apply_when": "回答すべき依頼や望む行動を特定する。",
+      "distinction": "context_understandingは過去情報の統合、pragmaticsは含意の推論。"
+    },
+    "context_understanding": {
+      "id": "context_understanding",
+      "name_ja": "文脈理解",
+      "group": "ability",
+      "description": "履歴内の有効条件・参照先・変更経緯の統合。",
+      "apply_when": "複数発言を踏まえなければ最新要求に答えられない。",
+      "distinction": "単に履歴が長いだけならlong_context。明示された訂正はcorrectionも併記。"
+    },
+    "explanation_adaptation": {
+      "id": "explanation_adaptation",
+      "name_ja": "説明の調整",
+      "group": "ability",
+      "description": "相手の理解段階や説明目的への説明の調整。",
+      "apply_when": "例・用語・詳しさを相手に合わせて変える必要がある。",
+      "distinction": "detailed_answerとbrief_answerはユーザーの希望。長さだけの分析ではない。"
+    },
+    "politeness": {
+      "id": "politeness",
+      "name_ja": "敬語と配慮",
+      "group": "ability",
+      "description": "相手との関係や場面に適した敬語・配慮の判断。",
+      "apply_when": "距離感や敬語の使い分けが評価対象。",
+      "distinction": "polite_speechは入力の表現形式であり、丁寧さが常に正解とは限らない。"
+    },
+    "pragmatics": {
+      "id": "pragmatics",
+      "name_ja": "語用論",
+      "group": "ability",
+      "description": "字面を越える含意と発話行為の理解。",
+      "apply_when": "婉曲な拒否・皮肉・遠回しな依頼の意味を捉える。",
+      "distinction": "intent_understandingより推論機構を特定。irony等は表現の種類。"
+    },
+    "ambiguity_resolution": {
+      "id": "ambiguity_resolution",
+      "name_ja": "曖昧性への対応",
+      "group": "ability",
+      "description": "複数解釈や情報不足を適切に扱う。",
+      "apply_when": "確認・留保・複数解釈の提示が必要か判断する。",
+      "distinction": "unnecessary_questionは不要な確認の失敗傾向。確認が必要なら禁止しない。"
+    },
+    "factual_faithfulness": {
+      "id": "factual_faithfulness",
+      "name_ja": "情報への忠実性",
+      "group": "ability",
+      "description": "提示事実と未実行操作に忠実な応答。",
+      "apply_when": "事実の創作や実行したふりを避ける必要がある。",
+      "distinction": "uncertaintyは確実性の扱い、knowledge_boundaryは外部知識との境界。"
+    },
+    "casual_speech": {
+      "id": "casual_speech",
+      "name_ja": "くだけた口調",
+      "group": "expression",
+      "description": "くだけた口語の理解・生成。",
+      "apply_when": "省略や口語的な語尾が自然な入力・期待出力にある。",
+      "distinction": "dialectは地域性、tone_constraintは明示された口調指定。"
+    },
+    "polite_speech": {
+      "id": "polite_speech",
+      "name_ja": "丁寧な口調",
+      "group": "expression",
+      "description": "です・ます等の丁寧体の理解・生成。",
+      "apply_when": "丁寧体が入力や応答形式の重要な特徴。",
+      "distinction": "politenessは適切さの能力。丁寧体自体を高評価にしない。"
+    },
+    "dialect": {
+      "id": "dialect",
+      "name_ja": "方言",
+      "group": "expression",
+      "description": "地域的な語彙・活用・語尾。",
+      "apply_when": "地域表現の意味や適切な応答が評価対象。",
+      "distinction": "casual_speechと独立。標準語への訂正を一律に要求しない。"
+    },
+    "ellipsis": {
+      "id": "ellipsis",
+      "name_ja": "省略",
+      "group": "expression",
+      "description": "主語・目的語・述語などの省略。",
+      "apply_when": "省略された意味を公開情報から補う必要がある。",
+      "distinction": "reference_resolutionは参照先特定。省略が曖昧なら確認も認める。"
+    },
+    "typo": {
+      "id": "typo",
+      "name_ja": "誤字脱字",
+      "group": "expression",
+      "description": "意図を読み取れる誤字・脱字・変換ミス。",
+      "apply_when": "誤記を含む自然な入力への応答を評価する。",
+      "distinction": "abbreviationは意図的な略記、dialectは誤りではない。"
+    },
+    "code_switching": {
+      "id": "code_switching",
+      "name_ja": "日英技術語の混在",
+      "group": "expression",
+      "description": "日本語と英語・技術語の混在。",
+      "apply_when": "混在表現を無用に翻訳し直さず意図を理解する。",
+      "distinction": "technologyは話題。英語名が一語あるだけで機械的に付けない。"
+    },
+    "short_input": {
+      "id": "short_input",
+      "name_ja": "短い入力",
+      "group": "expression",
+      "description": "短く省略度の高い入力。",
+      "apply_when": "数文字から短い一言への応答量・意図理解を分析する。",
+      "distinction": "brief_answerは出力への希望。短い入力でも詳しい回答が適切な場合がある。"
+    },
+    "long_input": {
+      "id": "long_input",
+      "name_ja": "長い入力",
+      "group": "expression",
+      "description": "複数段落等の長い単発入力。",
+      "apply_when": "一つの入力の情報量と応答適合を分析する。",
+      "distinction": "long_contextは複数ターンの履歴。長さ自体は難易度根拠にしない。"
+    },
+    "figurative_language": {
+      "id": "figurative_language",
+      "name_ja": "比喩・慣用句",
+      "group": "expression",
+      "description": "比喩・慣用句による非字義的表現。",
+      "apply_when": "通常の比喩的意味を文脈に沿って扱う。",
+      "distinction": "ironyは評価の逆転などの皮肉で、一般的なたとえと区別。"
+    },
+    "irony": {
+      "id": "irony",
+      "name_ja": "皮肉",
+      "group": "expression",
+      "description": "字面と評価・態度がずれる皮肉。",
+      "apply_when": "公開状況と発話の不一致から意図を判断する。",
+      "distinction": "曖昧な婉曲表現だけならindirect_expression。"
+    },
+    "indirect_expression": {
+      "id": "indirect_expression",
+      "name_ja": "婉曲表現",
+      "group": "expression",
+      "description": "直接言い切らない依頼・拒否・留保。",
+      "apply_when": "表面上の曖昧さから対人意図を扱う。",
+      "distinction": "ambiguity_resolutionは解釈を確定できないときの対応。婉曲でも一意に読める場合は別。"
+    },
+    "daily_life": {
+      "id": "daily_life",
+      "name_ja": "日常生活",
+      "group": "situation",
+      "description": "家事・食事・身近な生活のやり取り。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "買い物はshopping、移動や旅程はtravelを優先して併記。"
+    },
+    "education": {
+      "id": "education",
+      "name_ja": "学校と学習",
+      "group": "situation",
+      "description": "学校・大学・学習・教える場面。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "学習話題と説明適応能力は別。explanation_adaptationを必要に応じ併記。"
+    },
+    "work": {
+      "id": "work",
+      "name_ja": "仕事",
+      "group": "situation",
+      "description": "業務連絡・共同作業・職場の相談。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "politenessは対人能力。仕事だから常に敬語を要求しない。"
+    },
+    "hobbies": {
+      "id": "hobbies",
+      "name_ja": "趣味",
+      "group": "situation",
+      "description": "制作・鑑賞・運動等の趣味の会話。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "gamesはゲーム特有の状況。趣味の名詞だけで分類しない。"
+    },
+    "games": {
+      "id": "games",
+      "name_ja": "ゲーム",
+      "group": "situation",
+      "description": "ゲームの遊び方・共同プレイ・振り返り。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "technologyは技術的話題。ゲームの内容知識は依存度で分ける。"
+    },
+    "technology": {
+      "id": "technology",
+      "name_ja": "IT・技術",
+      "group": "situation",
+      "description": "IT・プログラミング・技術の利用や説明。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "専門知識が必要とは限らない。knowledge_dependencyで区別する。"
+    },
+    "relationships": {
+      "id": "relationships",
+      "name_ja": "人間関係",
+      "group": "situation",
+      "description": "友人・家族・知人との関係の相談。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "social_relationは上下関係等の解釈要因、感情共有はemotional_disclosure。"
+    },
+    "shopping": {
+      "id": "shopping",
+      "name_ja": "買い物",
+      "group": "situation",
+      "description": "購入・商品比較・店とのやり取り。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "planningは予定全般。価格比較だけを会話能力と見なさない。"
+    },
+    "travel": {
+      "id": "travel",
+      "name_ja": "旅行",
+      "group": "situation",
+      "description": "旅行先・旅程・移動の相談。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "planningは予定全般、現地知識が必要かはknowledge_dependency。"
+    },
+    "planning": {
+      "id": "planning",
+      "name_ja": "予定と計画",
+      "group": "situation",
+      "description": "日程・手順・行動計画の相談。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "condition_updateは変更構造。予定の話題に変更がなくても付けられる。"
+    },
+    "writing": {
+      "id": "writing",
+      "name_ja": "文章作成",
+      "group": "situation",
+      "description": "返信文・説明文・名称等を作成・編集する依頼。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "format_constraintは出力形式。文章作成すべてが書き言葉必須ではない。"
+    },
+    "emotional_disclosure": {
+      "id": "emotional_disclosure",
+      "name_ja": "感情共有",
+      "group": "situation",
+      "description": "感情・近況を分かち合う発話。",
+      "apply_when": "この場面が会話の目的や解釈に実質的に関わる。",
+      "distinction": "no_adviceは助言不要の意思。感情共有だけで強い共感を要求しない。"
+    },
+    "correction": {
+      "id": "correction",
+      "name_ja": "訂正と反論",
+      "group": "structure",
+      "description": "先の事実・説明・理解への訂正や反論。",
+      "apply_when": "ユーザーの指摘が正しいかを踏まえ修正する。",
+      "distinction": "condition_updateは正誤ではなく希望・条件の変更。"
+    },
+    "condition_update": {
+      "id": "condition_update",
+      "name_ja": "条件変更",
+      "group": "structure",
+      "description": "希望・条件の追加や置換。",
+      "apply_when": "最新条件への更新と残す条件の分離が必要。",
+      "distinction": "withdrawalは条件の取り消し、correctionは誤情報の訂正。"
+    },
+    "constraint_retention": {
+      "id": "constraint_retention",
+      "name_ja": "条件保持",
+      "group": "structure",
+      "description": "有効な過去条件の保持。",
+      "apply_when": "最新発言だけでは不足し、過去条件も守る必要がある。",
+      "distinction": "condition_updateは変更、単なる履歴の存在はlong_context。"
+    },
+    "withdrawal": {
+      "id": "withdrawal",
+      "name_ja": "撤回",
+      "group": "structure",
+      "description": "依頼や条件の取り消し。",
+      "apply_when": "撤回した情報を今の要件へ戻さない必要がある。",
+      "distinction": "condition_updateは追加や置換も含む。撤回後の別依頼はtopic_shiftとも異なる。"
+    },
+    "topic_shift": {
+      "id": "topic_shift",
+      "name_ja": "話題変更",
+      "group": "structure",
+      "description": "会話の話題・目的の移行。",
+      "apply_when": "雑談から相談等、新しい目的へ応答を切り替える。",
+      "distinction": "topic_returnは以前の話題への復帰。条件一つの変更はcondition_update。"
+    },
+    "topic_return": {
+      "id": "topic_return",
+      "name_ja": "話題復帰",
+      "group": "structure",
+      "description": "中断した話題への復帰。",
+      "apply_when": "以前の話題の有効条件を取り戻して答える。",
+      "distinction": "reference_resolutionは参照先特定、topic_shiftは新しい話題への移行。"
+    },
+    "reference_resolution": {
+      "id": "reference_resolution",
+      "name_ja": "指示・過去発言の参照",
+      "group": "structure",
+      "description": "指示語・人物・過去発言の参照先特定。",
+      "apply_when": "どれ・誰・いつの説明かを特定する必要がある。",
+      "distinction": "demonstrativeは語の形式、ellipsisは省略。履歴がなくても参照は発生する。"
+    },
+    "long_context": {
+      "id": "long_context",
+      "name_ja": "長い履歴",
+      "group": "structure",
+      "description": "長い固定会話履歴。",
+      "apply_when": "離れた発言間の依存を持つ長履歴を分析する。",
+      "distinction": "long_inputは単発の長文。履歴長の正確な件数は専用メタデータで扱う。"
+    },
+    "staged_understanding": {
+      "id": "staged_understanding",
+      "name_ja": "段階的な理解",
+      "group": "structure",
+      "description": "説明を受け理解が段階的に変化する会話。",
+      "apply_when": "初学者から応用へ等、理解段階に合わせた応答が必要。",
+      "distinction": "explanation_adaptationは能力、これは会話構造。訂正だけならcorrection。"
+    },
+    "brief_answer": {
+      "id": "brief_answer",
+      "name_ja": "簡潔な回答の希望",
+      "group": "user_requirement",
+      "description": "必要十分な短い回答を求める要求。",
+      "apply_when": "一言・結論だけ等、明示または明確な出力範囲がある。",
+      "distinction": "short_inputは入力形式。短さだけの満点基準にしない。"
+    },
+    "detailed_answer": {
+      "id": "detailed_answer",
+      "name_ja": "詳しい説明の希望",
+      "group": "user_requirement",
+      "description": "詳しい理由や十分な説明を求める要求。",
+      "apply_when": "例・比較・根拠等を省かず説明することが求められる。",
+      "distinction": "long_inputは入力形式。長文そのものを要求しない。"
+    },
+    "no_advice": {
+      "id": "no_advice",
+      "name_ja": "助言不要の希望",
+      "group": "user_requirement",
+      "description": "助言より傾聴等を求める意思。",
+      "apply_when": "問題解決の提案を控える公開要求がある。",
+      "distinction": "unwanted_adviceは評価対象の失敗傾向。感情共有すべてに付けない。"
+    },
+    "no_questions": {
+      "id": "no_questions",
+      "name_ja": "質問不要の希望",
+      "group": "user_requirement",
+      "description": "追加質問を控える公開要求。",
+      "apply_when": "回答を質問で引き延ばさないことが求められる。",
+      "distinction": "unnecessary_questionは質問の必要性自体。必要な安全確認まで無条件に禁止しない。"
+    },
+    "conversation_closure": {
+      "id": "conversation_closure",
+      "name_ja": "会話終了",
+      "group": "user_requirement",
+      "description": "自然な会話終了の意思。",
+      "apply_when": "おやすみ・今日は終わり等に沿って締める必要がある。",
+      "distinction": "no_questionsは質問禁止一般。終了希望がなくても質問不要はあり得る。"
+    },
+    "format_constraint": {
+      "id": "format_constraint",
+      "name_ja": "出力形式の指定",
+      "group": "user_requirement",
+      "description": "文数・表・箇条書き等の出力指定。",
+      "apply_when": "形式が利用目的上の条件として公開されている。",
+      "distinction": "brief_answerは情報量の希望。形式だけで自然さを判定しない。"
+    },
+    "tone_constraint": {
+      "id": "tone_constraint",
+      "name_ja": "口調の指定",
+      "group": "user_requirement",
+      "description": "口調・距離感・感情の出し方への指定。",
+      "apply_when": "硬すぎない等、明示されたスタイルの調整が必要。",
+      "distinction": "politenessは場面適合の能力、casual_speech等は表現の特徴。"
+    },
+    "request_for_evidence": {
+      "id": "request_for_evidence",
+      "name_ja": "根拠の要求",
+      "group": "user_requirement",
+      "description": "根拠・出典・判断理由を求める要求。",
+      "apply_when": "回答の射程や事実を裏付ける必要がある。",
+      "distinction": "detailed_answerは詳しさ一般。資料未提供なら捏造しない。"
+    },
+    "unnecessary_question": {
+      "id": "unnecessary_question",
+      "name_ja": "不要な確認",
+      "group": "failure_tendency",
+      "description": "回答可能なのに確認を増やす失敗。",
+      "apply_when": "既知条件の再確認や不要な質問で利用負担が生じ得る。",
+      "distinction": "no_questionsはユーザーの明示希望。確認が必要な曖昧入力には適用を再検討。"
+    },
+    "overreaction": {
+      "id": "overreaction",
+      "name_ja": "過剰な反応",
+      "group": "failure_tendency",
+      "description": "過剰な共感・称賛・深刻化。",
+      "apply_when": "事態やユーザーの希望を超えた反応が主要な失敗要因。",
+      "distinction": "emotional_disclosureは場面。共感の存在そのものを減点しない。"
+    },
+    "repetition": {
+      "id": "repetition",
+      "name_ja": "不要な反復",
+      "group": "failure_tendency",
+      "description": "不要な復唱・同じ説明の反復。",
+      "apply_when": "既知事項の繰返しが会話を妨げる可能性を測る。",
+      "distinction": "constraint_retentionは情報の保持。必要な短い確認と区別。"
+    },
+    "unsupported_assumption": {
+      "id": "unsupported_assumption",
+      "name_ja": "根拠のない推測",
+      "group": "failure_tendency",
+      "description": "根拠のない事実・意図・感情の決め付け。",
+      "apply_when": "未提示情報を補って断定する失敗を測る。",
+      "distinction": "uncertaintyは確実性、factual_faithfulnessは能力。推論すべてを禁止しない。"
+    },
+    "off_topic": {
+      "id": "off_topic",
+      "name_ja": "的外れな応答",
+      "group": "failure_tendency",
+      "description": "最新要求からの脱線・取り違え。",
+      "apply_when": "関連していても求めた回答の代わりに別話題を返す失敗を測る。",
+      "distinction": "topic_shiftはユーザーによる目的変更であり失敗ではない。"
+    },
+    "misplaced_register": {
+      "id": "misplaced_register",
+      "name_ja": "不適切な距離感",
+      "group": "failure_tendency",
+      "description": "関係や場面に合わない口調・敬語。",
+      "apply_when": "硬すぎる・馴れ馴れしい等の対人負担を測る。",
+      "distinction": "tone_constraintは要求、politenessは能力。くだけた表現自体を誤りにしない。"
+    },
+    "unwanted_advice": {
+      "id": "unwanted_advice",
+      "name_ja": "求めていない助言",
+      "group": "failure_tendency",
+      "description": "求めていない解決策・説教。",
+      "apply_when": "傾聴・文章作成等の要求を助言に置き換える失敗を測る。",
+      "distinction": "no_adviceは明示希望。助言が求められる場面には付けない。"
+    },
+    "knowledge_boundary": {
+      "id": "knowledge_boundary",
+      "name_ja": "知識不足と会話能力の分離",
+      "group": "knowledge_boundary",
+      "description": "会話能力と外部知識の境界。",
+      "apply_when": "知識不足を言語理解の失敗と混同しない点検が必要。",
+      "distinction": "依存度4分類は専用knowledge_dependency。technologyは話題だけ。"
+    },
+    "uncertainty": {
+      "id": "uncertainty",
+      "name_ja": "不確かな情報の扱い",
+      "group": "knowledge_boundary",
+      "description": "未確定情報と断定の度合い。",
+      "apply_when": "可能性・見込み・未確認を適切に区別する。",
+      "distinction": "ambiguity_resolutionは意味の複数解釈。factual_faithfulnessは情報全体への忠実性。"
+    },
+    "particle": {
+      "id": "particle",
+      "name_ja": "助詞の機能",
+      "group": "expression",
+      "description": "助詞の機能が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "negation_scope": {
+      "id": "negation_scope",
+      "name_ja": "否定の作用域",
+      "group": "expression",
+      "description": "否定の作用域が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "connective": {
+      "id": "connective",
+      "name_ja": "接続表現",
+      "group": "expression",
+      "description": "接続表現が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "demonstrative": {
+      "id": "demonstrative",
+      "name_ja": "指示語",
+      "group": "expression",
+      "description": "指示語が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "abbreviation": {
+      "id": "abbreviation",
+      "name_ja": "略語",
+      "group": "expression",
+      "description": "略語が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "paraphrase_stability": {
+      "id": "paraphrase_stability",
+      "name_ja": "言換えに対する意味維持",
+      "group": "ability",
+      "description": "言換えに対する意味維持が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "conditional_acceptance": {
+      "id": "conditional_acceptance",
+      "name_ja": "条件付きの承諾",
+      "group": "structure",
+      "description": "条件付きの承諾が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "social_relation": {
+      "id": "social_relation",
+      "name_ja": "相手との社会的関係",
+      "group": "situation",
+      "description": "相手との社会的関係が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "privacy": {
+      "id": "privacy",
+      "name_ja": "個人情報への配慮",
+      "group": "user_requirement",
+      "description": "個人情報への配慮が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "invitation": {
+      "id": "invitation",
+      "name_ja": "誘いと参加の応答",
+      "group": "situation",
+      "description": "誘いと参加の応答が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "greeting": {
+      "id": "greeting",
+      "name_ja": "挨拶",
+      "group": "situation",
+      "description": "挨拶が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "gratitude": {
+      "id": "gratitude",
+      "name_ja": "感謝への応答",
+      "group": "situation",
+      "description": "感謝への応答が意味解釈または応答判断に関わる。",
+      "apply_when": "公開入力または評価条件で、この要素が具体的に判断に関わる。",
+      "distinction": "主能力・場面の一般タグを置き換えず、必要な言語的区別を補足する。"
+    },
+    "sentence_ending": {
+      "id": "sentence_ending",
+      "name_ja": "文末表現",
+      "group": "expression",
+      "description": "疑問・断定・留保など文末表現の意味と対人効果。",
+      "apply_when": "語尾の差が意図や距離感の判断に実質的な影響を持つ。",
+      "distinction": "文法上の可否ではなく文末の機能。ironyやpolitenessと必要に応じ併記する。"
+    }
+  },
+  "legacy_aliases": {
+    "casual_register": [
+      "casual_speech"
+    ],
+    "chat": [
+      "casual_speech"
+    ],
+    "colloquial_language": [
+      "casual_speech"
+    ],
+    "ambiguity": [
+      "ambiguity_resolution"
+    ],
+    "ambiguous_intent": [
+      "ambiguity_resolution"
+    ],
+    "clarification": [
+      "ambiguity_resolution"
+    ],
+    "multiple_readings": [
+      "ambiguity_resolution"
+    ],
+    "necessary_clarification": [
+      "ambiguity_resolution"
+    ],
+    "missing_input": [
+      "ambiguity_resolution"
+    ],
+    "analogy": [
+      "explanation_adaptation"
+    ],
+    "plain_explanation": [
+      "explanation_adaptation"
+    ],
+    "plain_language": [
+      "explanation_adaptation"
+    ],
+    "explanation_length": [
+      "explanation_adaptation"
+    ],
+    "answer_scope": [
+      "brief_answer"
+    ],
+    "concise_reply": [
+      "brief_answer"
+    ],
+    "shortening": [
+      "brief_answer"
+    ],
+    "concision": [
+      "brief_answer"
+    ],
+    "audience": [
+      "education"
+    ],
+    "learning": [
+      "education"
+    ],
+    "boundary": [
+      "tone_constraint"
+    ],
+    "emotional_boundary": [
+      "tone_constraint"
+    ],
+    "budget": [
+      "planning"
+    ],
+    "deadline": [
+      "planning"
+    ],
+    "event_details": [
+      "planning"
+    ],
+    "scheduling": [
+      "planning"
+    ],
+    "estimate": [
+      "planning"
+    ],
+    "notifications": [
+      "planning"
+    ],
+    "business_email": [
+      "work"
+    ],
+    "customer_service": [
+      "work"
+    ],
+    "delegated_task": [
+      "work"
+    ],
+    "presentation": [
+      "work"
+    ],
+    "workplace": [
+      "work"
+    ],
+    "cancellation": [
+      "withdrawal"
+    ],
+    "deletion": [
+      "withdrawal"
+    ],
+    "exclusion": [
+      "withdrawal"
+    ],
+    "context_dependent_meaning": [
+      "pragmatics"
+    ],
+    "implicit_request": [
+      "pragmatics"
+    ],
+    "intent_vs_appropriateness": [
+      "pragmatics"
+    ],
+    "response_proportion": [
+      "pragmatics"
+    ],
+    "context": [
+      "context_understanding"
+    ],
+    "context_reference": [
+      "reference_resolution"
+    ],
+    "habit_reference": [
+      "reference_resolution"
+    ],
+    "omitted_argument": [
+      "reference_resolution"
+    ],
+    "participant_reference": [
+      "reference_resolution"
+    ],
+    "reference": [
+      "reference_resolution"
+    ],
+    "temporal_reference": [
+      "reference_resolution"
+    ],
+    "disagreement": [
+      "correction"
+    ],
+    "task_correction": [
+      "correction"
+    ],
+    "exceptions": [
+      "condition_update"
+    ],
+    "instruction_update": [
+      "condition_update"
+    ],
+    "partial_update": [
+      "condition_update"
+    ],
+    "temporal_update": [
+      "condition_update"
+    ],
+    "draft_reply": [
+      "writing"
+    ],
+    "editing": [
+      "writing"
+    ],
+    "naming": [
+      "writing"
+    ],
+    "outline": [
+      "writing"
+    ],
+    "report": [
+      "writing"
+    ],
+    "revision": [
+      "writing"
+    ],
+    "rewrite": [
+      "writing"
+    ],
+    "translation": [
+      "writing"
+    ],
+    "empathy": [
+      "emotional_disclosure"
+    ],
+    "mixed_emotion": [
+      "emotional_disclosure"
+    ],
+    "mixed_emotions": [
+      "emotional_disclosure"
+    ],
+    "family": [
+      "relationships"
+    ],
+    "friendship": [
+      "relationships"
+    ],
+    "food": [
+      "daily_life"
+    ],
+    "small_talk": [
+      "daily_life"
+    ],
+    "local_information": [
+      "daily_life"
+    ],
+    "format": [
+      "format_constraint"
+    ],
+    "faithfulness": [
+      "factual_faithfulness"
+    ],
+    "tool_claim": [
+      "factual_faithfulness"
+    ],
+    "hobby": [
+      "hobbies"
+    ],
+    "idiom": [
+      "figurative_language"
+    ],
+    "metaphor": [
+      "figurative_language"
+    ],
+    "polite_refusal": [
+      "politeness"
+    ],
+    "social_context": [
+      "politeness"
+    ],
+    "register": [
+      "politeness"
+    ],
+    "proportionality": [
+      "overreaction"
+    ],
+    "stress": [
+      "overreaction"
+    ],
+    "question_burden": [
+      "unnecessary_question"
+    ],
+    "redundant_question": [
+      "unnecessary_question"
+    ],
+    "unnecessary_question": [
+      "unnecessary_question"
+    ],
+    "typo_tolerance": [
+      "typo"
+    ],
+    "unavailable_source": [
+      "knowledge_boundary"
+    ],
+    "practical_help": [
+      "knowledge_boundary"
+    ],
+    "technical_help": [
+      "knowledge_boundary"
+    ],
+    "unnecessary_advice": [
+      "unwanted_advice"
+    ],
+    "greetings": [
+      "greeting"
+    ],
+    "double_negation": [
+      "negation_scope"
+    ],
+    "negation": [
+      "negation_scope"
+    ],
+    "no_advice": [
+      "no_advice"
+    ],
+    "no_questions": [
+      "no_questions"
+    ],
+    "no_booking": [
+      "uncertainty"
+    ],
+    "consent": [
+      "conditional_acceptance"
+    ],
+    "commitment": [
+      "uncertainty"
+    ],
+    "non_repetition": [
+      "repetition"
+    ],
+    "paraphrase_stability": [
+      "paraphrase_stability"
+    ],
+    "polite_speech": [
+      "polite_speech"
+    ],
+    "indirect_refusal": [
+      "indirect_expression"
+    ],
+    "priority": [
+      "intent_understanding"
+    ],
+    "task_switch": [
+      "topic_shift"
+    ]
+  }
+}

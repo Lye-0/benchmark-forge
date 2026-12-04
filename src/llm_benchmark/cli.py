@@ -495,5 +495,18 @@ def corpus_quality_report(corpus_key: str, output: Path):
         raise typer.Exit(1) from exc
 
 
+@app.command("japanese-compare-judges")
+def japanese_compare_judges(run_id: str, left: str, right: str):
+    """Compare two scoring editions on the same saved answers."""
+    from llm_benchmark.japanese_grading import compare_judges
+
+    try:
+        typer.echo(
+            json.dumps(compare_judges(store(), run_id, left, right), ensure_ascii=False, indent=2)
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+
+
 if __name__ == "__main__":
     app()

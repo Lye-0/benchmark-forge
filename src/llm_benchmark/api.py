@@ -30,6 +30,7 @@ from llm_benchmark.japanese import build_japanese_set, corpora, import_corpus
 from llm_benchmark.japanese_grading import (
     HumanScore,
     JudgeRequest,
+    compare_judges,
     human_score,
     japanese_summary,
     judge_run,
@@ -265,6 +266,12 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
     @app.get("/api/japanese/runs/{run_id}")
     def japanese_report(run_id: str, edition: str = Query(default="rule", max_length=100)):
         return japanese_summary(store, run_id, edition)
+
+    @app.get("/api/japanese/runs/{run_id}/judge-comparison")
+    def japanese_judge_comparison(
+        run_id: str, left: str = Query(max_length=100), right: str = Query(max_length=100)
+    ):
+        return compare_judges(store, run_id, left, right)
 
     @app.post("/api/japanese/runs/{run_id}/scores/{index}")
     def japanese_human(run_id: str, index: int, value: HumanScore):

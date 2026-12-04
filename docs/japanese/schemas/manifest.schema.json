@@ -81,6 +81,22 @@
           }
         }
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.2.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rubric_version": {
+            "const": "1.2.0"
+          }
+        }
+      }
     }
   ],
   "properties": {
@@ -117,7 +133,8 @@
     "schema_version": {
       "enum": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.2.0"
       ],
       "title": "Schema Version",
       "type": "string"
@@ -125,7 +142,8 @@
     "rubric_version": {
       "enum": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.2.0"
       ],
       "title": "Rubric Version",
       "type": "string"

@@ -229,7 +229,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
     if config.corpus_key not in entries:
         raise ValueError("コーパスを先に取り込んでください")
     corpus = entries[config.corpus_key]
-    if corpus["manifest"]["schema_version"] == "1.1.0":
+    if corpus["manifest"]["schema_version"] != "1.0.0":
         # Validate defaults before hashing so explicit defaults and saved config agree.
         # Legacy numeric representations remain untouched to preserve v1 freeze hashes.
         config = JapaneseConfig.model_validate(config.model_dump())
@@ -288,6 +288,12 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
                 "hash": logical_hash,
             }
         )
+        if r["schema_version"] == "1.2.0":
+            logical[-1].update(
+                knowledge_dependency=r["knowledge_dependency"],
+                history_messages=len(r["input"]["messages"]) if r["type"] == "multi_turn" else None,
+                tags=r["tags"],
+            )
         if r["type"] == "response_selection":
             options = r["input"]["options"]
             rng.shuffle(options)
@@ -295,7 +301,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         cases = ["a", "b"] if r["type"] == "minimal_pair" else [None]
         for case in cases:
             problems.append(corpus_problem(r, case, config.seed, config.corpus_key))
-    revision = 1 if corpus["manifest"]["schema_version"] == "1.0.0" else 2
+    revision = {"1.0.0": 1, "1.1.0": 2, "1.2.0": 3}[corpus["manifest"]["schema_version"]]
     metadata = {
         "japanese": {
             "config": config.model_dump(),
@@ -311,6 +317,8 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
             "grading_conditions": f"rule-v{revision}; human/local-judge separate immutable editions",
         }
     }
+    if revision == 3:
+        metadata["japanese"]["tag_registry_version"] = "1.0.0"
     internal = SetConfig(
         generator_ids=["japanese.corpus"],
         count=len(problems),
@@ -333,9 +341,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         config=internal,
         problems=problems,
         profile_version=f"Japanese Preview v{revision}",
-        grader_version=(
-            "japanese-v1" if corpus["manifest"]["schema_version"] == "1.0.0" else "japanese-v2"
-        ),
+        grader_version=f"japanese-v{revision}",
         weights={p.problem_id: 1 / len(problems) for p in problems},
         metadata=metadata,
         warnings=[
