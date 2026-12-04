@@ -1,6 +1,7 @@
 """Synthetic data only: these fixtures must never be adopted as the private corpus."""
 
 import hashlib
+import io
 import json
 from pathlib import Path
 
@@ -227,9 +228,9 @@ def test_import_idempotence_immutability_rollback_and_private_errors(japanese, t
     import_corpus(db, path)
     assert corpora(db) == first
     new = write_corpus(tmp_path / "new", version="test")
-    manifest = json.loads((new / "manifest.json").read_text())
+    manifest = json.loads((new / "manifest.json").read_text(encoding="utf-8"))
     manifest["source"] = "different"
-    (new / "manifest.json").write_text(canonical(manifest))
+    (new / "manifest.json").write_text(canonical(manifest), encoding="utf-8")
     with pytest.raises(ValueError, match="内容は非表示"):
         import_corpus(db, new)
     records = [artificial("single_turn", 1), artificial("single_turn", 1)]
@@ -254,17 +255,17 @@ def test_import_idempotence_immutability_rollback_and_private_errors(japanese, t
 )
 def test_path_attacks(japanese, attack):
     db, path, _ = japanese
-    manifest = json.loads((path / "manifest.json").read_text())
+    manifest = json.loads((path / "manifest.json").read_text(encoding="utf-8"))
     manifest["version"] = "bad"
     manifest["files"][0]["path"] = attack
-    (path / "manifest.json").write_text(canonical(manifest))
+    (path / "manifest.json").write_text(canonical(manifest), encoding="utf-8")
     with pytest.raises(ValueError):
         import_corpus(db, path)
 
 
 def test_symlink_and_hash_and_duplicate_json_keys(japanese, tmp_path):
     db, path, _ = japanese
-    manifest = json.loads((path / "manifest.json").read_text())
+    manifest = json.loads((path / "manifest.json").read_text(encoding="utf-8"))
     original = path / manifest["files"][0]["path"]
     moved = tmp_path / "moved.jsonl"
     original.rename(moved)
@@ -275,7 +276,9 @@ def test_symlink_and_hash_and_duplicate_json_keys(japanese, tmp_path):
     original.write_bytes(moved.read_bytes() + b" ")
     with pytest.raises(ValueError):
         import_corpus(db, path)
-    (path / "manifest.json").write_text('{"source":"PRIVATE_SECRET","source":"duplicate"}')
+    (path / "manifest.json").write_text(
+        '{"source":"PRIVATE_SECRET","source":"duplicate"}', encoding="utf-8"
+    )
     with pytest.raises(ValueError) as exc:
         import_corpus(db, path)
     assert "PRIVATE_SECRET" not in str(exc.value)
@@ -445,14 +448,25 @@ def test_ui_api_import_restricts_paths_and_cli(tmp_path, monkeypatch):
     runner = CliRunner()
     assert runner.invoke(app, ["corpus-list"]).exit_code == 0
     config = tmp_path / "config.json"
-    config.write_text('{"corpus_key":"artificial@test","count":4,"allow_unreviewed":true}')
+    config.write_text(
+        '{"corpus_key":"artificial@test","count":4,"allow_unreviewed":true}', encoding="utf-8"
+    )
     assert runner.invoke(app, ["japanese-set", str(config)]).exit_code == 0
 
 
 @pytest.mark.asyncio()
-async def test_private_archive_restore_preserves_set_results_and_judgments(japanese, tmp_path):
+@pytest.mark.parametrize("default_encoding", ["utf-8", "cp1252", "cp932"])
+async def test_private_archive_restore_preserves_set_results_and_judgments(
+    japanese, tmp_path, monkeypatch, default_encoding
+):
     from llm_benchmark.japanese_archive import restore_japanese_archive
 
+    # Exercise Windows legacy defaults on Linux too. Explicit UTF-8 must win
+    # for both roundtrip verification and the later tampered-archive write.
+    def text_encoding(encoding, stacklevel=2):
+        return default_encoding if encoding is None else encoding
+
+    monkeypatch.setattr(io, "text_encoding", text_encoding)
     db, _, frozen = japanese
     run = await execute(db, frozen)
     index = next(
@@ -478,8 +492,8 @@ async def test_private_archive_restore_preserves_set_results_and_judgments(japan
     assert japanese_summary(restored, run, "human-v1") == japanese_summary(db, run, "human-v1")
     with pytest.raises(ValueError):
         restore_japanese_archive(restored, path)
-    bad = path.read_text().replace("PRIVATE_REFERENCE", "tampered")
-    path.write_text(bad)
+    bad = path.read_text(encoding="utf-8").replace("PRIVATE_REFERENCE", "tampered")
+    path.write_text(bad, encoding="utf-8")
     failed = Store(tmp_path / "rollback")
     with pytest.raises(ValueError):
         restore_japanese_archive(failed, path)

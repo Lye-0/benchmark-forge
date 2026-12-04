@@ -424,3 +424,12 @@ P50/P95も元のレイテンシから再計算し一致。Gemmaは11.838/12.111�
 非公開保存先は`FORGE_DATA_DIR/corpus-inbox/pilot-100-v02/`（この環境では`.benchmark-forge/`配下）。manifest、全件検証レポート、品質記録、Mockパイプライン結果を同所に保存。私有受渡し用ZIPは`.benchmark-forge/private-delivery/ja-pilot-0.2.0.zip`。Gitへ含めません。manifest SHA-256は`9ca9eb33e93b1492378945a17bc9c5b0daa3b6d2ea65227cf7264d5385412624`。
 
 次に必要なのは、独立した日本語話者による試作の自然さ・意図・MP/RSの正解・rubric適用のレビューと、許可された方法での追加データ作成体制です。これをAIの自己点検や人工負荷データで代替しません。外部API契約・課金・外部送信は開始していません。[仕様・起動/インポート/評価手順](JAPANESE_BENCHMARK.md)に詳細を記録しました。
+
+
+## 2026-12-04: Windows CIの日本語アーカイブ検証を修正
+
+[Actions run 47292554581](https://github.com/Lye-0/benchmark-forge/actions/runs/47292554581)ではLinuxが成功、Windowsの通常チェックは`test_private_archive_restore_preserves_set_results_and_judgments`の`Path.read_text()`で失敗しました。UTF-8で書いた日本語JSONLをWindows既定のcp1252で読んだことによるUnicodeDecodeErrorです。アーカイブ復元自体と保存結果の同一性検証までは成功しており、その後の改ざん検証用ファイル操作が原因でした。
+
+日本語評価テストのmanifest・設定・アーカイブのテキスト読み書きにUTF-8を明示。既存の復元・採点履歴・改ざん拒否テストをUTF-8/cp1252/cp932の既定エンコーディングで実行する回帰ケースに拡張しました。修正前の読み込みだけを一時的な対照試験へ戻すとcp1252で同じ例外が発生することも確認しました。文字コードの指定を環境変数で強制して失敗を隠す変更は行っていません。
+
+Linuxで日本語関連37件、全体593 passed / 6 skipped、ruff/lint/型検査・秘密情報検査、Web44件・TypeScript/buildが成功。Windowsでの最終確認はpush後の同じActionsワークフローで行います。私有ZIPのGit除外と元データは維持し、受渡し用コピーはリポジトリ外に保存しました。到達段階7/7（Phase 6、全体要件完了ではない）。コーパスの人手レビュー・10,000件の本番データ作成等の未完了条件は継続します。
