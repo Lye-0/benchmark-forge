@@ -451,13 +451,24 @@ def japanese_summary(store: Store, run_id: str, edition: str = "rule") -> dict:
 
 def compare_judges(store: Store, run_id: str, left: str, right: str) -> dict:
     """Descriptive agreement on identical saved answers, never evaluator validity."""
-    header = store.set_header(store.run(run_id, include_payloads=False)["set_id"])
+    run = store.run(run_id, include_payloads=False)
+    header = store.set_header(run["set_id"])
     if header["config"]["evaluation_mode"] != "japanese":
         raise ValueError("日本語評価専用です")
     if left == right or "rule" in {left, right}:
         raise ValueError("異なる二つの人手・ローカル採点版を指定してください")
     versions: dict[str, dict[int, dict]] = {left: {}, right: {}}
     with store.connection() as con:
+        # An archive or a retried result may no longer contain the scored answer.
+        # Compare both editions to the currently saved answer, not just each other.
+        answers = {
+            index: digest({"problem": content_hash, "answer": answer})
+            for index, content_hash, answer, status in con.execute(
+                "SELECT r.idx,json_extract(s.data,'$.content_hash'),json_extract(r.data,'$.answer'),json_extract(r.data,'$.status') FROM results r JOIN set_items s ON s.set_id=? AND s.idx=r.idx WHERE r.run_id=?",
+                (run["set_id"], run_id),
+            )
+            if status not in {"timeout", "error", "empty"}
+        }
         for edition, index, data in con.execute(
             "SELECT edition,idx,data FROM japanese_judgments WHERE run_id=? AND edition IN (?,?) ORDER BY id",
             (run_id, left, right),
@@ -474,7 +485,11 @@ def compare_judges(store: Store, run_id: str, left: str, right: str) -> dict:
         a, b = versions[left][index], versions[right][index]
         if a["status"] != "scored" or b["status"] != "scored":
             continue
-        if not a.get("answer_hash") or a["answer_hash"] != b.get("answer_hash"):
+        if (
+            not a.get("answer_hash")
+            or a["answer_hash"] != b.get("answer_hash")
+            or a["answer_hash"] != answers.get(index)
+        ):
             unmatched_answers += 1
             continue
         comparable += 1

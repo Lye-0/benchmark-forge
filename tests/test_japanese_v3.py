@@ -121,6 +121,17 @@ async def test_v3_freeze_groups_and_judge_comparison(tmp_path):
     restore_japanese_archive(restored, archive)
     assert restored.get_set(frozen.set_id).set_hash == frozen.set_hash
     assert compare_judges(restored, run_id, "a", "b") == comparison
+    scored_index = next(
+        i for i, p in enumerate(frozen.problems) if p.features["japanese"]["type"] == "single_turn"
+    )
+    with restored.connection() as con:
+        con.execute(
+            "UPDATE results SET data=json_set(data,'$.answer',?) WHERE run_id=? AND idx=?",
+            ("ALTERED_SYNTHETIC_ANSWER", run_id, scored_index),
+        )
+    stale = compare_judges(restored, run_id, "a", "b")
+    assert stale["comparable"] == 1
+    assert stale["unverified_or_different_answers"] == 1
     with pytest.raises(ValueError):
         compare_judges(db, run_id, "a", "a")
     with pytest.raises(ValueError):
@@ -139,6 +150,17 @@ def test_v3_published_schema_enforces_contract(kind):
     del record["knowledge_dependency"]
     with pytest.raises(jsonschema.ValidationError):
         jsonschema.validate(record, schema)
+    for old_version, revision in [("1.0.0", 1), ("1.1.0", 2)]:
+        old = v3(kind)
+        old["schema_version"] = old_version
+        old["evaluation"]["rubric"] = f"ja_{kind}_v{revision}"
+        with pytest.raises(jsonschema.ValidationError):
+            jsonschema.validate(old, schema)
+        with pytest.raises(ValidationError):
+            RECORD.validate_python(old)
+        old["knowledge_dependency"] = None
+        jsonschema.validate(old, schema)
+        RECORD.validate_python(old)
     record = v3(kind)
     if kind in {"single_turn", "multi_turn"}:
         record["evaluation"]["axes"].remove("grammar")

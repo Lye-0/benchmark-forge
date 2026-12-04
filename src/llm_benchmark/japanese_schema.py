@@ -255,7 +255,12 @@ class Common(StrictModel):
                                     if version != "1.0.0" and kind in {"single_turn", "multi_turn"}
                                     else {}
                                 ),
-                            }
+                            },
+                            **(
+                                {"knowledge_dependency": {"type": "null"}}
+                                if version != "1.2.0"
+                                else {}
+                            ),
                         }
                     },
                 }

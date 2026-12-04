@@ -458,6 +458,8 @@ Linuxで日本語関連37件、全体593 passed / 6 skipped、ruff/lint/型検�
 
 到達段階7/7（Phase 6）。既存1.0.0 / 1.1.0を保持し、ST共通4軸・MT共通5軸、全選定軸のN/A禁止、標準タグレジストリ、知識依存度とMT履歴長の別集計を追加しました。同一保存回答のhashを確認する採点版比較をAPI・CLI・Webに実装し、軸別差と一致率を分母付きで表示します。人手一致度や採点の正確性を実証する指標ではありません。
 
-Linuxの検証はbackend 619 passed / 6 skipped、Web 45 passed、型検査・build成功。人工fixtureのE2Eで旧版と新版の取り込み・freeze・推論・採点・保存復元を確認し、全15件成功。新版では二つの採点版のUI比較も追加検証済みです。JSON Schemaの実検証を開発用依存に追加しました。Windows/Linuxの最終push CIはActionsで別確認します。
+Linuxの検証はbackend 619 passed / 6 skipped、Web 46 passed、型検査・build成功。人工fixtureのE2Eで旧版と新版の取り込み・freeze・推論・採点・保存復元を確認し、全15件成功。新版では二つの採点版のUI比較も追加検証済みです。JSON Schemaの実検証を開発用依存に追加しました。Windows/Linuxの最終push CIはActionsで別確認します。
 
 私有拡張試作は `ja-expanded@0.1.0` として旧100件を継承し新規900件を作成する工程です。作成・独立AIレビュー・修正履歴・最終品質分布は私有受け渡しZIPにまとめ、公開Gitへ本文を含めません。人手校正、実モデルの規模別比較、採点者バイアス、高性能モデル間の識別力は未検証です。Mockは動作検証のみです。10,000件への拡張は開始せず、実モデル手順を `JAPANESE_LOCAL_EVALUATION.md` に用意しました。
+
+独立コードレビューで、旧版JSON Schemaの知識属性制約、復元後の保存回答との採点hash照合、採点更新・比較先変更後の古い比較表示を修正しました。旧版のnull/省略互換、回答改変時の比較除外、遅いAPI応答の破棄と採点後クリアを回帰検証します。
