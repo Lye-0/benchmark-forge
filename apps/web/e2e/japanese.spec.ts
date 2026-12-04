@@ -3,16 +3,20 @@ import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 
-test('private synthetic corpus to frozen inference and independent human scoring', async ({ page, request }) => {
+for (const schemaMode of ['legacy', 'v2']) {
+test(`private synthetic corpus to frozen inference and independent human scoring (${schemaMode})`, async ({ page, request }) => {
+  const v2 = schemaMode === 'v2';
+  const corpusKey = v2 ? 'artificial@v2' : 'artificial@test';
+  const directory = `e2e-fixture-${schemaMode}`;
   const inbox = await (await request.get('/api/japanese/inbox')).json();
-  const helper = join(process.cwd(), '..', '..', 'tests', 'test_japanese.py');
-  execFileSync('uv', ['run', '--no-sync', '--project', '../..', 'python', '-c', 'import runpy,sys; from pathlib import Path; runpy.run_path(sys.argv[1])["write_corpus"](Path(sys.argv[2]))', helper, join(inbox.location, 'e2e-fixture')], { env: { ...process.env, UV_CACHE_DIR: process.env.UV_CACHE_DIR || join(tmpdir(), 'forge-e2e-uv') } });
+  const helper = join(process.cwd(), '..', '..', 'tests', v2 ? 'test_japanese_v2.py' : 'test_japanese.py');
+  execFileSync('uv', ['run', '--no-sync', '--project', '../..', 'python', '-c', 'import runpy,sys; from pathlib import Path; sys.path.insert(0,str(Path(sys.argv[1]).parent)); runpy.run_path(sys.argv[1])[sys.argv[3]](Path(sys.argv[2]))', helper, join(inbox.location, directory), v2 ? 'corpus_v2' : 'write_corpus'], { env: { ...process.env, UV_CACHE_DIR: process.env.UV_CACHE_DIR || join(tmpdir(), 'forge-e2e-uv') } });
   await page.goto('/#japanese');
   await expect(page.getByRole('heading', { name: '日本語会話能力' })).toBeVisible();
-  await page.getByLabel('取り込むローカルフォルダー').selectOption('e2e-fixture');
+  await page.getByLabel('取り込むローカルフォルダー').selectOption(directory);
   await page.getByRole('button', { name: '検証して取り込む' }).click();
-  await expect(page.getByLabel('コーパス版').getByRole('option', { name: 'artificial@test' })).toBeAttached();
-  await page.getByLabel('コーパス版').selectOption('artificial@test');
+  await expect(page.getByLabel('コーパス版').getByRole('option', { name: corpusKey })).toBeAttached();
+  await page.getByLabel('コーパス版').selectOption(corpusKey);
   await page.getByLabel('抽出件数', { exact: true }).fill('4');
   await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();
   await page.getByRole('button', { name: '抽出・固定する' }).click();
@@ -26,7 +30,7 @@ test('private synthetic corpus to frozen inference and independent human scoring
   expect(summary.by_type.single_turn.score).toBeNull();
   const log = await (await request.get(`/api/runs/${runId}/results`)).json();
   const single = log.results.find((r: { problem: { grading_type: string } }) => r.problem.grading_type === 'japanese.single_turn');
-  await page.getByText('人手採点（0〜4、非該当はnull）', { exact: true }).click();
+  await page.getByText(v2 ? '人手採点（0〜4、全選定軸が必須）' : '人手採点（0〜4、非該当はnull）', { exact: true }).click();
   await page.getByLabel('新規または継続する採点版ID').fill('ui-human-v1');
   await page.getByLabel('ケース番号', { exact: true }).fill(String(single.index));
   await page.getByLabel('評価者・適用軸・理由のJSON').fill(JSON.stringify({ evaluator: 'E2E synthetic reviewer', judgment: { axis_scores: { naturalness: 4, intent: 4 }, correct: null, reason: 'Artificial UI verification only', flags: [] } }));
@@ -37,3 +41,5 @@ test('private synthetic corpus to frozen inference and independent human scoring
   expect(await exported.text()).toContain('japanese_judgment');
   expect(await exported.text()).toContain('Artificial UI verification only');
 });
+
+}

@@ -479,5 +479,21 @@ def japanese_restore(path: Path):
         raise typer.Exit(1) from exc
 
 
+@app.command("corpus-quality")
+def corpus_quality_report(corpus_key: str, output: Path):
+    """非公開の分布・候補検査をJSONへ保存。言語品質の採用判定とは別。"""
+    from llm_benchmark.japanese_quality import corpus_quality
+
+    try:
+        report = corpus_quality(store(), corpus_key)
+        with output.open("x", encoding="utf-8") as stream:
+            json.dump(report, stream, ensure_ascii=False, indent=2)
+            stream.write("\n")
+        typer.echo("非公開の品質集計を書き出しました（人手確認・実測校正ではありません）")
+    except (ValueError, KeyError, OSError) as exc:
+        typer.echo("コーパスまたは新規出力先を確認してください（内容は非表示）", err=True)
+        raise typer.Exit(1) from exc
+
+
 if __name__ == "__main__":
     app()

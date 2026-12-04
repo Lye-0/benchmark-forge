@@ -25,10 +25,10 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
             if header.get("type") != "run" or header.get("export_schema") != "forge-stream-v1":
                 raise ValueError("format")
             frozen = FrozenSet.model_validate({**header["frozen_set_header"], "problems": []})
-            if (
-                frozen.config.evaluation_mode != "japanese"
-                or frozen.grader_version != "japanese-v1"
-            ):
+            if frozen.config.evaluation_mode != "japanese" or frozen.grader_version not in {
+                "japanese-v1",
+                "japanese-v2",
+            }:
                 raise ValueError("mode")
             run_id = header["id"]
             if (
@@ -102,6 +102,14 @@ def restore_japanese_archive(store: Store, path: Path) -> dict:
                         {k: v for k, v in corpus_record.items() if k != "display_mapping"},
                         strict=True,
                     )
+                    expected_version = (
+                        "1.0.0" if frozen.grader_version == "japanese-v1" else "1.1.0"
+                    )
+                    if (
+                        corpus_record["schema_version"] != expected_version
+                        or frozen.metadata["japanese"]["rubric_version"] != expected_version
+                    ):
+                        raise ValueError("archive schema/rubric version mismatch")
                     if (
                         digest({"record": corpus_record, "case": problem.features["case_id"]})
                         != problem.content_hash

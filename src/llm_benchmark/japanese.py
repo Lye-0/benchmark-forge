@@ -98,6 +98,8 @@ def import_corpus(store: Store, path: Path) -> dict:
                         record = RECORD.validate_python(
                             strict_json(raw.decode("utf-8")), strict=True
                         )
+                        if record.schema_version != manifest.schema_version:
+                            raise ValueError("record/manifest version mismatch")
                         if record.type != part.type:
                             raise ValueError("part type")
                         data = record.model_dump()
@@ -227,6 +229,10 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
     if config.corpus_key not in entries:
         raise ValueError("コーパスを先に取り込んでください")
     corpus = entries[config.corpus_key]
+    if corpus["manifest"]["schema_version"] == "1.1.0":
+        # Validate defaults before hashing so explicit defaults and saved config agree.
+        # Legacy numeric representations remain untouched to preserve v1 freeze hashes.
+        config = JapaneseConfig.model_validate(config.model_dump())
     with store.connection() as con:
         rows = con.execute(
             "SELECT data FROM japanese_items WHERE corpus_key=? ORDER BY ordinal",
@@ -289,6 +295,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         cases = ["a", "b"] if r["type"] == "minimal_pair" else [None]
         for case in cases:
             problems.append(corpus_problem(r, case, config.seed, config.corpus_key))
+    revision = 1 if corpus["manifest"]["schema_version"] == "1.0.0" else 2
     metadata = {
         "japanese": {
             "config": config.model_dump(),
@@ -297,11 +304,11 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
             "inference_count": len(problems),
             "items": logical,
             "strata": allocations,
-            "rubric_version": "1.0.0",
+            "rubric_version": corpus["manifest"]["rubric_version"],
             "purpose": "evaluation_only",
             "visibility": "private",
             "history_mode": "fixed",
-            "grading_conditions": "rule-v1; human/local-judge separate immutable editions",
+            "grading_conditions": f"rule-v{revision}; human/local-judge separate immutable editions",
         }
     }
     internal = SetConfig(
@@ -309,7 +316,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         count=len(problems),
         seed=config.seed,
         fixed_ratio=1,
-        profile="japanese-preview-v1",
+        profile=f"japanese-preview-v{revision}",
         evaluation_mode="japanese",
     )
     internal = SetConfig.model_validate(internal.model_dump())
@@ -325,8 +332,10 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         set_hash=h,
         config=internal,
         problems=problems,
-        profile_version="Japanese Preview v1",
-        grader_version="japanese-v1",
+        profile_version=f"Japanese Preview v{revision}",
+        grader_version=(
+            "japanese-v1" if corpus["manifest"]["schema_version"] == "1.0.0" else "japanese-v2"
+        ),
         weights={p.problem_id: 1 / len(problems) for p in problems},
         metadata=metadata,
         warnings=[

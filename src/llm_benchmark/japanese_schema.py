@@ -7,6 +7,20 @@ from pydantic import Field, TypeAdapter, model_validator
 from llm_benchmark.domain import StrictModel
 
 VERSION = "1.0.0"
+SUPPORTED_VERSIONS = ("1.0.0", "1.1.0")
+
+
+def rubric_version(schema_version: str) -> str:
+    if schema_version not in SUPPORTED_VERSIONS:
+        raise ValueError("unsupported Japanese schema version")
+    return schema_version
+
+
+def rubric_id(kind: str, schema_version: str) -> str:
+    rubric_version(schema_version)
+    return f"ja_{kind}_v{1 if schema_version == VERSION else 2}"
+
+
 CATEGORIES = {
     "daily_conversation": ["greetings", "report", "invitation", "casual_emotional_disclosure"],
     "intent_understanding": ["implicit_request", "priority"],
@@ -101,7 +115,12 @@ class FreeEvaluation(StrictModel):
     reference_answers: list[Text] = Field(min_length=1, max_length=10)
     expected_features: list[Text] = Field(min_length=1, max_length=30)
     undesired_features: list[Text] = Field(default_factory=list, max_length=30)
-    axes: list[str] = Field(default_factory=lambda: list(AXES), min_length=1, max_length=12)
+    axes: list[str] = Field(
+        default_factory=lambda: list(AXES),
+        min_length=1,
+        max_length=12,
+        json_schema_extra={"uniqueItems": True, "items": {"type": "string", "enum": list(AXES)}},
+    )
     rubric: str
 
     @model_validator(mode="after")
@@ -132,14 +151,14 @@ class Contrast(StrictModel):
 class PairEvaluation(StrictModel):
     cases: list[CaseEvaluation] = Field(min_length=2, max_length=2)
     contrast: Contrast
-    rubric: Literal["ja_minimal_pair_v1"]
+    rubric: Literal["ja_minimal_pair_v1", "ja_minimal_pair_v2"]
 
 
 class SelectionEvaluation(StrictModel):
     correct_option_ids: list[Identifier] = Field(min_length=1, max_length=4)
     option_scores: dict[str, Annotated[float, Field(ge=0, le=1)]]
     option_explanations: dict[str, Text]
-    rubric: Literal["ja_response_selection_v1"]
+    rubric: Literal["ja_response_selection_v1", "ja_response_selection_v2"]
     partial_scores_calibrated: bool = False
 
 
@@ -165,7 +184,7 @@ class Provenance(StrictModel):
 
 
 class Common(StrictModel):
-    schema_version: Literal["1.0.0"]
+    schema_version: Literal["1.0.0", "1.1.0"]
     problem_id: Identifier
     language: Literal["ja"]
     category_id: str
@@ -175,6 +194,42 @@ class Common(StrictModel):
     empirical_difficulty: None = None
     provenance: Provenance
     purpose: Literal["evaluation_only"]
+
+    @model_validator(mode="after")
+    def version_contract(self):
+        evaluation = getattr(self, "evaluation", None)
+        if evaluation is not None:
+            if evaluation.rubric != rubric_id(getattr(self, "type", ""), self.schema_version):
+                raise ValueError("schema/type/rubric mismatch")
+            if self.schema_version == "1.1.0" and isinstance(evaluation, FreeEvaluation):
+                if "axes" not in evaluation.model_fields_set:
+                    raise ValueError("schema 1.1 requires explicit applicable axes")
+        return self
+
+    @classmethod
+    def __get_pydantic_json_schema__(cls, core_schema, handler):
+        schema = handler(core_schema)
+        kind = schema.get("properties", {}).get("type", {}).get("const")
+        if kind:
+            schema["allOf"] = [
+                {
+                    "if": {"properties": {"schema_version": {"const": version}}},
+                    "then": {
+                        "properties": {
+                            "evaluation": {
+                                "properties": {"rubric": {"const": rubric_id(kind, version)}},
+                                **(
+                                    {"required": ["axes"]}
+                                    if version == "1.1.0" and kind in {"single_turn", "multi_turn"}
+                                    else {}
+                                ),
+                            }
+                        }
+                    },
+                }
+                for version in SUPPORTED_VERSIONS
+            ]
+        return schema
 
     @model_validator(mode="after")
     def category(self):
@@ -190,7 +245,7 @@ class SingleTurn(Common):
 
     @model_validator(mode="after")
     def rubric(self):
-        if self.evaluation.rubric != "ja_single_turn_v1":
+        if self.evaluation.rubric != rubric_id("single_turn", self.schema_version):
             raise ValueError("rubric mismatch")
         return self
 
@@ -202,7 +257,7 @@ class MultiTurn(Common):
 
     @model_validator(mode="after")
     def rubric(self):
-        if self.evaluation.rubric != "ja_multi_turn_v1":
+        if self.evaluation.rubric != rubric_id("multi_turn", self.schema_version):
             raise ValueError("rubric mismatch")
         return self
 
@@ -272,14 +327,28 @@ class Manifest(StrictModel):
     purpose: Literal["evaluation_only"]
     visibility: Literal["private"]
     language: Literal["ja"]
-    schema_version: Literal["1.0.0"]
-    rubric_version: Literal["1.0.0"]
+    schema_version: Literal["1.0.0", "1.1.0"]
+    rubric_version: Literal["1.0.0", "1.1.0"]
     source: Text
     validation_status: Literal["unreviewed", "ai_reviewed", "human_reviewed"]
     files: list[Part] = Field(min_length=1, max_length=100)
 
+    @classmethod
+    def __get_pydantic_json_schema__(cls, core_schema, handler):
+        schema = handler(core_schema)
+        schema["allOf"] = [
+            {
+                "if": {"properties": {"schema_version": {"const": version}}},
+                "then": {"properties": {"rubric_version": {"const": version}}},
+            }
+            for version in SUPPORTED_VERSIONS
+        ]
+        return schema
+
     @model_validator(mode="after")
     def parts(self):
+        if self.rubric_version != rubric_version(self.schema_version):
+            raise ValueError("manifest schema/rubric version mismatch")
         if (
             len({p.path for p in self.files}) != len(self.files)
             or sum(p.count for p in self.files) > 10000

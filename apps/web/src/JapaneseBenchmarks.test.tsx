@@ -58,3 +58,15 @@ it('keeps pending quality separate from strict accuracy and warns before export'
   expect(screen.getByRole('link', { name: 'jsonl' })).toHaveAttribute('href', '/api/runs/run-test/export/jsonl');
   expect(screen.getByText(/公開しないでください/)).toBeInTheDocument();
 });
+
+it('explains the version 1.1 requirement to score every selected axis', async () => {
+  mocked.mockImplementation(async path => {
+    if (path.startsWith('/japanese/runs/')) return { rubric_version: '1.1.0', edition: 'rule', editions: ['rule'], logical_count: 1, inference_count: 1, scoring_coverage: 0, scoring_states: { pending: 1 }, by_type: {}, by_category: {}, by_band: {}, axes: {}, warning: 'Preview' } as never;
+    if (path.includes('/results')) return { results: [] } as never;
+    if (path === '/models') return [] as never;
+    return {} as never;
+  });
+  render(<JapaneseRun run={{ id: 'run-v2', revision: 0, completed: 1, total: 1, status: 'completed', model, test_only: true } as Run} refresh={vi.fn()} onError={vi.fn()}/>);
+  await screen.findByText('人手採点（0〜4、全選定軸が必須）');
+  expect(screen.getByText(/N\/Aやnullで低い点の軸を除外できません/)).toBeInTheDocument();
+});

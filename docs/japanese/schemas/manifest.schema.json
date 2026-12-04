@@ -49,6 +49,40 @@
     }
   },
   "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rubric_version": {
+            "const": "1.0.0"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "rubric_version": {
+            "const": "1.1.0"
+          }
+        }
+      }
+    }
+  ],
   "properties": {
     "format": {
       "const": "forge-japanese-corpus-v1",
@@ -81,12 +115,18 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "1.0.0",
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ],
       "title": "Schema Version",
       "type": "string"
     },
     "rubric_version": {
-      "const": "1.0.0",
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ],
       "title": "Rubric Version",
       "type": "string"
     },

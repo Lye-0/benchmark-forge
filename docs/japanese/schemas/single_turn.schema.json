@@ -40,12 +40,27 @@
         },
         "axes": {
           "items": {
+            "enum": [
+              "naturalness",
+              "grammar",
+              "intent",
+              "context",
+              "register",
+              "concision",
+              "relevance",
+              "continuity",
+              "non_repetition",
+              "pragmatics",
+              "proportionality",
+              "faithfulness"
+            ],
             "type": "string"
           },
           "maxItems": 12,
           "minItems": 1,
           "title": "Axes",
-          "type": "array"
+          "type": "array",
+          "uniqueItems": true
         },
         "rubric": {
           "title": "Rubric",
@@ -214,9 +229,57 @@
     }
   },
   "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluation": {
+            "properties": {
+              "rubric": {
+                "const": "ja_single_turn_v1"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluation": {
+            "properties": {
+              "rubric": {
+                "const": "ja_single_turn_v2"
+              }
+            },
+            "required": [
+              "axes"
+            ]
+          }
+        }
+      }
+    }
+  ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0",
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ],
       "title": "Schema Version",
       "type": "string"
     },

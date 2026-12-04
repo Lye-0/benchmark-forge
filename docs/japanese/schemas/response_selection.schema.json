@@ -174,7 +174,10 @@
           "type": "object"
         },
         "rubric": {
-          "const": "ja_response_selection_v1",
+          "enum": [
+            "ja_response_selection_v1",
+            "ja_response_selection_v2"
+          ],
           "title": "Rubric",
           "type": "string"
         },
@@ -239,9 +242,54 @@
     }
   },
   "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluation": {
+            "properties": {
+              "rubric": {
+                "const": "ja_response_selection_v1"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluation": {
+            "properties": {
+              "rubric": {
+                "const": "ja_response_selection_v2"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0",
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ],
       "title": "Schema Version",
       "type": "string"
     },
