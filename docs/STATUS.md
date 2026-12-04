@@ -483,3 +483,5 @@ Windowsのcore.autocrlfによる資材のバイト変換を.gitattributesで無�
 開発診断・人工負荷試験の資料はdev_reports/からdocs/development-reports/へ移動し、関連リンクを更新。docs/README.mdに資料の索引と、datasets（固定問題・版別品質記録）、docs（仕様・開発資料）、Git管理外の実行ログの区分を明記しました。
 
 Linuxでbackend641 passed / 6 skipped、Web47 passed、E2E16 passed、lint/型検査/build成功。空のデータ領域での自動利用、明示的な取り込みなしのWeb操作・CLI固定、既存版の再利用・改ざん拒否、従来の入力経路を回帰検証しました。本文・manifest・既存freezeのhashは維持しています。Windows/Linux CIは最終pushで確認します。
+
+初回pushのWindows CIでは、推論完了と1,150ケースの保存を画面描画と同じ5秒で待つE2Eの2件が時間切れになりました（Linux成功、Windowsのbackend検証成功）。API応答と推論進捗の待機を表示確認から分け、HTTP異常・停滞・期限超過を失敗として扱います。保存応答を6秒遅らせる回帰確認を加え、LinuxのE2E全16件が再度成功しました。修正後のWindows CIはpush後に確認します。

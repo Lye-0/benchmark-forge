@@ -2,6 +2,9 @@ import { test, expect } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { waitForCompletedRuns } from './run-progress';
+
+test.setTimeout(60000);
 
 for (const schemaMode of ['legacy', 'v2', 'v3']) {
 test(`private synthetic corpus to frozen inference and independent human scoring (${schemaMode})`, async ({ page, request }) => {
@@ -24,7 +27,12 @@ test(`private synthetic corpus to frozen inference and independent human scoring
   await page.getByRole('button', { name: '抽出・固定する' }).click();
   await expect(page.getByRole('status')).toContainText('4件 · 5回の推論');
   await page.getByLabel('Mock / 参照ソルバー', { exact: true }).check();
+  const started = page.waitForResponse(r => r.url().endsWith('/api/runs') && r.request().method() === 'POST');
   await page.getByRole('button', { name: '評価を開始', exact: true }).click();
+  const startedResponse = await started;
+  expect(startedResponse.ok()).toBeTruthy();
+  const { run_ids: runIds } = await startedResponse.json();
+  await waitForCompletedRuns(request, runIds);
   await expect(page.getByText(/推論 5 \/ 5回/)).toBeVisible();
   const runId = page.url().split('#run/')[1].split('?')[0];
   const summary = await (await request.get(`/api/japanese/runs/${runId}`)).json();
@@ -65,6 +73,19 @@ test('cloned repository immediately offers the full corpus without import', asyn
   await expect(page.getByLabel('コーパス版')).toHaveValue('ja-expanded@0.1.0');
   await expect(page.getByLabel('抽出件数', { exact: true })).toHaveValue('1000');
   await page.getByLabel('人手未確認の試作を含める', { exact: false }).check();
+  // Persisting 1,150 cases is backend work, separate from UI rendering time.
+  // Exercise that distinction on fast local PCs too.
+  await page.route('**/api/japanese/sets', async route => {
+    await new Promise(resolve => setTimeout(resolve, 6000));
+    await route.continue();
+  });
+  const frozenReady = page.waitForResponse(
+    r => r.url().endsWith('/api/japanese/sets') && r.request().method() === 'POST',
+    { timeout: 30000 },
+  );
   await page.getByRole('button', { name: '抽出・固定する' }).click();
+  const frozenResponse = await frozenReady;
+  expect(frozenResponse.ok()).toBeTruthy();
+  expect(await frozenResponse.json()).toMatchObject({ logical_count: 1000, inference_count: 1150 });
   await expect(page.getByRole('status')).toContainText('1000件 · 1150回の推論');
 });
