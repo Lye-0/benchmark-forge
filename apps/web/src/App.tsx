@@ -10,6 +10,7 @@ import { RunDetail } from './RunDetail';
 import { ModelManager } from './ModelManager';
 import { ToolBenchmarks } from './ToolBenchmarks';
 import { SpeedProbe } from './SpeedProbe';
+import { JapaneseBenchmarks } from './JapaneseBenchmarks';
 import { HoldoutImport } from './HoldoutImport';
 import { GpuDiagnostics } from './GpuDiagnostics';
 import { Compare } from './Compare';
@@ -18,6 +19,7 @@ import type { Model, Preset, Registry, Run, Settings } from './types';
 const navigation = [
   { id: 'dashboard', name: 'ダッシュボード', icon: LayoutDashboard },
   { id: 'new', name: '新しいベンチマーク', icon: Plus },
+  { id: 'japanese', name: '日本語会話評価', icon: FlaskConical },
   { id: 'history', name: '実行履歴', icon: Activity },
   { id: 'compare', name: '結果を比較', icon: GitCompareArrows },
   { id: 'models', name: 'モデル', icon: Cpu },
@@ -101,6 +103,7 @@ export function App() {
           {page === 'history' && <><div className="page-heading"><div><div className="eyebrow">RUN HISTORY</div><h1>実行履歴</h1><p>完了・中断したランを、同じ問題セットとともに追跡。</p></div><button className="secondary" disabled={refreshing} onClick={() => void refresh()}>{refreshing ? '更新中…' : '更新'}</button></div><section className="panel"><RunTable runs={runs} open={openRun} refresh={refresh}/></section></>}
           {page.startsWith('run/') && <>{batchIds.length > 1 && <RunBatch ids={batchIds} selected={runId} open={id => openBatch(batchIds, id)} onError={setError}/>}<RunDetail key={runId} id={runId} registry={registry} onError={setError} refresh={refresh}/></>}
           {page === 'compare' && <Compare runs={runs} models={models} onError={setError} open={openRun}/>}
+          {page === 'japanese' && <JapaneseBenchmarks models={models} onCreated={openBatch} onError={setError}/>}
           {page === 'models' && <ModelManager models={models} refresh={refresh} onError={setError}/>}
           {page === 'generators' && <><div className="page-heading"><div><div className="eyebrow">GENERATOR REGISTRY</div><h1>生成器・カバレッジ</h1><p>16大カテゴリを管理。検証済みの構造から少しずつ広げます。</p></div><span className="badge verified">{registry.generator_count} verified</span></div><section className="panel"><div className="panel-title"><h2>{registry.covered_categories} / 16 大カテゴリに問題を用意</h2><span className="muted">難易度は未校正</span></div><CategoryTree categories={registry.categories} selected={[]} onChange={() => {}} readOnly/></section></>}
           {page === 'settings' && settings && <><div className="page-heading"><div><div className="eyebrow">PROFILES & SETTINGS</div><h1>プロファイル・設定</h1><p>ローカルデータ、安全性、評価プロファイルの状態。</p></div></div><ToolBenchmarks onDiagnosed={refresh} models={models} onCreated={openRun} onError={setError}/><SpeedProbe models={models} onCreated={openRun} onError={setError}/><HoldoutImport models={models} onCreated={openBatch} onError={setError}/><div className="settings-grid"><section className="panel"><div className="panel-title"><h2>保存されたプリセット</h2></div>{presets.map(p => <div className="setting-row" key={p.id}><div><strong>{p.name}</strong><small>{p.config.count}問 · 固定{Math.round(p.config.fixed_ratio * 100)}% · seed {p.config.seed}</small></div><span className="badge">{p.config.custom ? 'Custom' : 'Preview'}</span></div>)}</section><div><section className="panel"><div className="panel-title"><h2>実行環境・データ</h2><ShieldCheck size={18}/></div><dl><div><dt>実行OS</dt><dd>{settings.host?.os ?? "N/A"}</dd></div><div><dt>CPU</dt><dd>{settings.host?.cpu_model ?? "N/A"}</dd></div><div><dt>GPU構成</dt><dd>{settings.host?.gpu_devices?.map(g => `${g.name} / driver ${g.driver_version ?? 'N/A'}`).join(", ") || settings.host?.gpu_inventory_reason || "N/A"}</dd></div><div><dt>GPU診断</dt><dd>{settings.host?.gpu_inventory_reason || "構成情報を取得済み（推論での使用は未確認）"}</dd></div><div><dt>保存先</dt><dd><code>{settings.data_directory}</code></dd></div><div><dt>有料API契約</dt><dd>不要</dd></div><div><dt>コードライセンス</dt><dd>{settings.code_license}</dd></div></dl><div className="diagnostic-actions"><button className="secondary" disabled={checkingTorch} onClick={() => void checkTorch()}>{checkingTorch ? "確認中…" : "PyTorch / CUDAを確認"}</button>{torchStatus && <p role="status">{torchStatus}</p>}<GpuDiagnostics/></div><p className="fine-print">DBには参照解答とモデル回答を含みます。個人の履歴・モデル重み・認証情報はGitに含めません。</p></section><section className="panel"><div className="panel-title"><h2>隔離・Codex接続</h2><span className="badge">{settings.sandbox.available ? 'コード隔離検証済み' : '未検証'}</span></div><p>{settings.sandbox.reason}</p><p className="fine-print">Codex CLI / App Serverの公式イベントはMock検証対象です。実接続・サインインはNOT_VERIFIED。公式プレビュー条件と安全な隔離の確認が必要です。</p></section></div></div></>}

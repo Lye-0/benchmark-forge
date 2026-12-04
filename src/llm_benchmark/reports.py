@@ -50,6 +50,13 @@ def export_report(report: dict, format: str) -> tuple[str, str]:
                     row[key] = "'" + value
             writer.writerow(row)
         return output.getvalue(), "text/csv"
+    if format == "markdown" and report.get("measurement_kind") == "japanese":
+        content = (
+            "# 日本語会話評価 / Preview\n\n非公開・評価研究専用。品質と正答率は別指標です。\n\n```json\n"
+            + json.dumps(report["japanese"], ensure_ascii=False, indent=2)
+            + "\n```\n"
+        )
+        return content, "text/markdown"
     if format == "markdown":
         model = report.get("model", {})
         counts = report.get("status_counts", {})

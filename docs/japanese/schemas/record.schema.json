@@ -1,0 +1,1011 @@
+{
+  "$defs": {
+    "Case": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context"
+        },
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/Message"
+          },
+          "maxItems": 101,
+          "minItems": 1,
+          "title": "Messages",
+          "type": "array"
+        },
+        "case_id": {
+          "enum": [
+            "a",
+            "b"
+          ],
+          "title": "Case Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "messages",
+        "case_id"
+      ],
+      "title": "Case",
+      "type": "object"
+    },
+    "CaseEvaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "case_id": {
+          "enum": [
+            "a",
+            "b"
+          ],
+          "title": "Case Id",
+          "type": "string"
+        },
+        "expected_intent": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Expected Intent",
+          "type": "string"
+        },
+        "reference_answers": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Reference Answers",
+          "type": "array"
+        },
+        "accepted_labels": {
+          "anyOf": [
+            {
+              "items": {
+                "maxLength": 20000,
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "maxItems": 10,
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Accepted Labels"
+        }
+      },
+      "required": [
+        "case_id",
+        "expected_intent",
+        "reference_answers"
+      ],
+      "title": "CaseEvaluation",
+      "type": "object"
+    },
+    "Contrast": {
+      "additionalProperties": false,
+      "properties": {
+        "changed_feature": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Changed Feature",
+          "type": "string"
+        },
+        "unchanged_feature": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Unchanged Feature",
+          "type": "string"
+        },
+        "expected_relation": {
+          "enum": [
+            "different_intent",
+            "same_intent"
+          ],
+          "title": "Expected Relation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "changed_feature",
+        "unchanged_feature",
+        "expected_relation"
+      ],
+      "title": "Contrast",
+      "type": "object"
+    },
+    "FreeEvaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "reference_answers": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Reference Answers",
+          "type": "array"
+        },
+        "expected_features": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Expected Features",
+          "type": "array"
+        },
+        "undesired_features": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Undesired Features",
+          "type": "array"
+        },
+        "axes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Axes",
+          "type": "array"
+        },
+        "rubric": {
+          "title": "Rubric",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reference_answers",
+        "expected_features",
+        "rubric"
+      ],
+      "title": "FreeEvaluation",
+      "type": "object"
+    },
+    "Message": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "user",
+            "assistant"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "content"
+      ],
+      "title": "Message",
+      "type": "object"
+    },
+    "MinimalPair": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "problem_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Problem Id",
+          "type": "string"
+        },
+        "language": {
+          "const": "ja",
+          "title": "Language",
+          "type": "string"
+        },
+        "category_id": {
+          "title": "Category Id",
+          "type": "string"
+        },
+        "subcategory_id": {
+          "title": "Subcategory Id",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Tags",
+          "type": "array"
+        },
+        "target_difficulty": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Target Difficulty",
+          "type": "number"
+        },
+        "empirical_difficulty": {
+          "default": null,
+          "title": "Empirical Difficulty",
+          "type": "null"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "purpose": {
+          "const": "evaluation_only",
+          "title": "Purpose",
+          "type": "string"
+        },
+        "type": {
+          "const": "minimal_pair",
+          "title": "Type",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/PairInput"
+        },
+        "evaluation": {
+          "$ref": "#/$defs/PairEvaluation"
+        }
+      },
+      "required": [
+        "schema_version",
+        "problem_id",
+        "language",
+        "category_id",
+        "subcategory_id",
+        "tags",
+        "target_difficulty",
+        "provenance",
+        "purpose",
+        "type",
+        "input",
+        "evaluation"
+      ],
+      "title": "MinimalPair",
+      "type": "object"
+    },
+    "MultiEvaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "reference_answers": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Reference Answers",
+          "type": "array"
+        },
+        "expected_features": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "title": "Expected Features",
+          "type": "array"
+        },
+        "undesired_features": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Undesired Features",
+          "type": "array"
+        },
+        "axes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Axes",
+          "type": "array"
+        },
+        "rubric": {
+          "title": "Rubric",
+          "type": "string"
+        },
+        "context_requirements": {
+          "items": {
+            "$ref": "#/$defs/Requirement"
+          },
+          "maxItems": 40,
+          "minItems": 1,
+          "title": "Context Requirements",
+          "type": "array"
+        }
+      },
+      "required": [
+        "reference_answers",
+        "expected_features",
+        "rubric",
+        "context_requirements"
+      ],
+      "title": "MultiEvaluation",
+      "type": "object"
+    },
+    "MultiInput": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context"
+        },
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/Message"
+          },
+          "maxItems": 101,
+          "minItems": 3,
+          "title": "Messages",
+          "type": "array"
+        },
+        "history_mode": {
+          "const": "fixed",
+          "title": "History Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "messages",
+        "history_mode"
+      ],
+      "title": "MultiInput",
+      "type": "object"
+    },
+    "MultiTurn": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "problem_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Problem Id",
+          "type": "string"
+        },
+        "language": {
+          "const": "ja",
+          "title": "Language",
+          "type": "string"
+        },
+        "category_id": {
+          "title": "Category Id",
+          "type": "string"
+        },
+        "subcategory_id": {
+          "title": "Subcategory Id",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Tags",
+          "type": "array"
+        },
+        "target_difficulty": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Target Difficulty",
+          "type": "number"
+        },
+        "empirical_difficulty": {
+          "default": null,
+          "title": "Empirical Difficulty",
+          "type": "null"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "purpose": {
+          "const": "evaluation_only",
+          "title": "Purpose",
+          "type": "string"
+        },
+        "type": {
+          "const": "multi_turn",
+          "title": "Type",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/MultiInput"
+        },
+        "evaluation": {
+          "$ref": "#/$defs/MultiEvaluation"
+        }
+      },
+      "required": [
+        "schema_version",
+        "problem_id",
+        "language",
+        "category_id",
+        "subcategory_id",
+        "tags",
+        "target_difficulty",
+        "provenance",
+        "purpose",
+        "type",
+        "input",
+        "evaluation"
+      ],
+      "title": "MultiTurn",
+      "type": "object"
+    },
+    "Option": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "content"
+      ],
+      "title": "Option",
+      "type": "object"
+    },
+    "PairEvaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "cases": {
+          "items": {
+            "$ref": "#/$defs/CaseEvaluation"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Cases",
+          "type": "array"
+        },
+        "contrast": {
+          "$ref": "#/$defs/Contrast"
+        },
+        "rubric": {
+          "const": "ja_minimal_pair_v1",
+          "title": "Rubric",
+          "type": "string"
+        }
+      },
+      "required": [
+        "cases",
+        "contrast",
+        "rubric"
+      ],
+      "title": "PairEvaluation",
+      "type": "object"
+    },
+    "PairInput": {
+      "additionalProperties": false,
+      "properties": {
+        "cases": {
+          "items": {
+            "$ref": "#/$defs/Case"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Cases",
+          "type": "array"
+        }
+      },
+      "required": [
+        "cases"
+      ],
+      "title": "PairInput",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source_type": {
+          "enum": [
+            "human_authored",
+            "ai_generated",
+            "synthetic_fixture"
+          ],
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source_model": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Model"
+        },
+        "batch_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "validation_status": {
+          "enum": [
+            "unreviewed",
+            "ai_reviewed",
+            "human_reviewed"
+          ],
+          "title": "Validation Status",
+          "type": "string"
+        },
+        "creator": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Creator",
+          "type": "string"
+        },
+        "usage_terms": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Usage Terms",
+          "type": "string"
+        },
+        "human_reviewers": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 20,
+          "title": "Human Reviewers",
+          "type": "array"
+        },
+        "review_notes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Review Notes"
+        }
+      },
+      "required": [
+        "source_type",
+        "source_model",
+        "batch_id",
+        "validation_status",
+        "creator",
+        "usage_terms"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "fact": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Fact",
+          "type": "string"
+        },
+        "requirement": {
+          "enum": [
+            "respect",
+            "address",
+            "discard"
+          ],
+          "title": "Requirement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fact",
+        "requirement"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "ResponseSelection": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "problem_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Problem Id",
+          "type": "string"
+        },
+        "language": {
+          "const": "ja",
+          "title": "Language",
+          "type": "string"
+        },
+        "category_id": {
+          "title": "Category Id",
+          "type": "string"
+        },
+        "subcategory_id": {
+          "title": "Subcategory Id",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Tags",
+          "type": "array"
+        },
+        "target_difficulty": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Target Difficulty",
+          "type": "number"
+        },
+        "empirical_difficulty": {
+          "default": null,
+          "title": "Empirical Difficulty",
+          "type": "null"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "purpose": {
+          "const": "evaluation_only",
+          "title": "Purpose",
+          "type": "string"
+        },
+        "type": {
+          "const": "response_selection",
+          "title": "Type",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/SelectionInput"
+        },
+        "evaluation": {
+          "$ref": "#/$defs/SelectionEvaluation"
+        }
+      },
+      "required": [
+        "schema_version",
+        "problem_id",
+        "language",
+        "category_id",
+        "subcategory_id",
+        "tags",
+        "target_difficulty",
+        "provenance",
+        "purpose",
+        "type",
+        "input",
+        "evaluation"
+      ],
+      "title": "ResponseSelection",
+      "type": "object"
+    },
+    "SelectionEvaluation": {
+      "additionalProperties": false,
+      "properties": {
+        "correct_option_ids": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "title": "Correct Option Ids",
+          "type": "array"
+        },
+        "option_scores": {
+          "additionalProperties": {
+            "maximum": 1,
+            "minimum": 0,
+            "type": "number"
+          },
+          "title": "Option Scores",
+          "type": "object"
+        },
+        "option_explanations": {
+          "additionalProperties": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Option Explanations",
+          "type": "object"
+        },
+        "rubric": {
+          "const": "ja_response_selection_v1",
+          "title": "Rubric",
+          "type": "string"
+        },
+        "partial_scores_calibrated": {
+          "default": false,
+          "title": "Partial Scores Calibrated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "correct_option_ids",
+        "option_scores",
+        "option_explanations",
+        "rubric"
+      ],
+      "title": "SelectionEvaluation",
+      "type": "object"
+    },
+    "SelectionInput": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context"
+        },
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/Message"
+          },
+          "maxItems": 101,
+          "minItems": 1,
+          "title": "Messages",
+          "type": "array"
+        },
+        "options": {
+          "items": {
+            "$ref": "#/$defs/Option"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "title": "Options",
+          "type": "array"
+        }
+      },
+      "required": [
+        "messages",
+        "options"
+      ],
+      "title": "SelectionInput",
+      "type": "object"
+    },
+    "SingleInput": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context"
+        },
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/Message"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "Messages",
+          "type": "array"
+        }
+      },
+      "required": [
+        "messages"
+      ],
+      "title": "SingleInput",
+      "type": "object"
+    },
+    "SingleTurn": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "problem_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Problem Id",
+          "type": "string"
+        },
+        "language": {
+          "const": "ja",
+          "title": "Language",
+          "type": "string"
+        },
+        "category_id": {
+          "title": "Category Id",
+          "type": "string"
+        },
+        "subcategory_id": {
+          "title": "Subcategory Id",
+          "type": "string"
+        },
+        "tags": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Tags",
+          "type": "array"
+        },
+        "target_difficulty": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Target Difficulty",
+          "type": "number"
+        },
+        "empirical_difficulty": {
+          "default": null,
+          "title": "Empirical Difficulty",
+          "type": "null"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "purpose": {
+          "const": "evaluation_only",
+          "title": "Purpose",
+          "type": "string"
+        },
+        "type": {
+          "const": "single_turn",
+          "title": "Type",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/SingleInput"
+        },
+        "evaluation": {
+          "$ref": "#/$defs/FreeEvaluation"
+        }
+      },
+      "required": [
+        "schema_version",
+        "problem_id",
+        "language",
+        "category_id",
+        "subcategory_id",
+        "tags",
+        "target_difficulty",
+        "provenance",
+        "purpose",
+        "type",
+        "input",
+        "evaluation"
+      ],
+      "title": "SingleTurn",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "minimal_pair": "#/$defs/MinimalPair",
+      "multi_turn": "#/$defs/MultiTurn",
+      "response_selection": "#/$defs/ResponseSelection",
+      "single_turn": "#/$defs/SingleTurn"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/SingleTurn"
+    },
+    {
+      "$ref": "#/$defs/MultiTurn"
+    },
+    {
+      "$ref": "#/$defs/MinimalPair"
+    },
+    {
+      "$ref": "#/$defs/ResponseSelection"
+    }
+  ]
+}

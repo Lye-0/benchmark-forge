@@ -25,7 +25,7 @@ def test_v2_split_preserves_all_frozen_data_and_runs(store, frozen):
     assert restored.get_set(frozen.set_id) == frozen
     assert restored.run(id)["set_id"] == frozen.set_id
     with restored.connection() as con:
-        assert con.execute("PRAGMA user_version").fetchone()[0] == 3
+        assert con.execute("PRAGMA user_version").fetchone()[0] == 4
         assert con.execute("SELECT json_type(data,'$.problems') FROM sets").fetchone()[0] is None
         assert con.execute("SELECT count(*) FROM set_items").fetchone()[0] == len(frozen.problems)
     restored.save_set(frozen.model_copy(update={"warnings": ["must not overwrite"]}))

@@ -3,6 +3,7 @@
 This is a repository hygiene check, not proof that all possible secrets are absent.
 """
 
+import json
 import re
 import subprocess
 import sys
@@ -35,6 +36,30 @@ def main() -> int:
         if path.name in FORBIDDEN_NAMES or path.suffix in {".gguf", ".safetensors", ".sqlite3"}:
             failures.append(str(path.relative_to(root)))
             continue
+        if path.suffix == ".jsonl":
+            for line in path.read_text(encoding="utf-8").splitlines():
+                try:
+                    record = json.loads(line)
+                except ValueError:
+                    continue
+                if isinstance(record, dict) and (
+                    (
+                        record.get("purpose") == "evaluation_only"
+                        and record.get("provenance", {}).get("source_type") != "synthetic_fixture"
+                    )
+                    or record.get("measurement_kind") == "japanese"
+                    or record.get("config", {}).get("evaluation_mode") == "japanese"
+                    or "japanese" in record.get("features", {})
+                ):
+                    failures.append(str(path.relative_to(root)))
+                    break
+        if path.name == "manifest.json":
+            try:
+                manifest = json.loads(path.read_text(encoding="utf-8"))
+            except ValueError:
+                manifest = {}
+            if manifest.get("format") == "forge-japanese-corpus-v1":
+                failures.append(str(path.relative_to(root)))
         if any(pattern.search(path.read_bytes()) for pattern in PATTERNS):
             failures.append(str(path.relative_to(root)))
     if failures:

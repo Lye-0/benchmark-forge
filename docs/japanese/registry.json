@@ -1,0 +1,145 @@
+{
+  "version": "1.0.0",
+  "categories": {
+    "daily_conversation": [
+      "greetings",
+      "report",
+      "invitation",
+      "casual_emotional_disclosure"
+    ],
+    "intent_understanding": [
+      "implicit_request",
+      "priority"
+    ],
+    "context_understanding": [
+      "constraint_retention",
+      "reference",
+      "condition_update"
+    ],
+    "emotional_understanding": [
+      "empathy",
+      "response_proportion"
+    ],
+    "politeness": [
+      "social_context",
+      "register"
+    ],
+    "colloquial_language": [
+      "chat",
+      "dialect"
+    ],
+    "ambiguity": [
+      "clarification",
+      "multiple_readings"
+    ],
+    "ellipsis": [
+      "omitted_argument",
+      "reference"
+    ],
+    "pragmatic_understanding": [
+      "indirect_expression",
+      "context_dependent_meaning"
+    ],
+    "correction_and_disagreement": [
+      "correction",
+      "withdrawal",
+      "disagreement"
+    ],
+    "explanation": [
+      "plain_explanation",
+      "shortening"
+    ],
+    "idioms_and_figurative_language": [
+      "idiom",
+      "irony",
+      "metaphor"
+    ]
+  },
+  "targets": {
+    "single_turn": 4000,
+    "multi_turn": 3000,
+    "minimal_pair": 1500,
+    "response_selection": 1500
+  },
+  "bands": [
+    "[0,20)",
+    "[20,40)",
+    "[40,60)",
+    "[60,80)",
+    "[80,100]"
+  ],
+  "target_allocation": {
+    "daily_conversation": {
+      "single_turn": 650,
+      "multi_turn": 350,
+      "minimal_pair": 75,
+      "response_selection": 200
+    },
+    "intent_understanding": {
+      "single_turn": 500,
+      "multi_turn": 350,
+      "minimal_pair": 175,
+      "response_selection": 150
+    },
+    "context_understanding": {
+      "single_turn": 200,
+      "multi_turn": 800,
+      "minimal_pair": 175,
+      "response_selection": 100
+    },
+    "emotional_understanding": {
+      "single_turn": 500,
+      "multi_turn": 250,
+      "minimal_pair": 50,
+      "response_selection": 150
+    },
+    "politeness": {
+      "single_turn": 350,
+      "multi_turn": 200,
+      "minimal_pair": 150,
+      "response_selection": 200
+    },
+    "colloquial_language": {
+      "single_turn": 350,
+      "multi_turn": 150,
+      "minimal_pair": 125,
+      "response_selection": 125
+    },
+    "ambiguity": {
+      "single_turn": 250,
+      "multi_turn": 200,
+      "minimal_pair": 150,
+      "response_selection": 100
+    },
+    "ellipsis": {
+      "single_turn": 200,
+      "multi_turn": 250,
+      "minimal_pair": 150,
+      "response_selection": 75
+    },
+    "pragmatic_understanding": {
+      "single_turn": 250,
+      "multi_turn": 150,
+      "minimal_pair": 200,
+      "response_selection": 150
+    },
+    "correction_and_disagreement": {
+      "single_turn": 250,
+      "multi_turn": 200,
+      "minimal_pair": 100,
+      "response_selection": 100
+    },
+    "explanation": {
+      "single_turn": 250,
+      "multi_turn": 75,
+      "minimal_pair": 50,
+      "response_selection": 100
+    },
+    "idioms_and_figurative_language": {
+      "single_turn": 250,
+      "multi_turn": 25,
+      "minimal_pair": 100,
+      "response_selection": 50
+    }
+  }
+}

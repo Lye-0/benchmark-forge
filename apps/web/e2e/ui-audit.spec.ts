@@ -14,7 +14,7 @@ for (const width of [1440, 390]) {
     const { run_ids: ids } = await started.json() as { run_ids: string[] };
     expect(ids).toHaveLength(2);
     await waitForCompletedRuns(request, ids);
-    for (const route of ['dashboard', 'new', 'history', 'compare', 'models', 'generators', 'settings', `run/${ids[0]}?batch=${ids.join(',')}`]) {
+    for (const route of ['dashboard', 'new', 'japanese', 'history', 'compare', 'models', 'generators', 'settings', `run/${ids[0]}?batch=${ids.join(',')}`]) {
       const key = route.startsWith('run/') ? 'run' : route;
       await page.goto('/#' + route);
       await expect(page.locator('main h1')).toBeVisible();

@@ -1,7 +1,11 @@
 # Development rules
 
 - Follow docs/IMPLEMENTATION_BRIEF.md and docs/WINDOWS_IMPLEMENTATION_BRIEF.md (Windows-native additions); record incomplete and unverified features honestly.
-- Generate problems using deterministic algorithms only. Never call a model to generate them.
+- Preserve deterministic generators for objectively verifiable tasks. Never call a model from those generators.
+- Japanese conversation benchmarks may use human-authored or AI-authored fixed corpora prepared, validated, versioned and frozen before evaluation. Never generate problems during a run.
+- Allow separate versioned human scoring and optional local LLM judges; keep evaluated model inputs free of references, rubrics and private metadata.
+- Japanese corpora, judgments and evaluation signals are evaluation/research only: no training, fine-tuning, distillation, reinforcement learning or training-data selection.
+- Record real provenance, validation scope, evaluator identity and conditions. Keep private corpora and actual evaluation logs outside Git. Do not claim human review without evidence.
 - Keep grading answers out of model inputs. Freeze and persist complete sets before evaluation.
 - Default to localhost. Never execute submitted code or agent commands on the host.
 - GPU, external accounts and paid APIs are optional. Fail closed if isolation is not verified.

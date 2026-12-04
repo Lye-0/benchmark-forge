@@ -33,9 +33,11 @@ def infer(config: ModelConfig, problem: PublicProblem) -> Response:
         torch.cuda.synchronize()
     load_seconds = time.perf_counter() - started
     prompt = problem.prompt
+    if problem.messages is not None and not tokenizer.chat_template:
+        raise ValueError("Conversation evaluation requires a local chat template")
     if tokenizer.chat_template:
         prompt = tokenizer.apply_chat_template(
-            [{"role": "user", "content": problem.prompt}],
+            problem.chat_messages(),
             tokenize=False,
             add_generation_prompt=True,
         )

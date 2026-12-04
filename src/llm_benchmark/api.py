@@ -26,6 +26,15 @@ from llm_benchmark.code_eval import CodeConfig, build_code_set
 from llm_benchmark.domain import ModelConfig, SetConfig, StartRun, StrictModel
 from llm_benchmark.environment import gpu_status, hardware_inventory, torch_status
 from llm_benchmark.generators import REGISTRY, registry_tree
+from llm_benchmark.japanese import build_japanese_set, corpora, import_corpus
+from llm_benchmark.japanese_grading import (
+    HumanScore,
+    JudgeRequest,
+    human_score,
+    japanese_summary,
+    judge_run,
+)
+from llm_benchmark.japanese_schema import JapaneseConfig
 from llm_benchmark.ollama_discovery import installed_models
 from llm_benchmark.reports import export_report, stream_jsonl
 from llm_benchmark.runner import Scheduler, comparison, summarize
@@ -38,6 +47,11 @@ from llm_benchmark.tool_eval import ToolConfig, build_tool_set
 
 class HoldoutUpload(StrictModel):
     jsonl: str = Field(max_length=900_000)
+
+
+class CorpusImport(StrictModel):
+    # Web can only select a directory staged in the configured private inbox.
+    directory: str = Field(pattern=r"^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$")
 
 
 class SavePreset(StrictModel):
@@ -215,6 +229,63 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
             return await OllamaAdapter(model).check()
         return capabilities(model)
 
+    @app.get("/api/japanese/inbox")
+    def japanese_inbox():
+        inbox = store.path.parent / "corpus-inbox"
+        inbox.mkdir(exist_ok=True, mode=0o700)
+        return {
+            "directories": sorted(
+                p.name
+                for p in inbox.iterdir()
+                if p.is_dir() and not p.is_symlink() and (p / "manifest.json").is_file()
+            ),
+            "location": str(inbox.resolve()),
+        }
+
+    @app.get("/api/japanese/corpora")
+    def japanese_corpora():
+        return corpora(store)
+
+    @app.post("/api/japanese/import")
+    def japanese_import(value: CorpusImport):
+        return import_corpus(store, store.path.parent / "corpus-inbox" / value.directory)
+
+    @app.post("/api/japanese/sets")
+    def japanese_set(value: JapaneseConfig):
+        frozen = build_japanese_set(store, value)
+        store.save_set(frozen)
+        return {
+            "set_id": frozen.set_id,
+            "set_hash": frozen.set_hash,
+            **frozen.metadata["japanese"],
+            "warnings": frozen.warnings,
+            "sample": [p.public().model_dump() for p in frozen.problems[:2]],
+        }
+
+    @app.get("/api/japanese/runs/{run_id}")
+    def japanese_report(run_id: str, edition: str = Query(default="rule", max_length=100)):
+        return japanese_summary(store, run_id, edition)
+
+    @app.post("/api/japanese/runs/{run_id}/scores/{index}")
+    def japanese_human(run_id: str, index: int, value: HumanScore):
+        return human_score(store, run_id, index, value)
+
+    @app.get("/api/japanese/runs/{run_id}/scores/{index}")
+    def japanese_score_history(run_id: str, index: int):
+        store.run_status(run_id)
+        with store.connection() as con:
+            return [
+                {**dict(row), "data": json.loads(row["data"])}
+                for row in con.execute(
+                    "SELECT * FROM japanese_judgments WHERE run_id=? AND idx=? ORDER BY id",
+                    (run_id, index),
+                )
+            ]
+
+    @app.post("/api/japanese/runs/{run_id}/judge")
+    async def japanese_judge(run_id: str, value: JudgeRequest):
+        return await judge_run(store, run_id, value)
+
     @app.post("/api/sets")
     def freeze(config: SetConfig):
         frozen = build_set(config)
@@ -376,11 +447,18 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
         )
 
     @app.get("/api/compare")
-    def compare(ids: str):
+    def compare(ids: str, japanese_edition: str = Query(default="rule", max_length=100)):
         selected = ids.split(",")
         if not 2 <= len(selected) <= 10:
             raise HTTPException(422, "比較するランを2〜10件指定してください")
-        return comparison([summarize(store, id, detail=False) for id in selected])
+        reports = [summarize(store, id, detail=False) for id in selected]
+        for report in reports:
+            if report.get("measurement_kind") == "japanese":
+                report["japanese"] = japanese_summary(store, report["id"], japanese_edition)
+                report["provisional"] = (
+                    report["status"] != "completed" or report["japanese"]["provisional"]
+                )
+        return comparison(reports)
 
     web = Path(__file__).resolve().parents[2] / "apps/web/dist"
     if web.is_dir():

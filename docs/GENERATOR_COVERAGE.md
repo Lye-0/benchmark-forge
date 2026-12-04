@@ -96,3 +96,8 @@
 | `code.types` | 1.0.0 | 型推論 | json | max_depth, expressions |
 | `code.bug_tests` | 1.0.0 | テスト設計 | json | cases, variants |
 | `temporal.intersections` | 1.0.0 | 時間区間 | json | people, intervals_per_person |
+
+
+## 日本語会話評価の追加
+
+日本語会話評価は決定論的生成器の数へ算入せず、事前作成の固定コーパスを別経路で管理します。既存生成器からLLMは呼びません。試作100件、人手確認/本番採用0件。10,000件の自然な実コーパスは未完成です。 詳細は[日本語評価仕様](JAPANESE_BENCHMARK.md)を参照してください。

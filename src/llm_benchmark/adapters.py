@@ -223,6 +223,8 @@ class MockAdapter:
                 return Response(text="MOCK_WRONG")
             case "empty":
                 return Response(text="")
+        if problem.messages is not None:
+            return Response(text="MOCK Japanese response; diagnostic only")
         return Response(text=mock_solve(problem.prompt))
 
 
@@ -254,7 +256,7 @@ class OllamaAdapter:
                     json={
                         "model": self.config.model,
                         "stream": self.config.streaming,
-                        "messages": [{"role": "user", "content": problem.prompt}],
+                        "messages": problem.chat_messages(),
                         "options": options,
                     },
                 ) as response:

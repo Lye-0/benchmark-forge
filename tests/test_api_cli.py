@@ -146,7 +146,7 @@ def test_user_preset_persistence_and_migration(client):
     db = client.app.state.store
     db.migrate()
     with db.connection() as con:
-        assert con.execute("PRAGMA user_version").fetchone()[0] == 3
+        assert con.execute("PRAGMA user_version").fetchone()[0] == 4
     assert len(db.presets()) == 1
 
 

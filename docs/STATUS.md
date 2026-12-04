@@ -395,3 +395,32 @@ P50/P95も元のレイテンシから再計算し一致。Gemmaは11.838/12.111�
 - GPUホスト全体の50計測区間すべてでサンプル取得、計1,372/失敗0。計測はモデル専用GPU使用量の証明ではない。生回答やGPU UUID等の個人環境識別情報はGitへ追加せず、この要約だけ保存。
 - 今回の実機確認は完了。各構造1問・1モデルであり、固定/動的の能力差、実測難易度校正、正式Standardの根拠には不足。Actions成功の報告を受領したとは扱わない。
 - 到達段階7/7（全要件完了ではない）。この50問の同条件再実行は不要。利用者の追加作業は現時点では不要、Actions結果は予定どおり後日共有。文書記録のみのため自動テストは再実行していない。
+
+
+## 2026-12-04: 日本語会話評価の追加
+
+基準`bf610df`から`japanese-benchmark`ブランチで実装。到達段階は従来の **7/7（Phase 6）**、日本語追加はJ6のソフトウェア負荷検証まで到達しました。全要件の完了率ではありません。
+
+| 段階 | 実装・実施済み | 未完了・未検証 |
+|---|---|---|
+| J0 | 現行main/ルール/設計との整合、固定コーパスに限るAI事前作成の例外、型・カテゴリ・rubric版の確定 | 意味品質に基づく採用閾値は試作の独立レビュー後に確定 |
+| J1 | 4形式の型、分割JSONL/manifest、検証・原子的Importer、索引付きDB v4、試作各25件 | 試作の人手レビュー0件、本番採用0件 |
+| J2 | 公開role入力、固定MT、MP独立ケース、RS固定シャッフル、層化・freeze、11,500ケース上限 | 動的MTは後続・未実装 |
+| J3 | ルール/人手/任意のローカルjudge、0〜4/N/A、追記採点版、生出力・失敗、形式別/軸別/カテゴリ別/帯別の集計 | 実judgeの意味的妥当性・採点者間一致は未検証 |
+| J4 | UI/CLI、推論の停止/再開・失敗ケース再試行、再採点、採点版別比較、私有エクスポートと単一JSONL/gzip復元 | 専用バックグラウンド採点キュー/中止UI、分割出力からの直接復元は未実装 |
+| J5 | 非公開試作`ja-pilot@0.2.0`、ST/MT/MP/RS各25件、全100件構造検証、限定的AI自己点検 | 自然さ・正解の独立人手確認0件、追加9,900件未生成、10,000件の本番実データは未完成 |
+| J6 | 人工1,000/10,000件、1,150/11,500ケースの保存・全ページ・約97MBアーカイブ・別DB復元 | 実コーパスの長期負荷、実モデル（小/中/大）・GPU・Windows実機・人間採点一致は未実施 |
+
+検証実績:
+
+- `.venv/bin/ruff check src tests scripts` / `ruff format --check` / `mypy src`: 成功。
+- `.venv/bin/pytest -q`: **591 passed, 6 skipped**。後続の日本語/既存API・DBの変更は関連56件、日本語35件も再確認。既存の2件の非推奨警告は残ります。
+- `npm --prefix apps/web run test`: **44 passed**。`npm --prefix apps/web run build`: TypeScript・本番build成功。
+- `PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium UV_CACHE_DIR=/tmp/forge-uv-cache npm --prefix apps/web run e2e -- --reporter=line`: **13 passed**。後続の日本語E2Eと1440/390pxの全ルート監査も **3 passed**。
+- `uv run python scripts/profile_japanese.py`: 人工10,000件取り込み11.553秒、freeze/保存2.454秒、人工11,500結果保存19.738秒、全ページ/出力/復元6.189秒、全体40.405秒。約97MBのJSONL、復元11,500結果。モデル推論は0回であり、実性能ではありません。[集計](../dev_reports/2026-12-04-japanese-load.json)。
+- 私有試作100件はMockで125ケース実行・保存。25件ルール採点、100ケース採点待ち。Mock値を性能スコアや人手レビュー実績へ流用していません。
+- `scripts/secret_scan.py` / `git diff --check`成功。私有コーパス・私有ZIPのGit除外を確認。
+
+非公開保存先は`FORGE_DATA_DIR/corpus-inbox/pilot-100-v02/`（この環境では`.benchmark-forge/`配下）。manifest、全件検証レポート、品質記録、Mockパイプライン結果を同所に保存。私有受渡し用ZIPは`.benchmark-forge/private-delivery/ja-pilot-0.2.0.zip`。Gitへ含めません。manifest SHA-256は`9ca9eb33e93b1492378945a17bc9c5b0daa3b6d2ea65227cf7264d5385412624`。
+
+次に必要なのは、独立した日本語話者による試作の自然さ・意図・MP/RSの正解・rubric適用のレビューと、許可された方法での追加データ作成体制です。これをAIの自己点検や人工負荷データで代替しません。外部API契約・課金・外部送信は開始していません。[仕様・起動/インポート/評価手順](JAPANESE_BENCHMARK.md)に詳細を記録しました。

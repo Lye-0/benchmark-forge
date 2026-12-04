@@ -72,3 +72,8 @@ uv run --no-sync forge calibration-analysis run-A,run-B observations.json
 ```
 
 `run-A,run-B`は同じ保存領域内の実際のランIDへ置き換えます。APIは `GET /api/calibration-analysis?ids=run-A,run-B`。問題本文・正解・生回答・思考本文は出力しませんが、モデルのローカルパスやホスト情報を含むため、出力はローカル成果物として管理してください。`empirical_difficulty`はnull、`calibrated`はfalseのままです。入力データや既存スコアは変更しません。
+
+
+## 日本語会話評価の追加
+
+日本語会話は事前作成の非公開固定コーパスを用いる独立モードです。ST/MTの品質とMP/RSの正答率を分け、採点待ちは0点に置換しません。全割当、採点済み、coverageを表示します。難易度・部分点・judgeは未校正で、正式Standard・既存カテゴリ均等総合点とは合算しません。 詳細は[日本語評価仕様](JAPANESE_BENCHMARK.md)を参照してください。

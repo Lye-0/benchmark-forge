@@ -2,7 +2,7 @@ import hashlib
 import json
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_serializer, model_validator
 
 
 def canonical(value: Any) -> str:
@@ -28,6 +28,21 @@ class AnswerSpec(StrictModel):
 class PublicProblem(StrictModel):
     problem_id: str
     prompt: str
+    messages: list[dict[str, str]] | None = None
+
+    @model_serializer(mode="wrap")
+    def serialize_public(self, handler):
+        value = handler(self)
+        if self.messages is None:
+            value.pop("messages", None)
+        return value
+
+    def chat_messages(self) -> list[dict[str, str]]:
+        return (
+            self.messages
+            if self.messages is not None
+            else [{"role": "user", "content": self.prompt}]
+        )
 
 
 class Problem(StrictModel):
@@ -54,22 +69,28 @@ class Problem(StrictModel):
     content_hash: str
 
     def public(self) -> PublicProblem:
+        if self.grading_type.startswith("japanese."):
+            from llm_benchmark.japanese import public_problem
+
+            return public_problem(self)
         return PublicProblem(problem_id=self.problem_id, prompt=self.prompt)
 
 
 class SetConfig(StrictModel):
     generator_ids: list[str] = Field(min_length=1, max_length=100)
-    count: int = Field(default=20, ge=1, le=8000)
+    count: int = Field(default=20, ge=1, le=11500)
     seed: int = Field(default=42, ge=0, le=2**32 - 1)
     difficulty_min: float = Field(default=0, ge=0, le=100)
     difficulty_max: float = Field(default=100, ge=0, le=100)
     fixed_ratio: float = Field(default=0.5, ge=0, le=1)
     profile: str = Field(default="preview-quick-v1", max_length=100)
     custom: bool = False
-    evaluation_mode: Literal["text", "native-tools", "agent", "code"] = "text"
+    evaluation_mode: Literal["text", "native-tools", "agent", "code", "japanese"] = "text"
 
     @model_validator(mode="after")
     def valid_range(self) -> "SetConfig":
+        if self.count > 8000 and self.evaluation_mode != "japanese":
+            raise ValueError("従来評価の上限は8000問です")
         if self.difficulty_min > self.difficulty_max:
             raise ValueError("難易度の下限は上限以下にしてください")
         if len(set(self.generator_ids)) != len(self.generator_ids):

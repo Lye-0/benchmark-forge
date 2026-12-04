@@ -1,0 +1,134 @@
+{
+  "$defs": {
+    "Part": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "single_turn",
+            "multi_turn",
+            "minimal_pair",
+            "response_selection"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "count": {
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "bytes": {
+          "maximum": 500000000,
+          "minimum": 1,
+          "title": "Bytes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "path",
+        "type",
+        "count",
+        "sha256",
+        "bytes"
+      ],
+      "title": "Part",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "forge-japanese-corpus-v1",
+      "title": "Format",
+      "type": "string"
+    },
+    "corpus_id": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+      "title": "Corpus Id",
+      "type": "string"
+    },
+    "version": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+      "title": "Version",
+      "type": "string"
+    },
+    "purpose": {
+      "const": "evaluation_only",
+      "title": "Purpose",
+      "type": "string"
+    },
+    "visibility": {
+      "const": "private",
+      "title": "Visibility",
+      "type": "string"
+    },
+    "language": {
+      "const": "ja",
+      "title": "Language",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "rubric_version": {
+      "const": "1.0.0",
+      "title": "Rubric Version",
+      "type": "string"
+    },
+    "source": {
+      "maxLength": 20000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Source",
+      "type": "string"
+    },
+    "validation_status": {
+      "enum": [
+        "unreviewed",
+        "ai_reviewed",
+        "human_reviewed"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "files": {
+      "items": {
+        "$ref": "#/$defs/Part"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Files",
+      "type": "array"
+    }
+  },
+  "required": [
+    "format",
+    "corpus_id",
+    "version",
+    "purpose",
+    "visibility",
+    "language",
+    "schema_version",
+    "rubric_version",
+    "source",
+    "validation_status",
+    "files"
+  ],
+  "title": "Manifest",
+  "type": "object"
+}

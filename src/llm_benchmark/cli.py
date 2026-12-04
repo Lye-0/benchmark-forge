@@ -374,5 +374,110 @@ def doctor(torch: bool = False, gpu: bool = False):
     typer.echo(json.dumps(report, ensure_ascii=True, indent=2))
 
 
+@app.command("corpus-import")
+def corpus_import(path: Path):
+    """私有の評価専用JSONLコーパスをmanifestから検証・取り込み。"""
+    from llm_benchmark.japanese import import_corpus
+
+    try:
+        typer.echo(json.dumps(import_corpus(store(), path), ensure_ascii=False))
+    except ValueError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(1) from exc
+
+
+@app.command("corpus-list")
+def corpus_list():
+    from llm_benchmark.japanese import corpora
+
+    typer.echo(json.dumps(corpora(store()), ensure_ascii=False))
+
+
+@app.command("japanese-set")
+def japanese_set(config: Path):
+    """JSON設定で層化抽出。従来評価と独立したPreviewセットを固定。"""
+    from llm_benchmark.holdout import strict_json
+    from llm_benchmark.japanese import build_japanese_set
+    from llm_benchmark.japanese_schema import JapaneseConfig
+
+    try:
+        value = JapaneseConfig.model_validate(strict_json(config.read_text(encoding="utf-8")))
+        db = store()
+        frozen = build_japanese_set(db, value)
+        db.save_set(frozen)
+        typer.echo(
+            json.dumps(
+                {
+                    "set_id": frozen.set_id,
+                    "set_hash": frozen.set_hash,
+                    "logical_count": frozen.metadata["japanese"]["logical_count"],
+                    "inference_count": len(frozen.problems),
+                },
+                ensure_ascii=False,
+            )
+        )
+    except (ValueError, OSError) as exc:
+        typer.echo("日本語セット設定・対象データを確認してください", err=True)
+        raise typer.Exit(1) from exc
+
+
+@app.command("japanese-score")
+def japanese_score(run_id: str, index: int, path: Path):
+    """保存済み回答へ版・評価者を明記した人手採点を追加。"""
+    from llm_benchmark.holdout import strict_json
+    from llm_benchmark.japanese_grading import HumanScore, human_score
+
+    try:
+        value = HumanScore.model_validate(strict_json(path.read_text(encoding="utf-8")))
+        typer.echo(json.dumps(human_score(store(), run_id, index, value), ensure_ascii=False))
+    except (ValueError, OSError, KeyError) as exc:
+        typer.echo("採点データ・回答・採点版を確認してください", err=True)
+        raise typer.Exit(1) from exc
+
+
+@app.command("japanese-judge")
+def japanese_judge(run_id: str, judge_model_id: str, edition: str):
+    """独立した登録済みローカルモデルで採点。問題生成や学習は行わない。"""
+    from llm_benchmark.japanese_grading import JudgeRequest, judge_run
+
+    try:
+        value = JudgeRequest(judge_model_id=judge_model_id, edition=edition)
+        typer.echo(json.dumps(asyncio.run(judge_run(store(), run_id, value)), ensure_ascii=False))
+    except (ValueError, RuntimeError, KeyError) as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(1) from exc
+
+
+@app.command("japanese-report")
+def japanese_report(run_id: str, edition: str = "rule", output: Path | None = None):
+    """採点版ごとの品質・正答率・coverageを表示。私有結果の外部共有は禁止。"""
+    from llm_benchmark.japanese_grading import japanese_summary
+
+    try:
+        content = json.dumps(
+            japanese_summary(store(), run_id, edition), ensure_ascii=False, indent=2
+        )
+        if output:
+            with output.open("x", encoding="utf-8") as stream:
+                stream.write(content)
+        else:
+            typer.echo(content)
+    except (ValueError, KeyError, OSError) as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(1) from exc
+
+
+@app.command("japanese-restore")
+def japanese_restore(path: Path):
+    """私有JSONL/gzipアーカイブを復元。既存ランは上書きせず、稼働中は一時停止に変換。"""
+    from llm_benchmark.japanese_archive import restore_japanese_archive
+
+    try:
+        typer.echo(json.dumps(restore_japanese_archive(store(), path), ensure_ascii=False))
+    except ValueError as exc:
+        typer.echo(str(exc), err=True)
+        raise typer.Exit(1) from exc
+
+
 if __name__ == "__main__":
     app()

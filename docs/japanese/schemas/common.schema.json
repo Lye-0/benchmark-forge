@@ -1,0 +1,163 @@
+{
+  "$defs": {
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source_type": {
+          "enum": [
+            "human_authored",
+            "ai_generated",
+            "synthetic_fixture"
+          ],
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source_model": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Model"
+        },
+        "batch_id": {
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "validation_status": {
+          "enum": [
+            "unreviewed",
+            "ai_reviewed",
+            "human_reviewed"
+          ],
+          "title": "Validation Status",
+          "type": "string"
+        },
+        "creator": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Creator",
+          "type": "string"
+        },
+        "usage_terms": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Usage Terms",
+          "type": "string"
+        },
+        "human_reviewers": {
+          "items": {
+            "maxLength": 20000,
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "maxItems": 20,
+          "title": "Human Reviewers",
+          "type": "array"
+        },
+        "review_notes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Review Notes"
+        }
+      },
+      "required": [
+        "source_type",
+        "source_model",
+        "batch_id",
+        "validation_status",
+        "creator",
+        "usage_terms"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "problem_id": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+      "title": "Problem Id",
+      "type": "string"
+    },
+    "language": {
+      "const": "ja",
+      "title": "Language",
+      "type": "string"
+    },
+    "category_id": {
+      "title": "Category Id",
+      "type": "string"
+    },
+    "subcategory_id": {
+      "title": "Subcategory Id",
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$",
+        "type": "string"
+      },
+      "maxItems": 30,
+      "title": "Tags",
+      "type": "array"
+    },
+    "target_difficulty": {
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Target Difficulty",
+      "type": "number"
+    },
+    "empirical_difficulty": {
+      "default": null,
+      "title": "Empirical Difficulty",
+      "type": "null"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "purpose": {
+      "const": "evaluation_only",
+      "title": "Purpose",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "problem_id",
+    "language",
+    "category_id",
+    "subcategory_id",
+    "tags",
+    "target_difficulty",
+    "provenance",
+    "purpose"
+  ],
+  "title": "Common",
+  "type": "object"
+}

@@ -161,6 +161,13 @@ def summarize(store: Store, id: str, detail: bool = True) -> dict:
                 *report["warnings"],
                 "モデルdigestが未取得の区間があります。同じモデル名でも同じ内容だったかは確認できません。",
             ]
+    if frozen.config.evaluation_mode == "japanese":
+        from llm_benchmark.japanese_grading import japanese_summary
+
+        report["japanese"] = japanese_summary(store, id)
+        report["accuracy"] = None
+        report["micro_accuracy"] = None
+        report["provisional"] = report["provisional"] or report["japanese"]["provisional"]
     if detail:
         report["attempts"] = store.attempts(id)
         report["results"] = [
@@ -178,6 +185,10 @@ def comparison(reports: list[dict]) -> dict:
         and len({r["grader_version"] for r in reports}) <= 1
         and len({r.get("measurement_kind", "ability") for r in reports}) <= 1
     )
+    if any(r.get("measurement_kind") == "japanese" for r in reports):
+        comparable = (
+            comparable and len({r.get("japanese", {}).get("conditions_hash") for r in reports}) <= 1
+        )
     if not comparable:
         warnings.append("問題セットまたは採点器が異なるため、能力スコアを直接比較できません。")
     if any(r.get("model_identity_changed", False) for r in reports):
@@ -308,6 +319,12 @@ class Scheduler:
             raise AdapterError("コード評価の前に隔離検証を実行してください")
         configs = configs if configs is not None else [self.store.get_model(id) for id in models]
         for config in configs:
+            if frozen.config.evaluation_mode == "japanese" and config.backend not in {
+                "mock",
+                "ollama",
+                "transformers",
+            }:
+                raise AdapterError("日本語会話評価はMock/Ollama/Transformersに対応しています")
             if (
                 frozen.config.evaluation_mode in {"native-tools", "agent"}
                 and not capabilities(config)["native_tools"]
@@ -480,6 +497,18 @@ class Scheduler:
                         reason = "隔離コード実行: " + code_result.status
                 elif not answer.strip() and problem.answer_spec.expected != "":
                     outcome, reason = "empty", "無回答"
+                elif frozen["config"]["evaluation_mode"] == "japanese":
+                    from llm_benchmark.japanese_grading import rule_grade
+
+                    evaluated = rule_grade(problem, answer)
+                    metrics["japanese_grade"] = evaluated
+                    correct = evaluated["correct"] is True
+                    reason = evaluated["reason"]
+                    outcome = (
+                        ("correct" if correct else "incorrect")
+                        if evaluated["status"] == "scored"
+                        else "ungradable"
+                    )
                 else:
                     result = grade(answer, problem.answer_spec, frozen["grader_version"])
                     correct, reason = result.correct, result.reason

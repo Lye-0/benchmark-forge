@@ -13,3 +13,8 @@
 データは通常の生成器へ登録せず、private / experimentalと出典・利用条件を保存します。取り込みは問題文や正解の正しさ、著作権・利用許諾を自動検証するものではありません。取り込み元で確認してください。
 
 参照解答はアダプターに渡しません。評価時の問題本文は選んだモデルへ送信されます。現在有効な実接続はローカルOllama/Transformersです。結果画面・CSV/JSONL/Markdownには私有問題の回答や情報が含まれ得るため、外部へ共有する前に内容を確認してください。自動アップロードはありません。
+
+
+## 日本語会話評価の追加
+
+従来forge-holdout-v1の形式・制限・採点は維持します。日本語4形式はforge-japanese-corpus-v1の分割JSONL+manifest、専用Corpus StoreとImporterを使用し、巨大な本文を旧holdoutへ押し込みません。 詳細は[日本語評価仕様](JAPANESE_BENCHMARK.md)を参照してください。

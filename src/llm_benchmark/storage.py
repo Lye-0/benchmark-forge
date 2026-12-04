@@ -51,7 +51,7 @@ class Store:
         with self.connection() as con:
             con.execute("PRAGMA journal_mode=WAL")
             version = con.execute("PRAGMA user_version").fetchone()[0]
-            if version > 3:
+            if version > 4:
                 raise RuntimeError("未対応のDB版です。新しいアプリで開いてください")
             if version == 0:
                 con.executescript("""
@@ -89,6 +89,25 @@ class Store:
                     "UPDATE sets SET data=json_remove(data,'$.problems') WHERE json_type(data,'$.problems')='array'"
                 )
                 con.execute("PRAGMA user_version=3")
+            if version < 4:
+                if not con.in_transaction:
+                    con.execute("BEGIN IMMEDIATE")
+                con.execute(
+                    "CREATE TABLE IF NOT EXISTS japanese_corpora(key TEXT PRIMARY KEY, manifest_hash TEXT NOT NULL, manifest TEXT NOT NULL, report TEXT NOT NULL)"
+                )
+                con.execute(
+                    "CREATE TABLE IF NOT EXISTS japanese_items(corpus_key TEXT NOT NULL REFERENCES japanese_corpora(key), ordinal INTEGER NOT NULL, external_id TEXT NOT NULL, type TEXT NOT NULL, category TEXT NOT NULL, difficulty REAL NOT NULL, validation TEXT NOT NULL, content_hash TEXT NOT NULL, data TEXT NOT NULL, PRIMARY KEY(corpus_key,external_id), UNIQUE(corpus_key,ordinal))"
+                )
+                con.execute(
+                    "CREATE INDEX IF NOT EXISTS japanese_items_filter ON japanese_items(corpus_key,type,category,difficulty)"
+                )
+                con.execute(
+                    "CREATE TABLE IF NOT EXISTS japanese_judgments(id INTEGER PRIMARY KEY, run_id TEXT NOT NULL REFERENCES runs(id), idx INTEGER NOT NULL, edition TEXT NOT NULL, status TEXT NOT NULL, data TEXT NOT NULL, created_at TEXT NOT NULL)"
+                )
+                con.execute(
+                    "CREATE INDEX IF NOT EXISTS japanese_judgments_lookup ON japanese_judgments(run_id,edition,idx,id)"
+                )
+                con.execute("PRAGMA user_version=4")
             for model in DEFAULT_MODELS if version == 0 else []:
                 con.execute(
                     "INSERT OR IGNORE INTO models VALUES(?,?)",
@@ -221,6 +240,7 @@ class Store:
                 raise KeyError("実行履歴が見つかりません")
             if row[0] not in {"completed", "cancelled"}:
                 raise ValueError("完了または中止した実行だけ削除できます")
+            con.execute("DELETE FROM japanese_judgments WHERE run_id=?", (id,))
             con.execute("DELETE FROM attempts WHERE run_id=?", (id,))
             con.execute("DELETE FROM results WHERE run_id=?", (id,))
             con.execute("DELETE FROM runs WHERE id=?", (id,))
@@ -503,6 +523,8 @@ class Store:
                 "test_only": json.loads(row["model"])["backend"] == "mock",
                 "export_schema": "forge-stream-v1",
             }
+            if frozen["config"]["evaluation_mode"] == "japanese":
+                header["frozen_set_header"] = frozen
             yield {"type": "run", **header}
             # Include the full frozen set even for interrupted/unanswered problems.
             for item in con.execute(
@@ -529,6 +551,11 @@ class Store:
                     **dict(row),
                     "data": json.loads(row["data"]) if row["data"] else None,
                 }
+
+            for row in con.execute(
+                "SELECT * FROM japanese_judgments WHERE run_id=? ORDER BY id", (id,)
+            ):
+                yield {"type": "japanese_judgment", **dict(row), "data": json.loads(row["data"])}
 
     def save_preset(self, name: str, config: dict) -> str:
         id = f"user-{uuid.uuid4().hex[:12]}"
