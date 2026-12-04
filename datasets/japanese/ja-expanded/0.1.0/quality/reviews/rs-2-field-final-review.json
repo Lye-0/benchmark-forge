@@ -1,0 +1,44 @@
+{
+  "review_type": "independent_ai_rereview",
+  "reviewer": "expand_mp",
+  "source_model": "GPT-6-astra",
+  "human_review_count": 0,
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000117",
+      "record_hash": "2f308417500c06a858b746c47f0557cbda6c10761d455e47ad3077aa8dde5f83",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "要修正",
+      "reason": "figurative_languageへのタグ修正は適切で、入力・全候補・得点理由も適切。ただしsubcategory_idがironyのまま残っており、比喩的なからかいを皮肉分類する不整合が残る。前回レビューでタグと一緒に指摘すべきだった見落とし。",
+      "findings": [
+        {
+          "field": "subcategory_id",
+          "replacement": "metaphor",
+          "reason": "先行体験という比喩的なからかいであり、字義的評価の逆転を含む皮肉ではない。既存のidioms_and_figurative_language/metaphorへ合わせる。"
+        }
+      ],
+      "read_scope": "修正後の全context/messages、全4候補、全得点・理由、満点ID、知識・タグ・カテゴリ・難度・provenanceを実読",
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000086",
+      "record_hash": "7b49c7cd45244d3bed57d82ad64e941ac36f5f3ab03484fb468bfc54084f788f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "採用",
+      "reason": "b/dとも正しい数字を全員へ通知し個人責任を強調しない。dの手元確認を任意にする言い方は公開条件に違反せず、満点ID・得点・説明の修正が一致。",
+      "findings": [],
+      "read_scope": "修正後の全context/messages、全4候補、全得点・理由、満点ID、知識・タグ・カテゴリ・難度・provenanceを実読",
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    }
+  ],
+  "reviewed_count": 2,
+  "decisions": {
+    "採用": 1,
+    "要修正": 1
+  },
+  "staging_modified": false
+}

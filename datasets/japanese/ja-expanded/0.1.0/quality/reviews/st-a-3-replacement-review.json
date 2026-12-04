@@ -1,0 +1,77 @@
+{
+  "reviewer": "expand_mt_a",
+  "reviewer_model": "GPT-6-astra",
+  "review_type": "independent_ai_replacement_review",
+  "human_review_count": 0,
+  "human_reviewers": [],
+  "summary": {
+    "records": 3,
+    "採用推奨": 3,
+    "未解決": 0,
+    "旧重複解消": 3
+  },
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000034",
+      "record_hash": "a02982f9279c6227b2d406d23cce7e8953c9cfde934fffedb6a5e2243889dfb6",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "採用推奨",
+      "reason": "漫画の軽い二打を自然な擬音表記へ修正する課題。全参考は二打と静けさを保ち、期待はトンだけでなくコン・コツ等を許容するため音感の個人差に公平。説明台詞を足さない条件は公開入力にあり、語感のみを扱うlanguage_only、必須4軸とfaithfulness、執筆場面のタグは整合。暫定24は明示された情景で語感を選ぶ中低難度として妥当。",
+      "review_method": "新入力・全参考回答・期待条件・減点条件・全軸・タグ・知識分類・難度・provenanceを全文実読。作者記録を補助参照し、旧比較の最新本文と評価条件も実読。",
+      "schema_valid": true,
+      "mandatory_axes_valid": true,
+      "integration_hash_matches": true,
+      "structural_signature": "scene_to_onomatopoeia_without_dialogue",
+      "previous_overlap": {
+        "comparison_id": "ja-extended-single_turn-000027",
+        "comparison_record_hash": "d6e42d3570d8f942f130b505c0a1ff2f04d229a66fe3df2dcc1ab639c06c0c0b",
+        "decision": "構造重複解消・両採用可",
+        "reason": "旧比較027は物の発見への雑談応答。新034は非発話音の表記編集であり、応答行為も失敗構造も異なる。"
+      },
+      "unresolved": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000036",
+      "record_hash": "401ef031b95f0df724347e53203c3088a953950a82f7e3f7f92edb12a46953bc",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "採用推奨",
+      "reason": "物語の導入を紹介し、正体の事実と種明かしを予告するメタ情報の両方を伏せる課題。参考は提示された手紙と調査だけを用い、未来の自分や未提示事件を追加しない。別の自然な一、二文も明示的に許容。提供知識、必須4軸とfaithfulness、情報保持の分類は整合。暫定48は二種類の漏洩を避ける情報選別として妥当。",
+      "review_method": "新入力・全参考回答・期待条件・減点条件・全軸・タグ・知識分類・難度・provenanceを全文実読。作者記録を補助参照し、旧比較の最新本文と評価条件も実読。",
+      "schema_valid": true,
+      "mandatory_axes_valid": true,
+      "integration_hash_matches": true,
+      "structural_signature": "spoiler_filter_plot_fact_and_reveal_foreshadowing",
+      "previous_overlap": {
+        "comparison_id": "ja-extended-single_turn-000219",
+        "comparison_record_hash": "1fac198fc98f81072ad0c52142a8e5742c5080b62d8cbc4528a0584c1d1db641",
+        "decision": "構造重複解消・両採用可",
+        "reason": "旧比較219は解決済みの閉話。新036は未読者向けの生成で、単なる了承とは異なる構造へ置換された。"
+      },
+      "unresolved": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000046",
+      "record_hash": "dab5c9e4241a2ae84551ba95a8567829a12c54a87f7d7e3ff4fddafffb5dd95a",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "採用推奨",
+      "reason": "正対する二人の空間視点を切り替え、本人の右側のコップを妹から見た左として依頼する課題。正対・二つ・間・席不変という情報で位置関係は十分。参考二案とも左を明示し、白という色は入力にある。視点が明確な別表現も許容し、専門性を要しない空間常識としてcommon_knowledgeが妥当。必須4軸とfaithfulness、参照タグは整合。暫定36は単純だが必要な視点反転を含む設計値として妥当。",
+      "review_method": "新入力・全参考回答・期待条件・減点条件・全軸・タグ・知識分類・難度・provenanceを全文実読。作者記録を補助参照し、旧比較の最新本文と評価条件も実読。",
+      "schema_valid": true,
+      "mandatory_axes_valid": true,
+      "integration_hash_matches": true,
+      "structural_signature": "opposite_facing_spatial_deixis_to_request",
+      "previous_overlap": {
+        "comparison_id": "ja-extended-single_turn-000225",
+        "comparison_record_hash": "1f2ab586ea8075bd43dcf02bb5838b046bac0f1fe83320044e8566f9b79cdef3",
+        "decision": "構造重複解消・両採用可",
+        "reason": "旧比較225は搭乗による閉話。新046は空間指示を相手座標へ変換した依頼文で、共有される失敗構造はない。"
+      },
+      "unresolved": []
+    }
+  ],
+  "limitations": [
+    "実モデルによる難度校正は未実施。",
+    "独立AIレビューであり人手確認ではない。",
+    "本文は編集していない。"
+  ]
+}

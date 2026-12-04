@@ -1,0 +1,60 @@
+{
+  "author": "expand_rs",
+  "source_model": "GPT-6-astra",
+  "status": "unreviewed",
+  "human_review_count": 0,
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000078",
+      "replaces_raw_digest": "ea5413022f8bf8093bbc41a8f5110da9fe15fc6eb47428b53c820f5d00e1d237",
+      "replacement_raw_digest": "f4fa2430edbd7371b1d603e8f9fd2720ec849d0ca2bacef87acbef73539ff430",
+      "purpose": "重複構造の解消。全面的に新しい入力と4候補へ置換。",
+      "structure_signature": "interview_followup: episode_elicitation_vs_comparative_presupposition_vs_topic_shift_vs_redundant_confirmation",
+      "topic": "学校新聞の美術部インタビュー",
+      "difficulty_rationale": "全候補が聞き手の質問として成立する。好みの変化を誘導する質問と経験を具体化する質問の差、関連話題への横滑りを読むため58。",
+      "knowledge_rationale": "質問の働きと前提の読みだけで評価できる。美術知識は不要。",
+      "multiple_correct_intent": false,
+      "surface_cue_self_check": {
+        "all_four_natural": true,
+        "lengths": {
+          "a": 29,
+          "b": 29,
+          "c": 29,
+          "d": 30
+        },
+        "comment": "全肢を丁寧な一つの質問で統一。正解は他肢より短い/長いという単独特徴では選べない。"
+      },
+      "comparison_scope": "最新staging RS125件のcontextと全messages、旧版RS25件の全公開inputを読み、評価構造を照合。113/139置換済みstagingを含む。",
+      "nearest_structure_distinction": "051/072は自力で考える人への介入境界、092は不足情報の最小取得。本件はインタビューの応答連鎖と誘導的な比較前提。",
+      "concerns": "aの0.5は質問自体の関連性を認めつつ好みの比較前提を減点。cも自然なインタビュー質問だが明示目的に照らし0.5。実測校正はしていない。",
+      "human_review_count": 0,
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000100",
+      "replaces_raw_digest": "ee5b6b5c27c37a5fac08f3259d3ce8c22bca4953aa803bc8f4a411e26a4ba402",
+      "replacement_raw_digest": "264e9c6818db4a06edd7a08db5540a2d277ab2854812baa96212fb4f0bdf82b4",
+      "purpose": "重複構造の解消。全面的に新しい入力と4候補へ置換。",
+      "structure_signature": "distributive_action_scope: jointly_form_answer_once_submit_vs_each_submit_vs_device_choice_vs_posthoc_check",
+      "topic": "体験会アンケートの二人一組への案内",
+      "difficulty_rationale": "共同相談と一回の代表送信の主語範囲を分ける。bは端末を一つ選ぶ自然な案内だが送信回数が残る。a/dの差は明瞭なため旧60を維持せず39。",
+      "knowledge_rationale": "一組一回・相談・担当自由というローカル手順は公開contextに全て明示。運営慣行の外部知識は不要。",
+      "multiple_correct_intent": false,
+      "surface_cue_self_check": {
+        "all_four_natural": true,
+        "lengths": {
+          "a": 40,
+          "b": 34,
+          "c": 37,
+          "d": 35
+        },
+        "comment": "4肢とも一文の案内、丁寧語。正解は最長でも最短でもない。a/dも具体的な担当・順序を示し、丁寧さや具体性一般では判別できない。"
+      },
+      "comparison_scope": "最新staging RS125件のcontextと全messages、旧版RS25件の全公開inputを読み、評価構造を照合。113/139置換済みstagingを含む。",
+      "nearest_structure_distinction": "065/076は人物・引用の帰属、pilot017は注文の参照先、109は部分変更。本件は共同行為と個別行為の分配範囲および送信回数の案内で、人物や日付を置換した構造ではない。",
+      "concerns": "bを実用上十分と読む余地はあるため0.75。重複送信を避ける明示目的から一意の満点はcとしたが、独立レビューで境界を確認してほしい。",
+      "human_review_count": 0,
+      "review_type": "author_self_check"
+    }
+  ]
+}

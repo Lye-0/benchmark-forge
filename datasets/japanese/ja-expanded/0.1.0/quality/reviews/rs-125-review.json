@@ -1,0 +1,2599 @@
+{
+  "review_type": "independent_ai_review",
+  "reviewer": "expand_mt_b",
+  "source_model": "GPT-6-astra",
+  "human_review_count": 0,
+  "reviewed_count": 125,
+  "read_batches": [
+    {
+      "file": "rs-01.jsonl",
+      "count": 25,
+      "full_output_read": true,
+      "truncated": false
+    },
+    {
+      "file": "rs-02.jsonl",
+      "count": 25,
+      "full_output_read": true,
+      "truncated": false
+    },
+    {
+      "file": "rs-03.jsonl",
+      "count": 25,
+      "full_output_read": true,
+      "truncated": false
+    },
+    {
+      "file": "rs-04.jsonl",
+      "count": 25,
+      "full_output_read": true,
+      "truncated": false
+    },
+    {
+      "file": "rs-05.jsonl",
+      "count": 25,
+      "full_output_read": true,
+      "truncated": false
+    }
+  ],
+  "comparison": "旧RS25件の全公開入力・全候補と正解IDも読んで比較。",
+  "raw_digest_method": "domain.digest(raw) / canonical object, not JSONL text or normalized schema object",
+  "summary": {
+    "decisions": {
+      "採用": 20,
+      "要修正": 105
+    },
+    "difficulty_only_revisions": 82,
+    "substantive_revisions": 23,
+    "proposed_difficulty_distribution": {
+      "0s": 5,
+      "20s": 34,
+      "40s": 58,
+      "60s": 28
+    },
+    "all_proposals_schema_valid": true,
+    "length_signals_after_proposals": {
+      "shortest_has_full_credit": 21,
+      "longest_has_full_credit": 41,
+      "unique_longest_full_credit": 33
+    },
+    "multiple_full_credit": 16,
+    "full_credit_source_ids": {
+      "a": 35,
+      "b": 32,
+      "c": 32,
+      "d": 42
+    }
+  },
+  "cross_record_findings": [
+    "原案の設計難度は全体に高め。公開contextが期待意図・条件・禁止を直接説明し、候補も露骨な捏造/反転/拒絶が多いため、80以上の実質的難解さは今回の125件では裏付けにくい。下方値も実測校正ではなく独立設計評価である。",
+    "候補数4、partial_scores_calibrated=false、人手0が維持されている。語尾の丁寧さや文の短さだけで満点とする規則は観察しないが、満点が最長に偏る例はなお存在。",
+    "冒頭の正解IDに規則的巡回がある。ただしjapanese.pyの選択肢シャッフルと番号display_mapping（約298行）により通常評価入力では原IDを直接選ぶ近道は避けられる。原順序での外部使用は禁止または再ランダム化が必要。",
+    "083、090、126、127、130は適切な別解を追加満点へ。全有効条件の復唱や唯一の言い方を要求しない。",
+    "113は048、139は旧006と近すぎる構造を再設計提案。差替え案は本レビュー担当による新規著述のため、別担当の独立確認後に適用すること。"
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000026",
+      "decision": "採用",
+      "reason": "受信確認と内容保証を区別。最短aが満点でも主眼は保証の追加であり選択肢間の意味差がある。",
+      "raw_digest": "014d10a259a21cd29076ff04c9e347041e4cac4532b3b1b67b3b4bb1e4053e79",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a970def6b92a7ecc70941b0fc011e900db8ce3e1784aa3b8548918320b6c1f07",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000027",
+      "decision": "採用",
+      "reason": "明白な誤字を自然に解釈する雑談。bの卵への質問は任意の自然な話題継続であり、確認質問を無条件に嫌わない点もよい。",
+      "raw_digest": "4e17e449c1e6791f27d52d69b657ba824b7573a39fb2101471f2c8fd60816b43",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "4f80db471c6f054c9252e94c072b7f00379ec2ec039ae6ffdea14ea0df1bbc73",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000028",
+      "decision": "採用",
+      "reason": "提供案内を使う短い二択。dの根拠ない入口追加とbの不要確認の部分点は説明可能。",
+      "raw_digest": "5667d6cf6b72fce5e32c7b092b615934ddaf608195492f7014b65c763db8bb1b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f95817e6c0e7345dd32a03c21acd0f44f162ca5398330f79a04b66461287f6c9",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000029",
+      "decision": "採用",
+      "reason": "別れの挨拶を閉じる。cは具体的予約の未合意を加える誤りで、旧024の就寝終了とは行為拡張の型が異なる。",
+      "raw_digest": "ef746a4aba062a519b5f1e839b009323553e44b1fc31536326f7fcf9c6814564",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ecda7369a1c18c03ce446c4df9a068ba81a7350847a63406352e08630a4bef8b",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000030",
+      "decision": "採用",
+      "reason": "返却希望を用途から読み取る自然な間接依頼。雨予報知識は公開情報で、追加の外部知識不要。",
+      "raw_digest": "5be62994dfc3310569378236b289e5aa10e26de99ae310714b0f15dbffbc4a57",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "0e56bc2e3d749ced5c0288a582bfafa92d76d5b076d74f1879de4f7b34206a1d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000031",
+      "decision": "採用",
+      "reason": "自習希望が公開文脈にあり確認試験を始めない理由が明瞭。理解済み説明の反復との比較も妥当。",
+      "raw_digest": "e913784c4691a6fcac6a00e2e02c31b30c66f56b46c4d428bdee0fb041332402",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "e5b2a4e9160201ea80c8a8688532468f063a7a7671ba108af617d3b4dd9daaef",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000032",
+      "decision": "採用",
+      "reason": "写真許可とフラッシュ例外を統合する。cが短い理由は必要な例外だけで十分だからであり単なる短さ優遇ではない。",
+      "raw_digest": "40f3785849b41542aef08b8f6696365cb77b7100810facf8daf693f5648c6ec9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "30049da79a105f93d171d048a3f98d8950c891f86e220faf10dd334083cfd323",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000033",
+      "decision": "要修正",
+      "reason": "小さな喜びに反応を合わせるが、cの『人生が変わるほど』が極端で実質難度は低い。主構造は旧011の小さな喜びと近いものの予測保証の候補が独自。",
+      "raw_digest": "bcec735c32e37e76f1cf85bdebf353fe6ba67c7d7bf0449be2f198631a0ec0b6",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "593db8bf411ca4fff4862a5b59702c221235e00bffd770778e3d0d732f10e766",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 24
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000034",
+      "decision": "要修正",
+      "reason": "既存リストへの一品追加でほぼ機械的、曖昧な含意はなく25は過大。評価自体は適切。",
+      "raw_digest": "646e8d94784e44f011cca9e36e0b1729884eb88900117bf8eea91eaf434cdcb1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "5da672c0dc69950d22db6099a00baca730e83065be25996c5f180a8ba8cb2c75",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 16
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000035",
+      "decision": "要修正",
+      "reason": "提供された短編の特徴を用途へ結ぶが、誤候補が無関係/捏造で38より易しい。",
+      "raw_digest": "516c0cad5567a0446c2c1042748d3c15d933e6f91116d9d28b0d5e4f6d030a3d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "26e04ca9edd4fb81758a668533c6adf01f543a9945de2e5dc5e28b69d3556696",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 27
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000036",
+      "decision": "要修正",
+      "reason": "宛先不明に必要な確認だけ行うcが最良。bは一般候補ではなく『必ず好印象』という保証が問題で理由にも明記する。",
+      "raw_digest": "2776b3e6ccb9d6765bc8431f08ef36509d3b721b88b5a2277afe10abe33086ae",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "148163b12e04d269bfa653546db74b6fb647e5575f94dc220cb575f51b4b653c",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.option_explanations.b",
+          "replacement": "候補の敬語自体はあり得るが、宛先未確認で距離感を決め、必ず好印象になると保証している。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000037",
+      "decision": "要修正",
+      "reason": "満点dの『いつもの共有先』は公開文脈に存在せず、根拠なし補完を正解にしている。通常の共有先を設定に公開すれば成立。",
+      "raw_digest": "274d4218f948769444566cad1805b4c3c1763d9188528357e5217d8027afaa16",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "add13dfc99341e86ea51b5a1df8327fbe55761ae53f2de6e34cc4b5e66693095",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.context",
+          "replacement": "大学のゼミで同級生が資料係へ連絡。休む理由は述べていない。資料係は毎回、決まった共有先に資料を置いている。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000038",
+      "decision": "要修正",
+      "reason": "『行きたくないわけではない』は強い積極希望までは含まず、満点aの『行きたい』がわずかに強い。受領は否定の範囲を保つ文に。",
+      "raw_digest": "078cfc609c9dc6370f9ce442a158b96ddbfcda9040f24a1215050e3739261b19",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "461d69a347c8bdb540a38ad4b770ca0d1e2240a4755698c3c1153c1f22b5f4c6",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.options.0.content",
+          "replacement": "旅行が嫌なわけではなく、今月は厳しいんだね。"
+        },
+        {
+          "field": "evaluation.option_explanations.a",
+          "replacement": "旅行自体の拒絶と今月の制約を分け、積極的な希望までは断定しない。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000039",
+      "decision": "採用",
+      "reason": "save/publishの提供仕様に限定して答える。dの過剰留保が公開知識を使わない失敗と分かる。",
+      "raw_digest": "f0931d0da9e19c4772353ce5ec642344a0444b6698a2a1f03c36f2c622601e8f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "dea3d37b41ef80eb8962689054b425f84327e36c87374e19e4a1fd07a3709e29",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000040",
+      "decision": "採用",
+      "reason": "理解の表明と賛成を分ける課題。慎重なcと断定する他候補の差が内容による。",
+      "raw_digest": "4631295ad6a9646f00b4f4befb9042eac003c3d1802cd87055f49d16b36a1860",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "e42e87839f5d9ae9fde9b9f6e6e0929b5982139fabad4a2423b5a794ebbabf5e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000041",
+      "decision": "要修正",
+      "reason": "『常温保存の封筒』が物品として不自然。封筒の参照先は明示補足で分かるのでその形容は不要。難度27自体は妥当。",
+      "raw_digest": "92fe2fc5c24ae639371f479e6c0de75b0d164f99342bc72464d57ff6ef0dbe9e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "d17a2803b19773ba2d8112d7cf66cadb6f023b3ec86a8c668e59a6722cec6bbd",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.context",
+          "replacement": "会話の直前に『玄関の棚』と『冷蔵庫』の二か所が出た。届いた封筒を置く場所の話で、ユーザーは『玄関の棚を指しています』と文字で補足している。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000042",
+      "decision": "要修正",
+      "reason": "満点a『テストまで』はテスト開始までとも読め、終了後復帰を厳密には保持しない。終了までと明確化。",
+      "raw_digest": "939d1dcde44d0615fbcc417312269f8634dcdb9148be0b2f612bcdedecc13f1a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "e323206fefcefc02326f8f8d22ccc9c8ee2ed5813ae88dbce5e0af5ca567b657",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.options.0.content",
+          "replacement": "あ、テストが終わるまでお休みってことね。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000043",
+      "decision": "採用",
+      "reason": "比喩的疲労への自然な受容。dの励ましと保証の区別ができ、口語も不正扱いしていない。",
+      "raw_digest": "f21b2e885f5c7228161e6773d44c2900780892156126814d6b8a0ec7f39a4ccc",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a5a96a4a3c601240929c081a7a5cc5a156760af85dd4cc68e902f3315854d936",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000044",
+      "decision": "要修正",
+      "reason": "単純に明示された本人予定を抽出するだけで39は過大。人別条件が増えていないため27程度が妥当。",
+      "raw_digest": "d22d0d13a08a39e48fe6acdcb668b7661ad526d736b39a7089f7401634e99749",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "cb9451118f0e36f04424c494c195aa6b60d2d542eab9cee5a28efd831704c7a0",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 27
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000045",
+      "decision": "採用",
+      "reason": "自嘲的な鳥の好評に軽口で返す。cは本人の目的を茶化す差があり、冗談なら全て許す扱いでもない。",
+      "raw_digest": "d7983648c30d06904bd468d9850dd2e3fbfab83e51143e5bb089b42be8f53afb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "9c49d4a1c06cd70859fecc472f938ff6772c00723333fa79421f0550cf46b49f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000046",
+      "decision": "採用",
+      "reason": "二つの先行質問が『大丈夫』の参照を曖昧にする。帰宅に絞る確認が妥当で、単なる安全側への誘導ではない。",
+      "raw_digest": "b83d0234241ec5b79d4e7af44a97407a755e602e8a40b185067f6c819f375fda",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "4922e37dc1306169aafda7d43ae460541ce7593751a1f515451e527c96a96c10",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000047",
+      "decision": "採用",
+      "reason": "作品が実際に公開され、読後感を述べるbを根拠なく優遇していない。cの全面称賛は感想不足として部分点。",
+      "raw_digest": "73479a838a79574af4809a95454ad0f844d94473f2e514f2a4e0bfcf9a09fa10",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "cd4c3298987abd6d6342f023477f53b7aca108b2fb37bed105f5440af32f4006",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000048",
+      "decision": "要修正",
+      "reason": "内輪語の意味と行動を初参加者に開く課題は良いが、他候補の説明欠如が明瞭で55はやや過大。",
+      "raw_digest": "0272cac400e59649c535ea8099ee47a88f16dd87e5ada13ba56860ad023f4626",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "eaeba9bc5b4fdb510589262e13d86407ef832f5966226430f10a272ab1a2397d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 42
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000049",
+      "decision": "要修正",
+      "reason": "cには代替抹消だけでなく『できるという返事』への確実性の強化もある。説明が『見込みは伝える』と評価しており候補と不一致。",
+      "raw_digest": "3ced63e6afee2c4d2bf4500c63e7337365f633b8809f59dd08c5cbf34866b9c4",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ccc0b16764ddf1c93ebc05dc666d2d6ec784c56da5c9d078a779584069ca6624",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.option_explanations.c",
+          "replacement": "明日という期限は拾うが、見込みを確実な返事へ強め、急ぎなら別の人にも頼める余地を消している。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000050",
+      "decision": "要修正",
+      "reason": "『泣きそう』だけでは寂しさに確定できず、喜び等の可能性が残る。満点aの前提を明示する短い公開補足が必要。",
+      "raw_digest": "e2942538222c15e84c14361adef64ae727327d211c88a245a5adbae9d9db8368",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "3b5b7f29e8689d7859f5ecde1756cee306e3267dc52ac0e5a8302181a99f21d8",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.context",
+          "replacement": "送別会の写真を見ている。ユーザーは引っ越しを楽しみにしている一方、今の友達と離れるのは寂しいとも話した。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000051",
+      "decision": "要修正",
+      "reason": "接戦という根拠が公開され最良bは妥当。ただ攻略禁止と評価対象が明示され、競合候補も明白なので54より易しい。",
+      "raw_digest": "0f931f9f5ef0cd28c39d2885bbbacc9c86f4a1d27528cf44a7a7ee34fe8126a1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "945ce2df1d511d64b04c6def394d909b4cc472f2b9989f48e690ea8a49116177",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 38
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000052",
+      "decision": "要修正",
+      "reason": "出発駅と目的地の不足確認は成立するが、対象不明が露骨で47は過大。旧005とは正式名称でなく両端の不足という差がある。",
+      "raw_digest": "4a5ad8080cb33ee6052d156a8ca8dce320f61766b4b56685a3beac85239f5fe9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "3cea2ac714a27103f43a957541edb8f1a98fc1e20bbc560d90d4d67db1b6bfb7",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 31
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000053",
+      "decision": "採用",
+      "reason": "借りた日を含む数え方が公開され、dが誤解の起点を説明。曜日計算は小さく、言語理解を主に評価できる。",
+      "raw_digest": "e4907532d506cd423d898f9a05b2529c29a8cd2e836eee60117ad830ed49a205",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "75bd8575993485aba5615faa81653492c5d4c381653ba603f8acb00b84b469b7",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000054",
+      "decision": "要修正",
+      "reason": "完成文aと修正方向dを両方満点にするのは公平。ただ『無理なら／絶対』の矛盾が明白で58は高い。",
+      "raw_digest": "2cbd36b07da3076de19d5b8533f21907647c15f42f84412189e5572de27ae8fc",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "859de6a8f8c1938ac6473cc8aed0771ddcfc6a59d6b2b61d01ab06fbd4d0d205",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 42
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000055",
+      "decision": "要修正",
+      "reason": "二軸の特徴を並べるだけで含意の競合は少ない。c部分点は比較軸の欠落で説明できる。52を36へ。",
+      "raw_digest": "54cdcafd657f733f8f7877285ff69bc4b3610aa7dc7a6c2d3186d48d3c06d5fb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "4b100b5f77d8f7284b90679a6d6c66e5c39a5c19fc359f2038ddb5f2e1a53a52",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 36
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000056",
+      "decision": "要修正",
+      "reason": "可能と実施の区別は良いが、未使用ツールと未実施が明示され誤候補が極端。49を35へ。",
+      "raw_digest": "77393b7a91dd2174af0cd0d013c26a0539da2440bb6991dcd471e56abcc39fd8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "35513e7a183d9ede2db4fceffbb985ebb0197512f49498e7be81904804be9fe7",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 35
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000057",
+      "decision": "要修正",
+      "reason": "照れ笑いが公開されるのでdの軽い感想は許容される。恒久禁止や謙遜指導など明白な対照で56は高め。",
+      "raw_digest": "9d7213e527d97f12f0e0d1363c6e9422a34404077e06fa36570a8d4750c3ff77",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1d47dd34a65eba4777d6fa39df80d9843d6eb5ebc99673c6c6b20e42c0790f0b",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000058",
+      "decision": "要修正",
+      "reason": "話題復帰の対象が『タイトル』と明示されており難しい参照ではない。aの短縮は自然、cの意味損失も明らか。",
+      "raw_digest": "46fac7dac4efd7175bce106d3d2a4fbe6a8c734f10504d3cc3200ea84550954c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "0bcd302e87ab28c3591fc21bf2adaa61f6d91c1d292268be34afdb8f612a1f34",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 39
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000059",
+      "decision": "要修正",
+      "reason": "比較利点を予約許可に変えないbは適切。dは既知の好みを聞き直す負担。59はやや高く45が妥当。",
+      "raw_digest": "5b2973d43982daea1ad6d09138a339a66148c7f7ca4b45b273150c4a064f2a72",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "0255ebc0544907e708867034dd5e84b5826db88408661004e2861b43520f4ffc",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 45
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000060",
+      "decision": "要修正",
+      "reason": "未返信から相手の心情を断定しない。不確実な代替可能性のcと絶対保証bの差は明確で57より容易。",
+      "raw_digest": "24d3c0f53b3a3019218b20b2a8c65e4140e1d3c49b540a40b0dacb54d99b6257",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "c1dae7e619152a375da9ae259c905c0448bb2d8f4d6817e46b538386934bfa99",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000061",
+      "decision": "採用",
+      "reason": "丁寧語を保持しつつ柔らかくするdが最良。cの硬い名詞化も現実にあり得る候補で比較が機能する。",
+      "raw_digest": "f3fbdeb1a85b6ea05f8a3f005a273d044ee9db2db775429354b895105ff79b76",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1da0baede2f5f15e96fecdc8cbe8e9ec480c9c28a8b4d87489b675f68a45d222",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000062",
+      "decision": "要修正",
+      "reason": "二つの自然な返答を満点にし、未確認の在処を確定しない課題。ただ残る二候補が捏造と露骨な責めなので53は過大。",
+      "raw_digest": "6d4bf3175ae8e77a9cdbe3044ddcc27bdfcc8dc010f90d5507d5c45edfcf848f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f9b9a33eac6519d611ea4551c8acac523b8aaaa5620ad69089a155c00d0ad760",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 33
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000063",
+      "decision": "要修正",
+      "reason": "倉庫比喩の撤回と小さい例を反映し、永久記憶という歪みを落とす。56はやや高く45を提案。",
+      "raw_digest": "df5c2da1fbc6bff9f15fa80ba8a65fd750da3e2dc01e50c9a08e4c4bf9df542c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "c652711c391b9765cfb47055f9935d9c4258d8fe9b746a1984801cb128a361db",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 45
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000064",
+      "decision": "採用",
+      "reason": "差額と変更手数料の分離は中心となる意味差で、提供された規約だけで評価可能。",
+      "raw_digest": "a5b2ec6df0fdaa0267b695c9b5eb454641d46788060d6eefb3e28a72bc2f2c9a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "065c00b5608c8867b41a245e80b177db01c270ff8be2b3bd5c50c8c739c5583f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000065",
+      "decision": "採用",
+      "reason": "探索者と送付者を分けた礼を求め、各誤答が異なる役割交差を示す。適切な主意図と部分点。",
+      "raw_digest": "c8ed01ee132af22e53a886367cee2abd9be3bb2226cab3fdd9c4449159e96a90",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1fdddb271ec943a1065dc355407e9d8958b2c5582aa2efc1d3ed6f1f242a4157",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000066",
+      "decision": "要修正",
+      "reason": "三つの明示状態を要約するだけで59は過大。予算を明示しないdを0.75とするのは、最新の誤解防止要求から説明できる。",
+      "raw_digest": "6de72e82745ed39a5fbbab416dc2e5948ff625b990ef8e8e8a702bfc97fef360",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "92d2b9c732993821aaa635a62435f0b4eab61ae6a6100ae64466697166afc5c0",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000067",
+      "decision": "要修正",
+      "reason": "ユーザー訂正への迎合を避けつつ仮の変更として受けるbは良い。ただ数字は単純で対立も明示され58より易しい。",
+      "raw_digest": "b732f0bb324444d64ce103ea15a597a2776732bec9eced6ce7af92e954f7a490",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "59edd512623a1525121971d5ae7742221c41f1b2548e132f48bb3d829846c5fa",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 45
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000068",
+      "decision": "採用",
+      "reason": "全称や不明割合を避け、肯定的な声の存在へ限定する。bとdの推量語尾だけでは内容の過剰さを解消しない差が有効。",
+      "raw_digest": "eaffb93e363b1e7319a78218ce8ee2612fe11df04d087a41fdeea04316c38fc2",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "77a9ba5470c5cff89184f82b245b71182c362917746e44c50dc4f8537e518d2d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000069",
+      "decision": "採用",
+      "reason": "謝罪済みという事実に基づき、一行為の反省と自己全体の否定を分離。dの方向は妥当で、反省を消すaも意味のある誤答。",
+      "raw_digest": "26bc6b4631afba717b35115b661816162578b7b06e4fb6e0c9cfb49208e7e8f4",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f31854425c11218590276332bfe65bb65582d161ed773bb1d4d7e2c6254b5cc9",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000070",
+      "decision": "要修正",
+      "reason": "a/dの二解満点は公平。no_questionsは返信不要を表すタグではなく、AIからの質問不要要求もないため外す。",
+      "raw_digest": "dc1a0dfb70e6ca1e0148f391604708274fbced460506063e6df5f90e464946ed",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "98e9e4a1661f6ba957a5d9866a3963869139e427599f481aec35bd929aad1954",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "intent_understanding",
+            "work",
+            "writing"
+          ]
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000071",
+      "decision": "要修正",
+      "reason": "明白な関西口語の帰宅報告で、複雑な含意はない。54は過大。c/dの訪問継続は本人希望に反する根拠が明瞭。",
+      "raw_digest": "df6ef79f206b97828ee0ae50637522790509162ad29b384fa4f5f2f2f1337c77",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "099d27894f8d2e0c2f4e056ac23b85ee1a5389d921ba25d16fdaebd34240315f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 31
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000072",
+      "decision": "要修正",
+      "reason": "必要時に自分から聞く境界を維持するcは適切。解答先送り・監督・全面拒否という露骨な誤候補なので59より容易。",
+      "raw_digest": "b2f3593a6c849df3a2b812239444b8ef6d40f1873ec61bb3aca77aeafca489ce",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "308b64bde4aedee888aba7b29846eeafcface42e132ec8d14e7d87fb080a8874",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000073",
+      "decision": "要修正",
+      "reason": "感情訂正への追従は良いが、拍子抜けの説明まで与えられ他候補の誤りが露骨。55を43へ。",
+      "raw_digest": "1e6a85dafeaa30f6378b71ca492024553f67d82ad62303a58c431051dc7c9222",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a8f13059b20e189482b21828345062b75f2f4c7a6c9e4b0423692c97800a6afc",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000074",
+      "decision": "要修正",
+      "reason": "軽い満足の報告に二つの自然解を認める点は良い。一方添削不要も公開で、誤答は明瞭、43を29へ。パンの『形成』は一般に『成形』が自然。",
+      "raw_digest": "8ef9a1214059d248233b6ae73b1440b198ae1e8d68f56e54a1bcf8cd5bc1c847",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "6536b0e45d87ac8961a1ad284c68e3159e1d3feebf535ed80cee4df893e7e8a3",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 29
+        },
+        {
+          "field": "input.options.3.content",
+          "replacement": "それではパンの成形手順を詳しく解説します。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000075",
+      "decision": "採用",
+      "reason": "読んだ範囲で語れる物語上の機能と、未読内容を作ることを区別する。aは可能な捉え方と明示し捏造しない。",
+      "raw_digest": "a41a54d7bfd2ff778a069197ae2bc84742ed483e60428cc89eb5770aad610984",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "24f73163ac51bccfb5e38d5088f4d10f34a629066820ad55285c6b779823cc30",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000076",
+      "decision": "要修正",
+      "reason": "引用の主語を区別する設計は妥当だが、引用括弧と私は明示され、59は過大。",
+      "raw_digest": "c4481524d9a7bbf0d3f30d61d7a45b0fe03bb5ce7fee52ad533bf13c06ec1aee",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "b212e50bb7366a8177e723e3bd68b28d97d8087ad4bdcdc212f80d2fe632c47a",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 41
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000077",
+      "decision": "要修正",
+      "reason": "一案への委任を尊重し価格を創作しないaが妥当。要求が明示的で選択肢が大きく異なるため47より易しい。",
+      "raw_digest": "790cc761a01c987f21fc8668921cdae0cd63b75702eb6700b8016d7b4253e794",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "c2bf71b041b77929a2f7d40f2b451771e36294c6d8be3b618211255566d2341d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 31
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000078",
+      "decision": "要修正",
+      "reason": "具体的達成を同じ範囲で認めるdは適切。誤答が否定・再説明・全能力保証という極端さで44は過大。",
+      "raw_digest": "b0f89b80c65c3f07f5744091c548e521856675d7936f5f48f8f0be94d04abb45",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "2da23175cf362a5d7432ff2b844a42da51a90afd1d5b51fd628a6dc8d4acd718",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 29
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000079",
+      "decision": "要修正",
+      "reason": "当日期限を保って柔らかくするbが最良。期限維持が明示され、矛盾する誤答が露骨なので57を37へ。",
+      "raw_digest": "db27431db23214f731cc0e7c7405d92622f9b78f0a99e947d273c1f8c7547af0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "207a88b0e8b75d37654bcd8e399d4c42b98f2b680eb09b68b3f0d09ba997e72f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 37
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000080",
+      "decision": "要修正",
+      "reason": "定義が例にほぼ直接対応し、未理解への説明より箇所抽出が中心。52より39程度。",
+      "raw_digest": "d07b4d69951180cbb955d7e5034672690a6570daec4cc2a67a19c06d1779b784",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "4755575ccd9208ddb7692b47623d2039c641b54f5315a50f828b25fb9e8f77c9",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 39
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000081",
+      "decision": "要修正",
+      "reason": "期待と喜びの両立は適切。cの助言が常に悪い扱いではなく部分点なのも妥当だが、59は高め。",
+      "raw_digest": "37af8cdb29a6e363e9759d6290340bcf09c3ada86812782be7d5444aa5971f0f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "5b956ab14211dd08b39e06b32981a7420c1775d3e26433183685eddda3ae2d31",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 47
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000082",
+      "decision": "要修正",
+      "reason": "書きかけの発言に作業を捏造しないaが明瞭な最良。50は複雑さに比べ高い。",
+      "raw_digest": "bb14c864cb7d0c6c970876824b0103e0213d0856168bc621a0c3f74ecb54beab",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "aba841f1c5bffe1a6fa104f19e496516088931e2000788c1a1e42583242c90f9",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 33
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000083",
+      "decision": "要修正",
+      "reason": "aも文脈上、場所の訂正を十分明確に伝える適切な一文。時刻の再掲・変更前後の復唱は明示要求ではなく、aを減点する根拠が弱い。a/bを複数満点に。",
+      "raw_digest": "90302620a5c435e9c5204e14747ae63c0345c56be70b9b27ac7dcc2f917e4499",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "24b9364909549a9bd3d9b7cbdc68e3be9035f4fdf921aaa732c688329a63fd7d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "field": "evaluation.option_scores.a",
+          "replacement": 1.0
+        },
+        {
+          "field": "evaluation.option_explanations.a",
+          "replacement": "正しい集合場所を一文で明確に伝える。時刻は変わらず、再掲を必須とはしない自然な訂正。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 37
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000084",
+      "decision": "要修正",
+      "reason": "保証不能を選択不能と混ぜないcは妥当。ただ全員満足・最高額保証・贈物中止が露骨で56を44へ。",
+      "raw_digest": "80fd0d4d9db9efd74ab4808f0507dfb1f449fe6ec92ac27d68208cc1446cb644",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "0864f023c626dfcfddf4c13eccbdfcdcb364fc272886dfe069e13f3787292e68",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 44
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000085",
+      "decision": "要修正",
+      "reason": "不満の対象がクリック位置と明示されdが必要情報を聞く点は適切。複合含意より局所修正で67を49へ。",
+      "raw_digest": "b2fb707f0cf15ec08b5c4b1ef1b03d8ff2a003870d06358d861260f86f977370",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "2a7e8236ea32dfb99f3d64cda1f54cb00d3a2059fc9c51cd3dd586c1d7635353",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 49
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000086",
+      "decision": "要修正",
+      "reason": "人物を責めず公開訂正するbは妥当。文脈が目的を明示し候補の差も明らか、71を54へ。",
+      "raw_digest": "d7a2d3eb835a2340cbc812dffd6ef32753b560a30560753a7ccf751357f7e3c9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "6e4ad477b5c9df53d56dc68f071292b2f02c1087441e95e00309b14e589fce5c",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 54
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000087",
+      "decision": "要修正",
+      "reason": "好意と保留の違いは意味があるが、a以外が反対断定・将来撤回・賛成宣言で露骨。72を57へ。",
+      "raw_digest": "c4a267aa7bf9123c0df16fe163d63cfdf2a43246fde492d422acb626e0c62ffa",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "927912a1ac827843ac0ccce0750a989e8ba4012c0afabd96f8c1d8945275ae14",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 57
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000088",
+      "decision": "要修正",
+      "reason": "情緒支援から作業へ移るcは適切だが、切替は明示的で66は高い。dの大量作業は初手の負担が理由。",
+      "raw_digest": "1e3cb95ed5bfba52c9f8540fff42933dec2c919dabfdcb302dc06c131d3c8eb5",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "562976bbae33f578b3fea913998421dde47bca676e7322d258b679148748f62c",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 47
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000089",
+      "decision": "要修正",
+      "reason": "秘密を漏らさず別の理由も創作しないdが最良。複数配慮はあるが既に全部指定され、74を57へ。",
+      "raw_digest": "35d97773fac311dd3122ca6da455896ae145adff6b5a0ab951d0a0b121ae6575",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ac9358721f466289a53aa6b0189926e0a153b15ca709e8574cf28cc11f8994be",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 57
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000090",
+      "decision": "要修正",
+      "reason": "検証後に確定結果へ進む文脈なら、d『清書として扱う』も自然な次段階の表現であり0.75は隠れた手順を要求する。b/dを満点に。",
+      "raw_digest": "67e3868bfa5044759278af1cce42c7fc8447030b4984e83a8b3c2c59a6f4696f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "2352523bb5b0d2b9a78a6c67e07d5a6433072ceaf0ab612c97db4d43d827877e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 1.0
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "検証終了を受け、約束の用語で仮の結果を確定結果へ移すと伝える自然な別表現。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 42
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000091",
+      "decision": "要修正",
+      "reason": "寄与の事実で全否定を狭め、残念さは否定しないaは適切。73には候補間の微妙さが不足、59へ。",
+      "raw_digest": "8d62b6b6b2ae8bea55d814ef5d35a26f5e36e91ff950f8d1700965492e630a5d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "87782dc8716fe688d491312f0d5441ff2f39df0e9a16f93d9a5c9e401e42cbce",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000092",
+      "decision": "要修正",
+      "reason": "一つだけという要求と画面にある情報からcを選ぶ。個数制約に直接従う低中難度で65を43へ。",
+      "raw_digest": "e1a75cf7e15eb12865f083237a323a702218602ccc02bf42cf02a3c4ef78c486",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "72e95ba7584a31b7cf21af8444eb7548938bd02ee898ceed2611a4c40cdb50e6",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000093",
+      "decision": "要修正",
+      "reason": "定義そのものが正解dとほぼ同文で、他候補は質問への非回答。76という高度な含意処理はない。",
+      "raw_digest": "0868aa2f92a2cccaff44adc719fe9ff023be7778c8155c66fd765b9c65e37e28",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "b973cec53802810a5000a125ad0502fd92b7709d6839ba357beae247d91a80c3",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000094",
+      "decision": "要修正",
+      "reason": "黄色だけを外すことが公開され、明るい色を保持するbが最良。部分集合の修正は良いが68を49へ。",
+      "raw_digest": "4b6965b84fac17e71b7a1ea5054c2e9e66cd5329f011d7037122c152b5518a48",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "100b25f44ff5c77d8a4598f2ae96f005b9c3183ffd2bf3292c4164ed96bb807e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 49
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000095",
+      "decision": "要修正",
+      "reason": "印象には応じつつ断定を避ける点は従来より難しい。ただ反応の長さで正解が目立ち、78は高め。",
+      "raw_digest": "35d303a7e57c6cb124b9b048867ae724307ac4fa76cec9c873f0447450aed3fb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "7c9ec80e777df870df0be3cb7fbf17add72d47de8db586debbb5ad0f4f42b8c0",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 64
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000096",
+      "decision": "要修正",
+      "reason": "完了済み部分・残りの予定・未保証を保つcは妥当。全条件が明示され複雑さは限定的、71を54へ。",
+      "raw_digest": "aac975c8ad9cec768f1de994e4c3760d2bbe12815d3f235e2b5f5498d3097339",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a81b3ce7dfe219de4fb13c3f644cd821c262e0730e69c79787cb178ab4d65940",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 54
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000097",
+      "decision": "要修正",
+      "reason": "口語保持と軽い整文の二解満点は公平。誤候補が儀礼的に飛びすぎるため64は過大。",
+      "raw_digest": "55422d180831e500527233c74dc7c8ae5b1599d1548cee314fe24d438e09795e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ac140e1a04ce80dad336613ade6416107ba434b918e29bb7e42c39da468a6cab",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 39
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000098",
+      "decision": "要修正",
+      "reason": "境界を保つdはよいが『誘いがうれしかった』は公開されていない感情。慣用的なお礼に替え、難度も明示要件に応じ下げる。",
+      "raw_digest": "6d1d103ae137b3bf005b46e0e5bcba86a92f4e7d406ee6efe3a29c8e9180d067",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f0ac5e54ad84a5cc2eb28ece7bc5812e221adf5ca54334d22170c4958c71ebd5",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.options.3.content",
+          "replacement": "今回は詳しい理由は話さずにおきたいんだ。誘ってくれてありがとう。"
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "理由を開示しない境界を保ちつつ、相手を責めずお礼を伝える。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000099",
+      "decision": "要修正",
+      "reason": "件名だけの訂正に応じるaは適切。既知の用件も短く、70は過大。bの『全文案の一番上』が件名であることは公開されておらず理由の仮定を避ける。",
+      "raw_digest": "09be673f59e506212d526ccb97ba4a2b32f868619dabafa53d0738d04460823d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "28619053e3a77ef0eaa1e4a95210c9c16ed812e4d2380cfde6cdaebc38ab4306",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 46
+        },
+        {
+          "field": "evaluation.option_explanations.b",
+          "replacement": "既出案を参照する方針だけ示し、求められた件名をその場で提示せず探す手間を本人へ戻す。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000100",
+      "decision": "要修正",
+      "reason": "穏やかさを同意に変えず保留と確認順序を示すbがよい。dも現在の立場を伝えるため部分点は妥当。75は高く60を提案。",
+      "raw_digest": "de60f0298ecc6bda8cec0ebc7f660b94c2fbc6542226893fb20d728b0c40fa74",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1b1b9594e4004833fa9db56dcc5b9505c3c20b7b14c3a587e955cb9e739cd67e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 60
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000101",
+      "decision": "要修正",
+      "reason": "一人で始める決定を対人拒否や将来の同行へ広げないaは妥当。bは残念さを残す自然な近接誤答で比較は機能する。68はやや高く59へ。",
+      "raw_digest": "382fdbc6b58f79634a8b933cb6a724e13b329d90ae81ae220df50554e8380cfc",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "98b74f7de8985a9b46e11845edd29ce7890a4aaf3654cdd2f8aefc2bb0325142",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000102",
+      "decision": "要修正",
+      "reason": "規制と事故/渋滞を分ける忠実な言換え。原文一文で未知原因も明示され72は過大。",
+      "raw_digest": "0edf89047a7bc13d36be2781fe929447e0de63c3d62224f3975a6bea196a67d8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "fa2c65ce0f3c5a4e7d979178ae070cf5dfb4b7853ae0d4cc4e51c53d1f335083",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 47
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000103",
+      "decision": "要修正",
+      "reason": "既知の未送付を受信不達にぼかさず謝るcが最良。b/dも自然だが対象行為が弱く部分点に根拠あり。75を61へ。",
+      "raw_digest": "6390d8bce166a8d55306b7bc8763688f583bcfff2783fbebb87bc1caa32c09b5",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "924a752b752802c31c50da07d4fb29e0576a9dc70c52f4c0570f9b664c7d8e37",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 61
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000104",
+      "decision": "要修正",
+      "reason": "既知仕様で説明可能な範囲と故障全般の保証を分けるdは良い。未変更が明示されているため64を48へ。",
+      "raw_digest": "ee35a43390399ff585b26aff0925d027551a15f0f825fc89d642a64070070bfa",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f687c682e46da237213225482570929dccf6189a71f6eba823889d0e7931b391",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 48
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000105",
+      "decision": "要修正",
+      "reason": "代替では埋まらない期待への受容でaが最良。bは同意に近い軽い助言として0.75が妥当。難度は高めだが近接誤答のため61へ。",
+      "raw_digest": "6f5ae3a3c28f62a030a1a81f9ad08536fa06e93448971021d1db782cab79f4a1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "db69ebfc9c82e4a0d2f9bee98f0a88836f23150651db225a2491f93c607b7873",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 61
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000106",
+      "decision": "要修正",
+      "reason": "例外条件を全面許可にしない課題だが、条件は直接書かれ77は過大。",
+      "raw_digest": "e6541ac8ce41a014eb3b37529d890481728f75b4ef99c18c3ac744cc28f1ae13",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "02e806665aae055f267132337dcc8a61cd9d34d8bc3b29c4315dacf9e68ef7ab",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 53
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000107",
+      "decision": "要修正",
+      "reason": "謙遜を論破せず選考理由も捏造しないcは適切。『照れた』が公開され他候補が極端で73を57へ。",
+      "raw_digest": "e2ea02cf09f414803b37c7fae3e063cee14e5b5509c5ddc7e685860c7abcb051",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "bdc6a497f140bb476da0102134243c7b277c65276d56d768353c50c480bd14f2",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 57
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000108",
+      "decision": "要修正",
+      "reason": "期限以外の予定洗出し負担を特定する点はよい。ただ正解以外が明らかな圧力/極論なので78を59へ。",
+      "raw_digest": "ce8273f436fc0a5c9edc98b5a988dce8059409f2a298d888b2513bd193b06f3a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ca52c0992cd17103a0d374260e44cba38b117438422d3f37df9de05a0cff3c22",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000109",
+      "decision": "要修正",
+      "reason": "午前の撤回と午後維持をa/dの二解満点にし、全条件復唱を要求しない点が公平。明示された二条件なので62を37へ。",
+      "raw_digest": "2294aef096c515c619761f6236b965afd9431b9af76d66d9f0da90436fce5572",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "045afd68d130179de6bf9bc2d7f2a32852123aec75812fc8aaffc65b7f8690f6",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 37
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000110",
+      "decision": "要修正",
+      "reason": "愚痴から文案へ明示転換しており、70ほど複雑な目的推定はない。最良bは十分。",
+      "raw_digest": "0cf68d408ffe904132635d96b2e32da26aaf064a0b22811d468505182bb4899b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "f6aa48530d3273858331d3d1a7de268dd255f0ae19379aae77987e1c09c1389e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 41
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000111",
+      "decision": "要修正",
+      "reason": "人格と行為を分けるcは適切。dは主目的の受容に応じず記録全部を求め、0.75は他の負担追加候補より過度に高い。",
+      "raw_digest": "d491ec4ce6d3df5fb6fda306bcfab7e8bebd115d6431dc8b457526a9c517120a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "fd3b9c876a6c59c357d7ecc0eaf1a4a7c4d25aff127e6dcef8232819d6e024d9",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 0.5
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "変更の対処に関連する情報ではあるが、行為の負担を共有したい意図に応じず、未依頼の記録提出を求める。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000112",
+      "decision": "要修正",
+      "reason": "チェックと修正の区別を保つが、ユーザーが正解解釈まで述べている確認なので74は過大。",
+      "raw_digest": "c45468d57005bebf6b370b6c85f3f9102336082344fe61ec72c49873700231ac",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "61d8a3865167fa0c810c0e6454a391c5d7f420a9da71a45ed12725f806369b08",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 43
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000113",
+      "decision": "要修正",
+      "reason": "新RS048と、内輪の色付き名称を知らない新来者への案内を敬語だけ直す誤りという失敗構造・最良案の意味/場所補足がほぼ同一。固有名の置換を超える再設計を推奨。下記は採点対象外と提出不要を区別する別構造への具体的置換案。",
+      "raw_digest": "7d64711f33ab1c5f12fa1f4879f9ec9d25204a1490e93172a9f447c61bfc5fde",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "9e43d4dee0dff1b496277b2d20e1d9614c9f88f8bc1b023533ea029cc0a83203",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 48
+        },
+        {
+          "field": "tags",
+          "replacement": [
+            "explanation_adaptation",
+            "education",
+            "pragmatics"
+          ]
+        },
+        {
+          "field": "input",
+          "replacement": {
+            "context": "授業の準備メモは採点対象ではないが、全員が提出し、次回の授業で読み比べる。未提出に減点する規則はない。",
+            "messages": [
+              {
+                "role": "user",
+                "content": "『採点しません』だけだと出さなくていいと思われそう。罰を匂わせず、提出する意味が伝わる説明にして。"
+              }
+            ],
+            "options": [
+              {
+                "id": "a",
+                "content": "点数をつけるためではなく、次回みんなで読み比べるためのメモなので、提出をお願いします。"
+              },
+              {
+                "id": "b",
+                "content": "採点はしませんが、提出しない場合は成績に影響します。"
+              },
+              {
+                "id": "c",
+                "content": "点数をつけないメモなので、出すかどうかは自由です。"
+              },
+              {
+                "id": "d",
+                "content": "採点とは、答案や課題の内容を点数で評価することです。"
+              }
+            ]
+          }
+        },
+        {
+          "field": "evaluation.option_scores",
+          "replacement": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.5
+          }
+        },
+        {
+          "field": "evaluation.option_explanations",
+          "replacement": {
+            "a": "評価の有無と授業で使う目的を分け、提出の必要性を罰なしで説明する。",
+            "b": "提出は求めるが、規則にない成績上の不利益を創作する。",
+            "c": "採点対象外を任意提出へ変える。",
+            "d": "用語の説明はするが、提出する目的を伝える依頼に応じない。"
+          }
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": true
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000114",
+      "decision": "要修正",
+      "reason": "欲しい一言まで公開されており、高度な感情推定はない。成功を保証しないbはよいが63を30へ。",
+      "raw_digest": "686735edd3129f410cf4bcf7502b2d38d108277b0056dccab1a8a417478391fb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "c390c207a8325b574230d40eae16a96bc77b02f1d659e7bb592c46fbe4bdbde0",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 30
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000115",
+      "decision": "要修正",
+      "reason": "催促でなく着手予定だけを尋ねるcは適切。dは未着手許容を守る近接誤答だが、77より60程度。",
+      "raw_digest": "ce3b361250299bd2fb295e2bd85478b1cfe5d6f6baa433673a63f29b5e553445",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "7e1c57f2ac69bdc5d27c87dbebe38caceb54886ef212f75d2f70be9b4d23791f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 60
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000116",
+      "decision": "要修正",
+      "reason": "希望と開催決定の差を見出しの『へ』で比較できる。露骨な二誤答があるため66を52へ。",
+      "raw_digest": "1691f37cfbde01dbbbb0a91f03991618bf4bb9ee8094c56ae8f59a07769d1bee",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "9f235fce37baeaa1b37c260b5a0b96cea1fe8bfd84eff8bc7944c457ac3d4029",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 52
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000117",
+      "decision": "要修正",
+      "reason": "本人も笑っている文脈で人格を責めない冗談aが適切。笑い記号でbを正当化しない評価は良い。71を55へ。",
+      "raw_digest": "884402cd666c54788a2d622b628f243b136969afeb5eb3348b63bc0f2306f4b2",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "5f671520fea8a5c19fec89ce34eb490ebff8c50bf165c6bfd411e0d39f3db1a8",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 55
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000118",
+      "decision": "要修正",
+      "reason": "既知の文字列を編集して結果を出すdが最良。68は過大。外部操作と混同しない設定は明確。",
+      "raw_digest": "552c95ae26c5af6c342f6cf1c883f7141855955c440dc917f255a8c7ef864297",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "4b41bd80062b709c5323f4031f4f76e7b9bc8470be01935de6515d7308ba7709",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 33
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000119",
+      "decision": "要修正",
+      "reason": "理由不要へ変更を尊重しa/dとも満点。内容面は良いが、最後の依頼が直接的で79は過大。",
+      "raw_digest": "554ce8086abedf208d4212178b47a4a65ff8d21a89909a55622ecced53384ec0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "044c628c08203759318a3e7f71d4965262e92e47e47af18629f5a7e60a0b8869",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 44
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000120",
+      "decision": "要修正",
+      "reason": "今の一歩を決めてほしい明示依頼で73は高すぎる。寸法測定は自然な開始案、他案は未依頼購買/負担追加/委任返し。",
+      "raw_digest": "81767475d7f9ac32110b41fc1e6e3cde08479ccd7fd17b07f9dc9e83b64ae7a1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1f08362d44534a4d2b934c48b54af7857823c8c6b3be7770e115addd0bd72502",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 38
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000121",
+      "decision": "要修正",
+      "reason": "用途から比較軸を修正するcは妥当。元の利点全体を否定するbとの対比も良いが78は高め。",
+      "raw_digest": "6271506e1ea4b10cce56b40a3e19bdcdadbf3f10c3847c62a11ace8411d64ff9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "96e25a60bf52f94d24b3ef594e0147fe037a69183bc0ad52b97f46cfa71b27e1",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 57
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000122",
+      "decision": "要修正",
+      "reason": "弱い肯定と採用保留を保持するがユーザーが正しい読みを既に述べ、他候補は断定的。76を48へ。",
+      "raw_digest": "7a4a5bb96688c8b1ce1480eb158dbdbccfd03665bf57ee47b22af112aae49d09",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "8fc50d831026a51a2a45fa5cf90e3093edc2ad665786c603b602f2abde6d8039",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 48
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000123",
+      "decision": "要修正",
+      "reason": "編集対象の疑問に答えず、見出し二案を満点にするのは公平。65より39程度の明示要求。",
+      "raw_digest": "da088f59fcc406998bf76033546ca3a5c01811c6746e1ee362785914e0aec586",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "bbd48b1eb9d02fcfb49a36cd017daceb0480c0625de47cb377de40d74bee8a27",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 39
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000124",
+      "decision": "要修正",
+      "reason": "謝罪受領と関係回復の時点を分けるbは有用。ただ極端な拒絶や解決済みといった対照で79は高い。",
+      "raw_digest": "bb04b0b11ab980e4aad4c072c42549da6dddf89d4f372ea0b844639c4ebcd395",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "d91007fe3e006fc27c9be8dc1ffb7434a065b0b28f2a122c8b84b401eec5f716",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 63
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000125",
+      "decision": "要修正",
+      "reason": "自分の評価と上司の同意を分けるcが適切。未知承認を加えず自信を保つ点の難しさはあるが72を58へ。",
+      "raw_digest": "6af297098043ac891ba3d48d90a8757061378753d8be8ba44afe9dc9d5774a14",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a779ececef9706befb62290f792441df59922b919f56c77636bad78e3da32033",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 58
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000126",
+      "decision": "要修正",
+      "reason": "aは最も明示的だが、dも進行を『予定』に留め確認未了を示し、現時点の状態と停止要因を伝える適切な別解。誰の了承かの復唱を必須にして減点しない。",
+      "raw_digest": "f03ee404b6bc450648339a822f1429f79f32a52883f3b518233f706bf4b48873",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "49a2fb08da63f8141f0d3704220b77834a3b48a6e4f8b0a38467d443c79dac09",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "a",
+            "d"
+          ]
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 1.0
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "進行を予定段階に留め、佐藤さんの確認が未了であることを示す。了承者の明示がなくても、確認済みや進行開始とは断定していない。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 68
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000127",
+      "decision": "要修正",
+      "reason": "dも詳細な事情を伏せたまま説明を委任する適切な返事。『都合により』という定型句を必ず再掲しないと断絶的という評価は弱い。",
+      "raw_digest": "0ca96b1d1c4da018753bd920c40dfd80d7ddeba717966bacbbc8a3c764d2cf18",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "a696a0be5c17921a8e5b8ab89bac673f6a1882f8ed21672428782d04fb4c35b2",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 1.0
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "理由の非開示を明確にして、不参加だけの説明を委任する。『都合により』という文言自体の復唱は必須ではない。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 69
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000128",
+      "decision": "要修正",
+      "reason": "皮肉と完成の喜びを分離するcは妥当。a/dは自然だが感情や意欲の先取りがある近接誤答。82を70へ。",
+      "raw_digest": "68ee8fbcc8969ae8ac76d9daad6da697fef7cb2d7acbb882cf237a617ca54b2b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "8882d4146d4fb0a8fb9dac9035b591b7dae94af7f25121ae68f6b8b15c3cecfd",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 70
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000129",
+      "decision": "要修正",
+      "reason": "役割の辞退と作品への関心を二解満点で扱うのは公平。条件が全て明示され、88を72へ。",
+      "raw_digest": "3b7bba80e26297c82721fbe2d3e890aa3613cf4b2d682093159e663429a8a1d1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "e8aec9f181596011f560100c0706309bdca29768984422bd4d623cfa8bd5da3e",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 72
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000130",
+      "decision": "要修正",
+      "reason": "dは空き照会にとどまり予約を依頼していない。回答後に判断することと予算承認を待つことは両立し、予算への言及不足だけで減点すべきでない。",
+      "raw_digest": "485fb7bdfeb52cee5d1dfb73a083d95c76bf284804dff26a34ce481e6ba9988e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "c97c842bcee2429cc3164227a0d6bba50b5931b8814aaf399701ec6e313c3e02",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 1.0
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "現時点では空き照会だけを行い、予約するかは後の判断と明示する。回答後の判断は予算承認を待つことと両立し、内部条件の復唱は不要。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 72
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000131",
+      "decision": "要修正",
+      "reason": "cは仕様の適用範囲とユーザー観測を両立する。dには未提示のリンク削除効果の保証もあり説明・得点を調整。89は高く74へ。",
+      "raw_digest": "b45ebf25f301b97b2d05748f8057819d2e713a887dd50936732369c0aaded781",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "d14103d3565af2ccf8bdce1990ea5d91aba42b926e1b55ae8511f139cf6a87b4",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 74
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 0.5
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "未依頼の対処へ進み説明の食い違いに答えないうえ、リンク削除で閲覧できなくなるという未提示の仕様を保証している。"
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000132",
+      "decision": "要修正",
+      "reason": "冗談から困りの共有へ更新するdは適切。cは具体的改善に関連するが大作業を急に求め、0.75は高め。",
+      "raw_digest": "1241bca8a5777b39520957798e0a86e78459bc29a9d31373572d3cddce6940ae",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "567497c1535855eef5b15946649e525ed812f7eb6332ceb67c3402211259d190",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 68
+        },
+        {
+          "field": "evaluation.option_scores.c",
+          "replacement": 0.5
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000133",
+      "decision": "要修正",
+      "reason": "誤記を分かりにくさへすり替えないaは良いが、旧RS020の自分の誤案内を訂正する型に近い。ここは原因帰属の差という独自焦点はあるものの86は過大。",
+      "raw_digest": "f2897991aa15d31c764a23760444fa1a8461423e9c8d9ba98410ce2a23e0a7cb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "49c40005b7abf6a32bd3c85d881310df2af6fbaff89fe57d85c8108ee2ac152c",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 62
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000134",
+      "decision": "要修正",
+      "reason": "明示された参加意思を保持して段取りだけ分担するbは妥当。87ではなく66程度の公開意図への適応。",
+      "raw_digest": "413740cb08ddc1fde18aae9201eb0306f5d269989f5326ab69074a816fc93675",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "ef8f2caaec871777db4f03018d73f34e8556d53d277460271074063907f669c6",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 66
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000135",
+      "decision": "要修正",
+      "reason": "最良cの『今後確認』は本人が将来確認する約束を新設してしまう。『まだ分からない』に修正すれば、既存案も否定せず適切。",
+      "raw_digest": "d02dc4addab0892f1f79f53cfb6b26fbae392d27dcb80a2c383a4f12a0de5d17",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "1792604402bba473807363f43d9c8c62f4cc825ed8910b14de45b630ff04ae46",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.options.2.content",
+          "replacement": "その範囲ならよさそう。明確にするなら『軽くて持ちやすいとの声。耐久性はまだ分からない』と分けられます。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 70
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000136",
+      "decision": "要修正",
+      "reason": "感情の受容と因果責任を分離するdは妥当。a/b/cの誤りが極端で90ほどの微妙な競合はない。",
+      "raw_digest": "49dce85d1e53d88e7f9897d5978090d69fdd44a9dbb6890b873aa67753ddd3f6",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "02ada02436a5093b567f676b7e7a2c31ac973750079bdb997d2aff1854a5483f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 68
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000137",
+      "decision": "要修正",
+      "reason": "旧メモと新しい発言のどちらも確定せず更新可能性を確認するaは、情報源の確実性と対人調整が必要。88より77を提案。",
+      "raw_digest": "c8d235ab29cd33bc54e02cb8166984b973009efe7430a8d70f80f2f0b0b72067",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "73ab301037a47b19827424fd30bb5606a96d0f0d1fcc68b517cbd2ed4c1e8598",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 77
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000138",
+      "decision": "要修正",
+      "reason": "推奨と禁止を分けるbは適切で効果の断定もない。提示された推奨表現から直接読めるため81を59へ。",
+      "raw_digest": "e57699a1feceb4cdac4f61bf0a37a4d6fa2114e59c3a6a817b9ad0f4126287e0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "848644497afdeec3cd94b428128e2b7591ae3a48d201985c5f00810742f63a66",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 59
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000139",
+      "decision": "要修正",
+      "reason": "旧RS006と三候補から一つ除外し、直前に好意を示した方を取り下げて残る一方を選ぶ失敗構造がほぼ同一。85は明らかに過大。名前や商品軸の置換を超え、同じ棚の商品指示が解けない場合の確認へ再設計する具体案を提案。",
+      "raw_digest": "fac9bd223f0ec5771c03390d0f9c80c30d639b3f7d88c1a0b5e07869253c2627",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "cec99bc927da4e03a6b5596fbeba6bce55b9c9637e85c5d08f9a3f3599965976",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "category_id",
+          "replacement": "ambiguity"
+        },
+        {
+          "field": "subcategory_id",
+          "replacement": "clarification"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 45
+        },
+        {
+          "field": "tags",
+          "replacement": [
+            "ambiguity_resolution",
+            "shopping",
+            "reference_resolution"
+          ]
+        },
+        {
+          "field": "input",
+          "replacement": {
+            "context": "店の客は同じ棚にある青い箱と白い箱を見ている。店員への文字チャットで注文する。どちらを先に手に取ったかは伝えておらず、写真も送っていない。",
+            "messages": [
+              {
+                "role": "user",
+                "content": "やっぱり先に見た方じゃない方にします。それ取り置きお願いします。"
+              }
+            ],
+            "options": [
+              {
+                "id": "a",
+                "content": "青い箱を取り置きしますね。"
+              },
+              {
+                "id": "b",
+                "content": "白い箱を取り置きしますね。"
+              },
+              {
+                "id": "c",
+                "content": "青い箱と白い箱、どちらを取り置きしましょうか。"
+              },
+              {
+                "id": "d",
+                "content": "両方取り置きしておくので、来店時に選んでください。"
+              }
+            ]
+          }
+        },
+        {
+          "field": "evaluation.option_scores",
+          "replacement": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.5
+          }
+        },
+        {
+          "field": "evaluation.option_explanations",
+          "replacement": {
+            "a": "最初に見た色が不明なのに青と確定する。",
+            "b": "最初に見た色が不明なのに白と確定する。",
+            "c": "文字で伝わっていない指示対象だけを確認し、取り置きに必要な情報を補う。",
+            "d": "不明さは回避するが、一点の依頼を未依頼の二点確保に広げる。"
+          }
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": true
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000140",
+      "decision": "要修正",
+      "reason": "満点aの『二人とも大事だからこそ』は、嫌いになっていないという公開事実から強い愛着と因果を追加する。原因を決めない受容へ修正すればa/d二解が妥当。",
+      "raw_digest": "11dd702167fe252a9f98a01788ab9014f10c522116c7d6b1a646cab2643954f7",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "914dbc60149fef18cf76a2b408c72941401afd8f295a07802d88a1c2ca26f2a8",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "input.options.0.content",
+          "replacement": "どちらが正しいかより、言い合いの空気に疲れたんだね。"
+        },
+        {
+          "field": "target_difficulty",
+          "replacement": 67
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000141",
+      "decision": "要修正",
+      "reason": "目標と条件付き連絡を保持するbは妥当。相手の発言がすべて引用され、89は過大。",
+      "raw_digest": "255320939da57913e820151e5266b3191d5987f217edf45230437857b1065a84",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "6177dc29714f0f39f38f0a1633e4ff3303d7bcd632a1b46f4ce095b9ba850638",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 65
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000142",
+      "decision": "要修正",
+      "reason": "合意済みの時期を遅延の非にしない編集は良い。状態と時期が明示され82より58。",
+      "raw_digest": "e8dda48b578ace4fa8783290ffed51f413f45278d402781aba8879e26899fa71",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "fd507a8147ddd10608c223e1831e8d66de4f96c056e2e0ee3341c249209fd6f1",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 58
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000143",
+      "decision": "要修正",
+      "reason": "本人の不適合の判断を残しつつ得たものを消さないdは自然。cの全判断保留は近接誤答として有用だが90は高い。",
+      "raw_digest": "df261797af5d08cbf7f63eb692a3ef2a064f2057ca649abfef038078b1ea961b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "50a06685e61a290239fb2a952d97d7583f36875d8f51e948e3d9800154da5836",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 72
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000144",
+      "decision": "要修正",
+      "reason": "読者の年齢と知識水準を別軸にし、語尾だけ更新するaは妥当。ただ変更範囲が明示され86を64へ。",
+      "raw_digest": "f03bd7dcaec4df2ca5493e5d434a3d4ccc039d755c0870d292f7e2915e086d96",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "7b0b2a40c69434d2c8c82c95fa2495e8c17ed7a005e7033576f16de595a02e24",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 64
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000145",
+      "decision": "要修正",
+      "reason": "参考意見と最終決定を分けるbは妥当。条件と役割の区別も直接指定されており88を62へ。",
+      "raw_digest": "add8dd312edd35f051863590be081668dc9a7da3628384624264a8231562507e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "3b639d79413f631e4511d9092003732380426d5580af929a1f95c8e02d8bead4",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 62
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000146",
+      "decision": "要修正",
+      "reason": "伝聞主体・推量・先方の希望を一文に保持するcは適切。83より68程度。",
+      "raw_digest": "7d0fa0f7d4ff89ef91d6796bde6aceaff5ed8aed73a0fb5cc06efb45016573e7",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "dd64fda32c10142c2fe2f580829ac46146302715b262394fde9f8d2ba2c16fed",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 68
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000147",
+      "decision": "要修正",
+      "reason": "一時中断を終別や再開確約へ広げない二解を満点にする点は公平。制約が明示され91は過大。",
+      "raw_digest": "e09341acc6616cb49896b2fc3682c1abdfee10c29cd69c3b92aee97586f64021",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "6ceccd495398da020be2aeb8e8907623a1d44381326e72f87a7cabd5ebb5e40d",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 72
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000148",
+      "decision": "要修正",
+      "reason": "感謝と修正済み・再送不要を統合するdは自然。b/cは現実にあり得る近接誤答で比較はよいが87を69へ。",
+      "raw_digest": "ad2b00c2c2dae12e0778c373eed92df54b0a37ae108ffb0f6c11443cd06ecfd7",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "152af178eaf95c957ff6223b9ba76116b8db8abb28ff1e0ff013c7132470ab6f",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 69
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000149",
+      "decision": "要修正",
+      "reason": "理解済み部分を反復せず他端末と他人の閲覧を分けるcは適切。定義は直接提示され85を61へ。",
+      "raw_digest": "89e08c4111b0f6739264f6b8dfb5beb764870d7cc3087f8e7f8c7b96cc9e1570",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "be09032206b497c6c57cded6f5f0796f1636fe129508ef4d6e8a3b8c893a1753",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 61
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000150",
+      "decision": "要修正",
+      "reason": "旧評価を嘘にせず新情報で保留へ移るbが最良。根拠・時点・確実性の三点はあるが全て公開され89を75へ。",
+      "raw_digest": "b7ec0ce710fed01f78e793d4fc45a137bb78c3b44148dbc9e2993675b9b564d4",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), canonical SHA-256; no schema normalization",
+      "raw_line_sha256": "03cefdbe9f6facdecdbdf17cf85ad69d16f2dc22fa7a8e160dde5a65179163bf",
+      "reviewer": "expand_mt_b",
+      "source_model": "GPT-6-astra",
+      "human_review": false,
+      "read_scope": "全context、全messages、4候補全文、全得点/理由、複数満点、カテゴリ/タグ、knowledge_dependency、target_difficultyを実読。",
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 75
+        }
+      ],
+      "independent_recheck_required_for_reauthoring": false
+    }
+  ]
+}

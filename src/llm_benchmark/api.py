@@ -35,6 +35,7 @@ from llm_benchmark.japanese_grading import (
     japanese_summary,
     judge_run,
 )
+from llm_benchmark.japanese_repository import import_repository_corpus, repository_corpora
 from llm_benchmark.japanese_schema import JapaneseConfig
 from llm_benchmark.ollama_discovery import installed_models
 from llm_benchmark.reports import export_report, stream_jsonl
@@ -53,6 +54,12 @@ class HoldoutUpload(StrictModel):
 class CorpusImport(StrictModel):
     # Web can only select a directory staged in the configured private inbox.
     directory: str = Field(pattern=r"^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$")
+
+
+class RepositoryImport(StrictModel):
+    corpus_key: str = Field(
+        pattern=r"^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}@[a-zA-Z0-9][a-zA-Z0-9_.-]{0,99}$", max_length=201
+    )
 
 
 class SavePreset(StrictModel):
@@ -242,6 +249,14 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
             ),
             "location": str(inbox.resolve()),
         }
+
+    @app.get("/api/japanese/repository")
+    def japanese_repository():
+        return repository_corpora()
+
+    @app.post("/api/japanese/repository/import")
+    def japanese_repository_import(value: RepositoryImport):
+        return import_repository_corpus(store, value.corpus_key)
 
     @app.get("/api/japanese/corpora")
     def japanese_corpora():

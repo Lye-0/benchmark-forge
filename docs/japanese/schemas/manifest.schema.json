@@ -121,7 +121,10 @@
       "type": "string"
     },
     "visibility": {
-      "const": "private",
+      "enum": [
+        "private",
+        "public"
+      ],
       "title": "Visibility",
       "type": "string"
     },

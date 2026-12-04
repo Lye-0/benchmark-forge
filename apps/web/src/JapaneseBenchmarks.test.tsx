@@ -8,6 +8,7 @@ const mocked = vi.mocked(api);
 afterEach(() => cleanup());
 const model = { model_id: 'mock-reference', name: 'Mock diagnostic', backend: 'mock', capabilities: { available: true } } as Model;
 beforeEach(() => { mocked.mockReset(); mocked.mockImplementation(async path => {
+  if (path === '/japanese/repository') return [] as never;
   if (path === '/japanese/inbox') return { directories: ['pilot'], location: '/private/inbox' } as never;
   if (path === '/japanese/corpora') return [{ key: 'pilot@v1', report: { count: 100, human_reviewed: 0, types: { single_turn: 25 }, categories: { daily_conversation: 25 }, near_duplicate_candidates: 0 } }] as never;
   return {} as never;
@@ -45,6 +46,7 @@ it('displays import errors without offering a frozen evaluation', async () => {
 });
 it('keeps pending quality separate from strict accuracy and warns before export', async () => {
   mocked.mockImplementation(async path => {
+    if (path === '/japanese/repository') return [] as never;
     if (path.startsWith('/japanese/runs/')) return { edition: 'rule', editions: ['rule'], logical_count: 2, inference_count: 2, scoring_coverage: .5, scoring_states: { pending: 1, scored: 1 }, by_type: { single_turn: { assigned: 1, scored: 0, coverage: 0, observed_quality: null, strict_accuracy: null, partial_score: null } }, by_category: {}, by_band: {}, axes: {}, warning: 'Preview・未校正' } as never;
     if (path.includes('/results')) return { results: [] } as never;
     if (path === '/models') return [] as never;
@@ -61,6 +63,7 @@ it('keeps pending quality separate from strict accuracy and warns before export'
 
 it('explains the version 1.1 requirement to score every selected axis', async () => {
   mocked.mockImplementation(async path => {
+    if (path === '/japanese/repository') return [] as never;
     if (path.startsWith('/japanese/runs/')) return { rubric_version: '1.1.0', edition: 'rule', editions: ['rule'], logical_count: 1, inference_count: 1, scoring_coverage: 0, scoring_states: { pending: 1 }, by_type: {}, by_category: {}, by_band: {}, axes: {}, warning: 'Preview' } as never;
     if (path.includes('/results')) return { results: [] } as never;
     if (path === '/models') return [] as never;
@@ -80,6 +83,7 @@ it('discards stale comparisons after selection changes and scoring mutations', a
       return { marker: 'CURRENT_COMPARISON' } as never;
     }
     if (path.includes('/scores/')) return {} as never;
+    if (path === '/japanese/repository') return [] as never;
     if (path.startsWith('/japanese/runs/')) return { rubric_version: '1.2.0', edition: 'rule', editions: ['rule','a','b','c'], logical_count: 1, inference_count: 1, scoring_coverage: 1, scoring_states: { scored: 1 }, by_type: {}, by_category: {}, by_band: {}, axes: {}, warning: 'Preview' } as never;
     if (path.includes('/results')) return { results: [] } as never;
     if (path === '/models') return [] as never;
@@ -101,4 +105,25 @@ it('discards stale comparisons after selection changes and scoring mutations', a
   fireEvent.change(screen.getByLabelText('新規または継続する採点版ID'), { target: { value: 'new-edition' } });
   fireEvent.click(screen.getByRole('button', { name: '人手採点を記録' }));
   await waitFor(() => expect(screen.queryByText(/CURRENT_COMPARISON/)).not.toBeInTheDocument());
+});
+
+it('imports the bundled version without an inbox copy and selects its count', async () => {
+  let imported = false;
+  mocked.mockImplementation(async (path, body) => {
+    if (path === '/japanese/repository') return [{ key: 'ja-expanded@0.1.0', count: 1000, schema_version: '1.2.0', default: true }] as never;
+    if (path === '/japanese/inbox') return { directories: [], location: '/local/inbox' } as never;
+    if (path === '/japanese/repository/import') {
+      expect(body).toEqual({ corpus_key: 'ja-expanded@0.1.0' });
+      imported = true;
+      return {} as never;
+    }
+    if (path === '/japanese/corpora') return imported ? [{ key: 'ja-expanded@0.1.0', report: { count: 1000, human_reviewed: 0, types: {}, categories: {}, near_duplicate_candidates: 0 } }] as never : [] as never;
+    return {} as never;
+  });
+  render(<JapaneseBenchmarks models={[]} onCreated={vi.fn()} onError={vi.fn()}/>);
+  await screen.findByRole('option', { name: 'ja-expanded@0.1.0 · 1000件' });
+  fireEvent.click(screen.getByRole('button', { name: '同梱データセットを取り込む' }));
+  await waitFor(() => expect(screen.getByLabelText('コーパス版')).toHaveValue('ja-expanded@0.1.0'));
+  expect(screen.getByLabelText('抽出件数', { exact: true })).toHaveValue(1000);
+  expect(screen.getByLabelText(/人手未確認の試作を含める/)).not.toBeChecked();
 });

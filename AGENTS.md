@@ -5,7 +5,7 @@
 - Japanese conversation benchmarks may use human-authored or AI-authored fixed corpora prepared, validated, versioned and frozen before evaluation. Never generate problems during a run.
 - Allow separate versioned human scoring and optional local LLM judges; keep evaluated model inputs free of references, rubrics and private metadata.
 - Japanese corpora, judgments and evaluation signals are evaluation/research only: no training, fine-tuning, distillation, reinforcement learning or training-data selection.
-- Record real provenance, validation scope, evaluator identity and conditions. Keep private corpora and actual evaluation logs outside Git. Do not claim human review without evidence.
+- Record real provenance, validation scope, evaluator identity and conditions. Keep cataloged Japanese evaluation corpora and corpus-quality records in datasets/japanese/ under Git; keep actual evaluation logs, judgments, DBs, weights, credentials and personal data outside Git. Do not claim human review without evidence.
 - Keep grading answers out of model inputs. Freeze and persist complete sets before evaluation.
 - Default to localhost. Never execute submitted code or agent commands on the host.
 - GPU, external accounts and paid APIs are optional. Fail closed if isolation is not verified.
@@ -22,3 +22,5 @@
 - For schema 1.2.0 Japanese corpora, require naturalness/grammar/intent/relevance for all ST/MT and context for MT; score every selected axis without N/A.
 - Use the versioned canonical tag registry and explicit knowledge_dependency; keep knowledge and MT-history-length groups separate in reports. Never silently migrate legacy corpus hashes or scoring editions.
 - Judge colloquial Japanese and dialect fairly; do not reward length, politeness, empathy or questions by default, or duplicate a penalty without independent evidence per axis.
+
+- Repository Japanese corpora are public evaluation/research data under datasets/japanese/README.md. Preserve legacy corpus/manifest bytes and hashes; historical private markings do not override the current publication authorization. Never package local runs with a dataset release.

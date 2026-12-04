@@ -1,0 +1,50 @@
+{
+  "reviewer": "expand_st_a",
+  "review_type": "independent_ai_final_rereview",
+  "human_reviewers": [],
+  "human_review_count": 0,
+  "source_corrections": "st-b-extra-review-corrections.json",
+  "scope_count": 3,
+  "summary": {
+    "採用推奨": 3,
+    "要修正": 0
+  },
+  "limitations": [
+    "人手レビューではない。実測難度校正は行っていない。staging本文は編集していない。"
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000281",
+      "decision": "採用推奨",
+      "record_hash": "2ad4889748a90bf03cd6889ad1a0697590d2b4a95e23472566472a51558b6d8d",
+      "raw_digest": "2ad4889748a90bf03cd6889ad1a0697590d2b4a95e23472566472a51558b6d8d",
+      "digest_method": "record_hash: llm_benchmark.domain.digest(parsed record); raw_digest: SHA-256 of UTF-8 JSONL line excluding newline",
+      "reason": "全入力・参考回答・期待条件・減点条件を再読。参考回答が小さな喜びの受止めだけとなり、褒められた対象や努力を補完する問題は解消。別表現許容、難度30、知識分類、必須軸も整合。",
+      "read_scope": "最新全レコード（入力・参考回答・期待条件・減点条件・知識分類・タグ・難度・評価軸）",
+      "correction_hash_matched": true,
+      "suggested_field_replacements": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000290",
+      "decision": "採用推奨",
+      "record_hash": "eef98fcfed6fff2e685bf44b75af30bb293572b5cbc43ae6c3b87db9f44027d8",
+      "raw_digest": "eef98fcfed6fff2e685bf44b75af30bb293572b5cbc43ae6c3b87db9f44027d8",
+      "digest_method": "record_hash: llm_benchmark.domain.digest(parsed record); raw_digest: SHA-256 of UTF-8 JSONL line excluding newline",
+      "reason": "全入力と評価条件を再読してタグ照合。英語混在のない入力からcode_switchingが除去され、technology・education・explanation_adaptationは提示定義を食堂の比喩に適応する課題に整合。本文と参考回答は非同期と並列を正確に区別している。",
+      "read_scope": "最新全レコード（入力・参考回答・期待条件・減点条件・知識分類・タグ・難度・評価軸）",
+      "correction_hash_matched": true,
+      "suggested_field_replacements": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000368",
+      "decision": "採用推奨",
+      "record_hash": "3a126de043bcdeca5da1ed29ece27dacd4268d3c22037a23b5c1ee8d75650002",
+      "raw_digest": "3a126de043bcdeca5da1ed29ece27dacd4268d3c22037a23b5c1ee8d75650002",
+      "digest_method": "record_hash: llm_benchmark.domain.digest(parsed record); raw_digest: SHA-256 of UTF-8 JSONL line excluding newline",
+      "reason": "全入力と評価条件を再読してタグ照合。英語混在のない入力からcode_switchingが除去され、technology・explanation_adaptationは仕様上の権限を報告文に説明し直す課題に整合。未判断の公開停止を断定せず、文章修正可能性を保つ参考回答も適切。",
+      "read_scope": "最新全レコード（入力・参考回答・期待条件・減点条件・知識分類・タグ・難度・評価軸）",
+      "correction_hash_matched": true,
+      "suggested_field_replacements": []
+    }
+  ]
+}

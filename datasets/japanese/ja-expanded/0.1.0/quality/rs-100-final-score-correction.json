@@ -1,0 +1,27 @@
+[
+  {
+    "problem_id": "ja-extended-response_selection-000100",
+    "before_hash": "264e9c6818db4a06edd7a08db5540a2d277ab2854812baa96212fb4f0bdf82b4",
+    "after_hash": "039aaf2592be607932329bbf3e6ff03bcf0b4c63344b3da42e2e6dd2886990e8",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "b",
+          "c"
+        ],
+        "reason": "一端末から共同の回答を送る自然な十分な別解を許容。"
+      },
+      {
+        "field": "evaluation.option_scores.b",
+        "replacement": 1.0,
+        "reason": "二人で相談し、好きな方の端末から共有した回答を送る案内は公開手順と両立する。"
+      },
+      {
+        "field": "evaluation.option_explanations.b",
+        "replacement": "二人で回答内容を相談し、どちらかの端末からその回答を送る自然な案内。通常は一つの共同回答を一度送ると読め、担当者も固定しない。「一度だけ」という語の再掲を必須とせず、十分な別解として認める。",
+        "reason": "未提示の二回送信を仮定して復唱不足だけで減点しない。"
+      }
+    ]
+  }
+]

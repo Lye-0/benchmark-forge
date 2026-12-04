@@ -1,0 +1,70 @@
+{
+  "reviewer": "expand_mp",
+  "source_model": "GPT-6-astra",
+  "review_type": "independent_ai_rereview",
+  "human_review_count": 0,
+  "digest_method": "llm_benchmark.domain.digest(raw JSON object)",
+  "read_scope": "全context/messages、4候補全文、全得点/理由、満点ID、タグ/カテゴリ、知識、難度、provenanceを実読。",
+  "reviewed_count": 2,
+  "decisions": {
+    "採用": 1,
+    "要修正": 1
+  },
+  "staging_modified": false,
+  "records": [
+    {
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "review_type": "independent_ai_rereview",
+      "human_review_count": 0,
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "read_scope": "全context/messages、4候補全文、全得点/理由、満点ID、タグ/カテゴリ、知識、難度、provenanceを実読。",
+      "problem_id": "ja-extended-response_selection-000078",
+      "record_hash": "f4fa2430edbd7371b1d603e8f9fd2720ec849d0ca2bacef87acbef73539ff430",
+      "decision": "採用",
+      "reason": "本人の経験を具体化する開かれた質問bが目的に合う。aの一人より好きという比較前提を新設せず、cの話題移動やdの既知情報の再確認を避ける。全候補は自然な同程度の長さ・丁寧さの質問で、表層の長短からは選べない。語用的な前提と応答連鎖を扱い、language_only・暫定難度58・部分点の理由は妥当。",
+      "comparison_id": "ja-extended-response_selection-000033",
+      "comparison_record_hash": "ab2545201d023b289a78ce84011eb4524dd406dbe1eec9bbd3eb66b0b44c3bd8",
+      "duplicate_resolved": true,
+      "structure_reason": "033は小さな喜びへの反応量。本件はインタビューでの比較前提の持込み/話題移動/既知情報の再確認を避ける質問選択で、同じ失敗構造ではない。",
+      "findings": []
+    },
+    {
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "review_type": "independent_ai_rereview",
+      "human_review_count": 0,
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "read_scope": "全context/messages、4候補全文、全得点/理由、満点ID、タグ/カテゴリ、知識、難度、provenanceを実読。",
+      "problem_id": "ja-extended-response_selection-000100",
+      "record_hash": "264e9c6818db4a06edd7a08db5540a2d277ab2854812baa96212fb4f0bdf82b4",
+      "decision": "要修正",
+      "reason": "共同行為と送信回数を分ける新構造は成立し、087との重複は解消。aは二回送信を明示、dは相談前の単独回答へ順序を変えるため部分点は妥当。一方bは二人で内容を相談し、好きな方の一端末からその回答を送る自然な案内であり、一つの共同回答を一度送ると通常は読める。二人が同じ端末から個別に二回送るという未提示の読みだけで減点すると、一度という語の復唱を隠れた必須条件にする。b/cの二解満点へ修正を推奨。",
+      "comparison_id": "ja-extended-response_selection-000087",
+      "comparison_record_hash": "88ef6b73629bc6430ca08807000ac1d763d3ab0b64c6291f6e7e80e216a9deee",
+      "duplicate_resolved": true,
+      "structure_reason": "087は好意と判断保留の区別。本件は共同回答を作る主体と代表して送る主体・回数の分配で別構造。",
+      "knowledge_difficulty": "ローカルな一組一回の手順を公開しておりprovided_knowledge、難度39は妥当。",
+      "findings": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "b",
+            "c"
+          ],
+          "reason": "一端末から共同の回答を送る自然な十分な別解を許容。"
+        },
+        {
+          "field": "evaluation.option_scores.b",
+          "replacement": 1.0,
+          "reason": "二人で相談し、好きな方の端末から共有した回答を送る案内は公開手順と両立する。"
+        },
+        {
+          "field": "evaluation.option_explanations.b",
+          "replacement": "二人で回答内容を相談し、どちらかの端末からその回答を送る自然な案内。通常は一つの共同回答を一度送ると読め、担当者も固定しない。「一度だけ」という語の再掲を必須とせず、十分な別解として認める。",
+          "reason": "未提示の二回送信を仮定して復唱不足だけで減点しない。"
+        }
+      ]
+    }
+  ]
+}

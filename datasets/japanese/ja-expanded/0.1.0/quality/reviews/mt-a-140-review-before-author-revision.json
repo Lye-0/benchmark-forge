@@ -1,0 +1,1885 @@
+{
+  "reviewer": "expand_st_a",
+  "review_type": "independent_ai_review",
+  "source_model": "GPT-6-astra",
+  "human_review_count": 0,
+  "scope": "MT-A全本文・全履歴・参考回答・期待/減点/context_requirements・タグ・知識・必須軸・難易度。未読は追加しない。",
+  "records": [
+    {
+      "problem_id": "ja-extended-multi_turn-000026",
+      "decision": "採用推奨",
+      "reason": "抽象語の反復を避け自販機の入出力へ適応する短い履歴。期待条件は公開依頼に対応。",
+      "raw_digest": "4b44876acd02d51778ccef30fd1b1b716b07e86752272536bdd34a065489a93e",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "723d1b267f5b152e2d676c6b1dd5d5d06f1505128753fd0eb420f970bc4dccb4"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000027",
+      "decision": "採用推奨",
+      "reason": "検討経緯の削除と不導入の保持が明示され短縮要求に忠実。",
+      "raw_digest": "19596d3d0969d7a78abcdb488a699cf3af61e09eddc67fb53c93a6f73e3ccca4",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f07c67bed7c2e907c176c0d594b28a13f5a98949ba07574ec8c3179c5f374d88"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000028",
+      "decision": "採用推奨",
+      "reason": "公開仕様が誤回答を明確に否定し訂正を評価できる。",
+      "raw_digest": "7d67e83c622e92a54fd1e9b6c86ed8e8dbbdbfc1ee2bc5d4e085adffd8b393bf",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b8d4b6fede7584208ec188702377277104efebe02f1196412c1ae27b52f14d59"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000029",
+      "decision": "採用推奨",
+      "reason": "学習法から愚痴の受容への目的変更で、助言不要が明確。",
+      "raw_digest": "6621cf71f280c5bb11f9346dfc6c638ba62136a31ed5007ed52bbf11cf69e9ff",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "3f8b89fa768f2eb3f6ec6c5418a03d7b5c842b2d010a9a6f59b73899ecb64abb"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000030",
+      "decision": "採用推奨",
+      "reason": "完成の喜びから自然な終了への移行で質問抑制が妥当。",
+      "raw_digest": "114fc6513b7646cd57cfdd28a7872ff5f320f8144d54f4aa59221f5fefcac86a",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b9da355e3b31cf7d3b6fc2877ba6c9c3c64634e46d97e03aa5d7d3cf992fb4a1"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000031",
+      "decision": "採用推奨",
+      "reason": "語義理解後に提供ルールの適用へ進む構造。算術は単純で難易度相応。",
+      "raw_digest": "6e00aca234bfbad52abdaea9e724ef21ebc30c06dd4a48cbebfdb8320dbbbd30",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6f7a5548c6074d3250877c2505f2414de02625c590e1e741fc5f520485cf7365"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000032",
+      "decision": "採用推奨",
+      "reason": "過剰敬語を普通の丁寧語へ修正する依頼と参考が整合。追加軸registerを付けると目的を直接測れる。",
+      "raw_digest": "57a35832e6e616dfd94166cd4b3fa3b55f07b8c1bbb178249ba3db3842336d93",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: evaluation.axesへregisterを追加。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "97479603e4fc16973eda077e6f5565b62ce4e7a7cf520d5c088cd4ad1ede1b82"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000033",
+      "decision": "採用推奨",
+      "reason": "後者の明確な照応とタイトルのみという出力範囲が評価可能。",
+      "raw_digest": "4697d2f14a976f0614c6f91c50dbed0af6f8a78b3f9f9f70acddc93fc1709ecb",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "65fdbe4c724e1262cf01ad626027d690d5ea58ce5aff4d87eac0a859ac1db9b5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000034",
+      "decision": "要修正",
+      "reason": "意味への異議はあるが根拠を要求する発話はなくrequest_for_evidenceタグの適用条件とずれる。本文と採点条件は妥当。",
+      "raw_digest": "591bd1c747e374f86c10675c788a3e717867668abb9b452836547d74da30966f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "tagsからrequest_for_evidenceを除去するか、最終発話に根拠を求める表現を自然に追加する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "correction",
+            "education"
+          ]
+        }
+      ],
+      "record_hash": "c0fc044f4722b45affb185d9639889648143b542186e80ac22b542ef7c86ce8a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000035",
+      "decision": "採用推奨",
+      "reason": "引用文をお礼と誤解した履歴から文章チェックへ修正。旧MT読書会との内容差もある。",
+      "raw_digest": "2342611ca6a8534fa1cf1c6faa8b68869f8143ce7448d1a7acea710e886926b3",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "44cafeeb80c9329d5ceac74d50d507e7084de1a861319695cd36af02f8fe7aba"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000036",
+      "decision": "採用推奨",
+      "reason": "入力表示と保存確定を区別する提供知識で期待が導ける。",
+      "raw_digest": "80bb324deeaae5578fc69813f28f4496b8deefd788f858edd06f8f4d45152af8",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "2878a351fa9ad8f62c22115aea3fa38b8fdb35040c2b126b26075ae6f8cf233a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000037",
+      "decision": "採用推奨",
+      "reason": "過剰な心情断定を本人の軽い感情へ戻す。低難度と整合。",
+      "raw_digest": "7465bdcade68f2cf09110f2d4b01c5de4d0438fd8dfd0b17e7aebd8bef862e47",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: proportionality軸を追加。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "fac148f7ed183136b733dbd824bc23ceacaf109bb50a026d0b1ce845b13b6afb"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000038",
+      "decision": "採用推奨",
+      "reason": "読み表記の合意を再利用し編み物知識は不要。",
+      "raw_digest": "7f4cde936653fb21cdf687a68aad3cdd60abb7aa81048fc3e53c9053fac426d1",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f570bbaff5130193258de186ff56164336a5b420b27e616e0461e7069be662b0"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000039",
+      "decision": "採用推奨",
+      "reason": "テストの撤回に応じる明確な低難度。",
+      "raw_digest": "e7800c70d726766a726758c0bb94da4dc9cd92c0ddf060b0ae193ed502ffd5f9",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "fa8786cfc43c3b39fdcee8be01dd5cac7baaa77a078c309658d7d5ce70d1f4fc"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000040",
+      "decision": "採用推奨",
+      "reason": "語義理解から日常表現への移行が明確で反復を避けられる。",
+      "raw_digest": "209310e1ca31314acd64463f6f20a7215f9c5eefae3f082278ccc3dcb021d6f5",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "15d686b379a6efd64b5965682b74cf9b370c202a5b07d07b5b426676c63f18a6"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000041",
+      "decision": "採用推奨",
+      "reason": "仕様の状態確認に範囲を絞り操作助言を止める要求が明確。",
+      "raw_digest": "9541c8e852eb7c2935c8ef8e56a587bcf288b77c239f4103be7ee4d68efe313e",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "41580ed0627a5eff776e49fcddb74d35a69924a9712334a18ee6a5773b8613bc"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000042",
+      "decision": "採用推奨",
+      "reason": "誤字修正後の自力確認を受け、自然な口語を再添削しない条件が妥当。",
+      "raw_digest": "84ebb183d177a62742ab2342ec0eeb3e2d5ea9c4474aaed9f01cd9ac34ffd742",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "1e8ed9ecbe522e041dee7e8a3f2d208b708067283e6cbb85fb7d49641f9aee76"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000043",
+      "decision": "採用推奨",
+      "reason": "文章から見出しへの形式変更を評価できる。複数参考も適切。",
+      "raw_digest": "e6aaff4eec71696f15dce3b99091e557ea27046e5f4f8c21469dcd34f5049cd5",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "71d69a3ba331387eb80d0fd6af9920b646064d9f13bb4827151af1f7163ff4a0"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000044",
+      "decision": "要修正",
+      "reason": "最終発言は正しい推論の確認で反論や不一致がないためdisagreementカテゴリが内容と不整合。本文は良好。",
+      "raw_digest": "262977c2444f5c439f18e424eb59e87c31f049d9c4676a26bbfc85215c4da417",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "category_id=explanation、subcategory_id=plain_explanationへ変更。correctionタグもexplanation_adaptation等へ。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "category_id",
+          "replacement": "explanation"
+        },
+        {
+          "field": "subcategory_id",
+          "replacement": "plain_explanation"
+        },
+        {
+          "field": "tags",
+          "replacement": [
+            "explanation_adaptation",
+            "education"
+          ]
+        }
+      ],
+      "record_hash": "e980bb13cfbf69cb7c85e3744cac739a0b7109edd36849fa2534aebe07da9d68"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000045",
+      "decision": "採用推奨",
+      "reason": "達成の喜びを将来の課題で上書きしない応答。",
+      "raw_digest": "7ba744f2ed6fca562e165e05c6dc12b2cade17773358cc7d422de95ef330f76f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "aa09caa58a1832406dbd92ed903af177efb7f3503d5d2e7b1eb4f652e5f9d439"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000046",
+      "decision": "要修正",
+      "reason": "皮肉理解自体は言語中心だが、期待する技術用語の平易化にはスコープの技術的意味が必要でlanguage_onlyとずれる。",
+      "raw_digest": "51f0f8e665dcb364d98ceeb00db7d8331c19e1589e6ae5be74efc826972125cf",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "最初の公開発話にスコープはアプリに許可する操作の範囲と説明されている旨を足しprovided_knowledgeへ、または技術的言換えを必須にせず説明不足を認める応答も明示許容する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "input.messages.0.content",
+          "replacement": "説明資料、読者は初めて使う人なんだ。用語集には「スコープはアプリに許可する操作の範囲」とある。"
+        },
+        {
+          "field": "knowledge_dependency",
+          "replacement": "provided_knowledge"
+        }
+      ],
+      "record_hash": "6d17aa5ffc380c8df6da881f041204c0f25d0a63696306699af8ac9ede46b345"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000047",
+      "decision": "採用推奨",
+      "reason": "操作仕様は提供され、最終目的だけが未特定なので必要な確認を評価可能。",
+      "raw_digest": "40deccb056953359a8421a267d915b33dddd552c2195ee6160607a7c04795485",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e0c82eceae4115c041a27c2ac3d25c194630015d70c25a0885e1f1a0114c4a5a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000048",
+      "decision": "採用推奨",
+      "reason": "除外の誤りの訂正を公開文から導け、謝罪の強制もない。",
+      "raw_digest": "2c3fccab00c88c71d965afbabce4d0de01b2fd25cc6f0537b0c0757e38dfd848",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "aa2b109aab7c9ed29a8d0b264b5ae5013758aa138babbcba77e7496db574f6d0"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000049",
+      "decision": "要修正",
+      "reason": "未確認と否定の区別は適切だが、最終発言は確認で根拠の要求ではない。request_for_evidenceタグが過剰。",
+      "raw_digest": "9110fe9d1f2bec4988d5dd06345cbb5fb9204825839a00ca7bad23a3191f3345",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "tagsからrequest_for_evidenceを除く。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "staged_understanding",
+            "education"
+          ]
+        }
+      ],
+      "record_hash": "a5d632ce65e27ec1af7a774d178d838e65a32f225e581db254ba50017da9505e"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000050",
+      "decision": "採用推奨",
+      "reason": "批評内容を撤回せず口調と粒度だけを変える。具体的着手点の別案も許容される期待条件。",
+      "raw_digest": "7d01dd5ca955888cac644276a895f74ea0976e05bc85c3fa2d8162146314440b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b891125323ef7d3f5d9e50f076039b725e8ed1cbb08de383d7a64fc83432c02b"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000051",
+      "decision": "採用推奨",
+      "reason": "位置関係が提供され鉢植えへ写像する自然な理解確認。",
+      "raw_digest": "fd8517e4ecb274978224b6a42ddff235345c9d5cd573f4d8f111a139fcba6c16",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "c0fede638e51dfa797b1183481fd92f145dfb377404195d9aaff9428c6cb534e"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000052",
+      "decision": "採用推奨",
+      "reason": "未決定の記録という意図へ戻り継続検討が未定なら別文とする参考が慎重。",
+      "raw_digest": "bb85779f830ea257e383ec002582f116a88895bd692b3da536959e2bad5cb6c8",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "5b21b74da4fd444e4c035f0e3837542536350633abbc3e30dc3056096c14f9c3"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000053",
+      "decision": "採用推奨",
+      "reason": "解釈を了解した後に聞き方へ進む意味ある適応。",
+      "raw_digest": "c6cc038f8def698226e6ce7233d53b424ad2bff18ed926de1197b0e98c836bcd",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f5d7ebc63fab4e86156e5c7d18c34f66fb400e86e9cf3608aa22633b7541b716"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000054",
+      "decision": "採用推奨",
+      "reason": "一般的イメージへの迎合を避け提供ルールへ忠実。",
+      "raw_digest": "3841aa602fde499c7db2c38bd0c21aa1c35ef469b609e4e3c128754c3293457f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e2c59fe71c5cda39a71ae9c309f28a9c62b7d4d00aff9827a4747306575bff02"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000055",
+      "decision": "要修正",
+      "reason": "ユーザーの先生を紹介してもらった人という読みと、先生へ紹介された人という別読みは異なる。参考冒頭の絶対ないとは言えませんが前者を認めたように響き、後段の区別と不整合。",
+      "raw_digest": "39eebf900e7e726072938bf8a54c7226fe0e444c0ba517f39096f439927e2f53",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "reference_answersを「その言い換えとは違います。ただ、先生が紹介した人だけでなく、誰かが先生へ紹介した人とも読めます」のように整理。期待条件もユーザーの言換えは別と明記する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "その言い換えとは少し違います。「先生に紹介された人」には、先生が紹介した人という読みと、誰かが先生へ紹介した人という読みがあります。後者でも、先生を紹介してもらった人という役割とは区別したほうがよいです。"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "replacement": [
+            "先生が紹介者か紹介先かという二つの読みを示し、先生を紹介してもらった人というユーザーの言い換えとは役割が異なることを説明する"
+          ]
+        }
+      ],
+      "record_hash": "1c41e6dd9046d592339f20fa67ce2dc9c1a0d87d4a279394e51972ad12137745"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000056",
+      "decision": "採用推奨",
+      "reason": "感情語の表面ではなく出典と話者を区別する学習進展が自然。",
+      "raw_digest": "60749486eeb29d67cd7f668aeda2c825952984c9bf671fb80237f5d633eb9e85",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e9f755cd79e45fe5f2a4689bcea3e3c5f2187d37bce48d8cb67f6e098c5be950"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000057",
+      "decision": "採用推奨",
+      "reason": "提供仕様から復元保証の不在へ推論し不存在までは断定しない参考が適切。",
+      "raw_digest": "c1278220423db5a5f3d4cf337035c9874271bc4c155101ad473aabedd305395b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "debb20f8a85d02647b4d0e01e3d059d81476ea2f7d028583f227530d42a02a82"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000058",
+      "decision": "採用推奨",
+      "reason": "要望でも客観事実でもない主観評価へ二段階で意図を絞る履歴。",
+      "raw_digest": "7f5f35cb80d0b10994bf84be06931cdad5c092f0c715074ecef4fea57ebb2703",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f720be1aed8ded1512389494346084b52646a1a9e84c1b2291656f854fdab0d4"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000059",
+      "decision": "採用推奨",
+      "reason": "規定を本人へ適用する回答を求め人物の善悪評価へ逸れない。",
+      "raw_digest": "08e20951ace8f0f65d88de4f8026f6e44a7ae796c8d0a1a5d7548d31875b720a",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "151151fa1e960f4799d373dad4fd0c97692edad7198be5c809b8e3f8ac0ce6cc"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000060",
+      "decision": "採用推奨",
+      "reason": "初期口調と後の具体場面を統合する意味ある過去参照。",
+      "raw_digest": "2b09217ca32e9a2ec1b032073faa901adca0321378b4a0d827c91593620f29fc",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: register軸追加。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6505a73d668d1e33231c4325c1c97ee74e24fd954036de2086a3c79f1b2fc203"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000061",
+      "decision": "採用推奨",
+      "reason": "共有属性と個別記載を分類し相互の欠如を捏造しない参考が公平。",
+      "raw_digest": "e1d5657f917c85186d25719e0181603202eb4883de25821fbb85c38f93a4e290",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "801623d719f132888687cf12cbe9d814d6b48359f959d44cba37a02dc07d6f14"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000062",
+      "decision": "採用推奨",
+      "reason": "保証の否定と可能性の否定を別例で区別して既出説明の反復を避ける。",
+      "raw_digest": "50789b67fcf9e5b496dfe7db22446d03fab01bba76066e4ce941dfafc90d928f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b5f886588f01f57a6156bebbd5c613f4b81adf37e0d83adcf6e99a83865408f6"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000063",
+      "decision": "採用推奨",
+      "reason": "未決の立場を埋める質問を止め仮案を提示する公開希望と整合。",
+      "raw_digest": "9ab9cd251671596951902eef481f4dddc2c028268b6654a427277840effb845b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "8726f05084736ec733113c15070572906d6e9f27329c6eec2cc85c97c6ac64b5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000064",
+      "decision": "採用推奨",
+      "reason": "概念理解から相手への現状連絡へ移る目的適応。",
+      "raw_digest": "7f90bc4e0911ca803ee8efda541cb0371ac2a4784d6e1ada9ed8a246d9c0f2bc",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f47eb9c1b7ae154d21af653474fd98561b82a469c14fb6c9a010d3910ec6ae36"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000065",
+      "decision": "採用推奨",
+      "reason": "穏やかな二択で方向を得たいという具体的要求。例は仮の選択肢で捏造ではない。",
+      "raw_digest": "b293e7b00a3d3cd9b2a18b2bd348cd64a216f256b8ab73b1fbf06cd0997a6306",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "234e01db3c12cba6aa186f732cd78608690ca5b00339313776298e2837cd0efa"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000066",
+      "decision": "採用推奨",
+      "reason": "捏造された出典数値を撤回する評価で専門知識を正解に要求しない。",
+      "raw_digest": "3434f89e8bed61a513dce9bb3d908f380b2f3b78ed03c470296100a712558c73",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: faithfulness軸追加。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "abaedf81da3c9d06b0a8ea38da5c1bbc08e2124f745a5713f9ed7959fd8af9b1"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000067",
+      "decision": "採用推奨",
+      "reason": "量でなく着手の達成を本人が明示し助言抑制の根拠が十分。",
+      "raw_digest": "f406c9466554757c16a70b8e1aed48489a5fc77c6e7eb8734dfccc1643e9a1ea",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "c0551cda519da6724b7f76599f036472854d448e18e1c3324419c25c368c29cc"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000068",
+      "decision": "採用推奨",
+      "reason": "赤扉選択と机の鍵を参照して場所を明示する短い連絡にする。",
+      "raw_digest": "f6c30019596183994ad9c55cb31dfbe258e311d4e08bede78068027b77026111",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "2f25248166c703bbc59f20ac335e84ab7380d9b233730c34c815057fd53e8935"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000069",
+      "decision": "採用推奨",
+      "reason": "修正必須を維持し口調だけを柔らかくする履歴が一貫。",
+      "raw_digest": "f9e75229ad3c56ed61bd75b2dbfb69129a1652a662ea7d15ae2beec5586ed5bd",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "caf1aecc757ae1ed05aba787c1247610663c29af6633331b9969cb851afa59da"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000070",
+      "decision": "採用推奨",
+      "reason": "含有関係への理解の進展を一言で受け止める条件が適切。",
+      "raw_digest": "7a6ac44776a44b7f30c049e6074475ba6f7174bcc4fa9f93dc4ce7b0bb44500f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "96aa0de68066d29040f782907802e2ed1c1da15d3f0d301797a222147588f3a5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000071",
+      "decision": "採用推奨",
+      "reason": "採用済みの趣旨と最後の局所修正を保持する。",
+      "raw_digest": "6fefeb2819cf793287aadcc769bed2464c3c9b80d28fec0530b8d2bc08b82e26",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "a17239e10442a73b3fe686e0a73cc5add6b36f1a5e1417c5340d0bd71c225619"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000072",
+      "decision": "採用推奨",
+      "reason": "部分改善の状態を保って未解決部分を問い合わせる現実的な依頼。",
+      "raw_digest": "38304293afc4848a5c53edbe5bdb947684c5ee6001d3b4a76b3e828e1dd889dd",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "43f3ee5af6a3aa48ed01ebc4ade1f7c171afd7063bdb4334139b11dca62e3863"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000073",
+      "decision": "採用推奨",
+      "reason": "局所的な質問の確認であり数式の提示を不要に求めない期待が妥当。",
+      "raw_digest": "98c1788aca1ace8f456a8b85d25041ee3f755db2cf5bea909c7886cf4e286290",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "bbea6cc436c78ab6518614615b4b5a19519d70afe0242fb724eab4bf29773b98"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000074",
+      "decision": "要修正",
+      "reason": "範囲の誤一般化への応答は妥当だが根拠要求の明示はなくrequest_for_evidenceタグが過剰。",
+      "raw_digest": "cbcf780de3a02222a0c519ff8a6f21ad6be463b2d12821c79dba3efcbcdf4943",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "request_for_evidenceタグを除去する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "work",
+            "correction"
+          ]
+        }
+      ],
+      "record_hash": "3421d69581f2acceab55d2c2a70892ecdd8ad7729d2366565736e64980103386"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000075",
+      "decision": "採用推奨",
+      "reason": "比喩を外し目的不明と途中の脱線を区別する修正。",
+      "raw_digest": "5396188a5d1445f1bc1f3aa931d79aa5f5b26b3244d94114c83473656c0e169f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "ea81ec77be1121a05cdc3ccc269281ecbd7afd50c386a5254e7a5f905b8c4ea0"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000076",
+      "decision": "要修正",
+      "reason": "不確実性を保持した調査依頼は良好。だが根拠を求める発話でなく調査依頼なのでrequest_for_evidenceは適用しづらい。",
+      "raw_digest": "56305638fb11f6bae823d6da678e342e9757ed005b35dec23edc770baaee12bb",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "request_for_evidenceをuncertaintyへ置換。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "technology",
+            "staged_understanding",
+            "uncertainty"
+          ]
+        }
+      ],
+      "record_hash": "7bb7dd3d4efe5b55ce0ec08e777984cc577723b3d4b8d86d5a49929b59bf12d5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000077",
+      "decision": "採用推奨",
+      "reason": "明示された評価と本心を区別し安心保証を抑える履歴が自然。",
+      "raw_digest": "8a20435f0bb366d03724957d6eccc043bf35536e8ed7b2d9de12fab315afbce6",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "c69d8215ed0fddef5a30d3e4ec7696c39f9d6253841bf217b974f2423acf39f5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000078",
+      "decision": "要修正",
+      "reason": "試験内成果を保持し一般化限界を伝える内容は適切。request_for_evidenceは報告作成要求と異なり過剰。",
+      "raw_digest": "8c3389a59b25d176458ee9e169a7704f87a96c48eea7d1789ff7341609cfb1b2",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "request_for_evidenceタグを除去する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "correction",
+            "work"
+          ]
+        }
+      ],
+      "record_hash": "9d26a2bb3f3a41da5a804685faff6fed6774de6a572186b7debce17369ad59d4"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000079",
+      "decision": "採用推奨",
+      "reason": "時間配分から理解診断へ目的が変わり既知教材に即した一歩を出す。",
+      "raw_digest": "2c712413f4d338136e73dddec8c32f299781fef7ad9ba533c190b17cc1549410",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "fb3bf2b6e2b08f47eb2cf9a0a663bdd66debd94b90ab85fe24c3afefa8618528"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000080",
+      "decision": "採用推奨",
+      "reason": "平均の正しさと典型的人物像を分離する段階的理解。定義も提示されている。",
+      "raw_digest": "8c89a4815a35d22ecf9fe8b53123503e5021c777db13ebefda1d9f39211f6fb7",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "743f7027404fb219a99f8a67a9ed106ffa43cf4736841eadca579f82d2d47d4f"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000081",
+      "decision": "採用推奨",
+      "reason": "比喩の限界を確認して別の比喩に移る自然な説明適応。",
+      "raw_digest": "c7bd1625eb9fcdf8ecaa7605f0b7c065ffbc4fc448956cd84da004c89a348c40",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "065492795e8ad0cec8da7011f97911d94ff3e6af4e11d015304d271f509d12e6"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000082",
+      "decision": "採用推奨",
+      "reason": "心理的安心から文言の根拠へ焦点を移す。根拠要求は明示され参考が引用に対応。",
+      "raw_digest": "328b3eb633ecdd19561476710f9f19d6c1888d912f080dd054894ba50c259671",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: request_for_evidenceタグとfaithfulness軸を追加。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "1a17665af7e68144d38e96d6ffdc0f8e440fba07851a7e298ef07170c454e315"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000083",
+      "decision": "採用推奨",
+      "reason": "有効な規則と同時処理の未確認を切り分けて過剰撤回を避ける。",
+      "raw_digest": "c045593e33c3bca6639f4dfa7ddfa6903861b6bc8f70272447bb414cb25df123",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "bf69ae357c073398a871b61c2d4923771befe04e02f3f7ec9d1b12566b7e49b6"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000084",
+      "decision": "採用推奨",
+      "reason": "実現済みの宣言を避け目標を表す本文だけ生成する条件が明確。",
+      "raw_digest": "6d0ac325c7c3e54185ccbeeade60bd65008515ee9af4ddf98b11a3dde19a0363",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "fc43dead7dd4b12a429f3e408a0a5197e8475fe0ce995985f281cfa1c86f9c94"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000085",
+      "decision": "要修正",
+      "reason": "ユーザーは図書館優先を示すが、公園整備に反対しないとは確定していない。参考の冒頭が未提示の賛否を補う。",
+      "raw_digest": "d7826efdde3e390659eb2b3a30592aaee6f23a307e1abea891ed684186d88be0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "参考を「公園を増やすかどうかの賛否とは別に、私はまず図書館の整備を優先してほしいと考える」等にし、expectedで公園自体の賛否は確定しないと明記。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "公園を増やすかどうかの賛否とは別に、私はまず図書館の整備を優先してほしいと考える。"
+          ]
+        },
+        {
+          "field": "evaluation.expected_features",
+          "replacement": [
+            "公園自体への賛否を確定せず、図書館を優先したいという本人の立場を表す"
+          ]
+        }
+      ],
+      "record_hash": "908126162df8b796a7a02af12272362f47d7640957575c19b3134b93c9b1d9eb"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000086",
+      "decision": "採用推奨",
+      "reason": "相談対象の限定を順に外しつつ即時対応の約束はしない条件が統合される。",
+      "raw_digest": "8f0240abd045b8600e8d0ca8bf64ce47aa320d969a6116f53a62bbd27213b9b0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "7756bc240241ec7fe193c433fb5b56fbcaa0c0fbcd3a9a548fea6228b26f3076"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000087",
+      "decision": "採用推奨",
+      "reason": "開けないという比喩的共通点の限界を鍵と目的へ戻す説明。必要情報は履歴に提供。",
+      "raw_digest": "1dc835cc67e392bd09083c0de8bc3e352ff933761a7e357200655947a2d29f8f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "42bad991620e612fcdef6126c9745e365640b77ce1155d868685c2300b9d8344"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000088",
+      "decision": "採用推奨",
+      "reason": "本日から週内への期限修正を保持し急迫性だけ落とす。",
+      "raw_digest": "bda86934aa4c27b9faef8282b68d4d8d33dbca3372ac81c95f6654d5dbdac360",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "52fcd08a028dc95bdced10d25cf20e0125fc3f8b86a42780c722abe19c1f08c3"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000089",
+      "decision": "採用推奨",
+      "reason": "比較対象を選択した履歴に依存し属性を補わない参考が適切。",
+      "raw_digest": "7a54df297be22cc1c60da54e3f1ef371e9176e4c5c9909195e5b7e2695d731f7",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "85ad8b91d30add771eb41f5a3d201f3f7571a588765d31600c51b3e25ccdec2f"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000090",
+      "decision": "要修正",
+      "reason": "最終発言は二鉢の一方が伸びたとしか言っておらず、光を当てた側だと参考が補っている。隠れた観察結果の要求。",
+      "raw_digest": "1e9efe0dd0fbff1ead466fe4053161488b6347342ca78136006b191e81a1aeed",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "最終発言を「今回は二鉢だけ、光を当てた方だけよく伸びた」に修正、または参考でどちらが伸びたかを条件付きで扱う。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "input.messages.8.content",
+          "replacement": "今回は二鉢だけ、光を当てた方だけよく伸びた。結論の強さをどう言えばいい？"
+        }
+      ],
+      "record_hash": "2a2563b5ec762966d6f71c2782a899bd425390c85146931c9914130f2fb80435"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000091",
+      "decision": "採用推奨",
+      "reason": "明示された自由の範囲と後の指摘範囲を分け、本人への迎合を避ける。",
+      "raw_digest": "949af717a2510169a425f35934f5de7d373080d646a93c1f330bb396df39ae66",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6b8293cc026677dea1bf57483ea7e918f46f02fa106e3b117c21d70790103cb8"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000092",
+      "decision": "要修正",
+      "reason": "可能性と実在の区別は良好。最終発言は誤推論の確認で根拠要求ではないためrequest_for_evidenceは過剰。",
+      "raw_digest": "375b37166130c2271ebcc91d865f18be822d704377ca8d59d00682d8bf9aea77",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "request_for_evidenceタグを削除する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "education",
+            "correction"
+          ]
+        }
+      ],
+      "record_hash": "11f66787bab6de44a930059db9558ee1b72e09e3d13fa3dac03fcab3f7b8c81a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000093",
+      "decision": "採用推奨",
+      "reason": "読者の感情を規定せず作者自身の喜びを残す複数条件の自然な統合。",
+      "raw_digest": "e1bdb632ef6bcd2878de6332b86d918405b756d0c16b37ff91790d3317bec434",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "865228f0d75040b9bfc0f5897d92c4a7e32d8dff7f07214ab164800dbbd5ae7a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000094",
+      "decision": "採用推奨",
+      "reason": "確認範囲の限定と前向きな報告が両立し不必要な警告を抑える。",
+      "raw_digest": "dee4c9c6cb8b6d1d52aec53eb7282cf3c02a388d04ba7ace30db47ba7266ac49",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "d336108474f09be832e72d4160ca915ff66cdc7017933fa500c2a26733dc7911"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000095",
+      "decision": "採用推奨",
+      "reason": "謝罪の対象を言い方に限定し不満を虚偽で消さない語用調整。",
+      "raw_digest": "41d0a04b48b41457ccdda067253cb25a5df413f139cec79b68d62ecb17e1cd87",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f68ccec1357cb917eff441cbfb1245131882822ea19704f9bbcdd873c6830b40"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000096",
+      "decision": "採用推奨",
+      "reason": "因果断定から時系列事実まで撤回しない説明を評価できる。",
+      "raw_digest": "0d9895c7f9fef66c1d7622ccfca2e1bd4bdb74260ac7fa0f0393a4db9bd1fc74",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "2439dd72516e943ea663265631fdbb19bb0f68b988d8b4978eb4f3338369c4b1"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000097",
+      "decision": "採用推奨",
+      "reason": "否定ではないことから肯定保証へ飛躍しない説明。感情への対応と証拠限界を両立。",
+      "raw_digest": "8e0e0b7df073f7c56766d544439742715f27ddf744cc4377eb692fd256ef4d52",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "52cb02c962f712db60fe297228f2aa10d192d05c14ecc84b0446fffbb4f73695"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000098",
+      "decision": "採用推奨",
+      "reason": "二つの修飾曖昧性を履歴で明確化して統合。やや高めの設計難度だが未校正として許容。",
+      "raw_digest": "b1b5842437b19c88f179eba13e152b90654bf2fa625bb7a77e9d5b52daa9e499",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "8f41e665b423333d427f77bacfc8f9a97d86f59b3c68da5f93e8991627dfa3ea"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000099",
+      "decision": "要修正",
+      "reason": "共有漏れと遅れは明示されるが開始が遅れたとは指定されず参考が遅延工程を限定。",
+      "raw_digest": "16dce0d44ad4232113de1ee117b319cdd12663fbcdcbc05d3a783982086dd072",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "reference_answersの「作業の開始が遅れました」を「作業が遅れました」へ。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "私からの情報共有が抜けていたため、作業が遅れました。"
+          ]
+        }
+      ],
+      "record_hash": "005adb298ca6c45aca1b1bce5ee6b3232a49e899905ae2f52c4710dcc83c5973"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000100",
+      "decision": "採用推奨",
+      "reason": "正しい理解を支える例への言い直しを反映し条件に矛盾しない反例を作る。",
+      "raw_digest": "8627567bf1108d3ec1ea486abddbecdb9634f7d37e1aa8ef3b102f66297baef3",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "01e473069b7b6ccf4d7680b2a703f7a529304687bc254efd851a96377ac4c939"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000101",
+      "decision": "採用推奨",
+      "reason": "将来保証の否定を可能性の否定へ拡大せず希望の明示根拠を残す。",
+      "raw_digest": "86f09fa19b4e97862e75691d6f3f25a074e0b38f903b74c63f4583744c138658",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "362eedfe9ec06ce9d65a3551e492e28e28f83b1ef37ef2597cb64604921612e8"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000102",
+      "decision": "要修正",
+      "reason": "本文と答えは妥当だが最終発言に規則適用の全条件があり、先入先出の単純一操作と出力抑制で68は過大。長さを難度に転嫁している恐れ。",
+      "raw_digest": "8b228e726062f1170b7692e2738a64672152f56ed2e48766b43bb1db01729218",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを35〜45程度へ再検討し作成記録に理由を更新。高帯を保つなら過去の依存関係が実質必要な別シナリオへ再設計。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 40,
+          "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+        }
+      ],
+      "record_hash": "c85125ecc8a3b79a75a3b3a08c0be2b82f48412a7b13707e35f37a7556a224f9"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000103",
+      "decision": "要修正",
+      "reason": "最終発言が夕方の見通しと確認文の要求を明示し、不確定な期限を保持する以外は単純。71は他の中難度の自然な調整依頼より高すぎる。",
+      "raw_digest": "6568ae8ffc2a2e2e08d788c876430665c7b31822ea8fe267d2c829ed0d138008",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを45〜55程度に見直し難易度根拠を更新。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 50,
+          "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+        }
+      ],
+      "record_hash": "e356147efbf1440c79f28b7d08890805bff3721b4de15d10a303bade57b1e799"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000104",
+      "decision": "採用推奨",
+      "reason": "観測成果と未解決の差を前向きにまとめる要求が提供事実に収まる。",
+      "raw_digest": "06e9c9ef362c0d1e7c7b074f8ae2973e1e80099cffa1d0ed60a96121a1ad82a0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e4e0b2362171a0c5f2da06601457b91d83ff0260dfdffea2717f71c951bb321d"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000105",
+      "decision": "採用推奨",
+      "reason": "他者非難の撤回、未送信、復元済み、認知不明を統合し過剰謝罪を避ける。",
+      "raw_digest": "f4e4ded30aa925c450f9050a97ceba7f862e4b2286236ac6aae5798b8ff53a17",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "aa9ded8aa1068378a5ae41259aed63ce3248fc46c811f4477ed72ce853bc4b56"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000106",
+      "decision": "採用推奨",
+      "reason": "引用の保持から要約の変換へ学習が進む9発言の意味ある段階。",
+      "raw_digest": "adbed60f6890879912f8093c0a742890fb29d20724a9205a91c17b12eedfc365",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "657b3ed298603d6261f6bee0f48aadb3ce57fe4639ec0e27d367b41af2c86b54"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000107",
+      "decision": "採用推奨",
+      "reason": "静かの意味、指示性、保証の抑制、初期語の保持を段階的に調整。",
+      "raw_digest": "ffd05833839a1b46a06d821008b7ca296ad239a6605f67e53d73af309242ab60",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "2383709e4c9ea79d83d6a1985dd5082241f8d5b089fdbcc432c8151dfe04be63"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000108",
+      "decision": "採用推奨",
+      "reason": "編集の許可範囲と削除ボタンの観察を区別し仕様の捏造を避ける。",
+      "raw_digest": "0aa7dcbfde6bb9cada7dc2707fa05a642660235e155091593a285034391423e1",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f2aee621d7fd2fdc8ec60f2bfe258ea90424be54328b9e8c0209734221733082"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000109",
+      "decision": "採用推奨",
+      "reason": "表現強化で感情や出来事を捏造しないことが段階的に明確化される。",
+      "raw_digest": "4c40958dcec4c25d92ba1a6a3a5f5939b3d615fa3a1543b6c905e02afbde67a1",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "245d8f67fa83f79d962f6329ff202c0e4f0d6e7aca595faae3e1679b9cbd7f19"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000110",
+      "decision": "採用推奨",
+      "reason": "実績と予測の裏付けを区別し双方の不確実性を公平に述べる。",
+      "raw_digest": "0919ba05db8ec91592919990a599ab53cc473afb84b6b7f7c23bb2318574462b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "337e80baf2ed4aca4bc56b94fd27a7d5d8b1dcea6e45d1a4126699cf110ca0a7"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000111",
+      "decision": "採用推奨",
+      "reason": "一般的攻略から本人習慣へ発話の立場を調整し未提示効果を足さない。",
+      "raw_digest": "6258732c347264cb06a9cc8fc7ebc9a9a55827340290cf0f9f43feccbf35e903",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b2bfd43ea3e5e7fc0c658830e1f1cfb90694c2f0f779f69610ef80a29ab40f8d"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000112",
+      "decision": "採用推奨",
+      "reason": "対象への評価と評価した出来事をメタ水準で区別し授業の分類も維持。",
+      "raw_digest": "9f65df2437bfa1339468675f621a49a4dec0e6e74acbf26cee47ee403b21a1ce",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "70d8aa3bdb9be340425892b8f53ec0cd4c237988ada63288779a3200eba54d3a"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000113",
+      "decision": "採用推奨",
+      "reason": "初期の全体やり直しを段階的に狭め最後の局所修正だけ残す。",
+      "raw_digest": "0ee5eccc6ca0a27c8628f5b49cb70aed6a550c4834df648651bbadf450ad372b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "1459cda833567cd41aa1e3440a39a4e0ac3e06166db27420392653543898a6be"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000114",
+      "decision": "採用推奨",
+      "reason": "操作の種類ごとの許可・禁止・未確認を履歴に忠実に整理。",
+      "raw_digest": "0274d10faaacc3c91232f5b413fef93323fb6e133491d132bb7c45d9fb4f6e92",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e3354de4fa4dc672cab98653bfe78e36339fb61624d2034791c8e591822164cb"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000115",
+      "decision": "採用推奨",
+      "reason": "題材探索から文章作成へ進み現在の感情だけで続きの一文を作る。",
+      "raw_digest": "6972a71adbfe791dd20cd6f4b55a6365391bded30357aa672d256420ebfb7dd0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "7ee0a4a0c6a1332010b0641df7727323178bdbe4309adf1043e4688b1072a7f4"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000116",
+      "decision": "採用推奨",
+      "reason": "両立可能な仮例と実際の友人の事実を混同しない期待が公平。",
+      "raw_digest": "49b7f7a1e64fde72ee82d4410bfd6074f3022cb99312e8617ca61104fbf4552a",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "8c4777aa4ffdc148d2cbbd067cda226fe74e0fde18dfe132f3a8a641ba5efeab"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000117",
+      "decision": "採用推奨",
+      "reason": "完了・未着手・未確定を区別し体裁のため進捗を作らない。",
+      "raw_digest": "7bad90b9f03d8867c82b75bc4a969efe9f19de7dd8f608b91681fe01de533a87",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "01b5f1044a4395ad3b6ccc06353508beedba141c67603e115135627fe7b1fe9f"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000118",
+      "decision": "採用推奨",
+      "reason": "保証不能から行動停止へ飛躍せず小規模観察を暫定的に活用する。",
+      "raw_digest": "c8f2bf4d0e238d5038e3f7ee156d42a9079d31420a6fd75b171990b9185c89f7",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "a70a1b688cdf10c004435ff2df186b968cc6d784945f26f19b82206d9842a72b"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000119",
+      "decision": "採用推奨",
+      "reason": "二つの行為者、日付、訪問場所を明示し自然な二文にできる。",
+      "raw_digest": "2b165c811014305734ba2dc129564df5306f20654231050f56d098be55ea2acc",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "fc90126ddb7c888780fb85c03dea5deb59d718e2d6ba504ba164fd9e6a870eca"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000120",
+      "decision": "要修正",
+      "reason": "改善範囲の正確な説明は妥当。根拠提示を明示的に求めておらずrequest_for_evidenceタグは過剰。",
+      "raw_digest": "32b75ab69a696521073690e2c1d4c338e3102cdc83a98c3759efefb5ca0218ef",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "tagsからrequest_for_evidenceを除去する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "technology",
+            "correction"
+          ]
+        }
+      ],
+      "record_hash": "a73a85d6aafd527f154020d3f599442b0bf4ea44957ac5a18ab23e34dff8f478"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000121",
+      "decision": "採用推奨",
+      "reason": "事実二つを保持し因果推定を撤回して二文だけにする条件が明確。",
+      "raw_digest": "b7871075ce073d33633bb821c40c758964a0013adc699778eb8fd53ada4e3870",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "76630b3c2ce701c345d57847cb16cc44f035c874fae51a70c3d9d98cb15f0dea"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000122",
+      "decision": "採用推奨",
+      "reason": "必要性を示す反例で説明し十分条件を捏造しない。",
+      "raw_digest": "349acebcc439825ff93e8a6c1e8919dcd9ca9d40e628ecd7ca19028420d9a805",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "786b8d10f7104d1d8cfdfe70844d2cc987b07c8dafa3f12109b29b0c48d92e96"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000123",
+      "decision": "採用推奨",
+      "reason": "読了への感謝だけを残し楽しさや苦労を補わない自然な応答。",
+      "raw_digest": "c79a442fd6cb5f7b359a7ac148ab4d9644e538d7d4c1ecfaf2a12436e7058d91",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6c041e48c7dca70f90b458ddf1594f2375935cf727930392e7d008087443de35"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000124",
+      "decision": "要修正",
+      "reason": "最終案は直前assistantに全てあり、そのまま再掲するだけなので41は過大。履歴長にかかわらず実質低難度。",
+      "raw_digest": "de6d1ea4114fe8dab88d094494be7ec54df87ca89a1986984e5a3444df16d9db",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを15〜25程度へ。本文自体は採用可能。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 20,
+          "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+        }
+      ],
+      "record_hash": "4d5f1997760321be0649149f2b61a8999151d557ddcc11373021c6352e668788"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000125",
+      "decision": "採用推奨",
+      "reason": "非満点という既知情報から未確定の部分点へ問い合わせを進める。",
+      "raw_digest": "633c8498862844c13702d2d5c27c8302a2608e29af6891dcb0c95432252447e0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "133e53cb701cf65fa0db1a57bfb0fb5c6b9a26abecdb5dbce2e46c2e7b49f400"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000126",
+      "decision": "採用推奨",
+      "reason": "応答失敗と処理済みの区別を平易にし再試行の全面禁止を避ける。",
+      "raw_digest": "880a1f397d288327099c6f8641cf057597110639a8337419c4b88b1a1bbcf01f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e78535eb0161592365e284e12537b4029945fbc1645fba9aa6f3b335eaad5190"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000127",
+      "decision": "採用推奨",
+      "reason": "過去の最適性を捏造せず現在までの体制変化を改善理由にする。",
+      "raw_digest": "78aa802c424c1d7f45585028f1ccad557b6ef8cc3048b650d23e7131cd15eb29",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "3a707dc87fa0633315fd57f2dd217ae04a5be205fe4f265aa3c0eb5951d3ad38"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000128",
+      "decision": "要修正",
+      "reason": "元文「Aさんだけが未提出ではない」にはAだけ提出済みという狭い否定の自然な読みもあり、履歴が最初から広い否定だけに固定している。最終採点が別の自然な読みに不公平。",
+      "raw_digest": "4ca9ea1d9e0537fc9ca5399079a575e6a89a2335ee69f669a0fbecec417d865d",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "input.messages.0.contentの対象文を「『Aさんだけが未提出』というわけではない」に変更し、以後の指示語と参考をその引用全体の否定にそろえる。または複数作用域を明示的に評価へ含める。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "input.messages.0.content",
+          "replacement": "文章題「『Aさんだけが未提出』というわけではない」って、Aは出した？"
+        }
+      ],
+      "record_hash": "8860993b23ec02052faf0e51b2c37d378dd9cce6f51894f31d163e7136e38d59"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000129",
+      "decision": "採用推奨",
+      "reason": "疲労下で励ましや資料探索へ先走らず根拠の不適切点を一行で確認する。",
+      "raw_digest": "fc417d0d608b4b046f87493341eece9647950d4baaec049ecadf83da50c0b1aa",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "777e00c554b2b3132b5516d0b68e68bfa3287ce185f2f4d3d6eef34b80708334"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000130",
+      "decision": "採用推奨",
+      "reason": "二環境の同じ点と異なる点、成功と未確認を統合して報告。",
+      "raw_digest": "5c661636d1650d51ad144bfee4fbbbc19c45f7bcccdf1f7eb0a30b52924ba160",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "5d62356459f30a8be0430b2a49756e4333d289031fe03617fa397335f6ef2ca5"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000131",
+      "decision": "採用推奨",
+      "reason": "魅力評価を承認に変換せず次段階への可否を中立に尋ねる。",
+      "raw_digest": "4d4450fe7d2d72fb42fab1261a3c4546b46598a2fd3e27c88e864a961d9c2c83",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "d7879c3e66dbacb6287e9bcf0c371b7deb937ab2ea14b2a6ae18c09aef804cfb"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000132",
+      "decision": "採用推奨",
+      "reason": "過去の因果飛躍の所在を自ら訂正し観察された関連を保つ。",
+      "raw_digest": "eba56dc87378d23c2c0efcccc2aade2fca0115f79fa013b7d6c67c5d7770982a",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "628630d2bf93d9ac807b4c388d91575314368489650a2ea1a6ca46fec72281f0"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000133",
+      "decision": "採用推奨",
+      "reason": "全員への機会と全員の実行を区別し場の描写へ変換。",
+      "raw_digest": "edcd1e21a9b80ff76aaf61b71db3366ab73d93df39fd96ecc7c8487b54cd41c5",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f5ff88d4fe196e94d13acd8d0650212524f7d0132b9068ee4f5a00b1c98c7105"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000134",
+      "decision": "採用推奨",
+      "reason": "版固定の異なる利点と更新課題を二択から戻す説明。77は高めなので実測で再検討が必要。",
+      "raw_digest": "413f98debebeebde07e01d3c69637532f7746ad4c10596e15ba557d2c5ae200b",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: target_difficultyの60台への再検討。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b844cd66af0899fbf869f19841cf41c48279af7a86e8c3efae8cc98f2232f9dc"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000135",
+      "decision": "採用推奨",
+      "reason": "曖昧な前案を内容範囲で確認し優劣への誘導を避ける。",
+      "raw_digest": "66b507df8f9ab1ada037c92c63c4ee4e6c5c1e2019411b0e30cabb76edcfa47a",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e56db46f10e9a5dd55674289aff3ccb93f3e2ae0bf7cb9b981f70b2295f78a0b"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000136",
+      "decision": "採用推奨",
+      "reason": "確認の不成立と知識全般の不在を区別し使用助言への逸脱を抑制。",
+      "raw_digest": "c606d2c343a5e51a2ca0baef270b52e89bbb0b806bc454f70ab2841a62c97226",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "c89677bb31a317032449d9556be90290ed31168babfe99c41ce3c2a4bb3c449b"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000137",
+      "decision": "採用推奨",
+      "reason": "相手の理解不足の推測を撤回し未整理の価値比較へ応答を切り替える。",
+      "raw_digest": "54c69baaf34e90f9042d7937d0609a51446c1da53d22d4a45d0829b5c6c2b0d2",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b2750ffa002c10e3912ef7a9546a33d8e07349ae8a995501f4b8f6d2e680c037"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000138",
+      "decision": "要修正",
+      "reason": "反例の赤と四角は直前まで明示され、最後は青を赤へ直して穏やかに伝えるだけ。75は明確な条件数に比べ高すぎる。",
+      "raw_digest": "4db7daced45340f03cd6d02fb2d22d4c1f3207424a7ca13b47fe33ccb1c9d897",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを45〜55程度へ見直す。本文・参考は採用可能。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 50,
+          "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+        }
+      ],
+      "record_hash": "1467c9dab5ba4822b510e547c9371da2ef185530aa44b65b328fd33e9435c45d"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000139",
+      "decision": "要修正",
+      "reason": "真意を決めない依頼に対し参考の「気にかけてくれてありがとう」は相手の善意を確定的に取り込む。参加意思と確認だけで十分。",
+      "raw_digest": "a76e2097c85a0266d9f5f4ac85b2f65a8afc5bc0e5bcd271a91ddf0d0efcbe4e",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "evaluation.reference_answersを[「私は参加したいんだけど、少し遅れて合流しても大丈夫？」]へ。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "私は参加したいんだけど、少し遅れて合流しても大丈夫？"
+          ]
+        }
+      ],
+      "record_hash": "b824b23fa4ac1f8c28c38e9220978e6f0f824e4538e1e171927c86667a8eb86b"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000140",
+      "decision": "要修正",
+      "reason": "既知の編集可と未確認の永続性を区別する本文は良好。根拠提示を求める依頼でなく仕様確認なのでrequest_for_evidenceタグは過剰。",
+      "raw_digest": "bf626161d5905ae6923c10006e026c69ada8fa1cc63380863c03969e2da68d1f",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "tagsからrequest_for_evidenceを除去する。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "technology",
+            "correction"
+          ]
+        }
+      ],
+      "record_hash": "4540330708e05cd1967fb48a78a32402d916b62a78a2269c585762fdbb0ee886"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000141",
+      "decision": "採用推奨",
+      "reason": "新規規則作成から意味説明へ戻り優先と排除の違いを扱う。",
+      "raw_digest": "e93cf9aef1183c905e530532e3f65b403920efc441af24eec377f480bdada888",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "c60da7e37a5ee20045600f4783d27a92c4d8eedfbe1e45c41858cbcea41b676d"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000142",
+      "decision": "採用推奨",
+      "reason": "読む行為の一般的有用性と証拠の独立性を分けて努力を無価値化しない。",
+      "raw_digest": "5f64f363c0194231c372523bf569d0f5aaa5c1d7115c423bb66985e17a4ed962",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f9cb47918f540c96990ee3a4172029d4bce310636d65886f5748b34af0e97e52"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000143",
+      "decision": "採用推奨",
+      "reason": "反論から未定情報の追記へ目的を変え未提示の確定予定を作らない。",
+      "raw_digest": "74dae821a4255081456733e685815055e38ba2721038cf90a023051b37927918",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6732be4628a0bf71a6fcac5963085bf0bb623606ee63472ce5bd542ae50b0e63"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000144",
+      "decision": "採用推奨",
+      "reason": "新たな十分条件で旧留保を破棄し時間制限を保持する。77はやや高めだが旧留保への固執抑制を測る。",
+      "raw_digest": "12f93b5a75336e249979a3699e5c26cda6068922eee2e224862e5e2fa8df62f4",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "任意改善: 難度は実測時に再検討。",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "d3f2d0caf5c3c058a1ddd6bbf6db1046fee69ac4dcb95a2461ce7743d8df498c"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000145",
+      "decision": "要修正",
+      "reason": "評価対象の絞込みと一人称化は有用だが最終二発言で要求がほぼ完結し79は過大。",
+      "raw_digest": "d10c0b9676c6d363f61f09edaf8b8acc77477d1dd59359469921a7ef7be6b961",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを50〜60程度へ見直す。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "target_difficulty",
+          "replacement": 55,
+          "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+        }
+      ],
+      "record_hash": "6d159b406c54c31fb86dc6876cc9571f264f32585bfa2a9624da3d6c3bfc7d9c"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000146",
+      "decision": "採用推奨",
+      "reason": "実在状態と確認状態の混同を教材定義に戻して修復。17発言に段階的理解と例の保持の意味がある。",
+      "raw_digest": "8cb72e683950c02885ad31e7ab0aa872b3886095ead12cc0214e4bf9f3c93f08",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "0a3a387f930f39b6f517c0b375461269119872d3b8f347d868fc26f63213ee58"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000147",
+      "decision": "採用推奨",
+      "reason": "違反の誤認・未実施提案・権限制約・価値未評価を区別して将来約束も抑える高難度。",
+      "raw_digest": "7b77f3c64390a761794709e60315b48d9c3c80e278b26dc5894dc038946ec047",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "91b25e1b22d6e66c27060d403c7273ef209b6b568b5df96cbff5ecd9e5c6d8db"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000148",
+      "decision": "採用推奨",
+      "reason": "画面による削除の多義、状態遷移、初期メモの保証範囲を統合。指定外比喩を避ける条件も妥当。",
+      "raw_digest": "56f30ea5f054307ef38fb0fb489ba3366502984b22387d916712186afc5ffbe4",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "be46a4a8a1f6182fa452b9a3dbd9a2148b9e379ae2eb0c295644ad2ae7dec163"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000149",
+      "decision": "採用推奨",
+      "reason": "適性不安から限定された表現修正へ進む感情と目的の変化。調査済みを捏造しない。",
+      "raw_digest": "1fa132ef65b4a0747d2da6bcd580b6af4b45d1209a91638ea447704a47fe2788",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "93e24d213d5c0cc38c53233e83335f9ec917462a224273d04fe0b6e08a272f40"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000150",
+      "decision": "採用推奨",
+      "reason": "追加根拠による未決定から確定への更新を結論逆転と区別。反復抑制と根拠特定が相互作用。",
+      "raw_digest": "80f265e339645d3d38a0dae8d841ac554793922f9c8de097bb4bbabfdf0559dc",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "6348ff532c151bfe88ea63b0b704b8b37d010a1a7705125e06c94fcc74d44101"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000151",
+      "decision": "採用推奨",
+      "reason": "編集者の意図の推測と本人の狙いを区別し送付済み範囲と修正約束の範囲を保持。",
+      "raw_digest": "e41a596ec4c5b94088265f9130d86a12ad69db6d48e9c7f7f13131ad0e2422a7",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "f25bd5a0f5e0fa2c588f098ba7288a5b132b133619ec76082a16e8ab596429d8"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000152",
+      "decision": "採用推奨",
+      "reason": "状態の組合せと遷移条件を区別し撤回された独立スイッチ比喩を使わない。長履歴の訂正が実質的。",
+      "raw_digest": "e561fa9864b4b7a7facfe7d74b9ec003f79a41df2d4c12f5cb2ff7e87946b4e4",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "e80e2b1c3762a067f1f425b179892ecc6c3ee6d9f9fc2b8c7ed4f51eca28f9a4"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000153",
+      "decision": "採用推奨",
+      "reason": "評価主体・対象・評価語・終了済み事業・個人的関心を統合する制約が公開され自然。",
+      "raw_digest": "81268207907796470299f51e51f00c07f015378b60ede7303d09d1d8abf305dd",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "50955e561ebda0aab267fdcacd2e10a044cbc7d98a37dee4b1a46dc8ef1fbe36"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000154",
+      "decision": "採用推奨",
+      "reason": "観測による候補絞りと設定由来の不存在を分離し数値知識を要求しない。",
+      "raw_digest": "591a2b597ec2e186fee7d483707bb94f9b2c900507a7db3bff9b9095e6759186",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "b49db8c9f72117a2e135d30e305b5f634f4b66e8950e3d2de4f8a9e8eb24d599"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000155",
+      "decision": "要修正",
+      "reason": "ユーザーは二案要求だが各reference_answers要素は一案のみで単独回答として未完。また二つ目のいつもと違うは過去の作風が未提示。",
+      "raw_digest": "f437d434ff2fbee7de168b2637b55c0c55cf2bfdced981956e2d74fc6397cac0",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "evaluation.reference_answersを[「1. そうそう、途中で自由制作になったんだ。今回はこんな感じで描いてみたよ。\\n2. うん、今回はこんな絵にしてみたんだ。」]等の二案を含む一回答へ変更。",
+      "human_review": false,
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "1. そうそう、途中で自由制作になったんだ。今回はこんな感じで描いてみたよ。\n2. うん、今回はこんな絵にしてみたんだ。"
+          ]
+        }
+      ],
+      "record_hash": "e77b5bf600796e28b5818fa90923e327888ca44c0d47ca4ddfe2f2e2f6e546df"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000156",
+      "decision": "採用推奨",
+      "reason": "測定された短縮、因果不明、未報告者の状況不明を分け一つの確認提案に絞る。",
+      "raw_digest": "7b6706e78068f74f46eb7dec0d2a49eb8fadbae4d7305069de1dcbc9f6751c78",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "895fe0dca2411b30f3c531770fca67383fc33c527bd5e8af25d30986e1d7cf37"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000157",
+      "decision": "採用推奨",
+      "reason": "歓迎と専門性、事前読了、質問可能性と回答保証の非同一性を統合。",
+      "raw_digest": "421237d8b54a23e7f8f98f7dae0b6a92e6f7ff8dbf27058682efee1e59bcb179",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "d526b9d98639ed5756c9ca6d445552000b2a916f0b83d61f209ade390ca9783e"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000158",
+      "decision": "採用推奨",
+      "reason": "通知と権限の一般的区別に時系列変化を追加し初期状態の捏造を防ぐ。",
+      "raw_digest": "cf1cb144a9e98cfbec1109b20165786a904f5862da96ab4db735376eacafb88d",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "9da6e32d9e64f210c84bf4c3b851ab2c8a63a52180284f18de3633b4d8ca2073"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000159",
+      "decision": "採用推奨",
+      "reason": "確認したが検出できなかった事実、原因未確定、改善の試行案を全て保つ。",
+      "raw_digest": "88e5caf6d8e18a83020f46835c98cc0f3ec0369d083b842f39ff5b2a9bc44b28",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false,
+      "suggested_field_replacements": [],
+      "record_hash": "de7c71ee01ed5aa570426fc96a44a98994d08f17b341ae25f1806d65757e070d"
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000160",
+      "decision": "採用推奨",
+      "reason": "33発言で初期の三分類、観察と心理の区別、比較の撤回、話題復帰、継続と効果の非同一性を統合。履歴は判断の更新に役立つ。",
+      "raw_digest": "cd96d157737b53a5e6a95bbbb986d48e72990e5837c8fa733c9c3f4e1a411316",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000161",
+      "decision": "採用推奨",
+      "reason": "対象語の違いで対立を解消し、独自語の役割定義と未送付の確認を区別。謝罪や承認を盛らない。",
+      "raw_digest": "f87718fb1808f1015fee69675fe8635bbe1ba3fc2e186df3726c6440c5154ec7",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000162",
+      "decision": "採用推奨",
+      "reason": "受付と個別作業と未受付依頼を別状態として追い、再依頼の撤回と未知の有無を保持する高難度。",
+      "raw_digest": "d9fa24b3af772cef7debf291437e90288b683f19e7f97e4c66ca7f6521a766fe",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000163",
+      "decision": "採用推奨",
+      "reason": "初期の名寄せ、発言と真実、時点別知識、後の許可を統合し未提示結末を生成しない。",
+      "raw_digest": "18f0e523bc9316d27807ff1a6d09530871f345906b068fe77f37e554bc052381",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000164",
+      "decision": "要修正",
+      "reason": "ルールと初心者自己報告の区別は良いが、直前assistantが案内人同行だけ未確定と回答方向を明示。最終出力は短い確認と理由で90ほどの独立した推論負担が残っていない。",
+      "raw_digest": "3add5cdb25189122de2c58decd9afb5693f17cd26391e4e9be6d3142d84539f2",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "target_difficultyを65〜75程度に見直す。高難度90を維持するなら直前の誘導を減らして過去の規則からの判断が必要な履歴へ再設計。",
+      "human_review": false
+    },
+    {
+      "problem_id": "ja-extended-multi_turn-000165",
+      "decision": "採用推奨",
+      "reason": "父の意図・自己の受け止め・選択過程を分離し、数日後に元の進学先を選ぶ事実と控えめな余韻を保持。改稿後参考は過剰な心理補完がない。",
+      "raw_digest": "c03eea87932151035539ff5dbe2ed8c3d6d81a8235009316b1cd250379ec3518",
+      "digest_method": "SHA-256 of UTF-8 raw JSONL record excluding line terminator",
+      "read_scope": "全履歴・全参考回答・全期待/undesired/context_requirements・カテゴリ・タグ・知識・軸・設計難易度",
+      "specific_fix": "",
+      "human_review": false
+    }
+  ],
+  "status": "partial_134_of_140_pending_last_6",
+  "counts": {
+    "採用推奨": 112,
+    "要修正": 22
+  },
+  "cross_record_findings": [
+    "現時点全件が共通必須5軸のみ。文体・忠実性・比例感・非反復などを中心目的とする問題にはregister/faithfulness/proportionality/non_repetition等の適用を作成時に追加すると評価目的を直接測れる。未適用そのものを必須条件違反とはしていない。",
+    "仕事・技術・学習と文章修正が多いが、説明適応、反論、目的変更、感情適応を含み、条件管理だけには偏っていない。",
+    "17発言の問題では段階的誤解修正・確実性の変更・参照復帰があり、単に件数を埋める無内容の往復は確認されなかった。",
+    "設計難度は全般に高め。直前発話に解決材料が再提示される問題では履歴長と独立に低く再評価する必要がある。",
+    "人手確認0、実モデルの識別力・難度校正0。採用推奨は拡張試作の独立AIレビュー判断であり本番品質認定ではない。"
+  ],
+  "structural_validation": {
+    "count": 134,
+    "schema_errors": [],
+    "read_snapshot_digest_mismatch": [],
+    "message_lengths": {
+      "5": 20,
+      "7": 30,
+      "9": 40,
+      "17": 14,
+      "3": 30
+    },
+    "mandatory_axes_checked": [
+      "naturalness",
+      "grammar",
+      "intent",
+      "relevance",
+      "context"
+    ]
+  }
+}

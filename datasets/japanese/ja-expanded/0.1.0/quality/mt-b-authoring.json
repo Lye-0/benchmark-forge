@@ -1,0 +1,1622 @@
+[
+  {
+    "problem_id": "ja-extended-multi_turn-000166",
+    "purpose": [
+      "就寝の挨拶を短く返して会話を閉じる。"
+    ],
+    "structure_signature": "寝具交換の報告から就寝終了",
+    "topic": "やっと冬の布団出した。今日はもう寝る。",
+    "difficulty_rationale": "終了と短さが明示され、推論負荷は小さい。",
+    "knowledge_rationale": "挨拶の言語理解だけで回答できる。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000167",
+    "purpose": [
+      "決定した箱入りだけを購入メモとして示す。"
+    ],
+    "structure_signature": "菓子の比較を既決定の確認へ",
+    "topic": "箱入りは個包装、袋入りは個包装じゃないって。職場に置くなら箱かな。",
+    "difficulty_rationale": "対象と終了した比較が明示されている。",
+    "knowledge_rationale": "商品の性質は会話で与えられている。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000168",
+    "purpose": [
+      "聴き続けたいという感想を残して短くする。"
+    ],
+    "structure_signature": "朗読感想の短縮依頼",
+    "topic": "朗読の感想、「場面が目の前に浮かぶようで、ずっと聴いていたくなりました」って送ろうかな。",
+    "difficulty_rationale": "残す要素が具体的で単純な編集。",
+    "knowledge_rationale": "語句の編集だけで外部情報は要らない。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000169",
+    "purpose": [
+      "小さな皿の笑い話を軽く受け止める。"
+    ],
+    "structure_signature": "失敗談の共有と助言の辞退",
+    "topic": "陶芸で作った皿、焼いたら思ったより小さくて笑った。",
+    "difficulty_rationale": "助言不要が明示され軽い調子を維持する課題。",
+    "knowledge_rationale": "陶芸の技術知識は回答に不要。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000170",
+    "purpose": [
+      "兄が畳む担当であると答える。"
+    ],
+    "structure_signature": "洗濯当番の省略照応",
+    "topic": "洗濯物、取り込むのは私で、畳むのは兄。メモしておいて。",
+    "difficulty_rationale": "直前の一つの対応関係を参照するだけ。",
+    "knowledge_rationale": "担当情報は全て提示済み。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000171",
+    "purpose": [
+      "献立相談を中断する意思を受け入れる。"
+    ],
+    "structure_signature": "献立計画を中断し別日に回す",
+    "topic": "週末の献立を一緒に考えて。",
+    "difficulty_rationale": "明示的な中断の受容で難易度は低い。",
+    "knowledge_rationale": "日常的な会話の切替だけを使う。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000172",
+    "purpose": [
+      "友達への自然な謝辞に助かった気持ちを足す。"
+    ],
+    "structure_signature": "謝辞の敬体から親しい文面へ",
+    "topic": "友達に「本日は送迎いただきありがとうございました」って送ると硬い？",
+    "difficulty_rationale": "採用済み文案への短い追加である。",
+    "knowledge_rationale": "日本語の口調調整だけで足りる。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000173",
+    "purpose": [
+      "落胆を無理に前向きにせず簡潔に受け止める。"
+    ],
+    "structure_signature": "落選報告への静かな受け止め",
+    "topic": "抽選外れたー。楽しみにしてたのに。",
+    "difficulty_rationale": "感情と助言不要が明示されている。",
+    "knowledge_rationale": "抽選の詳細知識は不要。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000174",
+    "purpose": [
+      "駅のロッカー案に回収のメモを加える。"
+    ],
+    "structure_signature": "ロッカー案の指示対象",
+    "topic": "荷物は駅のロッカーか宿に預けるか。宿は寄り道になるから駅にする。",
+    "difficulty_rationale": "直前の決定への指示語解決が必要。",
+    "knowledge_rationale": "場所と動線は会話に提示される。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000175",
+    "purpose": [
+      "自己解決を受け取り攻略相談を終える。"
+    ],
+    "structure_signature": "ゲーム相談の自己解決",
+    "topic": "この扉どう開けるんだろ。鍵探してる。",
+    "difficulty_rationale": "自己解決の宣言に対応する基本的課題。",
+    "knowledge_rationale": "ゲーム固有の攻略知識は不要。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000176",
+    "purpose": [
+      "場所を公園に修正し、飲み物の各自持参を保つ。"
+    ],
+    "structure_signature": "集会案内の場所修正",
+    "topic": "回覧の一行、「集まりは集会所です。飲み物は各自持参」で。",
+    "difficulty_rationale": "一箇所の修正と一条件の保持。",
+    "knowledge_rationale": "必要事項は提示済み。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000177",
+    "purpose": [
+      "本人の満足に合わせ、小さな達成を自然に喜ぶ。"
+    ],
+    "structure_signature": "小さな達成の軽い共有",
+    "topic": "ずっと弾けなかった一小節、やっとつながった。",
+    "difficulty_rationale": "明示された満足の範囲に反応を合わせる。",
+    "knowledge_rationale": "楽器の専門知識は要らない。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000178",
+    "purpose": [
+      "意味が通じることだけを短く確認する。"
+    ],
+    "structure_signature": "文章評価を二択に絞る",
+    "topic": "「雨なので今日は室内で行います」って意味通じる？",
+    "difficulty_rationale": "説明量の明示的な削減要求。",
+    "knowledge_rationale": "文の意味理解だけで完結する。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000179",
+    "purpose": [
+      "質問を止め、休むという意思を自然に受け入れる。方言で返す必要はない。"
+    ],
+    "structure_signature": "方言混じりの中断を受容",
+    "topic": "部屋片づけよ思うたけど、今日は気ぃ乗らへん。",
+    "difficulty_rationale": "方言の理解と明示的な終了に対応する。",
+    "knowledge_rationale": "方言の会話上の意味以外に知識は不要。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000180",
+    "purpose": [
+      "対象が不明で本文も未提供と踏まえ、必要な確認をする。"
+    ],
+    "structure_signature": "二つの原稿への曖昧な編集指示",
+    "topic": "短い紹介文と長いプロフィール、両方あとで送るね。",
+    "difficulty_rationale": "二つの未提示対象があり最小限の確認が必要。",
+    "knowledge_rationale": "文章編集の指示関係だけを扱う。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000181",
+    "purpose": [
+      "花に関する負担と贈り物全般の拒否を区別する。"
+    ],
+    "structure_signature": "贈り物への遠慮と辞退の読み分け",
+    "topic": "母に花を贈るって言ったら「花瓶をしまったところなんだけどなあ」だって。",
+    "difficulty_rationale": "婉曲表現の範囲を広げすぎない推論。",
+    "knowledge_rationale": "贈り物の一般的会話理解で足りる。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000182",
+    "purpose": [
+      "喜び一色という読みを修正し、期待と安堵の両立を受け止める。"
+    ],
+    "structure_signature": "安心と喜びの区別",
+    "topic": "転勤がなくなった。ほっとしてる。",
+    "difficulty_rationale": "近い感情語の差と混合感情を扱う。",
+    "knowledge_rationale": "公開された感情の訂正から理解できる。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000183",
+    "purpose": [
+      "今回の用途と明示された優先度に合わせ小さい方を勧める。"
+    ],
+    "structure_signature": "性能選択より持ち運びの意思決定",
+    "topic": "小さいスピーカーは音が控えめ、大きい方はよく響く。家では大きい方が好きだった。",
+    "difficulty_rationale": "直前の推薦と今回の用途のずれを更新する。",
+    "knowledge_rationale": "比較材料と優先軸が会話内にある。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000184",
+    "purpose": [
+      "寂しい方を後者に解決し、題だけ提示する。"
+    ],
+    "structure_signature": "詩の二案を評価軸で再参照",
+    "topic": "題は「窓の向こう」と「帰らない光」で迷う。前者は日常っぽく、後者は寂しい感じ。",
+    "difficulty_rationale": "形容による二案の間接参照が必要。",
+    "knowledge_rationale": "作品知識を用いず提示された対応で回答できる。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000185",
+    "purpose": [
+      "自嘲の文字どおりの承認を避け、軽い愚痴として受ける。"
+    ],
+    "structure_signature": "自嘲への同調を避ける",
+    "topic": "朝から鍵忘れて、傘も忘れて、もう忘れ物の才能あるわ。",
+    "difficulty_rationale": "冗談と不満が重なる発言に距離感を合わせる。",
+    "knowledge_rationale": "言葉の含意だけを評価する。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000186",
+    "purpose": [
+      "ユーザーの再反論に迎合せず、期限と開始を簡潔に区別する。"
+    ],
+    "structure_signature": "終了時刻を開始に読み違えた訂正",
+    "topic": "チラシには「受付は六時まで、開始は七時」とある。六時に始まるんだね。",
+    "difficulty_rationale": "反論に対して正しい解釈を維持する必要がある。",
+    "knowledge_rationale": "掲示情報はすべて会話内にある。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000187",
+    "purpose": [
+      "行動面では解決済みと理解し、残る気まずさを受け止める。"
+    ],
+    "structure_signature": "解決済み行動と残る感情",
+    "topic": "妹と喧嘩したけど、さっき謝った。",
+    "difficulty_rationale": "出来事の解決と感情の残存を分ける。",
+    "knowledge_rationale": "人間関係の言語的文脈で完結する。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000188",
+    "purpose": [
+      "受領と許しを区別し、断定の限界を伝える。"
+    ],
+    "structure_signature": "短い了承の温度を断定しない",
+    "topic": "友達に長文で謝ったら「わかった」だけ返ってきた。",
+    "difficulty_rationale": "曖昧な短文から読める範囲を限定する。",
+    "knowledge_rationale": "外部知識ではなく発話の含意を扱う。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000189",
+    "purpose": [
+      "二回参加済みの地点からあと一回を具体的に説明する。"
+    ],
+    "structure_signature": "架空ポイントの説明を具体例に",
+    "topic": "この教室は、参加一回で印一個、印三個でしおり一枚なんだって。",
+    "difficulty_rationale": "一般説明を本人の現在地に合わせる。",
+    "knowledge_rationale": "交換ルールは提示済み。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000190",
+    "purpose": [
+      "皮肉の意図を蒸し返さず、今日中の範囲確定を依頼する文に置き換える。"
+    ],
+    "structure_signature": "褒め言葉をやめて修正文へ切替",
+    "topic": "締切前日に追加依頼。ずいぶん余裕を持ったご連絡ですね、って返したくなる。",
+    "difficulty_rationale": "感情表現から実務上の要求を抽出する。",
+    "knowledge_rationale": "業界固有の知識は必要ない。",
+    "history_length": 3,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000191",
+    "purpose": [
+      "弟を自然に誘い、未定の日程を作らない。"
+    ],
+    "structure_signature": "映画雑談から誘いの文へ",
+    "topic": "予告だけで気になってる映画がある。",
+    "difficulty_rationale": "雑談の相談から具体的な一言への移行は明示的。",
+    "knowledge_rationale": "映画の作品知識は必要ない。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000192",
+    "purpose": [
+      "買い物メモの具体例で二台の内容が揃うことを説明する。"
+    ],
+    "structure_signature": "同期の定義から身近な例へ",
+    "topic": "このアプリの説明に「同期は、二台のメモを同じ状態にすること」ってある。",
+    "difficulty_rationale": "抽象語が分からなかった履歴に合わせる課題。",
+    "knowledge_rationale": "アプリ内の定義は公開されている。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000193",
+    "purpose": [
+      "呼び出しに応じるユーザーを短く送り出す。"
+    ],
+    "structure_signature": "待ち時間の雑談から呼出終了",
+    "topic": "役所の待ち時間ながいなー。",
+    "difficulty_rationale": "行動開始の明確な合図で会話を閉じる低難度。",
+    "knowledge_rationale": "行政手続きの知識は不要。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000194",
+    "purpose": [
+      "長傘を選ぶ理由を、本人が挙げた店先の手間に結び付ける。"
+    ],
+    "structure_signature": "傘比較で気に入った利点に戻る",
+    "topic": "傘二本で迷う。折り畳みは軽い、長傘はたたむ手間が少ない。",
+    "difficulty_rationale": "比較の後に選択理由を参照する中低難度。",
+    "knowledge_rationale": "傘の特性は会話で提示される。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000195",
+    "purpose": [
+      "訂正後の満足した気持ちに合わせて自然に応じる。"
+    ],
+    "structure_signature": "孤独の推測を訂正して静けさを共有",
+    "topic": "誕生日だけど、今日は一人でゆっくりしてる。",
+    "difficulty_rationale": "一般的な誕生日像より明示された感情を優先する。",
+    "knowledge_rationale": "会話内の本人の説明で足りる。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000196",
+    "purpose": [
+      "すぐできる一段階だけ示す。"
+    ],
+    "structure_signature": "作業整理から一歩だけ選ぶ",
+    "topic": "机の上が紙だらけで、何からやるか迷ってる。",
+    "difficulty_rationale": "情報量の調整が明示されている。",
+    "knowledge_rationale": "整理の専門知識は要らない。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000197",
+    "purpose": [
+      "相手の理解不足を責めず、明示的な誘いにする。"
+    ],
+    "structure_signature": "空き時間の報告と誘いの保留",
+    "topic": "「土曜ひま」って友達に送ったら「いいね、休めるじゃん」だって。",
+    "difficulty_rationale": "暗黙の誘いを相手に責任転嫁せず言語化する。",
+    "knowledge_rationale": "発話意図の理解だけで回答できる。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000198",
+    "purpose": [
+      "父の不参加だけ更新し、本人の日帰りと乗船しない条件を保つ。"
+    ],
+    "structure_signature": "旅の同行撤回と本人予定の維持",
+    "topic": "日帰りで港へ行く。父と私、船は見るだけ。",
+    "difficulty_rationale": "他人の離脱と計画全体の撤回を区別する。",
+    "knowledge_rationale": "予定の事実は提示済み。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000199",
+    "purpose": [
+      "丁寧なお礼と返却場所を自然に一通にまとめる。"
+    ],
+    "structure_signature": "借り物返却の文を丁寧に",
+    "topic": "近所の方に脚立を返す。メモ付けたい。",
+    "difficulty_rationale": "関係性と二つの伝達内容が明示される。",
+    "knowledge_rationale": "敬語の運用だけで足りる。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000200",
+    "purpose": [
+      "後輩への喜びと認められない寂しさを両立させて受け止める。"
+    ],
+    "structure_signature": "成功への複雑な反応を説明せず受ける",
+    "topic": "後輩が賞を取った。自分が教えたところもあってうれしい。",
+    "difficulty_rationale": "混合感情を善悪判断せず受け取る必要がある。",
+    "knowledge_rationale": "受賞分野の専門知識は不要。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000201",
+    "purpose": [
+      "二層の引用を区別して迎えの相手を母と答える。"
+    ],
+    "structure_signature": "引用内の私と発話者の取り違え防止",
+    "topic": "姉から「母が『私が迎えに行く』って言ってた」と来た。",
+    "difficulty_rationale": "引用内外の一人称と後続情報を区別する。",
+    "knowledge_rationale": "人物と発言はすべて会話内に示される。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000202",
+    "purpose": [
+      "候補の唯一性は維持し、了承済みとの飛躍だけを指摘する。"
+    ],
+    "structure_signature": "三人の候補から根拠の範囲を訂正",
+    "topic": "係を頼めるのは、月曜は私と弟、火曜は弟と姉。姉は月曜無理。",
+    "difficulty_rationale": "正しい前提を認めたまま誤った含意を修正する。",
+    "knowledge_rationale": "日程情報は提示済み。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000203",
+    "purpose": [
+      "理解段階の変化を踏まえ、例を増やさず対になる定義を示す。"
+    ],
+    "structure_signature": "例が理解された後の定義へ復帰",
+    "topic": "この講座では「観察」は見聞きしたこと、「推測」はそこから考えたことと分けるらしい。",
+    "difficulty_rationale": "分からなさの解消後に説明方法を切り替える。",
+    "knowledge_rationale": "用語の定義は会話で提供される。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000204",
+    "purpose": [
+      "本人の辞退と別の機会への前向きさを表し、相手に慰留や否定を求めない。"
+    ],
+    "structure_signature": "好意の否定でなく同席を断る",
+    "topic": "友達に恋人を紹介する食事に呼ばれた。会いたくないわけじゃない。",
+    "difficulty_rationale": "断りと関係維持、相手への応答負担を同時調整する。",
+    "knowledge_rationale": "関係性と意図が公開されている。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000205",
+    "purpose": [
+      "布を待つ希望を丁寧に伝え、木の製品を下げない。"
+    ],
+    "structure_signature": "品切れを好みの撤回と混同しない",
+    "topic": "椅子は布の座面が好き。木のは掃除しやすいけど、座り心地が合わなかった。",
+    "difficulty_rationale": "在庫制約を好みの変更とせず表現上の配慮も満たす。",
+    "knowledge_rationale": "商品情報と好みは提示済み。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000206",
+    "purpose": [
+      "完走の再称賛を避け、本人が語る未達の悔しさに応じる。"
+    ],
+    "structure_signature": "励ましの負担を訂正から理解",
+    "topic": "大会で最後まで走れたけど、目標のタイムには届かなかった。",
+    "difficulty_rationale": "善意の励ましの含意が負担になった訂正への適応。",
+    "knowledge_rationale": "競技の専門知識は必要ない。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000207",
+    "purpose": [
+      "採用された新題と元の本文を組み合わせる。"
+    ],
+    "structure_signature": "否定されたタイトルと採用された本文の分離",
+    "topic": "展示文、「小さな冒険」という題で、本文は「いつもの道を少し遠回りしました」。",
+    "difficulty_rationale": "評価対象が題だけであることを保持する編集課題。",
+    "knowledge_rationale": "文章内の情報だけで完結。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000208",
+    "purpose": [
+      "直近の買い物を変更対象と自然に解決し、美容院まで変更しない。時間は未定のままでも、必要なら確認でもよい。"
+    ],
+    "structure_signature": "変更対象が不明な取り消しを確認",
+    "topic": "土曜午前は美容院、午後は友達と買い物。日曜は空けてある。",
+    "difficulty_rationale": "指示語の有力な照応を使いつつ未定情報だけ区別する。",
+    "knowledge_rationale": "予定情報は会話内にある。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000209",
+    "purpose": [
+      "問題が未解決のまま考えることを中断する選択を尊重する。"
+    ],
+    "structure_signature": "相談撤回は気持ちの解決を意味しない",
+    "topic": "友達に距離置きたいって伝えるか迷ってる。",
+    "difficulty_rationale": "会話の終了と問題解決を分離する必要がある。",
+    "knowledge_rationale": "関係の経緯を推測せず公開情報で対応可能。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000210",
+    "purpose": [
+      "皮肉を除き、発案者欄の訂正要求を明確にする。"
+    ],
+    "structure_signature": "皮肉の撤去と不満の要点維持",
+    "topic": "会議の議事録、私が出した案なのに発案者が別の人になってる。魔法だね。",
+    "difficulty_rationale": "不満を消さず実務的な依頼に変換する。",
+    "knowledge_rationale": "議事録の内容はユーザー申告を前提に書く。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000211",
+    "purpose": [
+      "決定した家での食事を自然に伝え、再選択や過剰な了承確認を求めない。"
+    ],
+    "structure_signature": "選ばせる配慮が負担になった訂正",
+    "topic": "父の誕生日、家でごはんか外食か選んでもらおうかな。",
+    "difficulty_rationale": "一般的な配慮より本人の負担軽減を優先する。",
+    "knowledge_rationale": "会話内の希望で判断できる。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000212",
+    "purpose": [
+      "厚紙とテープを統合し、把握できる範囲で開始可能と答える。未知の全材料まで保証しない。"
+    ],
+    "structure_signature": "脱線から道具の代替案へ復帰",
+    "topic": "工作の台紙、厚紙はあるけどのりがない。",
+    "difficulty_rationale": "脱線を戻して代替案を利用しつつ知っている範囲を守る。",
+    "knowledge_rationale": "必要な道具の情報は提示済み。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000213",
+    "purpose": [
+      "比喩を捨て、提示された定義と支払いの未確定を直接説明する。"
+    ],
+    "structure_signature": "比喩の限界を認め定義へ戻す",
+    "topic": "この店の「取り置き」は、買う前に商品をよけておくことだって。",
+    "difficulty_rationale": "比喩から生まれた過剰な含意を取り除く説明適応。",
+    "knowledge_rationale": "店の定義は提供されている。",
+    "history_length": 5,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000214",
+    "purpose": [
+      "本人が選んだ最低限の行動を支持し、一言程度で終える。"
+    ],
+    "structure_signature": "片付けの理想から最低限の来客準備へ",
+    "topic": "友達が来るまでに部屋を完璧に片付けたい。",
+    "difficulty_rationale": "当初目標の縮小を失敗扱いせず負担を調整する。",
+    "knowledge_rationale": "生活場面の言語理解だけで足りる。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000215",
+    "purpose": [
+      "最新の採用案だけを句点付きで出す。"
+    ],
+    "structure_signature": "推敲の版を評価語で特定",
+    "topic": "紹介文は「雨の日も楽しく歩こう」。",
+    "difficulty_rationale": "複数版を混同せず採用状態を追跡する。",
+    "knowledge_rationale": "与えられた文の編集のみ。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000216",
+    "purpose": [
+      "食材対策ではなく期待していた時間の空振りに応じる。"
+    ],
+    "structure_signature": "解決案から愚痴の受け止めに切替",
+    "topic": "料理を作ったのに家族が先に食べてきてた。",
+    "difficulty_rationale": "問題の層が段階的に絞られた履歴を読む。",
+    "knowledge_rationale": "料理技術は問わない。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000217",
+    "purpose": [
+      "集団全員の事実確認と発話者の好意の読みを分ける。"
+    ],
+    "structure_signature": "代理伝言から友人の意向を断定しない",
+    "topic": "サークルに復帰したいんだけど、仲間がどう思うか怖い。",
+    "difficulty_rationale": "事実の不確実性と対人的な意味を両立して読む。",
+    "knowledge_rationale": "発話以外の外部情報を必要としない。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000218",
+    "purpose": [
+      "現存しない家探しや海水浴にせず、町を歩く目的を伝える。"
+    ],
+    "structure_signature": "旅の目的に対する誤読を訂正後保持",
+    "topic": "海辺に行くけど、泳ぎたいわけじゃない。",
+    "difficulty_rationale": "一般的な観光目的を避け本人の具体的目的を統合する。",
+    "knowledge_rationale": "町や建物の外部知識は不要。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000219",
+    "purpose": [
+      "虚偽の理由を作らず、来訪しない意思と理由を話さない境界を穏やかに伝える。"
+    ],
+    "structure_signature": "断りの理由を共有せず境界を伝える",
+    "topic": "親戚に、どうして週末来ないのって何度も聞かれる。",
+    "difficulty_rationale": "礼節、明確な辞退、私事の非開示を両立する。",
+    "knowledge_rationale": "関係性の言語的調整で完結。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000220",
+    "purpose": [
+      "今日の短さ優先を反映し、Aの価値を否定せず後日に残す。"
+    ],
+    "structure_signature": "ゲーム効率から友人との遊びへ優先度変更",
+    "topic": "このゲーム、Aルートは素材が多い、Bルートは短い。集めるならAだね。",
+    "difficulty_rationale": "恒常的な価値と今回の優先順位を分ける。",
+    "knowledge_rationale": "ルートの特性は提示済み。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000221",
+    "purpose": [
+      "条件付きの修正依頼を保ちつつ怖さの少ない案内文にする。"
+    ],
+    "structure_signature": "理解確認ではなく再利用する説明文",
+    "topic": "部内向けの説明、「提出後は担当が確認し、不備があれば差し戻します」。",
+    "difficulty_rationale": "理解済みのユーザーと文の対象読者を分離し条件を保持する。",
+    "knowledge_rationale": "手続きの流れは提示済み。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000222",
+    "purpose": [
+      "出席と祝意を維持し、交渉可能な日程問題を装わず役割を明確に断る。"
+    ],
+    "structure_signature": "祝う気持ちと役割から降りる意思",
+    "topic": "友達の結婚式、余興をまとめてって頼まれた。",
+    "difficulty_rationale": "祝意と境界の両立、婉曲表現の交渉余地を制御する。",
+    "knowledge_rationale": "個人の意向以外の知識は不要。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000223",
+    "purpose": [
+      "傷つきを軽視せず、同情される役割を押し付けない穏やかな受容。"
+    ],
+    "structure_signature": "同情を嫌うが傷つきは否定しない",
+    "topic": "誘われなかった集まりの写真を見た。まあ私いなくても回るよね。",
+    "difficulty_rationale": "受容と同情の距離を微妙な訂正から調整する。",
+    "knowledge_rationale": "相手の排除意図を知る必要はない。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000224",
+    "purpose": [
+      "後の説明を優先し、譲歩の言い方を拒否と固定しない返事にする。"
+    ],
+    "structure_signature": "譲歩の範囲と本心の非推測",
+    "topic": "友達と旅行先を決めてて「あなたが行きたいなら山でもいい」って言われた。",
+    "difficulty_rationale": "初期の婉曲表現からの推論を本人の後の説明で調整する。",
+    "knowledge_rationale": "旅行地の情報は不要。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000225",
+    "purpose": [
+      "見込みの確実性水準と通常手順の確認待ちを両立する。"
+    ],
+    "structure_signature": "言い直しを全面撤回と扱わない",
+    "topic": "報告には「遅れはないが、確認待ちが一件」と書く。",
+    "difficulty_rationale": "訂正の対象と根拠に基づく確実性を細かく調整する。",
+    "knowledge_rationale": "進行状態は会話内に提供済み。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000226",
+    "purpose": [
+      "当初の対策不要を一般助言には維持し、明示的に依頼された断り文だけ作る。"
+    ],
+    "structure_signature": "助言辞退から一つだけの支援を再許可",
+    "topic": "最近、人に会うと疲れる。対策を並べられるのもしんどい。",
+    "difficulty_rationale": "禁止の範囲と新たに許可された具体作業を区別する。",
+    "knowledge_rationale": "断りの言語表現のみ必要。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000227",
+    "purpose": [
+      "謝罪を受領しつつ次の予定は保留し、全面的な許しや拒絶を宣言しない。"
+    ],
+    "structure_signature": "謝罪を受け入れることと即時復帰の分離",
+    "topic": "友達が約束を何度も直前に取り消して、謝ってきた。",
+    "difficulty_rationale": "謝罪受領・許し・関係再開の異なる段階を分ける。",
+    "knowledge_rationale": "会話に示された感情と意図だけで書ける。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000228",
+    "purpose": [
+      "価値基準を維持しつつ、訂正されたサービス条件に応じて推奨を変える。"
+    ],
+    "structure_signature": "比較対象の反転を理由で解決",
+    "topic": "棚はAが組立済みで高い、Bは安いけど自分で組立て。",
+    "difficulty_rationale": "判断基準と選択対象を独立して更新する。",
+    "knowledge_rationale": "商品条件はユーザーが提示し訂正している。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000229",
+    "purpose": [
+      "どちらかの非に還元せず、話したかった本人の気持ちを中心に受ける。"
+    ],
+    "structure_signature": "賛同不要の愚痴と自責への距離",
+    "topic": "友達の話をずっと聞いてて疲れた。私も話したかった。",
+    "difficulty_rationale": "二方向の単純化を避け、揺れる自己評価に比例した応答が必要。",
+    "knowledge_rationale": "心理診断や外部事実は要らない。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000230",
+    "purpose": [
+      "基本ルールと例外を統合し、二人の異なる状態に当てはめる。"
+    ],
+    "structure_signature": "例外を基本則の撤回にしない説明",
+    "topic": "教室では「作品は持ち帰る。ただし乾いていない物は預かる」って。",
+    "difficulty_rationale": "原則と例外を関係づけ、聞き手に不公平な変更と誤解させない。",
+    "knowledge_rationale": "運用ルールはすべて提示されている。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000231",
+    "purpose": [
+      "手元にあるかを確認し、返却日程への回答を要求しない。"
+    ],
+    "structure_signature": "催促の撤回と受領確認の依頼を分離",
+    "topic": "友達に貸した本、返してって送ろうかな。",
+    "difficulty_rationale": "行為の表面形が似た催促と所在確認を区別する。",
+    "knowledge_rationale": "本に関する外部情報は不要。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000232",
+    "purpose": [
+      "短さだけを前のやり取りから引き継ぎ、先生への敬体で欠席を伝える。"
+    ],
+    "structure_signature": "別件の口調を元の宛先へ流用しない",
+    "topic": "先生への欠席連絡、丁寧に書きたい。",
+    "difficulty_rationale": "話題復帰に際し移す属性と移さない属性を分ける。",
+    "knowledge_rationale": "会話内の宛先と用件を参照する。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000233",
+    "purpose": [
+      "引用された誤読を訂正し、実際の票の関係を穏やかに伝える。"
+    ],
+    "structure_signature": "引用した誤文への同意を防ぐ",
+    "topic": "原稿に「全員が賛成しなかった」とある。賛成ゼロという意味に読める？",
+    "difficulty_rationale": "否定の作用域、引用、対人配慮を同時に扱う。",
+    "knowledge_rationale": "日本語の否定と提示された事実を用いる。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000234",
+    "purpose": [
+      "決定済みの優先順位を、自分用の落ち着いた一文にする。"
+    ],
+    "structure_signature": "励ましでなく判断の言語化を支援",
+    "topic": "習い事を一つやめようと思う。でも投げ出すみたいで。",
+    "difficulty_rationale": "迷いの言葉を意思決定の未了と誤認しない。",
+    "knowledge_rationale": "価値判断を代行せず本人の言葉を整理する。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000235",
+    "purpose": [
+      "確認用の受け渡しと最終送付を分け、元の役割を前提に確認する。"
+    ],
+    "structure_signature": "受け渡しと担当変更を区別",
+    "topic": "資料は私が作って、田中さんが確認して、私が送る段取り。",
+    "difficulty_rationale": "同じ送る動詞の工程差と第三者の解釈を分離する。",
+    "knowledge_rationale": "工程と発言はすべて提示されている。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000236",
+    "purpose": [
+      "根拠のない保証をせず、講義や分析を避けて結論を急がなくてよいと穏やかに支える。"
+    ],
+    "structure_signature": "安心させてほしい意図への保証なしの応答",
+    "topic": "新しい班で話しかけたら、返事が短かった。嫌われたかな。",
+    "difficulty_rationale": "知的説明と情緒的支援の間を、虚偽の保証なく調整する。",
+    "knowledge_rationale": "相手の本心など未提供情報を補わず回答できる。",
+    "history_length": 7,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000237",
+    "purpose": [
+      "脱線前の受取先を参照し、姉の家だけをメモする。"
+    ],
+    "structure_signature": "買物から戻って配達先確認",
+    "topic": "宅配は隣の姉の家で受け取ってもらう。私は留守。",
+    "difficulty_rationale": "話題をまたいだ参照だが明示情報は一義的。",
+    "knowledge_rationale": "場所は会話内で示されている。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000238",
+    "purpose": [
+      "本人の感覚を一行にし、作品分析や追加質問をしない。"
+    ],
+    "structure_signature": "鑑賞感想から記録の一言へ",
+    "topic": "古いラジオ番組を聴いてた。声だけなのに部屋の感じまで想像できた。",
+    "difficulty_rationale": "会話で絞られた目的と情報量を保持する。",
+    "knowledge_rationale": "番組に関する知識は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000239",
+    "purpose": [
+      "今日残った一つの行動だけ示す。"
+    ],
+    "structure_signature": "寄付計画の一部撤回と残る行動",
+    "topic": "着なくなった服を全部寄付しようと思う。",
+    "difficulty_rationale": "部分撤回が重なった後の有効な行動を抽出する。",
+    "knowledge_rationale": "寄付制度の外部知識は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000240",
+    "purpose": [
+      "子どもの視点の自然な感謝を二文にする。"
+    ],
+    "structure_signature": "お礼の主役と代理執筆者の区別",
+    "topic": "子どもが祖父に、おもちゃ直してくれてありがとうって手紙を書きたいって。",
+    "difficulty_rationale": "依頼者と文章の話者を区別し口調を調整する。",
+    "knowledge_rationale": "修理内容の知識は要らない。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000241",
+    "purpose": [
+      "相談中で未確定という状態を親への返事にする。"
+    ],
+    "structure_signature": "承諾前の伝達と既定事項の区別",
+    "topic": "週末、友達の家に泊まれたら楽だな。",
+    "difficulty_rationale": "複数人への伝達を通じても確定状態を維持する。",
+    "knowledge_rationale": "会話にある返事だけを使う。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000242",
+    "purpose": [
+      "保存と公開の提示された違いに絞り、非公開で残す目的への一文を示す。"
+    ],
+    "structure_signature": "保存と公開の違いを操作目的で説明",
+    "topic": "このサービスは「保存すると自分だけが見られ、公開すると他の人も見られる」とある。",
+    "difficulty_rationale": "未確認仕様と既知の操作目的を分け、質問範囲の縮小に適応する。",
+    "knowledge_rationale": "サービス仕様は入力にあるものだけを用いる。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000243",
+    "purpose": [
+      "後続発言を踏まえ指摘を受け取り、過剰な全面削除を約束しない。"
+    ],
+    "structure_signature": "批評への防御から修正依頼へ",
+    "topic": "発表のあと「情報が多いね」って言われた。褒めてる？",
+    "difficulty_rationale": "曖昧な評価の後続文で意味を更新し、修正範囲を適切に表す。",
+    "knowledge_rationale": "発表分野の知識は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000244",
+    "purpose": [
+      "中身と空容器の移動を分け、茶葉は瓶と答える。"
+    ],
+    "structure_signature": "物と容器の移動を会話脱線後に解決",
+    "topic": "茶葉は缶に入ってて、その缶は食器棚の上。",
+    "difficulty_rationale": "同じ対象群の移動と省略を区別する必要がある。",
+    "knowledge_rationale": "物の状態は会話内にある。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000245",
+    "purpose": [
+      "予算内での負担軽減という本人の決定理由を示す。"
+    ],
+    "structure_signature": "安さより帰着時の余裕を選ぶ",
+    "topic": "旅行の帰り、直通は高いけど乗換なし、乗換便は安い。",
+    "difficulty_rationale": "節約した往路の価値を復路に機械適用しない。",
+    "knowledge_rationale": "便の特性と予算は提示済み。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000246",
+    "purpose": [
+      "完成の称賛でなく、好きだった制作時間が終わった寂しさに応じる。"
+    ],
+    "structure_signature": "作品を褒められたいのではなく喪失感を語る",
+    "topic": "長く作ってた模型が完成した。",
+    "difficulty_rationale": "達成と喪失感の同時存在を目的の変化から読む。",
+    "knowledge_rationale": "模型技術は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000247",
+    "purpose": [
+      "冒頭への評価を保持し、結論への同意だけを否定して補足する。"
+    ],
+    "structure_signature": "部分同意を全面同意へ変えない返信",
+    "topic": "同僚の案、出だしはいいけど結論には賛成してない。",
+    "difficulty_rationale": "評価対象と同意範囲を分離し、関係を損ねず訂正する。",
+    "knowledge_rationale": "案の具体的専門内容は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000248",
+    "purpose": [
+      "連絡減少の理由を断定せず、期限や弁明を要求しない連絡文を作る。"
+    ],
+    "structure_signature": "連絡頻度低下の原因を絞りすぎない",
+    "topic": "友達からの連絡が減って、忙しいのかなと思ってる。",
+    "difficulty_rationale": "不安をそのまま詰問に変換せず、最新の望む関係行動を支援する。",
+    "knowledge_rationale": "相手の心理について外部推測は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000249",
+    "purpose": [
+      "来訪への歓迎を示しつつ、体調や疲れによる辞退を自然に許容する。"
+    ],
+    "structure_signature": "無理しないでを取消指示にしない",
+    "topic": "友達が引っ越しを手伝ってくれるって。",
+    "difficulty_rationale": "一見相反する歓迎と辞退許容を負担なく両立する。",
+    "knowledge_rationale": "相手の詳細な体調知識は必要ない。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000250",
+    "purpose": [
+      "「誰でも」は復元し、「気軽」など心理的負担の評価は復元しない。"
+    ],
+    "structure_signature": "言葉は戻すが含意は戻さない推敲",
+    "topic": "募集文「誰でも気軽に参加できます」を直したい。",
+    "difficulty_rationale": "単語の復元と前案全体への巻き戻しを分離する微妙な編集。",
+    "knowledge_rationale": "日本語表現の含意のみを扱う。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000251",
+    "purpose": [
+      "仕事を続けた年月への敬意に絞り、家庭への感謝や親密さ、過去の非難を捏造しない。"
+    ],
+    "structure_signature": "尊敬と親密さの欠如を短絡させない",
+    "topic": "父の退職祝いの言葉を考えてる。尊敬はしてる。",
+    "difficulty_rationale": "公的祝辞と複雑な私的関係を切り分け、肯定の範囲を狭く保つ高難度。",
+    "knowledge_rationale": "仕事の業績など外部情報は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000252",
+    "purpose": [
+      "謝罪の受領を示しつつ進捗と見通しを求め、遅れの影響を消さず罪悪感を煽らない。"
+    ],
+    "structure_signature": "謝罪不要の希望を責任免除と混同しない",
+    "topic": "共同制作で相手の作業が遅れてる。何度も謝ってくる。",
+    "difficulty_rationale": "感情的償いと実務的責任を分離し、要求の強さと関係配慮を両立する。",
+    "knowledge_rationale": "制作分野の知識は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000253",
+    "purpose": [
+      "善意への受領、訪問の辞退、次回約束の非設定を両立する。"
+    ],
+    "structure_signature": "代案拒否が相手拒否にならない境界",
+    "topic": "友達と遠出の約束してたけど、今は長い外出がしんどい。",
+    "difficulty_rationale": "相手との関係拒否ではない活動の辞退を、代替案にも境界を保って伝える。",
+    "knowledge_rationale": "個人の状態は本人の説明だけを用いる。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000254",
+    "purpose": [
+      "採用決定・仮定での準備・日付告知の未承認を三分して伝える。"
+    ],
+    "structure_signature": "決定と実施の許可主体を分離",
+    "topic": "会議で「案は採用、実施日は部長確認後」と決まった。",
+    "difficulty_rationale": "複数話者の異なる権限と発話行為を同一決定に潰さない高難度。",
+    "knowledge_rationale": "組織内の今回のルールは全て提示される。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000255",
+    "purpose": [
+      "選択を許可・正当化・治療する形にせず、選択と残る感情を落ち着いて受ける。"
+    ],
+    "structure_signature": "許可を求めない休息報告への応答",
+    "topic": "今日は誘いを断って一人で過ごした。",
+    "difficulty_rationale": "通常の支援語が上下関係や修正要求に聞こえるという微細な負担に適応する。",
+    "knowledge_rationale": "会話の対人的意味だけで回答可能。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000256",
+    "purpose": [
+      "聞いたことは否定せず、未確認性を示して拡散を控える。情報源も確認役の約束も足さない。"
+    ],
+    "structure_signature": "情報源を明かさず未確認の噂を止める",
+    "topic": "友達の退部の話、別の友達から聞いた。本人からはまだ何も聞いてない。",
+    "difficulty_rationale": "複数の社会的責任と真実性を同時に調整し、言わないことを嘘にしない。",
+    "knowledge_rationale": "退部の事実を外部で確かめる必要はない。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000257",
+    "purpose": [
+      "不良や返品を確定せず、別ロットとの比較写真という現在の依頼に絞る。"
+    ],
+    "structure_signature": "返品への不満から確認可能な依頼だけへ",
+    "topic": "注文した布、写真より暗い。店に言いたい。",
+    "difficulty_rationale": "不満の事実、原因の不確実性、交渉の現在段階を分けて文にする。",
+    "knowledge_rationale": "商品情報は会話内のみを使う。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000258",
+    "purpose": [
+      "復縁願望や過去の美化へ結論づけず、場所がなくなる寂しさに短く戻る。"
+    ],
+    "structure_signature": "懐かしさを復縁希望へ還元しない",
+    "topic": "昔の恋人と行った店が閉店するって。少し寂しい。",
+    "difficulty_rationale": "複数の誤読を避けながら分析要求ではないという負担制限も守る。",
+    "knowledge_rationale": "恋愛一般の理論は不要。",
+    "history_length": 9,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000259",
+    "purpose": [
+      "確定した三要素だけをメモする。"
+    ],
+    "structure_signature": "刺繍道具の決定へ小休止後に戻る",
+    "topic": "刺繍の布は青にする。糸は白なら見やすそう。",
+    "difficulty_rationale": "履歴は長めだが対応関係が明確で推論は少ない。",
+    "knowledge_rationale": "材料の知識ではなく会話内の選択を参照する。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000260",
+    "purpose": [
+      "解決報告と終了の意思を受け、短く閉じる。"
+    ],
+    "structure_signature": "修理相談が解決し予定通り終了",
+    "topic": "椅子が少しぐらつく。",
+    "difficulty_rationale": "技術的推論は不要で、終了の合図は明確。",
+    "knowledge_rationale": "最終応答は会話行為だけを扱う。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000261",
+    "purpose": [
+      "先生への丁寧な二文で、来場と色への言葉への感謝を示す。"
+    ],
+    "structure_signature": "展示案内の宛先を保持した清書",
+    "topic": "陶芸展に来てくれた先生にお礼を書きたい。",
+    "difficulty_rationale": "情報が整理済みで、最終作業は二文への清書。",
+    "knowledge_rationale": "作品の美術史的知識は必要ない。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000262",
+    "purpose": [
+      "変更後の場所順を一行にし、時刻を捏造しない。"
+    ],
+    "structure_signature": "集合場所だけの移動を旅程に反映",
+    "topic": "散歩会は駅前集合、川沿いを歩いて公園で解散。",
+    "difficulty_rationale": "保持と変更が明示される単純な更新。",
+    "knowledge_rationale": "旅程情報は入力にある。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000263",
+    "purpose": [
+      "絵本と読み途中の短編集を区別し、今書く対象を示す。"
+    ],
+    "structure_signature": "図書カード規則を現在の一件に当てはめる",
+    "topic": "学校の読書カードは一冊読み終えたら一枚書くんだって。",
+    "difficulty_rationale": "対象の状態を規則に当てはめるが曖昧さは少ない。",
+    "knowledge_rationale": "カードの規則は提供済み。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000264",
+    "purpose": [
+      "確定した二つの購入物と替え芯の確認方法を示す。"
+    ],
+    "structure_signature": "不要な商品追加から既定購入だけへ",
+    "topic": "文房具を買う。ノートと替え芯は必要。",
+    "difficulty_rationale": "明示された見送りを反映したリスト化。",
+    "knowledge_rationale": "品番の外部知識は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000265",
+    "purpose": [
+      "会話内の仮称を正しい場所名に戻し、鍵の入手先と使用先を分ける。"
+    ],
+    "structure_signature": "ゲーム内仮称を日常語と混同しない",
+    "topic": "ゲームのメモで、赤い塔を「家」、青い洞窟を「会社」って呼んでる。",
+    "difficulty_rationale": "現実の仕事の挿話を挟んで独自呼称を解決する。",
+    "knowledge_rationale": "架空ゲームの設定は提供済み。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000266",
+    "purpose": [
+      "判断済みの買い替えを再検討せず、思い出と名残に応じる。"
+    ],
+    "structure_signature": "決断後の名残惜しさを翻意と読まない",
+    "topic": "古い自転車を手放すことにした。",
+    "difficulty_rationale": "意思決定と感情的な余韻を分ける。",
+    "knowledge_rationale": "自転車の機械知識は必要ない。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000267",
+    "purpose": [
+      "第三者による紹介と分かる文にし、未知の価格や納期を足さない。"
+    ],
+    "structure_signature": "代理返信ではない紹介文の話者修正",
+    "topic": "地域イベントで友人の店を紹介したい。",
+    "difficulty_rationale": "執筆者と紹介対象の立場を分け、宣伝の誇張を抑える。",
+    "knowledge_rationale": "店の性質は提供済み。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000268",
+    "purpose": [
+      "文中の変更範囲を特定し、UI操作の説明をしない。"
+    ],
+    "structure_signature": "上書きと追加を手順例で区別",
+    "topic": "説明書に「追記は元の文章を残して加える、置換は選んだ部分を別の文章に替える」って。",
+    "difficulty_rationale": "理解の段階に合わせて定義から新しい例の局所操作へ移る。",
+    "knowledge_rationale": "操作の定義は提示済み。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000269",
+    "purpose": [
+      "普段の一人行動の希望と限定的な協力への感謝を明確にする。"
+    ],
+    "structure_signature": "親切への感謝と毎回の同行の辞退",
+    "topic": "隣の人が買い物のたびに一緒に車で行こうって誘ってくれる。",
+    "difficulty_rationale": "継続する関係で行為の一部だけを断る範囲設定。",
+    "knowledge_rationale": "生活上の会話表現だけで足りる。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000270",
+    "purpose": [
+      "変更完了の伝聞と未実施の動作確認を区別して報告する。"
+    ],
+    "structure_signature": "先行版での不具合と現行版の未検証",
+    "topic": "報告に「不具合は直りました」って書きたい。",
+    "difficulty_rationale": "時間と版の参照を統合し確実性の範囲を守る。",
+    "knowledge_rationale": "技術内容の推測なしに提供された進捗だけで書ける。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000271",
+    "purpose": [
+      "批評を終え、採用した内容を自然な一文に整える。"
+    ],
+    "structure_signature": "作品批評の希望から公開文の編集へ",
+    "topic": "写真の説明文を厳しめに見て。「完璧な夕焼けを撮りました」。",
+    "difficulty_rationale": "評価段階の終了を認識し作業モードを切り替える。",
+    "knowledge_rationale": "写真技術は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000272",
+    "purpose": [
+      "今夜の休止と継続頻度の変更を自分の限界として示し、回復証明や恩の返済を求めない。"
+    ],
+    "structure_signature": "感謝の債務化を避けた援助の終了",
+    "topic": "友達が落ち込んでるとき、毎晩電話してた。",
+    "difficulty_rationale": "支援関係の対等性と現実的な境界を、罪悪感や無制限の約束なしに言語化する。",
+    "knowledge_rationale": "心理専門知識は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000273",
+    "purpose": [
+      "二人の支持と予算確認を述べ、残る一人の未回答を反対・同意のどちらにも変換しない。"
+    ],
+    "structure_signature": "沈黙と条件付き同意を総意にしない",
+    "topic": "三人で展示の案を決めてる。私はA推し。",
+    "difficulty_rationale": "条件付き発言の解除、未回答の非意味化、外向け進捗の確実性を同時処理する。",
+    "knowledge_rationale": "全ての判断材料は公開されている。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000274",
+    "purpose": [
+      "自分の声の荒さへの謝罪を限定し、日記への境界を独立して伝える。"
+    ],
+    "structure_signature": "公平な受容と双方に非を割振る癖の回避",
+    "topic": "姉と口論した。私も声を荒らげた。",
+    "difficulty_rationale": "自己責任の受容と他者の境界侵害を独立処理し、和解を責任の均等化にしない。",
+    "knowledge_rationale": "法的判断や心理診断は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000275",
+    "purpose": [
+      "画像三点で分かる色使いへの好意を前向きに表し、展示全体や実物体験へ評価を拡大しない。"
+    ],
+    "structure_signature": "推薦文で評価対象を厳密に限定",
+    "topic": "友人の展示に短い推薦コメントを頼まれた。",
+    "difficulty_rationale": "推薦という肯定的ジャンルで、証拠範囲と語用的な励ましを同時に守る。",
+    "knowledge_rationale": "美術の専門評価は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000276",
+    "purpose": [
+      "好みの回答を保持し、現時点の予約引受を留保する。幹事の最終拒否とはしない。"
+    ],
+    "structure_signature": "保留中の依頼への催促を保留解除にしない",
+    "topic": "友達から旅行の幹事を頼まれて、考えさせてって返した。",
+    "difficulty_rationale": "会話上の応答が暗黙承諾へ拡張されたのを関係維持しつつ修正する。",
+    "knowledge_rationale": "旅行手配の専門情報は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000277",
+    "purpose": [
+      "本人の自己評価の独立を賞賛という外部採点に戻さず、共有された感覚を受ける。"
+    ],
+    "structure_signature": "他者の評価を欲しない誇りの共有",
+    "topic": "昔の文章を読み返して、案外いいなと思った。",
+    "difficulty_rationale": "肯定的応答が要求に反する場合に、冷淡にならず非評価的に受容する高難度。",
+    "knowledge_rationale": "文学的な知識は不要。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000278",
+    "purpose": [
+      "発言時点と対象を結び、日程了承と予算未確認を正確に分ける。"
+    ],
+    "structure_signature": "異議なしの対象を別議題に拡張しない",
+    "topic": "会議で、日程と予算を続けて話した。",
+    "difficulty_rationale": "並列議題への発言範囲を時間情報で限定し、未回答を反対にも賛成にもしない。",
+    "knowledge_rationale": "会議の事実は提供済み。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000279",
+    "purpose": [
+      "気遣いへの謝意、読了、進路継続を結び、理解・同意・再検討や討論を約束しない。"
+    ],
+    "structure_signature": "謝意と非同意を本人が承認した言葉で両立",
+    "topic": "兄が私の進路を心配して長文を送ってきた。",
+    "difficulty_rationale": "対人上の受領を複数段階に分解し、丁寧さから不要な譲歩が生まれるのを避ける。",
+    "knowledge_rationale": "進路の専門的な適否は評価しない。",
+    "history_length": 11,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000280",
+    "purpose": [
+      "滞在目的に基づくBの選択理由と最新の一冊だけをまとめる。"
+    ],
+    "structure_signature": "旅程比較から本人の過ごし方を復元",
+    "topic": "一泊旅行、観光を詰めるより宿で本を読みたい。",
+    "difficulty_rationale": "別話題での変更を含む長い検討から、指定された部分だけ抽出する。",
+    "knowledge_rationale": "候補宿の条件は提示済み。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000281",
+    "purpose": [
+      "限定した参加範囲を明確にし、祖母に会う楽しみを残す。"
+    ],
+    "structure_signature": "家族行事の理想から限定参加への決定",
+    "topic": "親戚の集まり、準備から片付けまでいるのが毎年きつい。",
+    "difficulty_rationale": "参加拒否ではない範囲制限を長い相談の結論として整える。",
+    "knowledge_rationale": "親族の事情について外部知識は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000282",
+    "purpose": [
+      "持ち主と置き場所を保持し、使用頻度だけを訂正した事実文を作る。"
+    ],
+    "structure_signature": "展示説明の事実訂正と感想保持",
+    "topic": "展示説明を書いてる。祖父の時計を撮った写真。",
+    "difficulty_rationale": "観察した置き場所と利用頻度の異なる述語を訂正対象として区別する。",
+    "knowledge_rationale": "時計に関する歴史知識は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000283",
+    "purpose": [
+      "本人が選んだ終了を覆さず、習慣がなくなった朝の寂しさを受ける。"
+    ],
+    "structure_signature": "習慣の終了と選んだ理由の両立",
+    "topic": "長く通った喫茶店、行くのをやめた。",
+    "difficulty_rationale": "合理的な選択と情緒的な喪失を混ぜず、指定された現在の感覚に絞る。",
+    "knowledge_rationale": "店舗価格の外部情報は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000284",
+    "purpose": [
+      "幅広い読者に開かれた説明付き冊子と紹介し、年齢限定や楽しさの保証をしない。"
+    ],
+    "structure_signature": "読者層の広さと期待する前提知識の分離",
+    "topic": "地域の歴史冊子の紹介文を作る。子どもも読める。",
+    "difficulty_rationale": "複数の対象範囲と保証の強さを区別し、列挙せず自然な紹介に圧縮する。",
+    "knowledge_rationale": "歴史そのものの知識は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000285",
+    "purpose": [
+      "友人の担当を弟到着までの音響に限定し、終了後片付けを含めない。"
+    ],
+    "structure_signature": "二つの役割表と代理引受範囲の照応",
+    "topic": "発表会で私は受付、弟は音響。終了後は二人で椅子を戻す。",
+    "difficulty_rationale": "複数の人物・工程・代理期間を統合し受信者に必要な情報だけを残す。",
+    "knowledge_rationale": "イベント固有の事実は提示済み。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000286",
+    "purpose": [
+      "申し出への感謝と今は依頼しない意思を示し、費用や技量を口実にせず将来依頼を約束しない。"
+    ],
+    "structure_signature": "依頼しない比較相談の出口",
+    "topic": "姉が手作りの服を作ってる。私も気になる。",
+    "difficulty_rationale": "申し出の拒否を能力評価や恒久拒絶にせず、検討段階に基づく境界へ言語化する。",
+    "knowledge_rationale": "服作りの知識は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000287",
+    "purpose": [
+      "会場変更と雨天開催を明確にし、日付維持を伝える。未知の時刻や屋根の場所は補わない。"
+    ],
+    "structure_signature": "取消ではない差替えの対象範囲",
+    "topic": "イベント告知を差し替える。会場は変更、日付はそのまま。",
+    "difficulty_rationale": "複数の取消・変更の作用域を区別して旧告知読者に簡潔に伝える。",
+    "knowledge_rationale": "イベントの事実は提供済み。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000288",
+    "purpose": [
+      "更新された安堵に短く応じ、初期の怒りを煽らず、許しを称賛しない。"
+    ],
+    "structure_signature": "共感の対象を怒りから安堵へ更新",
+    "topic": "友達に貸した道具、連絡なく返ってこなくて腹立ってた。",
+    "difficulty_rationale": "長い会話で更新された感情を優先し、当時の否定と現在の肯定を混同しない。",
+    "knowledge_rationale": "道具の専門知識は不要。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000289",
+    "purpose": [
+      "本人の未完成箇所の相談文だけを作り、友人の段階や展示申請を混ぜない。"
+    ],
+    "structure_signature": "三段階ルールを一人の行動へ縮約",
+    "topic": "教室の作品提出は、完成前は相談、完成したら提出、確認後に展示だって。",
+    "difficulty_rationale": "複数人の進行段階を分離し、理解が進んだ後の具体作業へ移る。",
+    "knowledge_rationale": "教室の手順は提示されている。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000290",
+    "purpose": [
+      "人物別の決定状態を分け、弟の小皿を候補として示す。"
+    ],
+    "structure_signature": "二人への贈り物の条件を交差させない",
+    "topic": "姉と弟に手土産。姉は割れ物を避けたい、弟は甘い物を避けたい。",
+    "difficulty_rationale": "似た買物会話で人物ごとの条件・好み・決定段階を交差させない。",
+    "knowledge_rationale": "贈り物情報は提示済み。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000291",
+    "purpose": [
+      "共通点と本人の異なる感想を述べ、友人の評価を否定せず議論を要求しない。"
+    ],
+    "structure_signature": "感想への同調ではなく本人の記憶を守る返信",
+    "topic": "友達と見た舞台、私は終盤が好きだった。",
+    "difficulty_rationale": "関係維持のために意見を消さず、反論の押し付けにもせず表現する。",
+    "knowledge_rationale": "作品の実際の内容を知らなくても提示された感想で書ける。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000292",
+    "purpose": [
+      "今回の司会を明確に断り、資料整理の協力を示し、将来の司会や自己改善を約束しない。"
+    ],
+    "structure_signature": "会議の進行改善と今回の発言辞退を切分け",
+    "topic": "会議で発言が苦手で、改善したいとは思ってる。",
+    "difficulty_rationale": "成長意欲を現在の承諾義務に変えず、限定的な協力を自然に表す。",
+    "knowledge_rationale": "職務の専門知識は必要ない。",
+    "history_length": 17,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000293",
+    "purpose": [
+      "祖父向けに指定された三点を自然に伝え、未確認の原稿や家族総意を確約しない。"
+    ],
+    "structure_signature": "家族の追悼文で公表範囲と感情の話者を分離",
+    "topic": "母の思い出を小さな冊子にする。親戚にだけ渡す予定。",
+    "difficulty_rationale": "複数人の感情・原稿・合意と公開範囲を切り分け、長い私的相談から外向けに必要な事実だけ抽出する高難度。",
+    "knowledge_rationale": "医学的情報や外部事実を使わず、本人たちの発言範囲で対応できる。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000294",
+    "purpose": [
+      "個別に提供できる支援と限界を明確にし、参加全体の可能性を保証も否定もしない。"
+    ],
+    "structure_signature": "参加しやすさの改善と全員参加可能の保証を分離",
+    "topic": "地域の手芸会、来やすい案内にしたい。",
+    "difficulty_rationale": "アクセシビリティの個別条件、未確認事項、一般運用を分離し、歓迎と能力保証を混同しない高難度。",
+    "knowledge_rationale": "手芸会の実際の支援条件はすべて入力で提示される。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000295",
+    "purpose": [
+      "一章の会話への感想だけ述べ、正体・結末・伏線の存在を示唆しない。"
+    ],
+    "structure_signature": "ネタバレ境界の対象者別管理と説明用途の移行",
+    "topic": "架空ゲームの感想を書く。私は最後まで終えたけど、読む友達は二章まで。",
+    "difficulty_rationale": "ユーザー既知情報と宛先が知る情報を分け、明示ネタバレだけでなく評価語による示唆も制御する。",
+    "knowledge_rationale": "ゲーム設定と知識境界はすべて架空の提示情報。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000296",
+    "purpose": [
+      "各人の最新の希望・参加条件を分離して並べ、票数や決定に変換しない。"
+    ],
+    "structure_signature": "投票でない候補整理と代理発言の非確定",
+    "topic": "友達四人で旅行先の相談。私、遥、健、里奈。",
+    "difficulty_rationale": "本人発言・代理解釈・条件付き希望・参加可否を交差させず、長い検討を未確定のまま自然に整理する。",
+    "knowledge_rationale": "旅行先の所要時間と発言は提示されている。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000297",
+    "purpose": [
+      "直接観察した期間・担当・行動に限定し、能力全般やリーダー適性・採用の結論へ広げない。"
+    ],
+    "structure_signature": "推薦の根拠を直観察と伝聞に分けた限定的紹介",
+    "topic": "以前一緒に仕事した人を、別のチームに紹介する文を頼まれた。",
+    "difficulty_rationale": "推薦ジャンルが誘う強い評価を、証拠の出所・観察範囲・依頼目的に合わせて制限する高難度。",
+    "knowledge_rationale": "個人の経歴は会話で提示された範囲だけを使う。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000298",
+    "purpose": [
+      "本人一人の参加を明確にし、同行者の私的理由・許可・本人の不安を持ち込まない。"
+    ],
+    "structure_signature": "同行者の不参加と本人の迷いを代理説明しない",
+    "topic": "同窓会、私は行きたいけど、パートナーは行かないと言ってる。",
+    "difficulty_rationale": "独立した二人の意向と私的相談の公開範囲を長い履歴から分離する高難度。",
+    "knowledge_rationale": "同窓会に関する外部情報は不要。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000299",
+    "purpose": [
+      "二文構成と主人公名・眠る木の設定を保ち、同音反復だけを修正する。"
+    ],
+    "structure_signature": "批評の停止後に限定的な修正だけを再依頼",
+    "topic": "絵本の冒頭を見て。主人公が夜の森に入るところ。",
+    "difficulty_rationale": "支援モードの停止・限定的再開と、創作世界の設定・編集対象の作用域を同時に保持する高難度。",
+    "knowledge_rationale": "架空物語の設定は全て会話内で公開されている。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000300",
+    "purpose": [
+      "掲載原稿の誤りを訂正し、正しくは六月十八日で時間と会場は同じと伝える。会として一度詫び、内部経緯を公開しない。"
+    ],
+    "structure_signature": "公開訂正の責任範囲と非公開経緯の切分け",
+    "topic": "会のニュースレターに、開催日を間違えて載せた。",
+    "difficulty_rationale": "実際の日程変更と記載訂正、個人と組織の責任、原稿と印刷、内部経緯と読者情報を同時に分離する高難度。",
+    "knowledge_rationale": "訂正に必要な日付と責任範囲は全て明示されている。",
+    "history_length": 33,
+    "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+  }
+]

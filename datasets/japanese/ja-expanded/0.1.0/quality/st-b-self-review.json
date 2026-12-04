@@ -1,0 +1,44 @@
+{
+  "scope": "ST-B 185 fixed individually AI-authored records. Self-check, not independent review or human review. No model runs.",
+  "count": 185,
+  "schema_validation": "185/185 pass current schema 1.2.0 RECORD",
+  "batches": {
+    "st-b-01": 40,
+    "st-b-02": 40,
+    "st-b-03": 40,
+    "st-b-04": 40,
+    "st-b-05": 25
+  },
+  "knowledge_dependency": {
+    "language_only": 84,
+    "provided_knowledge": 101
+  },
+  "difficulty_bands": {
+    "0": 20,
+    "1": 32,
+    "2": 73,
+    "3": 41,
+    "4": 19
+  },
+  "planned_bands": [
+    20,
+    30,
+    55,
+    50,
+    30
+  ],
+  "difficulty_deviation_reason": "32 initial difficulty estimates were reduced during self-review because many tasks explicitly supply decisive distinctions. Length, formal terminology and number of explicit constraints alone do not warrant high difficulty. Final bands 20/32/73/41/19. Values remain design estimates, empirically uncalibrated.",
+  "exact_duplicate_prompts": 0,
+  "comparison_scope": {
+    "own": 185,
+    "st_a": 165,
+    "legacy_single_turn": 25
+  },
+  "lexical_similarity_candidates": [],
+  "semantic_duplicate_review": "Compared prior ST themes before authoring; technical prompts vary in their specific distinction, target user misunderstanding and social action. Some natural conceptual recurrence remains (scope of agreement, certainty, permission). Lexical checks do not establish semantic uniqueness.",
+  "limitations": [
+    "Only language_only and provided_knowledge deliberately used in this assignment to isolate conversation quality from specialist recall.",
+    "One reference per item; alternate acceptable wording explicitly allowed.",
+    "Independent review, human review, item discrimination and empirical calibration pending."
+  ]
+}

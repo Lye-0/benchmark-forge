@@ -1,0 +1,42 @@
+{
+  "records": 125,
+  "schema_passed": 125,
+  "errors": [],
+  "difficulty_bands": {
+    "0": 4,
+    "20": 15,
+    "40": 40,
+    "60": 41,
+    "80": 25
+  },
+  "knowledge": {
+    "language_only": 80,
+    "provided_knowledge": 45
+  },
+  "correct_option_ids": {
+    "a": 34,
+    "b": 32,
+    "c": 32,
+    "d": 38
+  },
+  "correct_length_ranks": {
+    "shortest": 21,
+    "middle": 78,
+    "longest": 37
+  },
+  "mean_lengths_by_score": {
+    "1.0": 28.0,
+    "0.0": 16.0,
+    "0.5": 26.1,
+    "0.25": 20.7,
+    "0.75": 35.7
+  },
+  "near_prompt_pairs_ratio_at_least_0_6": [],
+  "exact_prompt_duplicates": 0,
+  "notes": [
+    "Author self-check and structural validation only; no human or independent review claimed.",
+    "Target difficulties are design estimates; difficult pragmatic cases may be easier in response-selection format. Human calibration is necessary.",
+    "57 scenarios individually revised to reduce longest-option cue; no generic padding.",
+    "Entirely static authored text. The helper only attaches common metadata and serializes records."
+  ]
+}

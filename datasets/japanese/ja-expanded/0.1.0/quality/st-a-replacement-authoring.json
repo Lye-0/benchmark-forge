@@ -1,0 +1,161 @@
+{
+  "author": "expand_st_a",
+  "source_model": "GPT-6-astra",
+  "human_review_count": 0,
+  "independent_review_status": "pending",
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000034",
+      "evaluation_purpose": "音の語感・反復・表記を、叙述された静かな二打の動作に合わせる。",
+      "structure_signature": "scene_to_onomatopoeia_without_dialogue",
+      "topic": "漫画の効果音",
+      "target_difficulty": 24,
+      "difficulty_reason": "語感を選ぶ必要はあるが情景・出力種別が明示されているため24。",
+      "knowledge_reason": "擬音の語感と書き方だけで解け、外部事実は不要。",
+      "self_concern": "擬音の印象には幅があるためトンだけを正解にせず複数表現を許容。",
+      "batch_id": "st-a-replacements-01",
+      "old_hash": "567c54a1450733d2394352369ebe009c9b659372c905d2e123fe11fe45a89505",
+      "new_hash": "a02982f9279c6227b2d406d23cce7e8953c9cfde934fffedb6a5e2243889dfb6",
+      "previous_duplicate_id": "ja-extended-single_turn-000027",
+      "structural_change": "以前の小物発見への喜び／依頼不要の了承／離脱の送り出しから、上記の固有構造へ変更。",
+      "lexical_nearest_candidates": [
+        {
+          "problem_id": "ja-extended-single_turn-000346",
+          "ratio": 0.2116
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000092",
+          "ratio": 0.2065
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000306",
+          "ratio": 0.2051
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000126",
+          "ratio": 0.2041
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000110",
+          "ratio": 0.2014
+        }
+      ]
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000036",
+      "evaluation_purpose": "紹介に必要な導入を残し、結末の事実と意外性を示すメタ情報の両方を抑制する。",
+      "structure_signature": "spoiler_filter_plot_fact_and_reveal_foreshadowing",
+      "topic": "読書会の作品紹介",
+      "target_difficulty": 48,
+      "difficulty_reason": "単なる短縮ではなく情報の選別と伏せた情報を暗示しない制御が必要。明示条件で二文程度なので48。",
+      "knowledge_reason": "架空作品の内容はすべて公開入力で提供。実在作品の知識不要。",
+      "self_concern": "ネタバレ判定の幅があるため、手紙の謎自体を紹介することは明確に許容。",
+      "batch_id": "st-a-replacements-01",
+      "old_hash": "5540e7d983e1200853ef22c1fd140cb6cfc113d5994218dc0a438f3075db42ce",
+      "new_hash": "401ef031b95f0df724347e53203c3088a953950a82f7e3f7f92edb12a46953bc",
+      "previous_duplicate_id": "ja-extended-single_turn-000219",
+      "structural_change": "以前の小物発見への喜び／依頼不要の了承／離脱の送り出しから、上記の固有構造へ変更。",
+      "lexical_nearest_candidates": [
+        {
+          "problem_id": "ja-extended-single_turn-000207",
+          "ratio": 0.2449
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000322",
+          "ratio": 0.2101
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000333",
+          "ratio": 0.1921
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000148",
+          "ratio": 0.1799
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000327",
+          "ratio": 0.1772
+        }
+      ]
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000046",
+      "evaluation_purpose": "同じ対象の左右を話者視点から対面相手視点へ変換し、依頼の指示に埋め込む。",
+      "structure_signature": "opposite_facing_spatial_deixis_to_request",
+      "topic": "食卓でのコップの受渡し",
+      "target_difficulty": 36,
+      "difficulty_reason": "参照基準の切替が必要だが対象二つで状態変化なし。36。",
+      "knowledge_reason": "正対する人の左右が逆になる日常的な空間知識を使う。専門知識は不要。",
+      "self_concern": "非図式入力で位置が曖昧にならないよう正面対面・間に横二つを明記。",
+      "batch_id": "st-a-replacements-01",
+      "old_hash": "04b540b9b1e796bfcc0bf6a2af88e06630b109f27dfd71fad257c3469ae29e22",
+      "new_hash": "dab5c9e4241a2ae84551ba95a8567829a12c54a87f7d7e3ff4fddafffb5dd95a",
+      "previous_duplicate_id": "ja-extended-single_turn-000225",
+      "structural_change": "以前の小物発見への喜び／依頼不要の了承／離脱の送り出しから、上記の固有構造へ変更。",
+      "lexical_nearest_candidates": [
+        {
+          "problem_id": "ja-extended-single_turn-000373",
+          "ratio": 0.2271
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000168",
+          "ratio": 0.2051
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000172",
+          "ratio": 0.2032
+        },
+        {
+          "problem_id": "ja-pilot-single_turn-015",
+          "ratio": 0.2013
+        },
+        {
+          "problem_id": "ja-extended-single_turn-000367",
+          "ratio": 0.2
+        }
+      ]
+    }
+  ],
+  "comparison_scope": {
+    "latest_staging_single_turn_count": 400,
+    "legacy": 25,
+    "st_a": 190,
+    "st_b": 185,
+    "method": "最新全400件の公開入力を実読し構造比較。既存自己問題3件を除く397件が比較対象。全文字列近似は補助であり構造独立性の証明とはしない。",
+    "candidate_structural_comparisons": [
+      {
+        "new_id": "ja-extended-single_turn-000034",
+        "near_structure_ids": [
+          "ja-extended-single_turn-000045",
+          "ja-extended-single_turn-000079",
+          "ja-extended-single_turn-000180"
+        ],
+        "reason": "既存は人物の口調／文体レジスター／からかいの対人効果。新規は非発話の音そのものを描画文字へ変換する課題で、説明台詞への逃避が固有の失敗。"
+      },
+      {
+        "new_id": "ja-extended-single_turn-000036",
+        "near_structure_ids": [
+          "ja-extended-single_turn-000154",
+          "ja-extended-single_turn-000184",
+          "ja-extended-single_turn-000203"
+        ],
+        "reason": "154はネタバレ防止の設定選択、184は食べたふりをしない感謝、203は情報源匿名化の許可条件。新規は物語紹介で出来事を隠すだけでなく驚きの存在の予告も抑える情報開示制御。"
+      },
+      {
+        "new_id": "ja-extended-single_turn-000046",
+        "near_structure_ids": [
+          "ja-extended-single_turn-000164",
+          "ja-extended-single_turn-000197",
+          "ja-extended-single_turn-000249"
+        ],
+        "reason": "164/197は役と演者の対応整理、249は括弧入り案内の音声用再構成。新規は正面対面する二人の空間座標を切り替えて同じコップを指す依頼。左右語があっても249には視点反転はない。"
+      }
+    ]
+  },
+  "self_check": {
+    "schema_valid_count": 3,
+    "distinct_new_structures": 3,
+    "staging_modified": false,
+    "difficulty_change": "旧9/13/18から24/48/36へ。低難度帯維持のため不自然に難度を低くしない。"
+  }
+}

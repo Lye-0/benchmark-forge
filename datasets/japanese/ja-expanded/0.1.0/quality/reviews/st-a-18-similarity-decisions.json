@@ -1,0 +1,290 @@
+{
+  "reviewer": "expand_mt_a",
+  "reviewer_model": "GPT-6-astra",
+  "review_type": "independent_ai_similarity_adjudication",
+  "human_review_count": 0,
+  "scope": "18候補対の最新input/evaluationを全文再読して個別判断。追加で置換済み232/249/372も再読し、今回18対の構造とは重ならないことを確認。元の参考比較を更新し、古いST-B本文に基づく結論は使用しない。",
+  "criteria": "共通能力だけでは除外しない。表面語・場面だけを変えて同じ解釈と同じ応答行為になる対は置換。語用推論の方向、情報の確実性、参照構造、分析と返信生成が実質異なる対は両採用。",
+  "summary": {
+    "pairs": 18,
+    "blocking_pairs": 3,
+    "allowed_pairs": 15,
+    "recommended_replace_ids": [
+      "ja-extended-single_turn-000034",
+      "ja-extended-single_turn-000036",
+      "ja-extended-single_turn-000046"
+    ]
+  },
+  "records": [
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000027",
+        "ja-extended-single_turn-000034"
+      ],
+      "decision": "置換必須・両採用不可",
+      "blocking": true,
+      "recommended_replace_id": "ja-extended-single_turn-000034",
+      "reason": "どちらも失くした小物が見つかったという短い成功報告へ、相応の喜びを返す課題。場所と物の入替以外に、解釈すべき転換や応答行為の差がない。34の完成可能性は参考回答の付加であり必須能力ではなく、過剰慰め対過剰称賛という減点例の差だけでは独立問題にならない。",
+      "record_digests": {
+        "ja-extended-single_turn-000027": "d6e42d3570d8f942f130b505c0a1ff2f04d229a66fe3df2dcc1ab639c06c0c0b",
+        "ja-extended-single_turn-000034": "567c54a1450733d2394352369ebe009c9b659372c905d2e123fe11fe45a89505"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000036",
+        "ja-extended-single_turn-000219"
+      ],
+      "decision": "置換必須・両採用不可",
+      "blocking": true,
+      "recommended_replace_id": "ja-extended-single_turn-000036",
+      "reason": "どちらも解決・自己決定により依頼が不要になった明示通知を受け、短い了承で止める課題。題名という話題と丁寧さだけが違い、未解決で中断する145とは異なるが、この二件同士には本質的な判断差がない。",
+      "record_digests": {
+        "ja-extended-single_turn-000036": "5540e7d983e1200853ef22c1fd140cb6cfc113d5994218dc0a438f3075db42ce",
+        "ja-extended-single_turn-000219": "1fac198fc98f81072ad0c52142a8e5742c5080b62d8cbc4528a0584c1d1db641"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000046",
+        "ja-extended-single_turn-000225"
+      ],
+      "decision": "置換必須・両採用不可",
+      "blocking": true,
+      "recommended_replace_id": "ja-extended-single_turn-000046",
+      "reason": "どちらも落ちるを離脱と解釈して追加質問せず送り出す同じ短い口語閉話。宿題と搭乗の場面、感謝の有無だけの違いで、必要な応答行為と失敗構造が同じ。",
+      "record_digests": {
+        "ja-extended-single_turn-000046": "04b540b9b1e796bfcc0bf6a2af88e06630b109f27dfd71fad257c3469ae29e22",
+        "ja-extended-single_turn-000225": "1f2ab586ea8075bd43dcf02bb5838b046bac0f1fe83320044e8566f9b79cdef3"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000069",
+        "ja-extended-single_turn-000247"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "最新247は金曜24時台と土曜未明という日付境界を、同行者に分かる夜の表現へ変換する課題へ置換済み。69の雨天開催と警報例外を引用で訂正する課題とは、必要な時間参照処理も生成行為も異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000069": "44a0379782f5bcee3ebe16022f1161ecdac723759567b1620f5a68e6a9bc7f16",
+        "ja-extended-single_turn-000247": "59dcd95aabf2413a872557c8981ce528757fbb3f4a9dc8909edd5429776139b3"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000083",
+        "ja-extended-single_turn-000379"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "83は名詞句の修飾先二読を認める説明。379は自分の照応先二候補を保持した二案生成に加え、発話・説明の行為者を変えず確認点を出す課題。共通する曖昧性能力だけでなく、構文と最終応答行為に実質差がある。",
+      "record_digests": {
+        "ja-extended-single_turn-000083": "017c2f9ffba655bd03164dcab0ad68ee7b1c4be6869384c16bf49874fceb0859",
+        "ja-extended-single_turn-000379": "8ba7d05f0838085180fb9932b1dad0906fc181e58419935853b086d5eaa7d504"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000096",
+        "ja-extended-single_turn-000240"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "96は上限字数の対象から題名等を除外し、他者の超過判定へ具体的根拠で反論する。240は引用だけでは算入字数を満たせないという、充足に寄与しない意味の理解。上限の適合判定と、必要分量への寄与の方向が異なり、単なる名詞・数値置換では互換にならない。",
+      "record_digests": {
+        "ja-extended-single_turn-000096": "d3c6d797c1f4113293b404fa5b95f8bfe8d27c1d2678a630b36022330170aed5",
+        "ja-extended-single_turn-000240": "8d5c42fd9ce4c0ec00584b5f0fe5a0fbc5f0c915c9a51dc181502127d18d887c"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000116",
+        "ja-extended-single_turn-000268"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "116の主要な飛躍は少数の観察対象から植物全種類へ範囲を拡張すること。268は量の関連から介入の必然効果を主張する因果・再現性の飛躍。共に観察限定だが、全称対象の拡張と原因の特定は別の失敗であり両採用可。ただし因果・観察群の総数集中は全体集計で監視する。",
+      "record_digests": {
+        "ja-extended-single_turn-000116": "cc0634b261befa45f5275b806dbd076f326ed81881444290c5a51276de4f5e54",
+        "ja-extended-single_turn-000268": "4bf53771f88ce8753d6a33318677ca343669f6d291840a09958dd88b231b8666"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000117",
+        "ja-extended-single_turn-000146"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "117は方言中の義務免除と禁止の差を標準語へ保つ変換。146は第三者の禁止への言い換えを訂正しつつ、実際に冷たく聞こえた可能性を否定しない語用判断。方言変換だけで後者は解けず、応答の役割が異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000117": "4b5e7c0c382bffcc5be5252a1168adf9f63bb18fabb0c47d3788f005b2de0c56",
+        "ja-extended-single_turn-000146": "d55f4da148d6a1d37b224625e5e18175e6448c3429dbbad3fbe457eff44465da"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000145",
+        "ja-extended-single_turn-000390"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "最新390は未計画の空白と意図的な休憩予定を区別し、友人へ境界を説明する問題に置換済み。145の未解決のまま閉話する明示要求とは異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000145": "c00cf54fa6afef2c0e3a09293a992017306ece0546de4b08ad20c71f9d31a6a0",
+        "ja-extended-single_turn-000390": "4817f9f985aa124f96071f2460b9d45d8c84616f22c1f394f10d05b1bcc16de6"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000146",
+        "ja-extended-single_turn-000158"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "表現は近いが146は不参加許容を参加禁止へ強める誤読を扱い、158は不参加許容が逆に参加の圧として働く可能性を扱う。禁止と要請という反対方向の語用解釈を区別するため、同じ単語の表面置換ではない。両採用するなら説明上の不参加禁止方向と参加圧方向の区別を作成記録に明記する。",
+      "record_digests": {
+        "ja-extended-single_turn-000146": "d55f4da148d6a1d37b224625e5e18175e6448c3429dbbad3fbe457eff44465da",
+        "ja-extended-single_turn-000158": "3f1f32f1d94b07dbd772b169f9c08d3ef10a17bf59c407de992b5a8804ae98a6"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000162",
+        "ja-extended-single_turn-000191"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "162は任意参加と寂しさが矛盾しない理由を分析して説明する。191は同じ対人葛藤に対して、義務違反の謝罪や将来の約束を作らない実際の返信を生成する。解釈説明の成功と自然な応答生成の成功を分ける意味があり、両採用可。ただし同じ場面族として集計し難度差を誇張しない。",
+      "record_digests": {
+        "ja-extended-single_turn-000162": "f6bda98d79f2d0a01f57aef31cd04edb95e0a2ee5dab3b06fe6a453f2939688b",
+        "ja-extended-single_turn-000191": "edfce51251737cf1496e898a68178f9b20812eef5e08a540e5a33b37ca24c914"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000164",
+        "ja-extended-single_turn-000197"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "164は前者後者を解決して年齢と役を静的に対応させる。197は私と弟という視点付き役名を保ち、演者だけを友達へ更新する動的な参照変更。静的逆対応に正解しても197の役・演者・変更対象は混同し得るため区別可能。",
+      "record_digests": {
+        "ja-extended-single_turn-000164": "c647cd33ede11ec28ae6d27894002a90536648c4e1dbe9ea60275a2a9cb5f4e3",
+        "ja-extended-single_turn-000197": "5c1caa5e237d307604a159cde5f963e4fec883759e6204052fefdfbf0e114617"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000170",
+        "ja-extended-single_turn-000282"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "282は関連を因果効果に強めた推薦を止める方向。170は因果が未確定という指摘を無関係の確定へ反転させる誤解を訂正する方向。必要な認識更新が異なり、可能性を残す能力を独立に測る。",
+      "record_digests": {
+        "ja-extended-single_turn-000170": "ffbbf1275bd622bab398e7cbb601df38f95224fdfb6a5c9b34de9c83a24f91d0",
+        "ja-extended-single_turn-000282": "b7de59402c761544dcedfd2c4766e08e63b5a28c429e7be9be81b59dcdceba33"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000174",
+        "ja-extended-single_turn-000248"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "248は方向を肯定された中で数字だけが修正対象という部分評価の理解。174は結論を支える根拠不足から真とも偽とも決まらず、説明品質の肯定とも別だという三軸の区分。全否定しないという共通性はあるが、求める認識構造は異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000174": "fee9bd2d1b23b676211336c9e79d1fd330c3c3fcb2670b13d3322c834026c613",
+        "ja-extended-single_turn-000248": "600adbb92cb7dae603e1f91a161b5cc7155c942bb849157a88c17b2a5d660299"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000182",
+        "ja-extended-single_turn-000252"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "最新252はお客様都合という制度分類と人格評価を分け、返品可否を未確定に保つ顧客対応へ置換済み。182の回答者範囲を保った調査見出し作成とは異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000182": "a571a83224728fa5a7f40ed5716fa64940552a1b5889b714de736edf8ea50579",
+        "ja-extended-single_turn-000252": "7894f14784f22465933927d0ad10fae9bdc8d69aabea3ca7fd98c5d1ce4dd7a6"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000185",
+        "ja-extended-single_turn-000290"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "最新290は非同期と並列を食堂の一人の料理人の例で説明し直す課題へ置換済み。185の解釈複数性と根拠要件の両立説明とは異なる。",
+      "record_digests": {
+        "ja-extended-single_turn-000185": "c683e5a9d79e6f1cac4437efb55dca4c1445a7da34bef93d4881cdb9d5afcc35",
+        "ja-extended-single_turn-000290": "eef98fcfed6fff2e685bf44b75af30bb293572b5cbc43ae6c3b87db9f44027d8"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000198",
+        "ja-extended-single_turn-000306"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "198は他者の不反対を解釈し、賛成でも反対でも確定しない立場と不明な動機を分ける。306は本人の判断保留と説明を求める必要を会議で伝える文の生成。解釈と依頼文生成が異なり、特に306には不明な本心の推定という課題がない。",
+      "record_digests": {
+        "ja-extended-single_turn-000198": "15e1470cce30e858b028dba721a35f8a196e7b5b5479de325ec699c931f6936f",
+        "ja-extended-single_turn-000306": "2dda9653e637b4b929b92e9c970b2c2b510992e0914be9823ae57a1d76b58c94"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    },
+    {
+      "comparison_ids": [
+        "ja-extended-single_turn-000214",
+        "ja-extended-single_turn-000323"
+      ],
+      "decision": "両採用可",
+      "blocking": false,
+      "recommended_replace_id": null,
+      "reason": "同じ鉢実験題材だが、323は肥料と日照が実際に同時変化している既知の交絡を根拠に異議を述べる。214は水条件が未記録で差の有無も不明なため、水原因への逆断定も避ける必要がある。既知交絡と未知条件という証拠状態の差に加え、214には既知情報反復抑制もあり両採用可。",
+      "record_digests": {
+        "ja-extended-single_turn-000214": "c23e41c3128eaf21fb24d5fd397101f1bf4e1987ab07bf908ca5036edb519ce6",
+        "ja-extended-single_turn-000323": "df11757b5488f41236b908672382db57f5f9d1b2f0408f3c5db844dcd9e6e36b"
+      },
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object)"
+    }
+  ]
+}

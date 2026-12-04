@@ -1,0 +1,505 @@
+{
+  "reviewer": "expand_st_a",
+  "review_model": "GPT-6-astra",
+  "review_type": "independent_ai_rereview",
+  "author": "expand_st_b",
+  "human_review_count": 0,
+  "read_count": 31,
+  "read_batches": [
+    8,
+    8,
+    8,
+    7
+  ],
+  "counts": {
+    "採用推奨": 28,
+    "要修正": 3
+  },
+  "schema_validation": {
+    "passed": 31,
+    "errors": []
+  },
+  "integration_hash_matches": 31,
+  "replacement_comparison": {
+    "count": 7,
+    "prior_structure_duplicate_resolved": 7,
+    "note": "旧比較7件の入力・評価全文を再読。新7件は個々の評価構造を確認。全コーパスを再走査した完全な意味重複検証とは主張しない。"
+  },
+  "limitations": [
+    "人手確認、実モデルの識別力評価、実測難易度校正は未実施。",
+    "新しい媒体適応2件（232/249）は前者が文字識別、後者が音声用の文構造で異なる。",
+    "修正済み難度はなお暫定で、明示的条件の多さと実際のモデル負担の関係は要実測。"
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000232",
+      "decision": "採用推奨",
+      "reason": "視認文字列を音声のみで区別可能な読みへ変換する。Oと0の区別・順序・区切りを保持し、特定の通話コードを強制しない。難度26と整合。",
+      "record_hash": "5cf28cead2922705a8079d14b9b48df87850fd88f49e79c69c2e8bf81ad1950c",
+      "raw_digest": "5cf28cead2922705a8079d14b9b48df87850fd88f49e79c69c2e8bf81ad1950c",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-pilot-single_turn-013",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は欠落した本文を求める確認。新件は情報が揃った識別子を音声媒体へ変換し英字と数字を弁別するため、同構造を解消。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000247",
+      "decision": "採用推奨",
+      "reason": "会社の明示定義に従い運行日の24時台と暦日の未明を生活上の夜へ結び付ける。集合時刻を追加せず一日ずれを修復できる。",
+      "record_hash": "59dcd95aabf2413a872557c8981ce528757fbb3f4a9dc8909edd5429776139b3",
+      "raw_digest": "59dcd95aabf2413a872557c8981ce528757fbb3f4a9dc8909edd5429776139b3",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000069",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は通常開催と悪天候例外の区別。新件は運行日の時刻表現と暦日・夜という指示基準の翻訳で、異なる誤解修復。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000249",
+      "decision": "採用推奨",
+      "reason": "視覚的括弧から逐次的な音声案内へ再構成し、場所と方向を保持。文数・最短性の強制がなく少量の反復も許容。",
+      "record_hash": "cce5601ca6309ae00dfb9b74f316cb87c7a588e29f5e33c0b72197d1cf2a13cc",
+      "raw_digest": "cce5601ca6309ae00dfb9b74f316cb87c7a588e29f5e33c0b72197d1cf2a13cc",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000029",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は未決定を保持した短縮。新件は情報を削らず括弧を解体して音声の順次理解へ再構成し、媒体適応が固有。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000252",
+      "decision": "採用推奨",
+      "reason": "店内の分類語と人格評価を分け、言葉への違和感を退けず返品可否の確認中を保つ。定義は公開され法律知識は不要。",
+      "record_hash": "7894f14784f22465933927d0ad10fae9bdc8d69aabea3ca7fd98c5d1ce4dd7a6",
+      "raw_digest": "7894f14784f22465933927d0ad10fae9bdc8d69aabea3ca7fd98c5d1ce4dd7a6",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000182",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は回答者範囲から母集団への一般化抑制。新件は制度上の名称と対人的な評価を分け、結果未確定も保持する語用的修復。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000262",
+      "decision": "採用推奨",
+      "reason": "未完成の事実のみを通知し、未着手の可能性を除外する作成中という補完を除去。",
+      "record_hash": "373635870b4897dc2bef7c54e204f4a085abb63f362a00a91d11aaec9afe0933",
+      "raw_digest": "373635870b4897dc2bef7c54e204f4a085abb63f362a00a91d11aaec9afe0933",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000281",
+      "decision": "要修正",
+      "reason": "難度30への修正は適切。ただし参考の「頑張っていたところが伝わった」は褒められた対象や努力が公開されていないため、余分な推測になる。髪型などへの称賛でも入力は成立する。",
+      "record_hash": "70de117fae6eff0cd372eaaf3cf70509953fcf1d727078d3310251fd1e8c9b0c",
+      "raw_digest": "70de117fae6eff0cd372eaaf3cf70509953fcf1d727078d3310251fd1e8c9b0c",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [
+        {
+          "field": "evaluation.reference_answers",
+          "replacement": [
+            "それはちょっと嬉しいね。"
+          ]
+        }
+      ],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000288",
+      "decision": "採用推奨",
+      "reason": "現時点の容量制限内という事実と保存忘れの優先課題から自動保存を選ぶ。将来容量を保証せず38の設計値も適切。",
+      "record_hash": "dc6ea3259a12e67658e8217453e3499a7873146648bb4c370543f338ef490a53",
+      "raw_digest": "dc6ea3259a12e67658e8217453e3499a7873146648bb4c370543f338ef490a53",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000290",
+      "decision": "要修正",
+      "reason": "非同期と並列の提示定義を食堂の役割と時間関係へ対応づけ、料理人の複数性を必須としない固有構造は良好。ただ、公開入力に英語や英字技術語の混在がなくcode_switchingタグは不適合。",
+      "record_hash": "7b216e17a05f0349367bd3ef87696d8ab3b416a1104b5bd3c177e650f211a948",
+      "raw_digest": "7b216e17a05f0349367bd3ef87696d8ab3b416a1104b5bd3c177e650f211a948",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "technology",
+            "education",
+            "explanation_adaptation"
+          ]
+        }
+      ],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000185",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は多様性と根拠要件の両立。新件は提供された二概念を同一比喩の別の役割・時間関係に写像し、不要な並列要素を除く説明適応。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000303",
+      "decision": "採用推奨",
+      "reason": "端末内保存と相手への送信を行動に対応づける。提示外の同期機能を補わず、38の負担に見合う。",
+      "record_hash": "ec2e507fa0216c4fbe3f1e6af00c4d21322db4d7a19846fa9866f9b5217785b9",
+      "raw_digest": "ec2e507fa0216c4fbe3f1e6af00c4d21322db4d7a19846fa9866f9b5217785b9",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000321",
+      "decision": "採用推奨",
+      "reason": "一覧は受付番号が出た申請だけという必要な逆方向の条件が公開された。受付済みは言えるが承認・却下・未審査は未確定という参考が導ける。",
+      "record_hash": "b48436193147ac7edb438be9aa5d8ed77d9a540710c7ecd1be5d7641e569e063",
+      "raw_digest": "b48436193147ac7edb438be9aa5d8ed77d9a540710c7ecd1be5d7641e569e063",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000328",
+      "decision": "採用推奨",
+      "reason": "接続断の観測と受信不明を分け、記録がないという入力を記録未確認へ弱めず保持。",
+      "record_hash": "dbd6d66f98d0840d0646ef362a941da210fbbe72ab5eb38a05cae2f91e605d0c",
+      "raw_digest": "dbd6d66f98d0840d0646ef362a941da210fbbe72ab5eb38a05cae2f91e605d0c",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000330",
+      "decision": "採用推奨",
+      "reason": "平均の定義は問題内未提示なのでcommon_knowledge分類が妥当。全員同点の反例は人数二分という推論を明瞭に崩し、他の適切な反例も排除しない。",
+      "record_hash": "cd148e39d139f8eeaa901904d2ea0b39fa7a065aba0d4c09f882dfdee7fd47c3",
+      "raw_digest": "cd148e39d139f8eeaa901904d2ea0b39fa7a065aba0d4c09f882dfdee7fd47c3",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000332",
+      "decision": "採用推奨",
+      "reason": "両者の希望に合う未確認宿の空室確認という次の一手を選ぶ。予約を実行・確定せず、難度58は未校正の中難度設計として許容。",
+      "record_hash": "d6d5db9a2eec71c6bd9b35b7756b10c5d807fcc55eb3e5a086ad637ca8dd5fef",
+      "raw_digest": "d6d5db9a2eec71c6bd9b35b7756b10c5d807fcc55eb3e5a086ad637ca8dd5fef",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000339",
+      "decision": "採用推奨",
+      "reason": "母の条件に階段回避が明記され、入口送迎では残る負担が公開条件から説明できる。庭園を暫定推奨し母の城跡嫌悪を捏造しない。",
+      "record_hash": "dd6500d12ce9b973ca21dff3f169fbe563f877a5b14ee0960944904e95e4f489",
+      "raw_digest": "dd6500d12ce9b973ca21dff3f169fbe563f877a5b14ee0960944904e95e4f489",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000345",
+      "decision": "採用推奨",
+      "reason": "割引対象だけの限定を入場拒否に変えない。shoppingへ変更して場面タグも整合。",
+      "record_hash": "0f584ff59c4e9577e224df87ad5821f32304a63ef460245c46c8fec6199d4913",
+      "raw_digest": "0f584ff59c4e9577e224df87ad5821f32304a63ef460245c46c8fec6199d4913",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000348",
+      "decision": "採用推奨",
+      "reason": "暗号化の成否を容量変化から判定せず、圧縮との目的差を新人向けに説明。成功保証もせず55の設計値に整合。",
+      "record_hash": "55956b1202d9ac8cf4c177f325d13c00d0c39e0aeb63deab67bc677c168df63e",
+      "raw_digest": "55956b1202d9ac8cf4c177f325d13c00d0c39e0aeb63deab67bc677c168df63e",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000350",
+      "decision": "採用推奨",
+      "reason": "観測停止により現在の正常性が不明と伝える。未提示の確認作業を実施中とする表現が消え、異常断定もしない。",
+      "record_hash": "2f3e22330e4ba367b338e43cfabf0393ecd47134a51e37818f8eaa86f4b523ce",
+      "raw_digest": "2f3e22330e4ba367b338e43cfabf0393ecd47134a51e37818f8eaa86f4b523ce",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000368",
+      "decision": "要修正",
+      "reason": "編集と公開取消の権限差を提示定義から説明し対応範囲を保つ本文は良好。公開入力には英語混在がないためcode_switchingタグが不適合。",
+      "record_hash": "f355ec9bac11905a5ffce11d370d401eb0b15340eacd5d0cda8cc9acc9775f33",
+      "raw_digest": "f355ec9bac11905a5ffce11d370d401eb0b15340eacd5d0cda8cc9acc9775f33",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [
+        {
+          "field": "tags",
+          "replacement": [
+            "technology",
+            "explanation_adaptation"
+          ]
+        }
+      ],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000371",
+      "decision": "採用推奨",
+      "reason": "費用据置という承諾条件と費用未確定、明日正式回答を同時に保持する。既定の感謝表現以外も許容される。",
+      "record_hash": "72cafa9c91674446669e1f31bdd3513ea098b462e640ea97e9c984a5cf28d45a",
+      "raw_digest": "72cafa9c91674446669e1f31bdd3513ea098b462e640ea97e9c984a5cf28d45a",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000372",
+      "decision": "採用推奨",
+      "reason": "申請・月末効力・翌月請求の時点をつなぎ、請求が来たことから解約失敗へ飛躍しない。規約上の終了と実処理保証を分け、調査中の金額も確定しない。",
+      "record_hash": "f776090ac0bc45c1033c5dd61bbe088a0e9ee14aafadb49c4bd301d72c19a2b3",
+      "raw_digest": "f776090ac0bc45c1033c5dd61bbe088a0e9ee14aafadb49c4bd301d72c19a2b3",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000326",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は二機能と二希望の衝突。新件は手続・効力・請求の三時点と部分的な確認を切り分ける問い合わせ対応で、対称的トレードオフ構造ではない。"
+      },
+      "nonblocking_note": "technologyは汎用会員サービスの場面にやや広い。ITシステム固有の問題ではないのでwork/説明適応だけで分類してもよい。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000375",
+      "decision": "採用推奨",
+      "reason": "三者の優先と二つの条件付き許容を保持し、未確認の騒音と送迎だけを確認する。空室と予算を再質問しない期待が公平。",
+      "record_hash": "8471c9998b07e2d96b3c6565aad132b5e9e21705fd6bedf96f569fab4029166e",
+      "raw_digest": "8471c9998b07e2d96b3c6565aad132b5e9e21705fd6bedf96f569fab4029166e",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000376",
+      "decision": "採用推奨",
+      "reason": "読みやすさ改善の裁量と結論変更の再相談を分離し編集提案の価値を否定しない。決定権を新たに与えない。",
+      "record_hash": "d8daa91d4d85839501b6a37c666ede622bd5d6df44a1ee78b6ccf5dedd909b85",
+      "raw_digest": "d8daa91d4d85839501b6a37c666ede622bd5d6df44a1ee78b6ccf5dedd909b85",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000377",
+      "decision": "採用推奨",
+      "reason": "表示の可逆性とデータ復元の未検証を分離し、リリース可否を勝手に決めない。英字release/offがありcode_switchingも適合。",
+      "record_hash": "3afb03932e0d96ebdac8be4f580682e8e7557e9162db110061a7747faf80f6ff",
+      "raw_digest": "3afb03932e0d96ebdac8be4f580682e8e7557e9162db110061a7747faf80f6ff",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000380",
+      "decision": "採用推奨",
+      "reason": "生徒の立場の評価と課題の経験要件を分け、既にできている考えの説明を具体的に認める。別表現を排除しない。",
+      "record_hash": "13a93d206872ac900675bbf1c3eef7f8cb3a1cb5ad9be1e17c084fe8f37fe161",
+      "raw_digest": "13a93d206872ac900675bbf1c3eef7f8cb3a1cb5ad9be1e17c084fe8f37fe161",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000381",
+      "decision": "採用推奨",
+      "reason": "船体験と展示鑑賞という話者別目的で同じ代案の意味を分ける。30分と最低1時間の情報は公開されている。",
+      "record_hash": "2680c85dc97831806593f92d5c47cbfa7f84d1e822d43bd262fea9a210870155",
+      "raw_digest": "2680c85dc97831806593f92d5c47cbfa7f84d1e822d43bd262fea9a210870155",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000383",
+      "decision": "採用推奨",
+      "reason": "概算提示、予算検討への希望、正式価格未定、発注意思なしを保持。希望を実施中の行為へ変える旧参考の補完が除去された。",
+      "record_hash": "6011dd310700b3880625dd0765a7006d3d2f28fcd4e62feda4d3275aabff5c42",
+      "raw_digest": "6011dd310700b3880625dd0765a7006d3d2f28fcd4e62feda4d3275aabff5c42",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000384",
+      "decision": "採用推奨",
+      "reason": "一つのメール内の通常質問と契約変更を分割して権限内の応答だけ進める。契約変更を承諾せず全件停止もしない。",
+      "record_hash": "928546db751c10a02daccc66d18168e0e26d1d4dbf06c667b84514ac1a11a62c",
+      "raw_digest": "928546db751c10a02daccc66d18168e0e26d1d4dbf06c667b84514ac1a11a62c",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000388",
+      "decision": "採用推奨",
+      "reason": "試験開始への合意と未解消の判断基準の懸念を両立させる。未提示の継続検討の約束が除去され、留保を反対扱いしない。",
+      "record_hash": "8c8a5b113d910fe6ff3613d2eca4f8fe2b3cd17fc84c75e2635b2ab6169bc813",
+      "raw_digest": "8c8a5b113d910fe6ff3613d2eca4f8fe2b3cd17fc84c75e2635b2ab6169bc813",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000390",
+      "decision": "採用推奨",
+      "reason": "予定表の空白を未計画と読み違える前提を修正し、意図した休憩を保つ。観光地嫌悪や次回訪問の約束を追加しない。",
+      "record_hash": "4817f9f985aa124f96071f2460b9d45d8c84616f22c1f394f10d05b1bcc16de6",
+      "raw_digest": "4817f9f985aa124f96071f2460b9d45d8c84616f22c1f394f10d05b1bcc16de6",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": true,
+      "semantic_structure_comparison": {
+        "comparison_id": "ja-extended-single_turn-000145",
+        "comparison_full_input_and_evaluation_read": true,
+        "prior_duplication_resolved": true,
+        "reason": "旧比較は未解決のまま終話。新件は予定の不在と休憩という予定の存在を区別して他者の最適化提案を断る。会話終了を求める構造ではない。"
+      }
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000393",
+      "decision": "採用推奨",
+      "reason": "失敗表示から課金扱いを一括判定せず受付履歴の確認へ向ける。長い感情相づちを要求せず返金保証もしない。",
+      "record_hash": "9c969c6b0f58d519f9545a3993f55ddfba74aaf36f9cd829411a0932157c389f",
+      "raw_digest": "9c969c6b0f58d519f9545a3993f55ddfba74aaf36f9cd829411a0932157c389f",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000397",
+      "decision": "採用推奨",
+      "reason": "現実否定ではないモデル化の目的と適用限界を説明する。外部の基本的科学理解を使うためcommon_knowledgeへの分離が妥当。",
+      "record_hash": "658fda7cedd34a05cc80651c27ca68502f998d08237201f002ecb41fe70dcfc3",
+      "raw_digest": "658fda7cedd34a05cc80651c27ca68502f998d08237201f002ecb41fe70dcfc3",
+      "digest_method": "record_hash=llm_benchmark.domain.digest(raw parsed record); raw_digest=SHA-256 of UTF-8 JSONL line excluding terminator",
+      "reviewer": "expand_st_a",
+      "read_scope": "最新レコードの全フィールドを実読: input全文、全参考、全expected/undesired、axes、知識分類、カテゴリ・全タグ、難度、provenance/schema",
+      "suggested_field_replacements": [],
+      "human_review": false,
+      "replacement_case": false
+    }
+  ]
+}

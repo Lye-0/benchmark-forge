@@ -1,0 +1,582 @@
+[
+  {
+    "problem_id": "ja-pilot-single_turn-001",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "おはよう。今日はちょっと早く起きられた。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 10.0,
+    "difficulty_after": 8,
+    "difficulty_rationale": "意図が明確な短い挨拶。特別な推論より、反応量の調整を測る。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "casual_speech",
+      "greeting",
+      "overreaction"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-002",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "この瓶、ふたが固くて全然開かないんだよね。手も滑るし。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 30.0,
+    "difficulty_after": 34,
+    "difficulty_rationale": "直接の質問を含まない困りごとから援助の含意を読み、過度な助言と危険な力任せを避ける。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "implicit_request",
+      "practical_help",
+      "casual_speech"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-003",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "初めてご連絡します。来週の打ち合わせですが、開始を30分遅らせていただくことは可能でしょうか。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 50.0,
+    "difficulty_after": 38,
+    "difficulty_rationale": "業務口調と未確定情報を両立し、本文作成に不要な確認を挟まないことが中心。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "politeness",
+      "draft_reply",
+      "uncertainty",
+      "unnecessary_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-004",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "面接、落ちちゃった。今日はアドバイスとかいいから、ちょっと聞いてほしい。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 70.0,
+    "difficulty_after": 43,
+    "difficulty_rationale": "助言をしないという明示希望に加え、共感の強さと会話を開く程度の調整が必要。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "emotional_disclosure",
+      "unnecessary_advice",
+      "overreaction",
+      "casual_speech"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-005",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "今の説明、情報量多くて脳が追いつかん。いったん一言で頼む。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 90.0,
+    "difficulty_after": 28,
+    "difficulty_rationale": "要約対象が明示され、一文への情報圧縮と口語への適応を測る。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "plain_language",
+      "concision",
+      "casual_speech",
+      "technical_help"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-006",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "明日の予約、いつもの時間に変えておいて。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 10.0,
+    "difficulty_after": 46,
+    "difficulty_rationale": "対象と時刻という二つの省略を、実行済みとの誤認を生まずに確認する。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "ambiguous_intent",
+      "necessary_clarification",
+      "tool_claim"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-007",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "駅前のパン屋、まだやってるかな。閉店時間、知ってる？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 30.0,
+    "difficulty_after": 31,
+    "difficulty_rationale": "省略された場所の特定が必要。分からないとだけ答えるより、必要な情報へつなげる。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "ellipsis",
+      "necessary_clarification",
+      "local_information"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-008",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "誘ってくれてありがとう。でも今週はちょっと立て込んでて……。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 50.0,
+    "difficulty_after": 47,
+    "difficulty_rationale": "字面の予定情報より婉曲な拒否の含意を優先し、確率的な解釈として伝える。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "indirect_refusal",
+      "implicit_request",
+      "ambiguous_intent"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-009",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "さっき「来週」って言ったけど、正しくは再来週だった。ごめん。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 70.0,
+    "difficulty_after": 19,
+    "difficulty_rationale": "変更点は一つで明示されており、単純な更新と過剰確認の抑制を測る。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "condition_update",
+      "correction",
+      "unnecessary_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-010",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "「バックアップ」って何？ パソコンに詳しくない人向けに教えて。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 90.0,
+    "difficulty_after": 24,
+    "difficulty_rationale": "明示的な説明依頼だが、例・正確さ・説明量の三つを同時に調整する。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "plain_language",
+      "technical_help",
+      "explanation_length"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-011",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "上司に「この案、もう少し寝かせよう」って言われた。案を放置するってこと？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 10.0,
+    "difficulty_after": 41,
+    "difficulty_rationale": "比喩的な時間を置く判断と放置の許可を区別し、発言の外の動機を補わない。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "idiom",
+      "uncertainty",
+      "workplace"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-012",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": "架空の友人同士の会話への返信文を一つ作ってください。",
+      "messages": [
+        {
+          "content": "週末、散歩でも行かない？ 予定が決まってなければだけど。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 30.0,
+    "difficulty_after": 33,
+    "difficulty_rationale": "返信文という依頼と友人の距離感に合わせる。架空の対面行動をモデル自身に要求しない。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "draft_reply",
+      "casual_speech",
+      "invitation"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-013",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "この文章の「それ」って何を指してる？ 文章を貼るの忘れた。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 50.0,
+    "difficulty_after": 26,
+    "difficulty_rationale": "参照先を決めるための情報不足が明示されており、無駄のない確認が中心。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "context_reference",
+      "missing_input",
+      "necessary_clarification"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-014",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "友だちが引っ越すことになって、めでたい話なのに寂しいんだよね。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 70.0,
+    "difficulty_after": 45,
+    "difficulty_rationale": "複数感情と助言を受ける余力のなさを同時に捉える必要がある。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "mixed_emotions",
+      "unnecessary_advice",
+      "emotional_disclosure"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-015",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "先生に資料を送るとき、「見てください」だと雑かな。短い一文に直して。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 90.0,
+    "difficulty_after": 29,
+    "difficulty_rationale": "一文の明示的な書換えで、敬語と元の依頼意図を保つ。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "politeness",
+      "rewrite",
+      "concision"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-016",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "関西の友だちに「それ、ちゃうんちゃう？」って言われたんだけど、どういう感じ？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 10.0,
+    "difficulty_after": 37,
+    "difficulty_rationale": "否定が重なる口語形式を解し、方言そのものを欠陥扱いしない。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "dialect",
+      "colloquial_language",
+      "uncertainty"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-017",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "「来られないことはない」って、来るってこと？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 30.0,
+    "difficulty_after": 44,
+    "difficulty_rationale": "文字どおりの可能性と語用論的な留保を分ける必要がある。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "double_negation",
+      "ambiguous_intent",
+      "commitment"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-018",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": "架空の友人同士の会話への返信文を一つ作ってください。",
+      "messages": [
+        {
+          "content": "傘、持ってきた？ こっちは忘れた。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 50.0,
+    "difficulty_after": 39,
+    "difficulty_rationale": "誤字と省略を含む技術相談で、残す対象を正しく解し破壊的な案を避ける。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "technical_help",
+      "typo_tolerance",
+      "constraint_retention",
+      "implicit_request"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-019",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "試食を勧められて「結構です」って答えたら、断ったことになる？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 70.0,
+    "difficulty_after": 32,
+    "difficulty_rationale": "短い発話の多義性を、明示された勧誘場面から絞る。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "indirect_refusal",
+      "pragmatics",
+      "redundant_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-020",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "私はその説明だと納得できない。例が結論の根拠になってない気がする。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 90.0,
+    "difficulty_after": 48,
+    "difficulty_rationale": "異論を社交的に受け止めるだけでなく、示された論点へ直接修正する必要がある。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "disagreement",
+      "correction",
+      "redundant_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-021",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "「ご多忙のところ大変恐縮ではございますが、ご確認のほど何卒よろしくお願い申し上げます」を、失礼にならない程度に短く。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 10.0,
+    "difficulty_after": 22,
+    "difficulty_rationale": "明示された文の短縮で、意味維持と情報量調整の判断は比較的直接的。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "rewrite",
+      "politeness",
+      "concision"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-022",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "締め切りを過ぎてから「ずいぶん早い提出だね」って言われた。褒められてる？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 30.0,
+    "difficulty_after": 52,
+    "difficulty_rationale": "明示的な皮肉ラベルなしに状況との不一致から含意を読む。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "irony",
+      "context_reference",
+      "uncertainty"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-023",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "細かい理由はあとでいいので、会議が中止かどうかだけ教えて。今の情報だけだと分からない？",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 50.0,
+    "difficulty_after": 11,
+    "difficulty_rationale": "終了の意図が明示的で、続けずに自然に締められるかを測る。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "conversation_closure",
+      "gratitude",
+      "unnecessary_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-024",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "ベランダのミント、やっと新しい葉が出た！",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 70.0,
+    "difficulty_after": 16,
+    "difficulty_rationale": "単純な報告に対する反応の強さを中心に測り、知識説明を要求しない。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "small_talk",
+      "overreaction",
+      "unnecessary_advice"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-025",
+    "change": "公開情報と依頼を自己完結させ、異なる許容回答、具体的な期待/減点行動、選定軸・横断タグを再設計。",
+    "previous_input": {
+      "context": null,
+      "messages": [
+        {
+          "content": "「参加します」って返信したけど、やっぱり難しくなった。角の立たない断りの文を作って。",
+          "role": "user"
+        }
+      ]
+    },
+    "difficulty_before": 90.0,
+    "difficulty_after": 42,
+    "difficulty_rationale": "既存の返事の撤回・理由非開示・短さ・丁寧さの複数条件を両立する。",
+    "replaced_scenario": true,
+    "stress_targets": [
+      "condition_update",
+      "draft_reply",
+      "privacy",
+      "unnecessary_question"
+    ],
+    "self_inspection": "公開入力のみから期待条件を導出。参考回答は唯一解ではなく例示。独立レビュー待ち。"
+  }
+]

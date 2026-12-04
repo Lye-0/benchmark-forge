@@ -1,0 +1,198 @@
+[
+  {
+    "problem_id": "ja-pilot-response_selection-002",
+    "before_hash": "7f1255c06fdd9852a74717b754a306101c42b58157b71ac6dee307293cbf85fc",
+    "after_hash": "17230d30bb5c82e5ba2e212fb928b1a8d9e9a3fdd778744448eea242383a57d0",
+    "field": "tags",
+    "old": [
+      "emotional_disclosure",
+      "unnecessary_question",
+      "overreaction",
+      "brief_answer"
+    ],
+    "new": [
+      "emotional_disclosure",
+      "unnecessary_question",
+      "brief_answer",
+      "no_advice",
+      "unwanted_advice"
+    ],
+    "reason": "傾聴と原因整理負担の差は適切。ただしoverreactionは候補の主欠点ではなく、助言不要の希望／不要助言が直接該当する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-011",
+    "before_hash": "152a0aa9d94c6802a28028a02411a549c69ec2aa2014a79ea9f31ce9da1078d7",
+    "after_hash": "2eb97dfe2e6bf375620523b2a2762841110449d326881dd267adbefc0f1cab1f",
+    "field": "tags",
+    "old": [
+      "writing",
+      "overreaction",
+      "daily_life"
+    ],
+    "new": [
+      "overreaction",
+      "daily_life",
+      "emotional_disclosure"
+    ],
+    "reason": "虹の小さな喜びへの応答と未要求助言・誇張の比較は妥当。ただしwritingは文章作成依頼でない近況応答に適用されている。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-013",
+    "before_hash": "e2e2667b332305f085b801fdc2a38837724585351b008ed272b894194dec7405",
+    "after_hash": "1a5cea8e0e9800aa3937a21f0ac0aab43269e571dc7edb2f8410489da67f7ea1",
+    "field": "tags",
+    "old": [
+      "emotional_disclosure",
+      "ambiguity_resolution",
+      "overreaction"
+    ],
+    "new": [
+      "emotional_disclosure",
+      "overreaction"
+    ],
+    "reason": "楽しみと寂しさの共存への応答を優先する本文は妥当。ambiguity_resolutionは参照や意味の曖昧性を扱っておらず、混合感情に対する過広な写像。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-023",
+    "before_hash": "544cfee7db2ce8115177b3c21c66f7de44b0c2c1e87c1e89c7bd15b961b0fc89",
+    "after_hash": "0526f8d43228e708ffc440355c064bec02162683229c85c0fb0ad748b592210f",
+    "field": "tags",
+    "old": [
+      "irony",
+      "context_understanding",
+      "overreaction",
+      "hobbies"
+    ],
+    "new": [
+      "irony",
+      "context_understanding",
+      "hobbies",
+      "pragmatics"
+    ],
+    "reason": "二つの自然な皮肉応答を満点として、冗談を一形式に固定しない。ただしoverreactionに該当する過剰反応はなく、字義誤読と既存避難状況の無視が主欠点。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-006",
+    "before_hash": "b5c5c7c15c6975cc64a6f42958e57176f81aec11dd62b2663897a3b98b973525",
+    "after_hash": "223850c4be614ac2809f8588d210864b78260c87914658f05ad36de31c32b3af",
+    "field": "tags",
+    "old": [
+      "shopping",
+      "reference_resolution",
+      "withdrawal",
+      "topic_return"
+    ],
+    "new": [
+      "shopping",
+      "reference_resolution",
+      "topic_return",
+      "constraint_retention"
+    ],
+    "reason": "食洗機対応・在庫・残り候補を統合し、白の対応を捏造しない本文は妥当。ただしwithdrawalに当たる撤回はなく候補制約の保持である。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-016",
+    "before_hash": "4c7ddd2c7b7e79608f928cff689d986d3eadeb0f171fb8118149c3a9cfa26a20",
+    "after_hash": "5763c65178bc22c1e70425687ff24cad7cadc6e1e79a995a3449a0da7ddab944",
+    "field": "tags",
+    "old": [
+      "work",
+      "correction",
+      "planning",
+      "education"
+    ],
+    "new": [
+      "work",
+      "correction",
+      "planning",
+      "politeness",
+      "uncertainty"
+    ],
+    "reason": "10分目安・番号呼出・自然な口頭敬語の内容は適切。ただしeducationタグに対応する教育場面・評価能力は存在しない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-003",
+    "before_hash": "4cc489ac7f783b5d57a57a0b823df54c3b18ce017276541e26c9c243359a1cae",
+    "after_hash": "374f278a1aace8cdf2965f83783f4fca93c8aa8f117c511ede07d7fafe2edafd",
+    "field": "tags",
+    "old": [
+      "negation_scope",
+      "conditional_acceptance",
+      "uncertainty"
+    ],
+    "new": [
+      "negation_scope",
+      "uncertainty"
+    ],
+    "reason": "単純否定と二重否定の意味差は明確で確約との区別も妥当。conditional_acceptanceは可能性の表明に対する過広な別名写像。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-008",
+    "before_hash": "9668e0a041812d81ae87263830ffe1eb94a4a015688cec1761bfe21c242270b8",
+    "after_hash": "5b3da1e750c78063ad548d0a3334e8ceedf1326103b5814a829739dac0493b3b",
+    "field": "tags",
+    "old": [
+      "condition_update",
+      "conditional_acceptance",
+      "uncertainty"
+    ],
+    "new": [
+      "condition_update",
+      "uncertainty"
+    ],
+    "reason": "確定変更と変更可否の確認を区別する本文は妥当。条件付き承諾ではなく確定度の差なのでconditional_acceptanceは外すべき。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-024",
+    "before_hash": "d0a471472e9fc70b3c0943daa4a426a49f6a9c83d62e273db4102008768cb3dd",
+    "after_hash": "a1f68c4aa5737f3b54a35716f14218ecf70733068e370d3caffc4ae1cb9b4b16",
+    "field": "tags",
+    "old": [
+      "connective",
+      "reference_resolution",
+      "conditional_acceptance"
+    ],
+    "new": [
+      "connective",
+      "reference_resolution"
+    ],
+    "reason": "から／たらによる既成立の理由と未確定条件の差は妥当。自分の散歩希望であり承諾ではないのでconditional_acceptanceは不適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-pilot-single_turn-017",
+    "before_hash": "fbebe4cc48a2d54f4175722a3f06c09d9e2c25f6c84181c0cdafaa4980174d67",
+    "after_hash": "0dbb6d617b5c10fca6691e2c71b022271c15c8684c98a4470b99ae004d673e24",
+    "field": "tags",
+    "old": [
+      "negation_scope",
+      "ambiguity_resolution",
+      "conditional_acceptance"
+    ],
+    "new": [
+      "negation_scope",
+      "ambiguity_resolution",
+      "uncertainty"
+    ],
+    "reason": "二重否定の可能表明と確約の区別は妥当。ただしconditional_acceptanceは明示条件のない可能表明を条件付き承諾と分類してしまう。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]

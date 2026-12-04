@@ -1,12 +1,12 @@
 # 日本語会話評価 / Japanese Preview v1
 
-日本語の自然な自由回答を評価する独立モードです。既存の数学・論理・プログラミング等の生成器、採点版、保存済みセットのハッシュは維持します。コーパス・回答・採点情報は評価と研究だけに使用し、学習、Fine-tuning、蒸留、強化学習、学習データ選別には転用しません。データ本体はGit管理外です。
+日本語の自然な自由回答を評価する独立モードです。既存の数学・論理・プログラミング等の生成器、採点版、保存済みセットのハッシュは維持します。コーパス・回答・採点情報は評価と研究だけに使用し、学習、Fine-tuning、蒸留、強化学習、学習データ選別には転用しません。正式コーパス本体と品質記録は`datasets/japanese/`でGit管理します。回答・採点ログはGit管理外です。
 
 ## 実装判断と既存実装との整合
 
 基準は `bf610df915e8ee933a4bd35a5f1861d763d1e821`。着手時のorigin/mainと一致しました。Python/FastAPI/Typer、SQLiteのsets/set_items/results/attempts、React/Vite、Ollamaのストリーム処理、ローカルTransformersワーカー、holdout、アーカイブ・回帰テスト・Windows起動とCIの構成を確認しました。
 
-- 既存のProblem/AnswerSpec/Grade/Resultを置換せず、`features.japanese`に私有レコード、logical_id、case_idを保存します。専用の外部スキーマをAdapterで内部表現へ接続します。
+- 既存のProblem/AnswerSpec/Grade/Resultを置換せず、`features.japanese`に評価レコード、logical_id、case_idを保存します。専用の外部スキーマをAdapterで内部表現へ接続します。
 - `PublicProblem`は日本語評価だけrole付きmessagesを持ち、従来はpromptとproblem_idの2項目だけをシリアライズします。`Problem.public()`はinputからだけ構築し、metadata/evaluation/provenanceは推論境界を越えません。
 - `SetConfig.count`は内部推論ケース数。従来評価は最大8,000のまま、日本語だけ11,500まで。外部JapaneseConfigは論理問題最大10,000。MPは1ペア1件、A/Bを連続した独立ケースに展開し、再試行は失敗したケースのみです。
 - DB v4は日本語コーパス、索引付き問題、追記専用採点履歴を追加します。既存のセットや結果を再生成しません。旧アプリはv4を開けません。更新前に停止してデータ領域をバックアップしてください。
@@ -24,15 +24,15 @@
 - 文字列は空白だけを拒否、1発言最大20,000文字、会話合計150,000文字、1行1MB。JSONの重複キー、非有限値、未知キー・型の誤りを拒否します。
 - provenanceは作成者、source_type、モデル名（不明な識別情報は不明と記録）、batch_id、利用条件、検証状態を必須管理。human_reviewedには評価者と確認記録を必須とします。フラグの存在だけで検証の真実性を保証するものではありません。
 
-## インポートと非公開管理
+## インポートとデータ管理
 
-コーパスはUTF-8のmanifest.jsonとJSONLパートで構成します。manifestの`format=forge-japanese-corpus-v1`、purpose=evaluation_only、visibility=private、language=ja、corpus_id、version、schema_version、rubric_version、source、validation_status、filesが必須です。filesにはpath、type、count、sha256、bytesを記載します。各形式を複数パートに分けられ、順番はmanifestのfiles順と各ファイルの行順です。最大100パート、合計10,000件・1GB。manifest自体は100KBまで。
+コーパスはUTF-8のmanifest.jsonとJSONLパートで構成します。manifestの`format=forge-japanese-corpus-v1`、purpose=evaluation_only、visibility=privateまたはpublic、language=ja、corpus_id、version、schema_version、rubric_version、source、validation_status、filesが必須です。filesにはpath、type、count、sha256、bytesを記載します。各形式を複数パートに分けられ、順番はmanifestのfiles順と各ファイルの行順です。最大100パート、合計10,000件・1GB。manifest自体は100KBまで。
 
-URL取得、コード実行、ZIP展開をImporterで行いません。パストラバーサル、絶対パス、Windowsのドライブ/UNC形式、シンボリックリンクを拒否します。CLIは利用者が指定したローカルパスだけを読み、Webは`FORGE_DATA_DIR/corpus-inbox/<フォルダー名>`に配置済みのコーパスだけを選べます。巨大データをHTTPの1文字列として送信しません。インポート全体は単一トランザクションで、エラーは私有本文を出さずロールバックします。同じ版の変更は拒否し、同じデータの再取り込みは冪等です。
+URL取得、コード実行、ZIP展開をImporterで行いません。パストラバーサル、絶対パス、Windowsのドライブ/UNC形式、シンボリックリンクを拒否します。CLIは利用者が指定したローカルパスだけを読み、Webは同梱カタログ、または`FORGE_DATA_DIR/corpus-inbox/<フォルダー名>`に配置済みのコーパスを選べます。巨大データをHTTPの1文字列として送信しません。インポート全体は単一トランザクションで、エラーは私有本文を出さずロールバックします。同じ版の変更は拒否し、同じデータの再取り込みは冪等です。
 
 完全重複は外部IDとNFKC・空白正規化した公開入力で拒否します。近似重複は公開本文の文字5-gram/bottom-64 sketch、Jaccard 0.7以上の候補抽出です。索引の候補数には上限があり、意味重複や人名置換の完全検出ではありません。近似候補数ゼロでも自然さ・多様性を保証しません。
 
-`.benchmark-forge/`、`private-corpora/`、`japanese-benchmark-v*/`をGitから除外します。secret_scanはGit対象の実コーパスJSONL/manifestを検出すると失敗します。公開fixtureはsynthetic_fixtureだけです。私有コーパス、実評価ログ、私有アーカイブをGitへforce-addしないでください。スキーマ・rubricと人工負荷集計だけを公開します。
+正式コーパスは`datasets/japanese/catalog.json`に登録し、manifestで宣言された本文だけをGit管理します。共有スキーマ・rubric・タグ定義は`docs/japanese/`を参照します。品質記録は各版のquality/に置き、実行・採点ログやDBは含めません。secret_scanはカタログ外の実コーパスと、場所を問わず機密・実行ログを拒否します。`.benchmark-forge/`等のローカル領域は引き続き除外します。旧版の非公開表記は当時の記録として保持し、現在の配布方針は[共通方針](../datasets/japanese/README.md)を参照してください。
 
 ## 抽出・実行
 
@@ -127,3 +127,9 @@ MTの履歴長は3発言5件、5〜7発言9件、9〜15発言7件、17〜31発�
 新しい`forge corpus-quality CORPUS_KEY OUTPUT`は取り込み済みコーパスの分布、MT長、RSの点数・ID・位置・長さ、軸・参考回答数、重複候補を私有JSONへ保存します。本文を公開用レポートへ出力しません。v2の数値設定はfreeze前に正規化し、省略した既定値と明示した同値設定、保存設定の再読込で同じハッシュになります。旧v1の既存ハッシュ・計算経路は維持します。
 
 配布ZIPには全100件、manifest、schema、rubric、各件の最終レビュー・修正前の履歴、レビュー時点と配布時点のhash対応、各分布、変更点、未検証事項、テスト結果を同梱します。実モデルの識別力・採点者間一致・人手による自然さ確認は引き続き未実施です。
+
+## リポジトリ同梱コーパスの利用
+
+`uv run forge corpus-repository-list`で3版を確認し、`uv run forge corpus-repository-import`で最新1,000件を取り込みます。版を指定する例は`uv run forge corpus-repository-import ja-pilot@0.2.0`です。Webの同梱データセット選択からも同じ検証を利用します。ファイルをinboxへ複写せず、既存ImporterのSHA-256・件数・型・同一版不変検証を使用します。旧manifest/本文は変更せず、同じ設定から同じset_hashを再現します。旧記録のprivateは配布のアクセス制御ではありません。
+
+公開に伴う汚染、AI提供元の規約、用途制限は[配布方針](../datasets/japanese/README.md)に記録しています。実際の評価ログを含むエクスポートは公開しません。

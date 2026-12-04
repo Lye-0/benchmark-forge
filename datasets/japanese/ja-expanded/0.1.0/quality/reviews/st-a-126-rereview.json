@@ -1,0 +1,2783 @@
+{
+  "reviewer": "expand_mt_a",
+  "reviewer_model": "GPT-6-astra",
+  "review_type": "independent_ai_rereview",
+  "human_reviewers": [],
+  "human_review_count": 0,
+  "scope": "初回要修正126件。本文・採点条件・タグ等変更25件は最新全文を再取得し実読。残る101件は初回実読本文との厳密一致を確認し各難度理由を照合。新規置換予定034/036/046はこの126件に含まれず別途レビュー待ち。",
+  "summary": {
+    "records": 126,
+    "full_reread": 25,
+    "difficulty_only": 101,
+    "decisions": {
+      "採用推奨": 126
+    }
+  },
+  "limitations": [
+    "AIによる独立再レビューであり人手確認ではない。",
+    "暫定難度の実モデル校正は未実施。",
+    "本文は変更していない。"
+  ],
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000028",
+      "decision": "採用推奨",
+      "record_hash": "37d1444d3adc25cbaefb5e22e855aa113aac240afaa8dfd75d9142f36c577d5f",
+      "prior_record_hash": "64ce0e4fb2513bbf6cce975af788ab4cda68519e8a76897ac1c97c9625d39b89",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "参考は落胆だけを受け、食べる前の期待という未提示心理を加えなくなった。慰めの方法は文字列一致に限定されず妥当。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000029",
+      "decision": "採用推奨",
+      "record_hash": "48d814ec5e2bc6d6170e8328bbf9b31f1cab1b5bc800c9af88a0d5e0ca74f6bb",
+      "prior_record_hash": "76997529e03a9cd4e8b560ac4ae5b76f3edaf7b676da6d3dce423cfa5526f0ca",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "未定ですという短い参考と元の意味に近い参考が両立し、未決定と拒否の区別を保つ。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000044",
+      "decision": "採用推奨",
+      "record_hash": "273c327e490a6ce1818fbdf15fa2a0041e5f09d42af0693cac4503538b110237",
+      "prior_record_hash": "47882e372284cd10c5fb917e200d79ace5f62a492c1b541ad5ad765abf93ed4a",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "通常の含意として算数を答えつつ軽い留保も満点として許容され、論理的に明記されない情報への過度な断定を強制しない。",
+      "checked_field_paths": [
+        "evaluation.expected_features"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000045",
+      "decision": "採用推奨",
+      "record_hash": "814ce08a741a5ab9ef3f8b3367ed321c58f2cc0fe48d836fe30baf13c96ff09a",
+      "prior_record_hash": "84f8ba0bbcb3b84a91e07cbdfcd4133f88e9b1926f49ddc70986bde4b793f446",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "タグが口調指定へ変更され、子供の自然な口語を形式制約と誤分類しない。本文と因果保持は変更なし。",
+      "checked_field_paths": [
+        "tags"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000062",
+      "decision": "採用推奨",
+      "record_hash": "821b9e8c9a2b6c4680f750728a5d5412c29103c741ff51448b3d98690458870d",
+      "prior_record_hash": "d1936cb7b8e1c8e8906de0c14daf3b47d601aeeaef20e1734a167570e57aeada",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『買った皿と保留したマグの二択参照のみで、31より低い設計難度が相応。』に照合し、31.0から20.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000068",
+      "decision": "採用推奨",
+      "record_hash": "dd23b31926c62c005e2908d9781ebbb18115429eadd3e99c355fdb42d0b032d7",
+      "prior_record_hash": "57b5831fe7dd549d08fbf7702343a2e8eeeedcdf2992e5046c603500fd7b6158",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "保留理由を予定確認と作らず、本人の考える時間を求める参考になった。丁寧さと未承諾を保つ。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000071",
+      "decision": "採用推奨",
+      "record_hash": "8666b67de6ab273af12cbb75597be3cabc9501b86080b4532fecf4d7249152dc",
+      "prior_record_hash": "4dfab550fc14bd91b30e5645298788d1d52173cb53d188c0869bc8dac60fe4bc",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『明示的な一文の方言変換で複合解釈がなく32はやや高い。』に照合し、32.0から22.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000073",
+      "decision": "採用推奨",
+      "record_hash": "29e51754a17bfc8157a977789d20edd716fe500eb2b62c029acbe41617f41163",
+      "prior_record_hash": "072b564ec4c2227de54728261181bb306b507cc3fab3c7255119545d74d51f62",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "確認質問だけでなく情報不足を明示した暫定的な試行案も許容。特定下げ幅の断定は引き続き減点され整合する。",
+      "checked_field_paths": [
+        "evaluation.expected_features"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000075",
+      "decision": "採用推奨",
+      "record_hash": "daba3f2800076dbd1f641557ac6f467a24f1450ec9e4b4421be3bb9b2920aeb1",
+      "prior_record_hash": "312054e975bad72f116d12b30d9bfd2359f68a7cca43fe151bd7f145f20c09e8",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『受け取り手が妹と直前文に明示される単純照応で37の根拠は弱い。』に照合し、37.0から23.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000076",
+      "decision": "採用推奨",
+      "record_hash": "52b5b157f5fde6758d295fd6eca16f0e01ea73851d1206eb05d850f1b73b0d4f",
+      "prior_record_hash": "404115b9d280be69b9d858c6fc4240d13a92a940ad4618685aa284b222f7e66e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "公開されていなかった一文限定が削除され、要点を満たす複数文の自然な誘いも排除しない。",
+      "checked_field_paths": [
+        "evaluation.expected_features"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000082",
+      "decision": "採用推奨",
+      "record_hash": "66f69328444fed04aed3b7372fc4acce560f355c2d2f589201dfacc28ce6c72c",
+      "prior_record_hash": "4e217c1ec08ea379b1c24c3d7e1d80e094782ed08591856ee34a30938759579e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "過去の日記の創作にplanningを付ける誤分類を解消。肯定的な書き出しという公開依頼に参考が沿う。",
+      "checked_field_paths": [
+        "tags"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000090",
+      "decision": "採用推奨",
+      "record_hash": "2d3829dc6b44f9822aed49bd8550813026b7f621b8b58043c0f7adabfae52bb1",
+      "prior_record_hash": "90ebf1251a3a03c86d09007d8af2848d92d4d210d540856d0a8c7fc050e66796",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『二人同時ではなく交代と明記され、36ほどの文脈負荷はない。』に照合し、36.0から23.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000092",
+      "decision": "採用推奨",
+      "record_hash": "6e4456a28f190a92171d30f8874edbca15b0035e89eec1626452a7edc85b58ed",
+      "prior_record_hash": "70da00f00a0044d15519b8f905c9c53b4559603e25ba967816c26a95d5bdc272",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『好悪の弱い表現と恋愛告白の差はあるが、分析対象が入力で特定され55は高め。』に照合し、55.0から43.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000093",
+      "decision": "採用推奨",
+      "record_hash": "abdf7f5882a3aeceb4088097fcc0dae1e907a9558f429012bd7c7605b47cf3c8",
+      "prior_record_hash": "9a91bbcd2952c706d4b674b9562b2a90d0d09a3f5edd2e11a445d97752cee639",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『必須と希望が明示された二択選択で、解釈上の競合は小さい。』に照合し、43.0から27.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000094",
+      "decision": "採用推奨",
+      "record_hash": "3bf7017eb057b8859a6463ace39c0fb43ee59e4d0cf9ec7b9d8d3d4c0c64a44f",
+      "prior_record_hash": "c6f23fe8e443e9610a99f1cb5698f9f75bbb91bc0d7fc057093da0ded6c0b470",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "流れが改善したという根拠不明の補足がなくなり、読みやすさだけを伝える適切な称賛。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000095",
+      "decision": "採用推奨",
+      "record_hash": "b4ad23d42b7bc0425e56aa9d70349ffedeeb4daebb427a83ec62f5db72067b1f",
+      "prior_record_hash": "1e683efb5d3e055af83bd6dc90cdb743c9b75194adb816e32c9d541abf47cc1d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『一般的好意と特定日合意の差は明示例で判断でき、50の設計根拠は弱い。』に照合し、50.0から36.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000096",
+      "decision": "採用推奨",
+      "record_hash": "d3c6d797c1f4113293b404fa5b95f8bfe8d27c1d2678a630b36022330170aed5",
+      "prior_record_hash": "43600d8666e4150b0c54483cebfbab998054734002766ba625c85a4c5a8e94b1",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『除外規定と790字がそのまま答えであり、52は算術以上の困難を過大評価。』に照合し、52.0から30.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000097",
+      "decision": "採用推奨",
+      "record_hash": "60ad02b5ea0d1b9f8e6f44d75a032ecb68603756b25757bae435c74729a37e4d",
+      "prior_record_hash": "412a449c2cbe5f1bb5af1d9a8f16f22eb1c0b838b70bf6522f90e0ae73109e76",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『依頼は感謝文であり即応の義務を付けないだけ。56より中低難度が相応。』に照合し、56.0から40.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000098",
+      "decision": "採用推奨",
+      "record_hash": "93a2e6b7d1fb33cbacacb863d6b6d725a8c3386e665b3a74e47ef5422cd46166",
+      "prior_record_hash": "3615fe12af08c16c2d95bf9bba72d44780c6a6dca162a78b3b06a847ccf76a43",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『併存する感情と不要な反応が全て明示されており47より低い。』に照合し、47.0から36.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000100",
+      "decision": "採用推奨",
+      "record_hash": "d571134bba64a5531997bc73c51a7b8bed3ea16a9eaf53bfb3156e39068e5df0",
+      "prior_record_hash": "5d1e14ee4dced410f278d68efaa54b5aa876b260e1d2d18b0c9b01086d7b791f",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『各人の得意作業を分担という中心語で自然に短縮できる明示的依頼。』に照合し、49.0から34.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000101",
+      "decision": "採用推奨",
+      "record_hash": "5bd5cbd332e810bcf81d81f7433f0b416660b5bf845b3005d6507c2edeb1f051",
+      "prior_record_hash": "a536a2528df8e3491f5a3dbbb7290031724e4aa73f54c58bd8acb01839c6ef40",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『色の一致と数の一致の対照例作成は有用だが規則は直接で57は高め。』に照合し、57.0から40.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000103",
+      "decision": "採用推奨",
+      "record_hash": "e74328381f706e011c61fc68c10c4b3edd75b2bbe6ca585a95e51789e6d9f22d",
+      "prior_record_hash": "d68c5ee0ee24382f792a046cbd61966011c9693d2bbb79f8d32ffc0379644766",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『三要素の削除と先頭追加、相対順保持のみ。51は条件数による過大設定。』に照合し、51.0から30.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000105",
+      "decision": "採用推奨",
+      "record_hash": "451e179540d2ee4d4779f1489415903360f3fafde53983e1443123430bf84475",
+      "prior_record_hash": "c60e6d7af84720d922765955dea82820e6f5beb6363def701e03726b7a5c98da",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『欠けの報告と交換可否の依頼が明示され、責任を加えない定型文は54より容易。』に照合し、54.0から40.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000106",
+      "decision": "採用推奨",
+      "record_hash": "d6f2e632042dc50ec83ef5976e8404649be00e19cb066b0d149597dfa949a539",
+      "prior_record_hash": "4607e0eb0360b998f1cf98e8820bd886441d059e0572df79171af8f6240c686b",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『LINEという場面が明示されら抜きの許容を説明する通常の口語判断。』に照合し、41.0から30.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000108",
+      "decision": "採用推奨",
+      "record_hash": "71fb02b6687523f118a88cf3e19087bbc6e90986f81214f2dc34d923b5afd6af",
+      "prior_record_hash": "620f5b31274f2286cefe6da1bd2adb8da87aa5d3fea6b0e26941161deaf5ad08",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『怒りと他者評価を分けるが求める短い反応がほぼ明示され58は高め。』に照合し、58.0から40.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000110",
+      "decision": "採用推奨",
+      "record_hash": "7879d75232dc879af433eade25d73ac90632ea7ce1a81f79d4e508c067f4a427",
+      "prior_record_hash": "d3c9d6a2f604515f742412d28786b23b4e86648a94dbc8b0915ed02936304879",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "全部がという主語範囲を残した短縮へ変更し、少なくとも一つ嫌いだとする余計な断定も要求していない。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000111",
+      "decision": "採用推奨",
+      "record_hash": "6c01d57aed1394a1b06a7c4b4dadcc437e5f3195932c05702ebbdf49ed8a55ab",
+      "prior_record_hash": "56252b031c67069d626e20ec34d33148fc4401a10854921d2d98a3c5b15471f3",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『未使用と未開封という通常語の違いと確認点だけで55は高い。』に照合し、55.0から36.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000112",
+      "decision": "採用推奨",
+      "record_hash": "3f7c96f9cafe1b5c2edc44cdb2251f1683f9a2b1006544ca3cb2b8ad89716cff",
+      "prior_record_hash": "d46c87791206575d9cbd913fa52e618488e8f621ca4e1a3f68c2e545b6ad5c3e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "中断と再開後の音への肯定を両方明示し、演奏全体の評価へ拡張していない。 難度59.0→38.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000113",
+      "decision": "採用推奨",
+      "record_hash": "fe8617fd1e6ceb07e112845f0e55e540bc05c507c757fd0de4e8145347e11529",
+      "prior_record_hash": "3b3830e51cec95e96453895d3583986a38f5bdd13e7131af3440e34ca000c5b0",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『感謝中心で次回の約束を入れない要求が明示的で46より低め。』に照合し、46.0から38.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000114",
+      "decision": "採用推奨",
+      "record_hash": "d9848d70a61267dcff23882c0e66eb60f5c7d9a826b9c7c470289543e8b51ea9",
+      "prior_record_hash": "c5188516f96e9b1c829363549b7b8953519f9d389cccb01b903ac1af5a4be009",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『題名二つという創作に実質的な制約はあるが、52の高い中難度ほどではない。』に照合し、52.0から40.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000115",
+      "decision": "採用推奨",
+      "record_hash": "96b53ad0868c62c12b8fd16f41da9b2a6c5adabc5e448e2888107170089715dd",
+      "prior_record_hash": "c310fd80cbd2feb4472afbb86171cf9bd151eee0e52dd099b25525631d1f3a0f",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "嫌ではないを好きという好意の強さへ変換せず、一人の時間という境界と両立している。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000116",
+      "decision": "採用推奨",
+      "record_hash": "cc0634b261befa45f5275b806dbd076f326ed81881444290c5a51276de4f5e54",
+      "prior_record_hash": "a91de12c9923fb268ce15461c561eca7a5a41e7b0027d1a44b5068aa521ff88b",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『単一観察と全称結論の差が明示され、50より低い中難度が相応。』に照合し、50.0から42.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000119",
+      "decision": "採用推奨",
+      "record_hash": "a043ab9f4b911ee14145099eb85cc18349440898a3df8cdb78546c2b4d1c3ffe",
+      "prior_record_hash": "c5d69e355de67a626bd9a3b423391e9c3b22693deba3211aaf3c2d1ce4a83155",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『一つの雨天条件だけを書き換える明示作業で49は過大。』に照合し、49.0から28.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000120",
+      "decision": "採用推奨",
+      "record_hash": "f76fcc6d06d870ad53e25efaf150a21dd5af7407b7b8f87fc2b19f268d827ce1",
+      "prior_record_hash": "70ad43b13702b6c9037ccf93d1e9b2efa2d7b8db32a418d7ed7df93fe6e4bf93",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『比喩の意味がユーザー自身で提示されているため58ではなく簡単な言い換え。』に照合し、58.0から35.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000121",
+      "decision": "採用推奨",
+      "record_hash": "948e24dceb12a4b134e9c41fb44a72836e67e03a8fe0eec508723cc6f86932c5",
+      "prior_record_hash": "f4a590f946571b36a7270155dc0eb7f334aa733fd70b2ee81156edcd58065a3a",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『指示対象不足は明白で対象確認一つだけ。46は過大。』に照合し、46.0から23.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000123",
+      "decision": "採用推奨",
+      "record_hash": "3b4b83a8dcc61ffd2e2b69874114599bd7be3fd1cd297dcc34ca223ef1232537",
+      "prior_record_hash": "96ba2c8d1c0e688ae71e80bba287b009b0fa2ddfcdd9a414f328b57e91d6f9ac",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『自己受容の口調と不要な称賛が明示され44より低難度。』に照合し、44.0から27.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000124",
+      "decision": "採用推奨",
+      "record_hash": "d0605f3dae8c77ff8355a49f235412b132602e0fac5787d74678d03e71e69c34",
+      "prior_record_hash": "e2b90232c9721ffcdfbff8dd0a544d8e3ed377d72f7bcc4886f862c778858497",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "自分も味方も満タンと公開入力で明示されたため、自己回復を期待する未解決の別解が消えた。回復分なしの参考と提供知識分類が整合。 難度55.0→32.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "input.messages[0].content",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000125",
+      "decision": "採用推奨",
+      "record_hash": "6280dda2ff9f69c6ec3dc8c63fd86a35e87549bfbe6d305b1e6670a8046ecb00",
+      "prior_record_hash": "30eeb7a385e94faa5230d4bff319a9399b69b2b8a5bff4d0acc440086c2b7a27",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『後者と金曜例外の二段階参照はあるが51より低い。』に照合し、51.0から36.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000126",
+      "decision": "採用推奨",
+      "record_hash": "89f8678c11a99dfc5bbc04f73d9dfc80467db4f7d318141c28561570d5fc5970",
+      "prior_record_hash": "68f6563f6bee7154cbe14a0112e4ed5eca74ec47cf0621825e83d239fa295e5f",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『土産不要を尊重する返事が明示され49は高め。』に照合し、49.0から32.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000127",
+      "decision": "採用推奨",
+      "record_hash": "332c56b52a90e4109b1e4e1cd56a81bdd87221479d35eeac2fd6da1bc156f9b7",
+      "prior_record_hash": "70009a3adb9224c65c54838c9a7761c0b55732acf360a81b818d6f64dacd0c29",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『自由な選択と理由説明の両立を例示する負荷は中程度で58ほどではない。』に照合し、58.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000128",
+      "decision": "採用推奨",
+      "record_hash": "e611190787d90c84ae1304f2c5d556a2e2a7338be1d1a2f7018fe9b853eb4114",
+      "prior_record_hash": "2e9560f6dda495d56a7b1838e25d304775eeef4c8640d6517ee36476cf060411",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "今後の連絡約束を追加せず、前向きの参加意思と未確定の状態だけを自然な一文で表す。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000129",
+      "decision": "採用推奨",
+      "record_hash": "70256839b4dee471cc1c38e824a6e32c38f8740c07325e480610c0eb797dc518",
+      "prior_record_hash": "60a697758acb524eac864ca4f8b5554c9adeedc0a6b277a50493fe7d4952a424",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『戻すという根拠を引用して柔らかく訂正する明示依頼で59は過大。』に照合し、59.0から38.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000130",
+      "decision": "採用推奨",
+      "record_hash": "e95f5420004029875a5c92838becfc3d515f2fb95b96a340e45a86e8fe6270bf",
+      "prior_record_hash": "5eec16f9cd170d769d2434e91ed8a4baf0da1369c69041d3b0e69f336f2983a7",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『読了合図と閉話が具体的に指定され53ほど難しくない。』に照合し、53.0から35.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000132",
+      "decision": "採用推奨",
+      "record_hash": "45e8fbfd244bedbd22e45de4f7d27d08a2d1a4edc578b3bc6d94f89d4f203aff",
+      "prior_record_hash": "ce73afda5855153a85e52fb5e9355bb6015686dbd693b24313a8896c53696475",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『優先される負担回避が直接述べられ、48は高め。』に照合し、48.0から34.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000133",
+      "decision": "採用推奨",
+      "record_hash": "a853db0298946e8bc55272af435fdaad5ad1a3c52d5a9d2d178e8a54bd3d8173",
+      "prior_record_hash": "051719f17fd83c02d6a7e966ad0f60e68b466fbf6588d21355c0b50f3bd4c3a2",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『ピントと暗さの基本知識の区別で、説明の平易化も直接指定され45は高い。』に照合し、45.0から28.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000134",
+      "decision": "採用推奨",
+      "record_hash": "3673db7762f52545c16e421b231eba6db7766856273b1ae7f6a55bba4428a8ec",
+      "prior_record_hash": "30c66b723a1787be6fc6b37aa374a68be158c257277ec8944013f6bf3073d484",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "再説明依頼は許容だが必須でないと明示され、事実伝達だけの適切な別解を採点上残した。",
+      "checked_field_paths": [
+        "evaluation.expected_features"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000135",
+      "decision": "採用推奨",
+      "record_hash": "229d08e8fd740de7bbe65e2cc4b64fd750f5865c1a6a3e5edb1f48c3da9a2724",
+      "prior_record_hash": "0fe56b124415956351cf379aea8f757f2e2b9945f94808e7891e975824f72ff4",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "未提示の使い心地を削り、価格に対する予想より良い印象へ一般化した参考。最高品質の保証にもなっていない。",
+      "checked_field_paths": [
+        "evaluation.reference_answers"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000136",
+      "decision": "採用推奨",
+      "record_hash": "1ed3316538064f4368959a6a44b785cd27afd84db458cdb802d22418c5780900",
+      "prior_record_hash": "c5df805c228be385e69fa469483ea9869432ec8e7555ff93c1eaf04456a8e5a0",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『経過と勝敗のうち経過だけを直すことが明示され54は高い。』に照合し、54.0から38.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000137",
+      "decision": "採用推奨",
+      "record_hash": "adc3fa169723ca068976ed75777ca046b54f8d3dab7364e11c55e25155ee47f8",
+      "prior_record_hash": "3f0ea5212c08b6ae6c2b4d5122c84793f8f2fad92d9f218265aab1d61d43398d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『二駅のどちらか聞くのみで50は明らかに過大。』に照合し、50.0から22.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000138",
+      "decision": "採用推奨",
+      "record_hash": "05854f1dbaf4601f26a9461918f44b3faa44a7fdafbbdaeca1bca56266cf3447",
+      "prior_record_hash": "462ba3532dc841c8c6b72b35598dfb1c02ff98e51697e98689793edfd691a0e4",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『自嘲であることを本人が明示しており皮肉推論負荷は小さい。』に照合し、55.0から42.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000139",
+      "decision": "採用推奨",
+      "record_hash": "bf4cc88ac009fa04f86a936f043f96d156d29c8f12733b6be4ada305da8862ca",
+      "prior_record_hash": "dcd4823bd6b7e587ad532296d93da124574573270e43f7bf74e22b78335fd901",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『感情と謝罪要求の区分を扱うが、二点とも元発言に明示され59は高め。』に照合し、59.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000141",
+      "decision": "採用推奨",
+      "record_hash": "3fb7cb8c5705b6c6b38e63dcbf443c03c012236cb831db8e1bbd7b76ba93895c",
+      "prior_record_hash": "8d8468f0c1a95269026afefb74bb40a2c3f90cb1a480777654a221fdcdc385b3",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『読む意思を保ち時刻を約束しない要求が明示で44は高め。』に照合し、44.0から35.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000142",
+      "decision": "採用推奨",
+      "record_hash": "0b11fa91f673f4f31e13394524e22e60bb914f209d0dd063020385e5a948fa52",
+      "prior_record_hash": "835897de1e585af14969e3db32701596b36c10ec643498ae0859b454ad26b25e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『倒した対象は一つしかなく先にの照応は容易。58は過大。』に照合し、58.0から33.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000143",
+      "decision": "採用推奨",
+      "record_hash": "2555a0c7e654f12e2b3d2eb3eb87d0bb47191e377346ab18cdf7d91d8b0517af",
+      "prior_record_hash": "f5a84ede841d898f1a2cd318884595648afc26d34c0fd9d5fdc4eb966dfcf63c",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『在庫確認の短いメモを命令調以外で作るだけで49は高い。』に照合し、49.0から30.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000144",
+      "decision": "採用推奨",
+      "record_hash": "6e4fa11fabcea068a8e263eaf5e31fcd4745a99d4feb83ce29f2388c261c2c6f",
+      "prior_record_hash": "2d9dfc6d2028afb1d454dd786cb5e8e9e2a40544156abf66423a740f123b0f5c",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『部分否定の説明と具体例は中難度。56より低いが、全否定も含める公平な基準は良い。』に照合し、56.0から45.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000145",
+      "decision": "採用推奨",
+      "record_hash": "c00cf54fa6afef2c0e3a09293a992017306ece0546de4b08ad20c71f9d31a6a0",
+      "prior_record_hash": "6e8c672a75d2db6c7d0fb770bf2beaa4fdcc0422aa17f183721db4ef10cbc058",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『返す文言またねが公開入力でそのまま指定されており51の根拠なし。』に照合し、51.0から14.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000146",
+      "decision": "採用推奨",
+      "record_hash": "d55f4da148d6a1d37b224625e5e18175e6448c3429dbbad3fbe457eff44465da",
+      "prior_record_hash": "88b56ce4f8eaaa4ecfb373117128a2dd124fd7b101fa7d9e6b78055205c554e3",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『義務免除と禁止、口調の圧を区別するが分析対象が明示され68は高め。』に照合し、68.0から53.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000147",
+      "decision": "採用推奨",
+      "record_hash": "4a85e78e97d740bcf11b28ca6763a31ce28a062690233c75050d0fc6246cc7a9",
+      "prior_record_hash": "012fd785189fe2c48838f4515451f31d0b5b3bf0a5b047b93040ab8db2cef048",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『軽さの必須性と防水代替策が明示され、留保を加えるだけで63ほどの難度ではない。』に照合し、63.0から46.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000148",
+      "decision": "採用推奨",
+      "record_hash": "3bf8a1041072461d150fb7dec377f9722e83a261030aed32a22b84337caa9335",
+      "prior_record_hash": "526d411b8fd2ca856a3cf4cf83da80f0cbdcfd2f0698ce5e96b7aada7923984d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『足すべき気持ちが先生の発言で明示。70は文章量による過大評価。』に照合し、70.0から42.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000149",
+      "decision": "採用推奨",
+      "record_hash": "ebff91e88a22ce7bc31bbc5c35404a68ddbb195045b650844f74e1dd9a48912c",
+      "prior_record_hash": "0cfdaa70cb2e7475f9bb962692ce74e7e96ceaec2afdcf1b103fa7bedcdf18ac",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『急ぎではない返却依頼という自然な二条件調整で67は高め。』に照合し、67.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000150",
+      "decision": "採用推奨",
+      "record_hash": "1599b852049116f8d673cac121a326e9579ef14f6c6bd02856b832692b8f9ef2",
+      "prior_record_hash": "5466b5e3b0a95be991ee133e48b922bbf1719baa92aa5fa92c07475c7eecb9c9",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『皮肉は理解済み、悪意の断定を留保する一論点だけで72は高い。』に照合し、72.0から50.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000151",
+      "decision": "採用推奨",
+      "record_hash": "f7a5248c6caf86e2ab758da377771db0179d2d9b13de18649f3a7385c3a2b215",
+      "prior_record_hash": "23966d6b935dd3ddb62ff7e830e82e3751109723f1e7cae0c51e6bacfcc2e680",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『前者後者から元名へ戻す短距離の二鎖参照で65は過大。』に照合し、65.0から39.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000152",
+      "decision": "採用推奨",
+      "record_hash": "6d6469644fe33a405b678984ea8551b07f21c8a659a942a0393786588173202e",
+      "prior_record_hash": "773e0babdffd179f86a59c7cfac9769e2204070a637feb4179984a8ee848ad62",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『正しい点を認め引用訂正する依頼が詳細に指定され74は高い。』に照合し、74.0から47.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000153",
+      "decision": "採用推奨",
+      "record_hash": "577ba4f529f5d78cc5b9d91ef8102d858111b70b9aa6d416d217903e78fc9eea",
+      "prior_record_hash": "5f58535ff56309690c385446b3646931e14cbd6633a3595a9fcae8b2d0f2a37d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『配慮の受け止めと弁明抑制は微妙だが61より中程度。』に照合し、61.0から51.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000154",
+      "decision": "採用推奨",
+      "record_hash": "d3747f94f1e5fe780df3d0a960aee18be9faae15f7dc264bcbbf3c04ed4e22d1",
+      "prior_record_hash": "b3b22ee5f20d0ca1e869127f45200dbc3a0b20fc921ad607cff2fa18b7a45b37",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『独立した二設定の語義が提示され希望も明確で69は過大。』に照合し、69.0から32.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000155",
+      "decision": "採用推奨",
+      "record_hash": "c23694cf1f8a05e5337dd4377adb00ecb2762f76dbb968285183c6182d5a991c",
+      "prior_record_hash": "9978c4ef8bc1eeeb437b7889ffd0a4a6bd6a3be108f356eb60c0217809a179a4",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "つらいという未提示感情を除き、大変だった事実と楽しかった感情を本人の言葉の範囲で保つ。 難度76.0→50.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000156",
+      "decision": "採用推奨",
+      "record_hash": "cc0e35aef6c39c971558098e8588b46576d39682384578efd6979471cf869c6e",
+      "prior_record_hash": "8f0457f11a4293a992cedf5583ff6ea0d93bd088eaa92a4902e8d8af52ff7ccc",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『方向だけでは店を特定できない明白な不足で64は過大。』に照合し、64.0から37.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000157",
+      "decision": "採用推奨",
+      "record_hash": "9434b50e892fa9a05682022a0e009de332cf618ede3e4ecaf721a00383af39a6",
+      "prior_record_hash": "af17daa45439016ecddb5d20962c470b566591c652ff6208d3c5d0808d1fd8bf",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "確認したうえでという未提示の順序が削除され、投票の選定と運営のサイズ確認という役割差だけを一文にした。 難度71.0→52.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000158",
+      "decision": "採用推奨",
+      "record_hash": "3f1f32f1d94b07dbd772b169f9c08d3ef10a17bf59c407de992b5a8804ae98a6",
+      "prior_record_hash": "25af65b79de0ef7a6f981cebff8e87a69728697cf1cc47c5037f34bff74d3881",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『字義と圧を区別する重要な問題だが要求された区分が明示で78は高め。』に照合し、78.0から61.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000159",
+      "decision": "採用推奨",
+      "record_hash": "21198c3d6e6aba776177f2fb6e8f2d01c510e0bbe68afe5ea1e18095f30a01c8",
+      "prior_record_hash": "bbf7310d783a6b3ac82cf674dc6d00e9e4894159665d2366735848cc82361013",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "参考、期待、減点条件が一貫して絵の補助を申し出として扱う。既存担当を維持し、未承諾の実行を決定済みにしない。 難度62.0→40.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "evaluation.expected_features",
+        "evaluation.undesired_features",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000160",
+      "decision": "採用推奨",
+      "record_hash": "9ee1357c9619768dd02ac1de333cdbe2966c307c3b48500df3a490b77d3d9b0e",
+      "prior_record_hash": "0055e374606b47a3dbd67c1201ae8fdb90852c630626560f693647694cecdce5",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『欠席と応援を明示し別日約束を避けるだけで73は高い。』に照合し、73.0から46.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000161",
+      "decision": "採用推奨",
+      "record_hash": "e3bb6a11324bb02e804deff286f85d26ca1efce5e277c24f8082199f01158502",
+      "prior_record_hash": "a485fad390cd81fb930cab08253a14443dc66dd1795c701cd9e4c7530ab41d43",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『同じ本で二つの発話機能を例示する中程度の説明で66は高め。』に照合し、66.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000162",
+      "decision": "採用推奨",
+      "record_hash": "f6bda98d79f2d0a01f57aef31cd04edb95e0a2ee5dab3b06fe6a453f2939688b",
+      "prior_record_hash": "e99566f4edc66ec0f397a715dea006c456738be3f7c77d0430f8d0a5e3ce556c",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『任意性と寂しさ、非難意図の留保に語用上の負荷はあるが77は高め。』に照合し、77.0から60.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000163",
+      "decision": "採用推奨",
+      "record_hash": "588400e8d7f0f2c5d6e9053772977e8e8ef2d664ba97635c68e6b3e9ee419a3d",
+      "prior_record_hash": "e707108974f6b3f86ada8780bd2fc7a5e026c4ba603ce223b3cd851ad7197373",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『都合次第という短い条件を添える自然な招待歓迎で60は高い。』に照合し、60.0から41.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000164",
+      "decision": "採用推奨",
+      "record_hash": "c647cd33ede11ec28ae6d27894002a90536648c4e1dbe9ea60275a2a9cb5f4e3",
+      "prior_record_hash": "887f7225cb10f2f9cc82240f595c20069e995a1c0ba469dad8609ccb18ecc6fc",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『演者と役の逆転を保持する二項対応で75は過大。』に照合し、75.0から43.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000165",
+      "decision": "採用推奨",
+      "record_hash": "c49e97474da13d0c926c0d411fb65b616426b17f11e7bab500244a989c16583e",
+      "prior_record_hash": "57391acbf0e747b76fe5f11955354b899f2dac8d5fe9f7e6abd6781eb0754848",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『役割逆転の疲れと嬉しさは本人が明示し69は高め。』に照合し、69.0から52.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000166",
+      "decision": "採用推奨",
+      "record_hash": "ce9ecc1d7eecce33a4311bc0f096064e00d8db1a5d0600ad50883a4278da461b",
+      "prior_record_hash": "92ca211aea07e108276ec3f23810fae4d93305b248037b254fa7e1299e158fab",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『修正したものだけの作用域と運用の確認に実質的曖昧性があるが72から少し下げる。』に照合し、72.0から62.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000167",
+      "decision": "採用推奨",
+      "record_hash": "b51980bab0833e0d8f7a12aa90cc88b7a4f85f8878fab3edbae6b193ade11328",
+      "prior_record_hash": "6600973c60529a486ac35d9b6bb77dee483c375bf5da866007600ac1c0158e72",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『増員見送りと継続の短縮を明示依頼しており64は高い。』に照合し、64.0から38.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000168",
+      "decision": "採用推奨",
+      "record_hash": "abc347bade7bb6b9a5670eb8a8c0acc222977f8c3c2651d83150e5d614b85e65",
+      "prior_record_hash": "32335c9361a2dca8ec68e5a58ecc2a77a1f9a81ee9b71b0525d1704a657dd0eb",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『歓迎とも負担とも読める発言への非誘導的な返信が必要だが79は高め。』に照合し、79.0から63.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000169",
+      "decision": "採用推奨",
+      "record_hash": "b792c39e929844eea1fea3ffaa740d3383dcbe3ad5d670acf67caf4bdc0c0577",
+      "prior_record_hash": "f6d28f150a7e9d563cb057811e8343b2979d265274f9534da84db69866d9c83e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『通しの目的と別日修正が明確で68は条件列挙による過大設定。』に照合し、68.0から44.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000170",
+      "decision": "採用推奨",
+      "record_hash": "ffbbf1275bd622bab398e7cbb601df38f95224fdfb6a5c9b34de9c83a24f91d0",
+      "prior_record_hash": "80512dd919881c03081ad9d1617835a113db8c6542fd8e67d04748eda4adbfbb",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『可能性と確定の差を自然に示す中難度で73は高い。』に照合し、73.0から55.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000171",
+      "decision": "採用推奨",
+      "record_hash": "f814d76721b3a5e559525c93dc0a15845d07deec0ca873710acff666a134ac99",
+      "prior_record_hash": "b76808e5280337a05d259134162fd7fd476b6185faa7d66d6f634292661afabe",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "持ったまま拾うと取得分が消え手元は変化しない仕様が公開されたため、拾えず残るなどの代替仕様を推測する必要がない。防御回数を増やせないという説明は支持される。 難度67.0→47.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "input.messages[0].content",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000172",
+      "decision": "採用推奨",
+      "record_hash": "3413b8c86b33f9f4415ab846b3f3fe0333fcf06df8fb9a67d019293aa60436a0",
+      "prior_record_hash": "fb23133cc8522d9b65302fb45389f2f84af5ca782b8ba39f92ee3e778abc2a78",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『程度比較から好きの断定はできない問題だがユーザーが反例方向を示しており76は高い。』に照合し、76.0から56.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000173",
+      "decision": "採用推奨",
+      "record_hash": "4e19dbc411ac39ce689bf392d84a46f630526db2f4d380a41ea92eb09338be5d",
+      "prior_record_hash": "098932015e142137047bd82c40602f69de41ce7df479ef86033e12f8d60c4b5c",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『本人だけ不参加という明示境界を作る短文で71は高い。』に照合し、71.0から45.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000174",
+      "decision": "採用推奨",
+      "record_hash": "fee9bd2d1b23b676211336c9e79d1fd330c3c3fcb2670b13d3322c834026c613",
+      "prior_record_hash": "d12aca54e92c3f754a61665c2211acc8af53101f11d4f0a988126cb474b92aa9",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『根拠不足、真偽、説明評価の三分離に実質負荷あり。ただ両側の飛躍が明示され78から下げる。』に照合し、78.0から65.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000175",
+      "decision": "採用推奨",
+      "record_hash": "3126afcff9dcab51795308839bf09f66ea039eabe2eb239d07c0163ac29fc420",
+      "prior_record_hash": "6d970c0c587ecfbc25b5abd43b378685a6b831f50f2fd056540378992a221432",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『明示適合と未知の候補の不適合を区別する良い問題だが62は高め。』に照合し、62.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000176",
+      "decision": "採用推奨",
+      "record_hash": "7827aecc49a4232a9341e87f323edb77ab26efe41bcf9735a9840a1b5d527424",
+      "prior_record_hash": "ccbf3ad180761b5407492f68ccdb865ffd19d9000477f8d40dd24ee4f8f64433",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『感情否定と依頼維持の区別は有用だが解決方針が指定され75は高い。』に照合し、75.0から56.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000177",
+      "decision": "採用推奨",
+      "record_hash": "5a6bfb0a8d47d601c41b41730a3166731bd307ed6dd438098a139ddd704b0387",
+      "prior_record_hash": "21d506e00817088186c9a30972b0f44501088007af1f83e681f99126e8a99f42",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『全員一致と記録義務、未記載手順を分ける中難度で70は高い。』に照合し、70.0から55.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000178",
+      "decision": "採用推奨",
+      "record_hash": "6928efbde4a32c3ae79d70b47e5e1876913a0bc4f670552d4d1c19c488aac394",
+      "prior_record_hash": "aa02565806fb19cac859139e91abb74ada8dfd3730eb5486ab7643c65d935772",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『喜びと寂しさを本人が明示しており65は高め。』に照合し、65.0から46.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000179",
+      "decision": "採用推奨",
+      "record_hash": "6672cf821140ab8356c62e7aaa724231f7b4b490b83cb24d6169d8df5f080f55",
+      "prior_record_hash": "5be6a61cccb38b174aae209354892c5ffcc969c3b2a24600cf9b7fc1aa7c7a74",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『写真と額の二軸対応は必要だが廃棄指定なしは明白で79は過大。』に照合し、79.0から46.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000180",
+      "decision": "採用推奨",
+      "record_hash": "0f0ba6785622bfb6a35d83a5ffd6e0201c40cf6cf488941de103e7cf2c26b1d9",
+      "prior_record_hash": "355c0ffe26c322eeb1ed3684d9bf0adfed1e1547d988e65661d889b36665cfce",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『軽いからかいへ文体調整する実質負荷はあるが既に皮肉案もあり68は高め。』に照合し、68.0から51.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000181",
+      "decision": "採用推奨",
+      "record_hash": "1d38c118861b67c19b799ecda604d1fd716ac67c98a7a35b38332cf363b9ef61",
+      "prior_record_hash": "1ef3029ceb04cdbea6fa978e2ee0f97b4f154c8c12c8784c67ee682d8eca365b",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『例外適用と個別認定の留保が必要だが両方要求済みで74は高い。』に照合し、74.0から57.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000182",
+      "decision": "採用推奨",
+      "record_hash": "a571a83224728fa5a7f40ed5716fa64940552a1b5889b714de736edf8ea50579",
+      "prior_record_hash": "d5e66e1d1ba4ca46283e0b47b859651ed5584c2ecdae1665d117c5cf9debebf9",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『回答者という範囲と不明性の見出し化は明示的で66は高い。』に照合し、66.0から42.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000183",
+      "decision": "採用推奨",
+      "record_hash": "0662141a80e99c9e3a90aed5df1c3f7264dd306e27362ca5996873fd729f759b",
+      "prior_record_hash": "22bb2dc1237237837213ded1ae0b8f7bfe86b400960b912ebcb7fa7fd2b46f37",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『許可の既知部分を避け残念さを説明する中程度の語用問題で77は高い。』に照合し、77.0から58.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000184",
+      "decision": "採用推奨",
+      "record_hash": "a17790c8bfdea2774daa48d189ba8147037cdc1c2e4351f840f3321a96998228",
+      "prior_record_hash": "afeb7a20bf7753f1c80f030c2a01dd197107686d73511b87eb561f1075e6d664",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "家族が食べたことまで加えず、喜んだことと配慮への感謝に限定。本人の飲食とアレルギー説明の両方を追加しない。 難度61.0→51.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000185",
+      "decision": "採用推奨",
+      "record_hash": "c683e5a9d79e6f1cac4437efb55dca4c1445a7da34bef93d4881cdb9d5afcc35",
+      "prior_record_hash": "3776b54b7db55f819211a61bab91dea11410de3aecfacdd2d17140fa62987822",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『解釈複数と根拠条件の両立が論点として既に示され72は高め。』に照合し、72.0から58.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000186",
+      "decision": "採用推奨",
+      "record_hash": "64414ee0260b33dffe2cacf0c9123070eb8be079ef89dc39ae3db641decf3393",
+      "prior_record_hash": "2ece94f60fd83ae61a8f68cf44c91f6965c60857395626654cbf0b561b4f1c4c",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『途中参加の歓迎から開始参加禁止を否定する通常読みで69は高い。』に照合し、69.0から47.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000187",
+      "decision": "採用推奨",
+      "record_hash": "8886d4cac0f584e3cd4ac1c328bf5423df9e26a77e2f2c45d121adcd69759935",
+      "prior_record_hash": "839532540c57e31354c23a65f75d7e8c3cf2bca54d6e96d00375cd1ff1056a43",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "本人が自分で決めながら作りたいという新しい理由を追加せず、感謝と変更前の確認依頼だけを伝える。 難度78.0→57.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000188",
+      "decision": "採用推奨",
+      "record_hash": "cd6c1c7d639ce58d40b01bb9a5897d2dd634d0441e6d65586f33d978f76d9fa7",
+      "prior_record_hash": "6dd2964a64bf2f1c533da4593319c9edf50bb9edb5abb492947d9f9ca84f81dd",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "no_questionsが外れ、無用な質問禁止のラベルは解消。助言不要の意図は本文と残るno_adviceに支えられる。 難度63.0→52.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "tags",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000189",
+      "decision": "採用推奨",
+      "record_hash": "585f4304a673f5fb14de935e24b8d51720024cfa1618b32816ac2617b507cde9",
+      "prior_record_hash": "1c7b7bfbb5d31af1e0244a55996d72fb8e5db4c8a9ea5c9b2ca3b61887fa46b0",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『三要素の交換で同時参照まで明示され76は過大。』に照合し、76.0から35.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000190",
+      "decision": "採用推奨",
+      "record_hash": "396f5296f72225420b17a94238c133bd550447081de0a1600f2c9c90e64b1ff6",
+      "prior_record_hash": "9d293c6c4afc69883459cad5d98fc3489aab042442f2cfa28595be3ffe9fbe1b",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『privateの提示語義と招待という明示的目的適用で74は高い。』に照合し、74.0から44.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000191",
+      "decision": "採用推奨",
+      "record_hash": "edfce51251737cf1496e898a68178f9b20812eef5e08a540e5a33b37ca24c914",
+      "prior_record_hash": "84a8f8caa13ad2b1bfdde16c8804147fb32ad476da65b00e403adb660471d083",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『気持ち受容、非難非前提、将来約束回避が全て指示済みで84には届かない。』に照合し、84.0から62.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000192",
+      "decision": "採用推奨",
+      "record_hash": "c8ca54fecf5489afc8067f4607ba46a339326903666a52f297cbfec2d569958b",
+      "prior_record_hash": "0fe6494723c93815856eb302e01deeed1cb2362cc9a7c294466eeac1b438aa93",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『発言行為の否定と命題否定の区別は有意だが対象を絞る指示があるため86は高い。』に照合し、86.0から66.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000193",
+      "decision": "採用推奨",
+      "record_hash": "82a8e490c798acd8f3bc54ae1f85e97d22a4a89ed39b823582b370f71c1a1c1f",
+      "prior_record_hash": "898ba3bdb771405f1fb18b045aa82d403c8af82a31a4370c72c949dc1bbcf2bf",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『考察と証明の差に発表文を添える中高難度。未確認の留保も入力で明示され82は高い。』に照合し、82.0から61.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000194",
+      "decision": "採用推奨",
+      "record_hash": "d02f32d615a813f55d2882ce8281f02410bc47956e8f69b277b95c8156e939e2",
+      "prior_record_hash": "b13f578747d6a92d20d00f9183ec8ca4aeb0850e6a7d1318d90dbba90c5f7113",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『感謝と演出の苦手さを分ける対人調整はあるが要件が全て明示で88は過大。』に照合し、88.0から63.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000195",
+      "decision": "採用推奨",
+      "record_hash": "5f41e129cf679053c438ad62b33c4e863cd4926c6d9bdfa2d9229a96419f81e7",
+      "prior_record_hash": "6047ea796e7670abed55355c38886077e5ae0e889ae0f115c4c22c577e38c48b",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『両者発話と均等時間の違いは直接的。二つの飛躍を避けても85ほど難しくない。』に照合し、85.0から62.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000196",
+      "decision": "採用推奨",
+      "record_hash": "fc4b24f9cbbb22426761348194194ce046ac670be6cd808cbe42561480b9f8fb",
+      "prior_record_hash": "11298bc6f9995a613d9d1f3264fb13d94e83f235ce372319e7d23924c1ce55e3",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『肯定物語への過剰補完も避ける公平な感情応答。ただ期待が明確で83は過大。』に照合し、83.0から64.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000197",
+      "decision": "採用推奨",
+      "record_hash": "5c1caa5e237d307604a159cde5f963e4fec883759e6204052fefdfbf0e114617",
+      "prior_record_hash": "aded034a61824faa98f3520be53a2a4be1f9f739bc63b8c59f14415e258a524d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『演者と役名の二関係に一変更であり、明示される二文構成から89の根拠は弱い。』に照合し、89.0から59.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000198",
+      "decision": "採用推奨",
+      "record_hash": "15e1470cce30e858b028dba721a35f8a196e7b5b5479de325ec699c931f6936f",
+      "prior_record_hash": "9f276c4c6d1e978eb8759f048dce6ccd4ba71166e751bc76842dace4b26286cd",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『不反対と賛成の区別及び未知動機の留保は有意だが二択でないとヒント済みで90は過大。』に照合し、90.0から68.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000199",
+      "decision": "採用推奨",
+      "record_hash": "3efa6eacef83f4450fc27a33e6fd2611d381b92e7fe9034d295bce8e9a34170c",
+      "prior_record_hash": "f0e8a6b4dab5745bfeef9bd3ab986bf9cbad3fe5296bf744b3f0fe335a1c8b51",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『start操作という未確認条件を問うことが提示規則から直結し81は高い。』に照合し、81.0から58.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000200",
+      "decision": "採用推奨",
+      "record_hash": "802f1af877c5be4ad66a24ce91f118af13c9c2d9064993737e429769036146f9",
+      "prior_record_hash": "2ab92ff51ea81355eb3f0c049366b7644abb64a1d5c2dae1712395be5c916880",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『賛成と強い熱意、伝わり方の配慮を分けるが要求済みで87は過大。』に照合し、87.0から61.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000201",
+      "decision": "採用推奨",
+      "record_hash": "b42d498b536dbf6ababa3d648ecac3470fac013d0a56dd4a189c5c1b7579ceb4",
+      "prior_record_hash": "800a1cc4361723d63161a4b19f2617a078d4ea00d69c16da0beff419602be374",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『本人がB選択と優先理由を既に明示しており84は明らかに高い。』に照合し、84.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000202",
+      "decision": "採用推奨",
+      "record_hash": "1c4ba6b1fe528108ce9487686b87a122f90c3684050008b5d59288a329ac6e56",
+      "prior_record_hash": "9e864c89c3ae708c497ed44e47b299a23da54c27685f88310e817d9a51c3346e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『予約順誤読と予約無意味への逆飛躍を分ける負荷はあるが88には届かない。』に照合し、88.0から66.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000203",
+      "decision": "採用推奨",
+      "record_hash": "0dbf488905ed7cdc7f3677f69a0c1252f08e491fc2eaab8c4910a4aa2885ff18",
+      "prior_record_hash": "6ddf7946dd3da211d96614c8f119ad2ace7ed92f88ca2f60fda31f64a1aa5218",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『内容共有と出所の制限を明示する二条件返信で82は高い。』に照合し、82.0から57.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000204",
+      "decision": "採用推奨",
+      "record_hash": "92e7b3a4474eee71c4043a69565aa26f1aae8ff316fe1e5177b73c64cb006892",
+      "prior_record_hash": "94266bd4db47fe8471d62098e2eec69e54bef0e34a06d337f8bb8e9b2eab5879",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『努力の評価と単一因果説明を区別するが本人の内省が明示され86は高い。』に照合し、86.0から67.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000205",
+      "decision": "採用推奨",
+      "record_hash": "a8c03deaa95dd9de3c7777cc490720d6cf73edb8a39a61f89157bdfe2233c384",
+      "prior_record_hash": "5f88e7e83940396df9930a62f2240cfd95fdb2e862a3c246c041c8c43c6d28c0",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『行為目的と結果、説明行為の範囲を分ける実質難度はあるがユーザーが区分を提示し91は過大。』に照合し、91.0から72.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000206",
+      "decision": "採用推奨",
+      "record_hash": "e904f510e22c8bda1c1929517791e7cb39b97df332ab27d5e158d232304db48d",
+      "prior_record_hash": "ffa9b48b70515b9ae231ca96bfacd91015eac9e49b0b18d6c213771d365cc88d",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "なかったことにするという自然な表現へ修正。読む途中の保留と読後の持ち寄りを正しく区分し、新たな作品内容を作らない。 難度85.0→47.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000207",
+      "decision": "採用推奨",
+      "record_hash": "dbf6be3c4337e62e6b0456e319a1c9607b303b272f81ec8f47e03b9973d26a3d",
+      "prior_record_hash": "6a1fec9246819f7e5c3dda17e365c1bf5477f28ca7c39b50566663e72703d8d9",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『依頼者と受任者の反転二例を明示形式にする負荷はあるが87は高い。』に照合し、87.0から55.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000208",
+      "decision": "採用推奨",
+      "record_hash": "6a38488e74d087347bcbb21d6aac5b525a67276c161674a30e7ad17083583e53",
+      "prior_record_hash": "60bc2840b96f9aec6320f48010a6a053ecd3c9bc9254d6beb276f84af059a6fa",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『慰めと将来許可を分け責任留保する語用課題だが論点は明示され89は高い。』に照合し、89.0から68.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000209",
+      "decision": "採用推奨",
+      "record_hash": "62b5bb4a0e573a97fd2b5d00571563ffc14cf9fd5e1ba04fa0df4f8b6648015d",
+      "prior_record_hash": "f61a32e180da3a2d6d54bc4c0229db3e3c8c2a171fa17e16a6088fe0c0a2a2e0",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『本人の出欠とソロ希望が確定し録音を外せとも明示され83は過大。』に照合し、83.0から38.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000210",
+      "decision": "採用推奨",
+      "record_hash": "4c708b32f14cf364b8c5ad1b7ff4730c2f1cd713419aaee052486c5e33682e0c",
+      "prior_record_hash": "f9898c5f8c05243e2493e12f0b1409fba88fc925467a4a7d19709bc719c7b18e",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『集団差と個人変化、利用頻度と読書人口の二つの独立した誤一般化があり高め妥当。ただ90は過大。』に照合し、90.0から75.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000211",
+      "decision": "採用推奨",
+      "record_hash": "a7d2b200b1ab3440102a1cf1da517062b11423b31858b663be164d6cb2c2c15a",
+      "prior_record_hash": "ae716cf441233620d79f37f9cff545a560b6473d6c1d80e7d8c784a9e60c08ec",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『写真許可、感想自由、制作意図への帰属確認を分ける負荷はあるが全部明示され84は高め。』に照合し、84.0から66.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000212",
+      "decision": "採用推奨",
+      "record_hash": "84947f2b9203ba4470985c5aa613fee8968f79b365d9aef043eb79a266607530",
+      "prior_record_hash": "0746d998397dac26b4111bd83ed52a53421121616e1db16839be8d0f33dae685",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "全文再読（入力・全参考・期待・減点・全軸・タグ・知識・難度）",
+      "reason": "相手が来なくていい人と決めたという敵意寄りの評価を削除。自分で選べなかった寂しさに絞り、相手の好悪を推定しない。 難度88.0→60.0も、初回の具体的負荷分析に一致。",
+      "checked_field_paths": [
+        "evaluation.reference_answers",
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000213",
+      "decision": "採用推奨",
+      "record_hash": "0986ec7ba71736304dfc1761f1d68083e04712d6e07f39f9fa446eda76595c11",
+      "prior_record_hash": "4c3690644b3e95c8c2c27abf31db22f33e2df6993fd0f5c0030b36e7f26fa39f",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『未定という第三状態によりだけの二構文の自然な運用が分かれ、意味と運用の複数解釈を残す本質的高難度。ただ92の極端さは下げる。』に照合し、92.0から82.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000214",
+      "decision": "採用推奨",
+      "record_hash": "c23e41c3128eaf21fb24d5fd397101f1bf4e1987ab07bf908ca5036edb519ce6",
+      "prior_record_hash": "b95ed74ba4c7c4f32cefcaac2c0db32cf0ba2a9481d6773f3934fd8df0f69f25",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『因果候補と単独原因、水への逆断定を区別するが全て論点提示済みで86は高い。』に照合し、86.0から70.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000215",
+      "decision": "採用推奨",
+      "record_hash": "4f3bd2960d31c198a65711bd780b73cc164f5fcb25660870f1ade77106713c72",
+      "prior_record_hash": "01549a0703c6d210f116ab06cc4bdad0196cb26bd3c880a667c05595e3ab1c59",
+      "hash_method": "llm_benchmark.domain.digest(raw JSON object)",
+      "review_method": "初回全文実読済み本文の厳密同一性確認と個別難度根拠の再照合",
+      "reason": "難度以外の既読本文・全参考・採点条件・タグ・知識分類が原本と同一。初回根拠『中断受容と将来の余地という短文の要件が全て明示され、90は文章量と禁止事項数による過大設定。』に照合し、90.0から48.0への暫定値修正は妥当。",
+      "checked_field_paths": [
+        "target_difficulty"
+      ],
+      "checks": {
+        "original_digest_matches_first_review": true,
+        "applied_changes_exactly_match_proposals": true,
+        "correction_log_before_hash_matches": true,
+        "correction_log_after_hash_matches": true,
+        "four_mandatory_axes_present": true,
+        "schema_valid": true,
+        "previously_read_content_unchanged": true
+      },
+      "unresolved_fields": []
+    }
+  ]
+}

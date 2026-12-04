@@ -376,7 +376,7 @@ def doctor(torch: bool = False, gpu: bool = False):
 
 @app.command("corpus-import")
 def corpus_import(path: Path):
-    """私有の評価専用JSONLコーパスをmanifestから検証・取り込み。"""
+    """評価専用JSONLコーパスをmanifestから検証・取り込み。"""
     from llm_benchmark.japanese import import_corpus
 
     try:
@@ -384,6 +384,28 @@ def corpus_import(path: Path):
     except ValueError as exc:
         typer.echo(str(exc), err=True)
         raise typer.Exit(1) from exc
+
+
+@app.command("corpus-repository-list")
+def corpus_repository_list():
+    """clone/pull済みのリポジトリに同梱された版を一覧表示。"""
+    from llm_benchmark.japanese_repository import repository_corpora
+
+    try:
+        typer.echo(json.dumps(repository_corpora(), ensure_ascii=False, indent=2))
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+
+
+@app.command("corpus-repository-import")
+def corpus_repository_import(corpus_key: str | None = None):
+    """同梱コーパスをその場で検証しローカルDBへ取り込み（ファイル複製なし）。"""
+    from llm_benchmark.japanese_repository import import_repository_corpus
+
+    try:
+        typer.echo(json.dumps(import_repository_corpus(store(), corpus_key), ensure_ascii=False))
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
 
 
 @app.command("corpus-list")

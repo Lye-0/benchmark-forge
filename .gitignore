@@ -28,6 +28,14 @@ credentials.json
 # Local pre-migration copies contain private results.
 .benchmark-forge-backup-*/
 
-# Private evaluation-only Japanese corpora and judgments
+# Local corpora, actual judgments and old delivery copies (cataloged releases live in datasets/japanese/)
 private-corpora/
 japanese-benchmark-v*/
+
+# Local evaluation archives / model checkpoints
+*.db
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.zip

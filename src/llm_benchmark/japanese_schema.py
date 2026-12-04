@@ -377,7 +377,7 @@ class Manifest(StrictModel):
     corpus_id: Identifier
     version: Identifier
     purpose: Literal["evaluation_only"]
-    visibility: Literal["private"]
+    visibility: Literal["private", "public"]
     language: Literal["ja"]
     schema_version: Literal["1.0.0", "1.1.0", "1.2.0"]
     rubric_version: Literal["1.0.0", "1.1.0", "1.2.0"]

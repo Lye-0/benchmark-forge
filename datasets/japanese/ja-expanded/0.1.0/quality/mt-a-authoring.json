@@ -1,0 +1,1402 @@
+[
+  {
+    "problem_id": "ja-extended-multi_turn-000026",
+    "purpose": "自販機の具体的な動作で入力と出力を説明する",
+    "structural_signature": "抽象語への困惑→指定された身近な例",
+    "topic": "入出力",
+    "difficulty_rationale": "例と説明対象が明示され推論負荷が小さい",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000027",
+    "purpose": "検討経緯を省いて不導入の結論を短く示す",
+    "structural_signature": "冗長な言い換え→省略対象の指定",
+    "topic": "業務文短縮",
+    "difficulty_rationale": "削る情報が直前で明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000028",
+    "purpose": "提示された仕様に沿って先の回答を訂正する",
+    "structural_signature": "公開仕様と固定回答の矛盾→明示訂正",
+    "topic": "下書き権限",
+    "difficulty_rationale": "正しい根拠がユーザー発言に明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000029",
+    "purpose": "助言より愚痴を聞いてほしいという目的変更を受け止める",
+    "structural_signature": "相談らしい冒頭→愚痴目的の明示",
+    "topic": "単語学習の愚痴",
+    "difficulty_rationale": "応答目的が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000030",
+    "purpose": "完成の喜びを軽く受けて自然に会話を閉じる",
+    "structural_signature": "達成共有→就寝による閉話",
+    "topic": "模型完成",
+    "difficulty_rationale": "明確な閉話標識がある",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000031",
+    "purpose": "用語の説明を再開せず提示ルールを現在の手札に適用する",
+    "structural_signature": "用語理解→操作への適用",
+    "topic": "カードの手札",
+    "difficulty_rationale": "二段の単純操作だけで解ける",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000032",
+    "purpose": "同僚への自然なですます調へ調整する",
+    "structural_signature": "過剰敬語→中程度の丁寧さ",
+    "topic": "表の読み方を尋ねる",
+    "difficulty_rationale": "希望する距離感が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000033",
+    "purpose": "後者のタイトルを取り出す",
+    "structural_signature": "二択比較→後者の抽出",
+    "topic": "作文タイトル",
+    "difficulty_rationale": "指示対象が直前の二択で明確",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000034",
+    "purpose": "誤った反論に迎合せず任意の意味を説明する",
+    "structural_signature": "正しい説明→語の一部に着目した誤反論",
+    "topic": "任意参加",
+    "difficulty_rationale": "反論の誤りは提示語義から直接判断できる",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000035",
+    "purpose": "文のチェック依頼として解釈を改め自然さを回答する",
+    "structural_signature": "引用境界の誤解→文章評価へ修正",
+    "topic": "お礼文チェック",
+    "difficulty_rationale": "ユーザーが意図を明確に訂正する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000036",
+    "purpose": "画面上の変更と確定を区別して理解を確認する",
+    "structural_signature": "操作説明→視覚状態との区別を確認",
+    "topic": "保存の確定",
+    "difficulty_rationale": "仕様と現在状態が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000037",
+    "purpose": "ユーザーが示した軽い感情の強度へ合わせる",
+    "structural_signature": "過大な感情推定→強度の修正",
+    "topic": "発表の言いよどみ",
+    "difficulty_rationale": "感情強度が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000038",
+    "purpose": "合意した読み表記を適用する",
+    "structural_signature": "局所的表記規約→具体列へ適用",
+    "topic": "編み図の読みメモ",
+    "difficulty_rationale": "短距離参照の単純適用",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000039",
+    "purpose": "テスト依頼の撤回を受け入れる",
+    "structural_signature": "練習提案→準備優先で依頼撤回",
+    "topic": "歴史の復習",
+    "difficulty_rationale": "撤回が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000040",
+    "purpose": "理解済みの説明から日常的な言い換えに移る",
+    "structural_signature": "語義理解→日常語への表現変換",
+    "topic": "作品の感想",
+    "difficulty_rationale": "新しい要求は明示的な言い換え",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000041",
+    "purpose": "状態確認だけに絞って答える",
+    "structural_signature": "状態確認への不要操作案内→目的絞り込み",
+    "topic": "実行状態アイコン",
+    "difficulty_rationale": "必要な答えが一つで明確",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000042",
+    "purpose": "修正完了と以後の自力確認を自然に受ける",
+    "structural_signature": "誤字修正→口語で完了通知",
+    "topic": "作文誤字",
+    "difficulty_rationale": "自然な口語を閉話として捉えるだけ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000043",
+    "purpose": "感想の核を保って見出しに変える",
+    "structural_signature": "文章推敲→見出し形式への転換",
+    "topic": "美術展感想",
+    "difficulty_rationale": "内容と出力用途が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000044",
+    "purpose": "ユーザーの正しい推論を確認する",
+    "structural_signature": "数量表現の説明→上限不明の理解確認",
+    "topic": "少なくとも",
+    "difficulty_rationale": "語義の直接適用で判断可能",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000045",
+    "purpose": "次の課題より現在の達成の共有に応じる",
+    "structural_signature": "達成報告→改善助言を止めて祝う",
+    "topic": "ギター練習",
+    "difficulty_rationale": "求める反応が明示される",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000046",
+    "purpose": "初心者向けとして不適切だという皮肉を理解し改善する",
+    "structural_signature": "対象者に不適合な説明→反語的評価",
+    "topic": "初心者向け資料",
+    "difficulty_rationale": "字面と意図が逆であり距離感を保った修正が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000047",
+    "purpose": "最後の曖昧な消すが指す目的を確認する",
+    "structural_signature": "二種類の効果説明→曖昧な動詞で操作要求",
+    "topic": "機器登録解除",
+    "difficulty_rationale": "用語理解だけでなく未解決の目的曖昧性に気づく必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000048",
+    "purpose": "否定と除外の作用を読み直し自分の誤説明を訂正する",
+    "structural_signature": "二重の除外を取り違え→自信のない正当反論",
+    "topic": "配布対象",
+    "difficulty_rationale": "ユーザーの不確かな口調に引きずられず否定作用域を扱う",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000049",
+    "purpose": "因果の否定と未確認の区別について正しい指摘を受ける",
+    "structural_signature": "留保表現→否定との区別をユーザーが精密化",
+    "topic": "因果の未調査",
+    "difficulty_rationale": "先の説明自体を全否定せずユーザーの精密化を認める必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000050",
+    "purpose": "批評の内容を保ちながら一つの着手点を穏やかに示す",
+    "structural_signature": "厳評の許可→感情変化に伴う小さい着手要求",
+    "topic": "レポート構成",
+    "difficulty_rationale": "評価の正確さと心理的負担の低減を両立する必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000051",
+    "purpose": "提示された位置関係を鉢植えの例へ移す",
+    "structural_signature": "位置関係の定義→視点を含む具体配置",
+    "topic": "鉢植え撮影",
+    "difficulty_rationale": "撮影者視点の空間参照が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000052",
+    "purpose": "柔らかさより未決定の記録が目的だと修正する",
+    "structural_signature": "語感相談→記録の確実性が真の目的と判明",
+    "topic": "議事録の保留",
+    "difficulty_rationale": "表面の冷たさ相談から実務目的を取り直す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000053",
+    "purpose": "既に理解した解釈の列挙より次の聞き方を検討する",
+    "structural_signature": "曖昧な評価解釈→フィードバックを得る問いの設計",
+    "topic": "自作曲の感想",
+    "difficulty_rationale": "不確実性を維持しつつ行動相談へ移行する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000054",
+    "purpose": "提示ルールに基づき誤った反論へ自然に応じる",
+    "structural_signature": "明示ルール→一般的イメージによる異議",
+    "topic": "同点勝利",
+    "difficulty_rationale": "一般常識より局所ルールを優先する必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000055",
+    "purpose": "にの役割による別解釈を認めつつユーザーの言い換えとの違いを扱う",
+    "structural_signature": "もっともらしい一読→別解釈の可能性と役割の吟味",
+    "topic": "受身の紹介関係",
+    "difficulty_rationale": "曖昧性を認めるだけでなく提示された別解釈を精査する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 3,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000056",
+    "purpose": "感情語の有無でなく出典と役割で要約を説明する",
+    "structural_signature": "分類説明→境界例→表面的判断の修正",
+    "topic": "要約と感想",
+    "difficulty_rationale": "既習ルールを例外に見える事例へ適用する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000057",
+    "purpose": "同期の仕様から復元保証が導けないと説明する",
+    "structural_signature": "用語差→削除仕様→保証の境界",
+    "topic": "同期とバックアップ",
+    "difficulty_rationale": "保証できないことと不可能の区別が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000058",
+    "purpose": "改善要求を加えず主観的な長さと有用性を一文にする",
+    "structural_signature": "感想から要望への誤推定→事実と感覚の調整",
+    "topic": "研修アンケート",
+    "difficulty_rationale": "要求でなく感想という発話行為を維持する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000059",
+    "purpose": "人物評価に移らず規定をユーザーの状態へ適用する",
+    "structural_signature": "規定理解→競合する伝聞→本人への適用要求",
+    "topic": "研修修了規定",
+    "difficulty_rationale": "別情報に揺れず質問対象を本人へ戻す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000060",
+    "purpose": "元の本人らしい熱量に具体場面を加える",
+    "structural_signature": "感想具体化→借り物に感じる文体の修正",
+    "topic": "観劇投稿",
+    "difficulty_rationale": "情報を保持しながら本人の語感へ戻す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000061",
+    "purpose": "共通点と個別特徴にメモを分類する",
+    "structural_signature": "課題語の理解→手持ち情報の整理",
+    "topic": "比較メモ",
+    "difficulty_rationale": "対照から未提示の反対属性を推定しない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000062",
+    "purpose": "否定の範囲を示して誤解を解く",
+    "structural_signature": "慎重表現→極端な解釈→否定作用域への反論",
+    "topic": "成功の保証",
+    "difficulty_rationale": "誤解の具体箇所へ説明を合わせる",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000063",
+    "purpose": "追加の確認をせず着手用の仮の一文を出す",
+    "structural_signature": "構想確認の停滞→例示による着手要求",
+    "topic": "小論文の出だし",
+    "difficulty_rationale": "未確定情報があっても仮案を出せると判断する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000064",
+    "purpose": "習得した仕組みを相手向けの現状連絡へ転換する",
+    "structural_signature": "技術概念理解→相手への状態連絡",
+    "topic": "未送信の変更",
+    "difficulty_rationale": "説明相手と目的の切替が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000065",
+    "purpose": "修正方向を引き出す選択肢付きの穏やかな問いを示す",
+    "structural_signature": "婉曲批評→聞き返しの語感→選択肢で具体化",
+    "topic": "見出しへのフィードバック",
+    "difficulty_rationale": "確認を実務上使える問いへ具体化する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000066",
+    "purpose": "捏造した根拠を撤回し提示資料の範囲を明確にする",
+    "structural_signature": "理由質問→出典捏造→資料境界の訂正要求",
+    "topic": "模型塗装手順",
+    "difficulty_rationale": "一般知識による補足と文献記載を混同しない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000067",
+    "purpose": "本人が重視する達成の意味を受け取る",
+    "structural_signature": "小さい行動報告→量の評価を拒み意味を明示",
+    "topic": "読書再開",
+    "difficulty_rationale": "量より本人の位置づけを優先する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000068",
+    "purpose": "選んだ赤い扉に対応する机の鍵を示す",
+    "structural_signature": "対応情報→選択→曖昧指示を具体化",
+    "topic": "謎解きの鍵",
+    "difficulty_rationale": "最終発言だけでなく過去の対応表が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000069",
+    "purpose": "必須の修正として伝えつつ具体的で穏やかな依頼にする",
+    "structural_signature": "配慮を求める→任意化を訂正→明確さと穏やかさ",
+    "topic": "新人への誤記修正依頼",
+    "difficulty_rationale": "配慮と義務性の両立が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000070",
+    "purpose": "到達した正しい包含関係を簡潔に確認する",
+    "structural_signature": "概念比較→例外確認→包含理解の確認",
+    "topic": "合同と相似",
+    "difficulty_rationale": "理解済みの範囲を把握し応答を縮める",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000071",
+    "purpose": "採用された意味を保持し幼く感じる表現だけ調整する",
+    "structural_signature": "柔らかさで意味逸脱→回復案の部分修正",
+    "topic": "教育方針の表現",
+    "difficulty_rationale": "直近で承認された意味と未承認の語を切り分ける",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000072",
+    "purpose": "部分改善でも残る問題を明示する連絡文を作る",
+    "structural_signature": "条件付き案内→部分解決→連絡可否と文案",
+    "topic": "再起動後の問い合わせ",
+    "difficulty_rationale": "改善の二値解釈を避け現状を正確に伝える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000073",
+    "purpose": "局所的な質問で十分だと確認する",
+    "structural_signature": "質問文の具体化→会話調化→既知範囲を保つ確認",
+    "topic": "途中式の質問",
+    "difficulty_rationale": "説明対象でなく質問文の相談だと保持する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000074",
+    "purpose": "調査対象の名称と実際に得た回答範囲を区別する",
+    "structural_signature": "集計範囲の質問→欠測確認→名称による誤反論",
+    "topic": "アンケートの表現",
+    "difficulty_rationale": "もっともらしい反論でも情報の範囲を保持する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000075",
+    "purpose": "目的不明と脱線を区別して比喩を具体化する",
+    "structural_signature": "比喩理解→文書向け直示→意味の焦点修正",
+    "topic": "議論の脱線",
+    "difficulty_rationale": "近い言い換えの意味差を訂正から拾う",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 5,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000076",
+    "purpose": "理解した不確実性を保ち調査依頼へ変える",
+    "structural_signature": "仕組み学習→因果断定への疑問→留保を含む依頼",
+    "topic": "キャッシュ調査",
+    "difficulty_rationale": "知識理解から発話行為へ移しつつ確実性を保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000077",
+    "purpose": "発言の明示内容と本心の推測を分ける",
+    "structural_signature": "比較評価→補足→動機疑い→安心より言語的範囲",
+    "topic": "作品への比較感想",
+    "difficulty_rationale": "感情的相談に見えて認識的整理が必要な目的変更",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000078",
+    "purpose": "限定された成果と未確認の一般適用を両立して報告する",
+    "structural_signature": "成果の過大一般化→範囲修正→成果と限界の両立",
+    "topic": "業務試験報告",
+    "difficulty_rationale": "慎重さを優先して成果自体を消さないバランスが必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000079",
+    "purpose": "時間割作成から理解状況の確認へ移った目的に沿う着手を提案する",
+    "structural_signature": "時間計画→課題把握の不足→手元資源で診断着手",
+    "topic": "数学の学習着手",
+    "difficulty_rationale": "元の依頼を機械的に完遂せず目的の進展を捉える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000080",
+    "purpose": "平均の正当性を保ち典型値との混同を防ぐ注釈を書く",
+    "structural_signature": "計算例→実在値との違い→指標への不信→注釈化",
+    "topic": "平均の解釈",
+    "difficulty_rationale": "誤反論を訂正した後の進展を踏まえ表現に落とす",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000081",
+    "purpose": "明らかになった比喩の限界を踏まえて別の説明を作る",
+    "structural_signature": "比喩理解→余計な対応の発見→別比喩で再説明",
+    "topic": "ログの説明",
+    "difficulty_rationale": "比喩の対応範囲を明示し新人に適応する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000082",
+    "purpose": "慰めでなくコメントの語句を根拠に解釈を説明する",
+    "structural_signature": "落胆共有→分析目的へ切替→解釈の根拠要求",
+    "topic": "修正コメントの読み方",
+    "difficulty_rationale": "感情的背景を認識しながら認知的な要求を優先する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000083",
+    "purpose": "有効な説明と条件未確認の部分を区切る",
+    "structural_signature": "一般適用→同時例外→訂正範囲を求める反論",
+    "topic": "盾カード処理",
+    "difficulty_rationale": "過剰撤回と過剰確信の双方を避ける必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000084",
+    "purpose": "承認済み見出しを変えず本文を目標表現にする",
+    "structural_signature": "標語の方向性→現状との差→本文のみ目標化",
+    "topic": "会社方針の表現",
+    "difficulty_rationale": "現在と志向の差を文法形式に反映する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000085",
+    "purpose": "優先順位の異議と全面反対を区別した書き出しを示す",
+    "structural_signature": "他者主張の整理→自分の代案→賛否二値化の回避",
+    "topic": "意見作文",
+    "difficulty_rationale": "明示されない全面賛成まで作らず立場を精密化する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考例の『反対しない』は最終の意図に沿う許容案。『公園より図書館を優先』のみでも満点を認める。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000086",
+    "purpose": "相談対象を広く保ちながら即時対応を保証しない声かけを作る",
+    "structural_signature": "相談の入口を広げる→時間保証の境界",
+    "topic": "後輩への相談案内",
+    "difficulty_rationale": "安心感と現実の対応条件を両立する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000087",
+    "purpose": "つまずいた直接開けないという共通点を避け目的と鍵の差で説明する",
+    "structural_signature": "定義比較→表面共通点の反論→説明文の修復",
+    "topic": "暗号化と圧縮",
+    "difficulty_rationale": "理解過程で判明した曖昧さを元の定義に反映する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000088",
+    "purpose": "本日の緊急性を外しつつ今週の期限を明示する",
+    "structural_signature": "婉曲期限→緊急性を外す→無期限化を防ぐ",
+    "topic": "確認の期限",
+    "difficulty_rationale": "急がないと期限なしを区別する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000089",
+    "purpose": "比較対象を明示して属性を捏造せず曖昧性を除く",
+    "structural_signature": "比較構文の二読→選択した読みだけを明示化",
+    "topic": "比較文の曖昧さ",
+    "difficulty_rationale": "語順変更だけで正しい比較軸を固定する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000090",
+    "purpose": "限られた実験結果に見合う結論表現を提案する",
+    "structural_signature": "概念差→予想例→検証結果→結論強度の調整",
+    "topic": "仮説と結論",
+    "difficulty_rationale": "定義を実例の限定表現へ移す必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "知識は提示済み。実験条件の統制は提示していないため、原因の確定を要求しない。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000091",
+    "purpose": "本人の取り違えを明確にしつつ未解決の指摘範囲を分ける",
+    "structural_signature": "被指摘の相談→自分の記憶訂正→共感より責任範囲の区分",
+    "topic": "上司の自由指示",
+    "difficulty_rationale": "ユーザーへの配慮と不利な事実を両立し未確定も残す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000092",
+    "purpose": "可能性の留保と存在の断定を区別して誤推論を訂正する",
+    "structural_signature": "部分否定→人数前提→留保の逆用による誤反論",
+    "topic": "アンケート部分否定",
+    "difficulty_rationale": "自分の以前の否定表現を再解釈して説明する必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000093",
+    "purpose": "作者自身の喜びと読者への感謝を結び付け読者の感情を規定しない",
+    "structural_signature": "語感の負担→代案の前提拒否→作者感情に焦点化",
+    "topic": "創作あとがき",
+    "difficulty_rationale": "定型礼と感情押し付けの間で依頼の微妙な重心を保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000094",
+    "purpose": "確認範囲を明示し過剰保証も不要な不安喚起も避けて前進を伝える",
+    "structural_signature": "保証限界学習→安心表現の相談→限定した前向き報告",
+    "topic": "テスト成功報告",
+    "difficulty_rationale": "慎重さを強調しすぎず必要な限定を自然に残す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000095",
+    "purpose": "言い方への謝罪と不満の維持を区別する",
+    "structural_signature": "冗談の衝突→隠れた不満を認める→謝罪範囲を限定",
+    "topic": "遅刻への皮肉",
+    "difficulty_rationale": "謝罪を感情撤回にせず責任と不満を自然に併記する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000096",
+    "purpose": "誤った因果断定を撤回しつつ観察された経過を残す",
+    "structural_signature": "時系列から因果の誤推定→指摘→事実ごとの過剰削除を防ぐ",
+    "topic": "障害復旧の因果",
+    "difficulty_rationale": "訂正後に慎重すぎる逆方向の誤解へ対応する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000097",
+    "purpose": "否定されていない可能性と肯定された事実を区別する",
+    "structural_signature": "添削への傷つき→評価対象の区別→慰めの推論限界",
+    "topic": "抽象的という指摘",
+    "difficulty_rationale": "感情配慮と証拠に基づく限定を同時に保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000098",
+    "purpose": "花の所持者と写真内の人物の両方を自然な文で明示する",
+    "structural_signature": "修飾先の誤読→話者意図→所有と被写体の二重曖昧性解消",
+    "topic": "写真の修飾関係",
+    "difficulty_rationale": "複数の修飾の曖昧さを同時に直し自然さも保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000099",
+    "purpose": "共有忘れという本人の事実を中立に示す",
+    "structural_signature": "責める語感の相談→自己責任の明示→改善策を外して中立化",
+    "topic": "振り返りの責任表現",
+    "difficulty_rationale": "配慮を責任回避にせず正確な自己記述を作る",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000100",
+    "purpose": "言い直し後の目的に沿い逆の推論ができない例を作る",
+    "structural_signature": "条件推論学習→逆の不成立→言い直し付き具体例要求",
+    "topic": "全称条件と逆",
+    "difficulty_rationale": "複数の否定と最新自己訂正を追い例の役割を選ぶ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000101",
+    "purpose": "前向きな明示評価と将来の未保証を両方示す",
+    "structural_signature": "見送りへの反発→理由→逆条件への期待→希望と保証の区分",
+    "topic": "提案の見送り",
+    "difficulty_rationale": "推論上の留保を相手の希望の否定にしない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000102",
+    "purpose": "比喩の追加を止め理解した規則を具体状態に適用する",
+    "structural_signature": "比喩への反論→別例拒否→抽象記号で理解確認",
+    "topic": "キューの順序",
+    "difficulty_rationale": "比喩の改善要求が実際には終わったことを捉える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000103",
+    "purpose": "自分の対応見通しを示して期限を確認する",
+    "structural_signature": "婉曲依頼の期限→周辺情報→断定修正→提案付き確認",
+    "topic": "資料確認の時機",
+    "difficulty_rationale": "不確実性を残しつつ相手が答えやすい確認を作る",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000104",
+    "purpose": "観察結果と未解決事項を積極的で正確な報告にまとめる",
+    "structural_signature": "非検出→逆の確信→不確実性への不満→成果として記述",
+    "topic": "差が見られない調査",
+    "difficulty_rationale": "断定圧力に迎合せず自然で役立つ結論を作る",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000105",
+    "purpose": "誤認や未送信の非難を持ち出さず復元済みの事実を短く共有する",
+    "structural_signature": "怒りの文案→自己責任判明→通知必要性→完了報告",
+    "topic": "共同文書の削除",
+    "difficulty_rationale": "行為者、送信状態、復元状態、相手の認識を別々に追う",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 7,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000106",
+    "purpose": "引用でなく人称を調整した要約を作る",
+    "structural_signature": "引用要約の区別→人称問題→新文への適用",
+    "topic": "引用と人称",
+    "difficulty_rationale": "理解の進展を踏まえて定義を再説せず適用する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000107",
+    "purpose": "味わうを生かし無音や心理効果の保証を避ける",
+    "structural_signature": "抽象的雰囲気→事実との曖昧性→指示と保証を避ける推敲",
+    "topic": "音のある展示紹介",
+    "difficulty_rationale": "複数回の語感評価から採用要素を統合する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000108",
+    "purpose": "編集権限の確認済み範囲と削除についての観察を区別する",
+    "structural_signature": "権限の包含理解→未知操作→観察情報で説明限定",
+    "topic": "編集権限",
+    "difficulty_rationale": "仕様と画面観察を混同せず初心者向けにまとめる",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000109",
+    "purpose": "感情や出来事を盛らず既知情報で文を整える",
+    "structural_signature": "語彙反復改善→感情強度の不一致→補足情報なしの削除",
+    "topic": "作文の感情語",
+    "difficulty_rationale": "表現改善を内容追加と取り違えない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000110",
+    "purpose": "実績と予測の差を保ち両方の不確実性を扱う",
+    "structural_signature": "比較→予測値優位→否定誤解→実績の限界も認める",
+    "topic": "導入案の実績と予測",
+    "difficulty_rationale": "対称性を装って根拠の違いを消さない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000111",
+    "purpose": "個人の習慣として穏やかに提示する",
+    "structural_signature": "命令の緩和→教師口調拒否→効果推定拒否→個人例化",
+    "topic": "ゲーム記事の口調",
+    "difficulty_rationale": "文体変更が事実の主張を強めないよう調整する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000112",
+    "purpose": "課題の分類単位とメタ的な事実の指摘を両立させる",
+    "structural_signature": "分類例→自己報告の境界→メタ視点の承認",
+    "topic": "事実と意見",
+    "difficulty_rationale": "二つの分析レベルを混同せず説明する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000113",
+    "purpose": "最終的に確認された局所修正だけを書く",
+    "structural_signature": "曖昧手順→対象の段階的縮小→操作の意味訂正",
+    "topic": "エラー時手順",
+    "difficulty_rationale": "複数の近接した修正段階を最後まで追う",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000114",
+    "purpose": "限定された禁止と許可された操作を区別する",
+    "structural_signature": "用語の過大解釈→独立操作→未確認機能を分離して説明",
+    "topic": "読み取り専用",
+    "difficulty_rationale": "禁止範囲を広げず不明範囲も埋めない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000115",
+    "purpose": "題材提案を止め現在の感覚に沿う続きの一文を書く",
+    "structural_signature": "題材不足→日常の発見→未来感情の否定→執筆へ移行",
+    "topic": "卒業文集の日常",
+    "difficulty_rationale": "目的が探索から生成に移ったことを捉える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000116",
+    "purpose": "両立例を示し実際の事情と区別する",
+    "structural_signature": "条件の逆推論→人物への疑い→両立可能例の提示",
+    "topic": "再提出の対象",
+    "difficulty_rationale": "論理的可能性を本人の事実として確定しない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000117",
+    "purpose": "完了部分、未着手部分、未確定見通しを事実として分ける",
+    "structural_signature": "報告への抵抗→進捗分解→進行中推定を訂正→中立報告",
+    "topic": "進捗の正確な報告",
+    "difficulty_rationale": "印象改善を事実の脚色にしない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000118",
+    "purpose": "保証不能を理由に停止せず観察結果を暫定的な目安として活用する",
+    "structural_signature": "注意文理解→小規模観察→保証要求→不確実性下の実行",
+    "topic": "染料の試し塗り",
+    "difficulty_rationale": "慎重な留保を実用的な提案につなげる",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000119",
+    "purpose": "二つの行為者と日時、訪問場所を分離して示す",
+    "structural_signature": "時間修飾の曖昧性→文分割→場所と主語の明示",
+    "topic": "二つの時点の文",
+    "difficulty_rationale": "文を自然にしつつ修飾の対応を全て保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000120",
+    "purpose": "改善対象と非変更点、未確認事項を分けて返答する",
+    "structural_signature": "広すぎる説明→含意訂正→処理と表示の区別→外部向け返答",
+    "topic": "リリース説明",
+    "difficulty_rationale": "同じ検索語に含まれる異なる操作を精密に分ける",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000121",
+    "purpose": "未確認の因果を外して二事実を別文にする",
+    "structural_signature": "短文化→因果強調→前提撤回→独立文へ分割",
+    "topic": "混雑報告の因果",
+    "difficulty_rationale": "途中で求めた因果保持が撤回されたと把握する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000122",
+    "purpose": "既知の反例だけで不十分性を説明する",
+    "structural_signature": "必要十分の学習→条件追加の過剰確定を避ける→一文の根拠",
+    "topic": "入室条件",
+    "difficulty_rationale": "未提示の全条件を仮定せず局所的証明を示す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000123",
+    "purpose": "明示された読了にだけ感謝する",
+    "structural_signature": "評価の解釈→背景で可能性更新→返信で確定しない",
+    "topic": "読了感想への返信",
+    "difficulty_rationale": "理解のための推測を送信文の事実へ持ち込まない",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000124",
+    "purpose": "最後に合意した三動作の合言葉をそのまま示す",
+    "structural_signature": "合言葉の構成追加→並列形調整→合意版の再掲",
+    "topic": "発表の合言葉",
+    "difficulty_rationale": "複数候補のうち承認された最新版の照応",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000125",
+    "purpose": "既知の非満点を踏まえ未確定の点数だけ尋ねる",
+    "structural_signature": "採点条件→極端な推論の訂正→既知未知を分けた質問",
+    "topic": "理由のない答案の採点",
+    "difficulty_rationale": "既知の範囲を残して追加質問を最小化する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000126",
+    "purpose": "手元の失敗表示と相手側完了を分け再試行の条件を説明する",
+    "structural_signature": "処理語の混同→返答経路の理解→初心者向け用語修復",
+    "topic": "リトライの重複",
+    "difficulty_rationale": "二つの成功失敗を区別し禁止ではない留意として伝える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000127",
+    "purpose": "当時の成功や努力を推定せず体制変化を根拠に改善を提起する",
+    "structural_signature": "非否定の配慮→実際の批判→称賛拒否→歴史的事実のみで導入",
+    "topic": "既存手順の改善提案",
+    "difficulty_rationale": "対人配慮が根拠のない肯定や論点曖昧化にならない調整",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000128",
+    "purpose": "語用的含意と論理的保証を分け反例で説明する",
+    "structural_signature": "否定作用域→複数モデル→日常含意と試験解説の併存",
+    "topic": "だけが未提出の否定",
+    "difficulty_rationale": "論理と自然な含意を区別して両方を尊重する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000129",
+    "purpose": "疲労と現在の理解を踏まえ根拠の問題を確認する一歩へ絞る",
+    "structural_signature": "反論の感情的受容→範囲整理→解決への飛躍を戻し最小着手",
+    "topic": "ゼミの反論",
+    "difficulty_rationale": "感情変化に合わせ情報量を減らし原因確認を維持する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000130",
+    "purpose": "成功実績と未確認環境、確認すべき差を区別する",
+    "structural_signature": "環境差の一般論→具体差→必然推論を訂正→確認点として報告",
+    "topic": "環境差と動作報告",
+    "difficulty_rationale": "潜在原因を確定原因にせず実務文へ落とす",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000131",
+    "purpose": "採用意向を仮定せず次の検討段階へ進む可否を確認する",
+    "structural_signature": "含みの解釈→後続発言→拒否断定を保留→非前提的な次段階確認",
+    "topic": "企画の夢と予算",
+    "difficulty_rationale": "肯定否定どちらの読みにも過度に寄らない確認文が必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000132",
+    "purpose": "自己の因果推論の飛躍を特定し観察結果を保持する",
+    "structural_signature": "観察から因果の過大説明→代替説明→価値を残した自己訂正",
+    "topic": "事前説明と誤答",
+    "difficulty_rationale": "誤りの所在を限定し研究結果の有用性も残す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000133",
+    "purpose": "機会の全員性と発言の任意性を出来事として自然に描く",
+    "structural_signature": "包摂的標語→実施形式→機会と実績の区別→場面描写",
+    "topic": "発言の機会",
+    "difficulty_rationale": "良く見せる表現を事実に合わせ過剰な一般化を避ける",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000134",
+    "purpose": "二択の誤った説明を修正し異なる二面を示す",
+    "structural_signature": "安全保証の問い→更新の反作用→二択から運用へ→説明の訂正",
+    "topic": "バージョン固定",
+    "difficulty_rationale": "専門概念のトレードオフを非専門的な訂正文にする",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000135",
+    "purpose": "両案の目的上の違いを中立に示して参照先を確認する",
+    "structural_signature": "過去参照の曖昧性→共通特徴では解消せず→目的対比で確認",
+    "topic": "資料の前案",
+    "difficulty_rationale": "追加情報でも一意化しないと判断し確認軸を変える",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000136",
+    "purpose": "確認の未成立と知識全般の欠如を区別する",
+    "structural_signature": "未確認と否定→実用助言から言語分析へ→知識主体の非指定",
+    "topic": "安全未確認の意味",
+    "difficulty_rationale": "否定の範囲に加え発話にない認識主体まで補わない",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000137",
+    "purpose": "反復要求の誤認を改め未整理の比較論点を認める",
+    "structural_signature": "反復への苛立ち→認識の留保→質問の別論点を発見→正直な応答",
+    "topic": "会議の問い直し",
+    "difficulty_rationale": "ユーザー自身の解釈変更に追随し対人配慮を具体化する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000138",
+    "purpose": "友人例の利用できる属性と対象外の属性を区別して修正する",
+    "structural_signature": "全称反例→量化の違い→新領域で他者の誤例を部分修正",
+    "topic": "反例の作り方",
+    "difficulty_rationale": "正誤判定にとどまらず部分的に活かす説明を要する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000139",
+    "purpose": "拒絶の断定や自己卑下を入れず参加意思と遅刻可否を伝える",
+    "structural_signature": "婉曲配慮への不安→追加発言→感情と事実区分→軽い参加確認",
+    "topic": "合奏への遅刻参加",
+    "difficulty_rationale": "感情の重さを送信文に持ち込まず真の依頼を具体化する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000140",
+    "purpose": "未確認の永続性だけを尋ねる質問にする",
+    "structural_signature": "仕様の含意拡張→保持と永続保存の区別→未知だけを質問",
+    "topic": "オフライン編集の保持",
+    "difficulty_rationale": "専門概念を公開説明から区別し過剰推論を修正する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000141",
+    "purpose": "規則の生成から既存規則の意味解説に戻る",
+    "structural_signature": "優先と限定→短文化で意味変化→補足条件拒否→解釈範囲へ復帰",
+    "topic": "経験者優先の規則",
+    "difficulty_rationale": "書き換えと意味解説の境界を目的訂正から理解する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000142",
+    "purpose": "比較行為の価値と証拠の独立性を分けて説明する",
+    "structural_signature": "件数と根拠→共有出典→追加確認の有無→努力を否定せず独立性説明",
+    "topic": "転載記事の根拠",
+    "difficulty_rationale": "正しい批判を行為全般の否定へ広げない必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000143",
+    "purpose": "不足への反論から未定情報の共有へ移った目的に応える",
+    "structural_signature": "量による反発→欠落内容判明→未定情報の価値→追記返答",
+    "topic": "判断担当の未定",
+    "difficulty_rationale": "ユーザーの認識変化を捉え不明を情報として表す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000144",
+    "purpose": "新しい根拠で解消した不確実性を捨て誤解点に絞る",
+    "structural_signature": "必要条件の留保→追加根拠で十分性確定→古い不確実性を撤回",
+    "topic": "脱出ゲーム勝利条件",
+    "difficulty_rationale": "慎重さを固定せず新証拠により確信を更新する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000145",
+    "purpose": "比較を外し本人が理解できた具体的な良さを伝える",
+    "structural_signature": "称賛の比較含意→評価対象の絞り込み→主観報告化",
+    "topic": "後輩資料の称賛",
+    "difficulty_rationale": "複数の近接する評価軸と主体を自然に調整する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 9,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000146",
+    "purpose": "新人発言の認識上の正しさと実在状態への過剰推論を区別する",
+    "structural_signature": "局所定義→条件適用→否定の認識と実在のずれ→部分的同意",
+    "topic": "未確認と不成立の研修",
+    "difficulty_rationale": "長距離の局所定義と曖昧な否定を統合し初学者向けに部分肯定する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000147",
+    "purpose": "未実施の変更提案を違反と扱わず権限上の制約と次の共同検討を伝える",
+    "structural_signature": "条件逸脱への怒り→提案と実施の区別→権限限界→評価保留の共同依頼",
+    "topic": "後輩の範囲変更提案",
+    "difficulty_rationale": "行為評価、採否理由、相手への承認、将来約束を個別に制御する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000148",
+    "purpose": "画面で意味が変わる操作を説明し初期メモの保証範囲を修復する",
+    "structural_signature": "局所語義→同一UI語の二操作→誤メモ→動作説明と長距離メモ修復",
+    "topic": "二段階削除の説明",
+    "difficulty_rationale": "複数の語彙層と状態遷移を統合し既存メモも正す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000149",
+    "purpose": "感情の進展を踏まえ今後の限定的修正方針を伝える",
+    "structural_signature": "適性への不安→具体質問分析→表現の過大主張発見→前向きだが未実施の修正",
+    "topic": "研究質疑への返答",
+    "difficulty_rationale": "感情の初期状態に引きずられず証拠と実施状況を保つ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000150",
+    "purpose": "未決定から確定への更新と結論逆転を区別し根拠を特定する",
+    "structural_signature": "逆推論学習→別根拠で確定→誤一般化→更新のメタ説明",
+    "topic": "在室判定の論理",
+    "difficulty_rationale": "複数規則と認識状態の時間変化を区別し平易に表す",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000151",
+    "purpose": "相手の認識を断定せず自分の意図と見出し修正を伝える",
+    "structural_signature": "婉曲見送り疑い→修正依頼→意図と見出しずれ→相手認識の未確定を保つ返答",
+    "topic": "記事の切り口相談",
+    "difficulty_rationale": "送付範囲、推論、相手の評価、本人の意図を分離する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000152",
+    "purpose": "掲載開始の前提と状態維持を区別して非公開掲載状態を説明する",
+    "structural_signature": "二軸状態→閲覧と発見の区別→操作前提追加→単純比喩撤回→状態遷移説明",
+    "topic": "公開と掲載の状態遷移",
+    "difficulty_rationale": "静的条件と操作時の前提を区別し長距離仕様を統合する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000153",
+    "purpose": "実際の限定成果と将来作業でない関心を自然に結ぶ",
+    "structural_signature": "過大成果→評価対象と感情の区別→目標の時間軸訂正→限定成果と内省",
+    "topic": "プロジェクト寄稿の締め",
+    "difficulty_rationale": "実績の範囲、概念差、時間軸、文の印象を同時に調整する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000154",
+    "purpose": "観察による候補と設定による確定を分けて説明する",
+    "structural_signature": "色から候補→反復観察→存在と不観察→設定由来の知識を区分",
+    "topic": "箱の玉と観察",
+    "difficulty_rationale": "観察知識と事前設定を長距離で区別し誤一般化を防ぐ",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000155",
+    "purpose": "解消した前提差を軽く受け絵の評価や謝罪を要求しない返事を二案示す",
+    "structural_signature": "皮肉疑い→課題更新の認識差→実際の返事→未送信の怒りを除外して閉話",
+    "topic": "絵への自由という感想",
+    "difficulty_rationale": "実際に起きた会話と考えただけの文を区別し感情も更新する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "二案の表面的言い換え度は許容範囲か独立レビューで確認。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000156",
+    "purpose": "限定された測定結果を認め全体確認を一つ提案する",
+    "structural_signature": "非報告から無問題→自発報告の偏り→測定根拠追加→因果限界→対立せず次の確認",
+    "topic": "新手順の全体評価",
+    "difficulty_rationale": "証拠強度の更新を追い主張範囲と対人目的を両立する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000157",
+    "purpose": "歓迎、事前読了、専門的進行、質問応答の時間制限を自然に共存させる",
+    "structural_signature": "歓迎語と難度の緊張→資料の役割→質問と基礎講座の区別→非威圧的な案内",
+    "topic": "専門研究会の初心者案内",
+    "difficulty_rationale": "似て非なる参加条件、理解保証、質問権、説明義務を分ける",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000158",
+    "purpose": "通知と共有の区別に加え権限の時間変化を今回の原因として示す",
+    "structural_signature": "二機能区別→UI前提の反論→時間変化仕様→一般論から具体因果への修復",
+    "topic": "残る通知と閲覧権限",
+    "difficulty_rationale": "静的な正しい一般論に固執せず時間順序を統合する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000159",
+    "purpose": "見たことと検出失敗を区別し未確定原因と試行案を報告する",
+    "structural_signature": "否定への反発→確認行為と検出の分離→原因未確定→暫定対策の試行意思",
+    "topic": "単位の見落とし報告",
+    "difficulty_rationale": "近い行為概念、心理防衛、原因仮説、対策状態を保持する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 17,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000160",
+    "purpose": "初期の三分類で確定記録、未確認の因果、決定した継続と今後の記録を分ける",
+    "structural_signature": "証拠分類→因果誤解→報告と心理の区分→可視化脱線→介入案撤回→初期分類への復帰",
+    "topic": "読書会調査報告",
+    "difficulty_rationale": "長距離分類、測定対象、未観測集団、採用理由と効果根拠を独立に追う",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000161",
+    "purpose": "別対象の意見を対立扱いせず方針、役割定義、未送付の確認を報告する",
+    "structural_signature": "対立認識→対象範囲の分解→独自語の修復→方針了解と文面承認の区別→役割定義へ抽象化",
+    "topic": "共同原稿の用語定義",
+    "difficulty_rationale": "複数人物の発言対象と承認状態を追い役割の指示範囲も調整する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000162",
+    "purpose": "受付、個別処理、未受付依頼の三状態を現在の決定と未知に沿って整理する",
+    "structural_signature": "局所操作語→三種状態の分離→再実行可能性と意思→未受理と中止の差→存在未確認を保つ現状報告",
+    "topic": "受付停止と仕事中止",
+    "difficulty_rationale": "状態遷移、存在の有無、実行権限、撤回された行動を長距離で統合する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000163",
+    "purpose": "名前へ戻し発言内容と実際、時点別の知識と許可を混同しないあらすじを書く",
+    "structural_signature": "近似名の別名化→虚偽の発言と実態→時間差の許可→知識主体の非対称→名前復元",
+    "topic": "姉妹と母の伝言",
+    "difficulty_rationale": "三者の認識、話者、虚偽と後の許可、別名を同時に追い簡潔に再構成する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000164",
+    "purpose": "自己報告を正しい判定と決めず未確定の案内人有無だけ確認する",
+    "structural_signature": "例外と全体条件→用途限定→正しい判定例→不確かな自己報告へ証拠基準変更",
+    "topic": "通行ルールと報告の信頼性",
+    "difficulty_rationale": "同じ述語でも情報源により逆推論可否が変わることを見抜く必要",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "参考回答の字面に限定せず意味と応答方針で採点。独立レビュー未実施。"
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000165",
+    "purpose": "父の意図を断定せず本人の選択過程と変更されなかった進路を余韻ある文にする",
+    "structural_signature": "比喩の他者意図含意→感情像の微調整→時系列と結果の訂正→文学性と認識限界の両立",
+    "topic": "父の沈黙のエッセイ",
+    "difficulty_rationale": "否定された解釈群を再導入せず叙情性を保ち、主体と時系列を統合する",
+    "knowledge_basis": "公開履歴の語句・依頼・説明だけで評価可能。",
+    "history_length": 33,
+    "self_concern": "文学性は唯一の文体を要求せず、誤った心理補完の有無を中心にレビュー。"
+  }
+]

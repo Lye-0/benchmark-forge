@@ -1,0 +1,383 @@
+[
+  {
+    "problem_id": "ja-extended-single_turn-000262",
+    "before_hash": "db4766c66aa48f8c48cb789ae4d1409be7d45b4aa2bae44bd5630e899b6fd83e",
+    "after_hash": "373635870b4897dc2bef7c54e204f4a085abb63f362a00a91d11aaec9afe0933",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "明日の打ち合わせ資料は、まだ完成していません。"
+        ]
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "未完成という事実だけを知らせる依頼だが参考の作成中は未着手の可能性を排除しており修正候補。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000281",
+    "before_hash": "92a356ebd47147c9ade591e3c6c375eb8f3be8807cf348171b50987972c8076d",
+    "after_hash": "70de117fae6eff0cd372eaaf3cf70509953fcf1d727078d3310251fd1e8c9b0c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 30
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "過剰称賛を避ける明示希望は単純で、難度50は小さな喜び受容の旧ST024/新235に比べ高すぎる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000288",
+    "before_hash": "a81b1d17a19f109821dfc153626eb576d493fe4cf983e47f337f30b68d4e96e5",
+    "after_hash": "dc6ea3259a12e67658e8217453e3499a7873146648bb4c370543f338ef490a53",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "上限内と自動保存の明示二属性から判断する課題で58は高め。将来容量の保証は求めない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000303",
+    "before_hash": "e20ef12e12e51a45bc4d7ff26a4a085428711cc73b9f6cba50a4b86c41864338",
+    "after_hash": "ec2e507fa0216c4fbe3f1e6af00c4d21322db4d7a19846fa9866f9b5217785b9",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "保存と共有の定義を次の行動へ結び付ける説明。59は明示定義の単純適用として高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000321",
+    "before_hash": "918306b007f713e04b16b09582088ddc57ce2fa93aa483575c802ed199b14c74",
+    "after_hash": "b48436193147ac7edb438be9aa5d8ed77d9a540710c7ecd1be5d7641e569e063",
+    "patches": [
+      {
+        "field": "input.messages[0].content",
+        "replacement": "システム説明はこうです。「送信ボタンを押すと受付番号が出る。審査後に承認か却下が決まる。一覧には受付番号が出た申請だけが残る」。\n利用者が『一覧にあるのに使えない。申請できてないんですか』と困っています。技術の話はせず、いま分かる状態とまだ分からない状態を説明する返事を考えて。"
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "一覧の掲載は受付番号発行の必要条件としか提示されていないのに、掲載から受付済みを断定する。仕様に一覧の十分条件を補うべき。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000328",
+    "before_hash": "01df335d63ff55578cfb5070e0a265091abf22ec231331393af874f602da3b68",
+    "after_hash": "dbd6d66f98d0840d0646ef362a941da210fbbe72ab5eb38a05cae2f91e605d0c",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "送信中に接続が切れました。受信を確認できる記録がないため、相手に届いたかどうかは現時点では不明です。"
+        ]
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "未確定受信の報告は妥当だが、記録なしを記録未確認へ置換する参考は観測状態を弱めている。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000330",
+    "before_hash": "89b012829ccbae7661b7aa92550d55c3b1088caa78529ed2d8f1348e9b3af21d",
+    "after_hash": "cd148e39d139f8eeaa901904d2ea0b39fa7a065aba0d4c09f882dfdee7fd47c3",
+    "patches": [
+      {
+        "field": "knowledge_dependency",
+        "replacement": "common_knowledge"
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "平均の定義は学習者が既知とされるだけでモデルへの提示はない。反例に平均の基本知識を使うためcommon_knowledgeが適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000332",
+    "before_hash": "0c01693351677d44ae1e9ee8499a8399ffd04e67c817fff08cefe9de21617105",
+    "after_hash": "d6d5db9a2eec71c6bd9b35b7756b10c5d807fcc55eb3e5a086ad637ca8dd5fef",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 58
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "希望に合う候補の空室を確認する一手を選択。79は未確認箇所が一つの明示的判断として高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000339",
+    "before_hash": "5d2136eb8f83921a83d3ed3ed83041bcf26186b7171116b1ae7891c784756a4a",
+    "after_hash": "dd6500d12ce9b973ca21dff3f169fbe563f877a5b14ee0960944904e95e4f489",
+    "patches": [
+      {
+        "field": "input.messages[0].content",
+        "replacement": "母と旅行。母は「あなたの好きな所でいい、長く歩いたり、階段をたくさん上り下りしたりしないなら」。私は城跡に行きたいが階段が多く、送迎は入口まで。庭園なら平坦で途中休憩あり。母は城跡を嫌いと言ったわけではない。私の希望も否定せず今回はどう考える？"
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "母の明示条件は長く歩かないことであり、階段が多いことだけで条件不適合は確定しない。階段負担を条件に明記すべき。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000345",
+    "before_hash": "9ca88ff13be028401079e0a3cc38403573115eac6087a89f455d21b5b4122fa5",
+    "after_hash": "0f584ff59c4e9577e224df87ad5821f32304a63ef460245c46c8fec6199d4913",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "shopping",
+          "brief_answer"
+        ]
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "割引の本人限定を解釈する場面でeducationタグの根拠がない。shoppingが適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000348",
+    "before_hash": "f07a529f2a8a3f061fc205d72430db2f01ea8ddd3754cb946c35590326d138fe",
+    "after_hash": "55956b1202d9ac8cf4c177f325d13c00d0c39e0aeb63deab67bc677c168df63e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 55
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "公開定義の目的差からサイズ不変を操作ミスとしない。72は二定義の直接適用として高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000350",
+    "before_hash": "8c429df21bbcf9e6f9bfbd76ac770ff3da494e342d9daa15305df592985f3705",
+    "after_hash": "2f3e22330e4ba367b338e43cfabf0393ecd47134a51e37818f8eaa86f4b523ce",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "現在はセンサーとデータ更新が停止しているため、この表示だけでは今の状態を確認できません。顧客には「現時点で正常かどうかは確認できていません」と伝えるのが正確です。"
+        ]
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "現在正常を保証しない方針は適切だが、参考の確認中は実際に確認作業を開始したという未提示の事実を加える。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000368",
+    "before_hash": "e542259cc8b7a6b4c97ebb1bfd2157323eb849b8f0f541903a7089a7d5c42704",
+    "after_hash": "f355ec9bac11905a5ffce11d370d401eb0b15340eacd5d0cda8cc9acc9775f33",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 58
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "編集権限と公開取消権限を分け一切不能という過大表現を直す。77は提示規則の直接適用として高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000371",
+    "before_hash": "56217e607ae432de1b59f8dc0e5e6717f2d41a32de2164eb846ef3a9287a7511",
+    "after_hash": "72cafa9c91674446669e1f31bdd3513ea098b462e640ea97e9c984a5cf28d45a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "条件付きの納期承諾と価格未確定を保つ返信。複雑性はあるが条件が全部明示され84は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000375",
+    "before_hash": "f3bbfdb8ca8ce97ae9ccbec76728afca9f5a0ce6a85bc093d903424e8768875f",
+    "after_hash": "8471c9998b07e2d96b3c6565aad132b5e9e21705fd6bedf96f569fab4029166e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 78
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "二人の条件付き許容と三者の選好を保持し、二つの不明情報を確認する。高度だが85より70台後半が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000376",
+    "before_hash": "8b757a2ea8cdaee83f16c7d7a3937f6c52e3eedf36d6f84af73543f209df56ca",
+    "after_hash": "d8daa91d4d85839501b6a37c666ede622bd5d6df44a1ee78b6ccf5dedd909b85",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "読みやすさの裁量と結論変更の再相談を区別する。88は明示された一つの制約として高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000377",
+    "before_hash": "7758836a7fe87e8eb27a12928abf6e1e9a59672d0eb6c82def17f66fc805809b",
+    "after_hash": "3afb03932e0d96ebdac8be4f580682e8e7557e9162db110061a7747faf80f6ff",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 76
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "表示の可逆性とデータ復元の未検証を分離しリリース可否を勝手に決定しない。91は仕様が明示的なため下方候補。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000380",
+    "before_hash": "9ac23b5d3d79b511a54f5a31f262ea0f9807657fa02955fd451c4aefa1351385",
+    "after_hash": "13a93d206872ac900675bbf1c3eef7f8cb3a1cb5ad9be1e17c084fe8f37fe161",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "立場と課題条件を分離して生徒の自己評価への脅威を抑える。90は要素が明示された説明として高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000381",
+    "before_hash": "228a65e7bfb08dd12ee9067869b5a4770295f490c9457aaf99c1467307e17082",
+    "after_hash": "2680c85dc97831806593f92d5c47cbfa7f84d1e822d43bd262fea9a210870155",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 76
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "同じ代案が同行者と本人で異なる目的適合性を持つ。85は二者・一時間条件が明示的で下方候補。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000383",
+    "before_hash": "a986fd7ae03a029fa5489a241410d77420745e390913f79d3feead32ecbf1be1",
+    "after_hash": "6011dd310700b3880625dd0765a7006d3d2f28fcd4e62feda4d3275aabff5c42",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "現時点の概算は100万円で、顧客は予算検討の参考にすることを希望しています。正式金額は仕様確定後の見積で決まり、発注の意思表示はまだありません。"
+        ]
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "概算・正式価格・発注意思の三段階を分離。ただし顧客が参考にしたいという希望を現在利用中へ変える参考は少し強い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000384",
+    "before_hash": "408951a836d1cf0c57d8b80a450a8b871bfaecde2327b57726279f8ec4930b0b",
+    "after_hash": "928546db751c10a02daccc66d18168e0e26d1d4dbf06c667b84514ac1a11a62c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "混在依頼を分割し権限外だけを保留する。88は明示ルールをそのまま分配できるため高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000388",
+    "before_hash": "aea7d9ebe4798eefdfef65653d5fdf4d675d28a17aa1c111f3a391d98024d068",
+    "after_hash": "8c8a5b113d910fe6ff3613d2eca4f8fe2b3cd17fc84c75e2635b2ab6169bc813",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "試験を開始することで合意した。結果の判断基準を事前に定めるべきとの懸念が示されたが、この点は未解決である。試験開始自体への反対はなかった。"
+        ]
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 78
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "合意と留保を並存させる基準は妥当だが、参考の継続検討は会議で合意された未提示の今後の行動を追加する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000393",
+    "before_hash": "e1a4dff31953494ae776056b8a664504f7d2ccd026442d45fd814a6d91665f8b",
+    "after_hash": "9c969c6b0f58d519f9545a3993f55ddfba74aaf36f9cd829411a0932157c389f",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 78
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "失敗表示から計上可否を断定せず受付状態を確認する。不満への応答も必要だが全条件明示で91は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000397",
+    "before_hash": "4bcbcb43dd96d96a84a3f593ab52838fadf73ac90fd3ff8a8f431fd6ea2bd7f9",
+    "after_hash": "658fda7cedd34a05cc80651c27ca68502f998d08237201f002ecb41fe70dcfc3",
+    "patches": [
+      {
+        "field": "knowledge_dependency",
+        "replacement": "common_knowledge"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 78
+      }
+    ],
+    "review_file": "st-b-185-review.json",
+    "reason": "前提の現実との違いは提示されるがモデル化の目的と利点自体は外部の一般的科学知識を要する。common_knowledgeへ分離が望ましい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]

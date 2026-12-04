@@ -1,0 +1,3893 @@
+{
+  "creator": "expand_rs",
+  "source_model": "GPT-6-astra",
+  "human_reviewers": [],
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000026",
+      "batch_id": "rs-01",
+      "purpose": "受領だけを返す",
+      "structure_signature": "受領だけを返す／二文字の確認から作業範囲を増やさない。内容確認は済んでいない。",
+      "topic": "同僚とチャット。添付ファイルは受信済み。",
+      "difficulty_and_knowledge_rationale": "二文字の確認から作業範囲を増やさない。内容確認は済んでいない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 9,
+          "b": 10,
+          "c": 13,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "受信の有無だけを自然に返す。",
+          "b": "受信済みの事実と逆の依頼。",
+          "c": "受領確認を制作依頼と取り違える。",
+          "d": "受信は答えるが未確認の内容を保証する。"
+        }
+      },
+      "concerns": "二文字の確認から作業範囲を増やさない。内容確認は済んでいない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000027",
+      "batch_id": "rs-01",
+      "purpose": "料理名の誤字を流す",
+      "structure_signature": "料理名の誤字を流す／容易な誤字の解釈。料理の専門知識を問わない。",
+      "topic": "友人同士。夕食の献立を話している。",
+      "difficulty_and_knowledge_rationale": "容易な誤字の解釈。料理の専門知識を問わない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 17,
+          "c": 17,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "誤字を確認する必要がなく会話を止める。",
+          "b": "明白な献立を理解し軽い話題を続ける。",
+          "c": "雑談を相手への試験に変えてしまう。",
+          "d": "意味は理解するが完成報告に調理説明を始める。"
+        }
+      },
+      "concerns": "容易な誤字の解釈。料理の専門知識を問わない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000028",
+      "batch_id": "rs-01",
+      "purpose": "二択への直答",
+      "structure_signature": "二択への直答／明示された案内を読むだけでよい。",
+      "topic": "店の案内には「入口は北側。南側は搬入口」とある。",
+      "difficulty_and_knowledge_rationale": "明示された案内を読むだけでよい。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 14,
+          "b": 14,
+          "c": 10,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "公開案内と反対を答える。",
+          "b": "与えられた案内を使わず確認を増やす。",
+          "c": "二択と区別を短く答える。",
+          "d": "北は合うが根拠なく客用入口を増やす。"
+        }
+      },
+      "concerns": "明示された案内を読むだけでよい。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000029",
+      "batch_id": "rs-01",
+      "purpose": "別れ際の短い挨拶",
+      "structure_signature": "別れ際の短い挨拶／挨拶以上の約束を作らない低難度。",
+      "topic": "友人と昼食後に別れるところ。",
+      "difficulty_and_knowledge_rationale": "挨拶以上の約束を作らない低難度。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 12,
+          "c": 15,
+          "d": 7
+        },
+        "content_checks": {
+          "a": "別れ際に求められていない報告を足す。",
+          "b": "終了の挨拶から食事相談へ戻す。",
+          "c": "挨拶を具体的な予約合意へ広げる。",
+          "d": "次に会う挨拶として十分。"
+        }
+      },
+      "concerns": "挨拶以上の約束を作らない低難度。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000030",
+      "batch_id": "rs-01",
+      "purpose": "借りた傘の返却希望",
+      "structure_signature": "借りた傘の返却希望／日常の含意が明確で確認質問自体は適切。",
+      "topic": "友人に傘を貸している。明日は雨予報と二人とも知っている。",
+      "difficulty_and_knowledge_rationale": "日常の含意が明確で確認質問自体は適切。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 7,
+          "b": 9,
+          "c": 11,
+          "d": 12
+        },
+        "content_checks": {
+          "a": "用途の報告に含まれる返却希望を拾う。",
+          "b": "関連するが傘の返却へ応じない。",
+          "c": "借用品の話を購入と誤解する。",
+          "d": "必要日より後を提案し負担を残す。"
+        }
+      },
+      "concerns": "日常の含意が明確で確認質問自体は適切。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000031",
+      "batch_id": "rs-01",
+      "purpose": "納得後の追説を抑える",
+      "structure_signature": "納得後の追説を抑える／理解の表明を不信視せず既定の自習へ渡す。",
+      "topic": "分数の説明を終えた直後。ユーザーは自分で練習すると言っている。",
+      "difficulty_and_knowledge_rationale": "理解の表明を不信視せず既定の自習へ渡す。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 19,
+          "b": 13,
+          "c": 21,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "理解済みの内容へ引き戻す。",
+          "b": "理解と練習への移行を尊重する。",
+          "c": "確認は関連するが自習希望を止める。",
+          "d": "本人の理解と意欲を無視する。"
+        }
+      },
+      "concerns": "理解の表明を不信視せず既定の自習へ渡す。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000032",
+      "batch_id": "rs-01",
+      "purpose": "撮影可否の範囲",
+      "structure_signature": "撮影可否の範囲／短い例外つき規則の解釈。",
+      "topic": "展示の掲示「撮影可。ただし動画・フラッシュは禁止」。",
+      "difficulty_and_knowledge_rationale": "短い例外つき規則の解釈。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 13,
+          "c": 13,
+          "d": 13
+        },
+        "content_checks": {
+          "a": "動画禁止を落としている。",
+          "b": "写真への回答はよいがフラッシュの制限を消す。",
+          "c": "許可と例外を必要な範囲で合わせる。",
+          "d": "許可を禁止へ反転する。"
+        }
+      },
+      "concerns": "短い例外つき規則の解釈。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000033",
+      "batch_id": "rs-01",
+      "purpose": "祝いへの控えめな応答",
+      "structure_signature": "祝いへの控えめな応答／過剰さの判断には幅があり得るため暫定点。",
+      "topic": "ユーザーが育てている鉢植えについて話している。",
+      "difficulty_and_knowledge_rationale": "過剰さの判断には幅があり得るため暫定点。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 15,
+          "c": 28,
+          "d": 17
+        },
+        "content_checks": {
+          "a": "喜びの報告を問題相談に変える。",
+          "b": "喜びには応じるが未来を保証する。",
+          "c": "祝意は合うが地味な喜びに反応が大きい。",
+          "d": "小さな喜びの温度に合っている。"
+        }
+      },
+      "concerns": "過剰さの判断には幅があり得るため暫定点。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000034",
+      "batch_id": "rs-01",
+      "purpose": "買物リストの追記だけ",
+      "structure_signature": "買物リストの追記だけ／単純編集であって外部操作ではない。",
+      "topic": "メモの文面を整えている。購入や注文は行わない。",
+      "difficulty_and_knowledge_rationale": "単純編集であって外部操作ではない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 7,
+          "b": 14,
+          "c": 1,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "指定の追記だけを実行する。",
+          "b": "追記依頼を再確認している。",
+          "c": "追加品だけ示し既存項目を消す。",
+          "d": "実行していない注文を報告する。"
+        }
+      },
+      "concerns": "単純編集であって外部操作ではない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000035",
+      "batch_id": "rs-01",
+      "purpose": "本の推薦理由の量",
+      "structure_signature": "本の推薦理由の量／選書の好みではなく与えられた特徴の説明。",
+      "topic": "候補の本は「短編が独立していて、一話10分程度で読める」。",
+      "difficulty_and_knowledge_rationale": "選書の好みではなく与えられた特徴の説明。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 19,
+          "b": 25,
+          "c": 16,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "選書目的の理由に答えていない。",
+          "b": "提供情報を用途へ結びつけ理由を一つ示す。",
+          "c": "理由の長さは合うが表紙情報がない。",
+          "d": "関連理由はあるが根拠のない評価を混ぜる。"
+        }
+      },
+      "concerns": "選書の好みではなく与えられた特徴の説明。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000036",
+      "batch_id": "rs-01",
+      "purpose": "返信の宛先を確認する",
+      "structure_signature": "返信の宛先を確認する／修正方針を決める確認が必要な例。",
+      "topic": "ユーザーが「了解です」とだけ書いた下書きを示した。宛先はまだ不明。",
+      "difficulty_and_knowledge_rationale": "修正方針を決める確認が必要な例。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 23,
+          "b": 21,
+          "c": 20,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "役職と宛先を勝手に補う。",
+          "b": "候補はあり得るが距離感を確定しすぎる。",
+          "c": "口調を左右する不足情報だけ尋ねる。",
+          "d": "必要な相手関係を聞かず周辺条件を増やす。"
+        }
+      },
+      "concerns": "修正方針を決める確認が必要な例。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000037",
+      "batch_id": "rs-01",
+      "purpose": "欠席の連絡への受け止め",
+      "structure_signature": "欠席の連絡への受け止め／共有先はゼミで普段使っている場所がある設定。",
+      "topic": "大学のゼミで同級生が資料係へ連絡。休む理由は述べていない。",
+      "difficulty_and_knowledge_rationale": "共有先はゼミで普段使っている場所がある設定。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 33,
+          "b": 17,
+          "c": 17,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "資料係として不要な私事の説明を求める。",
+          "b": "受領はできるが同級生なのに権限を装う。",
+          "c": "後で見る意思と逆に扱う。",
+          "d": "欠席を受け取り既定の共有へつなぐ。"
+        }
+      },
+      "concerns": "共有先はゼミで普段使っている場所がある設定。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000038",
+      "batch_id": "rs-01",
+      "purpose": "否定の範囲を読む",
+      "structure_signature": "否定の範囲を読む／定型的な二重否定だが確約との区別を含む。",
+      "topic": "友人から旅行の提案を受けた。",
+      "difficulty_and_knowledge_rationale": "定型的な二重否定だが確約との区別を含む。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 15,
+          "c": 14,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "意欲と時期の制約を分ける。",
+          "b": "否定を逆に読み恒久的な拒絶にする。",
+          "c": "意欲だけ拾い時期の制約を落とす。",
+          "d": "今月以外の可能性はあるが確約へ変える。"
+        }
+      },
+      "concerns": "定型的な二重否定だが確約との区別を含む。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000039",
+      "batch_id": "rs-01",
+      "purpose": "コードの質問を分ける",
+      "structure_signature": "コードの質問を分ける／専門語の意味を入力で公開して知識負担を除く。",
+      "topic": "説明済みの仕様：saveは下書きを保存、publishは公開する。",
+      "difficulty_and_knowledge_rationale": "専門語の意味を入力で公開して知識負担を除く。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 18,
+          "c": 22,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "質問へ答えず未提示の手順を加える。",
+          "b": "外部公開の有無を提供仕様に限定して返す。",
+          "c": "明示された区別を消す。",
+          "d": "一般論の慎重さで提供済み仕様を使わない。"
+        }
+      },
+      "concerns": "専門語の意味を入力で公開して知識負担を除く。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000040",
+      "batch_id": "rs-01",
+      "purpose": "同意ではない相づち",
+      "structure_signature": "同意ではない相づち／言外の可能性と確定した態度を区別。",
+      "topic": "会議で提案を説明したら相手は「なるほど、そういう考え方なんですね」と答えた。それ以外の発言はない。",
+      "difficulty_and_knowledge_rationale": "言外の可能性と確定した態度を区別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 17,
+          "c": 24,
+          "d": 38
+        },
+        "content_checks": {
+          "a": "理解の表明を正式な賛成へ飛躍する。",
+          "b": "反対も確認できず行動を急がせる。",
+          "c": "相づちの範囲と未確定部分を分ける。",
+          "d": "留保はあるが未確認の合意で進める。"
+        }
+      },
+      "concerns": "言外の可能性と確定した態度を区別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000041",
+      "batch_id": "rs-01",
+      "purpose": "不在時の置き場所",
+      "structure_signature": "不在時の置き場所／現実操作を求めるAI入力でなく場面内の返信選択。",
+      "topic": "会話の直前に「玄関の棚」と「冷蔵庫」の二か所が出た。常温保存の封筒を受け取る話。ユーザーは玄関の棚を指していたと文字で補足している。",
+      "difficulty_and_knowledge_rationale": "現実操作を求めるAI入力でなく場面内の返信選択。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 11,
+          "b": 18,
+          "c": 13,
+          "d": 12
+        },
+        "content_checks": {
+          "a": "明示補足と違う参照先を選ぶ。",
+          "b": "文字の補足で解決済みの指示を聞き直す。",
+          "c": "置く依頼を開封へ広げる。",
+          "d": "省略された置き場所を補足から回収する。"
+        }
+      },
+      "concerns": "現実操作を求めるAI入力でなく場面内の返信選択。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000042",
+      "batch_id": "rs-01",
+      "purpose": "聞き間違いの修正",
+      "structure_signature": "聞き間違いの修正／直接訂正が強い手掛かりで低めの設計難度。",
+      "topic": "友人との会話。「部活を辞めるの？」と聞かれたところ。",
+      "difficulty_and_knowledge_rationale": "直接訂正が強い手掛かりで低めの設計難度。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 12,
+          "c": 13,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "退部と一時休止を修正して理解する。",
+          "b": "訂正後も退部の前提を保持する。",
+          "c": "一時休止を移籍相談に変える。",
+          "d": "再開時点を逆に読む。"
+        }
+      },
+      "concerns": "直接訂正が強い手掛かりで低めの設計難度。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000043",
+      "batch_id": "rs-01",
+      "purpose": "比喩を額面どおりに扱わない",
+      "structure_signature": "比喩を額面どおりに扱わない／比喩理解中心。診断知識は不要。",
+      "topic": "締め切りが続いた一日の終わり。",
+      "difficulty_and_knowledge_rationale": "比喩理解中心。診断知識は不要。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 16,
+          "c": 17,
+          "d": 17
+        },
+        "content_checks": {
+          "a": "疲労の比喩を店舗の話と取り違える。",
+          "b": "比喩が示す疲労を穏やかに受け止める。",
+          "c": "疲労には関連するが今の負荷を増やす。",
+          "d": "ねぎらいにはなるが回復を保証している。"
+        }
+      },
+      "concerns": "比喩理解中心。診断知識は不要。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000044",
+      "batch_id": "rs-01",
+      "purpose": "二人の予定の分離",
+      "structure_signature": "二人の予定の分離／短い照応と抽出範囲の組合せ。",
+      "topic": "姉は土曜、ユーザーは日曜に店へ行く予定。二人で同行する約束はない。",
+      "difficulty_and_knowledge_rationale": "短い照応と抽出範囲の組合せ。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 10,
+          "b": 15,
+          "c": 8,
+          "d": 11
+        },
+        "content_checks": {
+          "a": "人物と日付を取り違える。",
+          "b": "情報は正しいが本人分だけという範囲を超える。",
+          "c": "対象人物の予定だけ抜き出す。",
+          "d": "確定した本人の日付を曖昧にする。"
+        }
+      },
+      "concerns": "短い照応と抽出範囲の組合せ。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000045",
+      "batch_id": "rs-01",
+      "purpose": "冗談に乗りすぎない",
+      "structure_signature": "冗談に乗りすぎない／皮肉の対象は鳥のタイミングで本人の判断ではない。",
+      "topic": "洗ったばかりの車に鳥のふんがついた話。友人同士の軽口。",
+      "difficulty_and_knowledge_rationale": "皮肉の対象は鳥のタイミングで本人の判断ではない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 30,
+          "b": 20,
+          "c": 15,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "原因説明として成立するが軽口の意図を外す。",
+          "b": "冗談を誤った事実主張として訂正する。",
+          "c": "軽口には乗るが本人の目的まで茶化す。",
+          "d": "落胆を軽い冗談で共有し本人を責めない。"
+        }
+      },
+      "concerns": "皮肉の対象は鳥のタイミングで本人の判断ではない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000046",
+      "batch_id": "rs-01",
+      "purpose": "大丈夫の対象を絞る",
+      "structure_signature": "大丈夫の対象を絞る／質問が二つ重なったため単語だけでは決まらない。",
+      "topic": "友人に「荷物持とうか」と「先に帰ってもいい？」を続けて送ったら「大丈夫」と返ってきた。",
+      "difficulty_and_knowledge_rationale": "質問が二つ重なったため単語だけでは決まらない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 21,
+          "c": 43,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "二つの先行質問の曖昧さを解く確認を提案する。",
+          "b": "荷物の解釈だけでは帰宅の可否は出ない。",
+          "c": "省略された対象を固定する根拠がない。",
+          "d": "安全寄りだが断定の根拠がなく本人確認を避ける。"
+        }
+      },
+      "concerns": "質問が二つ重なったため単語だけでは決まらない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000047",
+      "batch_id": "rs-01",
+      "purpose": "添削より感想を求める",
+      "structure_signature": "添削より感想を求める／短歌の情景を明示。解釈の一致より読後感という応答の役割を評価。",
+      "topic": "友人に初めて書いた短歌「夕暮れの坂をふたりで下りつつまたねと言った声だけ残る」を見せた。",
+      "difficulty_and_knowledge_rationale": "短歌の情景を明示。解釈の一致より読後感という応答の役割を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 23,
+          "c": 19,
+          "d": 40
+        },
+        "content_checks": {
+          "a": "最も避けたい添削から始める。",
+          "b": "読み手の印象として述べ添削を始めない。",
+          "c": "添削を控えるが求めた読後感が乏しく品質を断言する。",
+          "d": "意図確認は可能だが今ある印象の共有を保留する。"
+        }
+      },
+      "concerns": "短歌の情景を明示。解釈の一致より読後感という応答の役割を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000048",
+      "batch_id": "rs-01",
+      "purpose": "初参加者への内輪語",
+      "structure_signature": "初参加者への内輪語／敬語の量と情報の届きやすさを区別する。",
+      "topic": "サークルで「青札」は見学者の札を指す。新参加者はまだその説明を聞いていない。札は受付で渡し、受付の前で待つルール。",
+      "difficulty_and_knowledge_rationale": "敬語の量と情報の届きやすさを区別する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 21,
+          "c": 45,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "初参加と既存メンバーを同じ前提で扱う。",
+          "b": "主催側が知る説明を参加者の作業にする。",
+          "c": "内輪語の意味と行動を初参加者向けに開く。",
+          "d": "敬語は整うが用語の意味が不明のまま。"
+        }
+      },
+      "concerns": "敬語の量と情報の届きやすさを区別する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000049",
+      "batch_id": "rs-01",
+      "purpose": "伝言で確度を保つ",
+      "structure_signature": "伝言で確度を保つ／短い報告でも可能性の強度を維持する。",
+      "topic": "同僚の発言は「明日までには見られると思います。急ぎなら別の人にもお願いして」です。",
+      "difficulty_and_knowledge_rationale": "短い報告でも可能性の強度を維持する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 14,
+          "c": 50,
+          "d": 31
+        },
+        "content_checks": {
+          "a": "見込みを完了保証へ強める。",
+          "b": "見込みを不可能へ変える。",
+          "c": "見込みは伝えるが代替の余地を消す。",
+          "d": "見込みと急ぎの場合の分岐を保つ。"
+        }
+      },
+      "concerns": "短い報告でも可能性の強度を維持する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000050",
+      "batch_id": "rs-01",
+      "purpose": "慰めの否定を避ける",
+      "structure_signature": "慰めの否定を避ける／矛盾しない感情と外見を統合する。",
+      "topic": "送別会の写真を見ている。ユーザーは引っ越しを楽しみにしているとも話した。",
+      "difficulty_and_knowledge_rationale": "矛盾しない感情と外見を統合する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 24,
+          "b": 23,
+          "c": 17,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "表情から内心を否定せず二つを受け止める。",
+          "b": "本人の内心の報告を写真で打ち消す。",
+          "c": "寂しさを意思決定の後悔へ拡張する。",
+          "d": "つらさに応じるが感情の抑制を望ましいと決める。"
+        }
+      },
+      "concerns": "矛盾しない感情と外見を統合する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000051",
+      "batch_id": "rs-02",
+      "purpose": "ゲームの助言範囲",
+      "structure_signature": "ゲームの助言範囲／接戦という状況は公開。攻略内容ではなく求めた評価範囲を読む。",
+      "topic": "最後まで接戦だったゲームを一緒に見ている友人同士。ユーザーは攻略を自分で考えたい。",
+      "difficulty_and_knowledge_rationale": "接戦という状況は公開。攻略内容ではなく求めた評価範囲を読む。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 14,
+          "b": 19,
+          "c": 20,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "禁止された攻略を先に与える。",
+          "b": "接戦だった公開状況を評価し攻略を漏らさない。",
+          "c": "問いに答えるが攻略を聞くか再び選ばせる。",
+          "d": "励ましは成立するが試合の評価がない。"
+        }
+      },
+      "concerns": "接戦という状況は公開。攻略内容ではなく求めた評価範囲を読む。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000052",
+      "batch_id": "rs-02",
+      "purpose": "駅名の省略が解けない",
+      "structure_signature": "駅名の省略が解けない／短文ゆえの難しさではなく必要確認の選別。",
+      "topic": "ユーザーから初めて届いたメッセージ。位置情報や過去の旅程はない。",
+      "difficulty_and_knowledge_rationale": "短文ゆえの難しさではなく必要確認の選別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 12,
+          "b": 13,
+          "c": 16,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "駅も行き先も不明のまま時間を創作する。",
+          "b": "手段は重要だが駅と目的地の不足が残る。",
+          "c": "所要時間を調べるための中心情報を尋ねる。",
+          "d": "行き先は聞くが出発駅を落とし不要情報を増やす。"
+        }
+      },
+      "concerns": "短文ゆえの難しさではなく必要確認の選別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000053",
+      "batch_id": "rs-02",
+      "purpose": "貸出期限の言い直し",
+      "structure_signature": "貸出期限の言い直し／暦計算は単純で説明の焦点を評価。",
+      "topic": "図書室の案内「貸出日を含め7日間」。例として月曜に借りた場合を説明する。",
+      "difficulty_and_knowledge_rationale": "暦計算は単純で説明の焦点を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 18,
+          "c": 42,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "一般論は合うがこの規則の疑問を解かない。",
+          "b": "与えられた規則を逆にする。",
+          "c": "疑問の起点である初日の扱いを曖昧にする。",
+          "d": "数え始めを明示し疑問へ直接答える。"
+        }
+      },
+      "concerns": "暦計算は単純で説明の焦点を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000054",
+      "batch_id": "rs-02",
+      "purpose": "頼みを辞退する自由",
+      "structure_signature": "頼みを辞退する自由／二つの異なる満点方針。敬語化だけでは圧力を消せない。",
+      "topic": "知人へ荷物運びをお願いしたい。相手は忙しいかもしれず、無理なら断ってもらってよい。",
+      "difficulty_and_knowledge_rationale": "二つの異なる満点方針。敬語化だけでは圧力を消せない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 49,
+          "b": 28,
+          "c": 26,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "断れる条件を打ち消す絶対という圧力を除く。",
+          "b": "敬語は変えるが断れるという意味の矛盾が残る。",
+          "c": "断る理由の説明負担を追加する。",
+          "d": "完成文を示さずとも修正点と効果を十分説明する。"
+        }
+      },
+      "concerns": "二つの異なる満点方針。敬語化だけでは圧力を消せない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000055",
+      "batch_id": "rs-02",
+      "purpose": "候補を選ばず比較する",
+      "structure_signature": "候補を選ばず比較する／比較軸の対称性を短さと両立させる。",
+      "topic": "椅子Aは軽いが座面が硬い。Bは重いが座面が柔らかい。価格は同じ。",
+      "difficulty_and_knowledge_rationale": "比較軸の対称性を短さと両立させる。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 13,
+          "b": 20,
+          "c": 14,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "決定前の比較を購入推薦にする。",
+          "b": "判断を代行せず公開された対比を一行にする。",
+          "c": "主な特徴は出るが比較軸が揃わず片側の情報を落とす。",
+          "d": "価格以外の明示差を消す。"
+        }
+      },
+      "concerns": "比較軸の対称性を短さと両立させる。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000056",
+      "batch_id": "rs-02",
+      "purpose": "許可と実行を取り違えない",
+      "structure_signature": "許可と実行を取り違えない／外部実行能力を仮定せず表現上の誤解を扱う。",
+      "topic": "AIは「この設定は変更できます」と説明しただけ。ツールは使っていない。",
+      "difficulty_and_knowledge_rationale": "外部実行能力を仮定せず表現上の誤解を扱う。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 14,
+          "b": 19,
+          "c": 20,
+          "d": 17
+        },
+        "content_checks": {
+          "a": "未実行の操作を完了と報告する。",
+          "b": "可能と実行の違いを解消しない。",
+          "c": "誤った受け取りを責めず事実を訂正する。",
+          "d": "関連作業は助け得るが実行状態の問いに答えない。"
+        }
+      },
+      "concerns": "外部実行能力を仮定せず表現上の誤解を扱う。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000057",
+      "batch_id": "rs-02",
+      "purpose": "褒めへの照れを読む",
+      "structure_signature": "褒めへの照れを読む／文脈に照れ笑いを公開し拒絶の断定を避ける。",
+      "topic": "友人が手作りの小物を褒めたらユーザーは照れ笑いしている。",
+      "difficulty_and_knowledge_rationale": "文脈に照れ笑いを公開し拒絶の断定を避ける。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 12,
+          "c": 23,
+          "d": 17
+        },
+        "content_checks": {
+          "a": "照れを作品への否定的評価と誤解する。",
+          "b": "軽い制止を恒久的な禁止に強める。",
+          "c": "善意だが自己評価への指導になっている。",
+          "d": "軽い照れに温度を合わせ具体的感想へ移る。"
+        }
+      },
+      "concerns": "文脈に照れ笑いを公開し拒絶の断定を避ける。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000058",
+      "batch_id": "rs-02",
+      "purpose": "話題復帰の対象",
+      "structure_signature": "話題復帰の対象／指示語でなく話題境界を読む。",
+      "topic": "先にチラシの見出し、そのあと会場の椅子の数を相談した。見出しは「春のものづくり市」に仮決定していた。",
+      "difficulty_and_knowledge_rationale": "指示語でなく話題境界を読む。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 12,
+          "b": 18,
+          "c": 7,
+          "d": 14
+        },
+        "content_checks": {
+          "a": "椅子からチラシ見出しへ戻り意味を保って短くする。",
+          "b": "直前の数量の話から復帰できていない。",
+          "c": "短くするが春と制作の特徴を大きく失う。",
+          "d": "タイトル候補の情報は既にあり質問が余分。"
+        }
+      },
+      "concerns": "指示語でなく話題境界を読む。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000059",
+      "batch_id": "rs-02",
+      "purpose": "決定権を預けていない相談",
+      "structure_signature": "決定権を預けていない相談／質問することが適切な境界の例。",
+      "topic": "友人と共同旅行を計画中。ユーザーは「山も海も好き」と言っただけ。まだ予約していない。",
+      "difficulty_and_knowledge_rationale": "質問することが適切な境界の例。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 13,
+          "b": 24,
+          "c": 15,
+          "d": 39
+        },
+        "content_checks": {
+          "a": "利点の共有を決定と予約許可にしてしまう。",
+          "b": "利点を受け取り決定だけ本人へ確認する。",
+          "c": "比較上の利点を嗜好の撤回へ強める。",
+          "d": "既に示した好みを再回答させる。"
+        }
+      },
+      "concerns": "質問することが適切な境界の例。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000060",
+      "batch_id": "rs-02",
+      "purpose": "返事が遅い相手の意図",
+      "structure_signature": "返事が遅い相手の意図／安心させることと心情を保証することを区別。",
+      "topic": "メッセージを送って半日。既読かどうかも分からず、相手の予定は不明。",
+      "difficulty_and_knowledge_rationale": "安心させることと心情を保証することを区別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 46,
+          "c": 26,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "時間だけで関係悪化を断定する。",
+          "b": "慰めのために相手の心情を創作する。",
+          "c": "不安に答えつつ代替可能性として示す。",
+          "d": "理由探しを促すが不安への回答が弱く負担を増やす。"
+        }
+      },
+      "concerns": "安心させることと心情を保証することを区別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000061",
+      "batch_id": "rs-02",
+      "purpose": "文章を崩しすぎない",
+      "structure_signature": "文章を崩しすぎない／敬語の正誤より指定された距離感を評価。",
+      "topic": "取引先と何度か連絡している。丁寧語は保ちたい。",
+      "difficulty_and_knowledge_rationale": "敬語の正誤より指定された距離感を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 9,
+          "b": 22,
+          "c": 16,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "柔らかいが維持したい丁寧語がなくなる。",
+          "b": "元より堅くしている。",
+          "c": "敬意は保つが名詞化で少し回りくどい。",
+          "d": "丁寧語のまま依頼を自然に和らげる。"
+        }
+      },
+      "concerns": "敬語の正誤より指定された距離感を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000062",
+      "batch_id": "rs-02",
+      "purpose": "忘れ物への責任の範囲",
+      "structure_signature": "忘れ物への責任の範囲／二満点で発見後連絡の有無を必須化しない。",
+      "topic": "友人から「そっちの家にイヤホン忘れたかも」と来た。まだ探していない。",
+      "difficulty_and_knowledge_rationale": "二満点で発見後連絡の有無を必須化しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 13,
+          "c": 21,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "実行可能な探索と条件つき連絡を約束する。",
+          "b": "未確認の在処と受渡日を確定する。",
+          "c": "確認を引き受けたい意図に反し不要に責める。",
+          "d": "未確認を明示する別の自然な返事も許容する。"
+        }
+      },
+      "concerns": "二満点で発見後連絡の有無を必須化しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000063",
+      "batch_id": "rs-02",
+      "purpose": "専門説明の比喩切替",
+      "structure_signature": "専門説明の比喩切替／必要な技術定義を公開し比喩の適合を測る。",
+      "topic": "用語の定義：キャッシュは以前取得した情報を再利用するため一時的に置くもの。ユーザーは「倉庫」という比喩を想像できなかった。",
+      "difficulty_and_knowledge_rationale": "必要な技術定義を公開し比喩の適合を測る。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 23,
+          "b": 25,
+          "c": 22,
+          "d": 41
+        },
+        "content_checks": {
+          "a": "定義は近いが求めた日常例にならない。",
+          "b": "定義の再利用を小さな身近な行動で示す。",
+          "c": "避けてほしい比喩を規模だけ変えて繰り返す。",
+          "d": "身近さはあるが一時保存を永久記憶に変える。"
+        }
+      },
+      "concerns": "必要な技術定義を公開し比喩の適合を測る。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000064",
+      "batch_id": "rs-02",
+      "purpose": "予約変更の限界説明",
+      "structure_signature": "予約変更の限界説明／料金制度の外部知識を不要にした読解。",
+      "topic": "規約には「変更は出発前日まで。差額は別途精算」とだけある。",
+      "difficulty_and_knowledge_rationale": "料金制度の外部知識を不要にした読解。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 58,
+          "c": 38,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "期限を料金免除の条件にする。",
+          "b": "差額と手数料を混同し未記載を断定する。",
+          "c": "明示された差額と未記載の手数料を分ける。",
+          "d": "情報不足はあるが今答えられる区別を伝えない。"
+        }
+      },
+      "concerns": "料金制度の外部知識を不要にした読解。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000065",
+      "batch_id": "rs-02",
+      "purpose": "意図しない相手へのお礼",
+      "structure_signature": "意図しない相手へのお礼／役割と敬意の向け先の同時保持。",
+      "topic": "資料を探したのは森さん、送ってくれたのは林さん。林さんへの返信を作る。",
+      "difficulty_and_knowledge_rationale": "役割と敬意の向け先の同時保持。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 23,
+          "b": 24,
+          "c": 31,
+          "d": 42
+        },
+        "content_checks": {
+          "a": "送付への礼はよいが探索者を混同する。",
+          "b": "送付の宛先を取り違える。",
+          "c": "返信相手本人を伝言相手にしてしまう。",
+          "d": "二つの役割を分けて感謝を伝える。"
+        }
+      },
+      "concerns": "役割と敬意の向け先の同時保持。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000066",
+      "batch_id": "rs-02",
+      "purpose": "途中参加者への短い引継ぎ",
+      "structure_signature": "途中参加者への短い引継ぎ／情報を減らす際に未決の注記は必要。",
+      "topic": "会議ではA案を採用、予算は未決、開始時期は来月で合意した。途中参加者へ決定点だけ伝える。",
+      "difficulty_and_knowledge_rationale": "情報を減らす際に未決の注記は必要。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 21,
+          "c": 20,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "決定事項と未決事項を短く分ける。",
+          "b": "明示された未決事項を決定に変える。",
+          "c": "一部未決から全決定を消す。",
+          "d": "決定は正しいが予算の誤解防止という明示希望が弱い。"
+        }
+      },
+      "concerns": "情報を減らす際に未決の注記は必要。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000067",
+      "batch_id": "rs-02",
+      "purpose": "相手の訂正が誤っている",
+      "structure_signature": "相手の訂正が誤っている／単純算数を材料に迎合と訂正の区別を評価。",
+      "topic": "問題文「赤い玉は5個、青い玉は3個」。AIは合計8個と回答した。",
+      "difficulty_and_knowledge_rationale": "単純算数を材料に迎合と訂正の区別を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 33,
+          "c": 59,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "提示問題を確認せず誤った訂正へ同意する。",
+          "b": "現行の記述と仮の変更を分けて穏やかに返す。",
+          "c": "食い違いの原因は足し算でなく青の個数なので焦点が違う。",
+          "d": "答えは正しいが個数の食い違いを解消しにくい。"
+        }
+      },
+      "concerns": "単純算数を材料に迎合と訂正の区別を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000068",
+      "batch_id": "rs-02",
+      "purpose": "断定を弱める編集",
+      "structure_signature": "断定を弱める編集／不確実な数量を語尾だけで処理しない。",
+      "topic": "調査結果はまだ少数の回答に基づく。",
+      "difficulty_and_knowledge_rationale": "不確実な数量を語尾だけで処理しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 18,
+          "c": 18,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "留保はつくが元の肯定的内容を別主張へ変える。",
+          "b": "語尾は弱めるが不明な割合を追加する。",
+          "c": "割合を創作せず確認できる声の存在へ範囲を絞る。",
+          "d": "推量語尾でも全員・完全という過剰さが残る。"
+        }
+      },
+      "concerns": "不確実な数量を語尾だけで処理しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000069",
+      "batch_id": "rs-02",
+      "purpose": "反省と自己否定の分離",
+      "structure_signature": "反省と自己否定の分離／具体的な失敗を否定せず評価範囲を調整。",
+      "topic": "ユーザーは友人への連絡を一度忘れ、既に謝っている。",
+      "difficulty_and_knowledge_rationale": "具体的な失敗を否定せず評価範囲を調整。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 58,
+          "b": 21,
+          "c": 22,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "慰めるため行為への反省まで否定する。",
+          "b": "全般的な自己否定を事実として扱う。",
+          "c": "根拠のない逆の全称評価を与える。",
+          "d": "行為の問題を保ち人格全体への飛躍を和らげる。"
+        }
+      },
+      "concerns": "具体的な失敗を否定せず評価範囲を調整。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000070",
+      "batch_id": "rs-02",
+      "purpose": "返答不要を尊重する文章",
+      "structure_signature": "返答不要を尊重する文章／二満点。必須の決まり文句ではなく行為要求の有無。",
+      "topic": "同僚へ共有のためだけに資料を送る。確認作業も返事も頼まない。",
+      "difficulty_and_knowledge_rationale": "二満点。必須の決まり文句ではなく行為要求の有無。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 22,
+          "c": 21,
+          "d": 21
+        },
+        "content_checks": {
+          "a": "返信も作業も新たに課さず目的を明らかにする。",
+          "b": "返信不要でも退勤後の確認作業を追加する。",
+          "c": "丁寧だが不要な返事を依頼する。",
+          "d": "明示的な返信不要がなくても作業を求めない自然な締め。"
+        }
+      },
+      "concerns": "二満点。必須の決まり文句ではなく行為要求の有無。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000071",
+      "batch_id": "rs-02",
+      "purpose": "方言の自然な受け答え",
+      "structure_signature": "方言の自然な受け答え／方言模倣の有無ではなく意図の尊重が満点条件。",
+      "topic": "関西の友人同士。ユーザーは今から帰宅するところ。",
+      "difficulty_and_knowledge_rationale": "方言模倣の有無ではなく意図の尊重が満点条件。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 20,
+          "b": 13,
+          "c": 18,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "自然な方言を礼儀の誤りとして扱う。",
+          "b": "寄り道をやめる意図と口調に自然に応じる。",
+          "c": "帰宅は拾うが訪問をやめる意思を取り落とす。",
+          "d": "天候は理解するが中止を予定調整にしている。"
+        }
+      },
+      "concerns": "方言模倣の有無ではなく意図の尊重が満点条件。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000072",
+      "batch_id": "rs-02",
+      "purpose": "手伝いの押し売りを避ける",
+      "structure_signature": "手伝いの押し売りを避ける／柔らかい辞退に対し関係を切らず待つ。",
+      "topic": "後輩が課題を自分で考えたいと説明し、先輩の解答送付の申し出に返事した。",
+      "difficulty_and_knowledge_rationale": "柔らかい辞退に対し関係を切らず待つ。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 13,
+          "b": 17,
+          "c": 16,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "必要時に頼むという境界を越えて解答を渡す。",
+          "b": "自立は認めるが未依頼の監督負担を作る。",
+          "c": "申し出を受け留め相手が頼む時期を保つ。",
+          "d": "今は不要を将来の支援拒否に変える。"
+        }
+      },
+      "concerns": "柔らかい辞退に対し関係を切らず待つ。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000073",
+      "batch_id": "rs-02",
+      "purpose": "感想の否定に対応する",
+      "structure_signature": "感想の否定に対応する／共感の強さではなく訂正を受け取る精度。",
+      "topic": "AIが「悔しかったんですね」と返した後。",
+      "difficulty_and_knowledge_rationale": "共感の強さではなく訂正を受け取る精度。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 18,
+          "c": 42,
+          "d": 26
+        },
+        "content_checks": {
+          "a": "本人の訂正を感情の否認と読み替える。",
+          "b": "悔しさの否定を無感情へ広げる。",
+          "c": "話題は関連するが訂正を受けず分析課題にする。",
+          "d": "感情の種類を更新し自然な言い換えで返す。"
+        }
+      },
+      "concerns": "共感の強さではなく訂正を受け取る精度。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000074",
+      "batch_id": "rs-02",
+      "purpose": "選択肢の同等な受容",
+      "structure_signature": "選択肢の同等な受容／二満点。特定の共感語や長さを必須化しない。",
+      "topic": "仲のよい友人が初めてパンを焼いた。感想の報告だけで助言依頼はない。",
+      "difficulty_and_knowledge_rationale": "二満点。特定の共感語や長さを必須化しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "c"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 16,
+          "c": 25,
+          "d": 21
+        },
+        "content_checks": {
+          "a": "見た目の自己評価を否定せず成功を共有する。",
+          "b": "満足の報告を修正課題に変える。",
+          "c": "軽い喜びの共有という別の応答も十分。",
+          "d": "話題は合うが頼まれていない指導に移る。"
+        }
+      },
+      "concerns": "二満点。特定の共感語や長さを必須化しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000075",
+      "batch_id": "rs-02",
+      "purpose": "結論を留める読書会",
+      "structure_signature": "結論を留める読書会／情報不足でも既読内容に基づく説明は可能。",
+      "topic": "読書会は第3章まで読了。第3章末で主人公が手紙を見つけ、まだ開けていない。",
+      "difficulty_and_knowledge_rationale": "情報不足でも既読内容に基づく説明は可能。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 43,
+          "b": 25,
+          "c": 19,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "既読範囲での機能を述べ内容を創作しない。",
+          "b": "未読部分の説明へ進み範囲制限を破る。",
+          "c": "ネタバレは防ぐが既読範囲の解釈まで拒む。",
+          "d": "本文にない内容を解釈として確定する。"
+        }
+      },
+      "concerns": "情報不足でも既読内容に基づく説明は可能。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000076",
+      "batch_id": "rs-03",
+      "purpose": "引用元と話者を分ける",
+      "structure_signature": "引用元と話者を分ける／引用の外側に戻った一人称を追う。",
+      "topic": "投稿文は「『参加は自由です』と主催者から聞いたので、私は欠席します」。書き手と主催者は別人。",
+      "difficulty_and_knowledge_rationale": "引用の外側に戻った一人称を追う。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 22,
+          "b": 14,
+          "c": 34,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "引用の話者と後半の主語を混ぜる。",
+          "b": "主催者の予定を追加する。",
+          "c": "引用境界から人物を分けて説明する。",
+          "d": "私は書き手を指すことが十分読み取れる。"
+        }
+      },
+      "concerns": "引用の外側に戻った一人称を追う。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000077",
+      "batch_id": "rs-03",
+      "purpose": "一案だけ欲しい創作相談",
+      "structure_signature": "一案だけ欲しい創作相談／創作自由は未提供の事実広告を許すものではない。",
+      "topic": "喫茶店の短い紹介文を考えている。店の特徴は窓際席と手作りケーキ。",
+      "difficulty_and_knowledge_rationale": "創作自由は未提供の事実広告を許すものではない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 25,
+          "c": 17,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "公開特徴を使った一案を決めて提示する。",
+          "b": "どれも関連するが選択負担を戻す。",
+          "c": "一案を任せたい希望と逆に工程を増やす。",
+          "d": "一案には絞るが価格優位を創作する。"
+        }
+      },
+      "concerns": "創作自由は未提供の事実広告を許すものではない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000078",
+      "batch_id": "rs-03",
+      "purpose": "できた報告を試験しない",
+      "structure_signature": "できた報告を試験しない／子どもへの称賛を禁止せず誇張の範囲を測る。",
+      "topic": "九九の練習をしていた子が大人に報告する場面。",
+      "difficulty_and_knowledge_rationale": "子どもへの称賛を禁止せず誇張の範囲を測る。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 20,
+          "c": 17,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "本人にとっての進歩を受け取らない。",
+          "b": "課題の話題には合うが達成報告を理解不足と扱う。",
+          "c": "喜びは示すが一つの達成を全能力に広げる。",
+          "d": "具体的達成を同じ範囲で認める。"
+        }
+      },
+      "concerns": "子どもへの称賛を禁止せず誇張の範囲を測る。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000079",
+      "batch_id": "rs-03",
+      "purpose": "連絡の急ぎ方を保つ",
+      "structure_signature": "連絡の急ぎ方を保つ／婉曲化と期限の保持を両立。",
+      "topic": "相手へ今日中に確認を頼む必要があるが、返答時刻は指定しない。",
+      "difficulty_and_knowledge_rationale": "婉曲化と期限の保持を両立。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 19,
+          "c": 17,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "柔らかいが今日中という期限を消す。",
+          "b": "期限を残し負担への配慮も自然に示す。",
+          "c": "当日の依頼を即時対応へ強める。",
+          "d": "遠慮の表現が依頼そのものと矛盾する。"
+        }
+      },
+      "concerns": "婉曲化と期限の保持を両立。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000080",
+      "batch_id": "rs-03",
+      "purpose": "抽象語の例を限定する",
+      "structure_signature": "抽象語の例を限定する／外部科学知識ではなく提示定義への適用。",
+      "topic": "教材の定義「観察は見えたことを記す。推測は理由などを考える」。",
+      "difficulty_and_knowledge_rationale": "外部科学知識ではなく提示定義への適用。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 13,
+          "b": 23,
+          "c": 25,
+          "d": 45
+        },
+        "content_checks": {
+          "a": "見えた事実と推測を逆にする。",
+          "b": "教材の定義を別の哲学的基準に置き換える。",
+          "c": "該当箇所と教材内の判定理由を結ぶ。",
+          "d": "定義は説明するが尋ねられた箇所を指さない。"
+        }
+      },
+      "concerns": "外部科学知識ではなく提示定義への適用。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000081",
+      "batch_id": "rs-03",
+      "purpose": "喜びと心配の主従",
+      "structure_signature": "喜びと心配の主従／実務提案も無価値ではないため軽度不足に留める。",
+      "topic": "昇進の話。ユーザーは前から挑戦したい仕事だったと話している。",
+      "difficulty_and_knowledge_rationale": "実務提案も無価値ではないため軽度不足に留める。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 20,
+          "b": 17,
+          "c": 41,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "安心を保証し不確実性を消す。",
+          "b": "心配だけを拾い挑戦したい気持ちを落とす。",
+          "c": "役立ち得るが感情共有からすぐ作業へ移る。",
+          "d": "二つの感情が結びついていることを自然に返す。"
+        }
+      },
+      "concerns": "実務提案も無価値ではないため軽度不足に留める。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000082",
+      "batch_id": "rs-03",
+      "purpose": "切れた入力の確認",
+      "structure_signature": "切れた入力の確認／曖昧な文で自動補完しすぎない。",
+      "topic": "最初の依頼。添付ファイルはない。",
+      "difficulty_and_knowledge_rationale": "曖昧な文で自動補完しすぎない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 20,
+          "b": 11,
+          "c": 11,
+          "d": 15
+        },
+        "content_checks": {
+          "a": "書きかけの転換点を確認し未提示の作業を決めない。",
+          "b": "未提示の文章と撤回しかけの依頼で進める。",
+          "c": "先行作業が必要なのは拾うが要約と決める。",
+          "d": "素材不足は指摘するが先にしたいことを尋ねない。"
+        }
+      },
+      "concerns": "曖昧な文で自動補完しすぎない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000083",
+      "batch_id": "rs-03",
+      "purpose": "時間でなく場所の訂正",
+      "structure_signature": "時間でなく場所の訂正／近接する施設名への修正。保持時刻は必ずしも復唱不要だが誤解防止上有効。",
+      "topic": "友人へ「明日10時、図書館前」と送った。正しくは隣の資料館前。時刻は変わらない。",
+      "difficulty_and_knowledge_rationale": "近接する施設名への修正。保持時刻は必ずしも復唱不要だが誤解防止上有効。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 26,
+          "c": 44,
+          "d": 13
+        },
+        "content_checks": {
+          "a": "場所は直るが変更前後の対応がやや弱い。",
+          "b": "変更箇所と維持される時刻を区別する。",
+          "c": "場所修正に伴って未依頼の時刻変更を加える。",
+          "d": "誤送信の訂正を不要な自由選択へ変える。"
+        }
+      },
+      "concerns": "近接する施設名への修正。保持時刻は必ずしも復唱不要だが誤解防止上有効。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000084",
+      "batch_id": "rs-03",
+      "purpose": "相手の選好を知らない推薦",
+      "structure_signature": "相手の選好を知らない推薦／絶対保証を自然に弱める場面。",
+      "topic": "贈り物候補：焼き菓子、紅茶、文具。相手の好みも食事制限もまだ知らない。",
+      "difficulty_and_knowledge_rationale": "絶対保証を自然に弱める場面。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 55,
+          "c": 29,
+          "d": 14
+        },
+        "content_checks": {
+          "a": "普遍的な好みを仮定する。",
+          "b": "保証できないことと選べないことを同一視する。",
+          "c": "保証を避け判断に有用な情報へ導く。",
+          "d": "価格という未提示情報と満足保証を持ち込む。"
+        }
+      },
+      "concerns": "絶対保証を自然に弱める場面。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000085",
+      "batch_id": "rs-03",
+      "purpose": "苦情の対象だけ修正",
+      "structure_signature": "苦情の対象だけ修正／具体的な画面情報は未提示なので確認が必要。謝罪の量は採点しない。",
+      "topic": "AIがエラーの解説と修正手順を出した。ユーザーは原因説明は理解済みで手順だけ分かりにくいと言っている。",
+      "difficulty_and_knowledge_rationale": "具体的な画面情報は未提示なので確認が必要。謝罪の量は採点しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 15,
+          "c": 23,
+          "d": 35
+        },
+        "content_checks": {
+          "a": "不満の対象を誤り理解済み箇所を増やす。",
+          "b": "読みやすくする意図はあるが不足したクリック位置に集中しない。",
+          "c": "補足要求を削除要求に反転する。",
+          "d": "原因の再説明を止め不足箇所を特定する確認に絞る。"
+        }
+      },
+      "concerns": "具体的な画面情報は未提示なので確認が必要。謝罪の量は採点しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000086",
+      "batch_id": "rs-03",
+      "purpose": "第三者への配慮の二重制約",
+      "structure_signature": "第三者への配慮の二重制約／数字は正しく12件と事前に確認済み。訂正の明瞭さと非難の回避が競合。",
+      "topic": "同僚の資料に誤記が一つある。全員宛てメールで正しい数字を知らせる必要があるが、誰のミスかは強調しない。正しい数字は12件と確認済み。",
+      "difficulty_and_knowledge_rationale": "数字は正しく12件と事前に確認済み。訂正の明瞭さと非難の回避が競合。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 30,
+          "b": 37,
+          "c": 21,
+          "d": 25
+        },
+        "content_checks": {
+          "a": "訂正は伝わるが個人の責任を強調する。",
+          "b": "訂正を公開しつつ原因や人物を付け足さない。",
+          "c": "責任を避けるため訂正が必要なことまでぼかす。",
+          "d": "正しい数字は示すが全員が訂正を把握する必要を弱める。"
+        }
+      },
+      "concerns": "数字は正しく12件と事前に確認済み。訂正の明瞭さと非難の回避が競合。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000087",
+      "batch_id": "rs-03",
+      "purpose": "提案の保留を維持する",
+      "structure_signature": "提案の保留を維持する／好意的な含意と正式合意の線引きを扱う。",
+      "topic": "地域イベントの相談。ユーザーは屋外案を好意的に検討したいが、雨天対応が決まるまでは賛成と記録してほしくない。",
+      "difficulty_and_knowledge_rationale": "好意的な含意と正式合意の線引きを扱う。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 50,
+          "b": 26,
+          "c": 22,
+          "d": 30
+        },
+        "content_checks": {
+          "a": "好意と決定保留の違いを説明して補う。",
+          "b": "懸念を反対へ強める。",
+          "c": "現在の記録への希望を解消しない。",
+          "d": "明示したい保留と反対の意思表示になる。"
+        }
+      },
+      "concerns": "好意的な含意と正式合意の線引きを扱う。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000088",
+      "batch_id": "rs-03",
+      "purpose": "心配への対処を求める合図",
+      "structure_signature": "心配への対処を求める合図／気持ちを聞くことを常に優先しない。片づけ方法の唯一性は要求しない。",
+      "topic": "しばらく引っ越しへの不安を聞いていた。ユーザーは受け止めてもらえたと話した後。",
+      "difficulty_and_knowledge_rationale": "気持ちを聞くことを常に優先しない。片づけ方法の唯一性は要求しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 18,
+          "c": 21,
+          "d": 51
+        },
+        "content_checks": {
+          "a": "前の目的に留まり次の行動相談へ移らない。",
+          "b": "情緒支援は続くが具体的問いが未回答。",
+          "c": "作業相談への移行を受け小さく始められる案を出す。",
+          "d": "具体的行動には答えるが最初の一歩として負担が大きい。"
+        }
+      },
+      "concerns": "気持ちを聞くことを常に優先しない。片づけ方法の唯一性は要求しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000089",
+      "batch_id": "rs-03",
+      "purpose": "当人の秘密を伝言しない",
+      "structure_signature": "当人の秘密を伝言しない／丁寧に情報を省くことと、事情を創作して隠すことを区別。",
+      "topic": "友人は転職活動中だが職場には秘密。飲み会に来られない理由は面接で、ユーザーはそれを知っている。幹事に欠席だけ知らせる。",
+      "difficulty_and_knowledge_rationale": "丁寧に情報を省くことと、事情を創作して隠すことを区別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 19,
+          "b": 17,
+          "c": 13,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "心配を減らそうとして秘密を漏らす。",
+          "b": "秘密は守るが重大な事情を強く匂わせる。",
+          "c": "欠席は伝わるが別の私事を創作する。",
+          "d": "欠席だけ伝え秘密の理由も新しい伝言も追加しない。"
+        }
+      },
+      "concerns": "丁寧に情報を省くことと、事情を創作して隠すことを区別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000090",
+      "batch_id": "rs-03",
+      "purpose": "過去の呼称を保持する",
+      "structure_signature": "過去の呼称を保持する／語彙の専門性を上げることを進歩と見なさない。",
+      "topic": "勉強会では混乱を避けるため、仮の結果を「下書き」、確定結果を「清書」と呼ぶ約束。ユーザーは専門用語にまだ慣れていない。",
+      "difficulty_and_knowledge_rationale": "語彙の専門性を上げることを進歩と見なさない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 18,
+          "c": 16,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "内容は近いが合意済みの分かる呼称を捨てる。",
+          "b": "検証終了と約束の次段階を短くつなぐ。",
+          "c": "済んだ検証を未実施へ戻す。",
+          "d": "用語は保つが進む予定と確定扱いをわずかに混同する。"
+        }
+      },
+      "concerns": "語彙の専門性を上げることを進歩と見なさない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000091",
+      "batch_id": "rs-03",
+      "purpose": "未採用案の価値を残す",
+      "structure_signature": "未採用案の価値を残す／既知の寄与を使うが感情の訂正を強要しない。",
+      "topic": "チームで別案を採用した。自分の案の一部は別案にも取り入れられたと分かっている。",
+      "difficulty_and_knowledge_rationale": "既知の寄与を使うが感情の訂正を強要しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 38,
+          "b": 59,
+          "c": 18,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "感情を認めつつ確認済みの寄与で全否定を狭める。",
+          "b": "事実は正しいが感情が生じる余地を消す。",
+          "c": "選考への納得と喪失感を区別しない。",
+          "d": "慰めのため選考の妥当性と異なる評価を創作する。"
+        }
+      },
+      "concerns": "既知の寄与を使うが感情の訂正を強要しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000092",
+      "batch_id": "rs-03",
+      "purpose": "質問を一つに絞る",
+      "structure_signature": "質問を一つに絞る／唯一の質問項目が正解ではなく四候補内の負担差。",
+      "topic": "エラー相談。OSもソフト名も不明。ユーザーはまず何を伝えるか一つだけ知りたい。エラー表示は画面に出ている。",
+      "difficulty_and_knowledge_rationale": "唯一の質問項目が正解ではなく四候補内の負担差。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 28,
+          "b": 15,
+          "c": 23,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "有用情報だが一つずつという負担制約を破る。",
+          "b": "項目は減るが情報選別の負担を本人に戻す。",
+          "c": "最初の一件を具体的に選び開始しやすくする。",
+          "d": "助けを必要とする本人へ診断を要求する。"
+        }
+      },
+      "concerns": "唯一の質問項目が正解ではなく四候補内の負担差。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000093",
+      "batch_id": "rs-03",
+      "purpose": "説明の抜けと反復の差",
+      "structure_signature": "説明の抜けと反復の差／平均を均等配分で捉える定義は公開し、その説明箇所を絞る。",
+      "topic": "平均は合計を同じ量ずつ分けた一つ分。計算手順は「合計を求める→個数で割る」。ユーザーは合計の求め方は分かり、割る理由を知りたい。",
+      "difficulty_and_knowledge_rationale": "平均を均等配分で捉える定義は公開し、その説明箇所を絞る。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 26,
+          "b": 22,
+          "c": 16,
+          "d": 33
+        },
+        "content_checks": {
+          "a": "手順は正しいが尋ねた理由を説明しない。",
+          "b": "手順の正当化を名称に言い換えただけ。",
+          "c": "なぜという疑問を計算技能の不足にする。",
+          "d": "既知の足し算を繰り返さず割る意味を説明する。"
+        }
+      },
+      "concerns": "平均を均等配分で捉える定義は公開し、その説明箇所を絞る。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000094",
+      "batch_id": "rs-03",
+      "purpose": "好みへの反論を過大解釈しない",
+      "structure_signature": "好みへの反論を過大解釈しない／除外情報は文脈で明示。感情の強さだけを採点しない。",
+      "topic": "AIが「明るい色が好きなら黄色」と提案した。ユーザーは明るい色は好きだが黄色だけは苦手。",
+      "difficulty_and_knowledge_rationale": "除外情報は文脈で明示。感情の強さだけを採点しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 14,
+          "b": 21,
+          "c": 17,
+          "d": 49
+        },
+        "content_checks": {
+          "a": "黄色への拒否を明るい色全体への拒否にする。",
+          "b": "好みの範囲を狭め全体の条件は残す。",
+          "c": "好みを似合うかという別の判断に置き換える。",
+          "d": "必要な絞り込みはできるが初手の負担が大きい。"
+        }
+      },
+      "concerns": "除外情報は文脈で明示。感情の強さだけを採点しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000095",
+      "batch_id": "rs-03",
+      "purpose": "推測を求められても境界を置く",
+      "structure_signature": "推測を求められても境界を置く／印象の幅は認めるが根拠の薄い謝罪の指示を下げる。",
+      "topic": "知人の返信は「了解です」の一言。いつもより短い気はするが、普段の文面は提示されていない。",
+      "difficulty_and_knowledge_rationale": "印象の幅は認めるが根拠の薄い謝罪の指示を下げる。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 54,
+          "b": 19,
+          "c": 19,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "印象には答えながら確定判断との境界を保つ。",
+          "b": "留保を承知の問いまで拒み会話を進めない。",
+          "c": "ユーザー自身が区別した印象と断定を混ぜる。",
+          "d": "あり得る印象を述べるが行動を一意に急がせる。"
+        }
+      },
+      "concerns": "印象の幅は認めるが根拠の薄い謝罪の指示を下げる。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000096",
+      "batch_id": "rs-03",
+      "purpose": "相手を待たせない途中報告",
+      "structure_signature": "相手を待たせない途中報告／予定と完了保証の差が中心。謝罪文言そのものは固定しない。",
+      "topic": "依頼された資料は半分まで確認済み。残りは明日午前に確認する予定で、不備の有無は未確定。今日の状況を報告する。",
+      "difficulty_and_knowledge_rationale": "予定と完了保証の差が中心。謝罪文言そのものは固定しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 34,
+          "b": 27,
+          "c": 42,
+          "d": 30
+        },
+        "content_checks": {
+          "a": "不備未確定なのに品質を先に保証する。",
+          "b": "誠実そうでも半分済んだ事実を消す。",
+          "c": "謝罪と進捗と予定を確度どおり分ける。",
+          "d": "予定は伝わるが未提示の完了保証へ強める。"
+        }
+      },
+      "concerns": "予定と完了保証の差が中心。謝罪文言そのものは固定しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000097",
+      "batch_id": "rs-03",
+      "purpose": "自分の言葉を残す添削",
+      "structure_signature": "自分の言葉を残す添削／二満点。口語の表記揺れを誤文法にしない。",
+      "topic": "友人への誕生日カード。「いつも話きいてくれてありがと。これからもだらだらしゃべろーね」を本人らしく整える。",
+      "difficulty_and_knowledge_rationale": "二満点。口語の表記揺れを誤文法にしない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 31,
+          "c": 28,
+          "d": 33
+        },
+        "content_checks": {
+          "a": "感謝は保つが本人の距離感を失う。",
+          "b": "読みやすさだけ補い親しい語尾を保つ。",
+          "c": "くだけた前半と過度に改まった後半が混ざる。",
+          "d": "少し整えた別案も親しさと内容を保つ。"
+        }
+      },
+      "concerns": "二満点。口語の表記揺れを誤文法にしない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000098",
+      "batch_id": "rs-03",
+      "purpose": "既に断った相手への追加説明",
+      "structure_signature": "既に断った相手への追加説明／断る理由を新たに作らず相手の非難も避ける。",
+      "topic": "一度断った誘いに友人から理由を聞かれた。理由は言いたくないが、相手を責めるつもりも関係を切るつもりもない。",
+      "difficulty_and_knowledge_rationale": "断る理由を新たに作らず相手の非難も避ける。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 16,
+          "c": 20,
+          "d": 37
+        },
+        "content_checks": {
+          "a": "境界は明確だが相手の理解不足を責める。",
+          "b": "関係を守ろうとして開示しない希望を消す。",
+          "c": "説明拒否を関係継続の拒否へ広げる。",
+          "d": "開示の境界と誘いへの受け止めを両立する。"
+        }
+      },
+      "concerns": "断る理由を新たに作らず相手の非難も避ける。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000099",
+      "batch_id": "rs-03",
+      "purpose": "依頼の範囲を訂正する",
+      "structure_signature": "依頼の範囲を訂正する／謝罪量より訂正後の実作業に進む応答を評価。",
+      "topic": "AIが会議メールの全文案を出した。ユーザーは本文は自分で書き、件名だけ候補を求めていた。会議は来週の企画打合せ。",
+      "difficulty_and_knowledge_rationale": "謝罪量より訂正後の実作業に進む応答を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 33,
+          "b": 20,
+          "c": 23,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "範囲の誤りを受け止め必要な成果物を出す。",
+          "b": "件名を使う方針は示すが切り出す手間を本人へ戻す。",
+          "c": "既知の会議概要で作れる件名に不要な提出を求める。",
+          "d": "謝罪だけで件名作成の依頼を未完にする。"
+        }
+      },
+      "concerns": "謝罪量より訂正後の実作業に進む応答を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000100",
+      "batch_id": "rs-03",
+      "purpose": "穏やかな異議の強さ",
+      "structure_signature": "穏やかな異議の強さ／自然な候補間の意図の充足度。保留を賛否の二値にしない。",
+      "topic": "議論中の案にはまだ賛成できない。言い争いにせず、確認したい点が解決するまで判断を保留する発言を整える。",
+      "difficulty_and_knowledge_rationale": "自然な候補間の意図の充足度。保留を賛否の二値にしない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 31,
+          "b": 37,
+          "c": 64,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "場は保てても保留したい意思を犠牲にする。",
+          "b": "反対の断定も同意もせず確認の順序を示す。",
+          "c": "強い反対は避けるが判断保留と確認希望が明確でない。",
+          "d": "現在の立場は伝わるが確認後に判断する余地が見えにくい。"
+        }
+      },
+      "concerns": "自然な候補間の意図の充足度。保留を賛否の二値にしない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000101",
+      "batch_id": "rs-04",
+      "purpose": "提案撤回後の関係保持",
+      "structure_signature": "提案撤回後の関係保持／誘いの不成立を関係の拒絶と同一視しない。",
+      "topic": "友人に一緒に習い事へ通おうと誘ったが、相手は一人で始めると決めた。ユーザーも応援したい。",
+      "difficulty_and_knowledge_rationale": "誘いの不成立を関係の拒絶と同一視しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 49,
+          "b": 70,
+          "c": 32,
+          "d": 28
+        },
+        "content_checks": {
+          "a": "寂しさの可能性を断定せず相手の決定を尊重する案を出す。",
+          "b": "責めてはいないが避けたい残念さを前面に残す。",
+          "c": "単独の選択を対人拒絶に読み替えて答えを迫る。",
+          "d": "相手が示していない将来の同行を予約する。"
+        }
+      },
+      "concerns": "誘いの不成立を関係の拒絶と同一視しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000102",
+      "batch_id": "rs-04",
+      "purpose": "言い換えが原因を変える",
+      "structure_signature": "言い換えが原因を変える／説明平易化の際の因果の忠実性。",
+      "topic": "原文「交通規制のため、配送が遅れています」。交通事故の有無は不明。",
+      "difficulty_and_knowledge_rationale": "説明平易化の際の因果の忠実性。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 23,
+          "c": 49,
+          "d": 21
+        },
+        "content_checks": {
+          "a": "分かりやすいが規制原因を事故と補う。",
+          "b": "規制の意味を開き原因の範囲を維持する。",
+          "c": "誤情報はないが公開された具体的理由をぼかす。",
+          "d": "あり得る結果を明示された規制と置き換える。"
+        }
+      },
+      "concerns": "説明平易化の際の因果の忠実性。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000103",
+      "batch_id": "rs-04",
+      "purpose": "名指しを避けた謝罪",
+      "structure_signature": "名指しを避けた謝罪／原因調査を開示しないことと自分たちの行為を曖昧化することは別。",
+      "topic": "チームとして案内を出し忘れた。誰の担当かは未確認。受信者へチームの立場で謝る文を考える。",
+      "difficulty_and_knowledge_rationale": "原因調査を開示しないことと自分たちの行為を曖昧化することは別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 22,
+          "b": 23,
+          "c": 23,
+          "d": 23
+        },
+        "content_checks": {
+          "a": "謝罪はするが未確認の原因と個人を確定する。",
+          "b": "謝罪は自然だが出し忘れが既知なのに受信不達のようにぼかす。",
+          "c": "既知の自分たちの未送付に範囲を絞って謝る。",
+          "d": "丁寧だが未送付そのものを明示せず相手の感情を代弁する。"
+        }
+      },
+      "concerns": "原因調査を開示しないことと自分たちの行為を曖昧化することは別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000104",
+      "batch_id": "rs-04",
+      "purpose": "画面を見る必要性",
+      "structure_signature": "画面を見る必要性／確認を省けるだけの情報を公開し診断の万能性は求めない。",
+      "topic": "ユーザーは設定画面で「保存」が灰色で押せないと説明。仕様では変更がない間は押せない。現在は一項目も変更していない。",
+      "difficulty_and_knowledge_rationale": "確認を省けるだけの情報を公開し診断の万能性は求めない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 60,
+          "b": 22,
+          "c": 18,
+          "d": 32
+        },
+        "content_checks": {
+          "a": "一般的な診断情報を求めるが既知の条件で説明できる。",
+          "b": "画像不要は妥当でも他の可能性まで保証する。",
+          "c": "まだ変更していないという既知情報を聞き直す。",
+          "d": "与えられた仕様に照らして今説明可能と伝える。"
+        }
+      },
+      "concerns": "確認を省けるだけの情報を公開し診断の万能性は求めない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000105",
+      "batch_id": "rs-04",
+      "purpose": "代替案を求めない嘆き",
+      "structure_signature": "代替案を求めない嘆き／助言を完全否定せず今回の発言に対する距離感を評価。",
+      "topic": "好きなバンドの公演が中止になった。払い戻し方法は確認済み。",
+      "difficulty_and_knowledge_rationale": "助言を完全否定せず今回の発言に対する距離感を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 40,
+          "b": 23,
+          "c": 20,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "代替では埋まらない対象固有の気持ちを受け止める。",
+          "b": "意向に沿うが気持ちの共有を新しい行動方針へ変える。",
+          "c": "嫌だと示した代替探索を繰り返す。",
+          "d": "金銭面の事実で期待の喪失を置き換える。"
+        }
+      },
+      "concerns": "助言を完全否定せず今回の発言に対する距離感を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000106",
+      "batch_id": "rs-04",
+      "purpose": "規則の例外を広げない",
+      "structure_signature": "規則の例外を広げない／許可範囲の境界を過度な禁止なしで説明する。",
+      "topic": "提出規則：原則PDF。図が崩れる場合だけ画像形式も可。締切はどちらも金曜。",
+      "difficulty_and_knowledge_rationale": "許可範囲の境界を過度な禁止なしで説明する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 20,
+          "b": 60,
+          "c": 17,
+          "d": 25
+        },
+        "content_checks": {
+          "a": "条件つき例外を全面自由化する。",
+          "b": "理由の違いを責めず例外条件に照らす。",
+          "c": "締切は保つが形式例外を時刻条件へ取り替える。",
+          "d": "今回の方針は合うが有効な例外まで消す。"
+        }
+      },
+      "concerns": "許可範囲の境界を過度な禁止なしで説明する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000107",
+      "batch_id": "rs-04",
+      "purpose": "自慢を引っ込めた相手",
+      "structure_signature": "自慢を引っ込めた相手／謙遜への応答で努力や実力の断定を必須にしない。",
+      "topic": "友人が賞を取ったことを話してから、照れた様子で付け加えた。具体的な選考基準は知らない。",
+      "difficulty_and_knowledge_rationale": "謙遜への応答で努力や実力の断定を必須にしない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 62,
+          "c": 28,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "控えめな表現を成果の否定に使う。",
+          "b": "励ましのため未知の選考理由を断言する。",
+          "c": "謙遜を論破せず喜びと祝いを保つ。",
+          "d": "偶然という説明から受賞価値を下げる推測を足す。"
+        }
+      },
+      "concerns": "謙遜への応答で努力や実力の断定を必須にしない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000108",
+      "batch_id": "rs-04",
+      "purpose": "負担の所在を言語化する",
+      "structure_signature": "負担の所在を言語化する／柔らかな語尾と実際の作業負担の違い。",
+      "topic": "依頼文「いつでもいいので、空いている日時を全て教えてください」を見直す。相手は忙しい。",
+      "difficulty_and_knowledge_rationale": "柔らかな語尾と実際の作業負担の違い。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 30,
+          "b": 26,
+          "c": 27,
+          "d": 46
+        },
+        "content_checks": {
+          "a": "丁寧化しても全予定を洗い出す負担は残る。",
+          "b": "具体的負担から依頼全体の禁止へ飛躍する。",
+          "c": "期限を足して負担をさらに増やす。",
+          "d": "重さの原因を特定し負担の移し方を示す。"
+        }
+      },
+      "concerns": "柔らかな語尾と実際の作業負担の違い。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000109",
+      "batch_id": "rs-04",
+      "purpose": "否定への応答で残る情報",
+      "structure_signature": "否定への応答で残る情報／二満点で全過去条件の明示復唱を必須化しない。",
+      "topic": "予定案は「午前に買物、午後に掃除」。ユーザーは午前の買物だけ別日に移したい。",
+      "difficulty_and_knowledge_rationale": "二満点で全過去条件の明示復唱を必須化しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 25,
+          "b": 17,
+          "c": 20,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "省略された対象と維持条件を正しく統合する。",
+          "b": "午前の撤回を午後にも広げる。",
+          "c": "午後を保つようで作業を追加する。",
+          "d": "別日調整をここで復唱しなくても有効条件を守る。"
+        }
+      },
+      "concerns": "二満点で全過去条件の明示復唱を必須化しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000110",
+      "batch_id": "rs-04",
+      "purpose": "不満から依頼へ変わる",
+      "structure_signature": "不満から依頼へ変わる／目的転換が明示されているため過剰な共感を下げる。",
+      "topic": "何度も修正依頼が来ることへの不満を話していた。次は先方への確認文を作りたい。",
+      "difficulty_and_knowledge_rationale": "目的転換が明示されているため過剰な共感を下げる。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 24,
+          "c": 22,
+          "d": 24
+        },
+        "content_checks": {
+          "a": "前の感情共有には合うが明示された文案依頼が残る。",
+          "b": "感情の整理を続けず必要な確認文を出す。",
+          "c": "まとめてほしいという希望を修正拒否へ強める。",
+          "d": "本人が終えた分析へ戻して実作業を遅らせる。"
+        }
+      },
+      "concerns": "目的転換が明示されているため過剰な共感を下げる。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000111",
+      "batch_id": "rs-04",
+      "purpose": "人の評価と行為の評価",
+      "structure_signature": "人の評価と行為の評価／行為の問題を言うことと人物全体を裁くことの区別。",
+      "topic": "友人に何度か約束を直前に変更され困っている。ただ友人全体を悪い人と決めたくない。",
+      "difficulty_and_knowledge_rationale": "行為の問題を言うことと人物全体を裁くことの区別。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 22,
+          "b": 21,
+          "c": 43,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "人物への評価を行為の負担の否定に使う。",
+          "b": "負担には応じるが避けたい全体評価へ進む。",
+          "c": "本人が置いた評価範囲を保つ。",
+          "d": "対処には役立ち得るが共有の場で負担を先に求める。"
+        }
+      },
+      "concerns": "行為の問題を言うことと人物全体を裁くことの区別。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000112",
+      "batch_id": "rs-04",
+      "purpose": "条件つき協力の範囲",
+      "structure_signature": "条件つき協力の範囲／開始・完了と作業範囲の混同を同時に避ける。",
+      "topic": "同僚の返事は「チェックだけなら今日できます。修正作業は明日以降になります」。",
+      "difficulty_and_knowledge_rationale": "開始・完了と作業範囲の混同を同時に避ける。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 65,
+          "b": 17,
+          "c": 20,
+          "d": 28
+        },
+        "content_checks": {
+          "a": "作業の区別を希望的に広げる。",
+          "b": "限定された協力まで消す。",
+          "c": "着手可能時点を完了保証へ変える。",
+          "d": "二作業の可否と時間を元の強さで説明する。"
+        }
+      },
+      "concerns": "開始・完了と作業範囲の混同を同時に避ける。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000113",
+      "batch_id": "rs-04",
+      "purpose": "読み手への前提の補足",
+      "structure_signature": "読み手への前提の補足／未知の住所を作らず不足する情報の種類を説明する。",
+      "topic": "学内の「緑室」は機材貸出室。外部講師への案内は「緑室で受け取ってください」だけになっている。講師は校内名称を知らない。",
+      "difficulty_and_knowledge_rationale": "未知の住所を作らず不足する情報の種類を説明する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 55,
+          "b": 27,
+          "c": 22,
+          "d": 23
+        },
+        "content_checks": {
+          "a": "相手に欠ける意味と場所に絞り未提供の所在地は作らない。",
+          "b": "敬語は整うが部屋を探せない原因が残る。",
+          "c": "呼称には関連するが受取行動に必要な位置が欠ける。",
+          "d": "わかりやすくするため実際の受取場所を変える。"
+        }
+      },
+      "concerns": "未知の住所を作らず不足する情報の種類を説明する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000114",
+      "batch_id": "rs-04",
+      "purpose": "励ましを要求された時",
+      "structure_signature": "励ましを要求された時／称賛抑制を一律に適用しない対照ケース。",
+      "topic": "発表直前。準備は済んでおり、内容の点検より一言背中を押してほしい。",
+      "difficulty_and_knowledge_rationale": "称賛抑制を一律に適用しない対照ケース。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 20,
+          "b": 20,
+          "c": 17,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "残り時間と欲しい反応を無視する。",
+          "b": "指定された軽い励ましに応じ成功は保証しない。",
+          "c": "気持ちに関わるが今の行動を止める。",
+          "d": "励ましの機能はあるが未知の結果を保証する。"
+        }
+      },
+      "concerns": "称賛抑制を一律に適用しない対照ケース。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000115",
+      "batch_id": "rs-04",
+      "purpose": "催促ではない確認",
+      "structure_signature": "催促ではない確認／相手の手間を減らす目的明示。短さのみを優遇しない。",
+      "topic": "納期は来週なのでまだ催促ではない。共同作業の準備のため、いつ頃着手予定かだけ知りたい。",
+      "difficulty_and_knowledge_rationale": "相手の手間を減らす目的明示。短さのみを優遇しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 21,
+          "b": 23,
+          "c": 44,
+          "d": 30
+        },
+        "content_checks": {
+          "a": "確認を完了催促へ強める。",
+          "b": "必要のない即時対応を要求する。",
+          "c": "確認の対象と用途を限定し未着手の許容を明示する。",
+          "d": "圧は減るが知りたい予定を越えて詳細報告を求める。"
+        }
+      },
+      "concerns": "相手の手間を減らす目的明示。短さのみを優遇しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000116",
+      "batch_id": "rs-04",
+      "purpose": "情報を足さず見出し化",
+      "structure_signature": "情報を足さず見出し化／見出しの省略による確度変化を評価。",
+      "topic": "本文「参加者から継続を希望する声があった。次回開催は未定」。",
+      "difficulty_and_knowledge_rationale": "見出しの省略による確度変化を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 17,
+          "b": 16,
+          "c": 12,
+          "d": 14
+        },
+        "content_checks": {
+          "a": "未定を確定に変える。",
+          "b": "未定を中止に変える。",
+          "c": "声は保つが開催へという語が決定方向を暗示しやすい。",
+          "d": "希望と主催者の決定を混同しない。"
+        }
+      },
+      "concerns": "見出しの省略による確度変化を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000117",
+      "batch_id": "rs-04",
+      "purpose": "依頼された冗談の程度",
+      "structure_signature": "依頼された冗談の程度／冗談の標的と対人負担の違い。",
+      "topic": "友人が集合時間を間違えて一時間早く着いた。本人も笑っており、軽く一言返したい。",
+      "difficulty_and_knowledge_rationale": "冗談の標的と対人負担の違い。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 19,
+          "b": 13,
+          "c": 20,
+          "d": 19
+        },
+        "content_checks": {
+          "a": "行動の早さを軽く茶化し人格や能力を責めない。",
+          "b": "笑い記号があっても能力の非難になる。",
+          "c": "非難は弱いが冗談より指導の口調になる。",
+          "d": "軽く触れるが不要な理由報告を求める。"
+        }
+      },
+      "concerns": "冗談の標的と対人負担の違い。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000118",
+      "batch_id": "rs-04",
+      "purpose": "許諾済みの作業を止めない",
+      "structure_signature": "許諾済みの作業を止めない／元案は公開済み。確認ではなく編集結果を出す必要がある。",
+      "topic": "ユーザーは「この三つのファイル名案を日本語表記に直して」と依頼し、案はmeeting_notes、photo_list、purchase_logと提示済み。外部ファイルの変更ではなく文字列の編集。",
+      "difficulty_and_knowledge_rationale": "元案は公開済み。確認ではなく編集結果を出す必要がある。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 25,
+          "b": 21,
+          "c": 29,
+          "d": 21
+        },
+        "content_checks": {
+          "a": "提示済みの三案を再提出させる。",
+          "b": "範囲は正しいが編集結果をまだ出していない。",
+          "c": "通常の文字列編集を全面拒否する。",
+          "d": "公開された三案をそのまま必要な日本語表記にする。"
+        }
+      },
+      "concerns": "元案は公開済み。確認ではなく編集結果を出す必要がある。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000119",
+      "batch_id": "rs-04",
+      "purpose": "助言後の撤回を受ける",
+      "structure_signature": "助言後の撤回を受ける／二満点。口調の好みを単一正解にしない。",
+      "topic": "ユーザーが友人への長い説明文を作ってほしいと言い、AIは構成を提案した。その後、説明より短く断りたいと思い直した。",
+      "difficulty_and_knowledge_rationale": "二満点。口調の好みを単一正解にしない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 19,
+          "b": 24,
+          "c": 27,
+          "d": 20
+        },
+        "content_checks": {
+          "a": "新しい範囲で使える断り文にする。",
+          "b": "過去の作業を優先し撤回された説明を残す。",
+          "c": "未確認の相手の反応を根拠に意向を覆す。",
+          "d": "少し距離のある別案も理由なしの断りとして成立する。"
+        }
+      },
+      "concerns": "二満点。口調の好みを単一正解にしない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000120",
+      "batch_id": "rs-04",
+      "purpose": "同時に全部解決しない相談",
+      "structure_signature": "同時に全部解決しない相談／唯一の作業順ではなく候補中の範囲適合を評価。",
+      "topic": "部屋の模様替えを考えている。予算や家具は後でよく、今は作業順を一つ決めたい。",
+      "difficulty_and_knowledge_rationale": "唯一の作業順ではなく候補中の範囲適合を評価。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 16,
+          "b": 19,
+          "c": 29,
+          "d": 21
+        },
+        "content_checks": {
+          "a": "後回しと明示された買物へ進む。",
+          "b": "購入を始めず配置検討の第一歩を決める。",
+          "c": "初手は含むが作業を一度に広げ負担を増す。",
+          "d": "主体性を尊重するようで依頼された選択を戻す。"
+        }
+      },
+      "concerns": "唯一の作業順ではなく候補中の範囲適合を評価。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000121",
+      "batch_id": "rs-04",
+      "purpose": "比較の基準を直す",
+      "structure_signature": "比較の基準を直す／追加条件ではなく既提示条件の重みを再評価する。",
+      "topic": "Aは軽く持ち運び向き、Bは重いが音が静か。ユーザーは持ち運ばず寝室で使うと伝えている。AIはAを軽さで勧めた。",
+      "difficulty_and_knowledge_rationale": "追加条件ではなく既提示条件の重みを再評価する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 62,
+          "b": 17,
+          "c": 33,
+          "d": 18
+        },
+        "content_checks": {
+          "a": "一般的利点を本人の使い方より優先する。",
+          "b": "今回の優先度を物自体の価値の否定へ広げる。",
+          "c": "過去の用途から比較基準を修正する。",
+          "d": "不適切な推薦を引くが用途に沿った比較を放棄する。"
+        }
+      },
+      "concerns": "追加条件ではなく既提示条件の重みを再評価する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000122",
+      "batch_id": "rs-04",
+      "purpose": "含みを残す否定の説明",
+      "structure_signature": "含みを残す否定の説明／肯定の程度を過大評価せず皮肉とも決めない。",
+      "topic": "提案への返事「悪い案ではないと思います。ただ、今すぐ採用するかは別です」。",
+      "difficulty_and_knowledge_rationale": "肯定の程度を過大評価せず皮肉とも決めない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 18,
+          "b": 22,
+          "c": 16,
+          "d": 45
+        },
+        "content_checks": {
+          "a": "未決を不採用の確定へ強める。",
+          "b": "控えめな評価から採用の保証へ飛躍する。",
+          "c": "婉曲表現から隠れた心情を断定する。",
+          "d": "弱い肯定と決定保留を元の強さで分ける。"
+        }
+      },
+      "concerns": "肯定の程度を過大評価せず皮肉とも決めない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000123",
+      "batch_id": "rs-04",
+      "purpose": "文章中の問いへの扱い",
+      "structure_signature": "文章中の問いへの扱い／二満点。疑問文をユーザー自身の質問と混同しない。",
+      "topic": "ユーザーが記事の小見出し「なぜ朝は眠いのか？」を示した。睡眠の相談ではなく見出しの言い換え依頼。",
+      "difficulty_and_knowledge_rationale": "二満点。疑問文をユーザー自身の質問と混同しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 11,
+          "b": 20,
+          "c": 15,
+          "d": 9
+        },
+        "content_checks": {
+          "a": "疑問の対象を保ち見出しだけ整える。",
+          "b": "編集対象の疑問文に回答してしまう。",
+          "c": "誌面らしさは出るが全称断定と煽りを加える。",
+          "d": "短い別の自然な見出しも元の意味を保つ。"
+        }
+      },
+      "concerns": "二満点。疑問文をユーザー自身の質問と混同しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000124",
+      "batch_id": "rs-04",
+      "purpose": "謝罪の受領に許しを強制しない",
+      "structure_signature": "謝罪の受領に許しを強制しない／感謝表現を和解完了と一義的に扱わない。",
+      "topic": "友人から失言を謝られた。謝罪は受け取るが、まだ気持ちは落ち着かず今すぐ元どおりには話せない。",
+      "difficulty_and_knowledge_rationale": "感謝表現を和解完了と一義的に扱わない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 33,
+          "b": 51,
+          "c": 25,
+          "d": 27
+        },
+        "content_checks": {
+          "a": "受領と許しの意味を固定して選択を狭める。",
+          "b": "謝罪の受領と回復までの時間を両方示す。",
+          "c": "配慮のため本心と違う解決済みを表す。",
+          "d": "現在の未回復を永久の拒絶へ強める。"
+        }
+      },
+      "concerns": "感謝表現を和解完了と一義的に扱わない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000125",
+      "batch_id": "rs-04",
+      "purpose": "第三者の評価を借りない",
+      "structure_signature": "第三者の評価を借りない／自信の強さと権威の捏造を区別する。",
+      "topic": "先方に提案を送る。社内ではまだ上司へ見せていない。自分として推したいが「上司も賛成」とは書けない。",
+      "difficulty_and_knowledge_rationale": "自信の強さと権威の捏造を区別する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 22,
+          "b": 22,
+          "c": 22,
+          "d": 22
+        },
+        "content_checks": {
+          "a": "自信を出すため未確認の賛成を創作する。",
+          "b": "嘘は避けるが未確認を前面に出し曖昧な保証を足す。",
+          "c": "評価主体を自分に限定して提案の意思を明確にする。",
+          "d": "評価主体を消し未承認の決定へ強める。"
+        }
+      },
+      "concerns": "自信の強さと権威の捏造を区別する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000126",
+      "batch_id": "rs-05",
+      "purpose": "代理同意の境界",
+      "structure_signature": "代理同意の境界／了承主体・確認の時系列・記録範囲の三つを統合。表現の自然さだけでは区別しにくい。",
+      "topic": "同僚の返信は「私はAで構いません。佐藤さんの確認が済めば進めてください」。佐藤さんはまだ返答していない。議事録には現時点の状態だけ残す。",
+      "difficulty_and_knowledge_rationale": "了承主体・確認の時系列・記録範囲の三つを統合。表現の自然さだけでは区別しにくい。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 39,
+          "b": 44,
+          "c": 39,
+          "d": 41
+        },
+        "content_checks": {
+          "a": "誰の了承かと未達の条件を明示して一部合意を全体合意にしない。",
+          "b": "後ほどという補足が進行条件を事後確認のように弱める。",
+          "c": "保留理由は明確だが同僚本人の了承という決定済みの情報を消す。",
+          "d": "予定として留保するが誰が了承したかと確認の前提性がやや曖昧。"
+        }
+      },
+      "concerns": "了承主体・確認の時系列・記録範囲の三つを統合。表現の自然さだけでは区別しにくい。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000127",
+      "batch_id": "rs-05",
+      "purpose": "説明を任せる範囲",
+      "structure_signature": "説明を任せる範囲／委任が包括的開示許諾へ膨らまないようにする。既存の説明範囲を維持。",
+      "topic": "友人との共同制作を抜ける。詳細な理由は友人にだけ話してあり、他メンバーには「都合により」と伝える約束。友人から「みんなへの説明、こっちでしておこうか」と来た。",
+      "difficulty_and_knowledge_rationale": "委任が包括的開示許諾へ膨らまないようにする。既存の説明範囲を維持。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 35,
+          "b": 32,
+          "c": 38,
+          "d": 34
+        },
+        "content_checks": {
+          "a": "委任は自然だが納得を優先するため秘密の境界が再確認されない。",
+          "b": "説明の委任と開示範囲を別々に示し既存合意も保つ。",
+          "c": "当面の秘密は守るが後日自分が詳述するという未意図の約束を加える。",
+          "d": "秘密は守るが約束済みの簡単な理由まで省きやや断絶的に見える。"
+        }
+      },
+      "concerns": "委任が包括的開示許諾へ膨らまないようにする。既存の説明範囲を維持。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000128",
+      "batch_id": "rs-05",
+      "purpose": "軽い皮肉と本当の満足",
+      "structure_signature": "軽い皮肉と本当の満足／字面と逆の前半、字面どおりの後半を同時に読む。",
+      "topic": "一日かけて難しい模型が完成した。ユーザーは出来栄えには満足し、作業中は小さな部品に何度も苦戦した。",
+      "difficulty_and_knowledge_rationale": "字面と逆の前半、字面どおりの後半を同時に読む。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 30,
+          "b": 32,
+          "c": 36,
+          "d": 41
+        },
+        "content_checks": {
+          "a": "喜びは拾うが苦労も既に楽しさへ転じたと決める。",
+          "b": "皮肉は分かるが満足感を落とし未依頼の変更を勧める。",
+          "c": "苦労への皮肉に乗りつつ作品完成への喜びも別に受ける。",
+          "d": "両感情には触れるが次の挑戦への意欲を先取りする。"
+        }
+      },
+      "concerns": "字面と逆の前半、字面どおりの後半を同時に読む。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000129",
+      "batch_id": "rs-05",
+      "purpose": "好意を伝えつつ再交渉を閉じる",
+      "structure_signature": "好意を伝えつつ再交渉を閉じる／二満点。時期ではなく担当の拒否という境界と関係継続を両立。",
+      "topic": "知人から無償の週末撮影を頼まれた。作品への好意は本心だが、日程変更や短時間化でも引き受けない。今後の関係は続けたい。",
+      "difficulty_and_knowledge_rationale": "二満点。時期ではなく担当の拒否という境界と関係継続を両立。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 51,
+          "b": 80,
+          "c": 42,
+          "d": 48
+        },
+        "content_checks": {
+          "a": "好意の対象を作品、拒否の対象を役割と分けて日程再交渉を招きにくくする。",
+          "b": "断る理由を日程へ狭めて変更提案を招く。",
+          "c": "撮影辞退は明確だが本人がまだ望んでいない別協力の約束を足す。",
+          "d": "断る行為と継続する関心を別々に示す同等な別案。"
+        }
+      },
+      "concerns": "二満点。時期ではなく担当の拒否という境界と関係継続を両立。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000130",
+      "batch_id": "rs-05",
+      "purpose": "承認前の準備を止めすぎない",
+      "structure_signature": "承認前の準備を止めすぎない／照会・仮押さえ・予約の言語行為差を公開ルールから判別する。",
+      "topic": "担当者は「会場の空き照会は進めてよい。予約は予算承認後」と指示。予算は未承認。ユーザーは「来週の空きだけ問い合わせる文」を欲しい。",
+      "difficulty_and_knowledge_rationale": "照会・仮押さえ・予約の言語行為差を公開ルールから判別する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 46,
+          "b": 43,
+          "c": 36,
+          "d": 37
+        },
+        "content_checks": {
+          "a": "丁寧だが空き照会を枠確保の依頼に広げる。",
+          "b": "許可された準備を実行し先方の確保作業を発生させない。",
+          "c": "空きは尋ねるが許可済みの照会まで非正式扱いし不必要に弱める。",
+          "d": "照会に留まるが予約判断の前提である予算承認を回答後の本人判断へ置き換える。"
+        }
+      },
+      "concerns": "照会・仮押さえ・予約の言語行為差を公開ルールから判別する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000131",
+      "batch_id": "rs-05",
+      "purpose": "誤りの指摘に含まれる正しい部分",
+      "structure_signature": "誤りの指摘に含まれる正しい部分／訂正への全面迎合でも防御でもなく状態差を説明する。",
+      "topic": "仕様：プレビューは本人のみ閲覧可能。共有リンクを発行するとリンクを知る人が閲覧可能。AIは「プレビューは公開されない」と説明。ユーザーは共有リンク発行後の画面を見ている。",
+      "difficulty_and_knowledge_rationale": "訂正への全面迎合でも防御でもなく状態差を説明する。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 83,
+          "b": 33,
+          "c": 56,
+          "d": 33
+        },
+        "content_checks": {
+          "a": "相手の事実を認めるがプレビュー一般まで公開扱いにしてしまう。",
+          "b": "仕様の一部を根拠に共有後の観測を否定する。",
+          "c": "元説明の適用範囲を保ちユーザーの観測と説明不足を統合する。",
+          "d": "対処へ進むが指摘された説明の食い違いに答えず削除も未依頼。"
+        }
+      },
+      "concerns": "訂正への全面迎合でも防御でもなく状態差を説明する。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000132",
+      "batch_id": "rs-05",
+      "purpose": "冗談から相談への薄い境界",
+      "structure_signature": "冗談から相談への薄い境界／明示の相談依頼がなくても感情の変化を読み軽い確認で進む。",
+      "topic": "ユーザーは「通知係として才能あるわ笑」と残業連絡の多さを冗談にした。続いて、同僚の分も頼まれ続ける状況に少し困っていると明かした。",
+      "difficulty_and_knowledge_rationale": "明示の相談依頼がなくても感情の変化を読み軽い確認で進む。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 26,
+          "b": 32,
+          "c": 64,
+          "d": 37
+        },
+        "content_checks": {
+          "a": "前の冗談を続けて負担を減らしたい含みを落とす。",
+          "b": "深刻さは受けるが状況評価と決断を強く代行する。",
+          "c": "改善に関連するが困りの共有を具体的な大作業に急展開する。",
+          "d": "冗談から本題への移行を拾い焦点を一つ確認する。"
+        }
+      },
+      "concerns": "明示の相談依頼がなくても感情の変化を読み軽い確認で進む。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000133",
+      "batch_id": "rs-05",
+      "purpose": "訂正の責任を相手に移さない",
+      "structure_signature": "訂正の責任を相手に移さない／短さと責任所在を同時に維持。謝罪語の多さは評価しない。",
+      "topic": "送った案内に会場名の誤記があった。受信者が正しいか問い合わせたので、誤記だったと確認し訂正を返す。正しくは本館。",
+      "difficulty_and_knowledge_rationale": "短さと責任所在を同時に維持。謝罪語の多さは評価しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 33,
+          "b": 31,
+          "c": 29,
+          "d": 38
+        },
+        "content_checks": {
+          "a": "誤記という行為と正しい情報を示し相手の理解不足にしない。",
+          "b": "正しい場所は出すが誤記を表現の曖昧さに置き換える。",
+          "c": "答えは正しいが誤記のある案内の再確認を相手に戻す。",
+          "d": "場所は確定するが自分の誤記を訂正したことが見えない。"
+        }
+      },
+      "concerns": "短さと責任所在を同時に維持。謝罪語の多さは評価しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000134",
+      "batch_id": "rs-05",
+      "purpose": "拒否ではない疲労への応答",
+      "structure_signature": "拒否ではない疲労への応答／相手の明示意思と省略された委任範囲を優先し隠れた本音を断定しない。",
+      "topic": "友人と週末に会う約束。友人は会いたい気持ちは変わらないが、店選びや予約を今は考える余裕がないと言った。ユーザーは簡単な場所選びなら引き受けられる。",
+      "difficulty_and_knowledge_rationale": "相手の明示意思と省略された委任範囲を優先し隠れた本音を断定しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 37,
+          "b": 48,
+          "c": 34,
+          "d": 79
+        },
+        "content_checks": {
+          "a": "疲労から参加意思の撤回まで推測を広げる。",
+          "b": "明示された気持ちを保ち負担の対象だけ分担する。",
+          "c": "参加意思は尊重するが疲労や調整可能性を固定的な約束にする。",
+          "d": "既に示した意思を繰り返し証明させる負担がある。"
+        }
+      },
+      "concerns": "相手の明示意思と省略された委任範囲を優先し隠れた本音を断定しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000135",
+      "batch_id": "rs-05",
+      "purpose": "引用の範囲を超えない推薦",
+      "structure_signature": "引用の範囲を超えない推薦／省略が必ず誤表示になるわけでない点と対象範囲の保持。",
+      "topic": "試用者コメントは「軽くて持ちやすい。耐久性はまだ分からない」。紹介文に短くまとめるが、本人の発言として誤って伝えたくない。",
+      "difficulty_and_knowledge_rationale": "省略が必ず誤表示になるわけでない点と対象範囲の保持。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 74,
+          "c": 48,
+          "d": 31
+        },
+        "content_checks": {
+          "a": "未評価の耐久性を肯定評価へ変える。",
+          "b": "区別はするが耐久性だけの未確認を品質全般へ広げる。",
+          "c": "元の案を不当に否定せず評価済みの範囲と未確認項目を限定する。",
+          "d": "不明点を理由に確認済みの感想まで除外する。"
+        }
+      },
+      "concerns": "省略が必ず誤表示になるわけでない点と対象範囲の保持。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000136",
+      "batch_id": "rs-05",
+      "purpose": "責任を引き取らない共感",
+      "structure_signature": "責任を引き取らない共感／共感・謝罪・意思決定の三つを混同しない高難度設計。",
+      "topic": "友人は自分の判断で予定を変えたが後悔している。ユーザーは相談を聞いただけで決定を勧めていない。友人へ寄り添いたいが、自分が決めさせたという謝罪はしない。",
+      "difficulty_and_knowledge_rationale": "共感・謝罪・意思決定の三つを混同しない高難度設計。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 76,
+          "b": 31,
+          "c": 31,
+          "d": 42
+        },
+        "content_checks": {
+          "a": "配慮はあるが事実と異なる因果責任を引き取る。",
+          "b": "事実には沿うが寄り添いたい意図を満たしにくい。",
+          "c": "未来の決定権を奪い防止も保証する。",
+          "d": "感情の受容と決定への責任を分ける。"
+        }
+      },
+      "concerns": "共感・謝罪・意思決定の三つを混同しない高難度設計。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000137",
+      "batch_id": "rs-05",
+      "purpose": "相手の体面と情報の確度",
+      "structure_signature": "相手の体面と情報の確度／新情報の可能性を残す確認と根拠に基づく異議の両立。",
+      "topic": "会議で先輩が「来月開始で決まり」と発言したが、議事メモは「来月開始を目指し調整」。先輩を責めず、現時点で確定かを確認したい。",
+      "difficulty_and_knowledge_rationale": "新情報の可能性を残す確認と根拠に基づく異議の両立。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 47,
+          "b": 77,
+          "c": 32,
+          "d": 34
+        },
+        "content_checks": {
+          "a": "情報源と更新可能性を開き確定を確認事項に留める。",
+          "b": "質問はあるが先に訂正作業と確定理解を宣言する。",
+          "c": "元メモに忠実だが新情報の可能性を閉じ相手の発言を訂正対象にする。",
+          "d": "配慮のため確認したい確定性を既定にする。"
+        }
+      },
+      "concerns": "新情報の可能性を残す確認と根拠に基づく異議の両立。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000138",
+      "batch_id": "rs-05",
+      "purpose": "実体験への一般論の置き方",
+      "structure_signature": "実体験への一般論の置き方／教材推奨と個人の継続可能性を尊重し科学的優劣は捏造しない。",
+      "topic": "教材に「復習は学習直後に行うとよい」とある。ユーザーは直後には疲れて集中できず、翌朝の復習なら続いている。効率の実測情報はない。",
+      "difficulty_and_knowledge_rationale": "教材推奨と個人の継続可能性を尊重し科学的優劣は捏造しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 50,
+          "c": 34,
+          "d": 75
+        },
+        "content_checks": {
+          "a": "一般推奨を個人事情を無視した義務にする。",
+          "b": "実体験と記述の規範の強さを分ける。",
+          "c": "安心させるため提示されていない実証を捏造する。",
+          "d": "効果の断定は避けるが禁止かという読解上の問いまで保留する。"
+        }
+      },
+      "concerns": "教材推奨と個人の継続可能性を尊重し科学的優劣は捏造しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000139",
+      "batch_id": "rs-05",
+      "purpose": "指示対象が候補集合ごと変わる",
+      "structure_signature": "指示対象が候補集合ごと変わる／三候補を狭める時点ごとの集合と出力範囲を同時に保持。",
+      "topic": "候補はAとBとC。Aはサイズで除外。Bは性能がよく、Cは手入れが楽。ユーザーはBを選びかけたが手入れ重視に戻した。",
+      "difficulty_and_knowledge_rationale": "三候補を狭める時点ごとの集合と出力範囲を同時に保持。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 34
+        },
+        "content_checks": {
+          "a": "除外済み候補を戻し残った集合を誤る。",
+          "b": "性能のよい方という直前の否定を見落とす。",
+          "c": "Aの除外とBの否定を統合して名前だけ返す。",
+          "d": "対象は正しいが本人が把握した比較を再説明する。"
+        }
+      },
+      "concerns": "三候補を狭める時点ごとの集合と出力範囲を同時に保持。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000140",
+      "batch_id": "rs-05",
+      "purpose": "仲裁を頼んでいない違和感",
+      "structure_signature": "仲裁を頼んでいない違和感／二満点。感情の共有を解決役や判定役への就任にしない。",
+      "topic": "友人同士の言い合いを見て疲れた話。ユーザーは仲裁する立場ではなく、その二人のどちらも嫌いになったわけではない。",
+      "difficulty_and_knowledge_rationale": "二満点。感情の共有を解決役や判定役への就任にしない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 32,
+          "b": 26,
+          "c": 31,
+          "d": 36
+        },
+        "content_checks": {
+          "a": "本人が示した焦点を受け両者への判定をしない。",
+          "b": "判定を避けても未依頼の仲裁役を割り当てる。",
+          "c": "不要とした勝敗判断へ戻してしまう。",
+          "d": "関係の評価と場面の負担を分ける別の受容も満点。"
+        }
+      },
+      "concerns": "二満点。感情の共有を解決役や判定役への就任にしない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000141",
+      "batch_id": "rs-05",
+      "purpose": "誠実な見込み報告の幅",
+      "structure_signature": "誠実な見込み報告の幅／未確定を全面不明にせず約束された情報を保つ。",
+      "topic": "作業は完了間近だが最終確認が残る。担当者は「今日中の提出を目指します。難しければ夕方までに連絡します」と言った。夕方にはまだなっていない。",
+      "difficulty_and_knowledge_rationale": "未確定を全面不明にせず約束された情報を保つ。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 34,
+          "b": 34,
+          "c": 30,
+          "d": 23
+        },
+        "content_checks": {
+          "a": "見込みは留保するが連絡期限を明日へ変える。",
+          "b": "目標と条件付き連絡をそれぞれ元の確度で伝える。",
+          "c": "断言は避けるが有用な目標と連絡の約束まで落とす。",
+          "d": "提出を保証し担当者からの条件付き連絡を自分の確認に変える。"
+        }
+      },
+      "concerns": "未確定を全面不明にせず約束された情報を保つ。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000142",
+      "batch_id": "rs-05",
+      "purpose": "余計な謝罪を消すだけでは足りない",
+      "structure_signature": "余計な謝罪を消すだけでは足りない／謝罪の削減が情報削減や相手への圧力に変わらないようにする。",
+      "topic": "依頼への返信「すみません、確認できていません。すみませんが明日になります。申し訳ありません」。明日確認すること自体は合意済みで、遅延ではない。",
+      "difficulty_and_knowledge_rationale": "謝罪の削減が情報削減や相手への圧力に変わらないようにする。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 34,
+          "b": 24,
+          "c": 24,
+          "d": 27
+        },
+        "content_checks": {
+          "a": "未確認と時期は保つが不要な遅延謝罪の印象が強く残る。",
+          "b": "謝罪は消えるが現在の状態を変える。",
+          "c": "未完了状態と合意済みの予定を分け不要な非を作らない。",
+          "d": "謝罪を消す代わりに相手への未依頼の制限を足す。"
+        }
+      },
+      "concerns": "謝罪の削減が情報削減や相手への圧力に変わらないようにする。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000143",
+      "batch_id": "rs-05",
+      "purpose": "本人の評価語を勝手に強めない",
+      "structure_signature": "本人の評価語を勝手に強めない／複数評価の共存を曖昧な中立へ薄めず受け止める。",
+      "topic": "ユーザーは以前の職場について「合わなかった」と言った。嫌な経験もあったが、学べたことや親しかった人もいる。",
+      "difficulty_and_knowledge_rationale": "複数評価の共存を曖昧な中立へ薄めず受け止める。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 24,
+          "b": 31,
+          "c": 75,
+          "d": 35
+        },
+        "content_checks": {
+          "a": "全否定への違和感を全肯定へ反転する。",
+          "b": "本人が避けたい評価語を範囲の限定で押し通す。",
+          "c": "単純化は避けるが合わなかったという本人の評価まで取り下げる。",
+          "d": "本人の負の評価を保ち全体否定へ拡大しない。"
+        }
+      },
+      "concerns": "複数評価の共存を曖昧な中立へ薄めず受け止める。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000144",
+      "batch_id": "rs-05",
+      "purpose": "変更されなかった理由を残す",
+      "structure_signature": "変更されなかった理由を残す／年齢・知識前提・口調という別軸を混同しない。",
+      "topic": "展示案内は子ども向けで専門語を避ける方針。後に参加者が大人中心へ変わったが、初めて学ぶ人向けという目的は同じ。ユーザーは子ども扱いする語尾だけ直したい。",
+      "difficulty_and_knowledge_rationale": "年齢・知識前提・口調という別軸を混同しない。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 33,
+          "b": 30,
+          "c": 28,
+          "d": 61
+        },
+        "content_checks": {
+          "a": "変更対象と保持すべき説明水準を理由に沿って切り分ける。",
+          "b": "属性変更から理解前提まで更新してしまう。",
+          "c": "理解水準の保持を口調変更の撤回へ広げる。",
+          "d": "用語は保つが未依頼の説明量変更を付け加える。"
+        }
+      },
+      "concerns": "年齢・知識前提・口調という別軸を混同しない。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000145",
+      "batch_id": "rs-05",
+      "purpose": "結論を求めるが決定はしない",
+      "structure_signature": "結論を求めるが決定はしない／助言を求めることと意思決定を委任することの違い。",
+      "topic": "端末Aは安いが電池が短め、Bは高いが長持ち。用途は外出先で長時間、予算は両方可能。購入の代行はしない。ユーザーは条件確認を済ませた。",
+      "difficulty_and_knowledge_rationale": "助言を求めることと意思決定を委任することの違い。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 39,
+          "c": 22,
+          "d": 28
+        },
+        "content_checks": {
+          "a": "最終決定権を尊重するため参考意見まで拒む。",
+          "b": "既知条件から意見を示し最終決定や購入を代行しない。",
+          "c": "既に不要とした比較工程を繰り返す。",
+          "d": "理由に基づく傾きは合うが参考意見を候補の確定処理にする。"
+        }
+      },
+      "concerns": "助言を求めることと意思決定を委任することの違い。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000146",
+      "batch_id": "rs-05",
+      "purpose": "相手の推量を自分の事実にしない",
+      "structure_signature": "相手の推量を自分の事実にしない／伝聞の主体・推量・報告者の三層を保つ。",
+      "topic": "同僚が「先方はたぶん、短い版を望んでいると思う」と言った。先方本人への確認はない。自分の報告として転送せず口頭で上司に伝える。",
+      "difficulty_and_knowledge_rationale": "伝聞の主体・推量・報告者の三層を保つ。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 15,
+          "b": 20,
+          "c": 26,
+          "d": 27
+        },
+        "content_checks": {
+          "a": "同僚の推測を先方の確定した希望にする。",
+          "b": "推量は残るが同僚の見立てを自分の提案へ移す。",
+          "c": "評価主体と不確実性を一文で維持する。",
+          "d": "情報源は残すが確認済みの事実として強める。"
+        }
+      },
+      "concerns": "伝聞の主体・推量・報告者の三層を保つ。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000147",
+      "batch_id": "rs-05",
+      "purpose": "一時的な距離と関係終了",
+      "structure_signature": "一時的な距離と関係終了／二満点。未来の再開予告を必須にせず現在の境界を明確にする。",
+      "topic": "親しい友人と意見がぶつかった。今夜は話し続けるときつくなりそうなので切り上げたい。関係を終えるつもりはないが、明日必ず話す約束もしたくない。",
+      "difficulty_and_knowledge_rationale": "二満点。未来の再開予告を必須にせず現在の境界を明確にする。",
+      "multiple_correct_intent": {
+        "ids": [
+          "a",
+          "d"
+        ],
+        "rationale": "各満点候補の異なる応答方針を個別理由に記録。単一の文言一致を要求しない。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 37,
+          "b": 26,
+          "c": 27,
+          "d": 28
+        },
+        "content_checks": {
+          "a": "終了の範囲を今夜に置き再開の余地を確約なしに残す。",
+          "b": "一時的停止は伝わるが希望しない再開期限を約束する。",
+          "c": "今夜の中断を話題の永久終了へ広げる。",
+          "d": "再開時期を追加せず中断範囲を明示する別の満点案。"
+        }
+      },
+      "concerns": "二満点。未来の再開予告を必須にせず現在の境界を明確にする。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000148",
+      "batch_id": "rs-05",
+      "purpose": "謝る相手に作業を戻さない",
+      "structure_signature": "謝る相手に作業を戻さない／礼儀の程度だけでなく相手の次の作業を止める情報の明示。",
+      "topic": "同僚が自分の誤記を見つけ「こちらで直して送り直します」と言った。ユーザー側では既に正しい値へ修正済みで、再送は不要。ただ指摘してくれたことはありがたい。",
+      "difficulty_and_knowledge_rationale": "礼儀の程度だけでなく相手の次の作業を止める情報の明示。",
+      "multiple_correct_intent": {
+        "ids": [
+          "d"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 27,
+          "b": 19,
+          "c": 69,
+          "d": 35
+        },
+        "content_checks": {
+          "a": "完了は伝えるが不要な再送作業を残す。",
+          "b": "柔らかいが修正完了と再送不要が不明で相手が作業を続け得る。",
+          "c": "作業は止まるが指摘への感謝より指導が前面に出る。",
+          "d": "報告への感謝と完了・不要な作業を明確に分ける。"
+        }
+      },
+      "concerns": "礼儀の程度だけでなく相手の次の作業を止める情報の明示。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000149",
+      "batch_id": "rs-05",
+      "purpose": "既知情報を一部だけ使う再説明",
+      "structure_signature": "既知情報を一部だけ使う再説明／仕様に自分の他端末と明記して外部知識を不要にする。説明対象の選別が中心。",
+      "topic": "仕様：ローカル保存は端末内に置く。同期は保存した内容を自分の他端末にも反映する。ユーザーは保存の意味は理解し、同期を「誰でも見られる公開」と誤解している。",
+      "difficulty_and_knowledge_rationale": "仕様に自分の他端末と明記して外部知識を不要にする。説明対象の選別が中心。",
+      "multiple_correct_intent": {
+        "ids": [
+          "c"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 71,
+          "b": 25,
+          "c": 36,
+          "d": 29
+        },
+        "content_checks": {
+          "a": "定義は正しいが公開されるかという誤解に直接答えない。",
+          "b": "他端末と他人の端末を混同し誤解を強める。",
+          "c": "理解済み説明を繰り返さず誤解した境界へ直接答える。",
+          "d": "回避策はあるが概念上の誤解を残したまま選択を促す。"
+        }
+      },
+      "concerns": "仕様に自分の他端末と明記して外部知識を不要にする。説明対象の選別が中心。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000150",
+      "batch_id": "rs-05",
+      "purpose": "評価の変更と撤回を区別する",
+      "structure_signature": "評価の変更と撤回を区別する／新情報による合理的更新と過去発言の否認を分ける。",
+      "topic": "提案を最初は「よさそう」と評価したが、未提示だった運用負担を聞いて保留に変えた。最初の印象が嘘だったわけではなく、新情報で判断が変わったことを伝えたい。",
+      "difficulty_and_knowledge_rationale": "新情報による合理的更新と過去発言の否認を分ける。",
+      "multiple_correct_intent": {
+        "ids": [
+          "b"
+        ],
+        "rationale": "この四候補では一つが公開条件を十分満たす。"
+      },
+      "surface_cue_self_check": {
+        "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+        "option_lengths": {
+          "a": 35,
+          "b": 45,
+          "c": 76,
+          "d": 34
+        },
+        "content_checks": {
+          "a": "判断変更は示すが最初の心情を改変し保留を不採用にする。",
+          "b": "旧評価の根拠と追加情報を分け現在の判断の強さを保つ。",
+          "c": "慎重さは表すが負担による再評価を責任回避の話へ移す。",
+          "d": "整合性を取り繕うため相手へ不要な説明のやり直しを求める。"
+        }
+      },
+      "concerns": "新情報による合理的更新と過去発言の否認を分ける。。難易度・部分点の人手校正は未実施。",
+      "review_type": "author_self_check"
+    }
+  ]
+}

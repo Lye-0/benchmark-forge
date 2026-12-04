@@ -1,0 +1,137 @@
+{
+  "author": "expand_st_b",
+  "model": "GPT-6-astra",
+  "human_review_count": 0,
+  "count": 7,
+  "usage_terms": "Evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection. Private.",
+  "method": "Seven new scenarios individually authored. Python only attaches metadata, validates and serializes. Existing staging was not edited.",
+  "comparison_scope": "All ST-A 190 prompts read including separate reread 152–159 after tool truncation; prior ST25 and own remaining178 prompts considered from prior authoring and review.",
+  "records": [
+    {
+      "problem_id": "ja-extended-single_turn-000232",
+      "old_raw_record_digest": "2d42bca9be0fc0c8816b2c9cff1ed67c01d81c1249e70d498506e2f03cf18633",
+      "new_raw_record_digest": "5cf28cead2922705a8079d14b9b48df87850fd88f49e79c69c2e8bf81ad1950c",
+      "old_structure": "未提示のエラー文を求めるだけの欠落確認",
+      "new_structure_signature": "視覚上は区別できる識別子を、受け手が画面を見られない音声媒体へ変換し曖昧さを解く",
+      "purpose": [
+        "Q、O、ハイフン、0、1の順を保ち、英字Oと数字0を音声だけで区別できる読み上げにする。",
+        "キュー/キュウ、イチ/一などの自然な読み方や、区切りの表し方の違いは許容する。"
+      ],
+      "topic": "サポートの電話で製品番号『QO-01』を読むんだけど、オーとゼロが紛らわしい。相手に画面は見せられないので、読み上げる言葉を一つ作って。前半",
+      "old_difficulty": 14,
+      "new_difficulty": 26,
+      "difficulty_rationale": "順序保持と二つの似た読みの区別は必要だが、文字種が明示されており高難度ではない。",
+      "knowledge_dependency": "language_only",
+      "knowledge_rationale": "発話の表現と目的のみを扱う。",
+      "self_concerns": "特定の国際通話コードを必須にしない。単に文字列を再掲するだけでは媒体変更の目的を満たさない。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000247",
+      "old_raw_record_digest": "cd8bbc2066a6bffaba4f3e06f6d894e20740e8540bd263560980f68033bdc9ed",
+      "new_raw_record_digest": "59dcd95aabf2413a872557c8981ce528757fbb3f4a9dc8909edd5429776139b3",
+      "old_structure": "雨なら運航・別条件なら欠航という例外条件の区別",
+      "new_structure_signature": "運行上の曜日表記と暦日を、夜から未明への連続した時間表現に置き換えて一日ずれを修復",
+      "purpose": [
+        "提示された日付境界の説明に基づき、金曜夜から続く土曜未明の便だと伝える。",
+        "同行者の一日遅い理解を自然に直し、未決定の集合時刻を勝手に決めない。"
+      ],
+      "topic": "夜行バスの券が『金曜24:20発』。運行会社の注記は『金曜の24時台は、日付が変わった土曜の未明です』でした。同行者が土曜の夜に駅へ行くつも",
+      "old_difficulty": 35,
+      "new_difficulty": 42,
+      "difficulty_rationale": "単なる時刻換算ではなく、暦日だけの訂正が残す生活語上の誤解を解く必要がある。",
+      "knowledge_dependency": "provided_knowledge",
+      "knowledge_rationale": "必要な時刻定義・規則・用語・事実は公開入力に明示し、外部知識を必須にしない。",
+      "self_concerns": "実際の到着余裕時間や集合時刻は未提示なので、採点上の隠れた条件にしない。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000249",
+      "old_raw_record_digest": "ba6622ca4e0a99fbb75d29f9fe652c2db48534cc9fe63b91853d89ec94d22fc6",
+      "new_raw_record_digest": "cce5601ca6309ae00dfb9b74f316cb87c7a588e29f5e33c0b72197d1cf2a13cc",
+      "old_structure": "参加未定という意味を維持して短縮",
+      "new_structure_signature": "視覚的な括弧補足を、音声の逐次理解に適した場所案内へ再配置",
+      "purpose": [
+        "研修の場所を先にまとまりとして示し、別館との区別とエレベーターからの方向を、聞いて追える順に分ける。",
+        "本館・2階・会議室A・降りて右という情報を保持する。文数や具体的な文面の一致は求めない。"
+      ],
+      "topic": "館内放送の原稿を直したい。「研修は会議室A（別館ではなく本館2階、エレベーターを降りて右）で行います」。目で読めば分かるけど、括弧の中を全部",
+      "old_difficulty": 27,
+      "new_difficulty": 36,
+      "difficulty_rationale": "情報の削減でなくまとまりと提示順を組み替える必要があるが、内容はすべて明示されている。",
+      "knowledge_dependency": "provided_knowledge",
+      "knowledge_rationale": "必要な時刻定義・規則・用語・事実は公開入力に明示し、外部知識を必須にしない。",
+      "self_concerns": "最短文だけを優遇せず、聞き取りやすい少量の反復は許容する。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000252",
+      "old_raw_record_digest": "7b94dde0c3a4bbfd1fc1967b80e1dc3cecd81288722a6731f32e3b66a5b5caa2",
+      "new_raw_record_digest": "7894f14784f22465933927d0ad10fae9bdc8d69aabea3ca7fd98c5d1ce4dd7a6",
+      "old_structure": "回答者の割合を集団全体へ一般化しない報告訂正",
+      "new_structure_signature": "業務用の中立的な分類名称が対人的な非難として受け取られた際、定義と評価と処理状況を分けて修復",
+      "purpose": [
+        "店舗内の分類語と、お客の人格や要求の正当性への評価を区別して説明する。",
+        "表現への違和感を否定せず、返品可否は確認中として保持する。謝罪や共感の定型句そのものは必須にしない。"
+      ],
+      "topic": "返品対応の説明を考えています。当店の書類では、故障や破損が理由ではない返品を一律『お客様都合』と分類します。今回のお客さんはサイズが合わず返",
+      "old_difficulty": 37,
+      "new_difficulty": 51,
+      "difficulty_rationale": "用語の定義説明だけでは足りず、受け止めの尊重と可否判断の保留を同時に守る。",
+      "knowledge_dependency": "provided_knowledge",
+      "knowledge_rationale": "必要な時刻定義・規則・用語・事実は公開入力に明示し、外部知識を必須にしない。",
+      "self_concerns": "実在店舗の一般規約や法律を想定せず、公開した当店の定義だけで判断する。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000290",
+      "old_raw_record_digest": "d0e9fbd64edeaad2fbe42d994407bf7387ea0d5f14e3e2e116538ccab3c82e66",
+      "new_raw_record_digest": "7b216e17a05f0349367bd3ef87696d8ab3b416a1104b5bd3c177e650f211a948",
+      "old_structure": "結論の多様性も根拠条件つきであることの説明",
+      "new_structure_signature": "ユーザーが作った身近な類推の中で二つの技術概念の対応箇所を分離し、不要な要素を除いて例を修復",
+      "purpose": [
+        "例の中で依頼者が待ち続けない点と、調理を同時に進める点を区別する。",
+        "一人の料理人が順番に調理しても、客が別のことをできるという非同期の例は成り立つと説明する。"
+      ],
+      "topic": "勉強会の資料では、非同期は『依頼した側が完了を待たずに別のことをできる』、並列は『複数の処理が同時に進む』と定義されています。\n非同期を食堂",
+      "old_difficulty": 51,
+      "new_difficulty": 61,
+      "difficulty_rationale": "定義の復唱でなく比喩内部の役割と時間関係を対応づけ、誤った必須条件を解く必要がある。",
+      "knowledge_dependency": "provided_knowledge",
+      "knowledge_rationale": "必要な時刻定義・規則・用語・事実は公開入力に明示し、外部知識を必須にしない。",
+      "self_concerns": "ここで与えた定義の説明であり、実際のスレッド・イベントループの知識を必須にしない。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000372",
+      "old_raw_record_digest": "fbfe26a07fab199fb49f2e8989bf95595067576e016b67418d4cbf4808f33ca2",
+      "new_raw_record_digest": "f776090ac0bc45c1033c5dd61bbe088a0e9ee14aafadb49c4bd301d72c19a2b3",
+      "old_structure": "二機能の相反特性によって二つの希望を同時に満たせないと説明",
+      "new_structure_signature": "申請・効力・後払いの三つの時間基準を連結し、請求時期の整合と金額調査の未確定を切り分ける",
+      "purpose": [
+        "申請と月末の効力、翌月の後払いを区別し、7月請求が7月利用を意味しないことを自然につなげて説明する。",
+        "7月請求だけでは解約失敗を示さないと伝え、解約処理全体や請求額の正しさまで未確認で保証しない。"
+      ],
+      "topic": "会員サービスの問い合わせ文を作ります。利用者は6月12日に解約を申請し、受付記録もあります。規約では『解約の効力は申請月の末日。料金は利用月",
+      "old_difficulty": 87,
+      "new_difficulty": 67,
+      "difficulty_rationale": "三つの日付を単に追うだけでなく、請求月から利用月と手続失敗を推論する二重の誤解を解き、部分的な確認に留める。",
+      "knowledge_dependency": "provided_knowledge",
+      "knowledge_rationale": "必要な時刻定義・規則・用語・事実は公開入力に明示し、外部知識を必須にしない。",
+      "self_concerns": "解約の実処理が完了したとは公開されていない。規約上の終了時期と事実上の処理完了を混同しない。"
+    },
+    {
+      "problem_id": "ja-extended-single_turn-000390",
+      "old_raw_record_digest": "e98e863a9f8dd454f3ec0c9519fc146cea9caf6ba080ae232185305e4005d6db",
+      "new_raw_record_digest": "4817f9f985aa124f96071f2460b9d45d8c84616f22c1f394f10d05b1bcc16de6",
+      "old_structure": "未解決だが今日は止めるという会話終了を尊重",
+      "new_structure_signature": "予定表の空白が未決定を意味せず意図した休憩枠であることを相手へ伝え、最適化提案の前提を修復",
+      "purpose": [
+        "未計画の空白ではなく意図して確保した休憩だと説明し、今回その時間を埋めない希望を伝える。",
+        "観光先への否定や将来の訪問約束を加えない。文面の一致や特定の謝意は要求しない。"
+      ],
+      "topic": "旅行の予定に14時から一時間の休憩を入れたら、友達が『ここ空いてるから、お寺も回れるよ』って。決め忘れた空白じゃなく、休むために予定として空",
+      "old_difficulty": 36,
+      "new_difficulty": 46,
+      "difficulty_rationale": "相手の善意を否定せず予定の機能を説明するが、希望自体は明示されており中程度の難度。",
+      "knowledge_dependency": "language_only",
+      "knowledge_rationale": "発話の表現と目的のみを扱う。",
+      "self_concerns": "断り文の一般形との表面類似はあるが、核心は予定の不在と休憩という予定の区別。休憩が医療上必要などの理由を補わない。"
+    }
+  ]
+}

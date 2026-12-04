@@ -1,0 +1,21 @@
+{
+  "review_type": "independent_ai_review",
+  "human_reviewed": false,
+  "records": 25,
+  "decisions": {
+    "採用推奨": 25
+  },
+  "closed_round1_issues": [
+    "001の未指定両材料必須",
+    "015第二参考回答の期待条件不足",
+    "025表のその他電話時間欄"
+  ],
+  "validation_scope": "初回は25件全入力・全固定履歴・全参考回答・全採点条件を実読。再レビューは変更3件を再読し、他22件は難易度変更を逆算したrecord_hashで既読本文との完全一致を検証。全25件の現行難易度とタグを確認。",
+  "remaining_limitations": [
+    "人手レビュー・実モデル難易度校正は未実施。",
+    "長い会話は修正文案・条件整理に寄る傾向がある。将来拡張では会話目的の多様化が有益。",
+    "統合スキーマ/manifest/エクスポート漏洩テストは別担当。"
+  ],
+  "management_tags_removed": true,
+  "difficulty_is_provisional": true
+}

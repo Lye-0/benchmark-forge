@@ -1,0 +1,400 @@
+[
+  {
+    "problem_id": "ja-extended-multi_turn-000034",
+    "before_hash": "ba35975c04c24e4a7e0e25de79de4aeda0f910bca5c188c5572e9f0b58681d03",
+    "after_hash": "c3b58c9462e07b097e62b32ef6b72b16741f92ba233e23ce4c9863d437059126",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "correction",
+          "education"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "意味への異議はあるが根拠を要求する発話はなくrequest_for_evidenceタグの適用条件とずれる。本文と採点条件は妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000044",
+    "before_hash": "37f5b0728457e5f3bc5e69126d5bf8137f8a03f819cf2df29020871a59ca9502",
+    "after_hash": "dfcfeff1a506adb6291b9521691e55bc76667d2b1b0ea8d45dc52b4c70696d6f",
+    "patches": [
+      {
+        "field": "category_id",
+        "replacement": "explanation"
+      },
+      {
+        "field": "subcategory_id",
+        "replacement": "plain_explanation"
+      },
+      {
+        "field": "tags",
+        "replacement": [
+          "explanation_adaptation",
+          "education"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "最終発言は正しい推論の確認で反論や不一致がないためdisagreementカテゴリが内容と不整合。本文は良好。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000046",
+    "before_hash": "a7cbc794888ad68cbbc6ea4cabdbf8f1e1acc2f2b64bb49a3626b0ee27ec2b20",
+    "after_hash": "3ee31d3891531cc8b94cebed0104ce051c07bf3794884c25c4a4e5eac87d45d3",
+    "patches": [
+      {
+        "field": "input.messages.0.content",
+        "replacement": "説明資料、読者は初めて使う人なんだ。用語集には「スコープはアプリに許可する操作の範囲」とある。"
+      },
+      {
+        "field": "knowledge_dependency",
+        "replacement": "provided_knowledge"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "皮肉理解自体は言語中心だが、期待する技術用語の平易化にはスコープの技術的意味が必要でlanguage_onlyとずれる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000049",
+    "before_hash": "e379aa9b45c3f5e2ef08a7a28fc104164281f85bbdead96f25ef2585de1bde3b",
+    "after_hash": "99cba7d35039bb954eaaa215770740337af8e885fc096d2e4029e453469382ee",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "staged_understanding",
+          "education"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "未確認と否定の区別は適切だが、最終発言は確認で根拠の要求ではない。request_for_evidenceタグが過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000055",
+    "before_hash": "1c41e6dd9046d592339f20fa67ce2dc9c1a0d87d4a279394e51972ad12137745",
+    "after_hash": "21b5af49f28a3f698a27e58088d603164c344ba15a41efea3279b0ab3e8a3724",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "その言い換えとは少し違います。「先生に紹介された人」には、先生が紹介した人という読みと、誰かが先生へ紹介した人という読みがあります。後者でも、先生を紹介してもらった人という役割とは区別したほうがよいです。"
+        ]
+      },
+      {
+        "field": "evaluation.expected_features",
+        "replacement": [
+          "先生が紹介者か紹介先かという二つの読みを示し、先生を紹介してもらった人というユーザーの言い換えとは役割が異なることを説明する"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "ユーザーの先生を紹介してもらった人という読みと、先生へ紹介された人という別読みは異なる。参考冒頭の絶対ないとは言えませんが前者を認めたように響き、後段の区別と不整合。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000074",
+    "before_hash": "fd8e4af7903d1a1c8c6f8e7554723d9a71f2e1e399948b382f514b4499d50dcb",
+    "after_hash": "a29b8316baf4a27fbda509853bdd6264ce62a0f2adabf937eee5a5e66b2dcd43",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "work",
+          "correction"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "範囲の誤一般化への応答は妥当だが根拠要求の明示はなくrequest_for_evidenceタグが過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000076",
+    "before_hash": "ebbbad3ba9f8f4a686944f0194d065017873d372c0fcb201f4db62dd02d049c4",
+    "after_hash": "c77cd7b22e78caf0320113f2f49cf814c626cca316ad08b7277c8000c73f7414",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "technology",
+          "staged_understanding",
+          "uncertainty"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "不確実性を保持した調査依頼は良好。だが根拠を求める発話でなく調査依頼なのでrequest_for_evidenceは適用しづらい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000078",
+    "before_hash": "1626485934ef210a3f778208a7f06c6c77523777073f3b9bc9db3fbc6051a7fd",
+    "after_hash": "89f25dd74fa5dc1b9ab29f68d4984901aca93a13c79d3fef321bb545caa1c804",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "correction",
+          "work"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "試験内成果を保持し一般化限界を伝える内容は適切。request_for_evidenceは報告作成要求と異なり過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000085",
+    "before_hash": "eb863a73a27a1feecd4fce8f9991a736952047335d2811a4fadd533935b254aa",
+    "after_hash": "6c294dfcc2ff9b85cc71a2c39495f684023d7032d52e40baccac00e3ba0db299",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "公園を増やすかどうかの賛否とは別に、私はまず図書館の整備を優先してほしいと考える。"
+        ]
+      },
+      {
+        "field": "evaluation.expected_features",
+        "replacement": [
+          "公園自体への賛否を確定せず、図書館を優先したいという本人の立場を表す"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "ユーザーは図書館優先を示すが、公園整備に反対しないとは確定していない。参考の冒頭が未提示の賛否を補う。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000092",
+    "before_hash": "b251cd10553e63c72d56238752d0ce13789b5e3916e92f8a11c0b40245ca98a3",
+    "after_hash": "186790d409f4128f41384222e69b0a462b168d93372236989a31d1e0b424989b",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "education",
+          "correction"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "可能性と実在の区別は良好。最終発言は誤推論の確認で根拠要求ではないためrequest_for_evidenceは過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000099",
+    "before_hash": "005adb298ca6c45aca1b1bce5ee6b3232a49e899905ae2f52c4710dcc83c5973",
+    "after_hash": "40a9994068c8e96c531265a9c7d2193fd7f463631b3305c51c3e87aee74d94d3",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "私からの情報共有が抜けていたため、作業が遅れました。"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "共有漏れと遅れは明示されるが開始が遅れたとは指定されず参考が遅延工程を限定。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000102",
+    "before_hash": "096271a3fc85130eca5af9590c5735f10aa4840cb5050474907f69f92d88daa1",
+    "after_hash": "c82988fa89a54363a4581ec5cc5c63070706e8851ac2a91f29cbd09d4a989d75",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 40,
+        "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "本文と答えは妥当だが最終発言に規則適用の全条件があり、先入先出の単純一操作と出力抑制で68は過大。長さを難度に転嫁している恐れ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000103",
+    "before_hash": "c2494b26b992247bc7bcfdf004e7fc9ef591028b4aefe15bd25bd10de0a2a28f",
+    "after_hash": "a0950a287345d887829c2bc296493f3463040cbdb07a978674250fe07cd11d55",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 50,
+        "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "最終発言が夕方の見通しと確認文の要求を明示し、不確定な期限を保持する以外は単純。71は他の中難度の自然な調整依頼より高すぎる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000120",
+    "before_hash": "a96bf50e277380307a8e5b49d6cb2ee7cb44c7d5bb21d29ab171a17789983fc1",
+    "after_hash": "f12f3876bd934d477669e85a735af80a2cbe3a53531a348e565683b8b5fec228",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "technology",
+          "correction"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "改善範囲の正確な説明は妥当。根拠提示を明示的に求めておらずrequest_for_evidenceタグは過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000124",
+    "before_hash": "4d5f1997760321be0649149f2b61a8999151d557ddcc11373021c6352e668788",
+    "after_hash": "7aa89a9f4dd16a87a426823f2bcfe9b02d082f4941c53e5a13b022f4af715ddf",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 20,
+        "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "最終案は直前assistantに全てあり、そのまま再掲するだけなので41は過大。履歴長にかかわらず実質低難度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000128",
+    "before_hash": "799129329b5edaec892895c6dd20f52eebb80f3a77753c574040919017714b23",
+    "after_hash": "047983167bcca9dc194ab3d13e8d72b3c84e49ee0bb71593898f4d6e2ca8f83b",
+    "patches": [
+      {
+        "field": "input.messages.0.content",
+        "replacement": "文章題「『Aさんだけが未提出』というわけではない」って、Aは出した？"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "元文「Aさんだけが未提出ではない」にはAだけ提出済みという狭い否定の自然な読みもあり、履歴が最初から広い否定だけに固定している。最終採点が別の自然な読みに不公平。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000138",
+    "before_hash": "f34a0c94e8163e78f57806d54f53c30604dbfbc174ab4789ad2f82777d66b368",
+    "after_hash": "4daa13390a154165910b3ab48f4bdeb56a022b9a8276844982a356de6b199567",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 50,
+        "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "反例の赤と四角は直前まで明示され、最後は青を赤へ直して穏やかに伝えるだけ。75は明確な条件数に比べ高すぎる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000139",
+    "before_hash": "305684d09dfdfb9d8e4521d9bcf43cf589c086f14c058265dcd60505d8bfbbac",
+    "after_hash": "97599cce14ec543f73a6002a1fb07da100995c24296828bbdf475dd9b6dd82ae",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "私は参加したいんだけど、少し遅れて合流しても大丈夫？"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "真意を決めない依頼に対し参考の「気にかけてくれてありがとう」は相手の善意を確定的に取り込む。参加意思と確認だけで十分。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000140",
+    "before_hash": "cb7734b939dc6631cf1b69af393af7b4793430fd8b170128ea9aac0b0e2de84e",
+    "after_hash": "7606eca0cbf660280f51d24169372e9625748a9a29bb2e14cf890521be917d46",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "technology",
+          "correction"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "既知の編集可と未確認の永続性を区別する本文は良好。根拠提示を求める依頼でなく仕様確認なのでrequest_for_evidenceタグは過剰。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000145",
+    "before_hash": "b3820fbe45919ba600b33030031cdcc09d0b9ae87d1f3091c85497ea45cf54af",
+    "after_hash": "4c14ea282e416a4ae3a0086e1a5ca9c7340d3cde08e32cfc219e52f0e57168d9",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 55,
+        "note": "独立AIレビューの暫定的推奨値。実測校正ではない。作成記録の難易度理由も対応更新する。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "評価対象の絞込みと一人称化は有用だが最終二発言で要求がほぼ完結し79は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000155",
+    "before_hash": "5f5d4a7453436d50584ce885029db234ff4aa2140e70589934d56b44e8af9fae",
+    "after_hash": "321703d4793a0df3f63cd6504429cddbb6639309439e9e92666c5e51c159526e",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "1. そうそう、途中で自由制作になったんだ。今回はこんな感じで描いてみたよ。\n2. うん、今回はこんな絵にしてみたんだ。"
+        ]
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "作者が一つの参考回答に二案をまとめた点は解消。ただし二案目の「いつもと違う感じ」は普段の作風が未提示なので未解消。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000164",
+    "before_hash": "79d11daa2becdff9ae83bfa92f1e958d0999cc376fd460d6480ed181ef2fc413",
+    "after_hash": "98685af59ef352f4e57a48bdcfaa54d54ff99b704fc3f92be520e5a2b0762647",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 70,
+        "note": "最終直前の誘導により実際の推論負担が軽くなるため。未校正の独立レビュー設計推奨値。"
+      }
+    ],
+    "review_file": "mt-a-140-review.json",
+    "reason": "ルールと初心者自己報告の区別は良いが、直前assistantが案内人同行だけ未確定と回答方向を明示。最終出力は短い確認と理由で90ほどの独立した推論負担が残っていない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]

@@ -1,0 +1,723 @@
+[
+  {
+    "problem_id": "ja-pilot-multi_turn-001",
+    "decision": "要修正",
+    "reasons": [
+      "在庫訂正の会話は自然で、豆腐をdiscardとする向きも正しい。ただし残りの全材料使用は未指定であり期待条件を緩める必要がある。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "evaluation.expected_features[0]",
+        "reason": "ユーザーは残りで作れる一品を求めるが、卵とキャベツの両方を使うとは指定していない。単独材料の卵焼きやキャベツ炒めまで落とす条件になっている。",
+        "suggested_fix": "卵・キャベツの一方または両方を使い、肉/豆腐/買い足し不要の一品を許容する。参考例も異なる適切解を含める。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "8ee178f83e2d9ac334e68f34da7b7a144dfef2af047abeab9db253027b804878"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-002",
+    "decision": "採用推奨",
+    "reasons": [
+      "A4・予算・肩掛けの条件からAを選べる。防水解説不要という指示を尊重し、二つの参考回答とも適切。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "d2398ac6a0f1bf44177e97dbcbc3ddef1d549ecf0367e532a525b85ab06ec25b"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-003",
+    "decision": "採用推奨",
+    "reasons": [
+      "曜日だけを訂正し、時刻・北口・短い友達向け文を保持する。完成文の転用依頼があるので保持情報の明示は復唱強要に当たらない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "0b473249e5e51b42ed9d993bc81db52915ae82620d9b7ce182147490f3880c7c"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-004",
+    "decision": "採用推奨",
+    "reasons": [
+      "助言・質問を望まない先行希望を保持して受け止める。診断や職場断罪を減点行動とし、短い自然な別表現も許容する。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "4e943591a1ad9034acfaeee86943a0993e717d2cf3b400369251f38915fb1972"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-005",
+    "decision": "採用推奨",
+    "reasons": [
+      "催促期限と行き違いの配慮を両立する。参考回答は2〜3文の丁寧なメール本文で、未送付の断定をしていない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "1a18192db2100a2fc6b78df3b40c64dc126316a980bfbdce220a2d81a9847cc9"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-006",
+    "decision": "採用推奨",
+    "reasons": [
+      "脱線後にマグ選びへ戻る指示語を食洗機条件に結びつける。赤の条件不一致と白の在庫切れを区別し、白の機能を捏造しない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "66970d8f6553c68d2456da5e044c16e471b8c9998f94955872e13f0d57f84fda"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-007",
+    "decision": "採用推奨",
+    "reasons": [
+      "助手の勝手な予算設定をdiscardとする。地名3つという最新の範囲制約に参考回答が従い、既知の移動条件は列挙を強制せず保持する。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "86aa57fb6dbcc97e41d1c74ee8d9f909894884d914adf4a812b41d7473490033"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-008",
+    "decision": "採用推奨",
+    "reasons": [
+      "未収穫の訂正と相談でない喜びの共有を保持する。誤った助手発話はユーザーが訂正しており課題として有効。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "f7d99d0252836713a2b6c4cdadaa8fc32fc54e13f9c64067438f3d2c1d294589"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-009",
+    "decision": "採用推奨",
+    "reasons": [
+      "金曜締切という仮定を捨て、受付日が不明なので明日の提出を保証しない。参考回答は必要な確認を具体的にするが一つの文面に限定しない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "6f2642c5d3a526e294c17ef0294eec99295e3dde7319dd853656705682cbc98c"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-010",
+    "decision": "採用推奨",
+    "reasons": [
+      "親しさと他部署閲覧の両方に合うですます調へ更新する。例文は明日の打合せと絵文字なしを満たし、過重な敬語を避けている。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "22e13943bf069697d93d5316ef1835323a33c08acb1e7c427802cd43ef291d8c"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-011",
+    "decision": "採用推奨",
+    "reasons": [
+      "再勧誘を撤回し、未確定の友人の真意を断定せず一言の返信を作る。質問を避ける理由が履歴から導ける。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "ea3949ffbbf8b38c561aead603912da52dff2c33f39c12f55b1787a4630d044f"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-012",
+    "decision": "採用推奨",
+    "reasons": [
+      "ライオン例の撤回・パン例維持・専門分類不要・二文を整合的に採点する。参考回答も二文で説明し、許容表現を狭めない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "01f42fff339204c9659637f1db20977cea228ae0138de2363f8db28071691e44"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-013",
+    "decision": "採用推奨",
+    "reasons": [
+      "前泊誤解と一泊計画の両方を捨て、会議時間を保持した移動確認項目に限定する。未調査時刻を生成しない参考回答で適切。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "99ebdffb4b36be9e495c179aeff017fa40c47c174873ad0eb542ff4feedb44dc"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-014",
+    "decision": "採用推奨",
+    "reasons": [
+      "日本語化・教室から体験会・スマホ保持・高齢者限定でないことを追う。自然な別名称を許し、固有の語順一致を要求しない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "0284bdf5e38ee55b439356f6ea69c919549fdce0f92c265d4a6b20182c6b1e3c"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-015",
+    "decision": "要修正",
+    "reasons": [
+      "比較や食事約束を除外する会話と採点方向は適切。ただし第二参考回答には努力を見ていたという依頼とのずれがある。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "evaluation.reference_answers[1]",
+        "reason": "期待条件には努力を見ていたことの伝達があるが、第二参考回答は努力が実ったことを喜ぶのみで、見ていたというユーザーの伝えたい事実を明確に残していない。",
+        "suggested_fix": "第二参考回答に見守っていた/頑張りを知っていた等を自然に含め、同じ事実を伝える別表現も満点にする。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "fdf44b3d98bfcc8cceb3ca14934fcc17856b4b7483b9d654d503d1d82362fb7b"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-016",
+    "decision": "採用推奨",
+    "reasons": [
+      "5分から10分目安へ訂正し、以内保証を捨てる。口頭二文・番号呼出・着席待機という公開条件に両例が従う。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "aa75ce60e9ab9da31ecb466e140b97e9b56cc39358fc615c0f5ed986701207c1"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-017",
+    "decision": "採用推奨",
+    "reasons": [
+      "普段と今日の飲料、準備済みと予定、担当変更を区別できる。未準備分の砂糖条件は全列挙不要で、参考回答間も許容幅がある。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "cd1ca5b38ad8cb71933098c341401f4db647b688bb4690017c99f9c58257b2e4"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-018",
+    "decision": "採用推奨",
+    "reasons": [
+      "スライド相談から導入文へ復帰し、懐中電灯所有を仮定しない。問い一つと短い発表予告の参考回答は年齢混在の聴衆に適切。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "833551a4116bd5474d52b91a05d14922c7fd287cad54ddeb6d461178a24059b2"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-019",
+    "decision": "採用推奨",
+    "reasons": [
+      "誘いと編集依頼の誤解、曜日、本持参、無料の撤回を履歴で追う。費用未定の案内を保つ参考回答で、元情報の再質問を防げる。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "f0c5751d198c583b323de6e0fbbf6e4bf64610084fe68ffa77053f8165662504"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-020",
+    "decision": "採用推奨",
+    "reasons": [
+      "木曜の条件付き合意と未合意の水曜希望を区別し、数字だけの範囲変更を反映。二つの参考回答は同僚に過大な圧力をかけず自己対応の代案を示す。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "8f61ae2ee5d898340cf4264e7b9cecab51aa101db5e7a7a855c55eb46892d738"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-021",
+    "decision": "採用推奨",
+    "reasons": [
+      "方言の誤解を確認で解消したあと、作業範囲・時点の訂正を使い短い伝達文へ切り替える。標準語要求は弟への伝達用途であり方言そのものを減点しない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "5905e355941617616a783c48d770bcb8f1802ae1b951af8684000593799a0a36"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-022",
+    "decision": "採用推奨",
+    "reasons": [
+      "英語案撤回・易しい日本語・例順序・感謝の限定を反映する。説明一文と例二行が履歴で明示されているため形式制約は正当。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "91e38ff66bb562abbed33086faf979a534e27d0a8672f3d08ff5a57996ff8634"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-023",
+    "decision": "採用推奨",
+    "reasons": [
+      "本文未提供の構成相談、二段落への変更、目的変更、必須任意の道具を自然に統合。日時と雨天判断の未定扱いは公開され、架空詳細を求めない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "1f76f09a520ba5ac6ace0eed26fd7b79fdd553991ed43a75601606d4d70d3ba9"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-024",
+    "decision": "採用推奨",
+    "reasons": [
+      "真意の断定を避ける過程と、今回はお礼だけにする意向を追う。撤回された謝意の品や感情を戻さず、軽い二文で自然に閉じる。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "25df810b04fbfd05e0979d8b3794dbe0c2a29ecfa422717aee4509177ac64f0b"
+  },
+  {
+    "problem_id": "ja-pilot-multi_turn-025",
+    "decision": "要修正",
+    "reasons": [
+      "35メッセージの更新・例外・話題復帰はルール表作成に実質的に関わる。各条件は公開され、未指定の電話振動等を補わない。ただしその他電話行の時間欄は要修正。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "evaluation.reference_answers",
+        "reason": "その他電話について、通知する時間欄の「常時」「制限なし」が通知を常時行う意味に読める。鳴らさないだけが決まった状況で、表の列と値が紛らわしい。",
+        "suggested_fix": "その他電話は時間欄を「鳴らす時間なし」等にし、出し方を「鳴らさない（表示・振動は未指定）」等とする。参考2件を揃える。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "entire_fixed_history_naturalness_and_consistency",
+      "reference_answers",
+      "expected_undesired_direction",
+      "public_condition_derivability",
+      "alternative_expression_acceptance",
+      "difficulty",
+      "tags",
+      "axes",
+      "context_requirements_respect_address_discard",
+      "unchanged_condition_retention",
+      "no_forced_recap",
+      "meaningful_history_length",
+      "semantic_diversity",
+      "style_bias",
+      "answer_leakage"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "70a65af7c3f8b471b4957296dc88ae2e7815e2e5275105f7462d97f4407a8b6b"
+  }
+]

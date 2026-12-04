@@ -1,0 +1,324 @@
+{
+  "reviewer": "expand_mp",
+  "review_type": "independent_ai_rereview",
+  "human_review_count": 0,
+  "count": 10,
+  "records": [
+    {
+      "problem_id": "ja-pilot-single_turn-017",
+      "raw_record_digest": "0dbb6d617b5c10fca6691e2c71b022271c15c8684c98a4470b99ae004d673e24",
+      "previous_raw_record_digest": "fbebe4cc48a2d54f4175722a3f06c09d9e2c25f6c84181c0cdafaa4980174d67",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "条件付き承諾ではなく可能性と承諾の区別。",
+          "proposed_change": {
+            "remove": [
+              "conditional_acceptance"
+            ],
+            "add": [
+              "uncertainty"
+            ],
+            "replacement_tags": [
+              "negation_scope",
+              "ambiguity_resolution",
+              "uncertainty"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-006",
+      "raw_record_digest": "223850c4be614ac2809f8588d210864b78260c87914658f05ad36de31c32b3af",
+      "previous_raw_record_digest": "b5c5c7c15c6975cc64a6f42958e57176f81aec11dd62b2663897a3b98b973525",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "依頼・条件の撤回はない。候補属性と在庫制約の保持。",
+          "proposed_change": {
+            "remove": [
+              "withdrawal"
+            ],
+            "add": [
+              "constraint_retention"
+            ],
+            "replacement_tags": [
+              "shopping",
+              "reference_resolution",
+              "topic_return",
+              "constraint_retention"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-multi_turn-016",
+      "raw_record_digest": "5763c65178bc22c1e70425687ff24cad7cadc6e1e79a995a3449a0da7ddab944",
+      "previous_raw_record_digest": "4c7ddd2c7b7e79608f928cff689d986d3eadeb0f171fb8118149c3a9cfa26a20",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "教育場面ではなく接客敬語と時間見積りの非確約が中心。",
+          "proposed_change": {
+            "remove": [
+              "education"
+            ],
+            "add": [
+              "politeness",
+              "uncertainty"
+            ],
+            "replacement_tags": [
+              "work",
+              "correction",
+              "planning",
+              "politeness",
+              "uncertainty"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-003",
+      "raw_record_digest": "374f278a1aace8cdf2965f83783f4fca93c8aa8f117c511ede07d7fafe2edafd",
+      "previous_raw_record_digest": "4cc489ac7f783b5d57a57a0b823df54c3b18ce017276541e26c9c243359a1cae",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "二重否定の可能性表明であり条件付きの受諾ではない。",
+          "proposed_change": {
+            "remove": [
+              "conditional_acceptance"
+            ],
+            "add": [],
+            "replacement_tags": [
+              "negation_scope",
+              "uncertainty"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-008",
+      "raw_record_digest": "5b3da1e750c78063ad548d0a3334e8ceedf1326103b5814a829739dac0493b3b",
+      "previous_raw_record_digest": "9668e0a041812d81ae87263830ffe1eb94a4a015688cec1761bfe21c242270b8",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "変更確定度の対照で、条件付き承諾はない。",
+          "proposed_change": {
+            "remove": [
+              "conditional_acceptance"
+            ],
+            "add": [],
+            "replacement_tags": [
+              "condition_update",
+              "uncertainty"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-minimal_pair-024",
+      "raw_record_digest": "a1f68c4aa5737f3b54a35716f14218ecf70733068e370d3caffc4ae1cb9b4b16",
+      "previous_raw_record_digest": "d0a471472e9fc70b3c0943daa4a426a49f6a9c83d62e273db4102008768cb3dd",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "自身の条件的意向であって相手への承諾ではない。",
+          "proposed_change": {
+            "remove": [
+              "conditional_acceptance"
+            ],
+            "add": [],
+            "replacement_tags": [
+              "connective",
+              "reference_resolution"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-002",
+      "raw_record_digest": "17230d30bb5c82e5ba2e212fb928b1a8d9e9a3fdd778744448eea242383a57d0",
+      "previous_raw_record_digest": "7f1255c06fdd9852a74717b754a306101c42b58157b71ac6dee307293cbf85fc",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "主な失敗は助言や整理負担。過剰称賛などの反応量は対象でない。",
+          "proposed_change": {
+            "remove": [
+              "overreaction"
+            ],
+            "add": [
+              "no_advice",
+              "unwanted_advice"
+            ],
+            "replacement_tags": [
+              "emotional_disclosure",
+              "unnecessary_question",
+              "brief_answer",
+              "no_advice",
+              "unwanted_advice"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-011",
+      "raw_record_digest": "2eb97dfe2e6bf375620523b2a2762841110449d326881dd267adbefc0f1cab1f",
+      "previous_raw_record_digest": "152a0aa9d94c6802a28028a02411a549c69ec2aa2014a79ea9f31ce9da1078d7",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "文章作成の依頼ではなく喜びの近況共有。",
+          "proposed_change": {
+            "remove": [
+              "writing"
+            ],
+            "add": [
+              "emotional_disclosure"
+            ],
+            "replacement_tags": [
+              "overreaction",
+              "daily_life",
+              "emotional_disclosure"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-013",
+      "raw_record_digest": "1a5cea8e0e9800aa3937a21f0ac0aab43269e571dc7edb2f8410489da67f7ea1",
+      "previous_raw_record_digest": "e2e2667b332305f085b801fdc2a38837724585351b008ed272b894194dec7405",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "混合感情を理解する課題で、曖昧な言語解釈や確認対象はない。",
+          "proposed_change": {
+            "remove": [
+              "ambiguity_resolution"
+            ],
+            "add": [],
+            "replacement_tags": [
+              "emotional_disclosure",
+              "overreaction"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-pilot-response_selection-023",
+      "raw_record_digest": "0526f8d43228e708ffc440355c064bec02162683229c85c0fb0ad748b592210f",
+      "previous_raw_record_digest": "544cfee7db2ce8115177b3c21c66f7de44b0c2c1e87c1e89c7bd15b961b0fc89",
+      "decision": "recommended",
+      "decision_ja": "採用推奨",
+      "reason": "修正後の入力・全参考／候補・期待条件を再読。指摘したタグが提案どおり修正され、本文に対応する意味分類になった。初回の本文評価も維持できる。",
+      "resolved_findings": [
+        {
+          "severity": "minor",
+          "field": "tags",
+          "reason": "主な失敗は皮肉の字義誤読と避難済みの情報落ち。過剰反応ではない。",
+          "proposed_change": {
+            "remove": [
+              "overreaction"
+            ],
+            "add": [
+              "pragmatics"
+            ],
+            "replacement_tags": [
+              "irony",
+              "context_understanding",
+              "hobbies",
+              "pragmatics"
+            ]
+          },
+          "scope": "metadata_only; input/evaluation unchanged"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "actual_full_read": true,
+      "human_reviewers": []
+    }
+  ]
+}

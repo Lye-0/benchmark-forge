@@ -1,0 +1,58 @@
+{
+  "review_type": "author_self_check",
+  "reviewer": "expand_mt_b",
+  "model": "GPT-6-astra",
+  "human_review": false,
+  "status": "independent_review_pending",
+  "count": 135,
+  "schema_validated": 135,
+  "id_range": [
+    "ja-extended-multi_turn-000191",
+    "ja-extended-multi_turn-000190"
+  ],
+  "history_distribution": {
+    "5": 23,
+    "11": 21,
+    "7": 23,
+    "33": 8,
+    "9": 22,
+    "17": 13,
+    "3": 25
+  },
+  "difficulty_distribution": {
+    "20s": 25,
+    "0s": 16,
+    "40s": 35,
+    "80s": 24,
+    "60s": 35
+  },
+  "knowledge_distribution": {
+    "language_only": 87,
+    "provided_knowledge": 48
+  },
+  "fixes": [
+    "登録外タグprovided_knowledgeを除去（knowledge_dependencyは維持）",
+    "2件の参考回答を改行入りの単一回答へ修正",
+    "リスト形式の参考回答の改行を実際の改行にデコード"
+  ],
+  "checks": [
+    "全135件の本文・参照・期待方向を作者が逐次点検",
+    "現行1.2.0 RECORD schemaで全件検証成功",
+    "既存MT25件と新MT-A作成済み分の話題・目的を参照",
+    "メッセージ交互性・長さ・必須5軸・57タグ登録・ID範囲を検証"
+  ],
+  "near_duplicate_candidates": [
+    {
+      "id": "ja-extended-multi_turn-000197",
+      "other": "ja-pilot-multi_turn-011",
+      "ratio": 0.303
+    }
+  ],
+  "distribution_deviation": "目安の難度20未満15/80以上25に対して16/24。根拠なしに境界を上げず、低難度の明示依頼を16件として維持。20-40は25、40-60は35、60-80は35。履歴長の目安は完全一致。",
+  "review_attention": [
+    "難度は未実測の暫定設計値。特に80以上の多層的含意が実測識別力を持つか要確認。",
+    "長履歴では確認や要約が多いが、追加相槌だけで履歴長を満たしていないか独立レビューで再確認が必要。",
+    "MT192とMT-A057は同期の話題を共有するが、具体例への説明適応と同期/バックアップの対照という主目的は異なる。",
+    "参考回答以外の適切な応答を認め、事実の復唱をrespect条件で要求しない。"
+  ]
+}

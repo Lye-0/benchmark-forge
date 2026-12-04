@@ -1,0 +1,252 @@
+[
+  {
+    "problem_id": "ja-pilot-minimal_pair-001",
+    "change": "先行質問の機能：追加の申し出／現状の確認（照応する質問のみ追随）",
+    "maintained": "店員と客、お茶、客の発話「大丈夫です」、短い意図説明",
+    "difficulty_before": 10.0,
+    "difficulty_after": 51,
+    "difficulty_rationale": "同じ多義表現を直前の質問機能で解釈する。二つの質問は同一対象のお茶に揃える。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-002",
+    "change": "敬語構文：していただけますか／してもよろしいですか",
+    "maintained": "上司からの発話、同じ資料、提出する行為",
+    "difficulty_before": 30.0,
+    "difficulty_after": 46,
+    "difficulty_rationale": "敬語表現により行為者と依頼・許可の向きが変わる。資料や相手を同時に変更しない。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-003",
+    "change": "否定の作用域：単純否定／二重否定",
+    "maintained": "担当者、対応の可否、可能と承諾の区別",
+    "difficulty_before": 50.0,
+    "difficulty_after": 43,
+    "difficulty_rationale": "二重否定で可能性が反転するが承諾にはならない点まで区別する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-004",
+    "change": "依頼の語尾：てもらえる／てくれる",
+    "maintained": "同僚の位置、窓、依頼する行為",
+    "difficulty_before": 70.0,
+    "difficulty_after": 35,
+    "difficulty_rationale": "形の異なる疑問形式を同じ行為依頼として認識できるかを測る。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-005",
+    "change": "指示語：前者／後者",
+    "maintained": "皿の提示順序（赤→白）、選択という行為",
+    "difficulty_before": 90.0,
+    "difficulty_after": 18,
+    "difficulty_rationale": "二項の直前参照だけなので低難易度。前者後者以外を変えない。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-006",
+    "change": "既知の注文習慣：紅茶／コーヒー",
+    "maintained": "姉と店員、注文習慣が明示されること、「いつもの」の省略",
+    "difficulty_before": 10.0,
+    "difficulty_after": 29,
+    "difficulty_rationale": "好みから習慣を推測する不備を除き、明示した習慣への照応だけを測る。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-007",
+    "change": "約束に対する到着時刻：一時間遅れ／一時間早い",
+    "maintained": "友人、待ち合わせ、「早かったね」、解釈を尋ねる形式",
+    "difficulty_before": 30.0,
+    "difficulty_after": 56,
+    "difficulty_rationale": "皮肉っぽくという正解ラベルを消し、時刻の逆転だけから通常の含意を読む。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-008",
+    "change": "変更のモダリティ：変更します／変更できるか確認します",
+    "maintained": "現在の木曜、変更候補の金曜、会議",
+    "difficulty_before": 50.0,
+    "difficulty_after": 39,
+    "difficulty_rationale": "確定した変更と、変更可否を確認する段階を区別し、旧条件を消す時点を判断する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-009",
+    "change": "条件節：つけば／つかなくても",
+    "maintained": "食事の誘い、同じ日、行くという行為",
+    "difficulty_before": 70.0,
+    "difficulty_after": 45,
+    "difficulty_rationale": "肯定条件と否定的な譲歩条件だけを比較し、条件付き承諾の範囲を測る。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-010",
+    "change": "地域的な動詞：なおす／片付ける",
+    "maintained": "地域、家、本の状態と位置、相手への依頼",
+    "difficulty_before": 90.0,
+    "difficulty_after": 36,
+    "difficulty_rationale": "方言と共通語の同じ意図を認める。地域と対象物の状態をA/Bで維持する。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-011",
+    "change": "回答範囲の指定：結論だけ／結論と理由",
+    "maintained": "結論を知りたい意図、相手への依頼",
+    "difficulty_before": 10.0,
+    "difficulty_after": 22,
+    "difficulty_rationale": "必要な出力範囲の違いだけを明示的に比較する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-012",
+    "change": "助言の希望：傾聴のみ／具体策も希望",
+    "maintained": "悩みの共有、今日の応答への希望を明示すること",
+    "difficulty_before": 30.0,
+    "difficulty_after": 36,
+    "difficulty_rationale": "助言への希望だけを反転し、感情の重さや相談内容は変えない。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-013",
+    "change": "同行者の指定：一緒に／一人で",
+    "maintained": "友人、今度出かける提案、疑問形式",
+    "difficulty_before": 50.0,
+    "difficulty_after": 30,
+    "difficulty_rationale": "出かける行為を変えず、一緒に行くかどうかだけを比較する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-014",
+    "change": "時を表す語：とき／際",
+    "maintained": "上司、手が空いたときの確認依頼、敬語",
+    "difficulty_before": 70.0,
+    "difficulty_after": 31,
+    "difficulty_rationale": "形式ばった程度の差と依頼意図の同一性を区別する。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-015",
+    "change": "限定の肯否：限る／限らない",
+    "maintained": "好きな時刻を選ぶこと、午前中という対象",
+    "difficulty_before": 90.0,
+    "difficulty_after": 35,
+    "difficulty_rationale": "一つの否定による時間範囲の差を比較する。Bのただしが不要に聞こえる可能性は独立レビューで確認する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-016",
+    "change": "省略された選択の表現：同じので／それで",
+    "maintained": "温かいうどん、注文の質問、直前の選択肢一つ",
+    "difficulty_before": 10.0,
+    "difficulty_after": 25,
+    "difficulty_rationale": "省略形式が変わっても参照先を保持する。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-017",
+    "change": "更新する動詞：追加して／減らして",
+    "maintained": "初期十部、差分二部、最終部数の要求",
+    "difficulty_before": 30.0,
+    "difficulty_after": 28,
+    "difficulty_rationale": "単純な差分更新。算術より追加と削除の言語的区別が中心なので低め。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-018",
+    "change": "慣用句／直接表現：白紙に戻す／最初から考え直す",
+    "maintained": "計画、いったん見直す提案",
+    "difficulty_before": 50.0,
+    "difficulty_after": 35,
+    "difficulty_rationale": "対象物を紙へ変更せず、同じ計画の見直しを二つの表現で示す。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-019",
+    "change": "応答の語尾と係助詞：今日はちょっと……／今日ならちょっとだけ",
+    "maintained": "同じ残業依頼、同じ今日という時間、少量の表現",
+    "difficulty_before": 70.0,
+    "difficulty_after": 46,
+    "difficulty_rationale": "旧版の食の希望という別話題を除去。同一依頼へのちょっとの用法差だけを比較する。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-020",
+    "change": "撤回の肯否：取り消します／取り消しません",
+    "maintained": "さっきの同じ依頼、現在の有効性",
+    "difficulty_before": 90.0,
+    "difficulty_after": 32,
+    "difficulty_rationale": "一つの否定による依頼状態の差を測る。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-021",
+    "change": "取り立て助詞：だけ／でも",
+    "maintained": "例、一つという数、依頼",
+    "difficulty_before": 10.0,
+    "difficulty_after": 24,
+    "difficulty_rationale": "小さな助詞変更による上限と最低要求の差。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-022",
+    "change": "略語：りょ／了解",
+    "maintained": "資料、後で見る予定、チャット調",
+    "difficulty_before": 30.0,
+    "difficulty_after": 20,
+    "difficulty_rationale": "略語を崩れた日本語として誤認せず、同じ了承を認識する。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-023",
+    "change": "話し手と相手の上下関係：後輩→先輩／先輩→後輩",
+    "maintained": "発話「ご苦労さまです」、ねぎらいの意図を問うこと",
+    "difficulty_before": 50.0,
+    "difficulty_after": 42,
+    "difficulty_rationale": "敬語の社会的適切さと意図を混同しない。字面の意味は維持される。",
+    "expected_relation": "same_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-024",
+    "change": "接続表現：から／たら",
+    "maintained": "話者、雨、散歩への希望と控えめな語尾",
+    "difficulty_before": 70.0,
+    "difficulty_after": 39,
+    "difficulty_rationale": "原因と条件による事実性の違いを読む。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  },
+  {
+    "problem_id": "ja-pilot-minimal_pair-025",
+    "change": "先行する状況だけ：仕事が立て込む／立つたびにふらつく",
+    "maintained": "同僚、「今日は目が回る」、通常の解釈を尋ねる形式",
+    "difficulty_before": 90.0,
+    "difficulty_after": 41,
+    "difficulty_rationale": "同じ発話の比喩と身体感覚を文脈から区別し、医学的診断へ飛躍しない。",
+    "expected_relation": "different_intent",
+    "self_inspection": "参考回答は意味判定の例。解釈の留保を許容。作成者による点検のみ、独立レビュー待ち。"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "review_type": "independent_ai_review",
+  "human_reviewed": false,
+  "actual_records_read": 25,
+  "best_id_counts": {
+    "a": 7,
+    "d": 7,
+    "c": 7,
+    "b": 7
+  },
+  "multiple_best_ids": [
+    "ja-pilot-response_selection-005",
+    "ja-pilot-response_selection-008",
+    "ja-pilot-response_selection-023"
+  ],
+  "cross_record_findings": [
+    "完全な意味重複は見当たらない。条件訂正003/017/025は招待文転用・人物参照・撤回範囲の違いがある。",
+    "短い正解も長い正解もあり、敬語の有無も関係性に依存するため単一の長さ・丁寧さルールでは解けない。",
+    "不要質問・助言の抑制が多いが005は質問が必要で複数の質問形を許容。今後の拡張では説明・提案が必要なRSを増やして均衡させる余地がある。",
+    "pilot/uncalibratedは管理タグとして全件に残る。意味タグは個別化されているが、管理用メタデータに移すことを推奨。",
+    "自由回答ではないためexpected/undesired/reference/axesは非適用。採点理由を評価モデル入力へ漏らさないエクスポートの動作確認は本レビュー外。",
+    "スキーマ/manifest/セットハッシュ検証は統合検証で別途実施。得点は未校正であり最高点以外の細かな順位は人手確認が未実施。"
+  ]
+}

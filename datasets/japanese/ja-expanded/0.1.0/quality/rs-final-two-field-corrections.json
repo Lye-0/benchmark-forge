@@ -1,0 +1,45 @@
+[
+  {
+    "problem_id": "ja-extended-response_selection-000117",
+    "before_hash": "8338ae58aa49b80db7be340873974cd464e95bcbc2aa1fad63bc1330977b88ba",
+    "after_hash": "2f308417500c06a858b746c47f0557cbda6c10761d455e47ad3077aa8dde5f83",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "figurative_language",
+          "tone_constraint",
+          "relationships"
+        ],
+        "reason": "最良aは早着を先行体験にたとえる軽いからかいで、字義と評価が逆転する皮肉ではない。既存定義ではfigurative_languageが適合。"
+      }
+    ],
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000086",
+    "before_hash": "acb7f7dda38f13316d2699a3d44d4b59811469647002f0cb949ebb13e2940f1c",
+    "after_hash": "7b49c7cd45244d3bed57d82ad64e941ac36f5f3ab03484fb468bfc54084f788f",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "b",
+          "d"
+        ],
+        "reason": "dも全員宛てメールとして正しい12件を知らせている。『気になる方だけご確認』は手元確認を任意にするもので、全員への通知を取り消さない。公開入力に全員の手元確認義務はない。"
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 1.0,
+        "reason": "全員への正しい数字の通知と、個人の責任を強調しないという有効条件を守る別解。"
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "正しい数字を全員宛てに知らせ、誰のミスかを付け加えない。手元の資料の確認は任意とするが、公開入力は全員にその作業を義務づけていないため、自然な別解として認める。",
+        "reason": "未提示の確認作業義務を減点根拠にしない。"
+      }
+    ],
+    "independent_rereview_pending": true
+  }
+]

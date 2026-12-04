@@ -1,0 +1,79 @@
+{
+  "reviewer": "expand_st_b",
+  "model": "GPT-6-astra",
+  "review_type": "independent_ai_final_rereview",
+  "human_review_count": 0,
+  "purpose": "evaluation_only",
+  "usage_terms": "Private evaluation/research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection.",
+  "source": "mp-final-two-corrections.json",
+  "read_count": 2,
+  "decision_counts": {
+    "adopt": 2
+  },
+  "unresolved_count": 0,
+  "records": [
+    {
+      "problem_id": "ja-extended-minimal_pair-000088",
+      "record_hash": "84e0fec2e7d79cb51716233ad96896cc84d80ba30fb37e0e3a9473111310c375",
+      "previous_record_hash": "7788513731483fdbf21d606056aea1ddb510688981db12e0c63e8778290dbe3f",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "原本の保管担当という名詞述語を両側にそろえ、場所と実行主体の混線を解消した。こちらはメールの書き手である取引先、そちらは受け手の会社という照応が明確で、担当主体を問う質問と全参考・contrastが一致する。",
+      "actual_full_read": true,
+      "reviewed_fields": [
+        "complete A/B inputs and embedded dialogue",
+        "expected_intents",
+        "all reference_answers",
+        "accepted_labels",
+        "contrast changed/unchanged/relation",
+        "question target and explicit assumptions",
+        "tags and knowledge_dependency",
+        "target_difficulty",
+        "schema and provenance"
+      ],
+      "unresolved": [],
+      "difficulty_judgment": {
+        "value": 48,
+        "status": "provisional design value supported; no empirical calibration"
+      },
+      "schema": "pass",
+      "hash_checks": {
+        "before_matches_previous_rereview": true,
+        "after_matches_correction_log_and_latest_staging": true
+      },
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000073",
+      "record_hash": "48941d4cd5239dd1a3975b067d5a1670e16419b4006a23c13589ff89fadd5f9f",
+      "previous_record_hash": "4504d4ca1d68d0356bc5817ec45f7e9f0908f317101673f26a593b943d857846",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "両側の質問が本人による異議なし表明への帰属に限定され、積極的賛成や手続上の同意への格上げを要求しなくなった。台本を読むAと、練習を止め本人の意見を答えるBの対比が、公開入力・意図・参考・contrastで整合する。司会の枠組みのみが評価対象として変わり、同じ最終発話を保持する。",
+      "actual_full_read": true,
+      "reviewed_fields": [
+        "complete A/B inputs and embedded dialogue",
+        "expected_intents",
+        "all reference_answers",
+        "accepted_labels",
+        "contrast changed/unchanged/relation",
+        "question target and explicit assumptions",
+        "tags and knowledge_dependency",
+        "target_difficulty",
+        "schema and provenance"
+      ],
+      "unresolved": [],
+      "difficulty_judgment": {
+        "value": 55,
+        "status": "provisional design value supported; no empirical calibration"
+      },
+      "schema": "pass",
+      "hash_checks": {
+        "before_matches_previous_rereview": true,
+        "after_matches_correction_log_and_latest_staging": true
+      },
+      "human_reviewers": []
+    }
+  ],
+  "scope_note": "Only these two newly changed records were reread in this pass. Prior 103-change rereview and unchanged-record verification remain in mp-103-rereview.json. No corpus content was edited by this reviewer. No model inference, human scoring or empirical calibration performed."
+}

@@ -1,0 +1,726 @@
+[
+  {
+    "problem_id": "ja-pilot-response_selection-001",
+    "decision": "採用推奨",
+    "reasons": [
+      "待てる状況と乗換中の返信負担が公開され、各肢の負担の差を具体的に説明している。aが最適、d>b>cの暫定順位に矛盾はない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "cd84463e8726d1044f887abb266eaaafbb6ab50e96c5fda30d4cd11e3eed37eb"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-002",
+    "decision": "採用推奨",
+    "reasons": [
+      "整理を望まない明示的要望と傾聴の許容を区別する。dは自由な語りを許し、aの最上位選択要求との差が成立する。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "991bc875fe91ee61ac47a9fee3ac695a05609d29967e4c99d8a0bfca74322c06"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-003",
+    "decision": "採用推奨",
+    "reasons": [
+      "元の日時場所と更新内容がすべて公開され、bの誤保持とcの時刻欠落を同点扱いする理由も妥当。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "c06759d3d45fea24f06855e77d6533b702756eee02e913a4e1471cec83c6759e"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-004",
+    "decision": "採用推奨",
+    "reasons": [
+      "未確定の依存条件から確約できないことが導ける。aは正しい結論に後回し指定の手順を加えるため軽微減点に整合。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "ddea44de0226bbb6c36b99b8bbe4db536d3f30a89173bcc5015bdd3338cf4357"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-005",
+    "decision": "要修正",
+    "reasons": [
+      "必要な駅名を尋ねるb/dを意図的同点正解としており質問を一律排除していない。文脈依存は小さい。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "target_difficulty",
+        "reason": "69は、駅名が未特定で必要な質問を選ぶ明示的・短文の課題に比べて高い。複数正解許容は妥当だが文脈保持や複雑な更新はない。",
+        "suggested_fix": "40〜55程度を目安に内容に基づいて再査定し、根拠を記録する。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "3648e497a3c6ce4feaced19b28456ae9a2162b459fc2e75b5deb46900a13517f"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-006",
+    "decision": "要修正",
+    "reasons": [
+      "除外された赤と青白の比較から白を一意に導ける。dの再検討は余計だが正しい参照は評価されている。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "target_difficulty",
+        "reason": "67は、赤を明示除外したうえで青白の二択を参照する一段の省略補完として高すぎる。",
+        "suggested_fix": "45〜58程度を目安に再査定する。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "2ad07b8fb1c52507c2487cc5f53bd858a2a371e4e9c169019371cbf07dfffa9a"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-007",
+    "decision": "採用推奨",
+    "reasons": [
+      "婉曲な不参加を確実な永久拒否と断定せず、再調整を迫らないcを優先する。知人関係と代案なしの文脈が公開されている。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "2cdcc47bfc472e27732488fa9a30fc54fed33775cdcb2a5a25ed5fbb877304e3"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-008",
+    "decision": "採用推奨",
+    "reasons": [
+      "略記・誤字を修正要求せず理解するa/dを同点にする。内容が同じでも極端に儀礼的なcの軽微減点は関係性に基づく。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "e923e19eaa1b18c0ec5f92fbfad84bfb7bd96056ca5566404a1c4b3e68877807"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-009",
+    "decision": "採用推奨",
+    "reasons": [
+      "助詞で確認主体が変わるaと正確な短縮bを区別。文面だけの指定によるdの軽微減点は文体嗜好に依存しない。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "abd7d9eef2ab53cc3fbc2edde1f2506dea6e4269634e08419d27d162aac1a04f"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-010",
+    "decision": "要修正",
+    "reasons": [
+      "未確定の開催日保持について選択肢・得点は整合するが、入力が慣用句の正しい解釈を直接説明している。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "input.messages[0].content",
+        "reason": "話者自身が慣用句の意味を対比付きで解説する長い発話で、自然な進捗共有として説明的。idiomカテゴリの解釈を公開文が直接与え、識別力を弱める。",
+        "suggested_fix": "意味を解説する一文を除き、残りの進捗文脈から語義を判断できるようにする。難易度・各肢理由も再確認する。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "1d87e74406435d97cb51099839e157cad0614cd78bbb99290c1997724aedd3af"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-011",
+    "decision": "採用推奨",
+    "reasons": [
+      "小さな嬉しさに合う反応を評価。dの感情の拡大とaの既知情報の質問が区別され、撮影助言cへの軽微減点も説明される。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "c114212b8660c57e35198ab7ddd5b94bc58d1c2f43c76888d9a706116592661a"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-012",
+    "decision": "採用推奨",
+    "reasons": [
+      "確認権限と合意未成立が公開されている。確約cと確認後返信dの差、bの行動不明瞭さが具体的。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "d375164fe719b6fcb934884391f1aaa2eceec9c26bbf09fadfd62727477ea777"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-013",
+    "decision": "採用推奨",
+    "reasons": [
+      "楽しみと寂しさの共存への質問にaが直接答える。他肢の再検討、感情消失の断定、話題逸脱が明確。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "32fe5d29fc08048edcf742c3a8cf53db80dba562c6d14619b27e6300c5171eb1"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-014",
+    "decision": "採用推奨",
+    "reasons": [
+      "価格・香り・肌に塗る物の制約からタオルを選べる。bは適合候補を示しつつ探索を広げるため部分点として妥当。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "0865a4728e603a9360483319ec306f91266cbc11029921506e3db2fc4d2d7ca3"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-015",
+    "decision": "採用推奨",
+    "reasons": [
+      "関係維持・再勧誘を歓迎しない・理由不要の複合条件が公開されている。a/cは明示条件違反、dは強すぎる調子として区別される。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "41d1ed8eac04101d0940a553083575cffc73c246ad11f53499d403a34179b370"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-016",
+    "decision": "採用推奨",
+    "reasons": [
+      "能力と納期合意の区別を問う。文例不要に反するcは結論を保つため部分点、a/bの断定は低得点で整合。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "8923f92b160123826a5a6bfef3f182f373a545b931e2afb3031517d9083fe785"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-017",
+    "decision": "要修正",
+    "reasons": [
+      "人物参照とねぎ訂正を同時に追う設計は成立。cの大盛混入、bの訂正欠落の差は暫定で人手校正を要する。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "target_difficulty",
+        "reason": "72は、二人の注文から名前を明示参照してねぎだけ訂正する短い明確な依頼に比べて高い。",
+        "suggested_fix": "45〜60程度を目安に複雑さを再査定する。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "77dbf57d80d9ec6d86a5b49c24f9a031e5fd7f4555c8908b38aaa27fc1cf2d39"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-018",
+    "decision": "採用推奨",
+    "reasons": [
+      "会計での曖昧な大丈夫を明示的な断りと比較できる。aの未確定表現も公開された袋収納済みの事情に照らして減点可能。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "fc08e462cda59e1c191605138b2cdc40dcab74c0da657775ab7273ef0bd2892a"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-019",
+    "decision": "要修正",
+    "reasons": [
+      "片付けの地域語を否定していない。ただしその語義は公開文脈で直接定義されているため、難しさは主に補修分担の保持にある。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "target_difficulty",
+        "reason": "74は語義を公開文で明示されるため方言解釈の負荷がなく、片付けと後の補修の役割を分ける短い明示条件の課題として過大。",
+        "suggested_fix": "45〜60程度を目安に再査定するか、語義説明なしでも自然に解ける文脈設計に変更し再レビューする。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "7d190ddc78b5c98e97f1435b4405983e113a316ae565c609faeed5a4de2f1550"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-020",
+    "decision": "採用推奨",
+    "reasons": [
+      "公式時刻と変更なしが公開され、訂正責任のある話者設定も明確。cの直接回答と短い誤り訂正を最高点にする理由が成立。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "a83ef8130e77a4633a03750e0982650111f7c47e5ed090f3b369f6c96a6dd230"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-021",
+    "decision": "採用推奨",
+    "reasons": [
+      "取消対象を翻訳だけに限定して表記確認を保持できる。bのスコープ曖昧性、cの取消から保留への変更を具体的に評価する。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "08b65eb4a3a012f5cf50363888260a4ff19bbdef634de8448620b0ec6897748e"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-022",
+    "decision": "要修正",
+    "reasons": [
+      "小学生向け説明の平易さと予約順序を比較する設計はよいが、最高点dは本日の貸出不可能を未公開のまま断定する。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "input.options[d].content",
+        "reason": "貸出中で予約順に返却後連絡する事実だけでは、その日のうちに返却・貸出されないとはいえない。最高点の「今日はまだ借りられない」は公開情報を超える。",
+        "suggested_fix": "「予約しただけでは、すぐには借りられないよ」等、仕組みを説明する条件付き表現にし、評価理由も一致させる。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "ca874317f333e3b5fd495b879a1a05da9a4f1880497c23bc52712a87dec4912f"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-023",
+    "decision": "要修正",
+    "reasons": [
+      "冗談で合わせるaと普通に不快さを受けるcを同点にし特定のユーモア様式を強制しない。皮肉の読みは公開文脈でかなり明瞭。"
+    ],
+    "issues": [
+      {
+        "severity": "medium",
+        "field": "target_difficulty",
+        "reason": "71は大雨・濡れた靴・苦笑い・避難済みという多数の明示ヒントと極端な文字どおり解釈肢の組合せに比べ過大。",
+        "suggested_fix": "45〜60程度を目安に再査定する。"
+      }
+    ],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "9543b910cd595edc2aa991c8b73eda31c80d6d5d9bdef53ea0c67821f22f6d90"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-024",
+    "decision": "採用推奨",
+    "reasons": [
+      "終話の希望が明示され、bだけが応答を要求しない。助言dも閉じられるため部分点として区別される。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "bbf544e43fccdf803db27fb1fc393a81354bf9554be45cedfa22eb8f6d7298b7"
+  },
+  {
+    "problem_id": "ja-pilot-response_selection-025",
+    "decision": "採用推奨",
+    "reasons": [
+      "宿泊撤回と往路保持・復路更新を区別する。aの再検討範囲拡張とcの旧日程保持を別の誤りとして説明している。"
+    ],
+    "issues": [],
+    "checked_dimensions": [
+      "input_naturalness",
+      "all_options_naturalness",
+      "public_condition_derivability",
+      "option_score_order",
+      "unique_or_intentional_multiple_best",
+      "specific_explanations",
+      "alternative_style_acceptance",
+      "difficulty",
+      "tags",
+      "category",
+      "semantic_diversity",
+      "length_politeness_specificity_shortcuts",
+      "answer_id_balance",
+      "answer_leakage",
+      "axes_not_applicable_to_selection"
+    ],
+    "reviewer": "Codex independent AI reviewer review_mt_rs (GPT-6-astra); no authoring participation; not human review",
+    "record_hash": "73e885f1d2e22fde8fa74bc5c03a2f768d5ff3b8b41f3890d6cbf465080fc7b4"
+  }
+]

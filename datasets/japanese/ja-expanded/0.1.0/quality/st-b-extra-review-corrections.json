@@ -1,0 +1,56 @@
+[
+  {
+    "problem_id": "ja-extended-single_turn-000281",
+    "before_hash": "70de117fae6eff0cd372eaaf3cf70509953fcf1d727078d3310251fd1e8c9b0c",
+    "after_hash": "2ad4889748a90bf03cd6889ad1a0697590d2b4a95e23472566472a51558b6d8d",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "それはちょっと嬉しいね。"
+        ]
+      }
+    ],
+    "review_file": "st-b-31-rereview.json",
+    "reason": "難度30への修正は適切。ただし参考の「頑張っていたところが伝わった」は褒められた対象や努力が公開されていないため、余分な推測になる。髪型などへの称賛でも入力は成立する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000290",
+    "before_hash": "7b216e17a05f0349367bd3ef87696d8ab3b416a1104b5bd3c177e650f211a948",
+    "after_hash": "eef98fcfed6fff2e685bf44b75af30bb293572b5cbc43ae6c3b87db9f44027d8",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "technology",
+          "education",
+          "explanation_adaptation"
+        ]
+      }
+    ],
+    "review_file": "st-b-31-rereview.json",
+    "reason": "非同期と並列の提示定義を食堂の役割と時間関係へ対応づけ、料理人の複数性を必須としない固有構造は良好。ただ、公開入力に英語や英字技術語の混在がなくcode_switchingタグは不適合。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-single_turn-000368",
+    "before_hash": "f355ec9bac11905a5ffce11d370d401eb0b15340eacd5d0cda8cc9acc9775f33",
+    "after_hash": "3a126de043bcdeca5da1ed29ece27dacd4268d3c22037a23b5c1ee8d75650002",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "technology",
+          "explanation_adaptation"
+        ]
+      }
+    ],
+    "review_file": "st-b-31-rereview.json",
+    "reason": "編集と公開取消の権限差を提示定義から説明し対応範囲を保つ本文は良好。公開入力には英語混在がないためcode_switchingタグが不適合。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]

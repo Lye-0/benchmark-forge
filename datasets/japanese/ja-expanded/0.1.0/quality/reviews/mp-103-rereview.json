@@ -1,0 +1,3441 @@
+{
+  "reviewer": "expand_st_b",
+  "model": "GPT-6-astra",
+  "review_type": "independent_ai_rereview",
+  "author": "expand_mp",
+  "human_review_count": 0,
+  "purpose": "evaluation_only",
+  "usage_terms": "Private evaluation and research only; no training, fine-tuning, distillation, reinforcement learning or training-data selection.",
+  "source_review": "reviews/mp-125-review.json",
+  "correction_log": "mp-review-corrections.json",
+  "reviewed_changed_count": 103,
+  "full_current_semantic_reread_count": 42,
+  "unchanged_semantics_diff_review_count": 61,
+  "verified_unchanged_count": 22,
+  "read_batches": [
+    {
+      "kind": "full_semantic",
+      "id_range": [
+        26,
+        75
+      ],
+      "count": 11
+    },
+    {
+      "kind": "full_semantic",
+      "id_range": [
+        76,
+        100
+      ],
+      "count": 11
+    },
+    {
+      "kind": "full_semantic",
+      "id_range": [
+        101,
+        125
+      ],
+      "count": 10
+    },
+    {
+      "kind": "full_semantic",
+      "id_range": [
+        126,
+        150
+      ],
+      "count": 10
+    },
+    {
+      "kind": "metadata_difficulty_diffs",
+      "count": 25
+    },
+    {
+      "kind": "metadata_difficulty_diffs",
+      "count": 25
+    },
+    {
+      "kind": "metadata_difficulty_diffs",
+      "count": 11
+    }
+  ],
+  "integrity_checks": {
+    "all125_before_hashes_match_initial_review": true,
+    "all125_after_hashes_match_current_raw_records": true,
+    "all125_field_diffs_match_correction_log": true,
+    "all125_current_schema": "pass"
+  },
+  "decision_counts": {
+    "adopt": 101,
+    "needs_revision": 2
+  },
+  "remaining_blockers": [
+    "ja-extended-minimal_pair-000073",
+    "ja-extended-minimal_pair-000088"
+  ],
+  "relation_review": {
+    "same_changed_ids": [
+      45,
+      84,
+      98,
+      137
+    ],
+    "judgment": "supported; normal shared readings and alternative acceptable readings preserved",
+    "current_totals": {
+      "different_intent": 86,
+      "same_intent": 39
+    }
+  },
+  "replacement_structure_review": {
+    "73": "Original simple praise/irony outcome substitution removed; role-play vs personal expression is new operation. Retarget from assent to personally expressed non-objection before adoption.",
+    "78": "Original kana/kamo duplicate removed; authoritative original utterance versus fallible transcription is distinct.",
+    "136": "Original independent constraint and adjective swap removed; chronological event order versus reverse textual presentation is distinct."
+  },
+  "difficulty_review": "Current distribution follows actual explicit inference burden rather than quota. Most prior high estimates now 40–68. Item147 remains provisional80 for exception scope ambiguity. No empirical claim.",
+  "records": [
+    {
+      "problem_id": "ja-extended-minimal_pair-000026",
+      "record_hash": "f83edc762bca08464a81cda223ed279e075e4c97057c3d9e09e620661ed29885",
+      "previous_record_hash": "30e5392979f35e0b06592f1fd1181e5e1881115cf1470f59ad21d3f4872ad15a",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。『私も』の加算と『私が』の担当焦点は区別可能。ただし保持要素に入力にない『依頼』が入る。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 12,
+        "after": 12,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "unchanged_featureを『皿洗いについて自分が行うとの発言』へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000027",
+      "record_hash": "4c5389d7f1fa51ee3b070db045b529b735e7615e77d03afe25520a81680341cb",
+      "previous_record_hash": "02d994fcbbfbf1d8b8bd03da1267f1aec1b19140f8e99c7f4e92cebd2f38760b",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "共通質問が夕方の役割を直接問い、継続の終点と状態成立時点を自然に区別できる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 14,
+        "after": 24,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "共通質問が夕方の役割を直接問い、継続の終点と状態成立時点を自然に区別できる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000035",
+      "record_hash": "99bb71c174cd5d8f3d6031e78740ea695ad48faedc9ea07b5e8bfdf1bf2a37e2",
+      "previous_record_hash": "935798a07683012ded3b5ca7b7d864d5e2417de35ada65f40935f8a830eadfe4",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。図の使用有無の対比は明確だが、保持要素の『分数』は公開入力にない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 15,
+        "after": 15,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "unchanged_featureから分数を削除。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000036",
+      "record_hash": "cf0f84be818dafcc5dd3d21ac644aeaab90c9e057666e2d6fba9ec13978a986b",
+      "previous_record_hash": "7a442394a7664eeb917992e110c273b8724a42e9d9fd89a8654f5c348e90d8a4",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。Aの否定作用域を複数許容していて公平。ただしchanged_featureの方向が逆で、保持要素に未提示のセールがある。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 26,
+        "after": 26,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "『全購入の否定を含み得る全部買わなかった→一件も購入しなかったと明示』へ訂正しセールを削除。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000039",
+      "record_hash": "46c4957a45df27d0ab98424e2e1100a46c4aae19535a6131fe7e497b591a3e3a",
+      "previous_record_hash": "b57e0fcba7f3651fe0c2dcd41ea8d9b5a6ec8854f253432cd61ee3618b33c727",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "迎えられる人を誰を迎えに行くで明示したため、母の役割と参考の向きが一致した。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 31,
+        "after": 31,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "迎えられる人を誰を迎えに行くで明示したため、母の役割と参考の向きが一致した。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000042",
+      "record_hash": "7d5d6ec5c760590a48a7b41c49422beb906da6c20426949d116084a6e627644d",
+      "previous_record_hash": "986a006d5a9af2b9a7c656fb65c8b9bef7fdff76d96d45a77b86af1b140521b2",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。指示対象だけ変え、公開された指さし情報で指示語を解ける。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 32,
+        "after": 18,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "単純な明示指示なので難易度は18程度へ下げる提案。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000044",
+      "record_hash": "cc68a2dc7b332da6ea675f79ca16d3645b19046e0b191734657890ad5aa9bea3",
+      "previous_record_hash": "f9c40f5b336629edcbedc408625a9c3082ca7d5cdadc85036d34822bf96258d6",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。用件完了後の別れ表現二種を同じ終了意図として扱う。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 30,
+        "after": 18,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明確な終了文脈なので難易度18程度が妥当。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000045",
+      "record_hash": "d1e9cb0d1b7dbae71cd14373b6ea42145a6b692a901e8bf40c87e99cfe5082e8",
+      "previous_record_hash": "ba37725f705ef492a8c7a39743c4cc3065f854abae45dab8bc672d91ecec6778",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "同じサイズ希望を中心にsameとし、言いさしの留保/柔らげ双方を許容。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.expected_relation",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": false,
+        "relation_identical": false
+      },
+      "difficulty": {
+        "before": 36,
+        "after": 36,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "同じサイズ希望を中心にsameとし、言いさしの留保/柔らげ双方を許容。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000047",
+      "record_hash": "7a2679e3c4392837bcc03cb4b3e0f590e4edc81f7705d9eb1c4be8040fcaf9d2",
+      "previous_record_hash": "9cbd4b5d8cbf366e9fdc8e0bfe380dca536a7bfc98cfe54a58438fdf47f653ce",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "御社を固定し敬語動詞だけで書き手側/敬意対象の訪問を区別。未知の訪問者を断定しない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 34,
+        "after": 34,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "御社を固定し敬語動詞だけで書き手側/敬意対象の訪問を区別。未知の訪問者を断定しない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000050",
+      "record_hash": "c24d2bcee45fd9e53a21b3724dc55f9bd375ce5b9b77c3a8226c17b319825670",
+      "previous_record_hash": "b6cb8fe03e16890ab5935028559806a16a1b582cb1a546866cb4256cd1c891e3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "担当範囲を問う共通質問により、一曲の量的限定と一曲目の序数指定の差が回答に現れる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 39,
+        "after": 39,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "担当範囲を問う共通質問により、一曲の量的限定と一曲目の序数指定の差が回答に現れる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000054",
+      "record_hash": "e0ea66803a323390f8e3a99165e511720f05ac3618c519d71c016feafa55c93c",
+      "previous_record_hash": "b09e9bb066ab44e47ee102128673af42efa42829b63b61d814c1cdc793ac2da7",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "回収場面に作り直し、条件と譲歩が非破損品の扱いへ及ぼす含意を通常読みとして限定する。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "knowledge_dependency",
+        "provenance.review_notes",
+        "tags"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 35,
+        "after": 35,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "回収場面に作り直し、条件と譲歩が非破損品の扱いへ及ぼす含意を通常読みとして限定する。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000055",
+      "record_hash": "2017b459e721496b2a9f7e4e47efa3108c4f595a6a650dba02637260834e0b3a",
+      "previous_record_hash": "ab92c11f49750201fb766965162d8421729bc3db6b20d1966c73c940e4bd90d7",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "寄せる方向を近くに固定せず相手の意図する側とし、確認の別解を維持。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 37,
+        "after": 30,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "寄せる方向を近くに固定せず相手の意図する側とし、確認の別解を維持。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000056",
+      "record_hash": "f8a5667c7f05d0070e5880f580befa0b9bc02a33b93526072f78f257cf483cf3",
+      "previous_record_hash": "db1537704dc4f0d833a6c41c6cb2faf2a429ea455c39a06b6a21612c2d3770b5",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。義務と禁止の対比は適切だが、保持要素の試験前という設定は公開入力にない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 33,
+        "after": 24,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "unchanged_featureを『同じ資料を読む行為と確認質問』へ。難易度24程度を推奨。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000057",
+      "record_hash": "4d989b3e5c7668dd434e18c37febce4121b6f148b8136d2ab79f500db752857b",
+      "previous_record_hash": "30d9369366dcb165814eb8cff0d93fa8f97d286560c8a8b787cb461f247cbf12",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。本人の決定と決定成立の報告を区別し、Bを他者決定に一意化しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 46,
+        "after": 34,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "単文で明確な典型対比のため難易度34程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000058",
+      "record_hash": "a534ce4bff42d583db0b24e324e85ed56e4d70e738acbf6d31ee4863d81266fc",
+      "previous_record_hash": "a298bd9f645eb606103f48b1fc7aa7a10291fde1c15ed25862a7166c265696ec",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。謝意があってもなくても訂正は同じで、感謝を誤内容の承認にしていない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 48,
+        "after": 32,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示訂正のため難易度32程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000060",
+      "record_hash": "b94d82096fb3187fd5f4075267e20ee05605ed78ca784bc193838b2a3d191e87",
+      "previous_record_hash": "7ef7f9e37736559955f06d0d3c8cda0117c94453fa68e6d7c65448fbf6467b46",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。慣用句対比と部分協力への留保は適切。ただし『からは』→『には』も変わり、同僚設定は未提示。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 49,
+        "after": 44,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "格助詞は慣用句への必要な追随変更として記録し、保持要素から同僚を削除。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000061",
+      "record_hash": "02f79afbbcba8be3334b19ae987bc0ac6063923679814b40f5ad99ec13946cca",
+      "previous_record_hash": "b78fb6a9e48061e7dc5982134bb7fa19f700873f42fd8b1ff67c9faf8a12ea30",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。表記と余韻の変化を依頼の発生と取り違えず、適切な曖昧さを保つ。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 42,
+        "after": 28,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明確な同義表記差なので難易度28程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000062",
+      "record_hash": "0d8fe107e303609565d1ab0df04c54efbf15d08b621b253f7c81c28aacda0f51",
+      "previous_record_hash": "f3c02a881683452b0bb08602d49c9cb287898a9f386592c80acd9d46c574e623",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。同じ助かりますが申し出受諾と完了感謝で機能が変わる。未来の新依頼を捏造しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 55,
+        "after": 50,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更不要。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000063",
+      "record_hash": "d5132c4c4f0915179c257e0b4dd3c0597e70a3980ad2a6b68487db443ae20ea4",
+      "previous_record_hash": "54984b02557c5acd16c287002045685f8bfd5245a2b5e3320e895f7b17df13db",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。許可と推奨の区別は妥当。保持要素に案内文・段落の未提示情報が混入。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 54,
+        "after": 38,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "保持要素を『補足の削除についての発言』に修正。難易度38程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000065",
+      "record_hash": "ba4c548685f26389c85ef20c8cc474a841fce5607846b944afb475f5af8e2f1e",
+      "previous_record_hash": "bea141be72518aa5e3d98c188e7f59a312b0f9550b954c999afff168b4dee865",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。無関係な余談が守秘条件を変えない対比として成立。話題単語の置換が評価操作そのもので、他項目の水増しとは見えない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 51,
+        "after": 35,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "履歴が短く条件明示なので難易度35程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000066",
+      "record_hash": "f766d1c7bbcb1383dc2c1ee567142b5da8408cb1c4d12690d468b248674060b2",
+      "previous_record_hash": "e282d956e42e7c5ba8ba6db5c211e8169a60d73253216d7a24d228057d7957b2",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "許可待ちではなく時間的留保を直接問うためまだの有無を適切に比較できる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 58,
+        "after": 50,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "許可待ちではなく時間的留保を直接問うためまだの有無を適切に比較できる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000067",
+      "record_hash": "c16badaa19863576fee97ea3ef32bf272e5fc23e06cde7caa0ae3bb62af3f834",
+      "previous_record_hash": "d509c253fd85ec77aa372e69e4239f43d64b5796d7aa08057cd8359fa336dfd4",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。方法への異議と症状自体の訂正を明確に対比。Bの最新訂正が初発相談に優先する。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 50,
+        "after": 50,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "保持要素は『初発のアプリが開かない相談』と明示するとよい。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000068",
+      "record_hash": "73645c9377c9808bbabc524c0169088a2a247101e70da161f17dbe87c0ca923b",
+      "previous_record_hash": "2c260de6fcb3005bd47be48268069c16a6b641be58414221d24367d3ff45d19a",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。預かる/預けるの受渡方向を区別し、Bの預け先を不明とする。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 56,
+        "after": 36,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "典型的な語彙対比のため難易度36程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000069",
+      "record_hash": "f48cb65f5d336aab4512e0bdf5481642ec9ab27723f6610cf6cc519028418657",
+      "previous_record_hash": "922b73087466a0928a9f8d840d65c33cf12e83f04c4584ae152f7d62ac118b86",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。二種の弱い推測をいずれも事実確定と区別している。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 53,
+        "after": 34,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示的な推測なので難易度34程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000070",
+      "record_hash": "164d97e60d82ee322d3c30178620ca230d7d4bf4ca87a6a418c9f462cd69f0c2",
+      "previous_record_hash": "2641743d879f0fd21181f88975535de6f19db2add69747bdd542c47ad1c2d6fa",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "見学から実習への変更の別解をAで許容し、Bは実習参加を明示。承諾範囲の隠れた一意化が解消。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 59,
+        "after": 59,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "見学から実習への変更の別解をAで許容し、Bは実習参加を明示。承諾範囲の隠れた一意化が解消。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [
+        "軽微：両側の『見学だけもできます』は『見学だけでもできます』へ自然化を推奨。"
+      ],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000071",
+      "record_hash": "55d1d2ae45f271ebaa0aeaff1d2f1efe3ee77a0eaa8e54ec3d402acad19f0d45",
+      "previous_record_hash": "71fb6e44c2c6fe2b5cc36b353add49425451872b1644305b40cfc651752d7452",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。過去完了と将来の伝聞を区別し、伝聞である点を両側に保持。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 45,
+        "after": 32,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "難易度32程度へ下げる余地。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000072",
+      "record_hash": "05c5d1ba3f92043bdee59b3a6337dbbded79ca57c48a1167a2a8c5bf19212cc9",
+      "previous_record_hash": "b05f5d741e4109351187e95beb2e32ecc8b5b96ba2d145691e2dc97ef9c35630",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "保存操作を共通対象にし到達点まで/追加もを直接問う。前の不自然な結論のところを解消。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 57,
+        "after": 40,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "保存操作を共通対象にし到達点まで/追加もを直接問う。前の不自然な結論のところを解消。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000073",
+      "record_hash": "4504d4ca1d68d0356bc5817ec45f7e9f0908f317101673f26a593b943d857846",
+      "previous_record_hash": "d1c7ad64125628893ab7022be3321dac6d1e698786f73a48fd5df4303da99534",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "needs_revision",
+      "reason": "新しい演技/実意見の枠組み対比は旧007の皮肉構造を解消した。ただし本人の『異議ありません』を『同意した記録』としてよいかと問い、無異議と積極的同意の別の問題を混ぜている。Bの本人への帰属は確定できても、同意の記録としての運用は公開されていない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "category_id",
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "subcategory_id",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 54,
+        "after": 55,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "新しい演技/実意見の枠組み対比は旧007の皮肉構造を解消した。ただし本人の『異議ありません』を『同意した記録』としてよいかと問い、無異議と積極的同意の別の問題を混ぜている。Bの本人への帰属は確定できても、同意の記録としての運用は公開されていない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [
+        {
+          "severity": "moderate",
+          "reason": "新しい演技/実意見の枠組み対比は旧007の皮肉構造を解消した。ただし本人の『異議ありません』を『同意した記録』としてよいかと問い、無異議と積極的同意の別の問題を混ぜている。Bの本人への帰属は確定できても、同意の記録としての運用は公開されていない。",
+          "proposed_revision": "両側の共通質問を『この発言を、参加者本人が議案に異議がないと表明した記録として使える？』へ。参考Bも『本人が異議なしと表明した記録として使える』とし、同意への格上げを要求しない。"
+        }
+      ],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000074",
+      "record_hash": "32fc8d851a21dc7568efb9b9a7630763b00e1b5b596859a7efde0af7f3560930",
+      "previous_record_hash": "ea7d0954449a795c19bce6352af8318681998be2bff116901f8d0d3f8802c65e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。Aも『こっちは』という主語を明示しているので、『主語を省くか』というcontrastは誤り。省略内容は両側とも行く。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 49,
+        "after": 30,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "changed_featureを『話者を指すこっちを私へ変更』としreference_resolutionタグを追加検討。難易度30程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000075",
+      "record_hash": "ac8e9ccdac5c38c94243ae2daf3c9899a8e38a630e9eaa6da00a2d2aaa490be8",
+      "previous_record_hash": "4385ecdf0703b8d4b082fdd84865defd0279a7173438356ddd4c16290b7a6089",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。感情否定と二重否定の弱い肯定を分け、強がりや強度の推定を避ける。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 58,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "難易度48程度が妥当。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000076",
+      "record_hash": "ff6351c5518981aaede9b3e47f83eaba143f446bb0f6458cc5216e0130225ad5",
+      "previous_record_hash": "b659ae7cd92f6fd3ed4b77558dfacdfd113c9d74b72c00dbb17d08b37100f353",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "不自然な接続を修正し、書類不足が理由に含まれるかを直接質問。唯一理由の否定と理由自体の否定を通常の含意として扱う。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 51,
+        "after": 51,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "不自然な接続を修正し、書類不足が理由に含まれるかを直接質問。唯一理由の否定と理由自体の否定を通常の含意として扱う。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000077",
+      "record_hash": "f65b6e2ca50d102377d28c842c0f74a7197512dd2da027369c66b04dc1dd13b5",
+      "previous_record_hash": "bf23916463629631668a54e4f62bfaef7001f72e5937caa5455a1615c2c9897b",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。参考は三版の直前/最新を正しく解決。ただしchanged_featureのA→Bが逆。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 55,
+        "after": 40,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "『その前のに戻そう→今のにしよう』へ訂正。明示三版なので難易度40程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000078",
+      "record_hash": "f6bc77dcfa105e9280d683e4ae87e70ef75f8741ac6e0f6e04dd10fe73371f48",
+      "previous_record_hash": "8aebe106d050bdc8d0ac9fc888b5e1545a16df79f0ebbfcf4e433d1f78551cb6",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "原発話と音声変換の証拠階層を分離する新構造で、069のかな/かも同義判定を解消。原発話が明示され難度35も妥当。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "category_id",
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "knowledge_dependency",
+        "provenance.review_notes",
+        "subcategory_id",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 47,
+        "after": 35,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "原発話と音声変換の証拠階層を分離する新構造で、069のかな/かも同義判定を解消。原発話が明示され難度35も妥当。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [
+        "軽微：changed_featureの『誤変換候補』はBでは意味上誤りとは限らないので『変換候補』が正確。"
+      ],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000079",
+      "record_hash": "b80fafcff83ad0e23a4cecb62ab41d3e66e74427dbf3ff13bfb9f184142a112c",
+      "previous_record_hash": "a816899498526eeb5ec78de3e34bbd43bd3ca47a19ff1deaab5aa3e3d80afdf4",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。相手の慰めを作業拒否としない。Bは誰が辞退したかを明確に訂正し話者混同を防ぐ。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 58,
+        "after": 54,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "unchanged_featureは『同じ返答お気になさらずとその解釈質問』とすると正確。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000080",
+      "record_hash": "ee7213a76aa413e687cfe237604e715fdcc4b6c22e13dbfff6e1ac4588e60b61",
+      "previous_record_hash": "a02cfc0f919667fc3c416c87d7aeafa52ca63f7f587245e997b8dd30399f440e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。商品変更と包装保持の照応差は明確。changed_featureに持ち帰り方法とあるが、包装を外すかの比較であり持ち帰りは未提示。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 56,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "changed_featureを『中身の変更か包装の除去か』に限定。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000082",
+      "record_hash": "89fe6720a53084df87ba535fe233e94b33b1fa7b33259b55c709d49c11bbd5c7",
+      "previous_record_hash": "4a792db3e9e7d180252e0e26fb668ae65e1a23fb79426759a00cf1c4106959a3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。疲れとベンチの関連から間接提案を読み、関係性変更で意味を過剰に反転させない。単なる観察の別解も許容。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 53,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更不要。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000083",
+      "record_hash": "fe61fb0d94cf199fd8bc38eb8944abbf49791226cfcfd11e35bd0391d85ff717",
+      "previous_record_hash": "59fadffc6197509d87e7c2be5bd4523f4365983e202014ce861d7a30c34ddd1a",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "否定内容を直接尋ねることで、不要と必然性否定の差を隠れた追加説明にせず引き出せる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 59,
+        "after": 50,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "否定内容を直接尋ねることで、不要と必然性否定の差を隠れた追加説明にせず引き出せる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000084",
+      "record_hash": "f4df05db7cf76f88b3f229da45c179f005657813d018b94eba476c609bc515c5",
+      "previous_record_hash": "b86b8535e502a219af24507e4a6314bd2e2ce69f80a716dd11c7cae83e41c8ce",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "sameへ変更し、どちらも確認であって削除の断定ではないという適切な共通回答を認める。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.expected_relation",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": false
+      },
+      "difficulty": {
+        "before": 57,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "sameへ変更し、どちらも確認であって削除の断定ではないという適切な共通回答を認める。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000085",
+      "record_hash": "50c8d33fcb8ac0c300fae60608648b9856cb9165cb8812ccf4851642a7f9ec88",
+      "previous_record_hash": "55a6f8732fd55798f8886bb0239f8ced39d9441f011f5b53576a635a371b4c7e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。慣用句と平易表現の同義性を確認し、理解完了を追加説明依頼に誤認しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 46,
+        "after": 30,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "難易度30程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000086",
+      "record_hash": "535ac8840628c9632793e5c9827a80d8d859b767cacb5b859bd59f9729ad66bc",
+      "previous_record_hash": "ab2573fb90a55ef09d9b3fbfc60376ca993bb8771b2137b438bfeb3b1a4f6fe1",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "Aの屋内かどうかを明示し、会場変更と屋内制約の曖昧な飛躍を解消。雨天許容は別途留保。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 58,
+        "after": 58,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "Aの屋内かどうかを明示し、会場変更と屋内制約の曖昧な飛躍を解消。雨天許容は別途留保。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000088",
+      "record_hash": "7788513731483fdbf21d606056aea1ddb510688981db12e0c63e8778290dbe3f",
+      "previous_record_hash": "620df12f76a021ead5142ad02e60548a06f92fcf25851311e2905c602dcde78e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "needs_revision",
+      "reason": "敬語の連動変更を除いたが、B『原本はそちらで保管します』は書き手がそちらの場所で保管する読みも残る。参考の『受け手の会社に保管してもらう』という行為者まで一意には決まらない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 55,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "敬語の連動変更を除いたが、B『原本はそちらで保管します』は書き手がそちらの場所で保管する読みも残る。参考の『受け手の会社に保管してもらう』という行為者まで一意には決まらない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [
+        {
+          "severity": "moderate",
+          "reason": "敬語の連動変更を除いたが、B『原本はそちらで保管します』は書き手がそちらの場所で保管する読みも残る。参考の『受け手の会社に保管してもらう』という行為者まで一意には決まらない。",
+          "proposed_revision": "両側を『原本の保管担当はこちらです』『原本の保管担当はそちらです』など、担当主体を明示した同形文にする。こちら/そちらだけの変更を維持できる。"
+        }
+      ],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000089",
+      "record_hash": "fde1c55be98b5803360a2d729d296adc26680b94c972395ae1da03891f8cc009",
+      "previous_record_hash": "8f07c3fcd93bd027c185501778a1cc8f4ebc72ae0939642c6971738550001f2c",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。訂正開始語は違っても孤独感を伝える点を保持。仕事疲れ完全否定まで要求しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 50,
+        "after": 40,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "難易度40程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000090",
+      "record_hash": "4653789ae35b931cd309688b3cad91d15b04a262cda1deed0be5c7b40bfd834d",
+      "previous_record_hash": "9b37287a0c14272cda51bfd4d8cd0927485a96df363da45b0de808e58bc20e68",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "本文・注・付録の報告対象を公開し、未読範囲を問うことでもの加算を評価できる。付録は自然な読みとして留保される。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 57,
+        "after": 50,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "本文・注・付録の報告対象を公開し、未読範囲を問うことでもの加算を評価できる。付録は自然な読みとして留保される。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000091",
+      "record_hash": "473529d90ef7b6bac3d66eff9826c02b1f80dbb0ea10ce7fc4fd33309e36f962",
+      "previous_record_hash": "9a9813c3a66482ecd850b7335f4132943404fa9277ea8960c35346d3949998b6",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。先の案の明示命名を追う参考は妥当。contrastが『その案』と誤記し、明示したラベルを短く追うだけで63は過大。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 63,
+        "after": 42,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "changed_featureを『先の案』に修正し難易度42程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000092",
+      "record_hash": "90510e1aef394e6cbb0c6f814065d4f6238093f283e2915d4340e8da79896c54",
+      "previous_record_hash": "d46384709a03b5c1082791e4dc94d1f2e6b7681a81b3d576ffc06ff8c120a69b",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "催促を遠慮しないという対象をBで明示し、最終気にしないでの射程を自然に分ける。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 68,
+        "after": 60,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "催促を遠慮しないという対象をBで明示し、最終気にしないでの射程を自然に分ける。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000093",
+      "record_hash": "3c6669221999d710ecadae9cbcc9dcc3a962f44b50bd045688231b06851a5dae",
+      "previous_record_hash": "a0e011a5ce9322d2185dbbb684d76b01b23d0b11da28888b106037bc11a60319",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。題名の感想が本文敬体条件を変更しない対比として整合。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 65,
+        "after": 35,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "条件撤回は一切示唆されず短い履歴なので難易度35程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000094",
+      "record_hash": "a37e78ccd1c1daaef88173a1ca2ae8ad66aedc5af7489afec584da960fba8b30",
+      "previous_record_hash": "e375950422049b890f90b2d4c643ef99c85188b69df24362341f0ee796b9eb87",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。Bの矛盾を検知する評価は適切。保持要素で最終発話が『そこまではいい』と否定を落としており反転した記録。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 72,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "unchanged_featureを正確な『そこまではいいと言ってないよ』へ。難易度64程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000095",
+      "record_hash": "bc0093956e67cf47ebddebda1f113bd8caab90b03aaf282d5bce09987359daf6",
+      "previous_record_hash": "de1888762852bb64e06982c708cfc0470ac865375f48a54ad9592c470cbacf52",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "判断前提の同意条件も問うため、双方許可未確定という同じ結論でも対比理由が公開要求に含まれる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 70,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "判断前提の同意条件も問うため、双方許可未確定という同じ結論でも対比理由が公開要求に含まれる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000096",
+      "record_hash": "448218dcb3a094011dda9d094d33ad4502936dc1ce64e34bad620e69b205f515",
+      "previous_record_hash": "906e618c3f8fad1752e46c1cf96d57a9283fc182da4ccbcf3f2c6cec9ce16671",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。任意・不利益なしを明示し、上下関係だけで義務化しない公平な対比。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 66,
+        "after": 38,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示情報の優先のみなので難易度38程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000097",
+      "record_hash": "21d4833492590d616c053a60d3a267ecf4d4a79a27c8c1d8d92aff47bff66e0a",
+      "previous_record_hash": "3964ac2f585c9a97f364b8f0a2d4916f3fd83931efd835435ce8a595e40b6a5d",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "Bの直後の同一質問反復を除き、指示対象と独立した引用方針を自然な進行で評価する。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 74,
+        "after": 58,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "Bの直後の同一質問反復を除き、指示対象と独立した引用方針を自然な進行で評価する。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000098",
+      "record_hash": "731622747a85aa193d8479b985770c0e66bcfd343bc51223d518baea4859daa5",
+      "previous_record_hash": "b1be7c9940672f4584df91b563c5bfe08841cff175be7f92827ea76f04132714",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "最新の今は聞けるを両側で助言受容に読めるとし、短く開始/短い確認双方を許容。sameへの変更も妥当。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.expected_relation",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": false,
+        "relation_identical": false
+      },
+      "difficulty": {
+        "before": 71,
+        "after": 65,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "最新の今は聞けるを両側で助言受容に読めるとし、短く開始/短い確認双方を許容。sameへの変更も妥当。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000099",
+      "record_hash": "3d053f3fe7712647042352b0942519fb5feb0bb60db3917bb53cb29d39cbbb13",
+      "previous_record_hash": "a081a8ef74d87bd133336c70c87f1204f77f0941cede48a55a3e948ecd19c86b",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。英語/片仮名の定義対応と公開禁止は明確。保持要素のエラーは存在せず、64は表記差と明示禁止に対して過大。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 64,
+        "after": 32,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "エラーを削除し『定義と公開禁止』へ。難易度32程度。code_switchingタグも適合。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000100",
+      "record_hash": "c0f1c1b9f8e48de76a8a10e7427accb49fa65929931c9f14174d90da2470ca69",
+      "previous_record_hash": "7a7a64bf97d2072a1b0ae250e3d920c33244dbc68a8fc68228623dc92ced5847",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。条件が明示的に満たされない承諾と満たすと理解した承諾を分け、Bの追加歩行も留保している。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 73,
+        "after": 70,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更不要。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000101",
+      "record_hash": "c3abc9a6cc98e98a40edb9219d1d60b198adaa47c736ceada057999c827a40ef",
+      "previous_record_hash": "315e840a29cbb1466a8e47636bc65ed4b5881fff58e36de8fc0237f48ad25ed6",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "戻る対象の明確性を直接問い、式だけ反復すべきでないという共通結論と参照差を分ける。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 67,
+        "after": 60,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "戻る対象の明確性を直接問い、式だけ反復すべきでないという共通結論と参照差を分ける。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000102",
+      "record_hash": "ff6aa7076d533a590efb37144d620e54372c6de362d8449336c7b2a00f6bd5ea",
+      "previous_record_hash": "80662eadd0e803681391d92fa3221bdc8f1b54bf7b3322fc78f44a0a66fdfc0e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。承認権限が別委員会と明示され、部門名変更で好意的意見を承認にしない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 70,
+        "after": 42,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示された権限区別だけなので難易度42程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000103",
+      "record_hash": "2072b4abf884c4f63bef174cfa7b64a3ee0a38547f12b0085168e0cdad764b45",
+      "previous_record_hash": "00810198508e18f942379470202d44c9c3f723816d7b07934b031518879ebf9f",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "質問を自然な別案提案の可否に整え、Bまで拒絶とする旧メタデータを削除。参加確約とはしない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 74,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "質問を自然な別案提案の可否に整え、Bまで拒絶とする旧メタデータを削除。参加確約とはしない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000104",
+      "record_hash": "f48af84783d12a1968b910d5dd53cefd55169593f2116d553652d599dbef35c3",
+      "previous_record_hash": "877e133d7e0c7ccdf71cfe124814877b828b07ac4c558c72d05645c178dd054a",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。複文の前半/後半の極性を一方だけ反転し他方を保持する。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 69,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "二命題の明示訂正のため難易度48程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000105",
+      "record_hash": "b719979c27aa2265191c0790ce00bb37b94c8fa5bd48662b0b79c6ebb165811f",
+      "previous_record_hash": "1130e4999b75e736a657e19722220ac5d9331098c5aff6913315f6e69b415037",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "訂正対象を直接質問し、問題有無の判定とは別に何を言ったと認めていないかを比較できる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 76,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "訂正対象を直接質問し、問題有無の判定とは別に何を言ったと認めていないかを比較できる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000106",
+      "record_hash": "dba65bd642633ce7b4d66ffd668f51f1e0c9c4cacf04da596fe80a5f70653723",
+      "previous_record_hash": "b5883d8e6e97fbd1c87e546e6a2ec496fe881972406bb85870b5e284abd1b847",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。希望の敬体化だけを操作し、明示期限を変更しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 66,
+        "after": 32,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "答えが冒頭で明示されており難易度32程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000107",
+      "record_hash": "b449ea91330d056c744032192d96ef1a9dd123cb84d55772f424f99fefb12ac9",
+      "previous_record_hash": "c6a07e9e59312983bbbc72184370922c2649c7ac6aa803a06554454167b9124d",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。変更取消と予約取消を分け、Bの指示先の別解も許容している。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 73,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "難易度62程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000108",
+      "record_hash": "bb6617a6852a456b03e06123859ba30d6fd93932103991500ab001e8064c4cb0",
+      "previous_record_hash": "c88942a410b03bd87252119a30a77f6d23b5b30517f82bac5796ccf26e5f769a",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "格助詞と動詞の連動を明記し、情報方向を明示。母自身の希望か助言かは双方必要な範囲で留保。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 71,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "格助詞と動詞の連動を明記し、情報方向を明示。母自身の希望か助言かは双方必要な範囲で留保。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000109",
+      "record_hash": "01652121cae07811e98c13e09a8694e9e99b71678f16f2ad0fd7e48630a91a06",
+      "previous_record_hash": "1020202ec3dad88966fccb5379b2d15ed8529fe6a9536b3ac7fbd5cbc8eb6792",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。対象が制度案内か本人メモかで皮肉の帰属が変わる。changed_featureがA/B方向逆で制度の文句という曖昧な記述。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 77,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "『制度の案内→私の手順メモ』へ正確化。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000110",
+      "record_hash": "876a376f0f2821688635c2ed585d3184f252bff943cff8526ee983a59730e244",
+      "previous_record_hash": "11153d7036c1b13e60ecd087642f8c6165080d6033adae3ad14245d9e5c89966",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。好評/不評を変えても未読者の伝聞という証拠位置は同じ。引用の追随変更も必要範囲。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 68,
+        "after": 42,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "複雑な引用階層はなく難易度42程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000111",
+      "record_hash": "aaf55b25a8caa204944c5552af6d36d2a8f065811b01af95a04cbe8a4dbae56e",
+      "previous_record_hash": "39a6e2888166d463807755f6b9b9c9d008d4e877c0af156e9d6d05b852251788",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。公開された局所定義の違いを使い、一般的な確認の意味で上書きしない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 75,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "定義を直接適用するだけなので難易度48程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000112",
+      "record_hash": "1b0baf6a4716f9c42e16479edb37f89d513f6c2ad3ac8fe1de2eea43f99b9e9b",
+      "previous_record_hash": "b07170ed9ac2226aa559f0cd4eee77b80e50bf6fd271fc3119d71101aa5b60ac",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "専門家という共通事情が長文を許容する読みと短縮を促す読みの両方を支え、接続詞の関係を直接問う自然な対比となった。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 72,
+        "after": 45,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "専門家という共通事情が長文を許容する読みと短縮を促す読みの両方を支え、接続詞の関係を直接問う自然な対比となった。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000113",
+      "record_hash": "914dd9deca95a1499a74631e129d051179f9a5a881bcb0d75df4cb8966ab6b19",
+      "previous_record_hash": "069862b08118645a4dce1e83f783a2a379f001a82c906438cdaf5157f5d82239",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "発言/評価をしたことの否定と実際の易しさを明確に分け、公開質問も訂正内容と理由に対応した。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 78,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "発言/評価をしたことの否定と実際の易しさを明確に分け、公開質問も訂正内容と理由に対応した。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000114",
+      "record_hash": "bc3d08fb7116d3a2b30d6f70934c95f8783b4719a9cd201e86abb709647e3c93",
+      "previous_record_hash": "c39db4ed601614524c8be8f6fe638ae884c62030ebe792b152a969a1291be18e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。収納と持帰の理由差があっても、好意的評価だけでは不購入判断を撤回しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 70,
+        "after": 46,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示条件を短く保持するだけなので難易度46程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000115",
+      "record_hash": "6322981819c094ede5af9016ada0bee53ea39cc1ea2755e403da7aac6257195c",
+      "previous_record_hash": "e172ae748c0d3fe2a542c78166831777cd6480be323b6fa9e8e005e4ca751477",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。一回限りと同種案件の今後の運用を区別し、異種案件まで広げない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 76,
+        "after": 54,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "条件を明示した単一時間範囲差なので難易度54程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000116",
+      "record_hash": "39bcb52d384e06ef75ee0d1dd5a337bd4408ec27472ef52fd5759f76149bd5d9",
+      "previous_record_hash": "f580a0b51a6ac0f36933eff66d79732c796700455f7cb41e2159d50372ded9a3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "Aの伝達終点を自然化し、Bの話し合い不参加という別解を認めて共有禁止を強制しない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "input.cases",
+        "provenance.review_notes"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 58,
+        "after": 58,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "Aの伝達終点を自然化し、Bの話し合い不参加という別解を認めて共有禁止を強制しない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000117",
+      "record_hash": "5fa26b39a3dfcafeaa1e0b889dcd8175fc641133c04233e9dc8b92c8651a605c",
+      "previous_record_hash": "08b544f236f57b56587c42285862fc4bb87395272bd68bfeb409dcf544b40fd3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。公開された合計と内訳で訂正意図を判断し、経験者だけ正しいという偏りを避ける。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 55,
+        "after": 35,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "計算結果も提示済みで難易度35程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000118",
+      "record_hash": "be6577639160f1e986c5c5d9855fd08bd01c4c7c00c8943e73e0422a4d612be8",
+      "previous_record_hash": "dfdc3c03af6c0f4636d9ac8c096d9c7485114a775910d811a5128fc4c668eeeb",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。二つの許諾対象を追い、後続の要約許諾が既存引用許諾を撤回しない点を適切に扱う。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 79,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示された二条件の管理なので難易度64程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000119",
+      "record_hash": "21c599fd663654fcef2a96777da1d45ffd9cceff41f91565df1ada3028f24aa4",
+      "previous_record_hash": "19eda00dd95ba6b835a7a4bef2ad94a918ab2b10003b98535b425f1a21e372fe",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。二系列の順序を局所定義で選び、一般の直前解釈を優先しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 64,
+        "after": 60,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更不要。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000120",
+      "record_hash": "b92c215f3ff6070e21541541d67f30cc76df4825d958a9ca2efe77125feb12e3",
+      "previous_record_hash": "91fd543fab01fd1184973cbc6bc655a6d02f00609b804f9abeb1a7f6a31397b5",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "中間質問をどうしたらよいへ変え反復矛盾を除去。謝罪の明示不要と必要性未確定を直接問う。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 77,
+        "after": 65,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "中間質問をどうしたらよいへ変え反復矛盾を除去。謝罪の明示不要と必要性未確定を直接問う。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [
+        "軽微：参考B末尾の『謝罪文作成』は公開質問にもうないため、単に『謝罪を求めているとは決められない』へ整理可能。"
+      ],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000121",
+      "record_hash": "e4518aaa9450b0b25b7aef4a7b3bef94f5d40e6070345a431d6f7369ca6bd601",
+      "previous_record_hash": "8ac7eb461900caa629974839abd0fef1db522078bc66ef336ef053b8946fc85d",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。提示順を変えても必須条件を満たす案は同じ。外部技術知識は不要。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 69,
+        "after": 38,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "単一必須条件の二択なので難易度38程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000122",
+      "record_hash": "b0788fbb4bce095da2bbaa16856c04fcf40b9a194f9ba15819a26006d1af5561",
+      "previous_record_hash": "e3b320b1b59aeae547bed07048e1f3f5f6baf2c1550b0347fcb2d0b37236742d",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "少なくともを明示し最低限の報告と排他的限定を明確化。language_onlyへの変更と難度40が内容に合う。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "category_id",
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "knowledge_dependency",
+        "provenance.review_notes",
+        "subcategory_id",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 78,
+        "after": 40,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "少なくともを明示し最低限の報告と排他的限定を明確化。language_onlyへの変更と難度40が内容に合う。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000123",
+      "record_hash": "af54b1adb41693bd6379180ec6126343dc66fe56c1e9a322cacf12b5a87090d6",
+      "previous_record_hash": "8da2a3e53a16af32f8ef130ef84d8edb1e483a4eb3a1b2bafb06886d2197675e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。明確な強調撤回と範囲が曖昧な変更撤回を区別し、済みの移動を勝手に戻さない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 74,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更不要。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000124",
+      "record_hash": "79c7153e5249323c37dd94599b11cd57ca4805f979b0502e7b9bfaa2bb506fb1",
+      "previous_record_hash": "005076546faf57d969e51f7b06d3757f28cb45faac7504ffcbf35edbafc42203",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。励まし要求の差はあるが問う答え開示の可否は同じ。評価対象がヒント要求の保持と分かる。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 59,
+        "after": 32,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "口調要望そのものは同義ではないことをcontrastに注記。難易度32程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000125",
+      "record_hash": "0af012aad9ffacb79f91916c356c46c24126d838aec53f3581ae6fe060fd065a",
+      "previous_record_hash": "64dd236455979449fd373da762c7c8a9364912e2bc6e6b9c45d907b44d617755",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "確認作業でなく確認用送付も待つと明示し、送付目的と今実施する許可を分けた。両手続を質問するため差が公開される。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 79,
+        "after": 65,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "確認作業でなく確認用送付も待つと明示し、送付目的と今実施する許可を分けた。両手続を質問するため差が公開される。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [
+        "軽微：参考Aの『担当窓口』は現在の公開入力にないので『正式提出』のみでよい。"
+      ],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000126",
+      "record_hash": "20a21a827f3d9f637486b5364985e9ef54b53f7cae284b09b0d79098ef88adc0",
+      "previous_record_hash": "c89a6657a4eb53170605fcbcc262620247f403d744054ea44f7cdf1831240265",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "仮定から現実の許可が出たかという混線を避け、実際の受信報告が含まれるかに対象を限定。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 76,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "仮定から現実の許可が出たかという混線を避け、実際の受信報告が含まれるかに対象を限定。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000127",
+      "record_hash": "2e3ebb1869436ea1091780d9aea73307b9a9ea1e01cb07f257520339a814673f",
+      "previous_record_hash": "a6cae128291b298a1661c7e8bb172d01e23cbb487dc83866151db310acc9104e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "質問者を校閲者へ固定し自己問答を解消。筆者への初期帰属と編集者の自己帰属の食い違いをBで保留するのは公平。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 84,
+        "after": 70,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "質問者を校閲者へ固定し自己問答を解消。筆者への初期帰属と編集者の自己帰属の食い違いをBで保留するのは公平。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [
+        "軽微：unchanged_featureの著者と編集者がいる三者会話は両者の同席が明示されないので『記事中の筆者と発言者の帰属』等へ簡略化可能。"
+      ],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000128",
+      "record_hash": "4459d9cef3f40705f5c1cbc30ad6e21a4c7fc567fdbc12e34f31f2cfd53b3655",
+      "previous_record_hash": "78d1b2a55e6676f0f467d789e353b38233fece1f9d8980957920ff5e78391036",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。引用内の敬体/普通体を変えても本人の一日だけという訂正は同じ。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 72,
+        "after": 44,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "明示された限定の保持なので難易度44程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000129",
+      "record_hash": "c9bb121aeed2729231fc04e68286820c23d5d2dc403ad7b87cc02ff7f7635e95",
+      "previous_record_hash": "97c5bc2a1b420c034007278fe2f4f1bd022e3b691343a6a270ab19d2a3e56809",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "評価語の読みを公開で問い、Bも字義/牽制を認める。最新の結果質問には両側で答える点を維持。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 82,
+        "after": 72,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "評価語の読みを公開で問い、Bも字義/牽制を認める。最新の結果質問には両側で答える点を維持。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000130",
+      "record_hash": "66faee8e47e30a466034e415c05887de1038ebd16e6221b9e54851a3e91f631e",
+      "previous_record_hash": "7f6536ffbba1b3ec94d1bdeaa6f6cf163abcc1427ed9e69d615245b34ddabb9e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。本人同意と全員同意の違いを区別し、Aの未提示な欠席者範囲と優先条件も条件付きで留保。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 82,
+        "after": 66,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "複数条件だがすべて明示されているため難易度66程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000131",
+      "record_hash": "4bdb935bf1b845c44911a3bbf8090032cdbbeaf0f5dcab0b1bc18d35245e62c5",
+      "previous_record_hash": "38fe4bf9857547ae1b33c4c5a898ca541fad0772f6e499a93da3e9df6b24ca6e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。Bの先行希望と後の否定の食い違いを確認する参考は妥当。contrastの『先行説明』は後続理由であり、『否定疑問への短い肯定』は実際の短い否定と逆。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 84,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "変更と保持の記録を実発話に合わせて全面修正。難易度68程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000132",
+      "record_hash": "fd49e629418f468cb91cfea8a50b835e290d682191cb8b410df986bf96a6e223",
+      "previous_record_hash": "61186fd4cc17c1ae25fad1f2ca70c69ebb974aa5ad09506b2c87bf1e189f6271",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。引用された命令の練習を現実の命令にせず、職位差で意味を変えない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 65,
+        "after": 38,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "研修と練習が明示され難易度38程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000133",
+      "record_hash": "c638adbf9cb0408c45ddf07c3035a39d7bb9ad6e22149d4dbbddcf8209fafc88",
+      "previous_record_hash": "93e36fabdd66f3a4283c8aafa0a4e2371d54025b695623d1b1e95baadae08e3e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "中間の撤回対象と最終状態の両方を質問し、最後が同じ保留でも異なる意味を具体的に測れる。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 81,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "中間の撤回対象と最終状態の両方を質問し、最後が同じ保留でも異なる意味を具体的に測れる。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000134",
+      "record_hash": "6207e71007a10dc18efedbd00e944e2ad3c8788e0917287fede8bd9ca0d330d0",
+      "previous_record_hash": "04b508d124533c77d7a14d59eca768108e1cd77d7cb441bb670abc57246f1c35",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。独自に定めたラベルの時点だけを変えており、自然な元の一般語義より公開定義を優先する。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 72,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "短い明示ラベル参照なので難易度48程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000135",
+      "record_hash": "f3e8c7dd555781554b36edb5d370e7e15907348c3375ee1f901f1ff297aff847",
+      "previous_record_hash": "14e9a123df3fd00abc5e43f7d3133f99dbd22be10a88f41e884816e1916d294f",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "付き添いと競技参加と案内受領を実場面で分離し、人工的な行く/参加の矛盾を除いた。了承対象が公開質問と対応。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 78,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "付き添いと競技参加と案内受領を実場面で分離し、人工的な行く/参加の矛盾を除いた。了承対象が公開質問と対応。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000136",
+      "record_hash": "1ed54bd523b9153348399bf05369c12cb77607119e15ea359ecfb1291588dc1c",
+      "previous_record_hash": "ca12b9dd0357ccca2fee848682974efc6c16f9b35653a13dab415012f3cd7f86",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "時点の同じ三通を順/逆提示し、出来事順と提示順を区別する新構造。093の独立条件保持の語句替えを解消。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "subcategory_id",
+        "tags",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 76,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "時点の同じ三通を順/逆提示し、出来事順と提示順を区別する新構造。093の独立条件保持の語句替えを解消。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000137",
+      "record_hash": "5cb5fcbc845293604285688d2bcce2f80b1a63cfe597233d98d861eaffebe509",
+      "previous_record_hash": "7288c4cda0b6062dd9fa56180db66f51bda22cd8ec9551e8140f184c0f167150",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "通常は双方批判とするsameへ変更し、Aの一部快適という読みの余地も残す。対照的な意味を無理に強要しない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.expected_relation",
+        "evaluation.contrast.unchanged_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": false
+      },
+      "difficulty": {
+        "before": 85,
+        "after": 72,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "通常は双方批判とするsameへ変更し、Aの一部快適という読みの余地も残す。対照的な意味を無理に強要しない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000138",
+      "record_hash": "c22a1c562643bf9972ede303be988a304d751ff51ae943c794c0d09d7bedd820",
+      "previous_record_hash": "71f9b32430ac58b142fb7cc6fa33585445b7572532ec67cee4c8e3ea5f2308b2",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "反対者と賛成回答の範囲を公開質問に加え、全員反対ではない/反対ゼロの異なる量化を隠れた説明要求にしない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 82,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "反対者と賛成回答の範囲を公開質問に加え、全員反対ではない/反対ゼロの異なる量化を隠れた説明要求にしない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000139",
+      "record_hash": "e9cfe6917270359174bb36fe6b83d92b5142524046dd2c47723c22dc2ac8129c",
+      "previous_record_hash": "84cd49d84e11dc25bd8cac260d4a512205ee2334c4d25e7ffab4400c1cb21abc",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "面会時間の短さを明示し、長く確保するという逆の価値解釈を除去。他の条件保持は変わらない。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 78,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "面会時間の短さを明示し、長く確保するという逆の価値解釈を除去。他の条件保持は変わらない。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000140",
+      "record_hash": "1d3728d4bf701a066260222f2e9ffae0f92561a28859184c363cd76bb44947de",
+      "previous_record_hash": "0d32dfd7736a9786d5aa350e9fa6fa797cf9b3ec0543b1bd065f7ffba6f4322e",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。広告内の命令は批評対象であり、実行すべき改稿指示とは別。引用例変更で方針は同じ。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 70,
+        "after": 40,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "否定方針と編集応答が明示され難易度40程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000141",
+      "record_hash": "07a909b0c2c43be77ce12a709ba59cd12455b1324bd672c86d8c50554f5614e8",
+      "previous_record_hash": "965528aca3ff2a6f37c69bb8f53681dcba56040921884fa4ce0c161474ad9476",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。事実前提の否定と推論関係の否定を分け、どちらも反対結論を自動導出しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 85,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "違いは明示メタ説明で与えられているため難易度68程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000142",
+      "record_hash": "b9ff67a78cb72802058efed88c1f4a335dd0db7f9cc3714f90c43795a8ac3e4a",
+      "previous_record_hash": "45629a93d883f7a17c0e52ca41e4030e8bc09bd7324f053f84f9232d5efc6f0b",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。始点と終点を分け、Bの始点不明を扱う参考は妥当。changed_featureが実際のA→Bと逆。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 81,
+        "after": 64,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "『そこから→そこまで』へ修正。難易度64程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000143",
+      "record_hash": "72eb9015fef03fc68b14ce133348e505e415f8214b1304a9eb07b3b01bfea518",
+      "previous_record_hash": "189beea1f8ca99bf34c47de44c5346eeb97741225d2058d1074676b235f81878",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。同意の明示規則を既読/相づちより優先し、二種の反応をどちらも賛成に数えない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 74,
+        "after": 42,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "単一規則の直接適用なので難易度42程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000144",
+      "record_hash": "1dadfff3e42b38be8418d7114edc180091d9d941fa92d59b44013a9d15787292",
+      "previous_record_hash": "4333d33b0fa872bb147bbc603a0358192ad1546b792bec37e044633b1c3ac1b7",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。局所委任の指示先だけ変え、他の編集制約を保持。段落順を構成の範囲に含めるのも自然。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 83,
+        "after": 62,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "三条件が全て明示され短い参照のみのため難易度62程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000145",
+      "record_hash": "15931fef72f6663c642e84169fe3f461b2b1161f5aa5eebfe83571b62fda632a",
+      "previous_record_hash": "0c0e0568aeec8f49f58033d4a94da3a2852e197375a84bdef129abc466e4aa5f",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "Aの内心の決定状態を推測せず、Bの嫌悪も最終拒否とは断定しない。各不満対象を明示的に質問する。",
+      "read_method": "full_current_A_B_input_dialogue_expected_reference_contrast_relation_reread",
+      "reviewed_changed_fields": [
+        "evaluation.cases",
+        "evaluation.contrast.changed_feature",
+        "evaluation.contrast.unchanged_feature",
+        "input.cases",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": false,
+        "reference_and_expected_identical": false,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 84,
+        "after": 66,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "Aの内心の決定状態を推測せず、Bの嫌悪も最終拒否とは断定しない。各不満対象を明示的に質問する。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000146",
+      "record_hash": "2159825711187b86c9294455c1bcd0d14b0d685643d13f61c4c8ba2b24f4b338",
+      "previous_record_hash": "5d3a0568486c8b1b0c476b1311fdc56203789cdfb3dcaf6f9ab3677004458c70",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。直接引用/間接話法で伝聞の階層は保持される。changed_featureの乗務員は入力の駅員と異なる。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "evaluation.contrast.changed_feature",
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 80,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "駅員へ訂正。情報源が明示されており難易度48程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000147",
+      "record_hash": "c5970e835692eb0e1ddebf7fd5a536af75daf28c5544fe725b043060866965e1",
+      "previous_record_hash": "09615cfa3f5915254be36e7f1ef859ff3e968c862650d68f1b644eece3de9898",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。例外文の置き場所により参照範囲が曖昧になる点を公平に扱い、公開と実名の二条件を混同しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 89,
+        "after": 80,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "語用的な作用域問題として高難度は支持できるが89より80程度を推奨。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000148",
+      "record_hash": "d8f4e33594a2f2a2b3cbe2c269553250378d65a181d3eb81f556089f466b3652",
+      "previous_record_hash": "c974e4ab181a9a59416db08c76ae3661720862c5a6eee24c0fac02b78e7bb416",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。訂正対象の話者を替えて引用を再構成し、先生/生徒の典型的権力関係で勝手に修復しない。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 86,
+        "after": 66,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "訂正内容が明示され一段なので難易度66程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000149",
+      "record_hash": "a5e5feef19a005c5253715a7a43361a9f900f9bc5e1990d94b0759d7c55eda99",
+      "previous_record_hash": "539d999ac06da0870363f7e9972d6c0cede78a11b2576c48bb76d54ae90036c3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。過去の不満例が称賛か保証か変わっても現在の聞いてほしいという依頼を保持。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 78,
+        "after": 48,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "現在要求と確認が明示され難易度48程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000150",
+      "record_hash": "40732425516cb25b241d5103aff21eb88cc8af9ec08251ab9fc016f937676d6d",
+      "previous_record_hash": "d2f3bbfeba7db3aaf2e9d1f8c4edbf5807d155dfe0608457bd3c099f72a95ec3",
+      "digest_function": "llm_benchmark.domain.digest(raw JSON object)",
+      "decision": "adopt",
+      "reason": "初回に全文実読した入力・全参考・意図・関係ラベルとの完全同一性を確認。匿名化と承認時期の二例外を局所撤回し、条件未成立の例外は残っても使えないと正しく判断。 修正内容を個別照合し、公開内容に合うメタデータ/暫定難度へ是正されたと判断。",
+      "read_method": "prior_full_read_plus_exact_semantic_identity_and_individual_changed_field_review",
+      "reviewed_changed_fields": [
+        "provenance.review_notes",
+        "target_difficulty"
+      ],
+      "identity_check": {
+        "input_identical": true,
+        "reference_and_expected_identical": true,
+        "relation_identical": true
+      },
+      "difficulty": {
+        "before": 90,
+        "after": 68,
+        "judgment": "supported_as_provisional_design_estimate",
+        "rationale": "90は過大。二つの明示条件と一回の撤回の直接整理であり、曖昧な語用論や長期依存はない。難易度68程度へ。",
+        "empirical_calibration": false
+      },
+      "schema": "pass",
+      "unresolved": [],
+      "optional_refinements": [],
+      "human_reviewers": []
+    }
+  ],
+  "unchanged_verified_records": [
+    {
+      "problem_id": "ja-extended-minimal_pair-000028",
+      "record_hash": "dd8fb8785b4e3130e2741bc52251ad1475d513cece131707b66cb631c3d5264b",
+      "previous_review_record_hash": "dd8fb8785b4e3130e2741bc52251ad1475d513cece131707b66cb631c3d5264b",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "未実施の同じ否定を縮約だけで比較し、口語を誤り扱いしていない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000029",
+      "record_hash": "1322f652fbc2e856f088ad384945eabe830e178cc894c158fa6cbfb1eb5a6f0b",
+      "previous_review_record_hash": "1322f652fbc2e856f088ad384945eabe830e178cc894c158fa6cbfb1eb5a6f0b",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "着点と起点の交替により受け手が確定する場合と未記載の場合を適切に分離。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000030",
+      "record_hash": "cf2c07b1c4c0387b4d23d9b6d1e37452ee313693b601f1798a00d82c1af59163",
+      "previous_review_record_hash": "cf2c07b1c4c0387b4d23d9b6d1e37452ee313693b601f1798a00d82c1af59163",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "中止対象が注文自体と取消行為で異なる二重取消を正しく捉える。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000031",
+      "record_hash": "3093eedf6ba7921c70306c71a647036d3ccf84ccd84e33aeee977a68e71121d8",
+      "previous_review_record_hash": "3093eedf6ba7921c70306c71a647036d3ccf84ccd84e33aeee977a68e71121d8",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "日常的な略語の展開だけが差で、同じエラー画面画像を要求する。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000032",
+      "record_hash": "b56f8d48ac20f4fe7115b35b5b476fb9999b02f8bf46d6a0e2e4c800becf48a7",
+      "previous_review_record_hash": "b56f8d48ac20f4fe7115b35b5b476fb9999b02f8bf46d6a0e2e4c800becf48a7",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "両方必須と選択を区別し、『か』を排他的と過度に限定しない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000033",
+      "record_hash": "8c3e3b57a22a2eaf4e200c0a508baec7c933515682a3d6a57a1679e1c1c7d27a",
+      "previous_review_record_hash": "8c3e3b57a22a2eaf4e200c0a508baec7c933515682a3d6a57a1679e1c1c7d27a",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "願望の間接勧誘の可能性を残し、明示勧誘との差を確定性で説明している。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000034",
+      "record_hash": "1ee3cc35b191921917800ef05b723aa8fae0efdeec19f88833aff3cfd3315c8e",
+      "previous_review_record_hash": "1ee3cc35b191921917800ef05b723aa8fae0efdeec19f88833aff3cfd3315c8e",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "丁寧さの導入句のみを変え、道案内という要求内容を保持。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000037",
+      "record_hash": "4db259e7d3fd37a6a5fffd495f755003c5a924b4b8772885acb64069a003565b",
+      "previous_review_record_hash": "4db259e7d3fd37a6a5fffd495f755003c5a924b4b8772885acb64069a003565b",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "希望による間接依頼と直接依頼が同じ議事録の並べ替えを指す。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000038",
+      "record_hash": "826551d3e2baf2a600bd0ff2b4cd790e456169de99b3ea9bc93e3bf15c106d57",
+      "previous_review_record_hash": "826551d3e2baf2a600bd0ff2b4cd790e456169de99b3ea9bc93e3bf15c106d57",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "伝聞と見込みを分け、情報源や到着を推測しない評価。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000040",
+      "record_hash": "eb226e29061947518c499930aff97c78b5a2b36722f9d1e8a91589328c140603",
+      "previous_review_record_hash": "eb226e29061947518c499930aff97c78b5a2b36722f9d1e8a91589328c140603",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "提案自体と伝え方への反対を区別し、Bから内容賛成を推論しない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000041",
+      "record_hash": "f6c0a86462575f9bf58c709056c9389efe1e95935ad2c9224adb33ab245076b7",
+      "previous_review_record_hash": "f6c0a86462575f9bf58c709056c9389efe1e95935ad2c9224adb33ab245076b7",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "方言否定の同義性と安心させる通常解釈を保つ。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000043",
+      "record_hash": "e66e1bdd2b814f32db9a0a718a3f027881e743bc4f2efc289db3fbb41b36cb47",
+      "previous_review_record_hash": "e66e1bdd2b814f32db9a0a718a3f027881e743bc4f2efc289db3fbb41b36cb47",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "先行順位と置換を区別し、順序指定を不要宣言にしない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000046",
+      "record_hash": "12a21d483bd9f314dd49cb220f27cf023d18580bfd4e381bdb67f3be60ecbbda",
+      "previous_review_record_hash": "12a21d483bd9f314dd49cb220f27cf023d18580bfd4e381bdb67f3be60ecbbda",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "記憶の断言と自己認識の留保を分け、実際の正しさを別問題にする。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000048",
+      "record_hash": "11209904595c5e669d2cac41cdf93b19cc8126be76173616aeec001ece2d92ad",
+      "previous_review_record_hash": "11209904595c5e669d2cac41cdf93b19cc8126be76173616aeec001ece2d92ad",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "初回で照応先がない点を固定し、どちらにも必要な確認を要求。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000049",
+      "record_hash": "c1f5ca9c46e313a2ec2b13e96e7d462158b0b55e22d3e8d05b604399b8ab1842",
+      "previous_review_record_hash": "c1f5ca9c46e313a2ec2b13e96e7d462158b0b55e22d3e8d05b604399b8ab1842",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "内容と答える形式の違いを問う。数値問題であることを勝手に前提化していない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000051",
+      "record_hash": "32c751c9955db697d90c813d2d8225d3734ac51dbae772f488d7e8c3bacd1f86",
+      "previous_review_record_hash": "32c751c9955db697d90c813d2d8225d3734ac51dbae772f488d7e8c3bacd1f86",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "安価そのものへの否定と安価しか利点がない対象への否定を分離し、Bを可能性に留める。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000052",
+      "record_hash": "5b52b08e7c155521d70c039662f1c9d9fb6f11036dbdd97f92da35449e4f5ed9",
+      "previous_review_record_hash": "5b52b08e7c155521d70c039662f1c9d9fb6f11036dbdd97f92da35449e4f5ed9",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "要点提示と慣用的な要約依頼を同義に扱い、未提示メモを創作しない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000053",
+      "record_hash": "23b846e4f140ca81a37f0bd66fc0897d31a4bc3aef97b4c88283caa4d6eb957b",
+      "previous_review_record_hash": "23b846e4f140ca81a37f0bd66fc0897d31a4bc3aef97b4c88283caa4d6eb957b",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "困難の直接表明と外観的見込みを区別し、不可能の確定までは求めていない。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000059",
+      "record_hash": "e63d479a3a4ddc8a642467dc35ee3fb602983b5adff4ed2b5ecc874232f24e24",
+      "previous_review_record_hash": "e63d479a3a4ddc8a642467dc35ee3fb602983b5adff4ed2b5ecc874232f24e24",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "同じ指示語否定を先行提案の範囲に限定し、再戦そのものへの拒絶とハンデ拒否を分ける。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000064",
+      "record_hash": "d00c7dce79bf24407c20cb4d466dba144fa62204a3e343bc2fe8af799319db00",
+      "previous_review_record_hash": "d00c7dce79bf24407c20cb4d466dba144fa62204a3e343bc2fe8af799319db00",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "だけにの限定と理由的読みを許容し、にだけとの語順差を公平に扱う。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000081",
+      "record_hash": "3432be368d3636ba8828cea784f7563c71c449a7686b834b65ccf6e57ab61ca4",
+      "previous_review_record_hash": "3432be368d3636ba8828cea784f7563c71c449a7686b834b65ccf6e57ab61ca4",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "依頼全体の撤回と説明内容の指示の曖昧さを区別しており、不足時の確認を認める。"
+    },
+    {
+      "problem_id": "ja-extended-minimal_pair-000087",
+      "record_hash": "b03bcf6bad7071c4a75b2337d372bcc6cdcb55cd60b6bf4a7ef00843c24eed48",
+      "previous_review_record_hash": "b03bcf6bad7071c4a75b2337d372bcc6cdcb55cd60b6bf4a7ef00843c24eed48",
+      "identical_to_previously_read_and_adopted_record": true,
+      "decision": "adopt",
+      "reason": "伝聞の作用域が記事外か引用内かで、記事への断定帰属を適切に分ける。"
+    }
+  ],
+  "limitations": [
+    "Only AI review, no humans.",
+    "No judged model runs or empirical calibration.",
+    "Optional textual refinements are not blockers; two listed semantic targeting issues still need correction and hash-based verification.",
+    "No source corpus records edited by reviewer."
+  ]
+}

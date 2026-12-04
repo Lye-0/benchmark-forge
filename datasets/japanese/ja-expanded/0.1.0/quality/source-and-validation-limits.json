@@ -1,0 +1,36 @@
+{
+  "reviewed_date_jst": "2026-12-04",
+  "generation_method": "Codex native authoring subagents, gpt-6-astra medium, individually authored fixed evaluation items; no scraping or rate-limit workaround",
+  "sources_consulted": [
+    {
+      "url": "https://openai.com/policies/terms-of-use/",
+      "observed_title": "Europe Terms of Use",
+      "displayed_updated": "2026-01-16",
+      "scope_note": "Regional redirect observed. Consumer terms identify output ownership, AI origin disclosure and extraction restrictions. User account contract was not inspected."
+    },
+    {
+      "url": "https://openai.com/policies/services-agreement/",
+      "displayed_updated": "2025-12-01",
+      "displayed_effective": "2026-01-01",
+      "scope_note": "Business/developer agreement. Applicability depends on the user's actual service contract."
+    },
+    {
+      "url": "https://openai.com/policies/service-terms/",
+      "displayed_updated": "2026-11-13",
+      "scope_note": "Service-specific terms; API use per documentation, beta-service limitations."
+    }
+  ],
+  "use_scope": "Private evaluation/research only. No training, distillation, RL, fine-tuning or training-data selection. No bulk harvesting of a separate service.",
+  "human_reviewed": 0,
+  "actual_target_model_runs": 0,
+  "actual_judge_model_runs": 0,
+  "local_model_observation": "ollama executable absent from PATH; localhost:11434/api/tags connection unavailable (HTTP 000). No model weights downloaded, no paid API invoked.",
+  "uncalibrated": [
+    "difficulty",
+    "partial scores",
+    "human evaluator agreement",
+    "judge bias",
+    "high-performing model discrimination",
+    "long interactive conversation quality"
+  ]
+}

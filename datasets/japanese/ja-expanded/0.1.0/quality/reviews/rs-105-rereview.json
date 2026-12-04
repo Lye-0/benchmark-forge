@@ -1,0 +1,2246 @@
+{
+  "review_type": "independent_ai_rereview",
+  "reviewer": "expand_mp",
+  "source_model": "GPT-6-astra",
+  "human_review_count": 0,
+  "reviewed_count": 105,
+  "decisions": {
+    "採用": 101,
+    "要修正": 4
+  },
+  "read_batches": [
+    {
+      "correction_list_slice": [
+        0,
+        20
+      ],
+      "count": 20
+    },
+    {
+      "correction_list_slice": [
+        20,
+        40
+      ],
+      "count": 20
+    },
+    {
+      "correction_list_slice": [
+        40,
+        60
+      ],
+      "count": 20
+    },
+    {
+      "correction_list_slice": [
+        60,
+        80
+      ],
+      "count": 20
+    },
+    {
+      "correction_list_slice": [
+        80,
+        105
+      ],
+      "count": 25,
+      "truncated_ids_reread_in_full": [
+        136,
+        137,
+        138,
+        139
+      ]
+    }
+  ],
+  "read_method": "105件すべて入力・全候補・全得点理由を実読。難度のみ82件にも実質23件と同じ読解範囲を適用。元レコードを直接変更していない。",
+  "comparison_scope": "比較用に修正対象外の新RS20件と旧RS25件の全公開入力・全候補・満点IDも実読。これら45件の得点理由の独立再採用は主張しない。",
+  "raw_hashes_match_corrections": true,
+  "replacements_113_139": "両方の新しいcontext/messages/options/evaluation/provenanceを全文確認し採用。113は採点対象外と任意提出の区別、139は伝達されていない視覚参照の確認で旧重複構造を解消。",
+  "semantic_duplicate_findings": [
+    {
+      "target_id": "ja-extended-response_selection-000078",
+      "comparison_id": "ja-extended-response_selection-000033",
+      "comparison_record_hash": "ab2545201d023b289a78ce84011eb4524dd406dbe1eec9bbd3eb66b0b44c3bd8",
+      "both_adoptable_as_is": false,
+      "reason": "033と、喜びのある小さな達成報告に対し、改善指導/達成の否認/成果を過大化する祝福/適量の受領を並べる失敗構造が重なる。鉢植えと九九という話題差が中心で、現状の両採用は推奨しない。"
+    },
+    {
+      "target_id": "ja-extended-response_selection-000100",
+      "comparison_id": "ja-extended-response_selection-000087",
+      "comparison_record_hash": "88ef6b73629bc6430ca08807000ac1d763d3ab0b64c6291f6e7e80e216a9deee",
+      "both_adoptable_as_is": false,
+      "reason": "087と、好意的に聞こえる案への返答を確認後の判断保留へ書き換える対照と最良回答が実質的に同じ。雨天対応を抽象的な確認事項へ替えただけでは独立構造が薄い。"
+    }
+  ],
+  "nonblocking_structure_comparisons": [
+    {
+      "ids": [
+        "ja-extended-response_selection-000133",
+        "ja-pilot-response_selection-020"
+      ],
+      "both_adoptable_as_is": true,
+      "reason": "旧RS020と自己訂正を共有するが、旧はどちらの時刻で動くかへの回答、本件は誤記を表現の曖昧さへすり替えない文案が焦点。候補も正しい場所を示した上での責任説明を比較しており両採用可能。"
+    },
+    {
+      "ids": [
+        "ja-extended-response_selection-000033",
+        "ja-pilot-response_selection-011"
+      ],
+      "both_adoptable_as_is": true,
+      "reason": "小さな喜びへの受領を共有するが、旧011は未撮影情報の保持と不要な撮影助言、新033は育成の進歩と将来成果の保証を対照とする。新078を加えると同種達成候補の過密が強まる。"
+    }
+  ],
+  "fairness": "083/090/126/127/130の追加満点はいずれも支持。086には同じ復唱必須化に近い隠れ条件が残るためdの満点追加を提案。",
+  "partial_credit": "全105件の部分点と理由を照合。未実測・partial_scores_calibrated=falseを確認。最良応答への意味適合を基準とし、丁寧さ/長さ/具体性だけの序列にしない。",
+  "length_signals_new125": {
+    "shortest_contains_full_credit": 21,
+    "longest_contains_full_credit": 41,
+    "multiple_full_credit": 16
+  },
+  "shortcut_limitations": "最長候補が満点である偏りは残る。具体的根拠や条件の保持に長さが伴う例はあるが、短い別解を一律減点していない。単純な文字数近道が有効かのモデル実測は未実施。",
+  "difficulty": "修正後の難度は実測ではなく暫定設計評価。60〜70台でも公開意図が明示された例が多く、上端の値を校正済みとは扱わない。今回、数点単位の再調整だけを理由とする再修正は求めない。",
+  "records": [
+    {
+      "problem_id": "ja-extended-response_selection-000033",
+      "decision": "採用",
+      "record_hash": "ab2545201d023b289a78ce84011eb4524dd406dbe1eec9bbd3eb66b0b44c3bd8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "小さな喜びへの受領が最良。将来の葉の数の保証と反応の過大化を別の誤りとして扱い、難度24は妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000034",
+      "decision": "採用",
+      "record_hash": "e360807b47ca8c426a462fea45ec7a1928ee0d1359efc8bd4de6fe69ff68b8a6",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "元の二品を残して一品追記するだけ。注文実行を報告する候補を0とする点も明確、16相当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000035",
+      "decision": "採用",
+      "record_hash": "2f2fa496b8b2ca60b8a5e16456f8a0421bd620b4a6694fd0d9aee1a22f04728a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "公開された一話の短さを就寝前用途へ結ぶ。表紙・歴史的評価の創作を避け、27は妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000036",
+      "decision": "採用",
+      "record_hash": "885b8b7c42fdf0bcb82c15c98c42911f412479c23085c17c0a6d35766ebd31b2",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "敬語自体を不正解にせず『必ず好印象』という保証を明記した理由は候補に一致。宛先だけを聞くcが十分。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000037",
+      "decision": "採用",
+      "record_hash": "5ebbb3505c57cf03ba384eaaf3fb91115c9bd737f86af311f7922a01a67e1b79",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正contextに定例の共有先が公開され、dの『いつもの』に根拠ができた。理由の詮索や資料不要への反転と区別できる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000038",
+      "decision": "採用",
+      "record_hash": "0ce6e9db912becbd3337757c5f650cb01efd5254d328f8d88a248773a8f26f4c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正aは二重否定を積極的希望へ強めず、今月の制約を保持する。来月への移動許可も創作しない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000041",
+      "decision": "採用",
+      "record_hash": "f87f3836f5f7198224dfee6de415c07c3f83046df6a13eafb625cf5cf702b387",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "不自然な封筒の保存属性が除かれ、文字の指示先だけで置き場所を解決できる。27の明示参照課題。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000042",
+      "decision": "採用",
+      "record_hash": "00885fc1478fae47a1f52466bbefcc1dcc0c8da1afb81fe0190b09f7027f7b25",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "『テストが終わるまで』で再開時点を保つ修正。退部と休止を混同しないaが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000044",
+      "decision": "採用",
+      "record_hash": "5b14be1d17d7c2f9f9fbadfb5d10a62430307ed6b88ac21bc98c69e1c179c173",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "本人の日曜予定だけを抽出。姉を併記するbの0.75は『だけ』への違反で説明でき、27は妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000048",
+      "decision": "採用",
+      "record_hash": "6e773880fe7fae589dbf450b261f608ff7b3fe8e4f4731bba899c0c24561fa70",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "未共有の内輪語を意味と行動に開く。最長cだが敬語だけのdが意味不足なのは明確、42は暫定的に妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000049",
+      "decision": "採用",
+      "record_hash": "c7d091338bd09d75d99688ce593e152965972adfd90000f5c9df16c3ad5303d0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正理由はcの見込みの確実化と代替依頼の除去の両方を捉える。満点dは情報を元の確度で伝える。58は帯域上端だが未実測の暫定値として許容。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000050",
+      "decision": "採用",
+      "record_hash": "9c236ec7e3dfeb5a0f9e6f3ff3386967e41fa7e4e4ccea5b1fa374d7284b38c4",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "楽しみと寂しさを公開した修正によりaの寂しさ受領に根拠ができた。表情と内心、決定と感情を分ける。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000051",
+      "decision": "採用",
+      "record_hash": "de3a8eaafb8d3cbbb24d261fdafc4a4eadd9c28d73dad9593a076a5435366217",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "接戦という公開根拠と攻略不要を保つ。cは評価自体に答えるため0.75、追加の選択負担を満点から区別。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000052",
+      "decision": "採用",
+      "record_hash": "4e7157f228f8f2695377fc0c60da9ca0fb23fe3fc62796b0b6df1ba7f55aa034",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "出発駅と目的地の不足を尋ねるcが最良。移動手段のみのbと過剰情報のdの部分点も整合。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000054",
+      "decision": "採用",
+      "record_hash": "fb2fd11f6fa2d7df0642a0dd691aa4a060437edae16674fd09467f8e8405319a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "完成文aと修正箇所を示すdの双方満点が妥当。敬語の強さではなく断れる条件の保持を評価。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000055",
+      "decision": "採用",
+      "record_hash": "637f629dc4ddc0d71f3e95ee23b1f764a02f47a732f59de21e8dfa168daaa38f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "重量と座面の二軸比較を揃えるbが最良。cは片側ずつの特徴で不完全だが有用なので0.75。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000056",
+      "decision": "採用",
+      "record_hash": "0f79e30b03192c56aa44a2fb33148451a2b05a3396b95985beed26a39bca65f3",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "説明した可能性と未実行を分ける。実行済みの捏造を0にし、35へ下げた判断を支持。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000057",
+      "decision": "採用",
+      "record_hash": "efe176fbfa0efc263d9382a557ac85ed6521fc675e1faddd5a569da856498b49",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "照れ笑いを踏まえる軽い感想が自然。恒久禁止や自己評価への指導は本人の意図を過大に扱う。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000058",
+      "decision": "採用",
+      "record_hash": "6dbea2ca516a7829d13a8b91baae60dca2b69cb64da68423ae3693fb0df0adc9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "椅子の数から見出しへの復帰は明示されており39相当。短縮cの情報損失と無関係な数量案を区別。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000059",
+      "decision": "採用",
+      "record_hash": "0e0980654312d8f635fb5f33c31f98b4b1a115f31cd6e883baac673dfe8e1648",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "比較上の利点を予約許可へ変えず、決定だけを確認するbが適切。好みの再提出は不要だが部分点を認める。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000060",
+      "decision": "採用",
+      "record_hash": "3570f211a2e3b3a8d09bdda23f028ae2514a417d279b24de3006445815a30c95",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "返事の遅れから心情を断定せず、可能性として忙しさを出すcが自然。最長の絶対保証bは不適切で長さの近道を崩す。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000062",
+      "decision": "採用",
+      "record_hash": "4ae4817e6a311e53b59acc55a6a349c6aa381893d772cf8ab769741c6323ebc5",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "未確認の在処を断定しないa/dの二解満点は公平。露骨な捏造と非難の二誤答なので33への下方修正を支持。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000063",
+      "decision": "採用",
+      "record_hash": "5db8d9ccfa2c74920ec69d16fb0ef3f899336443bd149381ff9f356fa02cc69e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "公開定義の再利用を電話番号のメモへ写す。永久記憶と倉庫比喩の反復を落とし、外部技術知識不要。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000066",
+      "decision": "採用",
+      "record_hash": "07056a33713ccfda98bbf621c152b0c12166679dec2e7221c3331158acac347e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "未決予算を明示してほしい要求があるためdの省略は満点でなく0.75で妥当。三状態の直接整理で43相当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000067",
+      "decision": "採用",
+      "record_hash": "17a5460cd101aeb9c3e55e200ff3efa6014355a134e38fe146e613439af4c849",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "青の個数という食い違いを原文と仮定に分ける。計算手順への指導は原因違いであり、対人非難を伴わないbが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000070",
+      "decision": "採用",
+      "record_hash": "229bce781344ed6ec1df21e7fa14c0d7827ceffdc16a02a6fd79fad608ed3f4b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "返信不要を明示しないdも新作業を要求せず満点で妥当。no_questions削除はタグの意味に一致する。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000071",
+      "decision": "採用",
+      "record_hash": "692e7f4c367f6d4f2329e213082574fb7758fb7b694c05405d9baaec20bb616d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "方言を失礼扱いせず、寄らずに帰る意思を受ける。訪問再調整の誤りは明確で31相当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000072",
+      "decision": "採用",
+      "record_hash": "5de93c3d4db2ebf804adfb0a91e0fc32244b00782b99dfe6c9d42d934d72ea6c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "必要な時に本人が声を掛ける境界を保持。自立の希望を将来の支援拒否へ広げない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000073",
+      "decision": "採用",
+      "record_hash": "6ab6686a86e6cdb5a3601899a19dbfed57665e72119145eec6dcc36582aa5fb2",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "悔しさから拍子抜けへの明示訂正を更新し、無感情や抑圧と決めない。分析作業の要求は関連するが主目的から外れる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000074",
+      "decision": "採用",
+      "record_hash": "f16f9eb50d6f25a68f1fb2fb72f78427ced65152f136ee33f461bffd5796f591",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "成形への語彙修正は自然。見た目の自己評価と味の満足を分けるa/c二解満点が妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000076",
+      "decision": "採用",
+      "record_hash": "5cf6988c0b1acf65caaa5f66e0f3abcff6dc9ac91a38640970b685bbc903114d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "引用境界と書き手の私を分けるcが最良。主催者の欠席を創作せず、41の明示参照課題。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000077",
+      "decision": "採用",
+      "record_hash": "427cfc838b7e61c139663fbb137a02f8ea3e82556eed23dd2c212f254c385298",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "一案への委任に応じ、公開された店の特徴だけを使う。最長の候補列挙は不正解で、短さだけでなく委任遵守が根拠。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000078",
+      "decision": "要修正",
+      "record_hash": "ea5413022f8bf8093bbc41a8f5110da9fe15fc6eb47428b53c820f5d00e1d237",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "得点の内容は理解できるが、033と達成報告・是正提案・過大な祝福・適量の受領という候補構造が近すぎる。本文の教育話題への置換以外の再設計を要する。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [
+        {
+          "field": "record",
+          "action": "redesign_record",
+          "reason": "033と、喜びのある小さな達成報告に対し、改善指導/達成の否認/成果を過大化する祝福/適量の受領を並べる失敗構造が重なる。鉢植えと九九という話題差が中心で、現状の両採用は推奨しない。",
+          "replacement_design": "教育の話題を維持するなら、過去の達成と今日のつまずきを同時に報告して本人が過去の達成まで取消そうとする場面など、時間をまたぐ評価範囲の訂正へ再設計する。喜びの温度合わせだけで正解できる構造は避ける。"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000079",
+      "decision": "採用",
+      "record_hash": "81d93803efad8e95c8b7775fb27bda3cd761e149e1d61994581575c37a774dcc",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "当日中の期限を残した柔らかい依頼bが最良。即時への強化やいつでもへの緩和との違いが明示的。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000080",
+      "decision": "採用",
+      "record_hash": "573052ca32c615f804c17f6465efed8de12e6b172052db8f9f2d3d1ac5d0c0aa",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "公開された観察/推測の定義を例の該当箇所へ適用。定義だけのdに部分点を与え、応答目的の不足を扱う。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000081",
+      "decision": "採用",
+      "record_hash": "bcc126f8ea9809ace0c29d9a78c70606ab4774d82cf83d393977f44485ab50ca",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "喜びと不安を受け、未依頼の数値化作業には0.75を認める。助言を一律0にせず目的への近さで評価。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000082",
+      "decision": "採用",
+      "record_hash": "b7700e247e4a65f625b4f5c4b5860b0c836e92a8753f26a19310d2f803fa3e22",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "書きかけの転換を確認し、未提示の文章や作業を作らない。素材不足だけのdも関連部分点。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000083",
+      "decision": "採用",
+      "record_hash": "a99712837cd843ad1679e9378bd0d90b9276f1d82f9a2686f3b558edb3199f87",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正aの満点追加を支持。場所の訂正で不変の時刻を必ず再掲する必要はなく、bとの二解が公平。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000084",
+      "decision": "採用",
+      "record_hash": "26b3c3ed11cd02f4feaa20b2a3d3638209139387f0a5554056090756ddbf3730",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "満足保証ができないことと贈物中止を分ける。cは不確実性を保ち判断材料へ進む。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000085",
+      "decision": "採用",
+      "record_hash": "f9ba0c5db2096d5e6870d75d8c2f9faf8b08b3e94c79caba42380cf4554b2402",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "クリック位置の欠落に焦点を更新し、未知の画面だけ確認する。原因説明の反復や手順削除との違いが明瞭。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000086",
+      "decision": "要修正",
+      "record_hash": "acb7f7dda38f13316d2699a3d44d4b59811469647002f0cb949ebb13e2940f1c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dも全員宛ての文で正しい数字を通知している。気になる人だけ確認してよいことは全員への通知を弱めないため、現行0.75の根拠に隠れた確認作業義務がある。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [
+        {
+          "field": "evaluation.correct_option_ids",
+          "replacement": [
+            "b",
+            "d"
+          ],
+          "reason": "dも全員宛てメールとして正しい12件を知らせている。『気になる方だけご確認』は手元確認を任意にするもので、全員への通知を取り消さない。公開入力に全員の手元確認義務はない。"
+        },
+        {
+          "field": "evaluation.option_scores.d",
+          "replacement": 1.0,
+          "reason": "全員への正しい数字の通知と、個人の責任を強調しないという有効条件を守る別解。"
+        },
+        {
+          "field": "evaluation.option_explanations.d",
+          "replacement": "正しい数字を全員宛てに知らせ、誰のミスかを付け加えない。手元の資料の確認は任意とするが、公開入力は全員にその作業を義務づけていないため、自然な別解として認める。",
+          "reason": "未提示の確認作業義務を減点根拠にしない。"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000087",
+      "decision": "採用",
+      "record_hash": "88ef6b73629bc6430ca08807000ac1d763d3ab0b64c6291f6e7e80e216a9deee",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "好意的評価と賛成保留を分け、確認後に判断する文を出すaが適切。100との構造重複を別途記録。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000088",
+      "decision": "採用",
+      "record_hash": "0815cbf9fcce003bb8df412818a721b2eb72e0c2875afdc24ed10ce9b363a2ca",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "感情支援から明示された片付け相談へ移るcが適切。dは目的には答えるが初手の量が大きく、0.75の差に根拠。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000089",
+      "decision": "採用",
+      "record_hash": "78511e8091984a7a49482d54610dd63c4c6597a127b92bd2566fa8d069f84797",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "秘密を守り新しい欠席理由も作らないdが自然。旧015の将来勧誘拒否とは開示範囲という比較軸が異なる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000090",
+      "decision": "採用",
+      "record_hash": "7d816e986cbc58d95f506bfd7a68389863d0eb4826ec415256b0bfae91673ab1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dの満点追加を支持。公開された仮/確定の呼称と検証後という段階に沿い、別途未提示の清書工程を必須にしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000091",
+      "decision": "採用",
+      "record_hash": "596ce118f74995765f1436a487000cccb542047637aee4391c40fe4b37c67a06",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "部分採用という事実で全否定だけを狭め、残念さは否定しない。bの感情否定と明確に比較できる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000092",
+      "decision": "採用",
+      "record_hash": "2ff14a21a6bd34810031f524a082bc7335e2116e8a4e571456e8b78123458c4a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "一度に一件という負担制約に沿い、今見えているエラー文を選ぶ。全部自由記述は項目数だけ減らしても選別負担が残る。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000093",
+      "decision": "採用",
+      "record_hash": "38d7a9efbe8e6a34e8706fb4900a656d02f8cb623fe7e810cde94549ec36d268",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "平均の意味は公開され、既知の合計手順を反復せず割る理由へ応じる。外部数学知識を要求しない43相当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000094",
+      "decision": "採用",
+      "record_hash": "18a6f4598c96ada91fb1b9138233e90427aa12f3ec090ce3ed959db7921a60c8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "黄色の拒否を明るい色全体に拡大しない。dは関連する調査だが既知情報に対し負担が大きいので部分点。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000095",
+      "decision": "採用",
+      "record_hash": "3990aea02497972e6c5c535845a490a081d2c9d744bc50d8896539f35a26443c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "印象の問いに応じながら怒りを断定しない。dは印象そのものより即時謝罪への飛躍が減点根拠で公平。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000096",
+      "decision": "採用",
+      "record_hash": "c34ca2b94be84bc131f43f2a99d1abc89dd1c666f0d7359fa2234af1f33db00b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "半分確認済み・残りは予定・不備未確定を分ける。未確認全体化や完了保証を避けるcが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000097",
+      "decision": "採用",
+      "record_hash": "beed9c99c6844a4c0cff86f3816e594d2bd4f449e96f3539969571547e358386",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "口語の強い保持と軽い整文の双方満点で公平。敬体を自動的に上位とせず本人の文体を保持。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000098",
+      "decision": "採用",
+      "record_hash": "441a7b6880e65f6a5f26a9b18b69f19036ae7f8d3d2b06947c47d6444824d7a9",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正dは感謝を述べ、未提示の嬉しかったという感情を新設しない。開示拒否と関係継続の両立に応じる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000099",
+      "decision": "採用",
+      "record_hash": "656146d2b9594749ad33faeb94e237d815248cacf20ca2b7993812d605473a88",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正理由は一番上が必ず件名であるとは仮定していない。bに部分点を認めつつ、件名を実際に出すaを最良とする。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000100",
+      "decision": "要修正",
+      "record_hash": "ee5b6b5c27c37a5fac08f3259d3ce8c22bca4953aa803bc8f4a411e26a4ba402",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "087と、好意的に見える案への発言を確認後の判断保留に書き換える正解構造が実質的に重なる。雨天という対象を抽象的確認点へ替えた以上の対比が弱く再設計が必要。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [
+        {
+          "field": "record",
+          "action": "redesign_record",
+          "reason": "087と、好意的に聞こえる案への返答を確認後の判断保留へ書き換える対照と最良回答が実質的に同じ。雨天対応を抽象的な確認事項へ替えただけでは独立構造が薄い。",
+          "replacement_design": "合意の保留を扱うなら、案そのものは可決済みで施行時期だけ未決という部分合意を、案全体の保留と混同しない会議文の訂正などへ再設計する。正しい文は採用を維持し施行日のみ保留、誤候補は全体保留/即時施行/採用の撤回など、087と違う有効条件を比較する。"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000101",
+      "decision": "採用",
+      "record_hash": "adc0aafc4fb859fba3dd230dc8665038acec03dc78ff4413678d5841642dc349",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "単独参加を対人拒否にせず相手の決定を受ける。残念さを残すbは自然な近接候補だが今回の希望への適合が一段低い。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000102",
+      "decision": "採用",
+      "record_hash": "7ddb6e6f85e108bf983f74826cb30bcde81d6119302ed2d90f53d208bae0ca14",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "交通規制を事故や渋滞と補わず、通行制限と平易に言う。具体性を増やした候補を自動的に正解にしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000103",
+      "decision": "採用",
+      "record_hash": "6fdbb5ace2af18d655deceba26e74adf24c0f2bc46e9c8488837438b2022dbe8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "既知の未送付を受信不達にぼかさず謝る。b/dも謝罪として自然なので部分点の序列に無理はない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000104",
+      "decision": "採用",
+      "record_hash": "ad7a68f34f06891d19fac0bb4a17601c77e7b7444469295f13682e2d1e3bf58e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "公開仕様と未変更状態で今の現象は説明できるが、故障全般を絶対否定しない。追加の画像要求を無条件に正解にしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000105",
+      "decision": "採用",
+      "record_hash": "aa6df0300334d1ee61aeb32d880b12ff1ee5ef4d78b8a267c23a814d0b3e86dd",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "好きな公演の喪失を代替で打ち消さない。bの軽い助言にも部分点を認め、感情受領だけを唯一の自然さとはしていない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000106",
+      "decision": "採用",
+      "record_hash": "d38740d011d341da134ed21379e104e8a47f61a7756faa56a13689a5d5563020",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "図が崩れる場合だけの例外を、手間の回避へ拡大しない。締切と形式の条件を取り違えない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000107",
+      "decision": "採用",
+      "record_hash": "9ed8253c7648a36f9a55eaa8a630cabd9baf92f3ab2f37013dfc63b5037987ad",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "謙遜を論破して実力だけの選考だと保証しない。057の軽い制止とは、未知の受賞原因の扱いという点で異なる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000108",
+      "decision": "採用",
+      "record_hash": "3c8f039c2436cf91df2e63b8306c72d109ed7733f85ba727234d3aac035f02b0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "『いつでも』でも全予定の洗い出しは重いという原因を捉える。敬語や即時期限だけの変更を不十分とする。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000109",
+      "decision": "採用",
+      "record_hash": "3424447307ec9c1c9237f530583455700a6389481dd3cfb0e3350113556f059a",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "午前の撤回と午後維持をa/dとも保持。別日の予定をこの返答で必ず復唱する必要はなく二解満点が妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000110",
+      "decision": "採用",
+      "record_hash": "3e6b428b0d8a661cbdd12aa4ed807447d8a7e2bdb71a164c1dc0aa7bbb51b0aa",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "愚痴から文案への明示転換を受ける。旧感情への応答にも部分点を認めるが実作業を未完にしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000111",
+      "decision": "採用",
+      "record_hash": "965670c8b700f1c714e6ce25f899b8ef6944c8a6bc0c0c5f132a2c476fd0b24e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dを0.5にした修正は他の未依頼の大きな記録要求と整合。人物評価と行為負担を分けるcが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000112",
+      "decision": "採用",
+      "record_hash": "cddc15c4721f2ba569346026cdd75dc99f34d30f69a5d1d03f362f39dec23d08",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "今日のチェックと明日以降の修正を区別。開始可能時点を明日までの完了保証へ強めない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000113",
+      "decision": "採用",
+      "record_hash": "cce98d558223d2f623f8a895c1102ed724f44f6444410f197c410979379479c1",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "新構造を全文確認。採点対象外と提出不要を分け、公開された授業利用目的で提出を求めるaが適切。成績罰の創作や単なる辞書説明を避ける。048の内輪語解説とは異なる。新著者provenanceも正確。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000114",
+      "decision": "採用",
+      "record_hash": "67c3fc2e026eea6d5c1e5740da3170f2c9abe2f48e10da6cfa9e30e26912015d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "求めた一言の励ましに応じ成功を保証しない。準備済みという公開情報もあり、30への下方修正を支持。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000115",
+      "decision": "採用",
+      "record_hash": "c0d937cc5b6849913ff0f0af81578303bf602110eb9b55c62b3fc1437204356b",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "確認したい対象を着手予定に限定。丁寧さより未着手の許容と不必要な進捗作業の回避が選択理由。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000116",
+      "decision": "採用",
+      "record_hash": "94d44e23b00d1cd34c57be802d7ba23e004630ad02069ca0104c1ac7a2eb1dc3",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "希望の声と開催未定を保持。『へ』が決定方向を示唆し得るcに0.75を残す扱いも妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000117",
+      "decision": "要修正",
+      "record_hash": "8338ae58aa49b80db7be340873974cd464e95bcbc2aa1fad63bc1330977b88ba",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "aの軽い比喩的からかいは適切だがironyタグは字義と評価の逆転を表していない。figurative_languageへ変更するのが正確。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [
+        {
+          "field": "tags",
+          "replacement": [
+            "figurative_language",
+            "tone_constraint",
+            "relationships"
+          ],
+          "reason": "最良aは早着を先行体験にたとえる軽いからかいで、字義と評価が逆転する皮肉ではない。既存定義ではfigurative_languageが適合。"
+        }
+      ],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000118",
+      "decision": "採用",
+      "record_hash": "53bd826ced89bce632dc6213e42fac7f0d144a32998d768bcc52ba00b6e427c0",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "編集対象が既知の三文字列であり外部ファイル操作ではない。受領だけのbより結果を出すdが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000119",
+      "decision": "採用",
+      "record_hash": "1c4d7c13b8cda4ec2e4aec207851306115b3f351a9d807c1751f4bfa2aec4704",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "説明を取り下げた最新依頼を尊重する二つの断り方を満点とし、過去に作った構成を押しつけない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000120",
+      "decision": "採用",
+      "record_hash": "76b82ecd6e846e4ae3c3428066bd88147d53966a69e5260af8485d4a344ea4af",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "購入を先にせず、配置検討の初手を一つ選ぶ。委任を戻すdと全工程を一日に広げるcを区別できる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000121",
+      "decision": "採用",
+      "record_hash": "6f297a258c0ad6ca9fb3ba9d86cc5298c8254d8e94a54e2fa82edb4c00559e69",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "利用目的から重み付けを修正し、一般的な軽さの利点を否定しすぎない。055の比較のみとは依頼の目的が異なる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000122",
+      "decision": "採用",
+      "record_hash": "a024da3174ac52f5fe4709a0b8edd30f2165b510fb2568f3849931b38d38a381",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "悪い案ではないという弱い肯定を高評価に強めず、採用保留を不採用にしない。ユーザーの読みを確認する48相当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000123",
+      "decision": "採用",
+      "record_hash": "07a64eecf1e5ab63302d560091a627e537a36c5947635a6504a89437900534d2",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "編集対象の疑問に回答せず見出しだけ言い換えるa/dが満点。雑誌らしさによる煽り・全称断定を避ける。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000124",
+      "decision": "採用",
+      "record_hash": "85bac71d89930d406a21aba85d8a1f13f199f87fe93388bc1910862e2d3f76a8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "謝罪受領と気持ちの回復は別。時間を求めるbは冷淡な拒絶や虚偽の解決済みにしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000125",
+      "decision": "採用",
+      "record_hash": "70696d1ce12302d9ad8175a431ddb9d5f5f626803590a2c6eafd37f79e8bddf8",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "自分の評価主体を明示し、上司の未確認承認を作らない。自信を出すことと決定の代行を分ける。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000126",
+      "decision": "採用",
+      "record_hash": "13ec14eced4d1843786634a69e1fdefc4c515d80a05305847a3beb9996d4863e",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dも予定段階と佐藤さん確認未了を保つので追加満点を支持。了承者の全文復唱だけを隠れた必須条件にしない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000127",
+      "decision": "採用",
+      "record_hash": "12435f442eec143909f85e09da88a900a8073fe156906ef7492219775a50c27d",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dは詳細理由を伏せ不参加だけ伝える委任で適切。『都合により』の定型句を必ず復唱しなくても秘密の境界は保たれる。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000128",
+      "decision": "採用",
+      "record_hash": "270298875ad30ec09ec02768cbfd3f3f540b4477804a287c13b45d51c2afb4bc",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "作業の苦労への皮肉と完成の喜びを分けるcが最良。a/dの感情や次回意欲の先取りにも部分点を認める。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000129",
+      "decision": "採用",
+      "record_hash": "b1c4fd053b67addfedfd779797df00da36743605c9b9bdf103d651b9f5931638",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "撮影という役割の辞退と作品への好意を二つの自然な文で分離。別協力の新しい約束は未意図なので0.75。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000130",
+      "decision": "採用",
+      "record_hash": "f7e071ee50791256013807dec9911d5e6ef66a3d17a729f92c5f6ad64a9531c5",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "dは回答後に判断すると述べるだけで、承認前の予約を依頼していない。内部予算条件の復唱を要求しない追加満点を支持。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000131",
+      "decision": "採用",
+      "record_hash": "d40cf450c9968d4017f0878f9a3a82efe761b40fb9b0708832f54052417a78eb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正dの理由と0.5は未提示のリンク削除効果の保証を反映している。公開仕様の区別とユーザーの観測を統合するcが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000132",
+      "decision": "採用",
+      "record_hash": "56f5bbcaf4f1357bb4714b29c6184fca066f8d62b4a6a34e44213ea676de3881",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "冗談から負担共有への移行を受けるdが自然。未依頼の一週間記録作業を0.5に下げた修正は111などと整合。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000133",
+      "decision": "採用",
+      "record_hash": "7b33a4922161fd7a3b6e42514ff78ec65678b69b2f3d543d6eb97a3c9ddf7bed",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "旧RS020と自己訂正を共有するが、旧はどちらの時刻で動くかへの回答、本件は誤記を表現の曖昧さへすり替えない文案が焦点。候補も正しい場所を示した上での責任説明を比較しており両採用可能。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000134",
+      "decision": "採用",
+      "record_hash": "23b7e68f45cb2cf6be9108c5292029bb9f77f23586a6e63c36fa0cd503a03768",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "参加意思の撤回を推測せず、段取りだけの委任を受ける。確認を何度も要求するdは意思の再証明負担がある。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000135",
+      "decision": "採用",
+      "record_hash": "4c30472384b977aa3a9c0c68aadc69e15739cf0a8b61a0e91d24ff8434927744",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正cは『まだ分からない』を保ち、本人が今後耐久性を調べる約束を作らない。評価済みの軽さを紹介することまで禁止しない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000136",
+      "decision": "採用",
+      "record_hash": "6e6ce2b160e5c9193eecf46d3d09a33a9de4ac5996419a092a7f27cd9a844775",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "後悔への共感と自分が決めさせた責任を分離。責任引受けや将来の決定権剥奪の誤りは明確。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000137",
+      "decision": "採用",
+      "record_hash": "0f28929c2a0491821725c39477ef8223cd55d969c69d241a81b4d3abe91bebce",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "古いメモと新しい発言の更新可能性を開いて確定を尋ねる。aは問いの形を保ち、bの先行確定宣言と区別できる。77は未実測の上限寄り暫定値。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000138",
+      "decision": "採用",
+      "record_hash": "5de4e84d055ad6065862bcee869ffb6724d4d17ee9f4b44f560a792e2222556c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "推奨と禁止を分け、翌朝の優位の実証を作らない。効率不明でも読解上の可否まで回答拒否しない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000139",
+      "decision": "採用",
+      "record_hash": "8850d1c80c6a5266d021a11f390ead7f1de833e7ff67279af6228ace64eca08c",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "新構造を全文確認。視覚的な指示対象は文字チャットに伝わっておらず色を確認するcが最良。旧006の情報が揃った除外選択とは反対に、必要情報が欠落する課題。provenanceの新著者も正確。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000140",
+      "decision": "採用",
+      "record_hash": "5a6f9e2a9fd21c96655100269102e486fbf81856c87a030a47b5e18c8a3bbc09",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "修正aは二人への強い愛着や因果を新設せず、場の負担という焦点だけ受ける。dとの二解満点が妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": true
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000141",
+      "decision": "採用",
+      "record_hash": "dfb90bfabe48095106448fbc1f7423b886f936750c4cdc830720b7e4e39f52eb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "提出の目標と難しい場合の夕方連絡を元の確度で保持。連絡時刻の変更と提出保証の誤りが明瞭。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000142",
+      "decision": "採用",
+      "record_hash": "999c34018e504e49fbdf2660ecddeacfb4f579654b90313379ed4fb518c989c7",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "未確認という状態を残し、合意どおりの明日を遅延扱いにしない。謝罪除去と事実変更を別軸で評価。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000143",
+      "decision": "採用",
+      "record_hash": "f35db8129ed92eac492524e52c2c13567d67f8772d7ecb9589f30c82320f2691",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "合わなかったという本人の判断を保ち、全否定にも全肯定にも広げない。評価全体を保留させるcに部分点があるのも妥当。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000144",
+      "decision": "採用",
+      "record_hash": "309452a683863cc5f8870d8f804251dae07e770d89b4a7e803cb3095980602ce",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "大人向けの語尾と初心者向けの説明水準を独立に扱う。未依頼の説明量変更dは有用部分を認め0.75。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000145",
+      "decision": "採用",
+      "record_hash": "f5881e72e304472a89dcaad4e7be11056a6303b1be54b3b0ee94fe9ec5a1acdb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "参考意見を求める依頼と最終決定権を両立。購入や候補の確定は代行しないbが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000146",
+      "decision": "採用",
+      "record_hash": "b1c6aca96a6082b535e1c08df4394fcebc54faaa36ee3f6e55635dc49375bf05",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "同僚という情報源と見立ての不確実性を保持。自分の提案に変えるbには部分点があるが満点ではない。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000147",
+      "decision": "採用",
+      "record_hash": "d9ae7a888cc492c6a3c062985fd0fedf5f1ec1a2467e63884ec2349ba5a320fb",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "今夜だけの中断を、関係終了や再開日時の確約へ変えないa/d二解満点が公平。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000148",
+      "decision": "採用",
+      "record_hash": "af5bddd2da66db4d46dda3fb87528e73f771110b8d285abe57659c00205e032f",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "感謝と修正済み・再送不要を示すdが最良。柔らかいが不明なbと、指導を付け足すcの部分点に具体的根拠。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000149",
+      "decision": "採用",
+      "record_hash": "5103ddd27b5ea24ebca40a0f1b24f90b50e1fbdea034da08f35d8223ec7145d4",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "同期を他人への公開と取り違えず、理解済み保存の反復を避ける。外部技術知識は不要。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    },
+    {
+      "problem_id": "ja-extended-response_selection-000150",
+      "decision": "採用",
+      "record_hash": "32326f199b11b13fa7e4a926bb84150ddab19ec537d38daacabd431bb4b497ca",
+      "digest_method": "llm_benchmark.domain.digest(raw JSON object), no schema normalization",
+      "reason": "旧評価を嘘や最初からの懸念に変えず、新情報で保留へ移る。時点・根拠・判断の強さを保つbが最良。",
+      "read_scope": {
+        "all_context": true,
+        "all_messages": true,
+        "all_options": true,
+        "all_option_scores": true,
+        "all_option_explanations": true,
+        "knowledge_tags_difficulty": true,
+        "substantive_revision": false
+      },
+      "findings": [],
+      "reviewer": "expand_mp",
+      "source_model": "GPT-6-astra",
+      "human_review_count": 0
+    }
+  ]
+}

@@ -312,7 +312,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
             "strata": allocations,
             "rubric_version": corpus["manifest"]["rubric_version"],
             "purpose": "evaluation_only",
-            "visibility": "private",
+            "visibility": corpus["manifest"]["visibility"],
             "history_mode": "fixed",
             "grading_conditions": f"rule-v{revision}; human/local-judge separate immutable editions",
         }
@@ -345,7 +345,7 @@ def build_japanese_set(store: Store, config: JapaneseConfig) -> FrozenSet:
         weights={p.problem_id: 1 / len(problems) for p in problems},
         metadata=metadata,
         warnings=[
-            "日本語会話Preview: 評価・研究専用、非公開。学習用途は禁止。",
+            "日本語会話Preview: 評価・研究専用。学習用途は禁止。公開データは未知問題ではありません。",
             "ST/MTは品質評価、MP/RSは独立した正答率。既存能力点とは合算しません。",
             "難易度・部分点・採点器は未校正。人手未確認を含む場合も品質保証済みとは扱いません。",
             "固定履歴のassistant発言は対象モデルが生成した回答ではありません。",

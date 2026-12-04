@@ -76,4 +76,4 @@ uv run --no-sync forge calibration-analysis run-A,run-B observations.json
 
 ## 日本語会話評価の追加
 
-日本語会話は事前作成の非公開固定コーパスを用いる独立モードです。ST/MTの品質とMP/RSの正答率を分け、採点待ちは0点に置換しません。全割当、採点済み、coverageを表示します。難易度・部分点・judgeは未校正で、正式Standard・既存カテゴリ均等総合点とは合算しません。 詳細は[日本語評価仕様](JAPANESE_BENCHMARK.md)を参照してください。
+日本語会話は事前作成の固定コーパス（正式版はGit管理、実ログは非公開）を用いる独立モードです。ST/MTの品質とMP/RSの正答率を分け、採点待ちは0点に置換しません。全割当、採点済み、coverageを表示します。難易度・部分点・judgeは未校正で、正式Standard・既存カテゴリ均等総合点とは合算しません。 詳細は[日本語評価仕様](JAPANESE_BENCHMARK.md)を参照してください。

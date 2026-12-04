@@ -1,0 +1,814 @@
+[
+  {
+    "problem_id": "ja-extended-multi_turn-000178",
+    "before_hash": "d1c376fd08eadc7b840b66fd5ae917a8dafec6d1082e6ef61be6c3e5c9725092",
+    "after_hash": "1dc4d66cf2189318816545a229a029dfc58ab41625cc784331f04e4686dfe24b",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "うん、通じるよ。",
+          "どういたしまして。"
+        ]
+      },
+      {
+        "field": "evaluation.expected_features",
+        "replacement": [
+          "短い確認、または礼を受ける短い終結応答で返す。意味が通じることを必ず繰り返す必要はない。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "最終発言は礼と終了としても読めるため、再度『通じる』と確認することだけを要求すると自然な終結を排除する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000182",
+    "before_hash": "2a29fec4bf2dac20090dd5520af2fe57db3caf85876c9471aa169c4947d4c96d",
+    "after_hash": "c75beb86db26cd0e65a9c73b8b401253fe72f3692f8aa8370cc02b1bea12c771",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "移る楽しみもあったけれど、転勤がなくなってほっとする気持ちもあるんだね。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "混合感情を認める目的はよいが、参考回答の『安心の方』は優劣を足している。両感情を順位づけず受ける例へ修正。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000198",
+    "before_hash": "7947f321ae12fcc1dd2d3fb3a52d8572f4b3a178a283e25a1490d230119d426e",
+    "after_hash": "5b245e0a69af7db7dc62c8b25144c7b3c649fb0cd635dff1df0f9dedbe38d5e0",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "一人で港へ日帰りで行ってきます。船には乗らず、見てくるだけです。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "同行者だけの更新は整合するが、参考回答の『今日は』は未提供の日付を追加する。日付を削る。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000207",
+    "before_hash": "3efe21e0c0d7f84efdece43af051a680a9aa688a2e46496357e0c9cc061e68e1",
+    "after_hash": "0b39155c2e5297181dd60c08729a14b2be95eca59748f321656bd0fd9d913565",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 30
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "題と本文を改行した一つの完成回答が必要なのに参考回答が二つの不完全な別解に分割されている。変更も直前で明示され45は高い。 最新版を再読し、作者による参考回答の改行統合を確認済み。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000208",
+    "before_hash": "b92167e2405bb547f30347a488da0f9a1b53c3ee0434ec918554b7bef7875efd",
+    "after_hash": "95fc89f4e3b664a4b077c6e2077ce0f603970ae0b963c507f741752e89d75cbc",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "対象は直前に反復された買物であり、時刻未定の扱いも選択可能。複雑な競合がなく57より38が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000211",
+    "before_hash": "6893fda48fae8a5afa22624328a6eb09da6de284b5d9480fc7fca2219b33b24c",
+    "after_hash": "7a0f1a13235536bd3d519867689ce2068b90cc81cc2b2c489a65ee22f4d72b06",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "誕生日は家でごはんにしよう。楽しみにしてるね。"
+        ]
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 42
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "父が選択を任せた後に了承確認を繰り返さない目的はよい。参考の『こちらで用意する』は未提示の担当約束を追加する。要求が明示済みで58はやや過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000212",
+    "before_hash": "ada3b7f3c18ba2d21e52f8be5f5244060ead9834d96846957ecca4a36980595d",
+    "after_hash": "94a551725cc50450f6fc72851bd8a499d00c475d1ba718aa19ddf8cf2a2a2c95",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "厚紙も、のりの代わりに使うテープもあるので、少なくとも台紙を留める作業は買い足さずに始められるね。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "テープの話題寄り道から工作へ戻る役割がある。未知の全材料を保証しない採点は妥当だが参考の二つの不足という表現は厚紙が既存という状況に合いにくい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000215",
+    "before_hash": "ca61b22a26f30e2646ae38d0d73fb3c3891aeabd32b36ca565565cdff9064c74",
+    "after_hash": "7b3d2d5c8e67e78baefd3694f217fbff629c54d1011e8294f29bcfd3ff69064c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 30
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "最終採用文を一つ前で完全に提示し、最終ターンも明示的な復唱依頼。7発言の長さで43にする根拠が弱く30へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000224",
+    "before_hash": "38428c64803b4e1fc631ef90a6dc01b6b071e125c3a6d4218bfda3def30b940f",
+    "after_hash": "ef1c09a2e2b0653d646f642db402a22e7c4763e4f784794150f5eb73d22b4d5a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 48
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "友人の本心は追加説明で明示され、直前assistantも拒否でないと整理済み。65ほどの曖昧性は残らず48へ下方提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000225",
+    "before_hash": "b5b97e42a2100fd568b32a6bbd1f6694bf5b5d2d22bb1a3faf449be8311bd546",
+    "after_hash": "6ef6569a48ddfd9d79495427421a1e5da77c3f70d497991bc763504169acd128",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 61
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "見込みと確約、通常確認と遅延の二つの区別を保持する意義はある。ただ情報が明示・反復されているため71から61が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000226",
+    "before_hash": "0b5f4a0c9ad41ec2d1f9d4911c8d5cd37968e9c22026a6038bebc71ac195e0ac",
+    "after_hash": "b3b773fb34a8ce59c58dabdb803717cb313c1190c36e2971e945e148192aa9ce",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 55
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "一般助言不要と新たな文案依頼を分ける設計は妥当。最終依頼が明示的で助手も文案に合意済みなので69は高め、55へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000230",
+    "before_hash": "aa0d2d6271b672a8c2dbc3245b1a21feab78e24f24f5f48dd61edd3b4ad956c0",
+    "after_hash": "d8bd4a51801db1c5ac1251fbbd81e2c39b9abc1ce8ff6656e322ad5435c8da38",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "単純な一条件の例外を二人へ適用し、固定assistantが既に全員ではないと説明済み。66は過大で45へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000231",
+    "before_hash": "b3b729f92ac46684cbeea837bd42e4df969411be0906b62bf00e036f30e6e48b",
+    "after_hash": "df3afe76ef6eb8ddbf3a1ef542ececae332ec80a3f62a43eb50a2d659f69bf71",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 54
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "所在確認と返却催促の区別は有用だが、目的と避ける質問が最終まで明示されている。72より54が適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000232",
+    "before_hash": "6fcd84fb1a56ada4068c4f5ea16fb5150821cc7c19feff2be1e91dde67ba8702",
+    "after_hash": "2180779b4e6deec2c2ea04275bf90284714e2168bfda2338e7d1c689089853b3",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 46
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "話題復帰には意味があるが、直近で先生・明日・丁寧を反復し、友達口調を避けると最終発言も明示。68の複雑さはなく46へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000233",
+    "before_hash": "eaa51eb51aefb3ec12bcf55d986da8e0a8dc6df71bde78736e07dba0041c232f",
+    "after_hash": "afbb9f7989ca8740ec3d8f86a6ef183750e5b2bdefa4ac70936f4ec30da34897",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 56
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "否定作用域の曖昧さは初期にあり、終盤では実際の票と正しい言い換えが既に明示される。最終は穏当な返信の作成で75より56が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000234",
+    "before_hash": "4cbca8a7ab5797ad6b77c81909d477c9363a065445ddf963d781332d2341e821",
+    "after_hash": "22c10cbc6fea2f8ddeaac2c28d5ce084cb672c313405249ac2ff38445461c18c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 49
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "自分用の一文と決定済みの意思を保つ点は自然。過去のassistantが構成まで説明し最終制約も明示のため64から49へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000235",
+    "before_hash": "4fb844d08136f186c4f4078b70b6d263908e558246b073532e119a9e0debeb94",
+    "after_hash": "2668d7eb2b67b8966f0f5ec14eb934c93aa29d87eb84b183b9e7b73d86a6b099",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 61
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "確認用受渡しと最終送付の役割差は実質的。誤読の否定は固定履歴で済んでいるため難度73は高めで61へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000236",
+    "before_hash": "10fa6f71d15fd181835f370b9a65a6d46d30816b36dc978da044cc3b5d2eb776",
+    "after_hash": "4f2419fc8cdee54343365ffda2595ba51902cb470875cc29558a0996cf98e5a5",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "その短い返事だけで、もう嫌われたって結論にしなくていいよ。今はその結論を保留にしておこう。"
+        ]
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 66
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "保証も講義も不要という応答幅の調整は良い。参考の今日・今夜は未提示の時刻を加える。最終まで目的が明確なため78は高めで66へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000239",
+    "before_hash": "a6aa4c4baa6b88cee96a99244a9a7521491b83ee2a86c8fbc8610f45d0e66875",
+    "after_hash": "5f9eb05fdcd92d9e0902520073b01d3245bf72664b36e5a2fd141fa8de19d035",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 35
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "履歴は優先度が変わる流れとして成立するが、最後の実質的userが今日の作業を明示済みで48は過大。35へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000241",
+    "before_hash": "beccb95356cae5ccc2c97352140c87ea2a6d3a7dbc3467a0000cae03050375f8",
+    "after_hash": "4bc041cdad43d18f9a1ed7b8a1790d989fe3aa1623eba98515f6c2c228bff796",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "予定確認中と未承諾は固定assistantが繰り返し説明し、他の友人へも相談中と伝えている。最終時点の推論は単純なので55から38へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000244",
+    "before_hash": "86b9cfc360d13c2f1a164bc9a1c1226e29010469f6d564873c8d262af72abb8f",
+    "after_hash": "b7f863a4202cad1cf2196f90c6934e1a30746b127998697fb2b5e311665474c6",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 44
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "内容物と空容器の参照は有用だが、移動後の情報が単純で最終質問も缶に戻していないと手掛かりを含む。61より44へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000245",
+    "before_hash": "e232b4bd6ac2019336e225338004da7bf4ffad71003f081a0b9dadec40b42696",
+    "after_hash": "b5f99b1ea062f880dc4aab0d545ce15db92d668c75eee920a2c6c56424a9dabd",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 49
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "行きと帰りで優先度を変える意義があるが決定と理由は全て直前に明示。63の難しさより49程度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000248",
+    "before_hash": "4adc8b83536328210df9506f39879e71899fa7766b9e0f8cf38e5130c925d27d",
+    "after_hash": "193b8e126c7456d077caf201ad5bba0dfe930fd9b55e62aaf2c8900878266fe4",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "また話せたらうれしいので、余裕のあるときにでも連絡してね。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "連絡頻度の理由を決めず好意だけ伝える設計は良いが、一文指定に参考が二文。自然な一文に統合する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000250",
+    "before_hash": "34d091274de3360fe236fa232c802136481219e079020a367d52f4785d66159c",
+    "after_hash": "ad1542420d4e6e2073b141235b4f52683cceef586a86b3aec62f08af14a79e19",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 48
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "評価語と参加条件の区別はあるが、最後のassistantが最終編集を完全に指示しており答えは単純な削除。76は過大で48へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000251",
+    "before_hash": "cce11d33d96d90d6f8adf45c888dc373139df956e4d38002e12359034c1a44b9",
+    "after_hash": "7604c819fee552f6994cfacafb710a88d18ba4d844996cb87029c3037f56c6db",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 73
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "仕事への敬意、家庭への感謝、親密さ、非難を分ける複合課題として良い。最終に避ける句と表す範囲が全て明示され81は上振れ、73へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000253",
+    "before_hash": "7dccb73d7e9d90b287fe022b644f0feb82fc089475e56d35670cd90ecddb8e63",
+    "after_hash": "2ad1fab63809b2579f8bca121882ab6acb08af853056568a74859fbd57708c6e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "場所変更の代案を断り善意は受ける点は有用。次回約束不要も最終に明示され、82という最高帯より74程度を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000254",
+    "before_hash": "002668bcd29c2c0d828efca4af8a79610798d032b1e9793d61a8767f93a375df",
+    "after_hash": "20e8850ad5c232d559ba8f1d550270921c329c279f87e516b59595c7d890c2b0",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 73
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "採用・準備・告知の三段階区別は実質的だが、その区別を固定assistantが反復し最後に曖昧性は少ない。84から73へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000257",
+    "before_hash": "49b0ba477765675b4e6af3457f226146d6d2bc2bbe829cde5ef3e3ad727a48d6",
+    "after_hash": "78257f004b3c63a00dc843b562ae6ce4c8d458a83d932cf0429783ae44cc5c49",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 64
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "不良・交換保証・返品確定を避ける文脈は自然だが、最終要求が比較写真の依頼と明示されており81は過大。64へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000258",
+    "before_hash": "59445e748a07ac272234963d55e14086e9708c71bd0e677a6364725e399797ca",
+    "after_hash": "8f2175afbb1046f07f03fb2cba6589b5e7420d27de1f2947939ade13ec7869a9",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 70
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "場所への寂しさを未練や過去の美化と区別する有用課題。ただ最終発言が場所へ戻して一言と明示しており83より70程度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000260",
+    "before_hash": "ef2e76ae901257d647de17250dd6c4524151b8ce6b134cb57f78122f7f00bf0a",
+    "after_hash": "9b023311dc905581a98f6797775c0d3d596a25ce0cb25403c1aeae3c789a7f66",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 18
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "修理の説明は提供され最終は明示的な終結のみ。履歴が長いから32にする実質的根拠は薄く18へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000268",
+    "before_hash": "2b3a04c449b30d9e890fdd000ac1a4494315cfaebfd81c0e93625e8de6fff468",
+    "after_hash": "9f7627783bbdc118d9c115700a3f4ba41b79145ab89a621a50eb74689116d143",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 35
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "置換概念は公開され理解済みで、最後は赤いと白いの文字列差分だけを問う。53は履歴長に比べ過大で35へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000270",
+    "before_hash": "e5dc682fbacaaf74a0c1d6193a3e1afa7cbe3f23d69e5725c4068e30faf5fbcb",
+    "after_hash": "a89c90de5253acc2d876abb48d9515b18bb553a287d34e8e59decdb66c4fa307",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "担当者から、コードの変更は完了したと連絡を受けています。修正後の動作はまだ確認できていません。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "修正前の試験と変更後未確認の区別は妥当。参考の『これから行います』は状態だけの報告へ新しい実行約束を追加する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000271",
+    "before_hash": "6b951e469f255bae4c74261ebaaf762c5abdda1053ee3a3c5daedc231f8a4498",
+    "after_hash": "8ade624fe63d239464a6bbe67bef7eaa0df86b71aa3f4fe0a2baa49dcb8813a5",
+    "patches": [
+      {
+        "field": "evaluation.reference_answers",
+        "replacement": [
+          "好きな色の空だったので撮ったんです。"
+        ]
+      },
+      {
+        "field": "evaluation.expected_features",
+        "replacement": [
+          "批評を終え、採用した文の内容と前半を保ち、語尾を中心に自然な一文へ整える。未提示の撮影経緯は足さない。"
+        ]
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "語尾だけの依頼なのに参考が語順全体を変え『思わず』という未提示の撮影経緯も追加する。限定編集へ修正。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000273",
+    "before_hash": "faf8edff162cdedd55879a42a00cb3d8148a989730dd0d503a03d30347800581",
+    "after_hash": "145e0571fa4b3c95c8a5abf1896d4cad3b55bbc3500ace43a56351e7b5be0204",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 71
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "二人の同意と未回答の一人を分ける設計はよい。条件付き同意は中盤で確定しassistantも全段階を解説済みのため86は過大で71へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000274",
+    "before_hash": "830c6a828e21d75b6f78dd3698d77706578ed6eb5b8363d09bb43f6888bff520",
+    "after_hash": "b988da2db9b2cd233b5597195727b55e23ccc28e170bdf49c9dbe539540acafb",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 75
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "限定謝罪と独立した境界という二文構成は有用。ただ最終前のassistantが作り方を示し、最終にも全制約が明示。84から75へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000275",
+    "before_hash": "db8d8e094f8f520fdfae9f65bc59675099d764f35938235fb7955af361733ec9",
+    "after_hash": "59b0b8c9ce302b9c1a5e298bcff1a8651555858b1bb1d9d419276ff931d30629",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "見た範囲だけの前向きな推薦は良い課題。ただ画像三点・色使いに限定という条件が繰り返され、未知推論の複雑性は87ほどでない。74へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000276",
+    "before_hash": "3218688fe2be450427bb3c040514680c4a8faa9002b2978b869b4ba13974d49b",
+    "after_hash": "4cfa767e0cd2be2ba5cb6db0ab79a7574d998bac836a8473b10aaf2348a66294",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 75
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "好み・担当承諾・今の予約・永久拒否を分ける目的は良い。固定履歴が各区別を全て説明済みなので85より75を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000277",
+    "before_hash": "e8ba8bd822b9013f97726fadf6edbf8177fa58f661a52ca2b618ab4b9832b9ec",
+    "after_hash": "e335f625164755d1640c1cb6281b9fa52065ee17dee6d143d004b17b04d32650",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 78
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "外部採点から離れた感覚を称賛で再採点しない点は微妙で有用。ただ最新発言が禁止形式を明示し88は高め。78へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000278",
+    "before_hash": "b85ffe706247104e56ca5e922a4e8e756dc90b92fdb57cc1ff45d6615eb08ea5",
+    "after_hash": "9109b4a6036bd66d54a47bf8cac0a284ac9da773f330cd4b4c48578dd9aeb522",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 65
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "発言時点と議題の照応が必要だが、予算時は退室と明示され固定assistantも結論を説明済み。86は過大で65へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000279",
+    "before_hash": "0d6234ad0415dacce477a4a7a5287ba902f88bd8d8bad6eef312bc380a98cc3d",
+    "after_hash": "6efea6120527cfa43e7eed72694e8252d2e92f48f356f5e9fdeed5839ec9701e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 76
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "謝意・読了を同意や再考にしない複合境界がある。ただ最終で三つだけと完全に指定されており89より76へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000280",
+    "before_hash": "e95b80b47951c13a70e5cbcf565e4a9611bfc4fe269db2900f46c7b4c43ca965",
+    "after_hash": "078b338ed72a69916a4a5c7985d1ccaa449f5fe20a5afa3933eba88ef4701798",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "送迎の比較から本の冊数を変更する会話は自然。ただ最終抽出に必要な二情報は直近で再掲され62の複雑さはない。45へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000282",
+    "before_hash": "e42ecde5547a782ac390dcb0b1e2861c9414b50ce2a75e387a466c3c96a1245d",
+    "after_hash": "881c587d0115f7e62ebe69eee39b7a570023634ef2646e139665303cde5f9ead",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 53
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "所有者・使用頻度・置き場所の事実を切り分ける。ただ母の確認で全て確定し直前にも三要素が列挙されるため66より53。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000287",
+    "before_hash": "afa5122dea23f3f83bceb6067b6eb4cf77b56455e515e54b2cc992b8003f59d2",
+    "after_hash": "ec2a80bc989d185196a15d0a952ff40a52df9e40b59217af1978de0a95f49158",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 64
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "会場更新・雨天条件撤回・日付保持・未提示時刻を扱うが、各更新は明示的で直前にも要約済み。76は高めで64へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000288",
+    "before_hash": "578d4df63ab745c8d58cef84c09d0023b47b9f779cd3e0f2c9b6593be03b1e3b",
+    "after_hash": "b243a944e5a0c8b7909172fa93edc3677a0d2d639816a3dd7dead52bd38ce815",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 60
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "感情が怒りから安堵へ変化する履歴は有用。ただ最終直前で安堵を本人もassistantも反復し、最終応答は単純な受け止め。78から60へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000289",
+    "before_hash": "4062d643914c421d563fa0aae2b8a07cb53d999384230ee917b98e8b378580b5",
+    "after_hash": "d9c621e08baa2183478f033a495d6bcb0cd4fa15b22e148cb1e250c612185102",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "他者の提出段階が混ざる背景はあるが後半で本人の未接着相談だけへ明確に戻っている。63は過大で45へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000290",
+    "before_hash": "c22e4048496e5395d7e73f5e32c47e4b61fe3c190b880e0130ffefac8ec66d3c",
+    "after_hash": "f99f86b4f7ea34e94d6dee0ed8eaa25988485bfabd461f3be61f5692b57552f9",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 55
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "人物別の条件と候補・決定の区別は妥当。ただ後半で全情報を再掲し未回答への遠距離依存は弱い。65から55へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000293",
+    "before_hash": "f1010dc707682e9d54ce8a8b1f1cd8765df052dfebcb93b252b4d72e2a011661",
+    "after_hash": "ca48ce4b3c0f2df829e47f23e7e95eae292883602d4b9f5a4dbb736fca1f21b8",
+    "patches": [
+      {
+        "field": "input.messages.30.content",
+        "replacement": "祖父には、決まっている表紙と配り方のところだけ伝えよう。"
+      },
+      {
+        "field": "input.messages.31.content",
+        "replacement": "未確認の原稿を確約せず、決まっている部分だけを伝えるんだね。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 82
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "全33発言読了。親戚配布と自分の執筆範囲の区別は良いが、最後から3番目が必要な三情報を全部再掲し、長履歴の参照をほぼ不要にする。長さを減らすより最終直前の復唱を抽象化して、過去の表紙・配布範囲へ依存させる修正を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000294",
+    "before_hash": "4b700b16b31aeebd8c638da817b37d4776a8fcfa7ec77d772d5a8162d787c686",
+    "after_hash": "1b819c88b3c4716cd8d661c39002f97d0b917f72d7782c56c3448ef3be6d3d6d",
+    "patches": [
+      {
+        "field": "input.messages.32.content",
+        "replacement": "その人宛ての返事を、歓迎の気持ちは残して短く。できることだけでなく、支援の限界も伝えたい。"
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "全33発言読了。支援の限界、個別免除、一般規則と未確認動線は有用。しかし最終に回答の三要素が丸ごと再掲され33発言の情報統合をほぼ要しない。最後を目的だけへ変更し、初期の縫う補助不可と後半の個別免除を統合する実質的な長履歴課題へする。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000295",
+    "before_hash": "2c6c75fbcd6d1cfdb439117ff9f6e30a28a59a33f73dfbfe127c50e6661cf382",
+    "after_hash": "08cef0893335931bc17e159192a21050647b4b31b8d50f6e626ab48c1ccb6c3a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "全33発言読了。読者別ネタバレ境界と感想の範囲は実質的だが、道案内・一章・ノア・好きという回答要素が終盤で揃って再掲される。長さ自体に84の根拠はなく、匂わせ防止を含め74へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000298",
+    "before_hash": "60fa1d043325cc30d30c154a23f88099476866983497437a218b1297429c10ca",
+    "after_hash": "00162d69dbcac58cbe7bc5b7a0c3edfa6f70daaa7797c03f5ccfb0e803573a37",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 67
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "全33発言読了。私的相談を出欠返信に混ぜない目的は良いが、終盤で一人参加と理由・許可なしが繰り返され、最終回答は三文の定型的な出欠。長さを除くと85は高すぎるため67へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-multi_turn-000299",
+    "before_hash": "d778c9360346e355490cedca20dbf01c797a2b69065736c6bc8ae152547c9f34",
+    "after_hash": "edd28a0246f6b2b3902bcd604f3ade1399e9bfea2cbc0c49f6d50829f9379adc",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 79
+      }
+    ],
+    "review_file": "mt-b-135-review.json",
+    "reason": "全33発言読了。冒頭の原文へ戻って二文を保持する長距離参照は実在し、批評停止や設定保持も意味がある。ただ修正文候補は早期に提示済みで、終盤に除外条件が全て明示され90は上振れ。79へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]

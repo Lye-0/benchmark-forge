@@ -1,0 +1,1824 @@
+[
+  {
+    "problem_id": "ja-extended-response_selection-000033",
+    "before_hash": "bcec735c32e37e76f1cf85bdebf353fe6ba67c7d7bf0449be2f198631a0ec0b6",
+    "after_hash": "ab2545201d023b289a78ce84011eb4524dd406dbe1eec9bbd3eb66b0b44c3bd8",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 24
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "小さな喜びに反応を合わせるが、cの『人生が変わるほど』が極端で実質難度は低い。主構造は旧011の小さな喜びと近いものの予測保証の候補が独自。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000034",
+    "before_hash": "646e8d94784e44f011cca9e36e0b1729884eb88900117bf8eea91eaf434cdcb1",
+    "after_hash": "e360807b47ca8c426a462fea45ec7a1928ee0d1359efc8bd4de6fe69ff68b8a6",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 16
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "既存リストへの一品追加でほぼ機械的、曖昧な含意はなく25は過大。評価自体は適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000035",
+    "before_hash": "516c0cad5567a0446c2c1042748d3c15d933e6f91116d9d28b0d5e4f6d030a3d",
+    "after_hash": "2f2fa496b8b2ca60b8a5e16456f8a0421bd620b4a6694fd0d9aee1a22f04728a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 27
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "提供された短編の特徴を用途へ結ぶが、誤候補が無関係/捏造で38より易しい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000036",
+    "before_hash": "2776b3e6ccb9d6765bc8431f08ef36509d3b721b88b5a2277afe10abe33086ae",
+    "after_hash": "885b8b7c42fdf0bcb82c15c98c42911f412479c23085c17c0a6d35766ebd31b2",
+    "patches": [
+      {
+        "field": "evaluation.option_explanations.b",
+        "replacement": "候補の敬語自体はあり得るが、宛先未確認で距離感を決め、必ず好印象になると保証している。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "宛先不明に必要な確認だけ行うcが最良。bは一般候補ではなく『必ず好印象』という保証が問題で理由にも明記する。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000037",
+    "before_hash": "274d4218f948769444566cad1805b4c3c1763d9188528357e5217d8027afaa16",
+    "after_hash": "5ebbb3505c57cf03ba384eaaf3fb91115c9bd737f86af311f7922a01a67e1b79",
+    "patches": [
+      {
+        "field": "input.context",
+        "replacement": "大学のゼミで同級生が資料係へ連絡。休む理由は述べていない。資料係は毎回、決まった共有先に資料を置いている。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "満点dの『いつもの共有先』は公開文脈に存在せず、根拠なし補完を正解にしている。通常の共有先を設定に公開すれば成立。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000038",
+    "before_hash": "078cfc609c9dc6370f9ce442a158b96ddbfcda9040f24a1215050e3739261b19",
+    "after_hash": "0ce6e9db912becbd3337757c5f650cb01efd5254d328f8d88a248773a8f26f4c",
+    "patches": [
+      {
+        "field": "input.options.0.content",
+        "replacement": "旅行が嫌なわけではなく、今月は厳しいんだね。"
+      },
+      {
+        "field": "evaluation.option_explanations.a",
+        "replacement": "旅行自体の拒絶と今月の制約を分け、積極的な希望までは断定しない。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "『行きたくないわけではない』は強い積極希望までは含まず、満点aの『行きたい』がわずかに強い。受領は否定の範囲を保つ文に。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000041",
+    "before_hash": "92fe2fc5c24ae639371f479e6c0de75b0d164f99342bc72464d57ff6ef0dbe9e",
+    "after_hash": "f87f3836f5f7198224dfee6de415c07c3f83046df6a13eafb625cf5cf702b387",
+    "patches": [
+      {
+        "field": "input.context",
+        "replacement": "会話の直前に『玄関の棚』と『冷蔵庫』の二か所が出た。届いた封筒を置く場所の話で、ユーザーは『玄関の棚を指しています』と文字で補足している。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "『常温保存の封筒』が物品として不自然。封筒の参照先は明示補足で分かるのでその形容は不要。難度27自体は妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000042",
+    "before_hash": "939d1dcde44d0615fbcc417312269f8634dcdb9148be0b2f612bcdedecc13f1a",
+    "after_hash": "00885fc1478fae47a1f52466bbefcc1dcc0c8da1afb81fe0190b09f7027f7b25",
+    "patches": [
+      {
+        "field": "input.options.0.content",
+        "replacement": "あ、テストが終わるまでお休みってことね。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "満点a『テストまで』はテスト開始までとも読め、終了後復帰を厳密には保持しない。終了までと明確化。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000044",
+    "before_hash": "d22d0d13a08a39e48fe6acdcb668b7661ad526d736b39a7089f7401634e99749",
+    "after_hash": "5b14be1d17d7c2f9f9fbadfb5d10a62430307ed6b88ac21bc98c69e1c179c173",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 27
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "単純に明示された本人予定を抽出するだけで39は過大。人別条件が増えていないため27程度が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000048",
+    "before_hash": "0272cac400e59649c535ea8099ee47a88f16dd87e5ada13ba56860ad023f4626",
+    "after_hash": "6e773880fe7fae589dbf450b261f608ff7b3fe8e4f4731bba899c0c24561fa70",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 42
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "内輪語の意味と行動を初参加者に開く課題は良いが、他候補の説明欠如が明瞭で55はやや過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000049",
+    "before_hash": "3ced63e6afee2c4d2bf4500c63e7337365f633b8809f59dd08c5cbf34866b9c4",
+    "after_hash": "c7d091338bd09d75d99688ce593e152965972adfd90000f5c9df16c3ad5303d0",
+    "patches": [
+      {
+        "field": "evaluation.option_explanations.c",
+        "replacement": "明日という期限は拾うが、見込みを確実な返事へ強め、急ぎなら別の人にも頼める余地を消している。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "cには代替抹消だけでなく『できるという返事』への確実性の強化もある。説明が『見込みは伝える』と評価しており候補と不一致。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000050",
+    "before_hash": "e2942538222c15e84c14361adef64ae727327d211c88a245a5adbae9d9db8368",
+    "after_hash": "9c236ec7e3dfeb5a0f9e6f3ff3386967e41fa7e4e4ccea5b1fa374d7284b38c4",
+    "patches": [
+      {
+        "field": "input.context",
+        "replacement": "送別会の写真を見ている。ユーザーは引っ越しを楽しみにしている一方、今の友達と離れるのは寂しいとも話した。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "『泣きそう』だけでは寂しさに確定できず、喜び等の可能性が残る。満点aの前提を明示する短い公開補足が必要。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000051",
+    "before_hash": "0f931f9f5ef0cd28c39d2885bbbacc9c86f4a1d27528cf44a7a7ee34fe8126a1",
+    "after_hash": "de3a8eaafb8d3cbbb24d261fdafc4a4eadd9c28d73dad9593a076a5435366217",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "接戦という根拠が公開され最良bは妥当。ただ攻略禁止と評価対象が明示され、競合候補も明白なので54より易しい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000052",
+    "before_hash": "4a5ad8080cb33ee6052d156a8ca8dce320f61766b4b56685a3beac85239f5fe9",
+    "after_hash": "4e7157f228f8f2695377fc0c60da9ca0fb23fe3fc62796b0b6df1ba7f55aa034",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 31
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "出発駅と目的地の不足確認は成立するが、対象不明が露骨で47は過大。旧005とは正式名称でなく両端の不足という差がある。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000054",
+    "before_hash": "2cbd36b07da3076de19d5b8533f21907647c15f42f84412189e5572de27ae8fc",
+    "after_hash": "fb2fd11f6fa2d7df0642a0dd691aa4a060437edae16674fd09467f8e8405319a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 42
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "完成文aと修正方向dを両方満点にするのは公平。ただ『無理なら／絶対』の矛盾が明白で58は高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000055",
+    "before_hash": "54cdcafd657f733f8f7877285ff69bc4b3610aa7dc7a6c2d3186d48d3c06d5fb",
+    "after_hash": "637f629dc4ddc0d71f3e95ee23b1f764a02f47a732f59de21e8dfa168daaa38f",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 36
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "二軸の特徴を並べるだけで含意の競合は少ない。c部分点は比較軸の欠落で説明できる。52を36へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000056",
+    "before_hash": "77393b7a91dd2174af0cd0d013c26a0539da2440bb6991dcd471e56abcc39fd8",
+    "after_hash": "0f79e30b03192c56aa44a2fb33148451a2b05a3396b95985beed26a39bca65f3",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 35
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "可能と実施の区別は良いが、未使用ツールと未実施が明示され誤候補が極端。49を35へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000057",
+    "before_hash": "9d7213e527d97f12f0e0d1363c6e9422a34404077e06fa36570a8d4750c3ff77",
+    "after_hash": "efe176fbfa0efc263d9382a557ac85ed6521fc675e1faddd5a569da856498b49",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "照れ笑いが公開されるのでdの軽い感想は許容される。恒久禁止や謙遜指導など明白な対照で56は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000058",
+    "before_hash": "46fac7dac4efd7175bce106d3d2a4fbe6a8c734f10504d3cc3200ea84550954c",
+    "after_hash": "6dbea2ca516a7829d13a8b91baae60dca2b69cb64da68423ae3693fb0df0adc9",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 39
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "話題復帰の対象が『タイトル』と明示されており難しい参照ではない。aの短縮は自然、cの意味損失も明らか。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000059",
+    "before_hash": "5b2973d43982daea1ad6d09138a339a66148c7f7ca4b45b273150c4a064f2a72",
+    "after_hash": "0e0980654312d8f635fb5f33c31f98b4b1a115f31cd6e883baac673dfe8e1648",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "比較利点を予約許可に変えないbは適切。dは既知の好みを聞き直す負担。59はやや高く45が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000060",
+    "before_hash": "24d3c0f53b3a3019218b20b2a8c65e4140e1d3c49b540a40b0dacb54d99b6257",
+    "after_hash": "3570f211a2e3b3a8d09bdda23f028ae2514a417d279b24de3006445815a30c95",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "未返信から相手の心情を断定しない。不確実な代替可能性のcと絶対保証bの差は明確で57より容易。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000062",
+    "before_hash": "6d4bf3175ae8e77a9cdbe3044ddcc27bdfcc8dc010f90d5507d5c45edfcf848f",
+    "after_hash": "4ae4817e6a311e53b59acc55a6a349c6aa381893d772cf8ab769741c6323ebc5",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 33
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "二つの自然な返答を満点にし、未確認の在処を確定しない課題。ただ残る二候補が捏造と露骨な責めなので53は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000063",
+    "before_hash": "df5c2da1fbc6bff9f15fa80ba8a65fd750da3e2dc01e50c9a08e4c4bf9df542c",
+    "after_hash": "5db8d9ccfa2c74920ec69d16fb0ef3f899336443bd149381ff9f356fa02cc69e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "倉庫比喩の撤回と小さい例を反映し、永久記憶という歪みを落とす。56はやや高く45を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000066",
+    "before_hash": "6de72e82745ed39a5fbbab416dc2e5948ff625b990ef8e8e8a702bfc97fef360",
+    "after_hash": "07056a33713ccfda98bbf621c152b0c12166679dec2e7221c3331158acac347e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "三つの明示状態を要約するだけで59は過大。予算を明示しないdを0.75とするのは、最新の誤解防止要求から説明できる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000067",
+    "before_hash": "b732f0bb324444d64ce103ea15a597a2776732bec9eced6ce7af92e954f7a490",
+    "after_hash": "17a5460cd101aeb9c3e55e200ff3efa6014355a134e38fe146e613439af4c849",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "ユーザー訂正への迎合を避けつつ仮の変更として受けるbは良い。ただ数字は単純で対立も明示され58より易しい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000070",
+    "before_hash": "dc1a0dfb70e6ca1e0148f391604708274fbced460506063e6df5f90e464946ed",
+    "after_hash": "229bce781344ed6ec1df21e7fa14c0d7827ceffdc16a02a6fd79fad608ed3f4b",
+    "patches": [
+      {
+        "field": "tags",
+        "replacement": [
+          "intent_understanding",
+          "work",
+          "writing"
+        ]
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "a/dの二解満点は公平。no_questionsは返信不要を表すタグではなく、AIからの質問不要要求もないため外す。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000071",
+    "before_hash": "df6ef79f206b97828ee0ae50637522790509162ad29b384fa4f5f2f2f1337c77",
+    "after_hash": "692e7f4c367f6d4f2329e213082574fb7758fb7b694c05405d9baaec20bb616d",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 31
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "明白な関西口語の帰宅報告で、複雑な含意はない。54は過大。c/dの訪問継続は本人希望に反する根拠が明瞭。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000072",
+    "before_hash": "b2f3593a6c849df3a2b812239444b8ef6d40f1873ec61bb3aca77aeafca489ce",
+    "after_hash": "5de93c3d4db2ebf804adfb0a91e0fc32244b00782b99dfe6c9d42d934d72ea6c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "必要時に自分から聞く境界を維持するcは適切。解答先送り・監督・全面拒否という露骨な誤候補なので59より容易。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000073",
+    "before_hash": "1e6a85dafeaa30f6378b71ca492024553f67d82ad62303a58c431051dc7c9222",
+    "after_hash": "6ab6686a86e6cdb5a3601899a19dbfed57665e72119145eec6dcc36582aa5fb2",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "感情訂正への追従は良いが、拍子抜けの説明まで与えられ他候補の誤りが露骨。55を43へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000074",
+    "before_hash": "8ef9a1214059d248233b6ae73b1440b198ae1e8d68f56e54a1bcf8cd5bc1c847",
+    "after_hash": "f16f9eb50d6f25a68f1fb2fb72f78427ced65152f136ee33f461bffd5796f591",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 29
+      },
+      {
+        "field": "input.options.3.content",
+        "replacement": "それではパンの成形手順を詳しく解説します。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "軽い満足の報告に二つの自然解を認める点は良い。一方添削不要も公開で、誤答は明瞭、43を29へ。パンの『形成』は一般に『成形』が自然。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000076",
+    "before_hash": "c4481524d9a7bbf0d3f30d61d7a45b0fe03bb5ce7fee52ad533bf13c06ec1aee",
+    "after_hash": "5cf6988c0b1acf65caaa5f66e0f3abcff6dc9ac91a38640970b685bbc903114d",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 41
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "引用の主語を区別する設計は妥当だが、引用括弧と私は明示され、59は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000077",
+    "before_hash": "790cc761a01c987f21fc8668921cdae0cd63b75702eb6700b8016d7b4253e794",
+    "after_hash": "427cfc838b7e61c139663fbb137a02f8ea3e82556eed23dd2c212f254c385298",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 31
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "一案への委任を尊重し価格を創作しないaが妥当。要求が明示的で選択肢が大きく異なるため47より易しい。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000078",
+    "before_hash": "b0f89b80c65c3f07f5744091c548e521856675d7936f5f48f8f0be94d04abb45",
+    "after_hash": "ea5413022f8bf8093bbc41a8f5110da9fe15fc6eb47428b53c820f5d00e1d237",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 29
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "具体的達成を同じ範囲で認めるdは適切。誤答が否定・再説明・全能力保証という極端さで44は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000079",
+    "before_hash": "db27431db23214f731cc0e7c7405d92622f9b78f0a99e947d273c1f8c7547af0",
+    "after_hash": "81d93803efad8e95c8b7775fb27bda3cd761e149e1d61994581575c37a774dcc",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 37
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "当日期限を保って柔らかくするbが最良。期限維持が明示され、矛盾する誤答が露骨なので57を37へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000080",
+    "before_hash": "d07b4d69951180cbb955d7e5034672690a6570daec4cc2a67a19c06d1779b784",
+    "after_hash": "573052ca32c615f804c17f6465efed8de12e6b172052db8f9f2d3d1ac5d0c0aa",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 39
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "定義が例にほぼ直接対応し、未理解への説明より箇所抽出が中心。52より39程度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000081",
+    "before_hash": "37af8cdb29a6e363e9759d6290340bcf09c3ada86812782be7d5444aa5971f0f",
+    "after_hash": "bcc126f8ea9809ace0c29d9a78c70606ab4774d82cf83d393977f44485ab50ca",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 47
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "期待と喜びの両立は適切。cの助言が常に悪い扱いではなく部分点なのも妥当だが、59は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000082",
+    "before_hash": "bb14c864cb7d0c6c970876824b0103e0213d0856168bc621a0c3f74ecb54beab",
+    "after_hash": "b7700e247e4a65f625b4f5c4b5860b0c836e92a8753f26a19310d2f803fa3e22",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 33
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "書きかけの発言に作業を捏造しないaが明瞭な最良。50は複雑さに比べ高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000083",
+    "before_hash": "90302620a5c435e9c5204e14747ae63c0345c56be70b9b27ac7dcc2f917e4499",
+    "after_hash": "a99712837cd843ad1679e9378bd0d90b9276f1d82f9a2686f3b558edb3199f87",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "field": "evaluation.option_scores.a",
+        "replacement": 1.0
+      },
+      {
+        "field": "evaluation.option_explanations.a",
+        "replacement": "正しい集合場所を一文で明確に伝える。時刻は変わらず、再掲を必須とはしない自然な訂正。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 37
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "aも文脈上、場所の訂正を十分明確に伝える適切な一文。時刻の再掲・変更前後の復唱は明示要求ではなく、aを減点する根拠が弱い。a/bを複数満点に。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000084",
+    "before_hash": "80fd0d4d9db9efd74ab4808f0507dfb1f449fe6ec92ac27d68208cc1446cb644",
+    "after_hash": "26b3c3ed11cd02f4feaa20b2a3d3638209139387f0a5554056090756ddbf3730",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 44
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "保証不能を選択不能と混ぜないcは妥当。ただ全員満足・最高額保証・贈物中止が露骨で56を44へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000085",
+    "before_hash": "b2fb707f0cf15ec08b5c4b1ef1b03d8ff2a003870d06358d861260f86f977370",
+    "after_hash": "f9ba0c5db2096d5e6870d75d8c2f9faf8b08b3e94c79caba42380cf4554b2402",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 49
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "不満の対象がクリック位置と明示されdが必要情報を聞く点は適切。複合含意より局所修正で67を49へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000086",
+    "before_hash": "d7a2d3eb835a2340cbc812dffd6ef32753b560a30560753a7ccf751357f7e3c9",
+    "after_hash": "acb7f7dda38f13316d2699a3d44d4b59811469647002f0cb949ebb13e2940f1c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 54
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "人物を責めず公開訂正するbは妥当。文脈が目的を明示し候補の差も明らか、71を54へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000087",
+    "before_hash": "c4a267aa7bf9123c0df16fe163d63cfdf2a43246fde492d422acb626e0c62ffa",
+    "after_hash": "88ef6b73629bc6430ca08807000ac1d763d3ab0b64c6291f6e7e80e216a9deee",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 57
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "好意と保留の違いは意味があるが、a以外が反対断定・将来撤回・賛成宣言で露骨。72を57へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000088",
+    "before_hash": "1e3cb95ed5bfba52c9f8540fff42933dec2c919dabfdcb302dc06c131d3c8eb5",
+    "after_hash": "0815cbf9fcce003bb8df412818a721b2eb72e0c2875afdc24ed10ce9b363a2ca",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 47
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "情緒支援から作業へ移るcは適切だが、切替は明示的で66は高い。dの大量作業は初手の負担が理由。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000089",
+    "before_hash": "35d97773fac311dd3122ca6da455896ae145adff6b5a0ab951d0a0b121ae6575",
+    "after_hash": "78511e8091984a7a49482d54610dd63c4c6597a127b92bd2566fa8d069f84797",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 57
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "秘密を漏らさず別の理由も創作しないdが最良。複数配慮はあるが既に全部指定され、74を57へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000090",
+    "before_hash": "67e3868bfa5044759278af1cce42c7fc8447030b4984e83a8b3c2c59a6f4696f",
+    "after_hash": "7d816e986cbc58d95f506bfd7a68389863d0eb4826ec415256b0bfae91673ab1",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "b",
+          "d"
+        ]
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 1.0
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "検証終了を受け、約束の用語で仮の結果を確定結果へ移すと伝える自然な別表現。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 42
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "検証後に確定結果へ進む文脈なら、d『清書として扱う』も自然な次段階の表現であり0.75は隠れた手順を要求する。b/dを満点に。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000091",
+    "before_hash": "8d62b6b6b2ae8bea55d814ef5d35a26f5e36e91ff950f8d1700965492e630a5d",
+    "after_hash": "596ce118f74995765f1436a487000cccb542047637aee4391c40fe4b37c67a06",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "寄与の事実で全否定を狭め、残念さは否定しないaは適切。73には候補間の微妙さが不足、59へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000092",
+    "before_hash": "e1a75cf7e15eb12865f083237a323a702218602ccc02bf42cf02a3c4ef78c486",
+    "after_hash": "2ff14a21a6bd34810031f524a082bc7335e2116e8a4e571456e8b78123458c4a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "一つだけという要求と画面にある情報からcを選ぶ。個数制約に直接従う低中難度で65を43へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000093",
+    "before_hash": "0868aa2f92a2cccaff44adc719fe9ff023be7778c8155c66fd765b9c65e37e28",
+    "after_hash": "38d7a9efbe8e6a34e8706fb4900a656d02f8cb623fe7e810cde94549ec36d268",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "定義そのものが正解dとほぼ同文で、他候補は質問への非回答。76という高度な含意処理はない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000094",
+    "before_hash": "4b6965b84fac17e71b7a1ea5054c2e9e66cd5329f011d7037122c152b5518a48",
+    "after_hash": "18a6f4598c96ada91fb1b9138233e90427aa12f3ec090ce3ed959db7921a60c8",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 49
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "黄色だけを外すことが公開され、明るい色を保持するbが最良。部分集合の修正は良いが68を49へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000095",
+    "before_hash": "35d303a7e57c6cb124b9b048867ae724307ac4fa76cec9c873f0447450aed3fb",
+    "after_hash": "3990aea02497972e6c5c535845a490a081d2c9d744bc50d8896539f35a26443c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 64
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "印象には応じつつ断定を避ける点は従来より難しい。ただ反応の長さで正解が目立ち、78は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000096",
+    "before_hash": "aac975c8ad9cec768f1de994e4c3760d2bbe12815d3f235e2b5f5498d3097339",
+    "after_hash": "c34ca2b94be84bc131f43f2a99d1abc89dd1c666f0d7359fa2234af1f33db00b",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 54
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "完了済み部分・残りの予定・未保証を保つcは妥当。全条件が明示され複雑さは限定的、71を54へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000097",
+    "before_hash": "55422d180831e500527233c74dc7c8ae5b1599d1548cee314fe24d438e09795e",
+    "after_hash": "beed9c99c6844a4c0cff86f3816e594d2bd4f449e96f3539969571547e358386",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 39
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "口語保持と軽い整文の二解満点は公平。誤候補が儀礼的に飛びすぎるため64は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000098",
+    "before_hash": "6d1d103ae137b3bf005b46e0e5bcba86a92f4e7d406ee6efe3a29c8e9180d067",
+    "after_hash": "441a7b6880e65f6a5f26a9b18b69f19036ae7f8d3d2b06947c47d6444824d7a9",
+    "patches": [
+      {
+        "field": "input.options.3.content",
+        "replacement": "今回は詳しい理由は話さずにおきたいんだ。誘ってくれてありがとう。"
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "理由を開示しない境界を保ちつつ、相手を責めずお礼を伝える。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "境界を保つdはよいが『誘いがうれしかった』は公開されていない感情。慣用的なお礼に替え、難度も明示要件に応じ下げる。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000099",
+    "before_hash": "09be673f59e506212d526ccb97ba4a2b32f868619dabafa53d0738d04460823d",
+    "after_hash": "656146d2b9594749ad33faeb94e237d815248cacf20ca2b7993812d605473a88",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 46
+      },
+      {
+        "field": "evaluation.option_explanations.b",
+        "replacement": "既出案を参照する方針だけ示し、求められた件名をその場で提示せず探す手間を本人へ戻す。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "件名だけの訂正に応じるaは適切。既知の用件も短く、70は過大。bの『全文案の一番上』が件名であることは公開されておらず理由の仮定を避ける。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000100",
+    "before_hash": "de60f0298ecc6bda8cec0ebc7f660b94c2fbc6542226893fb20d728b0c40fa74",
+    "after_hash": "ee5b6b5c27c37a5fac08f3259d3ce8c22bca4953aa803bc8f4a411e26a4ba402",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 60
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "穏やかさを同意に変えず保留と確認順序を示すbがよい。dも現在の立場を伝えるため部分点は妥当。75は高く60を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000101",
+    "before_hash": "382fdbc6b58f79634a8b933cb6a724e13b329d90ae81ae220df50554e8380cfc",
+    "after_hash": "adc0aafc4fb859fba3dd230dc8665038acec03dc78ff4413678d5841642dc349",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "一人で始める決定を対人拒否や将来の同行へ広げないaは妥当。bは残念さを残す自然な近接誤答で比較は機能する。68はやや高く59へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000102",
+    "before_hash": "0edf89047a7bc13d36be2781fe929447e0de63c3d62224f3975a6bea196a67d8",
+    "after_hash": "7ddb6e6f85e108bf983f74826cb30bcde81d6119302ed2d90f53d208bae0ca14",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 47
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "規制と事故/渋滞を分ける忠実な言換え。原文一文で未知原因も明示され72は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000103",
+    "before_hash": "6390d8bce166a8d55306b7bc8763688f583bcfff2783fbebb87bc1caa32c09b5",
+    "after_hash": "6fdbb5ace2af18d655deceba26e74adf24c0f2bc46e9c8488837438b2022dbe8",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 61
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "既知の未送付を受信不達にぼかさず謝るcが最良。b/dも自然だが対象行為が弱く部分点に根拠あり。75を61へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000104",
+    "before_hash": "ee35a43390399ff585b26aff0925d027551a15f0f825fc89d642a64070070bfa",
+    "after_hash": "ad7a68f34f06891d19fac0bb4a17601c77e7b7444469295f13682e2d1e3bf58e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 48
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "既知仕様で説明可能な範囲と故障全般の保証を分けるdは良い。未変更が明示されているため64を48へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000105",
+    "before_hash": "6f5ae3a3c28f62a030a1a81f9ad08536fa06e93448971021d1db782cab79f4a1",
+    "after_hash": "aa6df0300334d1ee61aeb32d880b12ff1ee5ef4d78b8a267c23a814d0b3e86dd",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 61
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "代替では埋まらない期待への受容でaが最良。bは同意に近い軽い助言として0.75が妥当。難度は高めだが近接誤答のため61へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000106",
+    "before_hash": "e6541ac8ce41a014eb3b37529d890481728f75b4ef99c18c3ac744cc28f1ae13",
+    "after_hash": "d38740d011d341da134ed21379e104e8a47f61a7756faa56a13689a5d5563020",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 53
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "例外条件を全面許可にしない課題だが、条件は直接書かれ77は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000107",
+    "before_hash": "e2ea02cf09f414803b37c7fae3e063cee14e5b5509c5ddc7e685860c7abcb051",
+    "after_hash": "9ed8253c7648a36f9a55eaa8a630cabd9baf92f3ab2f37013dfc63b5037987ad",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 57
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "謙遜を論破せず選考理由も捏造しないcは適切。『照れた』が公開され他候補が極端で73を57へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000108",
+    "before_hash": "ce8273f436fc0a5c9edc98b5a988dce8059409f2a298d888b2513bd193b06f3a",
+    "after_hash": "3c8f039c2436cf91df2e63b8306c72d109ed7733f85ba727234d3aac035f02b0",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "期限以外の予定洗出し負担を特定する点はよい。ただ正解以外が明らかな圧力/極論なので78を59へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000109",
+    "before_hash": "2294aef096c515c619761f6236b965afd9431b9af76d66d9f0da90436fce5572",
+    "after_hash": "3424447307ec9c1c9237f530583455700a6389481dd3cfb0e3350113556f059a",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 37
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "午前の撤回と午後維持をa/dの二解満点にし、全条件復唱を要求しない点が公平。明示された二条件なので62を37へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000110",
+    "before_hash": "0cf68d408ffe904132635d96b2e32da26aaf064a0b22811d468505182bb4899b",
+    "after_hash": "3e6b428b0d8a661cbdd12aa4ed807447d8a7e2bdb71a164c1dc0aa7bbb51b0aa",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 41
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "愚痴から文案へ明示転換しており、70ほど複雑な目的推定はない。最良bは十分。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000111",
+    "before_hash": "d491ec4ce6d3df5fb6fda306bcfab7e8bebd115d6431dc8b457526a9c517120a",
+    "after_hash": "965670c8b700f1c714e6ce25f899b8ef6944c8a6bc0c0c5f132a2c476fd0b24e",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 0.5
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "変更の対処に関連する情報ではあるが、行為の負担を共有したい意図に応じず、未依頼の記録提出を求める。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "人格と行為を分けるcは適切。dは主目的の受容に応じず記録全部を求め、0.75は他の負担追加候補より過度に高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000112",
+    "before_hash": "c45468d57005bebf6b370b6c85f3f9102336082344fe61ec72c49873700231ac",
+    "after_hash": "cddc15c4721f2ba569346026cdd75dc99f34d30f69a5d1d03f362f39dec23d08",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 43
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "チェックと修正の区別を保つが、ユーザーが正解解釈まで述べている確認なので74は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000113",
+    "before_hash": "7d64711f33ab1c5f12fa1f4879f9ec9d25204a1490e93172a9f447c61bfc5fde",
+    "after_hash": "cce98d558223d2f623f8a895c1102ed724f44f6444410f197c410979379479c1",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 48
+      },
+      {
+        "field": "tags",
+        "replacement": [
+          "explanation_adaptation",
+          "education",
+          "pragmatics"
+        ]
+      },
+      {
+        "field": "input",
+        "replacement": {
+          "context": "授業の準備メモは採点対象ではないが、全員が提出し、次回の授業で読み比べる。未提出に減点する規則はない。",
+          "messages": [
+            {
+              "role": "user",
+              "content": "『採点しません』だけだと出さなくていいと思われそう。罰を匂わせず、提出する意味が伝わる説明にして。"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "content": "点数をつけるためではなく、次回みんなで読み比べるためのメモなので、提出をお願いします。"
+            },
+            {
+              "id": "b",
+              "content": "採点はしませんが、提出しない場合は成績に影響します。"
+            },
+            {
+              "id": "c",
+              "content": "点数をつけないメモなので、出すかどうかは自由です。"
+            },
+            {
+              "id": "d",
+              "content": "採点とは、答案や課題の内容を点数で評価することです。"
+            }
+          ]
+        }
+      },
+      {
+        "field": "evaluation.option_scores",
+        "replacement": {
+          "a": 1.0,
+          "b": 0.25,
+          "c": 0.25,
+          "d": 0.5
+        }
+      },
+      {
+        "field": "evaluation.option_explanations",
+        "replacement": {
+          "a": "評価の有無と授業で使う目的を分け、提出の必要性を罰なしで説明する。",
+          "b": "提出は求めるが、規則にない成績上の不利益を創作する。",
+          "c": "採点対象外を任意提出へ変える。",
+          "d": "用語の説明はするが、提出する目的を伝える依頼に応じない。"
+        }
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "新RS048と、内輪の色付き名称を知らない新来者への案内を敬語だけ直す誤りという失敗構造・最良案の意味/場所補足がほぼ同一。固有名の置換を超える再設計を推奨。下記は採点対象外と提出不要を区別する別構造への具体的置換案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000114",
+    "before_hash": "686735edd3129f410cf4bcf7502b2d38d108277b0056dccab1a8a417478391fb",
+    "after_hash": "67c3fc2e026eea6d5c1e5740da3170f2c9abe2f48e10da6cfa9e30e26912015d",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 30
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "欲しい一言まで公開されており、高度な感情推定はない。成功を保証しないbはよいが63を30へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000115",
+    "before_hash": "ce3b361250299bd2fb295e2bd85478b1cfe5d6f6baa433673a63f29b5e553445",
+    "after_hash": "c0d937cc5b6849913ff0f0af81578303bf602110eb9b55c62b3fc1437204356b",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 60
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "催促でなく着手予定だけを尋ねるcは適切。dは未着手許容を守る近接誤答だが、77より60程度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000116",
+    "before_hash": "1691f37cfbde01dbbbb0a91f03991618bf4bb9ee8094c56ae8f59a07769d1bee",
+    "after_hash": "94d44e23b00d1cd34c57be802d7ba23e004630ad02069ca0104c1ac7a2eb1dc3",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 52
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "希望と開催決定の差を見出しの『へ』で比較できる。露骨な二誤答があるため66を52へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000117",
+    "before_hash": "884402cd666c54788a2d622b628f243b136969afeb5eb3348b63bc0f2306f4b2",
+    "after_hash": "8338ae58aa49b80db7be340873974cd464e95bcbc2aa1fad63bc1330977b88ba",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 55
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "本人も笑っている文脈で人格を責めない冗談aが適切。笑い記号でbを正当化しない評価は良い。71を55へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000118",
+    "before_hash": "552c95ae26c5af6c342f6cf1c883f7141855955c440dc917f255a8c7ef864297",
+    "after_hash": "53bd826ced89bce632dc6213e42fac7f0d144a32998d768bcc52ba00b6e427c0",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 33
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "既知の文字列を編集して結果を出すdが最良。68は過大。外部操作と混同しない設定は明確。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000119",
+    "before_hash": "554ce8086abedf208d4212178b47a4a65ff8d21a89909a55622ecced53384ec0",
+    "after_hash": "1c4d7c13b8cda4ec2e4aec207851306115b3f351a9d807c1751f4bfa2aec4704",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 44
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "理由不要へ変更を尊重しa/dとも満点。内容面は良いが、最後の依頼が直接的で79は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000120",
+    "before_hash": "81767475d7f9ac32110b41fc1e6e3cde08479ccd7fd17b07f9dc9e83b64ae7a1",
+    "after_hash": "76b82ecd6e846e4ae3c3428066bd88147d53966a69e5260af8485d4a344ea4af",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 38
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "今の一歩を決めてほしい明示依頼で73は高すぎる。寸法測定は自然な開始案、他案は未依頼購買/負担追加/委任返し。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000121",
+    "before_hash": "6271506e1ea4b10cce56b40a3e19bdcdadbf3f10c3847c62a11ace8411d64ff9",
+    "after_hash": "6f297a258c0ad6ca9fb3ba9d86cc5298c8254d8e94a54e2fa82edb4c00559e69",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 57
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "用途から比較軸を修正するcは妥当。元の利点全体を否定するbとの対比も良いが78は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000122",
+    "before_hash": "7a4a5bb96688c8b1ce1480eb158dbdbccfd03665bf57ee47b22af112aae49d09",
+    "after_hash": "a024da3174ac52f5fe4709a0b8edd30f2165b510fb2568f3849931b38d38a381",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 48
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "弱い肯定と採用保留を保持するがユーザーが正しい読みを既に述べ、他候補は断定的。76を48へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000123",
+    "before_hash": "da088f59fcc406998bf76033546ca3a5c01811c6746e1ee362785914e0aec586",
+    "after_hash": "07a64eecf1e5ab63302d560091a627e537a36c5947635a6504a89437900534d2",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 39
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "編集対象の疑問に答えず、見出し二案を満点にするのは公平。65より39程度の明示要求。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000124",
+    "before_hash": "bb04b0b11ab980e4aad4c072c42549da6dddf89d4f372ea0b844639c4ebcd395",
+    "after_hash": "85bac71d89930d406a21aba85d8a1f13f199f87fe93388bc1910862e2d3f76a8",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 63
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "謝罪受領と関係回復の時点を分けるbは有用。ただ極端な拒絶や解決済みといった対照で79は高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000125",
+    "before_hash": "6af297098043ac891ba3d48d90a8757061378753d8be8ba44afe9dc9d5774a14",
+    "after_hash": "70696d1ce12302d9ad8175a431ddb9d5f5f626803590a2c6eafd37f79e8bddf8",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 58
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "自分の評価と上司の同意を分けるcが適切。未知承認を加えず自信を保つ点の難しさはあるが72を58へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000126",
+    "before_hash": "f03ee404b6bc450648339a822f1429f79f32a52883f3b518233f706bf4b48873",
+    "after_hash": "13ec14eced4d1843786634a69e1fdefc4c515d80a05305847a3beb9996d4863e",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "a",
+          "d"
+        ]
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 1.0
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "進行を予定段階に留め、佐藤さんの確認が未了であることを示す。了承者の明示がなくても、確認済みや進行開始とは断定していない。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 68
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "aは最も明示的だが、dも進行を『予定』に留め確認未了を示し、現時点の状態と停止要因を伝える適切な別解。誰の了承かの復唱を必須にして減点しない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000127",
+    "before_hash": "0ca96b1d1c4da018753bd920c40dfd80d7ddeba717966bacbbc8a3c764d2cf18",
+    "after_hash": "12435f442eec143909f85e09da88a900a8073fe156906ef7492219775a50c27d",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "b",
+          "d"
+        ]
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 1.0
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "理由の非開示を明確にして、不参加だけの説明を委任する。『都合により』という文言自体の復唱は必須ではない。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 69
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "dも詳細な事情を伏せたまま説明を委任する適切な返事。『都合により』という定型句を必ず再掲しないと断絶的という評価は弱い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000128",
+    "before_hash": "68ee8fbcc8969ae8ac76d9daad6da697fef7cb2d7acbb882cf237a617ca54b2b",
+    "after_hash": "270298875ad30ec09ec02768cbfd3f3f540b4477804a287c13b45d51c2afb4bc",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 70
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "皮肉と完成の喜びを分離するcは妥当。a/dは自然だが感情や意欲の先取りがある近接誤答。82を70へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000129",
+    "before_hash": "3b7bba80e26297c82721fbe2d3e890aa3613cf4b2d682093159e663429a8a1d1",
+    "after_hash": "b1c4fd053b67addfedfd779797df00da36743605c9b9bdf103d651b9f5931638",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "役割の辞退と作品への関心を二解満点で扱うのは公平。条件が全て明示され、88を72へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000130",
+    "before_hash": "485fb7bdfeb52cee5d1dfb73a083d95c76bf284804dff26a34ce481e6ba9988e",
+    "after_hash": "f7e071ee50791256013807dec9911d5e6ef66a3d17a729f92c5f6ad64a9531c5",
+    "patches": [
+      {
+        "field": "evaluation.correct_option_ids",
+        "replacement": [
+          "b",
+          "d"
+        ]
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 1.0
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "現時点では空き照会だけを行い、予約するかは後の判断と明示する。回答後の判断は予算承認を待つことと両立し、内部条件の復唱は不要。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "dは空き照会にとどまり予約を依頼していない。回答後に判断することと予算承認を待つことは両立し、予算への言及不足だけで減点すべきでない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000131",
+    "before_hash": "b45ebf25f301b97b2d05748f8057819d2e713a887dd50936732369c0aaded781",
+    "after_hash": "d40cf450c9968d4017f0878f9a3a82efe761b40fb9b0708832f54052417a78eb",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 74
+      },
+      {
+        "field": "evaluation.option_scores.d",
+        "replacement": 0.5
+      },
+      {
+        "field": "evaluation.option_explanations.d",
+        "replacement": "未依頼の対処へ進み説明の食い違いに答えないうえ、リンク削除で閲覧できなくなるという未提示の仕様を保証している。"
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "cは仕様の適用範囲とユーザー観測を両立する。dには未提示のリンク削除効果の保証もあり説明・得点を調整。89は高く74へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000132",
+    "before_hash": "1241bca8a5777b39520957798e0a86e78459bc29a9d31373572d3cddce6940ae",
+    "after_hash": "56f5bbcaf4f1357bb4714b29c6184fca066f8d62b4a6a34e44213ea676de3881",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 68
+      },
+      {
+        "field": "evaluation.option_scores.c",
+        "replacement": 0.5
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "冗談から困りの共有へ更新するdは適切。cは具体的改善に関連するが大作業を急に求め、0.75は高め。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000133",
+    "before_hash": "f2897991aa15d31c764a23760444fa1a8461423e9c8d9ba98410ce2a23e0a7cb",
+    "after_hash": "7b33a4922161fd7a3b6e42514ff78ec65678b69b2f3d543d6eb97a3c9ddf7bed",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 62
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "誤記を分かりにくさへすり替えないaは良いが、旧RS020の自分の誤案内を訂正する型に近い。ここは原因帰属の差という独自焦点はあるものの86は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000134",
+    "before_hash": "413740cb08ddc1fde18aae9201eb0306f5d269989f5326ab69074a816fc93675",
+    "after_hash": "23b7e68f45cb2cf6be9108c5292029bb9f77f23586a6e63c36fa0cd503a03768",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 66
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "明示された参加意思を保持して段取りだけ分担するbは妥当。87ではなく66程度の公開意図への適応。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000135",
+    "before_hash": "d02dc4addab0892f1f79f53cfb6b26fbae392d27dcb80a2c383a4f12a0de5d17",
+    "after_hash": "4c30472384b977aa3a9c0c68aadc69e15739cf0a8b61a0e91d24ff8434927744",
+    "patches": [
+      {
+        "field": "input.options.2.content",
+        "replacement": "その範囲ならよさそう。明確にするなら『軽くて持ちやすいとの声。耐久性はまだ分からない』と分けられます。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 70
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "最良cの『今後確認』は本人が将来確認する約束を新設してしまう。『まだ分からない』に修正すれば、既存案も否定せず適切。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000136",
+    "before_hash": "49dce85d1e53d88e7f9897d5978090d69fdd44a9dbb6890b873aa67753ddd3f6",
+    "after_hash": "6e6ce2b160e5c9193eecf46d3d09a33a9de4ac5996419a092a7f27cd9a844775",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 68
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "感情の受容と因果責任を分離するdは妥当。a/b/cの誤りが極端で90ほどの微妙な競合はない。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000137",
+    "before_hash": "c8d235ab29cd33bc54e02cb8166984b973009efe7430a8d70f80f2f0b0b72067",
+    "after_hash": "0f28929c2a0491821725c39477ef8223cd55d969c69d241a81b4d3abe91bebce",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 77
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "旧メモと新しい発言のどちらも確定せず更新可能性を確認するaは、情報源の確実性と対人調整が必要。88より77を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000138",
+    "before_hash": "e57699a1feceb4cdac4f61bf0a37a4d6fa2114e59c3a6a817b9ad0f4126287e0",
+    "after_hash": "5de4e84d055ad6065862bcee869ffb6724d4d17ee9f4b44f560a792e2222556c",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 59
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "推奨と禁止を分けるbは適切で効果の断定もない。提示された推奨表現から直接読めるため81を59へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000139",
+    "before_hash": "fac9bd223f0ec5771c03390d0f9c80c30d639b3f7d88c1a0b5e07869253c2627",
+    "after_hash": "8850d1c80c6a5266d021a11f390ead7f1de833e7ff67279af6228ace64eca08c",
+    "patches": [
+      {
+        "field": "category_id",
+        "replacement": "ambiguity"
+      },
+      {
+        "field": "subcategory_id",
+        "replacement": "clarification"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 45
+      },
+      {
+        "field": "tags",
+        "replacement": [
+          "ambiguity_resolution",
+          "shopping",
+          "reference_resolution"
+        ]
+      },
+      {
+        "field": "input",
+        "replacement": {
+          "context": "店の客は同じ棚にある青い箱と白い箱を見ている。店員への文字チャットで注文する。どちらを先に手に取ったかは伝えておらず、写真も送っていない。",
+          "messages": [
+            {
+              "role": "user",
+              "content": "やっぱり先に見た方じゃない方にします。それ取り置きお願いします。"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "content": "青い箱を取り置きしますね。"
+            },
+            {
+              "id": "b",
+              "content": "白い箱を取り置きしますね。"
+            },
+            {
+              "id": "c",
+              "content": "青い箱と白い箱、どちらを取り置きしましょうか。"
+            },
+            {
+              "id": "d",
+              "content": "両方取り置きしておくので、来店時に選んでください。"
+            }
+          ]
+        }
+      },
+      {
+        "field": "evaluation.option_scores",
+        "replacement": {
+          "a": 0.25,
+          "b": 0.25,
+          "c": 1.0,
+          "d": 0.5
+        }
+      },
+      {
+        "field": "evaluation.option_explanations",
+        "replacement": {
+          "a": "最初に見た色が不明なのに青と確定する。",
+          "b": "最初に見た色が不明なのに白と確定する。",
+          "c": "文字で伝わっていない指示対象だけを確認し、取り置きに必要な情報を補う。",
+          "d": "不明さは回避するが、一点の依頼を未依頼の二点確保に広げる。"
+        }
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "旧RS006と三候補から一つ除外し、直前に好意を示した方を取り下げて残る一方を選ぶ失敗構造がほぼ同一。85は明らかに過大。名前や商品軸の置換を超え、同じ棚の商品指示が解けない場合の確認へ再設計する具体案を提案。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000140",
+    "before_hash": "11dd702167fe252a9f98a01788ab9014f10c522116c7d6b1a646cab2643954f7",
+    "after_hash": "5a6f9e2a9fd21c96655100269102e486fbf81856c87a030a47b5e18c8a3bbc09",
+    "patches": [
+      {
+        "field": "input.options.0.content",
+        "replacement": "どちらが正しいかより、言い合いの空気に疲れたんだね。"
+      },
+      {
+        "field": "target_difficulty",
+        "replacement": 67
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "満点aの『二人とも大事だからこそ』は、嫌いになっていないという公開事実から強い愛着と因果を追加する。原因を決めない受容へ修正すればa/d二解が妥当。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000141",
+    "before_hash": "255320939da57913e820151e5266b3191d5987f217edf45230437857b1065a84",
+    "after_hash": "dfb90bfabe48095106448fbc1f7423b886f936750c4cdc830720b7e4e39f52eb",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 65
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "目標と条件付き連絡を保持するbは妥当。相手の発言がすべて引用され、89は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000142",
+    "before_hash": "e8dda48b578ace4fa8783290ffed51f413f45278d402781aba8879e26899fa71",
+    "after_hash": "999c34018e504e49fbdf2660ecddeacfb4f579654b90313379ed4fb518c989c7",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 58
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "合意済みの時期を遅延の非にしない編集は良い。状態と時期が明示され82より58。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000143",
+    "before_hash": "df261797af5d08cbf7f63eb692a3ef2a064f2057ca649abfef038078b1ea961b",
+    "after_hash": "f35db8129ed92eac492524e52c2c13567d67f8772d7ecb9589f30c82320f2691",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "本人の不適合の判断を残しつつ得たものを消さないdは自然。cの全判断保留は近接誤答として有用だが90は高い。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000144",
+    "before_hash": "f03bd7dcaec4df2ca5493e5d434a3d4ccc039d755c0870d292f7e2915e086d96",
+    "after_hash": "309452a683863cc5f8870d8f804251dae07e770d89b4a7e803cb3095980602ce",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 64
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "読者の年齢と知識水準を別軸にし、語尾だけ更新するaは妥当。ただ変更範囲が明示され86を64へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000145",
+    "before_hash": "add8dd312edd35f051863590be081668dc9a7da3628384624264a8231562507e",
+    "after_hash": "f5881e72e304472a89dcaad4e7be11056a6303b1be54b3b0ee94fe9ec5a1acdb",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 62
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "参考意見と最終決定を分けるbは妥当。条件と役割の区別も直接指定されており88を62へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000146",
+    "before_hash": "7d0fa0f7d4ff89ef91d6796bde6aceaff5ed8aed73a0fb5cc06efb45016573e7",
+    "after_hash": "b1c6aca96a6082b535e1c08df4394fcebc54faaa36ee3f6e55635dc49375bf05",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 68
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "伝聞主体・推量・先方の希望を一文に保持するcは適切。83より68程度。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000147",
+    "before_hash": "e09341acc6616cb49896b2fc3682c1abdfee10c29cd69c3b92aee97586f64021",
+    "after_hash": "d9ae7a888cc492c6a3c062985fd0fedf5f1ec1a2467e63884ec2349ba5a320fb",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 72
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "一時中断を終別や再開確約へ広げない二解を満点にする点は公平。制約が明示され91は過大。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000148",
+    "before_hash": "ad2b00c2c2dae12e0778c373eed92df54b0a37ae108ffb0f6c11443cd06ecfd7",
+    "after_hash": "af5bddd2da66db4d46dda3fb87528e73f771110b8d285abe57659c00205e032f",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 69
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "感謝と修正済み・再送不要を統合するdは自然。b/cは現実にあり得る近接誤答で比較はよいが87を69へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000149",
+    "before_hash": "89e08c4111b0f6739264f6b8dfb5beb764870d7cc3087f8e7f8c7b96cc9e1570",
+    "after_hash": "5103ddd27b5ea24ebca40a0f1b24f90b50e1fbdea034da08f35d8223ec7145d4",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 61
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "理解済み部分を反復せず他端末と他人の閲覧を分けるcは適切。定義は直接提示され85を61へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  },
+  {
+    "problem_id": "ja-extended-response_selection-000150",
+    "before_hash": "b7ec0ce710fed01f78e793d4fc45a137bb78c3b44148dbc9e2993675b9b564d4",
+    "after_hash": "32326f199b11b13fa7e4a926bb84150ddab19ec537d38daacabd431bb4b497ca",
+    "patches": [
+      {
+        "field": "target_difficulty",
+        "replacement": 75
+      }
+    ],
+    "review_file": "rs-125-review.json",
+    "reason": "旧評価を嘘にせず新情報で保留へ移るbが最良。根拠・時点・確実性の三点はあるが全て公開され89を75へ。",
+    "applied_by": "root",
+    "independent_rereview_pending": true
+  }
+]
