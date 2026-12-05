@@ -1,6 +1,6 @@
 # 日本語会話評価 / Japanese Preview v1
 
-日本語の自然な自由回答を評価する独立モードです。既存の数学・論理・プログラミング等の生成器、採点版、保存済みセットのハッシュは維持します。コーパス・回答・採点情報は評価と研究だけに使用し、学習、Fine-tuning、蒸留、強化学習、学習データ選別には転用しません。正式コーパス本体と品質記録は`datasets/japanese/`でGit管理します。回答・採点ログはGit管理外です。
+日本語の自然な自由回答を、通常のカテゴリ選択から固定コーパスで評価します。他分野と同じセット・ランに含め、指標は形式別に集計します。既存の数学・論理・プログラミング等の生成器、採点版、保存済みセットのハッシュは維持します。コーパス・回答・採点情報は評価と研究だけに使用し、学習、Fine-tuning、蒸留、強化学習、学習データ選別には転用しません。正式コーパス本体と品質記録は`datasets/japanese/`でGit管理します。回答・採点ログはGit管理外です。
 
 ## 実装判断と既存実装との整合
 
@@ -8,13 +8,13 @@
 
 - 既存のProblem/AnswerSpec/Grade/Resultを置換せず、`features.japanese`に評価レコード、logical_id、case_idを保存します。専用の外部スキーマをAdapterで内部表現へ接続します。
 - `PublicProblem`は日本語評価だけrole付きmessagesを持ち、従来はpromptとproblem_idの2項目だけをシリアライズします。`Problem.public()`はinputからだけ構築し、metadata/evaluation/provenanceは推論境界を越えません。
-- `SetConfig.count`は内部推論ケース数。従来評価は最大8,000のまま、日本語だけ11,500まで。外部JapaneseConfigは論理問題最大10,000。MPは1ペア1件、A/Bを連続した独立ケースに展開し、再試行は失敗したケースのみです。
+- 通常の共通選択では`SetConfig.count`は論理問題数で、日本語を含むと最大10,000、実際の推論は最大11,500回。互換用の単独JapaneseConfigも論理問題最大10,000ですが、旧単独経路の保存SetConfigには推論ケース数を記録します。通常生成器だけの上限と混在時の通常生成器割当は8,000のままです。MPは1ペア1件、A/Bを連続した独立ケースに展開し、再試行は失敗したケースのみです。
 - DB v4は日本語コーパス、索引付き問題、追記専用採点履歴を追加します。既存のセットや結果を再生成しません。旧アプリはv4を開けません。更新前に停止してデータ領域をバックアップしてください。
 - CLI/Webは同じImporter、sampling、Scheduler、採点・集計を使用します。日本語に通常評価の総合正答率を流用せずN/Aとし、4形式の指標を別に表示します。任意の合成指標は初版では実装しません。
 
 ## 固定データ契約
 
-公開可能な契約は[japanese/schemas](japanese/schemas)、カテゴリは[japanese/registry.json](japanese/registry.json)、採点軸・アンカーは[japanese/rubrics](japanese/rubrics)です。型の正本は`japanese_schema.py`。JSON Schemaに加え、Pythonでrole交互順序、参照ID、カテゴリと小カテゴリ、正解の1点、選択肢の重複などの相互条件を検証します。未登録カテゴリを自動追加しません。旧スキーマ/rubric版1.0.0とID末尾v1を維持し、改善版はスキーマ/rubric版1.1.0とID末尾v2を使用します。v2の基準はrubrics/v2に独立保存します。
+公開可能な契約は[japanese/schemas](japanese/schemas)、カテゴリは[japanese/registry.json](japanese/registry.json)、採点軸・アンカーは[japanese/rubrics](japanese/rubrics)です。型の正本は`japanese_schema.py`。JSON Schemaに加え、Pythonでrole交互順序、参照ID、カテゴリと小カテゴリ、正解の1点、選択肢の重複などの相互条件を検証します。未登録カテゴリを自動追加しません。旧スキーマ/rubric版1.0.0とID末尾v1を維持し、改善版はスキーマ/rubric版1.1.0とID末尾v2を使用します。v2の基準はrubrics/v2に独立保存します。現行0.5.0はschema/rubric1.2.0と末尾v3を使い、ST/MTのnaturalness/grammar/intent/relevance、MTのcontextを必須とします。タグレジストリとknowledge_dependencyを明示し、知識依存度と履歴長の群を混同しません。
 
 - ST: user発言1件。公開contextを先頭発言へ`状況: ...`として付加できます。
 - MT: user/assistant交互、userで終了。3〜101発言、`history_mode=fixed`のみ。過去のassistant発言は対象モデルが生成したものではありません。
@@ -42,6 +42,8 @@ URL取得、コード実行、ZIP展開をImporterで行いません。パスト
 
 既定はhuman_reviewedのみ。未確認試作を使うときだけ`allow_unreviewed=true`を明示します。同一コーパス版、設定、seed、rubric版は同じ問題順・選択肢順・ハッシュです。freezeはモデル選択と独立し、同一セットを複数モデルに再利用できます。実行時のモデルsnapshotを別途保存します。
 
+以下は追加コーパスを明示利用する互換CLIの例です。同梱版の通常利用に取り込み操作は不要です。
+
 ```sh
 uv run forge corpus-import /absolute/private/corpus/manifest.json
 uv run forge corpus-list
@@ -58,7 +60,7 @@ config.json例:
 
 既存の`model-register`で登録済みのローカルOllama/Transformersを使用します。Mockは診断のみ。Codex liveを日本語評価へ新たに接続しません。Transformersはローカルchat_templateがなければ失敗し、履歴を1発言に潰したり黙って切り詰めたりしません。
 
-Webは通常どおり`npm --prefix apps/web run build`、`uv run forge serve`（既定127.0.0.1:8000）で起動し、「日本語会話評価」を開きます。Windowsも既存PowerShell手順で起動できます。Windows実機確認は別途必要です。
+Webは通常どおり`npm --prefix apps/web run build`、`uv run forge serve`（既定127.0.0.1:8000）で起動し、「新しいベンチマーク」→「カテゴリと生成器」→「日本語能力」で選びます。Windowsも既存PowerShell手順で起動できます。Windows実機確認は別途必要です。
 
 ## 採点と指標
 
@@ -146,3 +148,9 @@ MTの履歴長は3発言5件、5〜7発言9件、9〜15発言7件、17〜31発�
 固定データの項目は「固定データ・Preview」と表示して選択可能にします。verified生成器と偽って登録せず、人手確認・校正が未実施であることを共通の配分説明に記載します。選択自体をそのPreview条件での利用操作とし、旧単独画面だけに存在した別の取り込み・未確認チェック等は要求しません。抽出条件とコーパスhash、ルーブリック・タグ版を固定セットに保存します。
 
 混在ランでは問題ごとのgrading_typeでルール採点を選び、通常問題の正答率の分母・カテゴリ重み・難易度分析に日本語の品質採点を混ぜません。共通の結果画面に日本語形式別の品質・正答率・採点率と既存の採点版操作を表示します。日本語の回答・判断だけを日本語集計へ入れ、保存回答の再採点、採点版比較、全ケースと採点履歴のアーカイブ復元を維持します。日本語を含まない旧セット作成とhashは従来経路のままです。
+
+## 0.5.0の10,000件拡張・返却レビュー状況
+
+2026-12-05時点で、B/Cを再統合した5,000件・5,750推論ケースの開発候補があります。正規化manifest hashは `dd5161775f002bbc4d172755c95a16d1faf6e429d879ee0f7337acd1498b92f9`、seed=20261204の固定セットhashは `97e882d6215117905d8221a6bcdc06697874b24e0e01b29f031fdf101d426ec6` です。実リポジトリの5,000件で取り込み、同一hash再利用、固定、SQLite保存、CLI/API生成、アーカイブ復元をソフトウェア確認済みです。これはMock推論や日本語品質・Judge校正ではありません。
+
+返却されたレビューでは、Bの固定57件と未決34件を現行候補hashで確認して統合しました。提案修正6件をB3件・D3件の草稿に適用し、修正版は私が読み直しました。新規12件を含むDの著述済み244件は243件採用、1件要修正です。新規12件は私が全件確認して11件を採用、1件を近い題材との類似懸念で要修正としました。Dはまだ配布候補へ加えておらず、10,000件まで4,756件の著述が残っています。人手レビューは0です。

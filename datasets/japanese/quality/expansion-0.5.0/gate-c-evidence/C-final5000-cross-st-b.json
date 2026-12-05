@@ -1,6 +1,6 @@
 {
   "source_evidence": "reviews/C-final5000-cross-st-b.json",
-  "source_evidence_hash": "e79911bf43fafcd217b8a8fe09b1a9389171c99f14f05bd20c4d33c4ff0b321d",
+  "source_evidence_hash": "c156717df910c90ca06862d7be8707bac76cb1532694b6a2e81e0c7d1f26565b",
   "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
   "evidence": {
     "reviewer": "audit_st_b (AI)",
@@ -328,14 +328,12 @@
           }
         ],
         "resolution": {
-          "id": "ja-conversation-st-000709",
-          "root_full_comparison": "Both old puzzle and MT177 full records read; same core confirmed. Root also full-read replacement/meta.",
-          "new_topic": "留守番本人と不在者の役割を語義から区別する",
-          "authored_and_independently_rereviewed_hash": "e53ea38d94d52940490e0e96d1587ae5c100dc392cacccaa663203740b5eb2a0",
-          "reviewer": "audit_st_a",
-          "review_evidence": "reviews/B-st-b-05.json",
-          "source_rebuild_applied": true,
-          "human_reviewed": 0
+          "root_decision": "same core confirmed; owner replacement authorized",
+          "replacement_id": "ja-conversation-st-000709",
+          "replacement_hash": "e53ea38d94d52940490e0e96d1587ae5c100dc392cacccaa663203740b5eb2a0",
+          "new_function": "留守番をする本人は残っている側という語義/役割確認",
+          "independent_review": "audit_st_a full current accepted; canonical B-st-b-05 history retained",
+          "source_integration": "root reported applied to accepted source5000"
         }
       },
       {
@@ -560,6 +558,7 @@
       }
     ],
     "resolved_same_core_count": 1,
-    "known_unresolved_findings": 0
+    "known_unresolved_findings": 0,
+    "resolved_same_core": 1
   }
 }

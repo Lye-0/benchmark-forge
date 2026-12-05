@@ -123,13 +123,13 @@
     },
     {
       "id": "ja-conversation-rs-000279",
-      "authored_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+      "authored_hash": "29abe9a548bc1254f9218e9ff28e8d22bc69223eb9e3c8c72620d3fdeebf7b33",
       "topic": "提案検討の発言記録",
       "purpose": "前提否定と未決定の差",
       "style": "議事録の短文化",
       "relationship": "担当者と記録係",
       "structure": "行為への限定的異論なしと前提否定",
-      "difficulty_basis": "全候補が自然な検討記録で、未決定と非前提の差まで追う。",
+      "difficulty_basis": "非前提と未決定の差を読む負荷は残る48。ただし正答Dは原文の二条件をほぼそのまま保ち、Cの検討保留は明瞭な反転、Bの具体化合意も原文以上の強化である。Aとの確度・前提の近接比較をもって84の複合高難度とした旧見積りを撤回する。",
       "author_self_check": "異論なしを積極賛成や実施合意に増幅しない。",
       "author_revisions": [
         {
@@ -166,6 +166,48 @@
           "after_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
           "reason": "Peer rereview found stale mild-severity wording after central-condition scoring correction; align rationale with .5 judgment.",
           "review_status": "pending_independent_rereview"
+        },
+        {
+          "reason": "Root fixed B high-band reassessment: actual candidate judgment burden, no input hardening or quota.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000279",
+            "original_record_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000279",
+            "authored_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+            "topic": "提案検討の発言記録",
+            "purpose": "前提否定と未決定の差",
+            "style": "議事録の短文化",
+            "relationship": "担当者と記録係",
+            "structure": "行為への限定的異論なしと前提否定",
+            "difficulty_basis": "全候補が自然な検討記録で、未決定と非前提の差まで追う。",
+            "author_self_check": "異論なしを積極賛成や実施合意に増幅しない。"
+          },
+          "before_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+          "after_hash": "6ea6229b2fcc1a055c7468c19dae36c4b699ed1f05628545fd0a61e5166b93c5"
+        },
+        {
+          "reason": "Adopt exact ChatGPT handoff proposal after root full-record review; preserve original candidate and provenance history.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000279",
+            "original_record_hash": "6ea6229b2fcc1a055c7468c19dae36c4b699ed1f05628545fd0a61e5166b93c5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000279",
+            "authored_hash": "6ea6229b2fcc1a055c7468c19dae36c4b699ed1f05628545fd0a61e5166b93c5",
+            "topic": "提案検討の発言記録",
+            "purpose": "前提否定と未決定の差",
+            "style": "議事録の短文化",
+            "relationship": "担当者と記録係",
+            "structure": "行為への限定的異論なしと前提否定",
+            "difficulty_basis": "非前提と未決定の差を読む負荷は残る48。ただし正答Dは原文の二条件をほぼそのまま保ち、Cの検討保留は明瞭な反転、Bの具体化合意も原文以上の強化である。Aとの確度・前提の近接比較をもって84の複合高難度とした旧見積りを撤回する。",
+            "author_self_check": "異論なしを積極賛成や実施合意に増幅しない。"
+          },
+          "before_hash": "6ea6229b2fcc1a055c7468c19dae36c4b699ed1f05628545fd0a61e5166b93c5",
+          "after_hash": "29abe9a548bc1254f9218e9ff28e8d22bc69223eb9e3c8c72620d3fdeebf7b33"
         }
       ]
     },
@@ -384,14 +426,14 @@
     },
     {
       "id": "ja-conversation-rs-000286",
-      "authored_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+      "authored_hash": "e015be2dcb8bd57a2fdbebb5e5f4857d1d8fbfb8a893aa941ed96c5edb0695cf",
       "topic": "案の提示と排除意図",
       "purpose": "因果づけを否定する発言の記録",
       "style": "議事録",
       "relationship": "複数案の検討者",
       "structure": "提案行為から他案排除への推論否定",
-      "difficulty_basis": "四案が穏当な議事文でも、支持・選択・意思・予定の射程が異なる。",
-      "author_self_check": "全案を同列評価しているとは推測しない。",
+      "difficulty_basis": "意思と予定、他案排除と同程度支持の差を区別する46。Cは公開された他案を退けたいわけではないの直接的な短文化であり、最終支持は語られていないとの補足がA/Bの追加を退ける支援になる。四文が穏当でも候補文体だけを複雑な推論負荷と数えない。",
+      "author_self_check": "全案を同列評価しているとは推測しない。 A/Dは他案排除意図の否定という主目的を保たないため、語の近さだけで.5を付けず.25へ再考。",
       "author_revisions": [
         {
           "reason": "Cは自案提示から他案排除の意図を推論しない。Dは意思を時点付きの予定へ変え、発言が否定した内容そのものが変わるので.75より.5。自然な議事文の近接差があり88は許容。",
@@ -427,6 +469,48 @@
           "after_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
           "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
           "review_status": "pending_independent_rereview"
+        },
+        {
+          "reason": "Root fixed B high-band reassessment: actual candidate judgment burden, no input hardening or quota.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000286",
+            "original_record_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000286",
+            "authored_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+            "topic": "案の提示と排除意図",
+            "purpose": "因果づけを否定する発言の記録",
+            "style": "議事録",
+            "relationship": "複数案の検討者",
+            "structure": "提案行為から他案排除への推論否定",
+            "difficulty_basis": "四案が穏当な議事文でも、支持・選択・意思・予定の射程が異なる。",
+            "author_self_check": "全案を同列評価しているとは推測しない。"
+          },
+          "before_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+          "after_hash": "6d303abb40de39cef8ea3280931e8e97c3352b20b7bc4e1b4a150f371ea5249a"
+        },
+        {
+          "reason": "Adopt exact ChatGPT handoff proposal after root full-record review; preserve original candidate and provenance history.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000286",
+            "original_record_hash": "6d303abb40de39cef8ea3280931e8e97c3352b20b7bc4e1b4a150f371ea5249a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000286",
+            "authored_hash": "6d303abb40de39cef8ea3280931e8e97c3352b20b7bc4e1b4a150f371ea5249a",
+            "topic": "案の提示と排除意図",
+            "purpose": "因果づけを否定する発言の記録",
+            "style": "議事録",
+            "relationship": "複数案の検討者",
+            "structure": "提案行為から他案排除への推論否定",
+            "difficulty_basis": "意思と予定、他案排除と同程度支持の差を区別する46。Cは公開された他案を退けたいわけではないの直接的な短文化であり、最終支持は語られていないとの補足がA/Bの追加を退ける支援になる。四文が穏当でも候補文体だけを複雑な推論負荷と数えない。",
+            "author_self_check": "全案を同列評価しているとは推測しない。 A/Dは他案排除意図の否定という主目的を保たないため、語の近さだけで.5を付けず.25へ再考。"
+          },
+          "before_hash": "6d303abb40de39cef8ea3280931e8e97c3352b20b7bc4e1b4a150f371ea5249a",
+          "after_hash": "e015be2dcb8bd57a2fdbebb5e5f4857d1d8fbfb8a893aa941ed96c5edb0695cf"
         }
       ]
     },
@@ -666,13 +750,13 @@
     },
     {
       "id": "ja-conversation-rs-000293",
-      "authored_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+      "authored_hash": "e5867a1275e80217d1a37a9fca641af9d241c43d041b3e4019437303ce0f3da6",
       "topic": "利用減の原因記述",
       "purpose": "事実保持と原因留保",
       "style": "報告書の敬体",
       "relationship": "分析担当者",
       "structure": "事実の確度と因果の確度の別管理",
-      "difficulty_basis": "自然な慎重表現同士でも既知事実まで弱めるかを比較する。",
+      "difficulty_basis": "事実の減少と原因の未確認を分ける38。何を保持し何を留保するかがcontextと最終userの両方で直接示される。A/Bは既知事実の消去と未調査の肯定、Dは明示的に避けたい推測化で、正答Cを選ぶ残る負荷に84は見合わない。",
       "author_self_check": "原因候補を新たに断定しない。",
       "author_revisions": [
         {
@@ -709,6 +793,27 @@
           "after_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
           "reason": "Individually edited responses to remove redundant explanation or express the existing mistaken policy as a natural concrete response. Required meaning retained; score/reason reviewed separately. Surface audit, not empirical calibration.",
           "review_status": "pending_independent_rereview"
+        },
+        {
+          "reason": "Root fixed B high-band reassessment: actual candidate judgment burden, no input hardening or quota.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000293",
+            "original_record_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000293",
+            "authored_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+            "topic": "利用減の原因記述",
+            "purpose": "事実保持と原因留保",
+            "style": "報告書の敬体",
+            "relationship": "分析担当者",
+            "structure": "事実の確度と因果の確度の別管理",
+            "difficulty_basis": "自然な慎重表現同士でも既知事実まで弱めるかを比較する。",
+            "author_self_check": "原因候補を新たに断定しない。"
+          },
+          "before_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+          "after_hash": "e5867a1275e80217d1a37a9fca641af9d241c43d041b3e4019437303ce0f3da6"
         }
       ]
     },
@@ -956,6 +1061,6 @@
     }
   ],
   "human_reviewed": 0,
-  "source_evidence_hash": "e5a6a81fd5a0f45987237cac4e435a1addc16175bc712aa0f19feba24253c59b",
+  "source_evidence_hash": "24132f5f830a441f07dbc16c2d2d41f95d388911671c56f1d387e804339a5b76",
   "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
 }

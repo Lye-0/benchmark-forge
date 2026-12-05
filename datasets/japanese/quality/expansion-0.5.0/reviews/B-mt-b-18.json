@@ -8,10 +8,13 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000582",
-      "reviewed_hash": "fa45e2c43e9d52027e85e839ffb278014482bacb53a7fcf47e79211d03366bb3",
+      "reviewed_hash": "d782c9485425d9bd44cfe3d855002ec3758572b1fd7c22b40f3451eb736f4e12",
       "judgment": "accept",
-      "basis": "33発言の物語設定を全読。記憶保持と感情未確定、電源断中の意識なし、再訪非約束を矛盾させず、指定の二発話から通常案内へ至る三文紹介にまとめる。棄却した悲劇や撤去を戻さない。",
-      "issues": []
+      "basis": "翌朝の起動、二つの指定発話、通常業務への復帰を三文程度に収める。電源断中の意識や感情、約束を断定せず、題名を追加しない。長い履歴から創作条件を選ぶ負荷として60を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000583",
@@ -43,10 +46,13 @@
     },
     {
       "id": "ja-conversation-mt-000587",
-      "reviewed_hash": "7f3ba087194e548b533a0886e73485c963ac265dec8f97ed97971f1df7684aeb",
+      "reviewed_hash": "851f15a3faf8836955b6e0cc90c508fef1b5325a72d6c21703affa998cd0ac7c",
       "judgment": "accept",
-      "basis": "17発言で感情の推定、作業支援の撤回、母への状況連絡への転換を保持。写真保管と送れる範囲だけ伝え、アルバムや整理期限を約束しない。",
-      "issues": []
+      "basis": "整理未了・保管済み・希望に応じ送れるという三点を母に自然に伝える。アルバムや期限を約束しない。最終依頼が具体的なので42を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000588",
@@ -82,8 +88,30 @@
           "issue": "店の前に is an unprovided location; remove location."
         }
       ]
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000582",
+          "reviewed_hash": "fa45e2c43e9d52027e85e839ffb278014482bacb53a7fcf47e79211d03366bb3",
+          "judgment": "accept",
+          "basis": "33発言の物語設定を全読。記憶保持と感情未確定、電源断中の意識なし、再訪非約束を矛盾させず、指定の二発話から通常案内へ至る三文紹介にまとめる。棄却した悲劇や撤去を戻さない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000587",
+          "reviewed_hash": "7f3ba087194e548b533a0886e73485c963ac265dec8f97ed97971f1df7684aeb",
+          "judgment": "accept",
+          "basis": "17発言で感情の推定、作業支援の撤回、母への状況連絡への転換を保持。写真保管と送れる範囲だけ伝え、アルバムや整理期限を約束しない。",
+          "issues": []
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "756793a0fdd9efc70a15ceec44ae57bb997c2b4b5294d088969289fc2cbc9e0b",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "5f5998c62c7e42b2fe35225f416e3ce6698c523ace96bdbfbaa71f24c2c6baa8",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

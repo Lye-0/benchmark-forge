@@ -8,10 +8,13 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000529",
-      "reviewed_hash": "418f4d53beaa0f9f22fe650edb9c4cd4996482bca29dc179e46fe2296e97031c",
+      "reviewed_hash": "3028b5c51e69b8f6e6b21d925075248a99e0406e9138dcc5ff73edaa9ade7841",
       "judgment": "accept",
-      "basis": "現在は二回鳴らした後の雨で、三回目以降は無効という追加ルールを使う。二回の変化から周期性を補わず、指定作戦の否定とゲーム全体の解法不存在を区別した参考。",
-      "issues": []
+      "basis": "現在の雨、二回までの鐘の効果、三回目以降無効、傘では橋を使えないという限定規則から当該作戦が成立しないと答える。全攻略法を否定しない。答えに近い直前の説明があるため39が妥当。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000530",
@@ -77,6 +80,23 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "c14f78493cf03eaa54ae82dfa0c241e0eff4594feda655cd5e544e8118287731",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000529",
+          "reviewed_hash": "418f4d53beaa0f9f22fe650edb9c4cd4996482bca29dc179e46fe2296e97031c",
+          "judgment": "accept",
+          "basis": "現在は二回鳴らした後の雨で、三回目以降は無効という追加ルールを使う。二回の変化から周期性を補わず、指定作戦の否定とゲーム全体の解法不存在を区別した参考。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "e416fbfd05b61d304ca9b12e4fdc98e84f271772d74d440a2fab52ae6f3b7a1a",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

@@ -323,6 +323,104 @@
       "private_artifacts_retained": false,
       "passed": true,
       "total_seconds": 209.202
+    },
+    {
+      "kind": "actual-repository-corpus-software-verification",
+      "corpus": {
+        "key": "ja-conversation@0.5.0",
+        "count": 5000,
+        "manifest": "manifest.json",
+        "manifest_hash": "1e2b752e9343f139d58f2c86dd73d671015ec8134efc4b5f28020c0f2cc598c4",
+        "schema_version": "1.2.0",
+        "rubric_version": "1.2.0",
+        "publication": "repository",
+        "default": true
+      },
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "human_reviewed": 0,
+      "timings_seconds": {
+        "automatic_import": 2.718,
+        "reuse_and_hash_verification": 0.014,
+        "shared_freeze": 2.663,
+        "sqlite_save": 0.259,
+        "legacy_freeze": 0.971,
+        "fresh_cli": 5.816,
+        "fresh_api": 3.597,
+        "restore": 2.634
+      },
+      "logical_count": 5000,
+      "inference_cases": 5750,
+      "mock_inferences": 0,
+      "set_hash": "ac83c5d08d956af38f26f01334effc5e2b7bba40daac200269aa86ea1f60cddd",
+      "filters": [
+        {
+          "types": [
+            "single_turn"
+          ],
+          "categories": [
+            "daily_conversation"
+          ]
+        },
+        {
+          "types": [
+            "single_turn"
+          ],
+          "difficulty_min": 80
+        },
+        {
+          "types": [
+            "minimal_pair"
+          ]
+        },
+        {
+          "types": [
+            "response_selection"
+          ]
+        }
+      ],
+      "archive_bytes": 21600783,
+      "database_bytes": 45395968,
+      "private_artifacts_retained": false,
+      "passed": true,
+      "total_seconds": 29.392,
+      "scope_note": "Post-C single target-difficulty correction82→58 only; no extra Mock, prior5750 Mock evidence remains at original exact manifest354de. Final actual10k Mock still mandatory."
+    },
+    {
+      "kind": "actual-repository-corpus-software-verification",
+      "corpus": {
+        "key": "ja-conversation@0.5.0",
+        "count": 5000,
+        "manifest": "manifest.json",
+        "manifest_hash": "dd5161775f002bbc4d172755c95a16d1faf6e429d879ee0f7337acd1498b92f9",
+        "schema_version": "1.2.0",
+        "rubric_version": "1.2.0",
+        "publication": "repository",
+        "default": true
+      },
+      "real_model_inferences": 0,
+      "judge_calls": 0,
+      "human_reviewed": 0,
+      "timings_seconds": {
+        "automatic_import": 2.641,
+        "reuse_and_hash_verification": 0.013,
+        "shared_freeze": 2.462,
+        "sqlite_save": 0.214,
+        "legacy_freeze": 0.916,
+        "fresh_cli": 5.788,
+        "fresh_api": 3.496,
+        "restore": 2.345
+      },
+      "logical_count": 5000,
+      "inference_cases": 5750,
+      "mock_inferences": 0,
+      "set_hash": "34ecee792c1e2b2b52303b592edb88e2322da9e1d1ea31c7723536e947da446d",
+      "archive_bytes": null,
+      "database_bytes": null,
+      "private_artifacts_retained": false,
+      "passed": true,
+      "total_seconds": 27.505,
+      "scope_note": "B/C re-integrated source after returned review decisions; repository import, hash reuse, shared freeze, SQLite save, legacy freeze, CLI/API, and archive restore passed. This is software verification only; it is not a fresh Mock run or Japanese quality/judge calibration."
     }
   ],
   "intermediate_regression_checks": [
@@ -367,7 +465,60 @@
         "test_seconds": 10.3,
         "total_seconds": 16.8
       },
-      "credential_artifact_guard": "1424 repository files, no known patterns"
+      "credential_artifact_guard": "1424 repository files, no known patterns",
+      "post_commit_fresh_clone": {
+        "tested_commit": "4d741fd8bbffaa933371b9e9b37d645dd11ddb22",
+        "passed": 1,
+        "seconds": 4.72,
+        "core_autocrlf": true,
+        "logical_count": 5000
+      }
     }
-  ]
+  ],
+  "review_handoff": {
+    "source_archive": "ja-10k-chatgpt-handoff-01.zip",
+    "candidate_hashes_verified": true,
+    "reviewer": "root agent, read and decided directly; no subagents used for this review",
+    "returned_decisions": {
+      "original_candidates": 41,
+      "accept": 35,
+      "revise": 6,
+      "b_reassessment_subset": {
+        "total": 34,
+        "accept": 31,
+        "revise": 3
+      },
+      "d_subset": {
+        "total": 7,
+        "accept": 4,
+        "revise": 3
+      },
+      "b_high_band_fixed_cohort": {
+        "total": 57,
+        "accepted_current_hash": 57
+      },
+      "revision_proposals": {
+        "total": 6,
+        "applied_and_rereviewed": 6,
+        "b": 3,
+        "d": 3
+      },
+      "d_authored_including_new_batch": {
+        "total": 244,
+        "accepted_current_hash": 243,
+        "revise": 1,
+        "remaining_to_author": 4756
+      },
+      "new_d_batch": {
+        "total": 12,
+        "accepted_current_hash": 11,
+        "revise": 1,
+        "in_public_manifest": false
+      }
+    },
+    "human_reviewed": 0,
+    "real_model_inferences": 0,
+    "judge_calls": 0,
+    "full_10000_dataset_complete": false
+  }
 }

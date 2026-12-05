@@ -27,6 +27,15 @@
     "secret_scan": {
       "repository_files_checked": 1424,
       "known_patterns": 0
+    },
+    "post_commit_fresh_clone": {
+      "tested_commit": "4d741fd8bbffaa933371b9e9b37d645dd11ddb22",
+      "core_autocrlf": true,
+      "passed": 1,
+      "seconds": 4.72,
+      "logical_count": 5000,
+      "inference_cases": 5750,
+      "seed20261204_set_hash": "5699bf48417c54384f9694353315410df3d1bb9e69c2f5b395927b46141d3e37"
     }
   },
   "quality_report": "gate-c-distribution.json",
@@ -89,5 +98,19 @@
   "empirically_calibrated": 0,
   "real_model_inferences": 0,
   "judge_calls": 0,
-  "next": "D new5000 actual individually authored and independently reviewed, then E actual10000/11500 Mock and all final checks/CI/tag."
+  "next": "D new5000 actual individually authored and independently reviewed, then E actual10000/11500 Mock and all final checks/CI/tag.",
+  "post_gate_corrections": [
+    {
+      "id": "ja-conversation-st-000845",
+      "change": "Single authored difficulty82→58 after whole-record/meta owner reassessment, independent STB fresh read and root fresh read. Input/evaluation and other2999 C records unchanged.",
+      "old_draft_hash": "a707098bfaf15d1e8d46eb3b70caf1d07bd5e15e971484f0bf3a05d9e1f7f555",
+      "new_independently_reread_draft_hash": "c87e6348d06fe4b7b671c6bc76dbfa34b0fa5284c6a36b8ec02c5cda81f2a4f1",
+      "reason": "Both interpretation hypotheses are already supplied by the user; the clock supports a main reading and clarification suffices without resolving hidden intent. Earlier82 support withdrawn in peer history.",
+      "current_manifest_hash": "1e2b752e9343f139d58f2c86dd73d671015ec8134efc4b5f28020c0f2cc598c4",
+      "current_seed20261204_full_set_hash": "d177c085b1077e41a37a2d7061fd97c3224f5463195019381b1cabf583fb4bfb",
+      "software_report": "docs/development-reports/2026-12-05-japanese-c-post-845-software.json",
+      "verification": "Schema/count/all5000reviewhashes/4005transitionchains and actual5kCLI/API/freeze/SQLite/archive restore passed; no extra Mock. Original5750 Mock/freshclone evidence retains original354de manifest and4d741fd commit. Final10k Mock/freshclone still required.",
+      "latest_high_band_count": 112
+    }
+  ]
 }

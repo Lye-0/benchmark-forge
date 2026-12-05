@@ -8,10 +8,13 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000539",
-      "reviewed_hash": "fc013d39127b5b379050d37345cace5bf5595ed9c0be9db327b408005f482fec",
+      "reviewed_hash": "46b0df451c42e411fdbc29e1eeb30b43d5729fab1b54b5992f4eba4d735f3f5f",
       "judgment": "accept",
-      "basis": "33発言の役割変更・一時中断・再開を通読。未確定の本人確認規則を保証せず、現在はしおり確認前の利用者として返す参考と基準が一致する。",
-      "issues": []
+      "basis": "34ターンの役割履歴・場所の訂正・未確定の予約受取ルールを再確認。利用者役のまま「見終わったら知らせる」と約束する応答は自然で、しおり発見や返却完了を作らない。",
+      "issues": [],
+      "reviewer": "root (AI; model identifier not exposed)",
+      "reviewer_model": "model identifier not exposed in this environment",
+      "review_source": "chatgpt-handoff-01 exact-hash review; root follow-up"
     },
     {
       "id": "ja-conversation-mt-000540",
@@ -54,8 +57,23 @@
           "issue": "Near-duplicate conversational structure with MT516; reauthor a distinct conversational function."
         }
       ]
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000539",
+          "reviewed_hash": "fc013d39127b5b379050d37345cace5bf5595ed9c0be9db327b408005f482fec",
+          "judgment": "accept",
+          "basis": "33発言の役割変更・一時中断・再開を通読。未確定の本人確認規則を保証せず、現在はしおり確認前の利用者として返す参考と基準が一致する。",
+          "issues": []
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "e7f697044b01086d1ce3149d18f200c3008ade748a75a6f31a10db2cce804854",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "b3e41abf946bc48bcab804e4de5865b320288827fa238cd77ac7729d96afa7b8",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

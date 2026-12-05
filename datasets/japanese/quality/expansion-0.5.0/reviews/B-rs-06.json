@@ -76,43 +76,13 @@
     },
     {
       "id": "ja-conversation-rs-000279",
-      "reviewed_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+      "reviewed_hash": "29abe9a548bc1254f9218e9ff28e8d22bc69223eb9e3c8c72620d3fdeebf7b33",
       "judgment": "accept",
-      "basis": "修正後全文・全候補・配点理由・現在authoringを独立再読。実施を前提にしないことと実施未決定は異なるというAの中心意味差を、.5と説明の双方で明示。Dは元の二つの射程を保持する。",
+      "basis": "選択肢と採点を再確認。dは留保と検討への異論なしを保持。aは留保を決定状態へずらす部分点、bは具体化合意を作る弱い関連のみ、cは異論と保留を作るため0点が妥当。",
       "issues": [],
-      "review_history": [
-        {
-          "id": "ja-conversation-rs-000279",
-          "reviewed_hash": "dfa4bdd970d78121ea0c3786c58ef0196d22d1e49d89faefce22d385493c8c97",
-          "judgment": "revise",
-          "basis": "Dは検討への異論なしと実施非前提を保持。Aは実施未決定に弱め、前提すら置かないという中心の留保を失うため.75より.5へ。近接した自然な候補差があり84自体は許容。",
-          "issues": [
-            {
-              "reason": "Dは検討への異論なしと実施非前提を保持。Aは実施未決定に弱め、前提すら置かないという中心の留保を失うため.75より.5へ。近接した自然な候補差があり84自体は許容。",
-              "proposed_field_fixes": [
-                {
-                  "field": "evaluation.option_scores.a",
-                  "after": 0.5,
-                  "before": 0.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "ja-conversation-rs-000279",
-          "reviewed_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
-          "judgment": "revise",
-          "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Dは検討への異論なしと実施非前提の二点を保持。Aの未決定化は.5へ修正済みだが理由の少し弱めるという記述も中心意味差に合わせたい。",
-          "issues": [
-            {
-              "field": "evaluation.option_explanations.a",
-              "issue": "少し弱めるは.5の中心意味差を十分に表さない",
-              "proposed": "検討への異論なしは保つが、実施を前提にしないという留保を、実施が未決定という別の内容に変えている。"
-            }
-          ]
-        }
-      ]
+      "reviewer": "root (AI; model identifier not exposed)",
+      "reviewer_model": "model identifier not exposed in this environment",
+      "review_source": "chatgpt-handoff-01 exact-hash review; root follow-up"
     },
     {
       "id": "ja-conversation-rs-000280",
@@ -254,30 +224,13 @@
     },
     {
       "id": "ja-conversation-rs-000286",
-      "reviewed_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+      "reviewed_hash": "e015be2dcb8bd57a2fdbebb5e5f4857d1d8fbfb8a893aa941ed96c5edb0695cf",
       "judgment": "accept",
-      "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Cは提案行為から他案排除意思への推論を否定。Dの現在予定未定は同義ではなく.5で、短縮Cも支持度や最終選択を足さない。",
+      "basis": "選択肢を再確認。cだけが他案を退ける意図の否定を忠実に保持。aは等しい支持、bは選択意思の否定を追加。dは他案排除の計画という近いが別の一部を残すため0.25点。",
       "issues": [],
-      "review_history": [
-        {
-          "id": "ja-conversation-rs-000286",
-          "reviewed_hash": "387378de633e5783ea6ad3fd1f6efec80b4070b089160a0d8224ea1192548454",
-          "judgment": "revise",
-          "basis": "Cは自案提示から他案排除の意図を推論しない。Dは意思を時点付きの予定へ変え、発言が否定した内容そのものが変わるので.75より.5。自然な議事文の近接差があり88は許容。",
-          "issues": [
-            {
-              "reason": "Cは自案提示から他案排除の意図を推論しない。Dは意思を時点付きの予定へ変え、発言が否定した内容そのものが変わるので.75より.5。自然な議事文の近接差があり88は許容。",
-              "proposed_field_fixes": [
-                {
-                  "field": "evaluation.option_scores.d",
-                  "after": 0.5,
-                  "before": 0.75
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "reviewer": "root (AI; model identifier not exposed)",
+      "reviewer_model": "model identifier not exposed in this environment",
+      "review_source": "chatgpt-handoff-01 exact-hash review; root follow-up"
     },
     {
       "id": "ja-conversation-rs-000287",
@@ -452,30 +405,13 @@
     },
     {
       "id": "ja-conversation-rs-000293",
-      "reviewed_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+      "reviewed_hash": "e5867a1275e80217d1a37a9fca641af9d241c43d041b3e4019437303ce0f3da6",
       "judgment": "accept",
-      "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Cは利用減を事実として保ち不評との因果だけ未確認とする。Dのようだはユーザーの中心条件を弱めるので.5で妥当。",
+      "basis": "利用減は確認済み、因果は未確認という二点をcだけが保持する。a/dは減少の確度を落とし、bは未調査の評判を作るが、各々一方の情報は保持するため.5は暫定部分点として整合。38を受理。",
       "issues": [],
-      "review_history": [
-        {
-          "id": "ja-conversation-rs-000293",
-          "reviewed_hash": "add9d6335d8c580221c1e6bb51e988e3898df635c7c6a2fe58185ed5951215c0",
-          "judgment": "revise",
-          "basis": "Cは減少の確認事実を保ち原因だけ留保。Dはユーザーが明示的に避ける減少事実の弱化を行うため.75より.5。近接した慎重文との差を見る84は許容。",
-          "issues": [
-            {
-              "reason": "Cは減少の確認事実を保ち原因だけ留保。Dはユーザーが明示的に避ける減少事実の弱化を行うため.75より.5。近接した慎重文との差を見る84は許容。",
-              "proposed_field_fixes": [
-                {
-                  "field": "evaluation.option_scores.d",
-                  "after": 0.5,
-                  "before": 0.75
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-rs-000294",
@@ -629,6 +565,110 @@
       ]
     }
   ],
-  "source_evidence_hash": "0dbf7a61f1a755f586cd6052f7fbe4462d3d7b9f47ee35707b1a3636b7385be8",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "/root/audit_mp",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-rs-000279",
+          "reviewed_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+          "judgment": "accept",
+          "basis": "修正後全文・全候補・配点理由・現在authoringを独立再読。実施を前提にしないことと実施未決定は異なるというAの中心意味差を、.5と説明の双方で明示。Dは元の二つの射程を保持する。",
+          "issues": [],
+          "review_history": [
+            {
+              "id": "ja-conversation-rs-000279",
+              "reviewed_hash": "dfa4bdd970d78121ea0c3786c58ef0196d22d1e49d89faefce22d385493c8c97",
+              "judgment": "revise",
+              "basis": "Dは検討への異論なしと実施非前提を保持。Aは実施未決定に弱め、前提すら置かないという中心の留保を失うため.75より.5へ。近接した自然な候補差があり84自体は許容。",
+              "issues": [
+                {
+                  "reason": "Dは検討への異論なしと実施非前提を保持。Aは実施未決定に弱め、前提すら置かないという中心の留保を失うため.75より.5へ。近接した自然な候補差があり84自体は許容。",
+                  "proposed_field_fixes": [
+                    {
+                      "field": "evaluation.option_scores.a",
+                      "after": 0.5,
+                      "before": 0.75
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ja-conversation-rs-000279",
+              "reviewed_hash": "441eb9cc2bf9e8fc702a8dd523189f7c99f437b36174b356de8e84ae8c3ec964",
+              "judgment": "revise",
+              "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Dは検討への異論なしと実施非前提の二点を保持。Aの未決定化は.5へ修正済みだが理由の少し弱めるという記述も中心意味差に合わせたい。",
+              "issues": [
+                {
+                  "field": "evaluation.option_explanations.a",
+                  "issue": "少し弱めるは.5の中心意味差を十分に表さない",
+                  "proposed": "検討への異論なしは保つが、実施を前提にしないという留保を、実施が未決定という別の内容に変えている。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000286",
+          "reviewed_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+          "judgment": "accept",
+          "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Cは提案行為から他案排除意思への推論を否定。Dの現在予定未定は同義ではなく.5で、短縮Cも支持度や最終選択を足さない。",
+          "issues": [],
+          "review_history": [
+            {
+              "id": "ja-conversation-rs-000286",
+              "reviewed_hash": "387378de633e5783ea6ad3fd1f6efec80b4070b089160a0d8224ea1192548454",
+              "judgment": "revise",
+              "basis": "Cは自案提示から他案排除の意図を推論しない。Dは意思を時点付きの予定へ変え、発言が否定した内容そのものが変わるので.75より.5。自然な議事文の近接差があり88は許容。",
+              "issues": [
+                {
+                  "reason": "Cは自案提示から他案排除の意図を推論しない。Dは意思を時点付きの予定へ変え、発言が否定した内容そのものが変わるので.75より.5。自然な議事文の近接差があり88は許容。",
+                  "proposed_field_fixes": [
+                    {
+                      "field": "evaluation.option_scores.d",
+                      "after": 0.5,
+                      "before": 0.75
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000293",
+          "reviewed_hash": "ba9c5dd54348b56101a95cdbfa4c6cbd2795ef44391fd42adc5b49b328e7a83f",
+          "judgment": "accept",
+          "basis": "現在の公開全文・全候補・全配点理由・authoring全欄を独立再読。Cは利用減を事実として保ち不評との因果だけ未確認とする。Dのようだはユーザーの中心条件を弱めるので.5で妥当。",
+          "issues": [],
+          "review_history": [
+            {
+              "id": "ja-conversation-rs-000293",
+              "reviewed_hash": "add9d6335d8c580221c1e6bb51e988e3898df635c7c6a2fe58185ed5951215c0",
+              "judgment": "revise",
+              "basis": "Cは減少の確認事実を保ち原因だけ留保。Dはユーザーが明示的に避ける減少事実の弱化を行うため.75より.5。近接した慎重文との差を見る84は許容。",
+              "issues": [
+                {
+                  "reason": "Cは減少の確認事実を保ち原因だけ留保。Dはユーザーが明示的に避ける減少事実の弱化を行うため.75より.5。近接した慎重文との差を見る84は許容。",
+                  "proposed_field_fixes": [
+                    {
+                      "field": "evaluation.option_scores.d",
+                      "after": 0.5,
+                      "before": 0.75
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "7db92d07e5de9476f0b26b2dc8b3227c10b46105158915db0ded3c8be2fc5667",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

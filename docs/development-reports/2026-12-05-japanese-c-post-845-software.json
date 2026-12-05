@@ -1,0 +1,62 @@
+{
+  "kind": "actual-repository-corpus-software-verification",
+  "corpus": {
+    "key": "ja-conversation@0.5.0",
+    "count": 5000,
+    "manifest": "manifest.json",
+    "manifest_hash": "1e2b752e9343f139d58f2c86dd73d671015ec8134efc4b5f28020c0f2cc598c4",
+    "schema_version": "1.2.0",
+    "rubric_version": "1.2.0",
+    "publication": "repository",
+    "default": true
+  },
+  "real_model_inferences": 0,
+  "judge_calls": 0,
+  "human_reviewed": 0,
+  "timings_seconds": {
+    "automatic_import": 2.718,
+    "reuse_and_hash_verification": 0.014,
+    "shared_freeze": 2.663,
+    "sqlite_save": 0.259,
+    "legacy_freeze": 0.971,
+    "fresh_cli": 5.816,
+    "fresh_api": 3.597,
+    "restore": 2.634
+  },
+  "logical_count": 5000,
+  "inference_cases": 5750,
+  "mock_inferences": 0,
+  "set_hash": "ac83c5d08d956af38f26f01334effc5e2b7bba40daac200269aa86ea1f60cddd",
+  "filters": [
+    {
+      "types": [
+        "single_turn"
+      ],
+      "categories": [
+        "daily_conversation"
+      ]
+    },
+    {
+      "types": [
+        "single_turn"
+      ],
+      "difficulty_min": 80
+    },
+    {
+      "types": [
+        "minimal_pair"
+      ]
+    },
+    {
+      "types": [
+        "response_selection"
+      ]
+    }
+  ],
+  "archive_bytes": 21600783,
+  "database_bytes": 45395968,
+  "private_artifacts_retained": false,
+  "passed": true,
+  "total_seconds": 29.392,
+  "scope_note": "Post-C single target-difficulty correction82→58 only; no extra Mock, prior5750 Mock evidence remains at original exact manifest354de. Final actual10k Mock still mandatory."
+}

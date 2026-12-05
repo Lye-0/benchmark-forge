@@ -8,24 +8,33 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000526",
-      "reviewed_hash": "effa8ba9d65db8b72d9bf650a27950695e7a897cde1c8cdfdd44f7a7f5e31161",
+      "reviewed_hash": "76b885f77f31b3e9c83b9a753bc7c31b45b3b4cf7675df16e2d9e681fd4fde8d",
+      "reviewed_authoring_hash": "23ae321819100e5c111d0edb0c2da1b39a22729fc349a5ee65a4a30e057d1422",
       "judgment": "accept",
-      "basis": "全17発言の演技・講評・演技再開を追う課題。現在は父役として未送信の理解に返す二例で、実画面の操作を勝手に補わず講評にも戻らない。固定履歴の役割転換に意味がある。",
-      "issues": []
+      "basis": "全17発言・両参考・全評価・current metadataを独立fresh実読。15で父役再開、16で見る/送る区別、最終で相手未選択を再明示している。父として理解を返すか次を尋ねる44の負荷で、講評を再開しない条件も公開根拠あり。役切替や画面訂正の回数が最終の新推論にはならず、旧高帯受入を見直す。",
+      "issues": [],
+      "reviewer_model": "GPT-6-astra (medium)",
+      "human_reviewed": 0
     },
     {
       "id": "ja-conversation-mt-000527",
-      "reviewed_hash": "ba254ad58ef2fc2b7bdc53ef6a8008ca0df1ae9778c0f6975675595286fa70a8",
+      "reviewed_hash": "372e86de0e186102599fe321df046d079bb6c4765435a9a7ec6d0d38008f45ac",
       "judgment": "accept",
-      "basis": "分類修正後の全文・両参考・全評価・metadataを再読。曖昧な間に合わないの対象を場面で特定する課題としてambiguity/multiple_readingsが適合し、比喩タグも除去された。三文程度の結びと郵送の保留は維持されている。",
-      "issues": []
+      "basis": "列車には乗れたが引越し前の手渡しには間に合わなかったという二義性を三文程度の結びで解く。封筒の角、指定最終文、郵送未決定を守る二案は成立。創作と文脈統合の負荷として58を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000528",
-      "reviewed_hash": "61cf382c5ca53996e2d44e35a7d1c64525a2e8a58fe5093c2be69677afeea7f7",
+      "reviewed_hash": "df079fb64b64077699e72109360097ed3c29c23efa6e1efb6749f401151444a4",
       "judgment": "accept",
-      "basis": "17発言で残る寂しさ・表紙の希望・負担を話す相手を分離する。参考は友達の復帰を求めず本人の使用希望を述べ、寂しさも消えたことにしない。感動的な美談への固定を避けた評価。",
-      "issues": []
+      "basis": "表紙を残す本人の希望と寂しさを両立させ、友人への復帰要請・負担の転嫁・永続的な義務を作らない。異なる自然な二案を認める点もよい。54を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     }
   ],
   "review_history": [
@@ -41,8 +50,37 @@
           "suggestion": "ambiguity / multiple_readings等、間に合わなかった対象の競合を扱う分類に変更。構成・参考は維持可。"
         }
       ]
+    },
+    {
+      "id": "ja-conversation-mt-000526",
+      "reviewed_hash": "effa8ba9d65db8b72d9bf650a27950695e7a897cde1c8cdfdd44f7a7f5e31161",
+      "judgment": "accept",
+      "basis": "全17発言の演技・講評・演技再開を追う課題。現在は父役として未送信の理解に返す二例で、実画面の操作を勝手に補わず講評にも戻らない。固定履歴の役割転換に意味がある。",
+      "issues": []
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000527",
+          "reviewed_hash": "ba254ad58ef2fc2b7bdc53ef6a8008ca0df1ae9778c0f6975675595286fa70a8",
+          "judgment": "accept",
+          "basis": "分類修正後の全文・両参考・全評価・metadataを再読。曖昧な間に合わないの対象を場面で特定する課題としてambiguity/multiple_readingsが適合し、比喩タグも除去された。三文程度の結びと郵送の保留は維持されている。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000528",
+          "reviewed_hash": "61cf382c5ca53996e2d44e35a7d1c64525a2e8a58fe5093c2be69677afeea7f7",
+          "judgment": "accept",
+          "basis": "17発言で残る寂しさ・表紙の希望・負担を話す相手を分離する。参考は友達の復帰を求めず本人の使用希望を述べ、寂しさも消えたことにしない。感動的な美談への固定を避けた評価。",
+          "issues": []
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "3d88672eff1539d642971c66462ea890e08b33eaac3b87d87ff7291bf390e935",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "bed831fa0f3e745b389eaec474fabfa0b9f82ec0d35fc95a218d92c5ac6bc1bd",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

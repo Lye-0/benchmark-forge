@@ -64,10 +64,13 @@
     },
     {
       "id": "ja-conversation-mt-000570",
-      "reviewed_hash": "367c298d13c7873500769307536153e78f5aaaf9feeebcfe405c936a6038c2b3",
+      "reviewed_hash": "9fa6618594f9efbff1c2511e9afdc7e9b967dfe7a9f58695a2201b1279f43183",
       "judgment": "accept",
-      "basis": "17発言で先生の忘却範囲と本人の感情を更新。名前まで忘れたとせず、鳥の絵への記憶にうれしさを認めても当初の残念さを消さない近況文。",
-      "issues": []
+      "basis": "部活だけ忘れ、名前・絵は覚えていたという限定を保つ。残念さと嬉しさを両立し、記憶力を試した筋にしない。短い近況文として自然。52を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000571",
@@ -77,6 +80,23 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "56008ae930da765badcc03b05f1504e9c6f32424d0d30b1deb1015c24df75d94",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000570",
+          "reviewed_hash": "367c298d13c7873500769307536153e78f5aaaf9feeebcfe405c936a6038c2b3",
+          "judgment": "accept",
+          "basis": "17発言で先生の忘却範囲と本人の感情を更新。名前まで忘れたとせず、鳥の絵への記憶にうれしさを認めても当初の残念さを消さない近況文。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "666903e32c9549e7974223bfa07104e55aafabb00c12ee53a6c8e74eea55269e",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

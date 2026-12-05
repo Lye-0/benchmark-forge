@@ -12,31 +12,43 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000421",
-      "reviewed_hash": "e69deeb75b264303a3518cf23aa4fe3fb22fd226389dd8721db96679a3bcbf89",
+      "reviewed_hash": "56e6b2a6e9a75c50b52e5c00728fe504bc4ed194657b1c20757ae12de7c76561",
       "judgment": "accept",
-      "basis": "初期値からの伸びの差は観察済みだが水量や位置の影響は分離できない。条件の訂正を追い、原因未確定と観察無意味を分ける参考・基準が整合。33発言の各追加情報が推論を変える。",
-      "issues": []
+      "basis": "初期高さとの差を確認したAの伸びという事実を保持しつつ、水量と置き場所の変化から光・水の単独原因を特定しない。数値や新実験を作らない。複数情報の確度を統合するが最終要求は明示的で56が妥当。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000422",
-      "reviewed_hash": "e98dfde4dc0726762d4fbb7d4b7f8109cf0eab84dd8d51398cec877f583e85da",
+      "reviewed_hash": "524240e95e6f8395503af13cdb54fc8fe6a35a4d3f4e7b1a1e5bb315756a376a",
       "judgment": "accept",
-      "basis": "録音のミナ、見えるが歌わないミナ、見えない生歌のユキ、最後のミナの生台詞を順に分離。撤回したユキ登場と後置の司会を混ぜない四段階参考が正確。",
-      "issues": []
+      "basis": "冒頭のミナの録音、登場、生のユキの歌（姿なし）、ミナの生の台詞を正しく整理。撤回した演出案・司会紹介を戻さない。四段階を区別する負荷に対して51を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000423",
-      "reviewed_hash": "40d5bdac3aab7533bc8d4e7222645b3303caab215f824c80106088bdb0d8dd81",
+      "reviewed_hash": "a68ffc58e7c2b8b244c0c51d15b7a7210f2f487f0340734d1443e0d952855c0a",
       "judgment": "accept",
-      "basis": "金曜から土曜、三箱から二箱への訂正と下書きから送付済みへの遷移を保持。二箱の了承を受領手続き全体の完了へ広げない参考が適切。",
-      "issues": []
+      "basis": "金曜・三箱・返信未送信は古い状態。土曜二箱の送信、箱数への返信、全手続き未確認を短く区別する参考回答と条件が整合。48を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000424",
-      "reviewed_hash": "b379464e997eafd4fe35b8fa7a9aa175f9c320084d1764af6941dd30cc07f28c",
+      "reviewed_hash": "d28e00ab25ebc7c4735cfe2862d2a167aa1b6be5a5d30de69c6f6a019cd375f5",
       "judgment": "accept",
-      "basis": "技量への羞恥ではなく昔の真剣な自分の気配という本人の説明を採用。両参考とも姉への行動要求や良い教訓へ回収せず話を閉じる。感情の強さも過大にしない。",
-      "issues": []
+      "basis": "技術への恥ではなく昔の真剣な自分が見える感覚を受け、嬉しさも否定しない。最後は会話を閉じる意図なので助言・連絡文・教訓を足さない二案が自然。36を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000425",
@@ -116,6 +128,44 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "8928a5db2365afb09ca41ae48e6800a2e73e39160c819ee36f6eabe68591e304",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000421",
+          "reviewed_hash": "e69deeb75b264303a3518cf23aa4fe3fb22fd226389dd8721db96679a3bcbf89",
+          "judgment": "accept",
+          "basis": "初期値からの伸びの差は観察済みだが水量や位置の影響は分離できない。条件の訂正を追い、原因未確定と観察無意味を分ける参考・基準が整合。33発言の各追加情報が推論を変える。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000422",
+          "reviewed_hash": "e98dfde4dc0726762d4fbb7d4b7f8109cf0eab84dd8d51398cec877f583e85da",
+          "judgment": "accept",
+          "basis": "録音のミナ、見えるが歌わないミナ、見えない生歌のユキ、最後のミナの生台詞を順に分離。撤回したユキ登場と後置の司会を混ぜない四段階参考が正確。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000423",
+          "reviewed_hash": "40d5bdac3aab7533bc8d4e7222645b3303caab215f824c80106088bdb0d8dd81",
+          "judgment": "accept",
+          "basis": "金曜から土曜、三箱から二箱への訂正と下書きから送付済みへの遷移を保持。二箱の了承を受領手続き全体の完了へ広げない参考が適切。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000424",
+          "reviewed_hash": "b379464e997eafd4fe35b8fa7a9aa175f9c320084d1764af6941dd30cc07f28c",
+          "judgment": "accept",
+          "basis": "技量への羞恥ではなく昔の真剣な自分の気配という本人の説明を採用。両参考とも姉への行動要求や良い教訓へ回収せず話を閉じる。感情の強さも過大にしない。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "4c16d29b8148b50b37f8d0819897d2e4d2deb019e5b86e8cf632c566bb964b06",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

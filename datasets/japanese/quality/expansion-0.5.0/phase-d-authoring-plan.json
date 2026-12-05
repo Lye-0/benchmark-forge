@@ -115,9 +115,9 @@
       "kind": "single_turn",
       "range": [
         2001,
-        3000
+        2900
       ],
-      "count": 1000,
+      "count": 900,
       "reviewer": "audit_st_b"
     },
     {
@@ -125,9 +125,9 @@
       "kind": "single_turn",
       "range": [
         3001,
-        4000
+        3900
       ],
-      "count": 1000,
+      "count": 900,
       "reviewer": "audit_st_a"
     },
     {
@@ -183,6 +183,28 @@
       ],
       "count": 750,
       "reviewer": "audit_mp"
+    },
+    {
+      "author": "root",
+      "kind": "single_turn",
+      "range": [
+        2901,
+        3000
+      ],
+      "count": 100,
+      "reviewer": "audit_st_b",
+      "actual_model": "root model identifier not exposed"
+    },
+    {
+      "author": "root",
+      "kind": "single_turn",
+      "range": [
+        3901,
+        4000
+      ],
+      "count": 100,
+      "reviewer": "audit_st_a",
+      "actual_model": "root model identifier not exposed"
     }
   ],
   "initial_authoring_gate": "After source C software gate, each actor authors five genuinely varied prototypes, independently full-read by assigned peer; root examines remaining difficulty/design load before larger batches. No D text generated at plan time.",
@@ -201,5 +223,20 @@
     "reviews/D-mt-b-initial5-root-design-gate.json",
     "reviews/D-mp-initial5-root-design-gate.json",
     "reviews/D-rs-initial5-root-design-gate.json"
+  ],
+  "post_gate_C_difficulty_only_correction": {
+    "id": "ja-conversation-st-000845",
+    "before": 82,
+    "after": 58,
+    "current_source_manifest_hash": "1e2b752e9343f139d58f2c86dd73d671015ec8134efc4b5f28020c0f2cc598c4",
+    "current_source_high_band_count": 112,
+    "prior_gate_hash_preserved_as_actual_gate_evidence": true
+  },
+  "assignment_revisions": [
+    {
+      "scope": "Only completely unstarted ST2901–3000 and3901–4000",
+      "change": "Transfer100 from each ST owner to root, who now contributes200 individually authored cases with opposite ST independent peers. ExistingD records untouched; totalD ST2000 unchanged.",
+      "reason": "Root contributes actual language authorship alongside software/quality oversight rather than waiting while other authors work."
+    }
   ]
 }

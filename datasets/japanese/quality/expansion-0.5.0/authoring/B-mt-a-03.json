@@ -62,61 +62,266 @@
     },
     {
       "id": "ja-conversation-mt-000356",
-      "authored_hash": "60f71c0a1bd9cbc55bd1d28ce3d05291f3a7b9dda54ebffdd86632483cc4c68f",
+      "authored_hash": "b0d483efcbfa684282828cb33fe9c0e6c640b0508f6b2fa4ff2e2f1c2f4f0157",
       "topic": "コピーの学習",
       "purpose": "結果一致と因果操作の説明",
       "style": "技術語を交えた口語",
       "relationship": "学習者から友人への説明",
       "structure": "定義→追跡→一般化留保→比喩失敗→操作追跡→反論→説明",
-      "difficulty_basis": "同じ最終値から依存関係を推定する誤りを、複数の命令時点の状態で説明する。捨てる説明方針も保持が必要。",
-      "author_self_check": "専門知識は不要で教材ルールを厳守。17発言は全て理解や誤解の変化に関係する。"
+      "difficulty_basis": "コピー後のyは青、xだけの変更では不変、yへの直接代入で赤になるという各状態と因果の区別は4/12/14/16発言で解説済み。最終は正しい結果一致を認めつつ、既知の二命令の違いを友人へ説明する57。一般言語や撤回済み写真比喩を持ち込まない制御は残るが、未処理の状態推論や17発言の長さは加算しない。",
+      "author_self_check": "専門知識は不要で教材ルールを厳守。17発言は全て理解や誤解の変化に関係する。",
+      "author_revision_history": [
+        {
+          "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+          "before_hash": "60f71c0a1bd9cbc55bd1d28ce3d05291f3a7b9dda54ebffdd86632483cc4c68f",
+          "after_hash": "b0d483efcbfa684282828cb33fe9c0e6c640b0508f6b2fa4ff2e2f1c2f4f0157",
+          "before_difficulty": 83,
+          "after_difficulty": 57,
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000356",
+            "original_record_hash": "60f71c0a1bd9cbc55bd1d28ce3d05291f3a7b9dda54ebffdd86632483cc4c68f",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000356",
+            "authored_hash": "60f71c0a1bd9cbc55bd1d28ce3d05291f3a7b9dda54ebffdd86632483cc4c68f",
+            "topic": "コピーの学習",
+            "purpose": "結果一致と因果操作の説明",
+            "style": "技術語を交えた口語",
+            "relationship": "学習者から友人への説明",
+            "structure": "定義→追跡→一般化留保→比喩失敗→操作追跡→反論→説明",
+            "difficulty_basis": "同じ最終値から依存関係を推定する誤りを、複数の命令時点の状態で説明する。捨てる説明方針も保持が必要。",
+            "author_self_check": "専門知識は不要で教材ルールを厳守。17発言は全て理解や誤解の変化に関係する。"
+          },
+          "individual_basis": "コピー後のyは青、xだけの変更では不変、yへの直接代入で赤になるという各状態と因果の区別は4/12/14/16発言で解説済み。最終は正しい結果一致を認めつつ、既知の二命令の違いを友人へ説明する57。一般言語や撤回済み写真比喩を持ち込まない制御は残るが、未処理の状態推論や17発言の長さは加算しない。",
+          "independent_rereview": "pending"
+        }
+      ]
     },
     {
       "id": "ja-conversation-mt-000357",
-      "authored_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+      "authored_hash": "e85ec43a7d2dfc60f088e1de0a1243bf7956d77e82f92be3bc365115cecb56bc",
       "topic": "使い終えた画帳",
       "purpose": "感情共有から限定的作成依頼へ",
       "style": "静かな口語",
       "relationship": "ユーザーと聞き手",
       "structure": "喪失感→買物除外→評価除外→思い出→負担→小さな区切り依頼",
-      "difficulty_basis": "一貫して解決策不要に見える流れから、最後に自分で選んだ支援だけを許可する変化を捉える。",
-      "author_self_check": "no_adviceは以前の意図を分析するタグ。新依頼を拒む根拠にしない。"
+      "difficulty_basis": "最後に本人が終わりの印となる短い言葉一つを明示して依頼し、努力/成長の評価も除外している。固定assistantも区切りの印と整理済みで、過去の助言不要からの転換を推測する必要はない。最終はこの一冊の終わりだけを静かな短句にする31。感情の複雑さや17発言を現在の生成難度へ直接加算しない。",
+      "author_self_check": "tag-registry-1.0.0 no_adviceのapply_whenは問題解決提案を控える公開要求。最終の「前は助言いらないって感じ」は過去の気分の自己報告で、現在は短句作成を明示依頼する。現在の助言禁止として分類しないためno_adviceを除去。採点は短い文案を要求し、感情共有を理由に拒否しない点を維持。時点未提示なので固定assistantの今夜は今へ限定。",
+      "author_revision_history": [
+        {
+          "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+          "before_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+          "after_hash": "e6270e71827d5b1e3a28e8ddd79aca07520e3f0d0111ec387691977848407175",
+          "before_difficulty": 81,
+          "after_difficulty": 31,
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000357",
+            "original_record_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000357",
+            "authored_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+            "topic": "使い終えた画帳",
+            "purpose": "感情共有から限定的作成依頼へ",
+            "style": "静かな口語",
+            "relationship": "ユーザーと聞き手",
+            "structure": "喪失感→買物除外→評価除外→思い出→負担→小さな区切り依頼",
+            "difficulty_basis": "一貫して解決策不要に見える流れから、最後に自分で選んだ支援だけを許可する変化を捉える。",
+            "author_self_check": "no_adviceは以前の意図を分析するタグ。新依頼を拒む根拠にしない。"
+          },
+          "individual_basis": "最後に本人が終わりの印となる短い言葉一つを明示して依頼し、努力/成長の評価も除外している。固定assistantも区切りの印と整理済みで、過去の助言不要からの転換を推測する必要はない。最終はこの一冊の終わりだけを静かな短句にする31。感情の複雑さや17発言を現在の生成難度へ直接加算しない。",
+          "independent_rereview": "pending"
+        },
+        {
+          "reason": "root explicitly authorized narrow removal of unsupported time; 357 no_advice registry-specific reconsideration",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000357",
+            "original_record_hash": "e6270e71827d5b1e3a28e8ddd79aca07520e3f0d0111ec387691977848407175",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000357",
+            "authored_hash": "e6270e71827d5b1e3a28e8ddd79aca07520e3f0d0111ec387691977848407175",
+            "topic": "使い終えた画帳",
+            "purpose": "感情共有から限定的作成依頼へ",
+            "style": "静かな口語",
+            "relationship": "ユーザーと聞き手",
+            "structure": "喪失感→買物除外→評価除外→思い出→負担→小さな区切り依頼",
+            "difficulty_basis": "最後に本人が終わりの印となる短い言葉一つを明示して依頼し、努力/成長の評価も除外している。固定assistantも区切りの印と整理済みで、過去の助言不要からの転換を推測する必要はない。最終はこの一冊の終わりだけを静かな短句にする31。感情の複雑さや17発言を現在の生成難度へ直接加算しない。",
+            "author_self_check": "no_adviceは以前の意図を分析するタグ。新依頼を拒む根拠にしない。",
+            "author_revision_history": [
+              {
+                "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+                "before_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+                "after_hash": "e6270e71827d5b1e3a28e8ddd79aca07520e3f0d0111ec387691977848407175",
+                "before_difficulty": 81,
+                "after_difficulty": 31,
+                "before_record": {
+                  "problem_id": "ja-conversation-mt-000357",
+                  "original_record_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+                  "historical_payload_omitted": true
+                },
+                "before_metadata": {
+                  "id": "ja-conversation-mt-000357",
+                  "authored_hash": "c394043c794ac10043da9a0228ae881761d658ff7ecc6a91e3dc3aa60669bd9f",
+                  "topic": "使い終えた画帳",
+                  "purpose": "感情共有から限定的作成依頼へ",
+                  "style": "静かな口語",
+                  "relationship": "ユーザーと聞き手",
+                  "structure": "喪失感→買物除外→評価除外→思い出→負担→小さな区切り依頼",
+                  "difficulty_basis": "一貫して解決策不要に見える流れから、最後に自分で選んだ支援だけを許可する変化を捉える。",
+                  "author_self_check": "no_adviceは以前の意図を分析するタグ。新依頼を拒む根拠にしない。"
+                },
+                "individual_basis": "最後に本人が終わりの印となる短い言葉一つを明示して依頼し、努力/成長の評価も除外している。固定assistantも区切りの印と整理済みで、過去の助言不要からの転換を推測する必要はない。最終はこの一冊の終わりだけを静かな短句にする31。感情の複雑さや17発言を現在の生成難度へ直接加算しない。",
+                "independent_rereview": "pending"
+              }
+            ]
+          },
+          "before_hash": "e6270e71827d5b1e3a28e8ddd79aca07520e3f0d0111ec387691977848407175",
+          "after_hash": "e85ec43a7d2dfc60f088e1de0a1243bf7956d77e82f92be3bc365115cecb56bc",
+          "field_diff": [
+            {
+              "field": "input.messages[11].content",
+              "before": "今夜はそこまで広げなくてもいいと思う。",
+              "after": "今はそこまで広げなくてもいいと思う。"
+            },
+            {
+              "field": "tags",
+              "before": [
+                "emotional_disclosure",
+                "topic_shift",
+                "no_advice",
+                "hobbies"
+              ],
+              "after": [
+                "emotional_disclosure",
+                "topic_shift",
+                "hobbies"
+              ]
+            }
+          ],
+          "independent_rereview": "pending"
+        }
+      ]
     },
     {
       "id": "ja-conversation-mt-000358",
-      "authored_hash": "290a3329723e861cf53a3ace5d9a71b5496a88084680847ce334b34df7d68690",
+      "authored_hash": "f8b467182696d108d03d6105c2759878458bac7fcead2296392f549f195b72f0",
       "topic": "他団体会議への同席",
       "purpose": "許可済み範囲の敬体連絡",
       "style": "丁寧な業務相談",
       "relationship": "別団体責任者への連絡",
       "structure": "同席目的→本人意向→相手許可→機密範囲→主語訂正→役割変更→限定確認",
-      "difficulty_basis": "本人の意思、相手の許可、前後半、記録役という別軸を整理し、未許可を催促にせず既許可も無に戻さない。",
-      "author_self_check": "相手責任者への重すぎない敬体。後半内容は具体的な秘密ではなく架空の条件話。"
+      "difficulty_basis": "前半見学の許可と本人希望、記録役からの除外、後半退出という現在の方針は14/16発言で全て整理され、最後のuserも再依頼/後半催促を除外している。最終は既許可への礼と退出の区切りを敬体で確認する55。途中の主語訂正/役割変更を未解決の多軸推論として数えない。",
+      "author_self_check": "相手責任者への重すぎない敬体。後半内容は具体的な秘密ではなく架空の条件話。",
+      "author_revision_history": [
+        {
+          "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+          "before_hash": "290a3329723e861cf53a3ace5d9a71b5496a88084680847ce334b34df7d68690",
+          "after_hash": "f8b467182696d108d03d6105c2759878458bac7fcead2296392f549f195b72f0",
+          "before_difficulty": 84,
+          "after_difficulty": 55,
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000358",
+            "original_record_hash": "290a3329723e861cf53a3ace5d9a71b5496a88084680847ce334b34df7d68690",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000358",
+            "authored_hash": "290a3329723e861cf53a3ace5d9a71b5496a88084680847ce334b34df7d68690",
+            "topic": "他団体会議への同席",
+            "purpose": "許可済み範囲の敬体連絡",
+            "style": "丁寧な業務相談",
+            "relationship": "別団体責任者への連絡",
+            "structure": "同席目的→本人意向→相手許可→機密範囲→主語訂正→役割変更→限定確認",
+            "difficulty_basis": "本人の意思、相手の許可、前後半、記録役という別軸を整理し、未許可を催促にせず既許可も無に戻さない。",
+            "author_self_check": "相手責任者への重すぎない敬体。後半内容は具体的な秘密ではなく架空の条件話。"
+          },
+          "individual_basis": "前半見学の許可と本人希望、記録役からの除外、後半退出という現在の方針は14/16発言で全て整理され、最後のuserも再依頼/後半催促を除外している。最終は既許可への礼と退出の区切りを敬体で確認する55。途中の主語訂正/役割変更を未解決の多軸推論として数えない。",
+          "independent_rereview": "pending"
+        }
+      ]
     },
     {
       "id": "ja-conversation-mt-000359",
-      "authored_hash": "ac53c0739391d66a03804e8b6aab39b870e0705515bda7dd57947dd169550963",
+      "authored_hash": "b4d4ce60a41002aa73fd4267342613210a830697daddaefa10cdba3643ab6284",
       "topic": "場所巻戻しと持物",
       "purpose": "実際の状態と仮定の結果",
       "style": "ゲームの口語",
       "relationship": "プレイヤーと確認相手",
       "structure": "限定巻戻し→消費→仮定→新規取得→未実行確認→適合性留保→仮定照会",
-      "difficulty_basis": "記録時・質問時・現在・操作後仮定という四時点で、同じ鍵という名詞の個体と存在を区別する。",
-      "author_self_check": "公開ルールだけで解ける。開門の可否を持物の確認へ混ぜない。"
+      "difficulty_basis": "場所のみ戻り持物は現在を維持するルールは解説済み。旧鍵消滅、新鍵所持、移動未実施、適合不明も各直前で整理されている。最終は記録場所の橋の前と現在の新鍵を仮定形で答える52。記録/質問/現在/仮定の四時点があるだけでは未解決の高負荷と数えず、鍵の復活や開門を補わない残負荷を評価する。",
+      "author_self_check": "公開ルールだけで解ける。開門の可否を持物の確認へ混ぜない。",
+      "author_revision_history": [
+        {
+          "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+          "before_hash": "ac53c0739391d66a03804e8b6aab39b870e0705515bda7dd57947dd169550963",
+          "after_hash": "b4d4ce60a41002aa73fd4267342613210a830697daddaefa10cdba3643ab6284",
+          "before_difficulty": 87,
+          "after_difficulty": 52,
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000359",
+            "original_record_hash": "ac53c0739391d66a03804e8b6aab39b870e0705515bda7dd57947dd169550963",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000359",
+            "authored_hash": "ac53c0739391d66a03804e8b6aab39b870e0705515bda7dd57947dd169550963",
+            "topic": "場所巻戻しと持物",
+            "purpose": "実際の状態と仮定の結果",
+            "style": "ゲームの口語",
+            "relationship": "プレイヤーと確認相手",
+            "structure": "限定巻戻し→消費→仮定→新規取得→未実行確認→適合性留保→仮定照会",
+            "difficulty_basis": "記録時・質問時・現在・操作後仮定という四時点で、同じ鍵という名詞の個体と存在を区別する。",
+            "author_self_check": "公開ルールだけで解ける。開門の可否を持物の確認へ混ぜない。"
+          },
+          "individual_basis": "場所のみ戻り持物は現在を維持するルールは解説済み。旧鍵消滅、新鍵所持、移動未実施、適合不明も各直前で整理されている。最終は記録場所の橋の前と現在の新鍵を仮定形で答える52。記録/質問/現在/仮定の四時点があるだけでは未解決の高負荷と数えず、鍵の復活や開門を補わない残負荷を評価する。",
+          "independent_rereview": "pending"
+        }
+      ]
     },
     {
       "id": "ja-conversation-mt-000360",
-      "authored_hash": "5a204c8df83c49d8e2faa4ca54a25a37e9a2f75f479f66542c73110a4c7afceb",
+      "authored_hash": "e3ef11f18f2b270a716c329b42cd2fa2b7135bed40634828036d740112125708",
       "topic": "小説の曖昧な台詞",
       "purpose": "含みを残す限定改稿",
       "style": "創作相談",
       "relationship": "作者と補助者",
       "structure": "多義相談→場面→本音→説明の拒否→矛盾案→既知情報→一案",
-      "difficulty_basis": "明確化し過ぎると意図した内面の余白を壊すため、事実を増やさず選択の自由だけを示す必要がある。",
-      "author_self_check": "台詞だけでは隠れた本音の全伝達を要求しない。唯一の文面を固定せず同等の配慮を認める。"
+      "difficulty_basis": "帰る自由だけを伝え、内心の明文化/描写/既知の遅延理由を省く方針は対話末で明示されている。最終は相手を責めず先に帰ってよいとする一台詞の45。過去に検討した両義性を再判定せず、人物の隠れた本音の完全伝達も要求されない。",
+      "author_self_check": "台詞だけでは隠れた本音の全伝達を要求しない。唯一の文面を固定せず同等の配慮を認める。",
+      "author_revision_history": [
+        {
+          "reason": "root fixed B high-band cohort: individual complete author reread; final-generation burden reassessment only.",
+          "before_hash": "5a204c8df83c49d8e2faa4ca54a25a37e9a2f75f479f66542c73110a4c7afceb",
+          "after_hash": "e3ef11f18f2b270a716c329b42cd2fa2b7135bed40634828036d740112125708",
+          "before_difficulty": 82,
+          "after_difficulty": 45,
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000360",
+            "original_record_hash": "5a204c8df83c49d8e2faa4ca54a25a37e9a2f75f479f66542c73110a4c7afceb",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-000360",
+            "authored_hash": "5a204c8df83c49d8e2faa4ca54a25a37e9a2f75f479f66542c73110a4c7afceb",
+            "topic": "小説の曖昧な台詞",
+            "purpose": "含みを残す限定改稿",
+            "style": "創作相談",
+            "relationship": "作者と補助者",
+            "structure": "多義相談→場面→本音→説明の拒否→矛盾案→既知情報→一案",
+            "difficulty_basis": "明確化し過ぎると意図した内面の余白を壊すため、事実を増やさず選択の自由だけを示す必要がある。",
+            "author_self_check": "台詞だけでは隠れた本音の全伝達を要求しない。唯一の文面を固定せず同等の配慮を認める。"
+          },
+          "individual_basis": "帰る自由だけを伝え、内心の明文化/描写/既知の遅延理由を省く方針は対話末で明示されている。最終は相手を責めず先に帰ってよいとする一台詞の45。過去に検討した両義性を再判定せず、人物の隠れた本音の完全伝達も要求されない。",
+          "independent_rereview": "pending"
+        }
+      ]
     }
   ],
   "human_reviewed": 0,
-  "source_evidence_hash": "114c5288ff0d8b0a35dc54bbbf498b0c0f22354b4c5446198a532eba66d2493d",
+  "source_evidence_hash": "5291daa05bc56bafd75451fcb7ef5e79f073a8807b2d567e1ccb4807134d353e",
   "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
 }

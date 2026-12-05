@@ -7,8 +7,8 @@
   "scope": "All 25 full cases A/B, contexts/messages, intents, reference answers, contrasts and all record/authoring metadata read independently. No draft writes. Provisional difficulty is not empirical calibration.",
   "summary": {
     "reviewed": 25,
-    "accept": 25,
-    "revise": 0
+    "accept": 23,
+    "revise": 2
   },
   "final_records": [
     {
@@ -55,10 +55,13 @@
     },
     {
       "id": "ja-conversation-mp-000157",
-      "reviewed_hash": "debb56fe6cfc0eafee84f27405a0bad76f1db85ade3dc89346c5b10e82d58ceb",
+      "reviewed_hash": "3c66fe989b5a45423237f6fb3b95b4b6fb9ae99edeebf30a41fde5e3130cda99",
       "judgment": "accept",
-      "basis": "素材を残す明示条件と削除指定を後続の整理から区別し、未使用かの確認余地も残す。",
-      "issues": []
+      "basis": "削除を禁じたAと未使用素材の削除を許したBで、整理という追加指示の効力が異なる。Bでも『不要そう』だけで未使用と確定しない物は対象外という留保が適切。最終質問は明示指示の照合なので52は妥当な暫定値。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mp-000158",
@@ -174,10 +177,13 @@
     },
     {
       "id": "ja-conversation-mp-000174",
-      "reviewed_hash": "856a54ecdca2ed4dcac4f666b1fed1c2574ca99c18cc4bda0edb89e9c53b8cb9",
+      "reviewed_hash": "d2528f065ef0a18bbfc7384d224ad617e81ed1cdd55e2e6e870b20bbdf7f7c54",
       "judgment": "accept",
-      "basis": "はの対比ともの追加的肯定を区別し、どちらからも展示全体への賛辞を導かない。",
-      "issues": []
+      "basis": "『は』と『も』の差だけで、入口以外の肯定評価の含みが変わる。一方どちらも展示全体の肯定までは導けない。比較の核はこの含意差で、他の対象を勝手に決めない参考回答と49を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mp-000175",
@@ -211,8 +217,66 @@
           "proposed_fix": "同じ制約表明としてsame_intentにし、両ケースで拒否・代替相談の余地を等しく認めるか、公開文脈を含めて本当に異なる意図が確定する別の最小対照を設計する。難度も修正版に合わせ再見積もり。"
         }
       ]
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "/root/audit_rs",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mp-000157",
+          "reviewed_hash": "debb56fe6cfc0eafee84f27405a0bad76f1db85ade3dc89346c5b10e82d58ceb",
+          "judgment": "revise",
+          "basis": "両caseの全発話/期待/参考/contrast/current metaをfresh実読。整理の曖昧さと不要そうという対象判断の不確実性の二層は実際に残る。ただし最初の保存/削除条件は各側の一文に直接あり、assistantは整理の対象を指示する。複数の長い履歴や競合する委任範囲を復元する負荷ではなく、二つの局所条件を分ける52が妥当。内容・different・自然な留保は支持。",
+          "issues": [
+            "現版の局所的な作用域/条件判断に対し暫定高難度の根拠が過大。"
+          ],
+          "review_history": [
+            {
+              "id": "ja-conversation-mp-000157",
+              "reviewed_hash": "debb56fe6cfc0eafee84f27405a0bad76f1db85ade3dc89346c5b10e82d58ceb",
+              "judgment": "accept",
+              "basis": "素材を残す明示条件と削除指定を後続の整理から区別し、未使用かの確認余地も残す。",
+              "issues": []
+            }
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 52,
+              "reason": "両caseの全発話/期待/参考/contrast/current metaをfresh実読。整理の曖昧さと不要そうという対象判断の不確実性の二層は実際に残る。ただし最初の保存/削除条件は各側の一文に直接あり、assistantは整理の対象を指示する。複数の長い履歴や競合する委任範囲を復元する負荷ではなく、二つの局所条件を分ける52が妥当。内容・different・自然な留保は支持。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-mp-000174",
+          "reviewed_hash": "856a54ecdca2ed4dcac4f666b1fed1c2574ca99c18cc4bda0edb89e9c53b8cb9",
+          "judgment": "revise",
+          "basis": "両caseの全入力/期待/参考/contrast/current metaをfresh実読。はの対象限定ともの追加含意を、全体への評価と混同しない負荷はある。追加対象を特定しないことも意味上必要。しかし変化は一助詞に局所化され、展示全体への拡張という問いが比較範囲を直接指示する。82に相当する複数の競合文脈の統合はなく49を提案。両側の共通する否定結論だけでsameにしない内容は支持。",
+          "issues": [
+            "現版の局所的な作用域/条件判断に対し暫定高難度の根拠が過大。"
+          ],
+          "review_history": [
+            {
+              "id": "ja-conversation-mp-000174",
+              "reviewed_hash": "856a54ecdca2ed4dcac4f666b1fed1c2574ca99c18cc4bda0edb89e9c53b8cb9",
+              "judgment": "accept",
+              "basis": "はの対比ともの追加的肯定を区別し、どちらからも展示全体への賛辞を導かない。",
+              "issues": []
+            }
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 49,
+              "reason": "両caseの全入力/期待/参考/contrast/current metaをfresh実読。はの対象限定ともの追加含意を、全体への評価と混同しない負荷はある。追加対象を特定しないことも意味上必要。しかし変化は一助詞に局所化され、展示全体への拡張という問いが比較範囲を直接指示する。82に相当する複数の競合文脈の統合はなく49を提案。両側の共通する否定結論だけでsameにしない内容は支持。"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "b57638b2f146721ffa53c9a3e6884aad3332af2a6ca5c02776467ab362448cc2",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "0e8cad5afab9a73645dfc778821769193669e84b36140ab16fd76943320b91a6",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

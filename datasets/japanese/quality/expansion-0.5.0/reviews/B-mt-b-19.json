@@ -8,24 +8,33 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000591",
-      "reviewed_hash": "f3e22f8b16bead78d259a51753d44fbcf4511c096d4f454c3da57489f78d4fee",
+      "reviewed_hash": "bf55c7159b6ef91e27cfd52e36d3b06f38bdb89d75e3ab2815878c0d61fca722",
       "judgment": "accept",
-      "basis": "三種の凡例と柵撤去の観察の確度を全履歴で確認。施設種別は確定しつつ再開未確認を保ち、徒歩専用を施設使用許可に変換せず記号更新を保留する。",
-      "issues": []
+      "basis": "形・塗り・道の記号を別軸で読み、柵撤去の観察と正式再開を区別。編集者向けの保留判断が参考回答に明示され、55を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000592",
-      "reviewed_hash": "5620e50bbe128b6b3f6582111b74840077e8839a350b60a4d9823c779880bbe7",
+      "reviewed_hash": "1213e8f8e2ad32c2d7cfc6dd919b0ba76afe2bec8d7c362fd5e514cbd45f6edf",
       "judgment": "accept",
-      "basis": "添削依頼を撤回した後の友人への返信作成に従う。落選と講評なしの理由不明のみ述べ、前向きな決意・次回応募・話題の全面拒否を足さない。",
-      "issues": []
+      "basis": "落選・講評なし・理由不明を友人に短く返す。話題拒否や次回への決意・作品の欠点を足さない。終盤に望む温度と内容が明示され41を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000593",
-      "reviewed_hash": "98c09368ff4dbddf216a8ace9abff0f0772972b06b6675da8b128ea61623893a",
+      "reviewed_hash": "0bcd6b3fb8f43066e3184803415f30ecf6731df9002384e87c83ec0956646044",
       "judgment": "accept",
-      "basis": "ナナとミオの姉を話者基準で区別し、ナナからユキへの未伝達だけを台詞にする。別経路からのユキの知識まで否定しない。",
-      "issues": []
+      "basis": "ナナ自身の姉とミオの姉ユキの指示先を区別し、自分が話していない範囲に限定する。ほかの伝達経路は否定しない台詞のみで、47を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000594",
@@ -77,6 +86,37 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "4a98e9e16220cc7582775bfaa7cabb20f01a0e3b334904b46918a639c10e2797",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000591",
+          "reviewed_hash": "f3e22f8b16bead78d259a51753d44fbcf4511c096d4f454c3da57489f78d4fee",
+          "judgment": "accept",
+          "basis": "三種の凡例と柵撤去の観察の確度を全履歴で確認。施設種別は確定しつつ再開未確認を保ち、徒歩専用を施設使用許可に変換せず記号更新を保留する。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000592",
+          "reviewed_hash": "5620e50bbe128b6b3f6582111b74840077e8839a350b60a4d9823c779880bbe7",
+          "judgment": "accept",
+          "basis": "添削依頼を撤回した後の友人への返信作成に従う。落選と講評なしの理由不明のみ述べ、前向きな決意・次回応募・話題の全面拒否を足さない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000593",
+          "reviewed_hash": "98c09368ff4dbddf216a8ace9abff0f0772972b06b6675da8b128ea61623893a",
+          "judgment": "accept",
+          "basis": "ナナとミオの姉を話者基準で区別し、ナナからユキへの未伝達だけを台詞にする。別経路からのユキの知識まで否定しない。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "df3570343bf0853bfb1d6a119655d4597fdc8e7ac06e4a535da701b22b19c715",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

@@ -9,6 +9,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from llm_benchmark.domain import digest
 from llm_benchmark.japanese import safe_file
 from llm_benchmark.japanese_repository import dataset_root
 from llm_benchmark.japanese_schema import Manifest
@@ -99,6 +100,7 @@ def summarize(root: Path, review_index: Path) -> dict:
     return {
         "purpose": "evaluation_only",
         "corpus": manifest.corpus_id + "@" + manifest.version,
+        "manifest_hash": digest(manifest.model_dump()),
         "count": len(current),
         "current_new_authoring_hashes_verified": sum(
             origin == "current_release_new_authoring" for _, origin in metadata.values()

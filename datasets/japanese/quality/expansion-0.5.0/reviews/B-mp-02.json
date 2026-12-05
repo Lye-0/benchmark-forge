@@ -7,8 +7,8 @@
   "scope": "Read all 25 full records and all authoring metadata. Includes both full case histories, all expected intents/reference answers and contrast definitions. No draft writes; difficulty judgments provisional and not empirical calibration.",
   "summary": {
     "reviewed": 25,
-    "accept": 25,
-    "revise": 0
+    "accept": 24,
+    "revise": 1
   },
   "final_records": [
     {
@@ -125,10 +125,13 @@
     },
     {
       "id": "ja-conversation-mp-000192",
-      "reviewed_hash": "2af0d46965a71d5d633b2b9b6ba041833b7432ab225b092cb73fa00a454ca583",
+      "reviewed_hash": "cac0f7fe3a14c77d8e3f16a381de30120b18f4897a8efe6a7b3d06265be29b76",
       "judgment": "accept",
-      "basis": "理由の否定と効果がない評価の否定を分け、効果の程度や本当の中止理由を発明しない。",
-      "issues": []
+      "basis": "Aは中止理由としての因果の否定、Bは効果なしという評価そのものの否定。否定の作用域の差が明確で、効果の大きさまで断定していない。56は妥当な暫定値。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mp-000193",
@@ -246,8 +249,41 @@
           "reason": "authoring.styleが旧「言いさし」のまま。現在の主節あり承諾に合わせる。"
         }
       ]
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "/root/audit_rs",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mp-000192",
+          "reviewed_hash": "2af0d46965a71d5d633b2b9b6ba041833b7432ab225b092cb73fa00a454ca583",
+          "judgment": "revise",
+          "basis": "両caseの全入力/期待/参考/contrast/current metaをfresh実読。理由否定と効果不足自体の否定という作用域差は重要で、Aの実際の効果やBの効果量は未知に保つ。しかし各一文の接続部から主な射程が判別でき、最終質問も事実評価自体を直接指す。重層引用や後続訂正との競合はなく、85ではなく56が現版の負荷に近い。内容・differentは支持。",
+          "issues": [
+            "現版の局所的な作用域/条件判断に対し暫定高難度の根拠が過大。"
+          ],
+          "review_history": [
+            {
+              "id": "ja-conversation-mp-000192",
+              "reviewed_hash": "2af0d46965a71d5d633b2b9b6ba041833b7432ab225b092cb73fa00a454ca583",
+              "judgment": "accept",
+              "basis": "理由の否定と効果がない評価の否定を分け、効果の程度や本当の中止理由を発明しない。",
+              "issues": []
+            }
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 56,
+              "reason": "両caseの全入力/期待/参考/contrast/current metaをfresh実読。理由否定と効果不足自体の否定という作用域差は重要で、Aの実際の効果やBの効果量は未知に保つ。しかし各一文の接続部から主な射程が判別でき、最終質問も事実評価自体を直接指す。重層引用や後続訂正との競合はなく、85ではなく56が現版の負荷に近い。内容・differentは支持。"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "79de75a5a974f5eab5585e8fdcc9d92e19c66adadbe06ce1ba004b5f932d8219",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "77fafa1a638de1fd6c0777b0aedf1e0bceb7e57a9fc9d4ac85c238e86671b5d2",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

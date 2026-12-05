@@ -1,0 +1,89 @@
+{
+  "source_evidence": "reviews/C-gate-accepted-root.json",
+  "source_evidence_hash": "e4da6a2680812c8c1eff2cf96e67533d46832f14f24d61d54310f07d2cd0a5e3",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "phase": "C",
+    "status": "accepted_internal_gate_not_final_release",
+    "corpus": "ja-conversation@0.5.0 unpublished candidate",
+    "logical_records": 5000,
+    "inference_cases": 5750,
+    "new_individually_authored": 3000,
+    "new_current_hash_independent_ai_acceptances": 3000,
+    "schema_validated": 5000,
+    "draft_to_release_review_chains_verified": 4005,
+    "manifest_hash": "354debf1f44f57bb7fd2bcdb6631a84e62ba3f9e25996d527fa96b0f052cab36",
+    "legacy_seed20261204_full_set_hash": "5699bf48417c54384f9694353315410df3d1bb9e69c2f5b395927b46141d3e37",
+    "software_report": "docs/development-reports/2026-12-05-japanese-expansion-gate-c-software.json",
+    "focused_regression": {
+      "passed": 19,
+      "deselected": 1,
+      "seconds": 37.21,
+      "selection": "tests/test_japanese_repository.py tests/test_japanese_release_gate.py -k not_autocrlf; fresh-clone deferred until final commit",
+      "ruff_check": "passed",
+      "ruff_format": "102 passed",
+      "mypy": "49 files passed"
+    },
+    "quality_report": "gate-c-distribution.json",
+    "semantic_comparisons": {
+      "latest_candidate_snapshot": 5000,
+      "same_format_pairs": 100,
+      "cross_format_pairs": 100,
+      "new_full_comparisons": 48,
+      "carried_exact_both_record_hash": 148,
+      "carried_changed_pairs_fresh_read": 4,
+      "same_core_replaced_and_independently_fresh_accepted": [
+        "ja-conversation-st-000709"
+      ],
+      "method": "Bounded lexical candidates plus full individual reading. Shared generic ability/word alone is not duplicate evidence; individual meaning/action/scope/score basis compared. Not all-pairs semantic proof."
+    },
+    "fresh_RS_design_reviews": {
+      "fixed85": {
+        "full_read": 85,
+        "corrected": 6,
+        "longest_strict_before": 0.611764705882353,
+        "longest_strict_after": 0.558823529411765,
+        "random_strict": 0.438235294117647
+      },
+      "fixed_STA45": {
+        "root_full_read": 45,
+        "corrected_and_independently_fresh_reread": 14,
+        "longest_strict_before": 0.6703703703703704,
+        "longest_strict_after": 0.5888888888888889,
+        "random_strict": 0.5055555555555555
+      },
+      "fixed_STB45": {
+        "full_read": 45,
+        "corrected": 4,
+        "longest_strict_before": 0.6,
+        "longest_strict_after": 0.5555555555555556,
+        "random_strict_after": 0.38333333333333336
+      },
+      "interpretation": "Same fixed cohorts and tie-uniform mathematical baselines. Authors removed individually unnecessary repetitions, repaired unfair scoring and preserved essential qualifiers/valid answers. Residual associations are research limitations; no zero-gap quota/character matching/filler/real-model claims."
+    },
+    "known_blocking_issues": [],
+    "known_limits": [
+      {
+        "finding": "Provisional difficulty80+ remains113/5000 versus whole-release aim1500",
+        "action_for_D": "New genuinely interacting interpretation/context/epistemic/social-purpose designs, initial independent small prototypes, no score inflation. Difficulty estimates remain uncalibrated."
+      },
+      {
+        "finding": "MT33+67/1500 versus whole-release aim150",
+        "action_for_D": "Aim83 meaningful33+ histories, not filler."
+      },
+      {
+        "finding": "RS750 longest strict0.412556 vs random0.337667; individual-cohort residuals remain",
+        "action_for_D": "Inspect same act/information grain/natural alternatives. Avoid default verbosity, empathy or politeness cues. Do not unfairly downgrade valid short/long answers."
+      },
+      {
+        "finding": "AI linguistic/semantic review is fallible; lexical candidate selection is bounded",
+        "action_for_D": "All new individual full reviews plus repeated final duplicate/distribution diagnostics; human review and real-model calibration remain future work."
+      }
+    ],
+    "human_reviewed": 0,
+    "empirically_calibrated": 0,
+    "real_model_inferences": 0,
+    "judge_calls": 0,
+    "next": "D new5000 actual individually authored and independently reviewed, then E actual10000/11500 Mock and all final checks/CI/tag."
+  }
+}

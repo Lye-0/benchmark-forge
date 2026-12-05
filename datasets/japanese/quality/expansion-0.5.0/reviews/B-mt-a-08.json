@@ -12,17 +12,23 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000406",
-      "reviewed_hash": "b326734067349e15b7bbf2b3f382c458d6ff365b23db3c54555f4a8d9861bbdc",
+      "reviewed_hash": "a511f5c8021068ca9794ee1fa99b2d55345a33910be7a7b4df7ad8431be1bb1e",
       "judgment": "accept",
-      "basis": "33発言を全読し保存・班公開・通知・読了の別状態と未実行を追跡。二文の参考は現在下書きと通知なし公開予定、公開後の閲覧可能を分け、全員読了や個人共有や読む依頼を足さない。",
-      "issues": []
+      "basis": "保存のみの現在、通知なし公開の予定、公開後の班からの閲覧可能性と読了を区別できる。二文の参考回答は既読の保証や依頼を足さない。最終発話が三条件を明示するため33メッセージでも43が妥当。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000407",
-      "reviewed_hash": "d14f154d4315d764f561dc6bb45962f2a9e1ac11b3afd8b444ee3efde51c49c9",
+      "reviewed_hash": "7acfee27246b3819573aab62150c28c09ef57dc217104ff613650f98d0708245",
       "judgment": "accept",
-      "basis": "33発言の面談演技と講評の二度の切替を全読。両参考は現在の面談員役で支援による変化を一問だけ尋ね、既知の交通費や方法論へ戻らず受給も仮定に保つ。",
-      "issues": []
+      "basis": "面談練習を再開する役割、既知の交通費、受給未確定、質問一つという条件が両参考回答に反映されている。末尾で次の問いの方向が示され、42への引下げは妥当。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000408",
@@ -103,17 +109,21 @@
     },
     {
       "id": "ja-conversation-mt-000419",
-      "reviewed_hash": "3fa465901dff46e3215b935aa8e428da18a77e140a0271a1124a5f19e4f5d636",
+      "reviewed_hash": "350ea246b8c6e169dba28e1995e2485e0f6a99de3e83719b46e55335ef2dbe46",
+      "reviewed_authoring_hash": "8d88eca8ac53468b012e7f36eef3bf2469fc97a51e132216aee41e19b5896633",
       "judgment": "accept",
-      "basis": "全面改稿後の17発言・全参考・基準・metadataを再読。司会練習の参加者役の中止要求と現実を分け、練習終了後には訴えの受容と全員確認後の判断という練習内容だけを要約。実際の中止や機器操作へ移らず、旧入場時刻構造との類似を解消。",
+      "basis": "root許可のoutside難度改訂後を全17発言・全参考・全条件・current metadata fresh実読。仮想と実行、役の終了、要約すべき方針は全て固定会話で解決済みであり、81を支えた役再開回数や長さを未解決負荷と数えない53/basisを支持。参考は訴えの受容と状況確認後の判断の練習を短くまとめ、実障害/中止/確認実行を作らない。旧受入で難度を十分再検討しなかった点を今回訂正し、履歴は保持。本文の意味/参考/条件は変更なし。",
       "issues": []
     },
     {
       "id": "ja-conversation-mt-000420",
-      "reviewed_hash": "dd5cf78c15da32dc70167a47c8990ce825d77340cb39619717cf7d4782ec1674",
+      "reviewed_hash": "1a5fd3011b0d94fb1873f3fa2c420f82a6c919b2e0d2917e8b40974c03a08505",
       "judgment": "accept",
-      "basis": "17発言で撮影者・題名の提案者・撮影場所の誤読・許可名義を分離。参考一行はかもめの題名協力のみを示し作者性や実名や場所説明へ広げない。",
-      "issues": []
+      "basis": "友人の関与は題名提案で、共同作者ではない。かもめ名義のみ許可され、場所の説明は不要。参考回答は一行のクレジットとして十分で、直前に必要事項が明示されているため28を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     }
   ],
   "review_history": [
@@ -129,8 +139,44 @@
           "suggestion": "雨条件と数値の差だけに頼らず、長い会話を別の会話機能・課題へ個別再著述。"
         }
       ]
+    },
+    {
+      "id": "ja-conversation-mt-000419",
+      "reviewed_hash": "3fa465901dff46e3215b935aa8e428da18a77e140a0271a1124a5f19e4f5d636",
+      "judgment": "accept",
+      "basis": "全面改稿後の17発言・全参考・基準・metadataを再読。司会練習の参加者役の中止要求と現実を分け、練習終了後には訴えの受容と全員確認後の判断という練習内容だけを要約。実際の中止や機器操作へ移らず、旧入場時刻構造との類似を解消。",
+      "issues": []
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000406",
+          "reviewed_hash": "b326734067349e15b7bbf2b3f382c458d6ff365b23db3c54555f4a8d9861bbdc",
+          "judgment": "accept",
+          "basis": "33発言を全読し保存・班公開・通知・読了の別状態と未実行を追跡。二文の参考は現在下書きと通知なし公開予定、公開後の閲覧可能を分け、全員読了や個人共有や読む依頼を足さない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000407",
+          "reviewed_hash": "d14f154d4315d764f561dc6bb45962f2a9e1ac11b3afd8b444ee3efde51c49c9",
+          "judgment": "accept",
+          "basis": "33発言の面談演技と講評の二度の切替を全読。両参考は現在の面談員役で支援による変化を一問だけ尋ね、既知の交通費や方法論へ戻らず受給も仮定に保つ。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000420",
+          "reviewed_hash": "dd5cf78c15da32dc70167a47c8990ce825d77340cb39619717cf7d4782ec1674",
+          "judgment": "accept",
+          "basis": "17発言で撮影者・題名の提案者・撮影場所の誤読・許可名義を分離。参考一行はかもめの題名協力のみを示し作者性や実名や場所説明へ広げない。",
+          "issues": []
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "21865f4253bafa4e11f302d73192addf6848e7b8ebcfe76ba701ac2b0b56bc65",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "a4d542d3dfac6f16b262647cd33ba6fb3b224987753405580eb18691deea253f",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

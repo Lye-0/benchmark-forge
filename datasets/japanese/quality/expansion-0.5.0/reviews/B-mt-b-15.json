@@ -8,10 +8,13 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000552",
-      "reviewed_hash": "9291e5247890a071d57f6a56b776975d9a440c18390ff613d5095f862749784b",
+      "reviewed_hash": "6ededa42bfc765bd0be4e86bf10c2cc403d72d6725632623687b6819f3eb5f94",
       "judgment": "accept",
-      "basis": "確認済みの本文と未確認追加段落を分け、地名から駅名への置換でも特定を避ける方針を保持。了承取得を戻さず公開実行前とする参考が全履歴に整合する。",
-      "issues": []
+      "basis": "本文公開了承取得済みだが追加段落は了承の対象外、地名も駅名も非掲載、公開自体は未実行。参考回答は版と許諾・行為の区別を保つ。53を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000553",
@@ -36,10 +39,13 @@
     },
     {
       "id": "ja-conversation-mt-000556",
-      "reviewed_hash": "2a717ce58177dce2aa08f3bfde3f2325f5b74a03e32bea893cba8dfaf892f50f",
+      "reviewed_hash": "b0e0313a1fd3d97f8c76092b06eae0addd0d97e6f704396ac0e7e2aa76aafc5d",
       "judgment": "accept",
-      "basis": "赤は両箱に存在し色だけで出所を特定できない一方、本人の追加証言を前提としたBの結論は否定しない。確率情報不足と結論・根拠の区別を全履歴で確認。A450に近い構造はA450側を全面再著述して解消する。",
-      "issues": []
+      "basis": "赤色はA/B共通で出所の証明にはならない一方、本人のBという報告を争わない。結論と根拠を区別する参考回答が適切。49を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000557",
@@ -64,10 +70,13 @@
     },
     {
       "id": "ja-conversation-mt-000560",
-      "reviewed_hash": "0864b267ea1543ef86f6850242f38b56ed199fc4af930f7d51c42ada5f004ec9",
+      "reviewed_hash": "60d556c0b3415ff540dbf746c3a230c141c97d2e3d9d839df20b35865393e15a",
       "judgment": "accept",
-      "basis": "新原稿完成・旧録音・翻訳依頼・未確定収録担当を三行で区別する。旧版翻訳未着手の返答も保持し、送付を英訳完了とせず現況を整理する。",
-      "issues": []
+      "basis": "日本語原稿と音声、英訳の依頼と完了、英語収録候補と依頼を区別し指定の三行・順序を守る。旧原稿翻訳を進行中に戻さない。55を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000561",
@@ -77,6 +86,37 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "6ad578f5c1c389f81aad7b6cec1b1b29b739260881a891875c33904e574da6f5",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000552",
+          "reviewed_hash": "9291e5247890a071d57f6a56b776975d9a440c18390ff613d5095f862749784b",
+          "judgment": "accept",
+          "basis": "確認済みの本文と未確認追加段落を分け、地名から駅名への置換でも特定を避ける方針を保持。了承取得を戻さず公開実行前とする参考が全履歴に整合する。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000556",
+          "reviewed_hash": "2a717ce58177dce2aa08f3bfde3f2325f5b74a03e32bea893cba8dfaf892f50f",
+          "judgment": "accept",
+          "basis": "赤は両箱に存在し色だけで出所を特定できない一方、本人の追加証言を前提としたBの結論は否定しない。確率情報不足と結論・根拠の区別を全履歴で確認。A450に近い構造はA450側を全面再著述して解消する。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000560",
+          "reviewed_hash": "0864b267ea1543ef86f6850242f38b56ed199fc4af930f7d51c42ada5f004ec9",
+          "judgment": "accept",
+          "basis": "新原稿完成・旧録音・翻訳依頼・未確定収録担当を三行で区別する。旧版翻訳未着手の返答も保持し、送付を英訳完了とせず現況を整理する。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "7129f2811216992aa8a8aedf3ef3dae5e4e744bae48275d76ce078bc416e7c0b",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

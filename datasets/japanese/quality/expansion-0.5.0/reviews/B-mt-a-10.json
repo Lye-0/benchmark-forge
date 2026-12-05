@@ -12,17 +12,23 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000436",
-      "reviewed_hash": "161c719825181480bc553db4465c804354be2522f56fbdec9cd7ba90482c3388",
+      "reviewed_hash": "d5c62c1d42c9d6d34bdccf0c590c884b37e37d7e8519ceb9ed2b406f7dd52b19",
       "judgment": "accept",
-      "basis": "同形別個体の麦用途例、展示個体の豆使用、父の代や専用設計の未確認を分離。両資料を保持する記録参考で外部技術知識を要求しない。",
-      "issues": []
+      "basis": "持ち主が豆に使用した証言と同形の別個体の麦の写真は別の根拠。専用品や過去の使用を断定せず、麦用途一般も否定しない。情報の射程の整理として54を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000437",
-      "reviewed_hash": "80ea3bc5a4b64323e3ba25ace5fda4d54cf9f1086bbbd8e89d972368fca0917d",
+      "reviewed_hash": "54f149c450156f03fb406c11dc34b3e5014013e805dc4f7ccce1cb9818732432",
       "judgment": "accept",
-      "basis": "字幕入り動画の再生・送付確認と編集用保存のエラーを別状態として保持。参考は保存ボタン操作を成功にせず動画完成まで否定しない。具体ソフトの復元保証もない。",
-      "issues": []
+      "basis": "字幕入りの動画の書き出し成功と編集用ファイルの保存成功未確認を区別する。エラーの原因や復元を保証せず、最後の依頼が違いを直接示すため43が妥当。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000438",
@@ -129,8 +135,30 @@
           "suggestion": "後半については最後の場面だけを扱います、などへ修正。"
         }
       ]
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000436",
+          "reviewed_hash": "161c719825181480bc553db4465c804354be2522f56fbdec9cd7ba90482c3388",
+          "judgment": "accept",
+          "basis": "同形別個体の麦用途例、展示個体の豆使用、父の代や専用設計の未確認を分離。両資料を保持する記録参考で外部技術知識を要求しない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000437",
+          "reviewed_hash": "80ea3bc5a4b64323e3ba25ace5fda4d54cf9f1086bbbd8e89d972368fca0917d",
+          "judgment": "accept",
+          "basis": "字幕入り動画の再生・送付確認と編集用保存のエラーを別状態として保持。参考は保存ボタン操作を成功にせず動画完成まで否定しない。具体ソフトの復元保証もない。",
+          "issues": []
+        }
+      ]
     }
   ],
-  "source_evidence_hash": "872ca2a50b632c61941295c2761dbb02efc7612b094588b2d4df2cf408de93d4",
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "9b4b4f1280a642a495a48e0366652e2311b6667226f7f03bfa2922ccf4c8d9d5",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

@@ -29,14 +29,38 @@
     },
     {
       "id": "ja-conversation-mt-000503",
-      "authored_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+      "authored_hash": "a3d83f041ac6e3fdf60b3724f6a8eb6ce12448c4af8fa8fbd2fa6470ac13f8ba",
       "topic": "小説人物ごとの知識",
       "purpose": "読者の情報を人物へ漏らさない台詞修復",
       "style": "人物の直接話法",
       "relationship": "祖父の妹から孫ナオへ",
       "structure": "情報の非対称→作者の飛躍指摘→受渡しへ変更→台詞再修復",
-      "difficulty_basis": "読者・預かり手・受取人の知識を分離し、親族関係と情報源を変えずに自然な台詞を作る。",
-      "author_self_check": "祖父の妹が孫に合わせておじいちゃんと呼ぶ自然な用法を許容する。誤りは親族関係や情報源そのものを変える場合に限定。"
+      "difficulty_basis": "全13発言・両参考・全評価・metadata再読。ナオの未開封、ミツの伝聞、読者の視覚情報は固定assistantが分離済みで、最終userも残す伝聞と除く視覚知識を直接指定。残るのは祖父の妹から孫への呼称と情報源を保った一台詞の50。人物別知識の初回推論が最終まで未解決ではない。",
+      "author_self_check": "祖父の妹が孫に合わせておじいちゃんと呼ぶ自然な用法を許容する。誤りは親族関係や情報源そのものを変える場合に限定。",
+      "author_revisions": [
+        {
+          "reason": "Root-authorized fixed high-band cohort owner reassessment after full current reading. 全13発言・両参考・全評価・metadata再読。ナオの未開封、ミツの伝聞、読者の視覚情報は固定assistantが分離済みで、最終userも残す伝聞と除く視覚知識を直接指定。残るのは祖父の妹から孫への呼称と情報源を保った一台詞の50。人物別知識の初回推論が最終まで未解決ではない。",
+          "before_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+          "after_hash": "a3d83f041ac6e3fdf60b3724f6a8eb6ce12448c4af8fa8fbd2fa6470ac13f8ba",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-000503",
+            "original_record_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-000503",
+            "authored_hash": "f6c64bad88de09d8a2f5ef9c768ae18dd2716b0c5c06831834a1df1f00666e66",
+            "topic": "小説人物ごとの知識",
+            "purpose": "読者の情報を人物へ漏らさない台詞修復",
+            "style": "人物の直接話法",
+            "relationship": "祖父の妹から孫ナオへ",
+            "structure": "情報の非対称→作者の飛躍指摘→受渡しへ変更→台詞再修復",
+            "difficulty_basis": "読者・預かり手・受取人の知識を分離し、親族関係と情報源を変えずに自然な台詞を作る。",
+            "author_self_check": "祖父の妹が孫に合わせておじいちゃんと呼ぶ自然な用法を許容する。誤りは親族関係や情報源そのものを変える場合に限定。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
     },
     {
       "id": "ja-conversation-mt-000504",
@@ -71,6 +95,6 @@
       "independent_review": "pending_rereview"
     }
   ],
-  "source_evidence_hash": "2fb6d55f54c5da18c10209e705e4a2803445dbdbf16151c10d9772de0c66ac91",
+  "source_evidence_hash": "fbef407659131cb3f8f3595e6c0fc0423098738a8a3d11d6224d0db4f5640c0e",
   "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
 }

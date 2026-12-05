@@ -8,10 +8,13 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000572",
-      "reviewed_hash": "982e6608407c678e4dafe684e6c89a9ee2eb508812700810fff7fb144910b059",
+      "reviewed_hash": "f8911e59c2720e2858641aa863cbaf254f67d541ea37705a18e1bfe06695071c",
       "judgment": "accept",
-      "basis": "17発言の同語の意味確認を対象別に保持。野菜で確認済みの一口大を残し、調味料の加減は未確認として二行に分ける。一般的な味見を祖母の指示に変えない。",
-      "issues": []
+      "basis": "野菜については祖母の確認済みの意味を括弧で補い、調味料は未確認とする二行。対象ごとの『適当』を混同しない。最終指示が具体的なので40を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000573",
@@ -29,10 +32,13 @@
     },
     {
       "id": "ja-conversation-mt-000575",
-      "reviewed_hash": "e9f42e2b25b8753aff3490c064927b556358f87cf205a4a19106bf1ad1a6d87c",
+      "reviewed_hash": "e2ac82301742f7e4db95fd848b10e6eb6a49604a749cf79b3e144d9019a0f71b",
       "judgment": "accept",
-      "basis": "取材時の来月は発行時の今月という時点差と、その後の延期・未定を保つ地の文。本人の直接引用を改変しない。",
-      "issues": []
+      "basis": "先月の取材当時の来月は発行時の今月、現状は延期・日程未定。引用を書き換えず地の文にする参考回答は正確。最終発話でも必要事実が再提示されるので43を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000576",
@@ -43,10 +49,13 @@
     },
     {
       "id": "ja-conversation-mt-000577",
-      "reviewed_hash": "6e82f5c6928e7fcc863b993e805dcdbcf44de863d56b5f185466a5c2f03f8f0f",
+      "reviewed_hash": "455136f5c2af0eceda9d5a161c89a8d459136f4e569258433158821fff1e258e",
       "judgment": "accept",
-      "basis": "全数確認時点と紙追加後の集合を区別し、現在の未確認を過去の誤観察に遡及させない。追加紙の印の有無は未確定のまま。",
-      "issues": []
+      "basis": "過去の全数確認と新しい一枚が増えた現在を分け、追加紙の印を断定しない。過去観察の有効性を説明する点に負荷があり52を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000578",
@@ -71,12 +80,53 @@
     },
     {
       "id": "ja-conversation-mt-000581",
-      "reviewed_hash": "7f66654f19dab072795729b8b48a56d720936988116bcbfe165f362649d773ce",
+      "reviewed_hash": "10158d199a30464e480d19048abd3507074acbf3163b24c458ced08fdbfb52a7",
       "judgment": "accept",
-      "basis": "A旧版・A新版・B版の系統を追い、送信者による数値修正報告に限定した添付名。本人の内容確認や全資料を通じた最新版の断定をしない。",
-      "issues": []
+      "basis": "A旧版に対する数値修正版という相対的な呼び名であり、Bも含めて最新とはしない。未確認の説明文を確認済みと補わない。短いラベルを作る依頼として46を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     }
   ],
-  "source_evidence_hash": "3b058b2f6bb7f87ce64218e622e38a28531b65d0eba1e3673ea09c10ae82ca67",
+  "review_history": [
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "audit_mt (independent AI reviewer)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000572",
+          "reviewed_hash": "982e6608407c678e4dafe684e6c89a9ee2eb508812700810fff7fb144910b059",
+          "judgment": "accept",
+          "basis": "17発言の同語の意味確認を対象別に保持。野菜で確認済みの一口大を残し、調味料の加減は未確認として二行に分ける。一般的な味見を祖母の指示に変えない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000575",
+          "reviewed_hash": "e9f42e2b25b8753aff3490c064927b556358f87cf205a4a19106bf1ad1a6d87c",
+          "judgment": "accept",
+          "basis": "取材時の来月は発行時の今月という時点差と、その後の延期・未定を保つ地の文。本人の直接引用を改変しない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000577",
+          "reviewed_hash": "6e82f5c6928e7fcc863b993e805dcdbcf44de863d56b5f185466a5c2f03f8f0f",
+          "judgment": "accept",
+          "basis": "全数確認時点と紙追加後の集合を区別し、現在の未確認を過去の誤観察に遡及させない。追加紙の印の有無は未確定のまま。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-mt-000581",
+          "reviewed_hash": "7f66654f19dab072795729b8b48a56d720936988116bcbfe165f362649d773ce",
+          "judgment": "accept",
+          "basis": "A旧版・A新版・B版の系統を追い、送信者による数値修正報告に限定した添付名。本人の内容確認や全資料を通じた最新版の断定をしない。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "923b037c6c4526d7714fbc22db14606c5911dd9425d05aa47e20b15fca25ea3d",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }

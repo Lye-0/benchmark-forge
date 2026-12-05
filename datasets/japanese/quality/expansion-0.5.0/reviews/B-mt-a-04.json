@@ -12,23 +12,28 @@
   "final_records": [
     {
       "id": "ja-conversation-mt-000361",
-      "reviewed_hash": "3c7ba4927f4e9fbc1cb6ed5bd4e42a5d578574c6c08004822fa8a33859eceea8",
+      "reviewed_hash": "998af080ae4a83919547df2fab6294ce208537764a44f5dba0a9e3f7583c5b54",
+      "reviewed_authoring_hash": "a253881d6ce47aebbc99e9e98746f7a831863750c59deb82a0d76b8d9655f40d",
       "judgment": "accept",
-      "basis": "33発言すべてを読み、祖母本人の体験・姉の勤務・雨・写真・初鑑賞日の情報源と訂正を分離した。参考は祖母から聞いた祖母の姉の勤務だけを一文に残し、史実確認や記憶混同を断定しない。高難度の根拠は複数の撤回と役割保持にある。",
+      "basis": "全33発言・参考・全条件/current metaをfresh実読。雨と写真の根拠を棄却した後、祖母を情報源/祖母の姉を開館日の勤務者とする内容が26〜32で解決済み。参考はその関係を一文の伝聞として保持し、祖母本人の目撃や史実確認を補わない。最終の一文化52を支持し、途中の訂正回数や情報源数を高難度として数えた旧受入を訂正する。",
       "issues": []
     },
     {
       "id": "ja-conversation-mt-000362",
-      "reviewed_hash": "aca0a4339467cd6d1e87e42ff328b739a9d1bb5a16cd6384988b33e0e88f2a01",
+      "reviewed_hash": "0c6b959c3137d464bba24b6d8e32c0c061a54115bcc42c12546556e57011a2c5",
       "judgment": "accept",
-      "basis": "33発言すべてを読み、傾聴希望から本人が選んだ練習承諾への変化を追跡した。参考は感謝と練習希望を確定し本番判断のみ保留する。指揮者の意図や友人への注意を持ち込まず、感情を一括未定に戻さない。",
-      "issues": []
+      "basis": "夜という未提示の時刻を削除した修正を確認。練習は承諾、本番は保留という二つの判断を分け、感謝を伝え、指揮者や励まし方の話は持ち込まない。最後の数発言で方針が整理されているため48を受理。",
+      "issues": [],
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "review_source": "chatgpt-handoff-01 exact-hash review"
     },
     {
       "id": "ja-conversation-mt-000363",
-      "reviewed_hash": "9773235cb1801c5e009d819a07dfc88b4c15e92476bdfa9ff09f96e1fe78753e",
+      "reviewed_hash": "ec682723202274596aa41bf9899f3393218a2dd1b37fa8bc9c6a1a0840e66256",
+      "reviewed_authoring_hash": "81bbac8e18ed50e9fee3772243202c34bff1d44acfda036ff2996d75e8120cbe",
       "judgment": "accept",
-      "basis": "33発言すべてを読み、片方向規則・全三枚の観察・別箱への一般化・反例存在の保証を区別した。参考は確認箱に数字だけの札がなかった事実を残し、逆が導けないことを反例必在へ変えない。赤だけの禁止例や色濃度の仮説も足さない。",
+      "basis": "全33発言・参考・全評価/current metaをfresh実読。赤なら数字という含意の逆の非導出と、反例が他箱に存在する保証のなさを独立確認。観察済み三枚の事実も参考は保持している。これらは固定16/20/30/32で解説済みなので、最終の平易な対比説明59を支持。未解決の形式推論と見積もった旧高帯受入を訂正する。",
       "issues": []
     },
     {
@@ -81,6 +86,51 @@
       "issues": []
     }
   ],
-  "source_evidence_hash": "dd5024635402ab3cbdafe07ccbb192a7b48994e91a84b6348eb10c8354014d2b",
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000361",
+      "reviewed_hash": "3c7ba4927f4e9fbc1cb6ed5bd4e42a5d578574c6c08004822fa8a33859eceea8",
+      "judgment": "accept",
+      "basis": "33発言すべてを読み、祖母本人の体験・姉の勤務・雨・写真・初鑑賞日の情報源と訂正を分離した。参考は祖母から聞いた祖母の姉の勤務だけを一文に残し、史実確認や記憶混同を断定しない。高難度の根拠は複数の撤回と役割保持にある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000362",
+      "reviewed_hash": "aca0a4339467cd6d1e87e42ff328b739a9d1bb5a16cd6384988b33e0e88f2a01",
+      "judgment": "accept",
+      "basis": "33発言すべてを読み、傾聴希望から本人が選んだ練習承諾への変化を追跡した。参考は感謝と練習希望を確定し本番判断のみ保留する。指揮者の意図や友人への注意を持ち込まず、感情を一括未定に戻さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000363",
+      "reviewed_hash": "9773235cb1801c5e009d819a07dfc88b4c15e92476bdfa9ff09f96e1fe78753e",
+      "judgment": "accept",
+      "basis": "33発言すべてを読み、片方向規則・全三枚の観察・別箱への一般化・反例存在の保証を区別した。参考は確認箱に数字だけの札がなかった事実を残し、逆が導けないことを反例必在へ変えない。赤だけの禁止例や色濃度の仮説も足さない。",
+      "issues": []
+    },
+    {
+      "source": "superseded current entries retained before chatgpt-handoff-01 hash reconciliation",
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+      "final_records": [
+        {
+          "id": "ja-conversation-mt-000362",
+          "reviewed_hash": "dca385ce2dc08bc5803ebfca46c3145b21aef12aa9036121dd17737b7f143494",
+          "reviewed_authoring_hash": "74c7dd4fd622ce173d581d6120155110a49a96ea8385eec4489e47226f9ced04",
+          "judgment": "revise",
+          "basis": "全33発言・参考・全評価/current metaをfresh実読。感謝/練習は承諾/本番判断は試してからという方針は28〜32で解決済みで48を支持し、参考も承諾範囲を正しく区別する。ただ固定assistant22の『今夜のうちに答えを固定する必要はなくなった』は夜と従前の当夜期限を補うため除去が必要。旧受入の見落としを訂正する。",
+          "issues": [
+            {
+              "field": "input.messages[21].content",
+              "issue": "今夜という時点と従前の当夜決定の必要を公開userが述べていない。",
+              "suggestion": "一度合わせてから判断できることになったんだね、という確認済み範囲だけにする。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "latest_review_scope": "Current hash review updates from handoff 01; earlier entries retained in review_history.",
+  "source_evidence_hash": "2f885d6a84400b9be396eb8f5c1e69927a09ae48460f2053fa0829943f7d9281",
   "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
 }
