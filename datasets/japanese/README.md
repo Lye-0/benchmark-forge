@@ -2,7 +2,7 @@
 
 このリポジトリの管理者（Lye-0 / benchmark-forge）の指示により、固定評価コーパス本体とコーパス品質記録をGit管理します。リポジトリの公開設定は変更しません。git clone / git pullで取得でき、ZIPの手動受け渡しは不要です。
 
-現在の作業ツリーは **ja-conversation@0.5.4 の開発候補**です。既存1,000件を監査し、横断確認で見つかった重複や採点条件の修正も進めています。新規9,000件は段階的な作成・独立AIレビュー・受入ゲートを進めています。目標10,000件を完成済みとは扱いません。実際の本文件数はmanifestが正本です。公開済み0.4.0はタグから復元できます。旧試作版はGit履歴とタグで保持します。[版の対応・旧版の復元方法](../../docs/japanese/DATASET_VERSIONS.md)を参照してください。
+現在の作業ツリーは **ja-conversation@0.5.5 の開発候補**です。既存1,000件を監査し、横断確認で見つかった重複や採点条件の修正も進めています。新規9,000件は段階的な作成・独立AIレビュー・受入ゲートを進めています。目標10,000件を完成済みとは扱いません。実際の本文件数はmanifestが正本です。公開済み0.4.0はタグから復元できます。旧試作版はGit履歴とタグで保持します。[版の対応・旧版の復元方法](../../docs/japanese/DATASET_VERSIONS.md)を参照してください。
 
 ```text
 datasets/japanese/
@@ -57,4 +57,4 @@ Windowsの`core.autocrlf=true`でもmanifestと本文のSHA-256が変わらな�
 
 ## レビュー済み問題の追加
 
-`uv run python scripts/integrate_japanese_reviewed.py --authoring-root /path/to/authoring --batch BATCH --version 0.5.4 --expected 追加件数` で、指定バッチの採用済み問題を一時領域で追加・検証します。実際に反映する場合は同じコマンドに `--apply` を追加します。`--batch` は繰り返し指定でき、要修正の問題は追加されません。著述・レビューのhash一致、新しい版番号、重複ID、スキーマとレビューの対応を確認します。人手レビューや難易度の実測校正を代替するものではありません。
+`uv run python scripts/integrate_japanese_reviewed.py --authoring-root /path/to/authoring --batch BATCH --version 0.5.5 --expected 追加件数` で、指定バッチの採用済み問題を一時領域で追加・検証します。実際に反映する場合は同じコマンドに `--apply` を追加します。`--batch` は繰り返し指定でき、要修正の問題は追加されません。著述・レビューのhash一致、新しい版番号、重複ID、スキーマとレビューの対応を確認します。人手レビューや難易度の実測校正を代替するものではありません。
