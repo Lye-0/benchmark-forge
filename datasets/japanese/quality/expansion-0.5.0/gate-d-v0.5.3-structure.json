@@ -1,0 +1,190 @@
+{
+  "purpose": "evaluation_only",
+  "corpus": "ja-conversation@0.5.3",
+  "count": 5483,
+  "inference_cases": 6303,
+  "types": {
+    "single_turn": 2207,
+    "multi_turn": 1639,
+    "minimal_pair": 820,
+    "response_selection": 817
+  },
+  "categories_by_type": {
+    "single_turn": {
+      "daily_conversation": 334,
+      "emotional_understanding": 268,
+      "explanation": 241,
+      "colloquial_language": 139,
+      "ambiguity": 145,
+      "correction_and_disagreement": 155,
+      "politeness": 194,
+      "context_understanding": 104,
+      "idioms_and_figurative_language": 128,
+      "intent_understanding": 240,
+      "ellipsis": 70,
+      "pragmatic_understanding": 189
+    },
+    "multi_turn": {
+      "explanation": 87,
+      "correction_and_disagreement": 129,
+      "intent_understanding": 189,
+      "daily_conversation": 202,
+      "politeness": 103,
+      "ellipsis": 108,
+      "emotional_understanding": 138,
+      "context_understanding": 376,
+      "colloquial_language": 72,
+      "pragmatic_understanding": 102,
+      "ambiguity": 112,
+      "idioms_and_figurative_language": 21
+    },
+    "minimal_pair": {
+      "intent_understanding": 91,
+      "daily_conversation": 41,
+      "colloquial_language": 59,
+      "correction_and_disagreement": 52,
+      "politeness": 73,
+      "explanation": 32,
+      "ambiguity": 75,
+      "pragmatic_understanding": 129,
+      "ellipsis": 66,
+      "context_understanding": 109,
+      "idioms_and_figurative_language": 55,
+      "emotional_understanding": 38
+    },
+    "response_selection": {
+      "colloquial_language": 56,
+      "explanation": 89,
+      "daily_conversation": 90,
+      "intent_understanding": 70,
+      "context_understanding": 64,
+      "ambiguity": 54,
+      "politeness": 93,
+      "pragmatic_understanding": 84,
+      "ellipsis": 34,
+      "correction_and_disagreement": 55,
+      "idioms_and_figurative_language": 43,
+      "emotional_understanding": 85
+    }
+  },
+  "difficulty_bands_by_type": {
+    "single_turn": {
+      "0": 163,
+      "1": 637,
+      "2": 1041,
+      "3": 353,
+      "4": 13
+    },
+    "multi_turn": {
+      "0": 107,
+      "1": 322,
+      "2": 724,
+      "3": 445,
+      "4": 41
+    },
+    "minimal_pair": {
+      "0": 22,
+      "1": 213,
+      "2": 436,
+      "3": 148,
+      "4": 1
+    },
+    "response_selection": {
+      "0": 25,
+      "1": 316,
+      "2": 368,
+      "3": 107,
+      "4": 1
+    }
+  },
+  "knowledge_by_type": {
+    "single_turn": {
+      "language_only": 1838,
+      "provided_knowledge": 353,
+      "common_knowledge": 15,
+      "domain_knowledge": 1
+    },
+    "multi_turn": {
+      "provided_knowledge": 469,
+      "language_only": 1168,
+      "common_knowledge": 2
+    },
+    "minimal_pair": {
+      "language_only": 703,
+      "provided_knowledge": 116,
+      "common_knowledge": 1
+    },
+    "response_selection": {
+      "language_only": 700,
+      "provided_knowledge": 117
+    }
+  },
+  "reference_counts_by_type": {
+    "single_turn": {
+      "2": 742,
+      "1": 1459,
+      "3": 6
+    },
+    "multi_turn": {
+      "1": 1052,
+      "2": 584,
+      "3": 3
+    }
+  },
+  "selected_axes_by_type": {
+    "single_turn": {
+      "naturalness": 2207,
+      "grammar": 2207,
+      "intent": 2207,
+      "relevance": 2207,
+      "register": 396,
+      "proportionality": 646,
+      "concision": 442,
+      "faithfulness": 1630,
+      "pragmatics": 873,
+      "non_repetition": 3,
+      "continuity": 3,
+      "context": 14
+    },
+    "multi_turn": {
+      "naturalness": 1639,
+      "grammar": 1639,
+      "intent": 1639,
+      "relevance": 1639,
+      "context": 1639,
+      "faithfulness": 1265,
+      "concision": 824,
+      "proportionality": 487,
+      "register": 426,
+      "pragmatics": 190,
+      "continuity": 6,
+      "non_repetition": 7
+    }
+  },
+  "mt_history_buckets": {
+    "3": 320,
+    "5-7": 603,
+    "9-15": 489,
+    "17-31": 158,
+    "33+": 69
+  },
+  "mp": {
+    "different_intent": 610,
+    "single_message": 574,
+    "same_intent": 210,
+    "role_history": 246
+  },
+  "manifest_hash": "9008852c598119480994d1642023891c1ca5b9b206c0d125e58a60d564d3c952",
+  "manifest_sha256": "acc6261ef4f227b583b41ff70f66314cfba51a30ca2055e6e1cda282be2938c5",
+  "parts": 52,
+  "schema_validated": 5483,
+  "recorded_accepted_review_hashes_verified": 5483,
+  "draft_to_release_independent_review_chains_verified": 4488,
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "real_model_inferences": 0,
+  "limits": [
+    "Structural checks and review hashes do not prove semantic uniqueness or human language quality.",
+    "AI review is not human review; authored difficulty is not empirical calibration."
+  ]
+}

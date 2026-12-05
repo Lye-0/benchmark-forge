@@ -135,6 +135,12 @@ def validate(root: Path, expected: int, review_index: Path | None = None) -> dic
                     return value.strip().split()[0].rsplit("/", 1)[-1]
 
                 actual_reviewer = decision.get("reviewer", document["reviewer"])
+                if decision.get("source_id"):
+                    source_draft = copy.deepcopy(draft)
+                    source_draft["problem_id"] = decision["source_id"]
+                    source_draft["provenance"]["batch_id"] = decision.get("source_batch_id")
+                    if digest(source_draft) != decision.get("source_reviewed_hash"):
+                        raise ValueError("Original reviewed draft ID assignment mismatch")
                 if (
                     actual_reviewer != entry["reviewer"]
                     or identity(actual_reviewer) == identity(provenance["creator"])

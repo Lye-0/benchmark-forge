@@ -126,6 +126,22 @@ def test_gate_verifies_semantics_unchanged_since_independent_reading(tmp_path, r
     path = quality / "transition.json"
     path.write_text(json.dumps(transition), encoding="utf-8")
     assert VALIDATE(root, 4, index)["draft_to_release_independent_review_chains_verified"] == 1
+    original = copy.deepcopy(draft)
+    original["problem_id"] = "original-draft-id"
+    original["provenance"]["batch_id"] = "original-batch"
+    decision["final_records"][0].update(
+        source_id=original["problem_id"],
+        source_batch_id="original-batch",
+        source_reviewed_hash=digest(original),
+    )
+    (quality / "review.json").write_text(json.dumps(decision), encoding="utf-8")
+    assert VALIDATE(root, 4, index)["draft_to_release_independent_review_chains_verified"] == 1
+    decision["final_records"][0]["source_reviewed_hash"] = "0" * 64
+    (quality / "review.json").write_text(json.dumps(decision), encoding="utf-8")
+    with pytest.raises(ValueError, match="ID assignment mismatch"):
+        VALIDATE(root, 4, index)
+    decision["final_records"][0]["source_reviewed_hash"] = digest(original)
+    (quality / "review.json").write_text(json.dumps(decision), encoding="utf-8")
     transition["records"][0]["final_hash"] = "0" * 64
     path.write_text(json.dumps(transition), encoding="utf-8")
     with pytest.raises(ValueError, match="semantic/review hash"):
