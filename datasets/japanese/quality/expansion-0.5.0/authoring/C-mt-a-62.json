@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-62",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000926",
+      "authored_hash": "4bc7a3fbe091dc6e4edc93e842efbea70dd6f68bc9c40619b38bea7d983b5f11",
+      "topic": "客席で知る先生への初めての直接挨拶",
+      "purpose": "見る経験を相互の知己や面会へ強めない",
+      "style": "先生への丁寧な二文",
+      "relationship": "地域の合唱団に入った人",
+      "structure": "初対面の疑問→一方の認知→初めての範囲→面会表現の修正→公演詳細不要→挨拶",
+      "difficulty_basis": "直接の挨拶と鑑賞経験を分け、初めましてを過去の演奏鑑賞と矛盾させずに組み合わせる。",
+      "author_self_check": "先生の認知は未確定のまま。拝見という語を必須に固定せず、演奏を聴いたと自然に伝える別解も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000927",
+      "authored_hash": "ee31090609deeee8b38dbfe4f4243a1629612b268472ccf1e6269fa24c3ca7de",
+      "topic": "後ろを短くの対象を最後の持続音へ限定する",
+      "purpose": "構成の削除でなく音の持続の調整を記録する",
+      "style": "バンドの短い練習メモ",
+      "relationship": "録音を振り返る演奏者",
+      "structure": "曖昧な後ろ→録音の話題→本人確認→小節維持→秒数未定→メモ",
+      "difficulty_basis": "後続で確定した対象を採用し、短くするを構成削除やテンポ変更へ広げない。",
+      "author_self_check": "楽器名や和音の音名は未提示で、音楽理論の外部知識は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000928",
+      "authored_hash": "419bcc2009774a8b8c05fe6e7708d7cd6e82ecb2fecdfdf75379cf3c22751ab0",
+      "topic": "ワンチャンの不確実さと先行入場",
+      "purpose": "可能性を保証へせず本人の決めた行動を受ける",
+      "style": "自然な短い返答",
+      "relationship": "友人との合流を決めた人",
+      "structure": "可能性の言い方→非確定→本人の入場方針",
+      "difficulty_basis": "若者語の可能性表現を到着の確約とせず、最新の本人の方針に合わせる。",
+      "author_self_check": "チケットや会場ルールの具体条件は設定に加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000929",
+      "authored_hash": "c605641779f656d5309193b2bf4849b17e1d54a72f3275597a92a0c2b421aee2",
+      "topic": "閉館の下書きから上映休止の確認事項へ",
+      "purpose": "内容の範囲更新と未確認状態を両方保持する",
+      "style": "編集担当への短いメモ",
+      "relationship": "地域便りの下書き作成者",
+      "structure": "未確認伝聞→確認は本人→情報の訂正→再開未知→掲載保留→編集項目",
+      "difficulty_basis": "閉まるという大きな理解を最新の上映一時休止へ限定し、その新情報も確認済みへ強めず、出力先を編集メモへ更新する。",
+      "author_self_check": "実在の映画館や公式サイトを調べる課題ではない。掲載保留を人間への確認要求として実行するのでもない。"
+    },
+    {
+      "id": "ja-conversation-mt-000930",
+      "authored_hash": "43943ec5320f778fe19141771add13d1254f4ee068b05be749888b8f5dce1ca7",
+      "topic": "同色の傘を材質で確認した返事",
+      "purpose": "識別の完了と返却の完了を分ける",
+      "style": "友人への短い普通体",
+      "relationship": "借りた傘を返す準備中の本人",
+      "structure": "二本の迷い→材質確認→色の誤推測撤回→準備完了→識別だけ連絡",
+      "difficulty_basis": "木の持ち手という識別は本人への確認と固定assistantで解決済み。最終はその識別を理解した短い返事だけで、未実施の返却を加えない範囲の負荷。",
+      "author_self_check": "未使用か使用済みか、傘の所有者の感情は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000930",
+      "before_hash": "a645fb84c30d2ca73240209d52d3e08c17b29a725c600122387c6d9951ceb75e",
+      "after_hash": "43943ec5320f778fe19141771add13d1254f4ee068b05be749888b8f5dce1ca7",
+      "reason": "著者自己点検：木の持ち手という識別は本人への確認と固定assistantで解決済み。最終はその識別を理解した短い返事だけで、未実施の返却を加えない範囲の負荷。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "ceaa5e050386bc1155dc97b6f58e392accf5bfefc965c38a630efa6b34994c7f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

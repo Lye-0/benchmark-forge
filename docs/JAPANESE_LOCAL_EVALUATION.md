@@ -9,21 +9,21 @@
 以下をUTF-8の私有設定ファイルへ保存します。
 
 ```json
-{"corpus_key":"ja-conversation@0.4.0","count":1000,"seed":20261204,"allow_unreviewed":true}
+{"corpus_key":"ja-conversation@0.5.0","count":5000,"seed":20261204,"allow_unreviewed":true}
 ```
 
 ```text
 forge japanese-set private-config.json
-forge corpus-quality ja-conversation@0.4.0 private-quality.json
+forge corpus-quality ja-conversation@0.5.0 private-quality.json
 ```
 
-AIレビュー済みでも人手未確認なので `allow_unreviewed=true` が必要です。生成されたset_id・set_hashと設定を保存します。同じ固定セットを全対象モデルで共有します。全件は1,000論理問題・1,150推論です。MPの二つのケースも独立入力です。
+AIレビュー済みでも人手未確認なので `allow_unreviewed=true` が必要です。生成されたset_id・set_hashと設定を保存します。同じ固定セットを全対象モデルで共有します。現在の開発候補全件は5,000論理問題・5,750推論です。10,000件への拡張中なので、取得したリビジョンのmanifest件数を確認してください。MPの二つのケースも独立入力です。
 
 ## 対象と採点モデルを分ける
 
 `forge serve` でWebを開き、設定画面でOllamaまたはTransformersモデルを登録します。Ollamaはローカルサーバーを起動して接続確認し、モデル名・digest・コンテキスト上限を記録します。小・中・大の規模が異なるモデルを同じ条件で比較し、最大出力長、temperature、seed、量子化、モデル版、ハードウェアを残します。特定のモデル重みを自動ダウンロードしません。Windowsのセットアップは `WINDOWS.md` を参照してください。
 
-日本語画面で同じコーパス・seed・件数から固定し、対象モデルを選択して実行します。ST/MTは推論後に採点待ちです。採点モデルは対象と異なるモデルを登録し、新しいeditionを指定します。同一モデル・同一Ollama digestでの自己採点は拒否します。別モデルでも評価者バイアスが消えるとは限りません。
+通常の「カテゴリと生成器」の「日本語能力」から選択し、同じ固定セットを対象モデルで実行します。ST/MTは推論後に採点待ちです。採点モデルは対象と異なるモデルを登録し、新しいeditionを指定します。同一モデル・同一Ollama digestでの自己採点は拒否します。別モデルでも評価者バイアスが消えるとは限りません。
 
 ```text
 forge japanese-judge RUN_ID independent-judge-a judge-a-v1

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-22",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000726",
+      "authored_hash": "cc0adec3d93756000fe15a0daf67a8e1d150539de3797013f9fafc8499b44249",
+      "topic": "それはもういいの省略対象",
+      "purpose": "話題の拒否と食事の拒否を分ける",
+      "style": "食卓の普通体",
+      "relationship": "一緒に夕食を取る相手へ",
+      "structure": "省略で誤解→行為は継続→話題だけ停止→動機補完拒否→短い訂正",
+      "difficulty_basis": "それの対象を直前に話題化した食事全体でなく反復説明へ回復し、拒否の作用範囲を限定する。",
+      "author_self_check": "食卓の相手の関係は特定せず、親族呼称などを補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000727",
+      "authored_hash": "f53dc10296e68285b5c58ddf2268d0b1e034c356ac6cc8b1da5b35428bd8d7d9",
+      "topic": "会の一週だけの時間変更",
+      "purpose": "空き枠の範囲と告知の期間を保つ",
+      "style": "短い掲示文",
+      "relationship": "共有室の利用案内担当",
+      "structure": "利用表→変更希望→調整前→今週だけ休み→変更合意→恒久誤読の回避",
+      "difficulty_basis": "休止と変更を今週に限定し、他会の恒久的な枠を不要に書き換えない。最終の内容自体は明示済みなので中程度。",
+      "author_self_check": "日時の具体的な数字や部屋名は創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000728",
+      "authored_hash": "21ec58645b2d96c49a95749188099c31e52b75917432ef2c321fa3510cbdd4a3",
+      "topic": "紙版とPDF版の参照先",
+      "purpose": "二媒体のうち修正対象だけを回復する",
+      "style": "案内文の一文",
+      "relationship": "冊子を配る本人と編集補助",
+      "structure": "裏面→PDFのページ→数え方→紙版維持→対象限定→省略参照",
+      "difficulty_basis": "そっちを最後に確定したPDF用へ結び、画面媒体に合う参照先へ置換する。",
+      "author_self_check": "印刷の裏表とPDFページの順序は公開設定だけで判断する。"
+    },
+    {
+      "id": "ja-conversation-mt-000729",
+      "authored_hash": "d214ea2abaed60c8111866ac8f0919508646aedf9219aaf8c9ce822a807a3d57",
+      "topic": "休憩する人と泡立つ炭酸",
+      "purpose": "物と本人を比べた軽い自嘲を受ける",
+      "style": "短い普通体",
+      "relationship": "外出中の雑談相手",
+      "structure": "息切れ→泡との対比→活動量の冗談",
+      "difficulty_basis": "比喩を体力相談の依頼と取り違えず短く応じる。",
+      "author_self_check": "息切れは階段後の一報のみで医療的状態を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000730",
+      "authored_hash": "75f5a90445bc85f28b3b32c341b0de191b8ee8e67a2b6f7531a7cd1b2562ad98",
+      "topic": "後輩に教わる時の小さな自尊心",
+      "purpose": "内心と実際の対人行為を区別して軽く受ける",
+      "style": "穏やかな普通体",
+      "relationship": "仕事の振り返りを聞く相手",
+      "structure": "逆方向の学び→立場の揺れ→実際は感謝→謝罪相談の除外→自嘲の共有",
+      "difficulty_basis": "内心の揺れをそのまま相手への加害に変えず、本人が選ぶ軽い距離感に合わせる。",
+      "author_self_check": "実際には感謝を述べたことだけが確定。新手法の業務採用や後輩の感情は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000730",
+      "before_hash": "ba9d83899713612c5ea9c289cf4bfd8ccf686664c50ee37d1495da47e91cc9ff",
+      "after_hash": "75f5a90445bc85f28b3b32c341b0de191b8ee8e67a2b6f7531a7cd1b2562ad98",
+      "reason": "著者自己点検で笑っておきたいという目的を既に笑えている事実へ強める参考末尾を削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a7aab68fa6fc21fc7f89182a86f0399a68612a441524c9989e4a9eea75101e66",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

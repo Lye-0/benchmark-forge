@@ -1,0 +1,94 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-96.json",
+  "source_evidence_hash": "661096b1284feee0d58e6363c1cb4426730f1e8e82b24d26933e1523348c29c0",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 96,
+    "snapshot": {
+      "index": 96,
+      "score": 0.13,
+      "a": "ja-extended-response_selection-000079",
+      "b": "ja-extended-single_turn-000115",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "柔らかくしたいけど「いつでもいい」にはしたくない",
+      "input_b": "友達に「一人の時間も欲しい」と伝えたい。「あなたといるのが嫌」にはしたくない。でも「いつでも来て」とも言いたくない。短い文にできる?"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/response-selection/response_selection-02.jsonl",
+        "record": {
+          "problem_id": "ja-extended-response_selection-000079",
+          "original_record_hash": "e93e955eaf7368f3f236233e431c17f008982e923ca44e43aa7cbbb3cb8c1179",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "e93e955eaf7368f3f236233e431c17f008982e923ca44e43aa7cbbb3cb8c1179",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/rs-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-response_selection-000079",
+              "batch_id": "rs-03",
+              "purpose": "連絡の急ぎ方を保つ",
+              "structure_signature": "連絡の急ぎ方を保つ／婉曲化と期限の保持を両立。",
+              "topic": "相手へ今日中に確認を頼む必要があるが、返答時刻は指定しない。",
+              "difficulty_and_knowledge_rationale": "婉曲化と期限の保持を両立。",
+              "multiple_correct_intent": {
+                "ids": [
+                  "b"
+                ],
+                "rationale": "この四候補では一つが公開条件を十分満たす。"
+              },
+              "surface_cue_self_check": {
+                "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+                "option_lengths": {
+                  "a": 21,
+                  "b": 19,
+                  "c": 17,
+                  "d": 20
+                },
+                "content_checks": {
+                  "a": "柔らかいが今日中という期限を消す。",
+                  "b": "期限を残し負担への配慮も自然に示す。",
+                  "c": "当日の依頼を即時対応へ強める。",
+                  "d": "遠慮の表現が依頼そのものと矛盾する。"
+                }
+              },
+              "concerns": "婉曲化と期限の保持を両立。。難易度・部分点の人手校正は未実施。",
+              "review_type": "author_self_check"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-02.jsonl",
+        "record": {
+          "problem_id": "ja-extended-single_turn-000115",
+          "original_record_hash": "a5946b4d181ba18b744963293da9a16693049b7789b4e9fb2ee94381872b8341",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "a5946b4d181ba18b744963293da9a16693049b7789b4e9fb2ee94381872b8341",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/st-a-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-single_turn-000115",
+              "evaluation_objective": "相手の全面拒否ではなく一人の時間を求める境界を伝える。",
+              "structure_signature": "関係肯定と接触制限の併記",
+              "topic": "友達に「一人の時間も欲しい」と伝えたい。「あなたといるのが嫌」にはしたくない。でも「いつでも来て」とも言いたくない。短い文にできる",
+              "difficulty_rationale": "優しさのために境界を消さない。",
+              "knowledge_dependency": "language_only",
+              "knowledge_rationale": "発話の日本語・対人意図と明示された要求で判断できる。",
+              "self_concern": "参考回答は許容例。別表現を排除しないこと、設計難易度は未校正であることを独立レビューで再確認。",
+              "batch_id": "st-a-03",
+              "self_review": "入力・参考回答・期待条件・減点条件を作成時に照合。独立レビューではない。",
+              "topic_summary": "relationships,writing"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

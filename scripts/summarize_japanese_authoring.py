@@ -65,11 +65,28 @@ def summarize(root: Path, review_index: Path) -> dict:
             if entry["authored_hash"] != reviews[pid]["reviewed_hash"]:
                 raise ValueError("Authoring record hash differs from independently read draft")
             metadata[pid] = (entry, "current_release_new_authoring")
+    for path in sorted(review_index.parent.glob("baseline-replacements/*-authoring.json")):
+        document = json.loads(path.read_text(encoding="utf-8"))
+        for entry in document["authoring"]["records"]:
+            pid = entry["id"]
+            if pid not in current or reviews[pid].get("kind") != (
+                "existing_id_individually_reauthored_independent_ai_review"
+            ):
+                raise ValueError("Unlisted or non-replacement authoring ID")
+            if pid in metadata and not metadata[pid][1].startswith("historical_legacy"):
+                raise ValueError("Duplicate current replacement authoring ID")
+            if entry["authored_hash"] != reviews[pid]["reviewed_hash"]:
+                raise ValueError("Replacement authoring hash differs from independently read draft")
+            metadata[pid] = (entry, "current_release_reauthored_existing_id")
     for pid, review in reviews.items():
         if review.get("kind") == "new_individually_authored_independent_ai_review" and (
             pid not in metadata or metadata[pid][1] != "current_release_new_authoring"
         ):
             raise ValueError("Missing current authoring evidence")
+        if review.get("kind") == ("existing_id_individually_reauthored_independent_ai_review") and (
+            pid not in metadata or metadata[pid][1] != "current_release_reauthored_existing_id"
+        ):
+            raise ValueError("Missing current replacement authoring evidence")
     values = defaultdict(lambda: defaultdict(Counter))
     coverage = defaultdict(Counter)
     for pid, row in current.items():
@@ -85,6 +102,9 @@ def summarize(root: Path, review_index: Path) -> dict:
         "count": len(current),
         "current_new_authoring_hashes_verified": sum(
             origin == "current_release_new_authoring" for _, origin in metadata.values()
+        ),
+        "current_reauthored_existing_authoring_hashes_verified": sum(
+            origin == "current_release_reauthored_existing_id" for _, origin in metadata.values()
         ),
         "descriptor_provenance_by_type": {k: dict(v) for k, v in coverage.items()},
         "descriptors_by_type": {

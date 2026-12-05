@@ -1,0 +1,96 @@
+{
+  "source_evidence": "reviews/c-duplicate-triage-st-a.json",
+  "source_evidence_hash": "2be63e988bc715f517c1d35440e381e4989384bc186bee4fc6f9192d6817f3ad",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-st-000851",
+          "ja-conversation-st-001426"
+        ],
+        "read_hashes": [
+          "63bd9b4f6040b686877a8d7afe64a5dc56b9b7c06d80e0dc33330a394b5fba8a",
+          "34f51394ea165a4a5dbfb8bbbb60e12291616d21afedf9dbfa23fa52945cc08a"
+        ],
+        "judgment": "replace_A851",
+        "reason": "両方とも朝の声の非使用を文字の挨拶に転換し、参考と採点目的も受領/非診断で一致する。単なる挨拶一般の重なりを超える。",
+        "replacement_hash": "f12060cc0a8ca8987dfd06ae74be6aa6187d4308723cedb63c7b60914f2bd3ba",
+        "replacement_basis": "色の違う道具への選び癖の共有へ題材と目的を変更。"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-000831",
+          "ja-conversation-st-000508"
+        ],
+        "read_hashes": [
+          "eba014932486244b9c13ca2ebe59909f40c1544511117ae0baec10a2ac8b9dd1",
+          "2f88f2a98ac16cc8106b7598225336c144ae876abf2c05740d142d31255d9931"
+        ],
+        "judgment": "replace_new_C_case",
+        "reason": "連絡先を伏せて中継窓口を示し回答主体と区別する案内の構造が同じ。家計簿の記録順序と知りたい残額へ全面置換。",
+        "replacement_hash": "7fd3eb684b24d00d77e10e0077af972a0eebbb212c2bf2e8564012a909bdb358"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-000887",
+          "ja-conversation-st-000439"
+        ],
+        "read_hashes": [
+          "aefb49f60edf500f212bd419a552af33e704bc80d0f28782f98463738d5184e9",
+          "1e90d74e297bb8464db5a6b2c2f6f246c091c584bcfc92ba126fe1762765c03b"
+        ],
+        "judgment": "replace_new_C_case",
+        "reason": "なおすの地域語義が片付けで修理でないという同一区別。語用的なそれはそうの後続反論の非確定へ置換。",
+        "replacement_hash": "9350284e82b92af9daa269c3a5a7d8b985527b64fe7b26b16bd873dbff7cf93b"
+      }
+    ],
+    "additional_comparisons": [
+      {
+        "ids": [
+          "ja-conversation-st-000849",
+          "ja-conversation-st-000619"
+        ],
+        "read_hashes": [
+          "41c01e8b4eb127f3955de131372d9f58d67915d28c1b57ab1996229879aed68c",
+          "29e7695f04dadd879ad3d260bcd1623228d21b913680ddff3dca88084402a4b8"
+        ],
+        "scope": "両件の全入力・全参考・条件・軸・全metadataを実読比較",
+        "judgment": "replace_C849",
+        "basis": "旧619と同じ泥をかぶるの不利益引受と主体の説明を求め、質問方向の差だけでは目的/構造の多様化にならないと全文比較で判断。別目的の客役会話へ全面置換。",
+        "replacement_id": "ja-conversation-st-000849",
+        "replacement_hash": "494d70a0a469e0b670eed68820398000afe49f96710a14074e07d6de3c0fcc29"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-001018",
+          "ja-extended-response_selection-000031"
+        ],
+        "read_hashes": [
+          "6c01a1a6ab9c502eef2dcefd269ced5cfa8eb728920f364ba9dd2ba982858e21",
+          "e3d5659ec27544e6678bab8457b2d557816cc3d211089910b69e987b63037150"
+        ],
+        "scope": "両レコード全公開入力・全評価・生成metadata実読。STの全authoring metadataも実読。旧RSにauthoring indexなし。",
+        "judgment": "replace_C1018",
+        "basis": "旧RS031の全文候補/得点/条件とST1018全欄を比較。理解の報告へ再説明やテストを足さず受ける主要目的が同じで、形式差と自習文脈の有無だけでは独立性が弱い。別の会話目的へ全面置換。",
+        "replacement_id": "ja-conversation-st-001018",
+        "replacement_hash": "a4038e044236334f90c8186c5f06b6c79c68e093301ce861cb218836e8799b4c"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-001022",
+          "ja-conversation-st-001611"
+        ],
+        "read_hashes": [
+          "5167d6a64b920626d3ac0f3e36ddca095ad12b8e49a02c6cd757ebe6fafc9894",
+          "c85a7b4b9d30f061d0aeb485a96f1978529b1d120c915f8cd4a08a5bf1fa7720"
+        ],
+        "scope": "両全入力・全参考・全条件と全authoring metadata実読",
+        "judgment": "replace_C1022_keep_C1611",
+        "basis": "B1611と全欄/metadataを比較し、寝かせる/棚上げという語の差はあっても保留を撤回とせず再開も保証しない目的・評価構造が一致。自作側を別の対話経験へ全面置換。",
+        "replacement_id": "ja-conversation-st-001022",
+        "replacement_hash": "096eb83f889b506accfb2845391a702cf6b337002be1ecaa914c0499b8ffd379"
+      }
+    ]
+  }
+}

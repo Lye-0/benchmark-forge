@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mp-10",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000471",
+      "authored_hash": "936029bd77cb5f87152ac8df1eda5c8b9d71e91887595ee22bb0d88aace38ba6",
+      "topic": "体験談への共感と文章への批評",
+      "purpose": "問われた評価対象と短い指示語の主読みを調整する",
+      "style": "友人の感想を受け取る相談",
+      "relationship": "旅行記を書いた人と友人",
+      "structure": "評価を求めた対象とそれの候補",
+      "difficulty_basis": "文章の題材に強い評価を誘う出来事があるためBでも書き方批判に一意化しない。Aの出来事評価の主読みとBの批評可能性を区別する。",
+      "author_self_check": "旅行先の責任者への非難や実際の文章の良し悪しは作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000472",
+      "authored_hash": "e7fae1eb896424273dc354c717d912e0721b0d8e42d476fda07ebcbcee4e4635",
+      "topic": "訪問経験だけを肯定する返事",
+      "purpose": "限定した経験の肯定を愛好の評価へ広げない",
+      "style": "友人への店の質問",
+      "relationship": "店について話す友人",
+      "structure": "異なる取り立て表現による限定肯定",
+      "difficulty_basis": "両側で訪問経験の肯定という主内容を保ち、好みや頻度は未提示として扱う。留保の中身は推測しない。",
+      "author_self_check": "はやならを否定と扱わない。訪問回数をちょうど一回としない。"
+    },
+    {
+      "id": "ja-conversation-mp-000473",
+      "authored_hash": "09e837e4cb0d50ba4cd7244a00a1aae663eddce2d2e173921da3269f056f227c",
+      "topic": "第三者への尊敬表現と聞き手",
+      "purpose": "敬語の配慮と出来事の主体を混同しない",
+      "style": "受付での表現確認",
+      "relationship": "受付と社外来客と退社した第三者",
+      "structure": "内外関係が変わる第三者尊敬語",
+      "difficulty_basis": "第三者の具体名は違うが主要な回答は聞き手でなく話題の退社者を指すという同じ説明。自社部長を高める社会的適切性だけで意味を反転しない。",
+      "author_self_check": "適切な語の提案を必須にしない。帰宅先や帰宅理由は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000474",
+      "authored_hash": "c5a566c852c4301c7540c9d9173cfb2e4c8ca1072bb839c5437c08f308fd5133",
+      "topic": "旅行で一日足りないという返答",
+      "purpose": "不足しているものが休みか滞在期間かを補う",
+      "style": "友人との旅行相談",
+      "relationship": "一緒に旅行を計画する二人",
+      "structure": "利用可能な日数と相手の希望から不足対象を補完",
+      "difficulty_basis": "Aは休み不足、Bは滞在の不足という主読みを、同じ足りないから機械的に決めず公開された大小関係と接続する。",
+      "author_self_check": "泊数と日数の厳密な暦計算は要求しない。休暇以外の費用などを発明しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000475",
+      "authored_hash": "27f37990e77482f0e7fb3a4b85f1295a4c54f2e702f22557984c9582b52abd1f",
+      "topic": "申し出の撤回と報告の撤回",
+      "purpose": "発話の撤回対象と現実の行為を区別する",
+      "style": "連絡文を送った後の確認",
+      "relationship": "会費を連絡する参加者",
+      "structure": "時制による発話行為の違いと撤回",
+      "difficulty_basis": "支払いの未来表明と過去報告では撤回する内容が違う。どちらも現実を巻き戻すわけではないという共通点だけでsameにはしない。",
+      "author_self_check": "誤報の理由、返金手続、実際の未払いを勝手に確定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "b67da4f561efa20539627c9e114a5272aa2c4461a024c400b57fc54b28410849",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

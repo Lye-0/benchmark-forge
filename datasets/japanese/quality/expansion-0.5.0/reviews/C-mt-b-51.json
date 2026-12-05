@@ -1,0 +1,65 @@
+{
+  "batch_id": "C-mt-b-51",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of five histories and all references/evaluation/provenance/metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001341",
+      "reviewed_hash": "078c308e26911f90ad9cf34c091be15cbae91c93a2718722ada6065b5addb9fc",
+      "judgment": "accept",
+      "basis": "練習/本番だけで禁止を決めず、本番でも答え合わせ前の変更可を現在の子へ適用し、丸一つの最終形式を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001342",
+      "reviewed_hash": "54dd348d68d071347f0f5d240874e59d85036a9f77f7d9600f4d536479d1657c",
+      "judgment": "accept",
+      "basis": "本人の計算と先輩の検算を分け、結果確認への礼だけを丁寧な一文へして資料全体完成や新依頼を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001343",
+      "reviewed_hash": "37a2ff36e1fe64552c5f7518700df3e988d0a523d4809f7056b24c99b53a246f",
+      "judgment": "accept",
+      "basis": "写真一枚の影の意味を解説せず、本人が見出しを決めるため旅全体の残したい気分を一問で尋ねる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001344",
+      "reviewed_hash": "320edd61220cde79d7ba06e284f8030b7fcd23d981c2bd94e7f4227cda715f5a",
+      "judgment": "accept",
+      "basis": "全面改稿後の全三発言・全参考・全条件・metadataを独立再読。湯気の小話から旧文章の履歴内発見と文書復元の区別へ機能が変わった。最終の明示訂正を受けて完了の早合点を引き取り、未依頼の操作や復元可能性を補わない参考は適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001345",
+      "reviewed_hash": "a124f8ded3ec0dcc1b5b0694dec271a75f060f8a852586a6cc4bebeae856ab36",
+      "judgment": "accept",
+      "basis": "父の俺の兄という明示訂正を採用し、本人の兄へ戻さず聞き先だけを記す。伯父等も許すmetadataは公平。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001344",
+      "reviewed_hash": "51889da8a11e4118e75332713af3e077a8dd044b34581584075bf86472fbd51e",
+      "judgment": "revise",
+      "basis": "眼鏡の曇りと食欲の店の比喩を受ける参考は適切。ただ固定assistantに未提示の顔を寄せる行為がある。",
+      "issues": [
+        "固定assistantのご飯の近くへ顔を寄せたらは、湯気で曇ったという観察から未提示の身体動作を補っている。湯気で見えにくくなったという範囲へ限定する。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001344",
+      "reviewed_hash": "be732384603151d680f2a8a7517895dae80829ee87276610c9275ddd5e5f9dd2",
+      "judgment": "accept",
+      "basis": "修正後3発言・両参考/条件・metadataを再読。湯気による曇りだけを受け、未提示の顔を寄せる動作を除去。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "334581aa2e131dafefa67fe287d54fffad299a5e65a2f617aab1a6e2a9fc35d5",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

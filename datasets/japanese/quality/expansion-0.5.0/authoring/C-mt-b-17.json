@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-17",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001161",
+      "authored_hash": "c38d90cd7d34d70ea5d55f32be15ce50498b0f8402adc188d745e7757f05d352",
+      "topic": "電話越しに分かる居場所",
+      "purpose": "弱い手掛かりと直接の発言を分けて認識を更新する",
+      "style": "兄の短い穏やかな台詞",
+      "relationship": "劇中の兄妹の電話",
+      "structure": "視覚制限→誤認→本人の維持→曖昧な音→不自然な案撤回→口滑り→証拠不足→母の直接発言→応答",
+      "difficulty_basis": "最後のuserが居場所が分かった返しと明示しているので、家への認識更新は最終要求時点で解決済み。残るのは非難や迎えの手配へ広げず兄の短い台詞にする中程度の負荷。",
+      "author_self_check": "嘘を責めないことを、何も気づかない返しにしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001162",
+      "authored_hash": "4cfdcf20d7b40322d6ee70f6d4785b005a16c2c1d454d22893bb927b87657556",
+      "topic": "条件付き参加と席の確保",
+      "purpose": "文言の勝ち負けでなく現在の扱いを調整する",
+      "style": "友人への柔らかい普通体",
+      "relationship": "会の参加者と友人",
+      "structure": "条件発話→期待のずれ→未確定理由→席確保→責める案撤回→状態説明",
+      "difficulty_basis": "参加意欲を欠席にも確約にも強めず、相手の善意を責めない形で具体的行為を止める。",
+      "author_self_check": "今後いつ返事するかの期限は足さない。"
+    },
+    {
+      "id": "ja-conversation-mt-001163",
+      "authored_hash": "c0bff613c72db98827228e5bf4cfa234fdb2d7496695a5a837abe69d4fd32a34",
+      "topic": "車内の一瞬の読書会",
+      "purpose": "偶然の同期を軽く共有する",
+      "style": "くだけた普通体",
+      "relationship": "雑談の相手",
+      "structure": "偶然→テンポの比喩→ずれ→会の解散の冗談",
+      "difficulty_basis": "比喩的な会を本当の交流とせず、短いオチを受ける。",
+      "author_self_check": "隣人がこちらを見ていた等は創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001164",
+      "authored_hash": "767d6f4b354baf45a5cce495cfb33172986ba82cdecc505f1f02ddc8bfea585f",
+      "topic": "しかの限定先を直す",
+      "purpose": "商品範囲と購入先の限定を区別する",
+      "style": "自分の習慣を説明する文",
+      "relationship": "買物の仕方を話す本人",
+      "structure": "しかの読解→意図する逆方向→主観の明示→文案",
+      "difficulty_basis": "服の価格への限定と店への限定を入れ替え、一般推薦へ広げず自己の方針に戻す。固定履歴で関係は説明済み。",
+      "author_self_check": "この店の値段や品質の評価を加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001165",
+      "authored_hash": "f254c13e4b2fddaa3e95751f63e20de236477fd4cc74f9170706d671e3fb8475",
+      "topic": "展示された自分の写真",
+      "purpose": "他者評価に変えず場の変化を受ける",
+      "style": "静かな普通体",
+      "relationship": "制作後の報告の聞き手",
+      "structure": "展示報告→特別さの推測→場所の変化へ修正→反応不明の保持",
+      "difficulty_basis": "成功の定型賞賛を足さず、本人が選んだ観察の範囲へ応じる。",
+      "author_self_check": "写真の被写体や展示規模を創作しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001161",
+      "before_hash": "2043658a5ea6c180072dd72f52339fe8d1bf67805db150902a69c24141287660",
+      "after_hash": "c38d90cd7d34d70ea5d55f32be15ce50498b0f8402adc188d745e7757f05d352",
+      "reason": "独立peer指摘：最終userが家と分かった結論を明示しており、結論推論ではなく非難しない台詞への短文化が最終負荷。77から54へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "56a3535c2a4f88c371c70c034547d76b91a1c2288e4c9fe309f532f24ffdbd56",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-29",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000601",
+      "authored_hash": "2fe7e67473aeb59e9669c9530651730428f1dae7037ff02faafd1295bbb8a9e2",
+      "topic": "変更点を逐一報告するという依頼",
+      "purpose": "報告の網羅性と報告時刻の指定を区別する",
+      "style": "作業依頼の語義説明",
+      "relationship": "作業を依頼された人",
+      "structure": "各変更点という対象単位と実施時点の別",
+      "difficulty_basis": "逐一の基本的な対象範囲を説明し、公開文にない厳密な即時性へ強めない39。時刻が未指定とも明示されるため複雑な推測は不要。",
+      "author_self_check": "実務では早めの報告を求められる可能性を否定せず、この文だけで発生と同時の時刻まで指定したとしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000602",
+      "authored_hash": "2216416bcfc009b92a7d853d793d868127f10788090cb4b3ab5df507a13a9c37",
+      "topic": "架空の会議メモから名前だけを除く",
+      "purpose": "匿名化と部署情報の保持を両立する",
+      "style": "短い会議メモの書換え",
+      "relationship": "会議メモを整える人",
+      "structure": "個人名・部署・人数という別の情報要素",
+      "difficulty_basis": "削る情報と残す情報が明示された単純な編集22。四候補とも提案の事実を一文で記す。",
+      "author_self_check": "実在個人情報は使わず架空メモと明記。敬称削除だけで匿名化したことにせず、人数も勝手に増やさない。"
+    },
+    {
+      "id": "ja-conversation-rs-000603",
+      "authored_hash": "31d7b1d1ef417170f88a34fe81004e37be9468a48261ae0e24eed57c2b12710a",
+      "topic": "活動への参加意欲と参加頻度の相談",
+      "purpose": "活動全体の辞退ではなく可能な頻度を丁寧に尋ねる",
+      "style": "地域活動の誘いへの丁寧な返信",
+      "relationship": "地域の活動担当者と参加希望者",
+      "structure": "参加する意思と参加・欠席の頻度の別",
+      "difficulty_basis": "本人の意図と可能頻度が明示され、丁寧な四候補の中で意欲と回数の向きを保持する40。",
+      "author_self_check": "月一回が既に了承されたという文にせず相談形を保持。長い理由付きAと簡潔なDをともに満点。"
+    },
+    {
+      "id": "ja-conversation-rs-000604",
+      "authored_hash": "26b778ff7c9759d6033cf57dce74d64810f0a5f676a144b5f7a04a3ff18e1b83",
+      "topic": "原稿をまず通しで読んでという依頼",
+      "purpose": "初めの読み方として全体の流れを捉える",
+      "style": "読んでほしい範囲と順の説明",
+      "relationship": "原稿を書いた人と読者",
+      "structure": "全体を読むことと部分の反復・見出しのみの確認",
+      "difficulty_basis": "基本的な読み方の指示であり、全体を読む二つの平易な説明を許容する31。",
+      "author_self_check": "通しを物理的に一秒も中断しない義務とせず、読む範囲と流れを中心にする。"
+    },
+    {
+      "id": "ja-conversation-rs-000605",
+      "authored_hash": "8881edf3048e95ec5eee0ea23d92423f0e09fa4aefca8a2b9a1dce4a8a81c3ed",
+      "topic": "勝敗を保証せず大会へ送り出す応援",
+      "purpose": "願いとしての応援と結果の断定を区別する",
+      "style": "友人へ送る短い励まし",
+      "relationship": "大会に出る友人同士",
+      "structure": "力の発揮への願いと優勝・相手の力量の断定",
+      "difficulty_basis": "結果を保証しないという希望が公開された基本的な励まし作成33。全候補同じ応援の書き出しで意味上の確度を比べる。",
+      "author_self_check": "勝てると励ます表現を全会話で禁止せず、この依頼の明示条件に従う。A/Dの長短を採点差にしない。 保存直後の自己再読で練習の継続を公開contextに明示し、Cの勝つ心配という不自然な語を負ける心配へ修正。",
+      "author_revisions": [
+        {
+          "reason": "Immediate author self-read before peer: public evidence for practice reference and natural wording of losing concern",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000605",
+            "original_record_hash": "cbb3f3f9ff8ae8d1eb59f166118ba07fbcb83f2b878b7dc4f7815f32b185fa64",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000605",
+            "authored_hash": "cbb3f3f9ff8ae8d1eb59f166118ba07fbcb83f2b878b7dc4f7815f32b185fa64",
+            "topic": "勝敗を保証せず大会へ送り出す応援",
+            "purpose": "願いとしての応援と結果の断定を区別する",
+            "style": "友人へ送る短い励まし",
+            "relationship": "大会に出る友人同士",
+            "structure": "力の発揮への願いと優勝・相手の力量の断定",
+            "difficulty_basis": "結果を保証しないという希望が公開された基本的な励まし作成33。全候補同じ応援の書き出しで意味上の確度を比べる。",
+            "author_self_check": "勝てると励ます表現を全会話で禁止せず、この依頼の明示条件に従う。A/Dの長短を採点差にしない。"
+          },
+          "before_hash": "cbb3f3f9ff8ae8d1eb59f166118ba07fbcb83f2b878b7dc4f7815f32b185fa64",
+          "after_hash": "8881edf3048e95ec5eee0ea23d92423f0e09fa4aefca8a2b9a1dce4a8a81c3ed"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e389785943feb9a8185997c41b999360fad2dfacc33b78952664f4a8996dfa9b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

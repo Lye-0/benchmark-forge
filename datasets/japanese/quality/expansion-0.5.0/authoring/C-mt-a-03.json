@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-mt-a-03",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000616",
+      "authored_hash": "c18811de2929e5c9d14b03c4989d9a1ba9f09b58a422ae72faf542b183189b65",
+      "topic": "比喩の鍵と話題への復帰",
+      "purpose": "子どもの誤解へ説明を調整して戻る",
+      "style": "子どもへの平易な語り",
+      "relationship": "説明する大人と補助者",
+      "structure": "比喩質問→具体例→本物との重なり除去→歴史への寄り道→復帰→主体の誤読→語彙調整→再説明",
+      "difficulty_basis": "履歴には説明の調整と話題復帰があるが、最終時点では直前の採用済み案へ本物の鍵との区別を足す依頼に絞られている。直近案の保持と小さな修正の中程度課題として判断。",
+      "author_self_check": "中身のプレゼントは今回の意味説明に不要なので必須ではない。専門的な比喩分類は要らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000617",
+      "authored_hash": "dbb7292eaa7f1a94de134c06623022c8a301576c33fe57ac7ec02f971a9d6b17",
+      "topic": "同じ傘の四コマ紹介",
+      "purpose": "未解決の認識を確定した事件に変えない",
+      "style": "漫画の短い紹介",
+      "relationship": "作者と編集相手",
+      "structure": "曖昧な所有→傷の仮説→同じ傷→非断罪の相談→係の無知→写真案撤回→預かり→雨の終了→結語を伏せた紹介",
+      "difficulty_basis": "誤認可能性・証拠の不十分さ・行為の確定を分け、物語を完結させたい傾向による偽の解決を避ける。採用/撤回した素材が複数ある。",
+      "author_self_check": "本文で確定しているのは選択と預かり。最後の台詞の逐語引用は明示で避けるが、結末を一切隠す課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000618",
+      "authored_hash": "baa235e79354b8edd74b884c5b088c705d997524651749641d29718dec3e4f83",
+      "topic": "会議の最多支持と決定条件",
+      "purpose": "矛盾という誤反論を適用基準で解く",
+      "style": "参加者への平易な説明",
+      "relationship": "会議参加者同士",
+      "structure": "票数→規則照会→別規則の誤適用→未採択と否決→継続→短縮の懸念→反論→説明範囲",
+      "difficulty_basis": "母集団に棄権者を含むこと、同点例外の不適用、未決と否決の非同一を公開経過から追い、必要な論点だけを説明する。",
+      "author_self_check": "計算は六の過半数のみ。議長権限や団体の外部規程を仮定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000619",
+      "authored_hash": "cbf5ded5287ff2b850f7f3b74eefdcee7ac5457afd0a169772b86b5304f57a19",
+      "topic": "前髪の写真へのネット口語",
+      "purpose": "本人も楽しむやり取りへ応答",
+      "style": "くだけたチャット",
+      "relationship": "友人同士",
+      "structure": "単語への不安→写真文脈→追加返信→意味の絞込み→軽い返事",
+      "difficulty_basis": "強いと無理の字義的な敵意読みに固執せず、共同の笑いという明示された会話姿勢を利用する。",
+      "author_self_check": "将来の会議は冗談の想像としてのみ扱い、出席実績にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000620",
+      "authored_hash": "437c9904260b91f14c4ba8a9870f76c341fdc690adaef0da88b9e136e06c19e9",
+      "topic": "信号待ちの小さな楽しみ",
+      "purpose": "効率と楽しみのずれを軽く共有",
+      "style": "日常の口語",
+      "relationship": "散歩の話を聞く相手",
+      "structure": "円滑な移動→肯定→失った小時間への感想",
+      "difficulty_basis": "時間短縮を必ず喜ばしいとする定型を避ける短い雑談。",
+      "author_self_check": "空の実際の様子や本人が歩いた速度を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000616",
+      "before_hash": "c828faa86ed844ff9ad7b531432934026c927ff1a69fb0a676a3bd6365453251",
+      "after_hash": "c18811de2929e5c9d14b03c4989d9a1ba9f09b58a422ae72faf542b183189b65",
+      "reason": "Independent review identified that final request only adds one distinction to an adopted adjacent answer; difficulty77 reassessed52, without changing content or padding."
+    }
+  ],
+  "source_evidence_hash": "552105f4ff14b6d9c7b7e1c29133229f8a956987a75a8cf36a3054ea3b1af936",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

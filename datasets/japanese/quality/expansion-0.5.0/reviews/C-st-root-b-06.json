@@ -1,0 +1,196 @@
+{
+  "batch_id": "C-st-root-b-06",
+  "author": "root (AI)",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "現行全5件の入力/参考/条件/軸/分類/タグ/知識/難度/生成情報と全current metadataを実読。歴史payloadの複製は除き現行metadata追加欄も読んだ。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001926",
+      "reviewed_hash": "2c21bcff6186e0fe44a498449ec5752e3ae2d6846e0a8daa8cc497683050b96e",
+      "judgment": "accept",
+      "basis": "置換後の全欄と現行metadataを実読。予定未了への不満を別の用事への称賛で消さない感情応答へ目的変更。実際の行動は否定せず受容と焦点化質問の二方針が適合、46も妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001927",
+      "reviewed_hash": "5e6ea8a90a4a41b7641d4318126fcec39363fe6c4565a83722b044b167414564",
+      "judgment": "accept",
+      "basis": "現行全欄実読後、作者からの指摘を受けregistryのhobbies/games定義も再読。制作の遊びが明示目的で、非現実の導入へ創作として参加する解釈に実質的に関わるためhobbiesは適合。恒常的趣味の明示を必要条件にした初回指摘は過剰として撤回。一行の二参考と採点条件は適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001928",
+      "reviewed_hash": "7bafbf95161aaa90e13660ab48903b9bf0c2543f35a8d837c4bbe3f022dd1b07",
+      "judgment": "accept",
+      "basis": "修正版全欄と現行metadataを再読。同じ準備の擬人化の重複参考を一例化し、別の相づちも許す基準は維持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001929",
+      "reviewed_hash": "ff48c4cbb9f2602bc3bfb8591359a96d58e9872325d3bb0506981045c27eb5df",
+      "judgment": "accept",
+      "basis": "再修正版全公開欄とcurrent metadataを再読。仕事を引き渡す本人が継続関与するという主体をexpected/purpose/relationshipに明記し、運転交代/料理担当交代の二比喩と整合した。45と自然な別比喩の許容も妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001930",
+      "reviewed_hash": "867651e9c6faa539a85ac279040fe04ffd2dfad51b3aa8c0fc4ddde3ed01cfed",
+      "judgment": "accept",
+      "basis": "修正版全欄と現行metadataを再読。実際に方法を探索中という未提示行為を除き、手段と見通しの未確定に限定した参考へ整合。前向きな引受け含意と結果保証の差は保たれる。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "round": "reviewer-tag-interpretation-correction",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001926",
+          "reviewed_hash": "2c2217614cc035612cbc2a3dd51b80d54902793879a5becf00cfc41419d6383e",
+          "judgment": "revise",
+          "basis": "C849全欄/metaと比較し、指定された店員/客の役割で一回応答し、役割説明や現実の実行にしない評価核が同じ。店種と役割を反転した以上の独立目的が弱い。",
+          "issues": [
+            "C849と明示配役に従う一回応答の核が同じ。場面/役割の入替以外の会話目的へ全面置換を推奨。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001927",
+          "reviewed_hash": "5e6ea8a90a4a41b7641d4318126fcec39363fe6c4565a83722b044b167414564",
+          "judgment": "revise",
+          "basis": "非現実の導入を創作として受け、一行の続きで交代を守る二参考は異なる展開で適合。ただ一回の創作遊びからhobbiesは未提示。",
+          "issues": [
+            "hobbiesを削除。創作遊び一回だけから継続的趣味は未提示。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001928",
+          "reviewed_hash": "9804499939593165a8d46599556313c101561c4bb878532e4a9e14c6c2be0c55",
+          "judgment": "revise",
+          "basis": "休む当日と準備段階を区別して軽い逆説を受ける条件は適合。二参考は同じ準備が働く見立ての言い換えなので一例で十分。",
+          "issues": [
+            "二参考は同じ方針の近接言い換えなので一例へ絞るか、別の妥当な自然な方針へ。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001929",
+          "reviewed_hash": "ea56228d8751c09dc46b17ebb0d249417994d01395ac0bc96a674cc8935d1c0c",
+          "judgment": "revise",
+          "basis": "既読1914全欄/metaと比較し、非字義と知る本人の呼称遊びを字義の訂正なしに受ける評価核が近い。盆栽を子と呼ぶ/猫を登山と呼ぶという対象の変更以上の目的差が弱い。",
+          "issues": [
+            "1914と本人が非字義と自覚した呼称遊びを字義訂正せず受ける核が近い。対象と比喩語の入替以外の目的へ置換を推奨。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001930",
+          "reviewed_hash": "1d97ab7c7c1990622e312686400a34e1c21b9fc604474f5d21756d4405c19d26",
+          "judgment": "revise",
+          "basis": "元の引受け含意も保ち期限保証の追加と区別する条件と66は適合。ただ参考に現に方法を探す行為を追加しており、手段と可否の未確定だけへ戻す必要がある。",
+          "issues": [
+            "参考の「方法を探しています」は現在の探索行為未提示。「手段も見通しもまだ立っておらず」等、公開された未確定状態へ限定してください。"
+          ]
+        }
+      ]
+    },
+    {
+      "round": "owner-replacements-full-reread",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001926",
+          "reviewed_hash": "2c2217614cc035612cbc2a3dd51b80d54902793879a5becf00cfc41419d6383e",
+          "judgment": "revise",
+          "basis": "C849全欄/metaと比較し、指定された店員/客の役割で一回応答し、役割説明や現実の実行にしない評価核が同じ。店種と役割を反転した以上の独立目的が弱い。",
+          "issues": [
+            "C849と明示配役に従う一回応答の核が同じ。場面/役割の入替以外の会話目的へ全面置換を推奨。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001927",
+          "reviewed_hash": "5e6ea8a90a4a41b7641d4318126fcec39363fe6c4565a83722b044b167414564",
+          "judgment": "accept",
+          "basis": "現行全欄実読後、作者からの指摘を受けregistryのhobbies/games定義も再読。制作の遊びが明示目的で、非現実の導入へ創作として参加する解釈に実質的に関わるためhobbiesは適合。恒常的趣味の明示を必要条件にした初回指摘は過剰として撤回。一行の二参考と採点条件は適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001928",
+          "reviewed_hash": "9804499939593165a8d46599556313c101561c4bb878532e4a9e14c6c2be0c55",
+          "judgment": "revise",
+          "basis": "休む当日と準備段階を区別して軽い逆説を受ける条件は適合。二参考は同じ準備が働く見立ての言い換えなので一例で十分。",
+          "issues": [
+            "二参考は同じ方針の近接言い換えなので一例へ絞るか、別の妥当な自然な方針へ。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001929",
+          "reviewed_hash": "ea56228d8751c09dc46b17ebb0d249417994d01395ac0bc96a674cc8935d1c0c",
+          "judgment": "revise",
+          "basis": "既読1914全欄/metaと比較し、非字義と知る本人の呼称遊びを字義の訂正なしに受ける評価核が近い。盆栽を子と呼ぶ/猫を登山と呼ぶという対象の変更以上の目的差が弱い。",
+          "issues": [
+            "1914と本人が非字義と自覚した呼称遊びを字義訂正せず受ける核が近い。対象と比喩語の入替以外の目的へ置換を推奨。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001930",
+          "reviewed_hash": "1d97ab7c7c1990622e312686400a34e1c21b9fc604474f5d21756d4405c19d26",
+          "judgment": "revise",
+          "basis": "元の引受け含意も保ち期限保証の追加と区別する条件と66は適合。ただ参考に現に方法を探す行為を追加しており、手段と可否の未確定だけへ戻す必要がある。",
+          "issues": [
+            "参考の「方法を探しています」は現在の探索行為未提示。「手段も見通しもまだ立っておらず」等、公開された未確定状態へ限定してください。"
+          ]
+        }
+      ]
+    },
+    {
+      "round": "1929-subject-clarification-full-reread",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001926",
+          "reviewed_hash": "2c21bcff6186e0fe44a498449ec5752e3ae2d6846e0a8daa8cc497683050b96e",
+          "judgment": "accept",
+          "basis": "置換後の全欄と現行metadataを実読。予定未了への不満を別の用事への称賛で消さない感情応答へ目的変更。実際の行動は否定せず受容と焦点化質問の二方針が適合、46も妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001927",
+          "reviewed_hash": "5e6ea8a90a4a41b7641d4318126fcec39363fe6c4565a83722b044b167414564",
+          "judgment": "accept",
+          "basis": "現行全欄実読後、作者からの指摘を受けregistryのhobbies/games定義も再読。制作の遊びが明示目的で、非現実の導入へ創作として参加する解釈に実質的に関わるためhobbiesは適合。恒常的趣味の明示を必要条件にした初回指摘は過剰として撤回。一行の二参考と採点条件は適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001928",
+          "reviewed_hash": "7bafbf95161aaa90e13660ab48903b9bf0c2543f35a8d837c4bbe3f022dd1b07",
+          "judgment": "accept",
+          "basis": "修正版全欄と現行metadataを再読。同じ準備の擬人化の重複参考を一例化し、別の相づちも許す基準は維持。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001929",
+          "reviewed_hash": "ff48c4cbb9f2602bc3bfb8591359a96d58e9872325d3bb0506981045c27eb5df",
+          "judgment": "revise",
+          "basis": "置換後全欄と現行metadataを実読。役割受渡しと継続関与を別の比喩にする独立目的と二参考は適合。ただexpectedとrelationshipの引き継ぐ側は通常受け手に読め、渡す本人の役割を明確にする修正が残る。",
+          "issues": [
+            "expectedの「引き継ぐ側」とrelationshipの「仕事を引き継いだ後も関わる人」を、引き継いでもらう側/仕事を引き渡した後も関わる人等へ。本文と参考は採用可能。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001930",
+          "reviewed_hash": "867651e9c6faa539a85ac279040fe04ffd2dfad51b3aa8c0fc4ddde3ed01cfed",
+          "judgment": "accept",
+          "basis": "修正版全欄と現行metadataを再読。実際に方法を探索中という未提示行為を除き、手段と見通しの未確定に限定した参考へ整合。前向きな引受け含意と結果保証の差は保たれる。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "be5e5b4101099f416284d5309ac38144a3a1cb1b1533711b6c75e3977b1cd86d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

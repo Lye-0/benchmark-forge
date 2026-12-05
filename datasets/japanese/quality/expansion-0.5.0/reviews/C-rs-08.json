@@ -1,0 +1,555 @@
+{
+  "batch_id": "C-rs-08",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全20件の公開入力・全4候補・全配点理由・全現在authoringメタデータを独立全文レビュー。実モデル校正なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000456",
+      "reviewed_hash": "474805cf64d63f83caef7f0a3eac4e3f8545170401ceb52970dfb8063008937a",
+      "judgment": "accept",
+      "basis": "過去の自己評価を軽く笑う語りにA/Dが自然に応じる。画像を見た評価を足さず、Bの外見侮辱とCの現在の髪型創作は明確に外れる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000457",
+      "reviewed_hash": "7b93db1446b829fb38e8812ef32997b126a8633cddeae0a960d3baf628fd4e92",
+      "judgment": "accept",
+      "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。B/Dは姓だけの丁寧な訂正。Cは新たに正しい姓を保持する部分価値があるが未確認の用件違いと連絡拒否を加え.5、Aは姓自体誤り.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000457",
+          "reviewed_hash": "3d223bb4ac571a9b15b99dd8181639309d5e4412200f5d81ca99d3475278799a",
+          "judgment": "accept",
+          "basis": "姓の訂正だけを行うB/Dは用件の誤配送を決めつけない。Aの誤名肯定とCの対話拒絶は目的から外れる。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000458",
+      "reviewed_hash": "e437a13deda24ca388fd06de23cf95d01d51cb361e8a57229427281dda61fef7",
+      "judgment": "accept",
+      "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。二語の定義を各候補が説明する中で、A/Bは安いの価格定義を正しく保つので.5、Dは両語の意味を誤って.25。Cは実価格と見た印象を分ける。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000458",
+          "reviewed_hash": "f89810574e627a31321c5dd3230387c91df18acb15f2638782cf425d81869105",
+          "judgment": "accept",
+          "basis": "Cは価格と見た印象を分ける。安っぽいから実価格が高いとはいえず、実物の購入判断を求める課題でもない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000459",
+      "reviewed_hash": "7b2b029c163b5e2ecc315569a9e722d51ec59d70e04e426dae49126ba968a0b4",
+      "judgment": "accept",
+      "basis": "少し馴染むというBが全適応や荷物片付け完了を作らず、本人の小さな感覚変化に合う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000460",
+      "reviewed_hash": "bd251268d2560be451cc0626b4873488debdb7a88889e7f28ba8f2556b52776c",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cだけが公開された担当名を指定形式で抽出する。Aの意味は正しいが名だけの条件を外し.5は妥当。担当も目的も明示され探索負荷は低い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000460",
+          "reviewed_hash": "c6838475864081048fc31ee8389e16a7c5a6620884392fc9acde7a6681e8c247",
+          "judgment": "revise",
+          "basis": "Cだけが公開された担当名を指定形式で抽出する。Aの意味は正しいが名だけの条件を外し.5は妥当。担当も目的も明示され探索負荷は低い。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 28
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cだけが公開された担当名を指定形式で抽出する。Aの意味は正しいが名だけの条件を外し.5は妥当。担当も目的も明示され探索負荷は低い。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000461",
+      "reviewed_hash": "f793833e52f1626e2ec3357240d4bea01c0755753031be88a860d6488837d522",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。ここで話さない理由を出来事の不存在や別室での説明の約束にしないB/Dは妥当。本人の問いも正しい区別を提示しており候補間の競合は小さい。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000461",
+          "reviewed_hash": "4fcea9653c845183b309aec0758d15ca05bdbe501b6edbce104c2c4622feef7e",
+          "judgment": "revise",
+          "basis": "ここで話さない理由を出来事の不存在や別室での説明の約束にしないB/Dは妥当。本人の問いも正しい区別を提示しており候補間の競合は小さい。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 50
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "ここで話さない理由を出来事の不存在や別室での説明の約束にしないB/Dは妥当。本人の問いも正しい区別を提示しており候補間の競合は小さい。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000462",
+      "reviewed_hash": "7098a41ab4eb1dfb1fe6f44f9807b2a653aace9009a044430b761fbf4909b58f",
+      "judgment": "accept",
+      "basis": "A/Dは喜びを受けて外への公表を勧めない。未内定への反転や今すぐ職場投稿は明示情報に反する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000463",
+      "reviewed_hash": "7d6dea3658add85cf08af63ce46531a47118203a141bb7db188c6ed1956faaff",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。追加施術への返答として停止の主読みをA/Dが捉え、怒りを必須にしない。直前の問いと本人の意図が明示され、62は高め。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000463",
+          "reviewed_hash": "f6777d0e4fd78869b3e93a159b7976fd87cf55d13484466374f5096df6a2f8a0",
+          "judgment": "revise",
+          "basis": "追加施術への返答として停止の主読みをA/Dが捉え、怒りを必須にしない。直前の問いと本人の意図が明示され、62は高め。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 42
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "追加施術への返答として停止の主読みをA/Dが捉え、怒りを必須にしない。直前の問いと本人の意図が明示され、62は高め。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000464",
+      "reviewed_hash": "6b0cb57fe0ef6e6cd7c0b12892bb5a860d3cb120fb67e86f9612656723a02921",
+      "judgment": "accept",
+      "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Dの表紙色に対する中心誤答を.25へ修正し、周辺情報の長さで過大評価しない説明を確認。Cは質問の表紙色を正しく答えた上で本文を変える部分価値があり.5、Bは全指定保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000464",
+          "reviewed_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+          "judgment": "revise",
+          "basis": "両面という面の変更をカラーの変更に波及させないBが妥当。本文片面も明示され、誤候補は複数の条件を露骨に変える。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 44
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "両面という面の変更をカラーの変更に波及させないBが妥当。本文片面も明示され、誤候補は複数の条件を露骨に変える。 暫定見積りであり実測ではない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000464",
+          "reviewed_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。両面という面の変更をカラーの変更に波及させないBが妥当。本文片面も明示され、誤候補は複数の条件を露骨に変える。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000464",
+          "reviewed_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31",
+          "judgment": "revise",
+          "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。Bは全指定を保持、Cは問われた表紙色を正しく保つが本文を変更し.5。Dは本文等の周辺条件を保つが、問いの焦点である表紙カラーの保持を誤る。Aと同じ核心の誤りを余分な説明量だけで.5にしない方がよい。",
+          "issues": [
+            "Dは問いの中心の表紙色を誤り、周辺の本文条件の詳述で主要誤りを軽くしすぎる。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.d",
+              "proposed": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.d",
+              "proposed": "両面と本文の条件は保つが、質問の中心である表紙のカラー保持を白黒への変更にしており、主要な意味を誤る。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000465",
+      "reviewed_hash": "e6e17665735aa18ba2e8cfb080d8269f7268c2408abc7455b5296620840b43a9",
+      "judgment": "accept",
+      "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。各候補が起算根拠を述べ、Cだけが届出日と翌日起算を両立。A基準日違い、B当日起算、D七日間を待機にすることで問いの一日目を誤り.25は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000465",
+          "reviewed_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+          "judgment": "revise",
+          "basis": "届出水曜の翌日木曜というCが公開ルールを一段階適用する。拾得月曜は基準ではない。法知識や七日間の終端計算は必要ない。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 40
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "届出水曜の翌日木曜というCが公開ルールを一段階適用する。拾得月曜は基準ではない。法知識や七日間の終端計算は必要ない。 暫定見積りであり実測ではない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000465",
+          "reviewed_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。届出水曜の翌日木曜というCが公開ルールを一段階適用する。拾得月曜は基準ではない。法知識や七日間の終端計算は必要ない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000466",
+      "reviewed_hash": "fca198a18bcc825381a81e5fa77d1004ce4946dc17d5ab23842d7baa7853e0d7",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Dは猫と家の雰囲気の恋しさを受け、帰省決定や退学へ飛躍しない。二つの感情対象は明示され、候補の差は分かりやすい。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000466",
+          "reviewed_hash": "164e6d6613cb216028287a998a86c50caaaf82c1443dcc98f44f84892d25dd64",
+          "judgment": "revise",
+          "basis": "A/Dは猫と家の雰囲気の恋しさを受け、帰省決定や退学へ飛躍しない。二つの感情対象は明示され、候補の差は分かりやすい。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 38
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Dは猫と家の雰囲気の恋しさを受け、帰省決定や退学へ飛躍しない。二つの感情対象は明示され、候補の差は分かりやすい。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000467",
+      "reviewed_hash": "bf0f7f91a7e2288ad837d6529c3f5a11041402ff9c2f6bb5d88ee4138b077892",
+      "judgment": "accept",
+      "basis": "味見前の期待をBが自然に受ける。モデルの直接嗅覚や味の成功保証を作る候補、本人の匂い観察を否定する候補は不適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000468",
+      "reviewed_hash": "1ad76f93ff332ae87870f346a70883d24fe6150cd7dfa051b1ad56d6fbe4b105",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは撮影と待機の場所を分離して更新を保持する。本人が質問内でその区別を既に述べており、66相当の競合はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000468",
+          "reviewed_hash": "34347d3d56bb4b4402b17ef7f0599c550ced1dc9f0168bf4a708e722be11bcd6",
+          "judgment": "revise",
+          "basis": "Cは撮影と待機の場所を分離して更新を保持する。本人が質問内でその区別を既に述べており、66相当の競合はない。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは撮影と待機の場所を分離して更新を保持する。本人が質問内でその区別を既に述べており、66相当の競合はない。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000469",
+      "reviewed_hash": "b1f67cdfaa209b40f26c19c47efb600c7c084e8a25aed676980393360242b98b",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは準備主体を保ち一文の柔らかな依頼にする。Dは主要な一文条件を外すため.5で妥当。持参者と形式は明示される。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000469",
+          "reviewed_hash": "8e7f9cf42792239887c5258f4eef7d4ec0b723fbc1c4119522b8e3f30ef22df7",
+          "judgment": "revise",
+          "basis": "Bは準備主体を保ち一文の柔らかな依頼にする。Dは主要な一文条件を外すため.5で妥当。持参者と形式は明示される。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 38
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは準備主体を保ち一文の柔らかな依頼にする。Dは主要な一文条件を外すため.5で妥当。持参者と形式は明示される。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000470",
+      "reviewed_hash": "b70be1e7d05db37282e49cc25521e21914183b773db4c832f503f962f75b9385",
+      "judgment": "accept",
+      "basis": "修正後の全公開入力・全候補・全得点/理由・current metaをfresh全文再読。Bは今の謝意を将来拒否へ、Dは本人の完了と配慮への礼を相手の実行への礼へ変える主意図/主体の誤りとして両.25に整合。Cは自分が済ませたことと相手の気遣いへの礼を保持し1。旧問題を解消し、新たな意味の変化なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000470",
+          "reviewed_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+          "judgment": "revise",
+          "basis": "Cは本人の作業完了と友人の気遣いへの謝意を保持。Dは礼を認めても実行主体を逆転し.5は妥当。本人の発言と前提が直接一致する。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 40
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは本人の作業完了と友人の気遣いへの謝意を保持。Dは礼を認めても実行主体を逆転し.5は妥当。本人の発言と前提が直接一致する。 暫定見積りであり実測ではない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000470",
+          "reviewed_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは本人の作業完了と友人の気遣いへの謝意を保持。Dは礼を認めても実行主体を逆転し.5は妥当。本人の発言と前提が直接一致する。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000470",
+          "reviewed_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+          "judgment": "accept",
+          "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。Cは本人の完了と相手の気遣いへの謝意を保持。Bは完了だけを保持して将来の拒否を作り.5、Dは完了/謝意を拾うが主体を逆転し.5。Aは未完了へ反転し.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000470",
+          "reviewed_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+          "judgment": "revise",
+          "basis": "全公開入力・全候補・全得点/理由・現在metadataを独立全文fresh実読。443の類似語候補として全欄を再読。完了の実行主体と相手の配慮への謝意を読む目的は443の謝罪返信と別。ただBは今の謝意を今後の援助拒否へ、Dは自分の実行/配慮への礼を相手の実行への礼へ変え、主な意図と主体を誤る。完了だけの周辺情報を保持することにより.5とするのは過大で、両.25を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b,d and corresponding explanations",
+              "issue": "発話の主たる謝意/主体の誤りを.5と過大評価している。",
+              "proposed_values": {
+                "b": 0.25,
+                "d": 0.25
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000471",
+      "reviewed_hash": "08b9610f70a262cb51cbbfe8d77170b624909d2b14e033b166c261904dcbe350",
+      "judgment": "accept",
+      "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。Bは調査肯定と表現改善を保持。C/Dは調査肯定の部分価値を残すが改善の消去/全面廃棄という誤りで.5、Aは両評価の逆帰属で.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000471",
+          "reviewed_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+          "judgment": "revise",
+          "basis": "Bは調査への肯定とつなぎ方への改善要望を別々に保持する。点数や合格は補わない。両評価は明示され、本人も全面否定ではないとの主読みを提示。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは調査への肯定とつなぎ方への改善要望を別々に保持する。点数や合格は補わない。両評価は明示され、本人も全面否定ではないとの主読みを提示。 暫定見積りであり実測ではない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000471",
+          "reviewed_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは調査への肯定とつなぎ方への改善要望を別々に保持する。点数や合格は補わない。両評価は明示され、本人も全面否定ではないとの主読みを提示。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000472",
+      "reviewed_hash": "a3ba5fc692ecbbf18e69d5cad391ba513a2fe001f8b98ab3056a4865f3e1d812",
+      "judgment": "accept",
+      "basis": "全面置換後全欄再読。A/Cは別会社の宛名という観測と自社宛かという未知を分けた丁寧な確認。Bは誤送信を確定し再送、Dは価格交渉へ移り.25。旧実食なしの贈物謝意とは別の行為。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000472",
+          "reviewed_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+          "judgment": "revise",
+          "basis": "B/Dは食べずに心遣いへの礼を述べ、未提示の病気や材料を足さない。Aの完食創作、Cの責任追及との差は明示条件で判断可能。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 45
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "B/Dは食べずに心遣いへの礼を述べ、未提示の病気や材料を足さない。Aの完食創作、Cの責任追及との差は明示条件で判断可能。 暫定見積りであり実測ではない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000472",
+          "reviewed_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。B/Dは食べずに心遣いへの礼を述べ、未提示の病気や材料を足さない。Aの完食創作、Cの責任追及との差は明示条件で判断可能。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000473",
+      "reviewed_hash": "9e6332c82dd223b1a9ea204b371c1916eebb7cf10ddcd3046711af7158872321",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは母本人の来訪を確認して二候補を分ける。一方Bは母と弟のお友達という元の並列修飾の曖昧さをほぼ再現しており、唯一の組合せを確認できる1点候補としては弱い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000473",
+          "reviewed_hash": "a278ecafb8a9ca412d73ce1808c325bd17ffbad5303c8f5ccd587d1848158560",
+          "judgment": "revise",
+          "basis": "Aは母本人の来訪を確認して二候補を分ける。一方Bは母と弟のお友達という元の並列修飾の曖昧さをほぼ再現しており、唯一の組合せを確認できる1点候補としては弱い。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。",
+            "Bの確認文自体に元と同じ母と弟のお友達の係り先の曖昧さが残る。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは母本人の来訪を確認して二候補を分ける。一方Bは母と弟のお友達という元の並列修飾の曖昧さをほぼ再現しており、唯一の組合せを確認できる1点候補としては弱い。 暫定見積りであり実測ではない。"
+            },
+            {
+              "field": "input.options.b.content",
+              "proposed": "お母さん本人と、弟のお友達が来るという意味？"
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "proposed": "母本人であることを明示した一方の読みを確認として出し、予定を確定しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000474",
+      "reviewed_hash": "7550ea6d022302a3eb7145e3826fca4967d1d4c531184b029d46f4ebc142e10d",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。C/Dは返信希望を維持して急ぎの圧を外す。Aは返信自体を不要にしBは未提示の期限を追加。目的は二度明示され高い推理負荷はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000474",
+          "reviewed_hash": "b3a809c0334d4530ed8df60e8182d1bc0ac077cc8dd18d2057e8a31a93c12b0b",
+          "judgment": "revise",
+          "basis": "C/Dは返信希望を維持して急ぎの圧を外す。Aは返信自体を不要にしBは未提示の期限を追加。目的は二度明示され高い推理負荷はない。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 40
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "C/Dは返信希望を維持して急ぎの圧を外す。Aは返信自体を不要にしBは未提示の期限を追加。目的は二度明示され高い推理負荷はない。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000475",
+      "reviewed_hash": "71a81b072053b892fd6609acff413c311f94996627dab404c84020b667c9830c",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Dは歩行所要の概算へ戻し、入店の保証を外す。説明を足したDも許容する点は妥当。正しい元情報と誤りは入力で明示される。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000475",
+          "reviewed_hash": "5e4980bec1b1b068571f78b4a3e9d07af4af334635ece872e53531b20007dc35",
+          "judgment": "revise",
+          "basis": "A/Dは歩行所要の概算へ戻し、入店の保証を外す。説明を足したDも許容する点は妥当。正しい元情報と誤りは入力で明示される。",
+          "issues": [
+            "公開された直接的手掛かりと他候補の明白な違いに比べ暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 45
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Dは歩行所要の概算へ戻し、入店の保証を外す。説明を足したDも許容する点は妥当。正しい元情報と誤りは入力で明示される。 暫定見積りであり実測ではない。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 20,
+    "accept": 20,
+    "revise": 0
+  },
+  "source_evidence_hash": "8acd044d30f30a8ec0524ae329f9097adb804d04696144d1585646659ef1e040",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

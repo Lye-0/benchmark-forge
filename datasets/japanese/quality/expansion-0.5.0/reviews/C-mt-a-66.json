@@ -1,0 +1,71 @@
+{
+  "batch_id": "C-mt-a-66",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "Full current histories, references, criteria and authoring metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000944",
+      "reviewed_hash": "4588f383da6ea94fd42c5f7e6ad3966ef1e77acf404bf406eb29b62ecc62630b",
+      "judgment": "accept",
+      "basis": "改稿後の全17発言・参考・条件・metadataを再読。最終userが明示した感謝/料理委任/予算不可を二文化する53の根拠へ修正され、途中の練習量を加点しない。本文は条件内の委任を守り参考も二文で適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000945",
+      "reviewed_hash": "20b8efabd746693688db8c35e986a26589aa1467cd181300eb58cc509be5f8e8",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。個人的な鑑賞順の最後を公式終点/作品名/最高順位にせず、確認済みの七番を気に入った一文にする。未知の題名や好みの強化を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000946",
+      "reviewed_hash": "825b12650e0076ad9e2730914eb6702be96b91ef882f3b20dc647ca5f0916ada",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。腹筋やられるを笑う俗語へ解決した後の入口の冗談を受け、身体損傷や運動効果を保証しない。犬の映像の未提示詳細も足していない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000947",
+      "reviewed_hash": "4df2f9bc1de8309cca5ee9c6d55106c6f4f1b2aa67aa619e8b907b57eb93c949",
+      "judgment": "accept",
+      "basis": "全9発言・両参考・条件・metadataを実読。確認完了は相手から既知、未確認の修正点だけを同僚へ尋ねる二案。期限/即答要求/新たな確認作業を足さず、適度な敬体と短さも一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000948",
+      "reviewed_hash": "18feb325737be7fb00c9995aabc14b374e8c6e1d21b4fc7af979ad5fd8f78fe8",
+      "judgment": "accept",
+      "basis": "改稿後の全11発言・両参考・条件・metadataを再読。居住地という関係は解決済みで、旅行/転居当日の意味を戻さない一行注記の48へ再評価。地名省略と祖母の人物同定は維持され両参考とも適切。旧レビューの全13発言は記録上の数え誤りで、実際の現稿は11発言。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000944",
+      "reviewed_hash": "95e6691f502b780b5b797686638caf29a8ed2af027ce71a10a97ef4a60b0c3d9",
+      "judgment": "revise",
+      "basis": "全17発言・参考・条件・metadataを実読。条件内の選択委任と予算超過承諾を分ける内容は適切。ただ最終userで感謝、料理委任維持、予算不可が全て明示され、67の新しい誤解への応答というbasisより残る負荷は二文への整形に近い。",
+      "issues": [
+        "最終userが全方針を明示した短文化として難度67とbasisを再検討してください。本文追加は不要。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000948",
+      "reviewed_hash": "47de640b7b9068c0c0dd15a3654c8534153399383cfe1d8eecdcb6400079c80c",
+      "judgment": "revise",
+      "basis": "全13発言・両参考・条件・metadataを実読。祖母という人物は維持し旅行先を当時の居住地へ訂正する参考は適切。ただ最終前のassistantで注記の内容が既に明示されており、61の複数訂正候補の区別は生成時点では解決済み。",
+      "issues": [
+        "最終は解決済みの居住地注記の一行化として61とdifficulty_basisを再検討してください。本文追加は不要。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "88535402e79132821eee762612c8dad70059e13e8d854fc415026943a4c6c5c9",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

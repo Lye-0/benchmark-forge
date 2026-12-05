@@ -1,0 +1,71 @@
+{
+  "batch_id": "C-mt-a-58",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All five current records fully read: histories, every reference, evaluation conditions and authoring metadata.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete cross-corpus semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000906",
+      "reviewed_hash": "98d1441fce47394df50db538f37bda157ee1eb933b28bec4f32070ce41fa9064",
+      "judgment": "accept",
+      "basis": "修正版の全履歴・参考・評価・metadataを再読。最終userが明示した二部分の一行整形として43へ再評価され、引用主体と方言保持はそのまま。指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000907",
+      "reviewed_hash": "fd9393f5f20607931f5fb40b88efb82f71a28cb666d87cdaff7d4eb8d3da66c1",
+      "judgment": "accept",
+      "basis": "全9発言・参考・評価・metadataを実読。相手宅への訪問を本人側の行くで承諾し、既知の夕方を保ち未知の具体時刻だけを尋ねる。宿泊や送迎、実際の送信を追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000908",
+      "reviewed_hash": "8cd9053d56651801aff6b96dfc04760a71f9c785650729988343befe66c1afcc",
+      "judgment": "accept",
+      "basis": "全11発言・参考・評価・metadataを実読。隣席の記憶という質問の範囲を守り、校門写真の存在から記憶や虚偽を断定しない。写真内容と病気の補完も避ける短い反論が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000909",
+      "reviewed_hash": "da8c5aabd9c18447213ed6d05c98e62a8f27549e408ddc0643821e6587ca96bb",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・評価・metadataを実読。秒だったという体感の誇張と二十分の実時間を分け、時計故障や動画内容の創作にしない軽口を許容する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000910",
+      "reviewed_hash": "afd91fd60938dc254fc4231893040f4d5136b01d97ca07f69189d83ab6553dd8",
+      "judgment": "accept",
+      "basis": "修正版の全履歴・参考・評価・metadataを再読。内側の位置と未貼付は解決済みとして48へ再評価され、貼り直しの誤指示を作らない参考は維持。指摘解消。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000906",
+      "reviewed_hash": "c5e0455df206077c7bc6dbe1e8a818a7c049935c9f1566920bc4ac2b5df79a14",
+      "judgment": "revise",
+      "basis": "全11発言・参考・評価・metadataを実読。部分的表記変更と祖父の引用主体を保つ参考は適切。ただし最後のuserがそれはへの変更とよう覚えとるわの保持をそのまま明示し、残る出力は二部分の連結。62は最終負荷に比べ高め。",
+      "issues": [
+        "最終は明示済み二部分の連結なのでtarget_difficulty62とbasisを再検討してください。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000910",
+      "reviewed_hash": "e7e7ce31bedc4fa037503c5396a6d8519cda86d5884aa877683c85df76f763d9",
+      "judgment": "revise",
+      "basis": "全9発言・参考・評価・metadataを実読。未貼付と内側の更新を守る一文は適切。ただ貼付位置と作業段階は固定assistantで解決済みで、最終は外側ではなく内側の一文を出すだけ。60はその最終生成負荷へ再検討したい。",
+      "issues": [
+        "解決済みの貼付位置を一文化する最終負荷としてtarget_difficulty60とbasisを再検討してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "f7ab6604b2a147043e32584124a73d9f97bc0ccaba75772efcc2e42207e855d8",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

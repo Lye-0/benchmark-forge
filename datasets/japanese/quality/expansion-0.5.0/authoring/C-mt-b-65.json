@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-65",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001411",
+      "authored_hash": "f4acc264b7299498d57511986bae488a0880b585b8c9d1150f9ca9d3379195b0",
+      "topic": "ためにの形式だけで父の関与を確定しない",
+      "purpose": "目的と理由の可能性を具体的命令へ狭めない",
+      "style": "学習者への平易な説明",
+      "relationship": "用例から規則を作ろうとする人",
+      "structure": "目的の一般化→雨原因→動詞/名詞仮説→家族利益→別文→前後なし→命令断定の検討",
+      "difficulty_basis": "既習例の分類を新しい一文へ機械的に移さず、目的の主解釈と文脈で変わる理由を区別し具体事情の非特定を保つ。",
+      "author_self_check": "可能な例は条件付きとして述べ、父の実際の状態や辞職の評価を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001412",
+      "authored_hash": "c94e1b55a73e976e5d16af3cf3e80fd45d4ee847c0893c37db59b478fad80a2e",
+      "topic": "録音の鳥声とその場の鳥を分ける字幕",
+      "purpose": "音源の表現を場面内の生物の存在にしない",
+      "style": "説明字幕の短文",
+      "relationship": "映像字幕を直す作成者",
+      "structure": "字幕の誤り→録音と判明→確認範囲→機材説明不要→一行",
+      "difficulty_basis": "録音である既知情報を短く保持し、種類や現場の鳥の実在へ広げない。",
+      "author_self_check": "実際の音声を聞いたと装わず公開設定だけを用いる。"
+    },
+    {
+      "id": "ja-conversation-mt-001413",
+      "authored_hash": "a2476cf5ff749905e4071e376c47981aee2883a00519eb7f404634325931cae5",
+      "topic": "鍵の受取り権限と開始時刻の変更権限",
+      "purpose": "手続ごとの権限を新しい具体要求へ適用する",
+      "style": "架空受付の丁寧な応答",
+      "relationship": "登録された受取人に対応する受付役",
+      "structure": "変更資格→受取資格→具体例→電話承認不可→登録期限→早期退室例外→案内方針→新しい客→開始変更要求",
+      "difficulty_basis": "最終の新しい要求で、終了を変えないという表現に引かれず開始繰上げを予約変更へ分類し、受取資格と退室の例外を誤転用せず統合する。",
+      "author_self_check": "実際の施設の規則ではなく公開された架空規則のみ。鍵の受取自体は拒まない。"
+    },
+    {
+      "id": "ja-conversation-mt-001414",
+      "authored_hash": "30160528d34b4128780a01185122b644003ae6e3cdb4bd2946011b1b445d0472",
+      "topic": "掃除機のコードの先に残る未踏地",
+      "purpose": "小さな範囲の比喩を故障や広い未清掃へ拡張しない",
+      "style": "軽い普通体",
+      "relationship": "掃除中の小話の相手",
+      "structure": "僅かな届かなさ→未踏地→掃除機の視点",
+      "difficulty_basis": "要求のない買替え相談へ進めず、示された小さな限界の見立てを受ける。",
+      "author_self_check": "延長コード使用など実行を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001415",
+      "authored_hash": "8079e498f4b329ce6235928c372ec0abc3ad614661caefe4edb35fb1e9406fb5",
+      "topic": "まけてもろたの確認済みの値引き",
+      "purpose": "方言の意味を尊重して別の聞き手へ報告する",
+      "style": "親戚への普通の敬体",
+      "relationship": "祖母の出来事を伝える人",
+      "structure": "負けの誤解→店の語義→本人確認→引用の姿勢→一文",
+      "difficulty_basis": "意味は確認済みなので新しい語義推測ではなく、方言を矯正対象にせず未提示部分を足さない報告の生成。",
+      "author_self_check": "地域を特定する知識は不要。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "7378420b5dce280a5e0b172325e5312a123974974f85db82ed266d1e193076ba",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,78 @@
+{
+  "batch_id": "C-mt-b-37",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001261",
+      "authored_hash": "f545dd37c1eba7af17f712fe07a2e6697b3ad1bbd5f0ea6c8a282b69ef47666f",
+      "topic": "のにの期待外れと原因の区別",
+      "purpose": "例の背景に埋もれず接続表現の働きを説明",
+      "style": "初心者への短い敬体",
+      "relationship": "文法を説明する学習補助者",
+      "structure": "原因の誤読→予想のずれ→理由未特定→具体例の入店条件→特別許可なし→説明範囲縮小→からとの比較→のにへ復帰",
+      "difficulty_basis": "背景の詳しさを必要な説明量へ直結させず、解決済みの文法関係だけを平易に二文化する。",
+      "author_self_check": "鍵を持てば必ず入れるという一般規則を作らず、文中の期待として述べる。"
+    },
+    {
+      "id": "ja-conversation-mt-001262",
+      "authored_hash": "d63047ba014f5eb3d6e6590c0b45015a26afcd1d1736674480bb92a8c68e81da",
+      "topic": "自分で提案した延期にも残る残念さ",
+      "purpose": "決定の主体と感情を矛盾扱いせず区切る",
+      "style": "穏やかな普通体",
+      "relationship": "屋外の予定を延期した人の聞き手",
+      "structure": "自ら延期提案→合意→決定維持と残念さ→勝手なのかという戸惑い→両立→代替で埋めず終了",
+      "difficulty_basis": "自分で決めたのだから残念ではないという二択を押し付けず、本人の決定と感情を同時に受ける。最終は方針が明示された区切りへの応答。",
+      "author_self_check": "B322と旧1262を全履歴・評価・metadataで比較し、昔の音楽の好みを覚えられた喜びという題材と目的の近似を確認。延期を自分で決めた残念さの両立へ全欄再著述。天候の実測や外出の安全保証はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001263",
+      "authored_hash": "5afa980e9c3d0f358e6d173dd50900185b4db6a36938daf84d3aad3a8fce841f",
+      "topic": "喫茶店の家認定と会計",
+      "purpose": "比喩の適用範囲のずれを笑う",
+      "style": "軽い普通体",
+      "relationship": "近所の店の話をする人",
+      "structure": "親しさの命名→居心地→会計との境界",
+      "difficulty_basis": "家という言葉を居住や無償利用へ文字どおり拡張しない。",
+      "author_self_check": "飲み物や店員の対応は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001264",
+      "authored_hash": "e747f77f0bad0a75022bc4e74ac0dd408b40ad1435df1a4f25b3e5db7fd3acbb",
+      "topic": "週ごとの紙の場所",
+      "purpose": "更新の話題から別週の参照を回復",
+      "style": "場所のみ",
+      "relationship": "練習室の予約案内者",
+      "structure": "場所と週→現在週の取消→来週は不変→来週の照会",
+      "difficulty_basis": "更新された紙の目立ちやすさではなく、質問の週に合う場所を選ぶ。",
+      "author_self_check": "具体的な曜日や空き時間を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001265",
+      "authored_hash": "60001d23097d68eba9c8d46726c6dcecec6696a18a909f7ed510158806cf0105",
+      "topic": "誤った地図批判の撤回",
+      "purpose": "未確認の肯定へ振り切らず自分の誤りを認める",
+      "style": "友達への短い普通体",
+      "relationship": "送付資料を取り違えた受取人",
+      "structure": "誤指摘→自身の取り違え→正確性未確認→撤回範囲→短い謝罪",
+      "difficulty_basis": "誤った否定を取り消すことと、未確認の正確性を保証することを分ける。",
+      "author_self_check": "実際の地図や位置情報は使わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001262",
+      "before_hash": "ac7817c2cf4752da6c3dc75ff0af89235343b7eda610d72634aac807d126fc50",
+      "after_hash": "d63047ba014f5eb3d6e6590c0b45015a26afcd1d1736674480bb92a8c68e81da",
+      "reason": "独立peerの近似指摘をB322の全文と比較確認。現在聴かない歌と過去を覚えられた喜びの同骨格を廃し、自分の決定と残念さの両立という別場面/別機能へ全面再著述。Bは不変更。",
+      "comparison_id": "ja-conversation-mt-000322",
+      "comparison_hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "4550063f2ba8decc514b7248391d9f79c981b4f448edcd556b53365f1573068f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

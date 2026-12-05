@@ -1,0 +1,30 @@
+{
+  "source_evidence": "reviews/knowledge-triage-st-a.json",
+  "source_evidence_hash": "9f08d8eee157cbcc9af3ba70d377946da618ed855409f250da2ed859f1f7d7eb",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "/root/audit_st_a",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "scope": "3件の全公開欄と全current authoring metadataを実読した分類点検。",
+    "records": [
+      {
+        "id": "ja-conversation-st-001164",
+        "read_hash": "ea0f340e9ea47d8fd996f2af6f6a8deaed794d43a73cb8cdbc8996e4538d5935",
+        "judgment": "retain_language_only",
+        "basis": "ゲームの個別規則は提示されず、適用や勝敗判断も求めない。教わった説明が自分に残り他者へ渡せた感覚への応答なのでlanguage_onlyを保持。"
+      },
+      {
+        "id": "ja-conversation-st-001711",
+        "read_hash": "886c9122b1b0d5f1dd1780e7f191103fe92ba412ebb22476360cd60faa98b356",
+        "judgment": "retain_language_only",
+        "basis": "未知ゲーム固有規則の適用ではなく、二つ先という通常の言語表現の基点を説明する問い。固有規則は不明と留保し、規則を確認済みとしない条件なのでlanguage_onlyを保持。"
+      },
+      {
+        "id": "ja-conversation-st-001722",
+        "read_hash": "5943898f45f104aac5235f6a8a42e67775d683bf8cb1f4eb12646523aac16149",
+        "judgment": "retain_language_only",
+        "basis": "例と一覧の非網羅/網羅の伝え方という一般的文章相談で、特定規則の定義や適用判断はない。文例は仮例と分かり、language_onlyを保持。"
+      }
+    ]
+  }
+}

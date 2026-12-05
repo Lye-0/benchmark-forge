@@ -1,0 +1,128 @@
+{
+  "batch_id": "C-mp-26",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 complete cases/references/contrast/current metadata read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000616",
+      "reviewed_hash": "ccd1e3c99595f691f01202728d901b3cd91d127ce8a1bff1796f71d12a006fcd",
+      "judgment": "accept",
+      "basis": "難度変更後の両全文・全参考・contrast/current metaを再読。作者/登場人物の話題が主参照を直接支えることを49の根拠にし、最後の位置や公表完了は未提示のまま保つ。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000616",
+          "reviewed_hash": "17f31c6f45f331b0d37953587ef6c28563c2626d7562f50c3237dded30cfe124",
+          "judgment": "revise",
+          "basis": "作者と登場人物の別名を両全文で確認。直前話題が本名の主参照先を変え、最後の位置や公表済みを足さない参考は自然。ただ話題が直接指定されassistantも名前の話と支援しており59より49。",
+          "issues": [
+            "作者紹介/主人公という現在話題が直接明示される。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 49,
+              "reason": "作者紹介/主人公という現在話題が直接明示される。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000617",
+      "reviewed_hash": "6cf134eea34ab8b972a2b843ec57ccde39729193ce5069660fc1b9dfd48f6d38",
+      "judgment": "accept",
+      "basis": "できることならという可能条件とできることからという起点を区別し、Aを順序指定にしない。Bも全作業完了や固定順を足さない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000618",
+      "reviewed_hash": "ef5b1c5d6ab09887c8f6752a84937ab4bb83713bcd2bb283ff50dff8893e655a",
+      "judgment": "accept",
+      "basis": "思い切っての決断と不注意な処分を明示副詞から読み、後悔や復旧を創作しない。共感案の意図性の不一致として35は適切。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000619",
+      "reviewed_hash": "50a79aac8cb0fd727d06764be493345f5f0770ea15dda2d30d064cd2569d68d3",
+      "judgment": "accept",
+      "basis": "難度変更後の両全文・全参考・contrast/current metaを再読。話題変更/作品指差しが接触対象を一段階で示す40へ整合し、比喩/物理の主読みは適切に保たれる。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000619",
+          "reviewed_hash": "90aecf40df3a6292c26b56b0c765295b572cf499f7fa20c7d5deb191c4ddfb13",
+          "judgment": "revise",
+          "basis": "話題に触れると作品に接触する主読みが公開された直前行為から自然に変わる。ただ話題変更/指差しまで直接支援があり53より40を提案。",
+          "issues": [
+            "話題変更と指差しという行為が各主読みを直接示す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 40,
+              "reason": "話題変更と指差しという行為が各主読みを直接示す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000620",
+      "reviewed_hash": "5bf31e36254835fc9e95cd43a675171679bd12dadefb4d09dba0843b423df352",
+      "judgment": "accept",
+      "basis": "もてなしへの遠慮の両表現を同じ文脈で読み、絶対のお茶拒否や家の人排除にしないsameを支持。会話をやめたいという隠れた意図も作らない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000621",
+      "reviewed_hash": "ada300bf036d05cac734546c4f659af857815c944b16a09a1a1aa1ee707cbc04",
+      "judgment": "accept",
+      "basis": "危うく未遂と乗り遅れ直後という実現相を区別。通常免れたという自然な含みも認め、連絡が失敗の原因や後の到着状態は付加しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000622",
+      "reviewed_hash": "770fa82d9b0fe7547c83d697ad24d0a7d59c96b478b4ddf1b83282b50ba643c4",
+      "judgment": "accept",
+      "basis": "口実には表向きの理由に使う含みがあるが、取材自体の虚偽は必須でない。きっかけとの主内容差を維持し、両方嘘不明だからsameにしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000623",
+      "reviewed_hash": "806c93fc9c8319bbcd1da82f9abd27efd5473bfb81fa159da136b698d941ca7f",
+      "judgment": "accept",
+      "basis": "発話者と常連履歴の持ち主を両全文で確認。Bは本人の定番を父が注文する主読みが自然で、店員が必ず共有しているとはしない。具体メニューも作らず56の複数主体照合に妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000624",
+      "reviewed_hash": "9986b12f333a4978589ddc624c7208a8681d378b0db47558a43bdabee771ae5d",
+      "judgment": "accept",
+      "basis": "肯定まで待つ条件と肯定なしで始める条件免除を明示通り読む。即時性や他の制約まで取り消さないdifferentを支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000625",
+      "reviewed_hash": "a0f599c986df543006d9630e87ac68a7796ba9b2627911ada53740f21ca43c74",
+      "judgment": "accept",
+      "basis": "覚えがない/覚えていないの両方に否定寄りの異議を認め、文字どおり記憶報告以外を不正解にしない。客観的証明ともせずsameが成立する。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "7080fefd66df447d88f6aa0e77f802d6df2f87746091c73cedd7d275fa3fab88",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

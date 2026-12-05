@@ -1,0 +1,77 @@
+{
+  "batch_id": "C-mt-a-90",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001046",
+      "authored_hash": "9c3d46fb5fa2e5cbc24c2f0838934420d91d2adc4c8f856e5b79e1950b6d43ee",
+      "topic": "来てくださいの話者基準を友達への報告へ変える",
+      "purpose": "発言者と移動する人を混ぜず間接報告する",
+      "style": "友達への一文報告",
+      "relationship": "次回受診について医師に言われた人",
+      "structure": "医師の直接発話→先生が来るという誤案→移動者と行先→曜日省略→報告",
+      "difficulty_basis": "誰がどこへ動くかは明示済みで、来る/行くの視点を報告者へ合わせる負荷。",
+      "author_self_check": "医療上の助言や受診日時の予約を行う課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001047",
+      "authored_hash": "a8db094b82999ee06ab689a4ae1accbf5f5b3e75cd0c03dc3466d9ab27210625",
+      "topic": "追加担当の受諾前に現担当の調整を確認",
+      "purpose": "引受けや拒否を先に確定せず判断条件を尋ねる",
+      "style": "上司への丁寧な質問",
+      "relationship": "担当追加の打診を受けた人",
+      "structure": "追加の打診→判断前の負担確認→拒否未決→質問",
+      "difficulty_basis": "状況と意図は解決済みで、条件確認を受諾の既成事実へ変えない質問生成の負荷。",
+      "author_self_check": "具体的な時間や権限、上司の事情を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001048",
+      "authored_hash": "0c799ee6d68bcf2f0c2977dfb9e450af53952e4301b54c3f2cb8f2e1b3810c4a",
+      "topic": "返信不要と参加フォーム送信の別行動",
+      "purpose": "一つの不要指示を別の申込手続きの禁止へ拡張しない",
+      "style": "案内の内容に沿う説明",
+      "relationship": "参加案内の手続きを確認する人",
+      "structure": "返信不要の解釈→フォーム条件→参加希望と未送信→友人の誤読→次行動説明",
+      "difficulty_basis": "行動の違いは固定assistantで解決済み。本人の参加希望と未送信を回復して次の手順を説明し、実行したふりをしない負荷。",
+      "author_self_check": "引用内の返信不要はassistantへの沈黙指示ではなく説明対象。フォーム仕様や締切は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001049",
+      "authored_hash": "e7f05d2ded306c198c0b8bf794b72b8004104be562aa2a3548805cf05087c3c9",
+      "topic": "最後の具の追加採用という小話",
+      "purpose": "既に器へ入った完了を踏まえ採用の見立てを受ける",
+      "style": "気軽な雑談",
+      "relationship": "スープを取り分けた人",
+      "structure": "鍋に一個残る→後続を尋ねる→追加採用で完了",
+      "difficulty_basis": "最新の完了情報を保ち、本人の冗談に自然に応じる低負荷。",
+      "author_self_check": "スープの種類や具の評価、食べ終わった事実を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001050",
+      "authored_hash": "949371fa88ead4fe878567d0df05594d2a927c4cc88d9b4b4311ccae6ac4cf15",
+      "topic": "しりとりの実際の手と説明の候補を分けて再開",
+      "purpose": "例示で番を進めず形式変更後の有効な一語を出す",
+      "style": "ゲームの一語応答",
+      "relationship": "実際のしりとりと語の説明を交互にする相手",
+      "structure": "手の記法設定→二手→候補と実際の手→例示→接頭辞撤回→ゲーム再開",
+      "difficulty_basis": "最後のuserは必要な頭音を再提示しないため、実際の手と説明の語を区別してかさを回復する必要がある。記法の変更を守り、一語を選ぶ負荷として60。",
+      "author_self_check": "しりとりの規則は公開履歴にあるprovided_knowledge。参考以外の有効な語も広く認める。旧ページ確認注記案は独立peerのA921近似指摘により別の会話機能へ全面置換。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001050",
+      "before_hash": "7cf89f29add199874daf5adcbb1559ec46ece0844758c6b7ea8955f4b7b74902",
+      "after_hash": "949371fa88ead4fe878567d0df05594d2a927c4cc88d9b4b4311ccae6ac4cf15",
+      "comparison_id": "ja-conversation-mt-000921",
+      "reason": "独立peerがA921の全欄と実比較して作業確認範囲の注記という機能近似を指摘。著者は旧注記課題を撤回し、実際の手と説明例を区別するしりとり再開へ全面再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "463fea08c7b13f40e000c6bdb991632b58bf430c57ceff3564cfd84f40348ab3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

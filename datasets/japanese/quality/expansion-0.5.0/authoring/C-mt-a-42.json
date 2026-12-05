@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-42",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000826",
+      "authored_hash": "43e210e3d29c5b205cb719320acbf22fc5f65bd29d625c0d8faadc893e7b905b",
+      "topic": "待っていた生徒の帰ったことと先生の後着",
+      "purpose": "連体節の行為者と時系列を分けて因果を補わない",
+      "style": "記事の簡潔な二文",
+      "relationship": "記事の文を整理する人",
+      "structure": "主語の誤読→前文の話題→後着の追加→悪意回避→心境の留保→二文化",
+      "difficulty_basis": "主語の解析は解決済みだが、その後の追加事実を取り入れ、来なかったを永続的な不来へ変えず心境の補完も除く。",
+      "author_self_check": "帰った先は自宅と限定しない。参考は単に帰ったとする。"
+    },
+    {
+      "id": "ja-conversation-mt-000827",
+      "authored_hash": "1af4003911bf4a146e95823d660cd1052cf5d19e7b2a390036275ced8802d130",
+      "topic": "飛ばずに鏡で枝を見る人形劇の結び",
+      "purpose": "物理的移動と映像の発見を分けて採用済み結末を作る",
+      "style": "動作と短い台詞の二行",
+      "relationship": "二役の劇を書く人",
+      "structure": "飛行目標否定→梯子撤回→鏡の発見→範囲限定→役数→季節保留→移動語修正→教訓排除→同じ葉への調整→台詞位置→最後の二行",
+      "difficulty_basis": "最後の動作・台詞・葉の位置と二行の形式は相談で解決済み。最終負荷は、採用済み案を自然な二行にまとめ、鏡像の位置と実物の移動を混同しない点に限定して評価する。",
+      "author_self_check": "鏡の角度による見え方の変化は提供設定の範囲。具体の季節・羽色・森番の内心を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000828",
+      "authored_hash": "6a0664ae0e6f1bce83c99e1aa6e916eb569a76ae92a48d402db357926dff8a6f",
+      "topic": "未確認の荷物の代理受取への礼",
+      "purpose": "相手の実施報告への謝意と本人の確認を分ける",
+      "style": "同僚への敬体",
+      "relationship": "出先にいる荷物の宛先本人",
+      "structure": "代理受取→置き場所報告→現物未確認→時刻約束なし→礼のみ",
+      "difficulty_basis": "伝聞の受取報告に礼を言うことはできるが、自身の確認や開封計画を足さない。",
+      "author_self_check": "送り主や荷物の中身は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000829",
+      "authored_hash": "fb0dc1baf6f52a8ca1dcb50c8daddcf7a0185160d8bac58d7be2a0ccc4223657",
+      "topic": "手を焼くの対応困難と嫌悪の区別",
+      "purpose": "慣用句の負担を人物への感情まで広げない",
+      "style": "子ども向けの平易な説明",
+      "relationship": "古い文章の語義を確かめる人",
+      "structure": "直訳候補→用例提示→慣用句→嫌悪への飛躍→範囲確認→平易化",
+      "difficulty_basis": "文脈で慣用句と解決済みの意味を、嫌悪の評価を加えず平易な語へ移す。",
+      "author_self_check": "原文の子どもに診断や問題行動の原因を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000830",
+      "authored_hash": "a5b29f6d5486973c16979875ad5aae0d65d099b77f5c2a5152b814249ec8f314",
+      "topic": "凡例を外すの空間的な意味",
+      "purpose": "非表示という初期解釈を捨て配置変更を指示する",
+      "style": "短い作業メモ",
+      "relationship": "発表資料の編集担当者",
+      "structure": "外すの対象→非表示誤読→移動の明示→必要内容保持→作業メモ",
+      "difficulty_basis": "削除と位置移動を区別し、最後に求める作業の単位へ限定する。",
+      "author_self_check": "下の余白が空いていることは公開されているので空きの追加確認は不要。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000826",
+      "before_hash": "0305aef27db17e9740997b3ba59e46dee72a52ac2fb02f08065820e5e996d518",
+      "after_hash": "43e210e3d29c5b205cb719320acbf22fc5f65bd29d625c0d8faadc893e7b905b",
+      "reason": "独立peer指摘：帰った先は未提示なので、帰宅という自宅への限定を条件とmetadataから除去。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000827",
+      "before_hash": "e5609cf6c1d5b773ef8996f3a5e740fe5173699704f9ff7331e024cdc3884b18",
+      "after_hash": "1af4003911bf4a146e95823d660cd1052cf5d19e7b2a390036275ced8802d130",
+      "reason": "独立peer指摘：長い推敲の複雑さでなく、解決済み条件に沿う二行の最終生成負荷として73から63へ再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "704ea7240efa63867266528bb61b3ff5888a1acfba7f22077573bc8a472d70e1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

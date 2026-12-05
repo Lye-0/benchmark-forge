@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-40",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000711",
+      "authored_hash": "7cb125c74b3989a6e9f4f877666e18e035ba7e48704d8a013fd21380eded792f",
+      "topic": "対応を評する二つの俗語",
+      "purpose": "強い評価を具体的事実の創作と分ける",
+      "style": "友人の感想の意味確認",
+      "relationship": "客として店を利用した友人",
+      "structure": "肯定的誇張と冷淡さの評価",
+      "difficulty_basis": "語の極性が直接違う基礎的課題。",
+      "author_self_check": "サービスの値引きや店員の態度の実例は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000712",
+      "authored_hash": "65527ac1ed03bef8e252f9fd08a58f45f27c9ddc2012d1678968ac23817674ca",
+      "topic": "予定から外すことと物を外すこと",
+      "purpose": "多義動詞の省略対象を直前の話題から補う",
+      "style": "友人の連絡の読解",
+      "relationship": "友人同士",
+      "structure": "予定操作と物理的除去",
+      "difficulty_basis": "必須出席の会議と抜けない指輪という意味が直前の公開文でほぼ言い換えられている。最終問いへの直接的な照合で足りる32。",
+      "author_self_check": "会議の権限関係や指輪の外し方は創作しない。",
+      "author_revisions": [
+        {
+          "reason": "independent peer audit_rs の具体的指摘を採用。現版の公開手掛かり・自然な場面・参考の意味範囲・短縮形式を修正。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000712",
+            "original_record_hash": "c12b7c4d4e59cc39e076803be3f1cb7ab3f47a16696bfeba3028267198914166",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "c12b7c4d4e59cc39e076803be3f1cb7ab3f47a16696bfeba3028267198914166",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000712",
+            "authored_hash": "c12b7c4d4e59cc39e076803be3f1cb7ab3f47a16696bfeba3028267198914166",
+            "topic": "予定から外すことと物を外すこと",
+            "purpose": "多義動詞の省略対象を直前の話題から補う",
+            "style": "友人の連絡の読解",
+            "relationship": "友人同士",
+            "structure": "予定操作と物理的除去",
+            "difficulty_basis": "公開話題が直接主読みを支えるため不必要な確認を必須にしない。",
+            "author_self_check": "会議の権限関係や指輪の外し方は創作しない。"
+          },
+          "after_hash": "65527ac1ed03bef8e252f9fd08a58f45f27c9ddc2012d1678968ac23817674ca"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000713",
+      "authored_hash": "6b995c27bbd3942d150fc248305be39833033d5574c344a5c247d712a1d4ca51",
+      "topic": "欠勤と会社内での休息",
+      "purpose": "場所と休む活動の対象を助詞から区別する",
+      "style": "同僚の予定の確認",
+      "relationship": "同僚同士",
+      "structure": "活動対象と場所の格関係",
+      "difficulty_basis": "基本的な助詞の差であり複雑な勤怠制度を要求しない。",
+      "author_self_check": "欠勤理由や有給扱いは足さない。"
+    },
+    {
+      "id": "ja-conversation-mp-000714",
+      "authored_hash": "d6f418a5929d8c8416436fd68224ddd13c533a5dcb88357450dcad524db3195d",
+      "topic": "控えめな肯定の二表現",
+      "purpose": "留保ある肯定を否定や最上級の満足へ変えない",
+      "style": "本人の感想の解釈",
+      "relationship": "髪型を変えた人と聞き手",
+      "structure": "控えめな肯定と極端な評価の別",
+      "difficulty_basis": "まんざらの語感に多少の照れはあり得てもその内心を必須にしない。",
+      "author_self_check": "周囲の褒めや施術結果を勝手に足さない。"
+    },
+    {
+      "id": "ja-conversation-mp-000715",
+      "authored_hash": "2446c50387d7ac64005f689005738169425742657a1747e3d0056aaf900af284",
+      "topic": "言い返しの禁止と返答の保留",
+      "purpose": "評価を含む発話名を中立な応答一般と分ける",
+      "style": "対人発言の意味確認",
+      "relationship": "話合いの相手同士",
+      "structure": "反抗と評価された返しと応答一般",
+      "difficulty_basis": "Aの批判的分類を客観的妥当性の証明にしない。",
+      "author_self_check": "相手の権限や従うべきかの判断を新たに下さない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "16a19e0bbe7af904f446ace35a43bc94d36cffa14dc2a16bbd55b50656675cac",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

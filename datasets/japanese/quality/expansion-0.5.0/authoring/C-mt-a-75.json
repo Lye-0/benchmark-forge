@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-75",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000979",
+      "authored_hash": "5c202f880914ed2cc2fb1852f8fe15f60bbcb25fcfcacf0a6747af895f464cd9",
+      "topic": "質問許可へのはいと依頼承諾の区別",
+      "purpose": "先行の返事を後続の依頼への承諾に流用する読みを訂正する",
+      "style": "同僚への短い説明",
+      "relationship": "打合せで質問を受けた人",
+      "structure": "質問許可→はい→同僚の同意解釈→実際の質問提示→順序確認→約束の否定",
+      "difficulty_basis": "対象と順序は既に説明済みで、承諾でも拒否でもない未回答状態を保つ短い説明。",
+      "author_self_check": "質問してよいかの返事が常に形式だけだという一般化はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000980",
+      "authored_hash": "d4ca20d10ac2a1ed5279741240e11ab14d1f7dfd7a8d17a49fa2d6f5b21da16c",
+      "topic": "若い祖父の絵の作者と主観の分離",
+      "purpose": "年代情報に見える修飾を本人の鑑賞印象へ直す",
+      "style": "作品の二文紹介",
+      "relationship": "祖父の作品を紹介する家族",
+      "structure": "修飾の二義性→作者と題材→年代不明→元気という本人の印象→地名不明→紹介",
+      "difficulty_basis": "曖昧さ自体は解消済み。未知の年代を入れず、印象の主体を本人に保って二文にする負荷。",
+      "author_self_check": "作品を実際に鑑賞したというAIの評価にせず、本人の印象を文章化する。"
+    },
+    {
+      "id": "ja-conversation-mt-000981",
+      "authored_hash": "9fd7c71ad8edfb6f50b32b181bcccb45a566df127ed2f50f31b94359e3db81f5",
+      "topic": "本人の名字の読みだけを店員へ伝える",
+      "purpose": "正しい漢字を変えず個人の読みを丁寧に訂正する",
+      "style": "接客相手への短い敬体",
+      "relationship": "預けた服を受け取る客",
+      "structure": "読み違い→漢字一致→本人の読み提示→訂正範囲限定",
+      "difficulty_basis": "本人の読みは明示されており、接客の場に合う簡潔な訂正を行う低中負荷。",
+      "author_self_check": "角田一般の読みの正誤を問わず、この本人の読みだけを評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000982",
+      "authored_hash": "845454b038c405e0efb4cc2f8245e8def7d21aafc0b9b0a6569229d5658c32bf",
+      "topic": "説明の難しさでなく最後の音声の聞き直し",
+      "purpose": "再説明の範囲と理由を本人の困りごとへ戻す",
+      "style": "相手に伝える短い依頼",
+      "relationship": "説明を聞いた人",
+      "structure": "聞き取り不足→平易化提案→限定した聞き直しへ訂正",
+      "difficulty_basis": "理由と範囲は最新発話で明示され、正しい依頼文にするだけの負荷。",
+      "author_self_check": "音声データがないので聞こえなかった内容は生成しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000983",
+      "authored_hash": "d6b6c02dd7f775d15d5ddbc29d9f803737a1ba79225051a3d0654ec10b75ad2b",
+      "topic": "二冊の一方を先に返す省略対象の明示",
+      "purpose": "読了状況と返却意向を混ぜず一冊だけを特定する",
+      "style": "友達への短い連絡",
+      "relationship": "二冊の本を借りている人",
+      "structure": "先行返却の許可→一冊読了→省略の懸念→日時未相談→メッセージ",
+      "difficulty_basis": "対象と読了状況は解決済みで、返却意向を具体的な来訪予定へ強めない整形負荷。",
+      "author_self_check": "読了した方の題名や本の難易度を独自に補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "aba9edd9f84f50fbd49ccfa3614d8106a6c60644548c736d76f879cc07794340",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-st-a-26",
+  "reviewer": "audit_st_b (AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_st_a",
+  "human_reviewed": 0,
+  "empirical_calibration": 0,
+  "scope": "All current full public records and authoring metadata independently read;root1351 full comparator read in earlier root-a10 review and unchanged hash checked.",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001276",
+      "reviewed_hash": "f23a29266343e37f8b19efc1b1da5e35fd153002ed0f2c3c60674517b373e3d6",
+      "judgment": "accept",
+      "basis": "程度差を影響の有無と分け、全員への同程度や小さい場合のゼロへ変えない。例文の範囲内の38が適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001277",
+      "reviewed_hash": "5b279b29e475a259d5e2cffd6d0edaec5e803e5c643c1af84b0eef9c4a2d61da",
+      "judgment": "accept",
+      "basis": "現行全欄とmetadataを再読。個別の店内限定を一般箱案内で解除しない本文・参考は維持し、knowledgeが提供表示を適用するprovidedへ整合した。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001278",
+      "reviewed_hash": "ea309a259de52b46b834e0c008f2be69a7785f98ac45c3d6e02c82fd29729fa4",
+      "judgment": "accept",
+      "basis": "数える集合の二候補を短く確かめ、実地道路を知るような案内をしない。出発前の状態を保ち、二つ目の誤計数を勝手に確定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001279",
+      "reviewed_hash": "8be52eb7e66af70492881c6e0a314d23f72914a1aa1258a8f132af271e30d423",
+      "judgment": "accept",
+      "basis": "自分へのねぎらいで聞き手にもなる照れを受ける。具体的成果や心理効果を作らず、任意の声の問いも成立。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001280",
+      "reviewed_hash": "b98ef14da378befec61b98593813f68f8a69e0a7170fbb54abbb38142dff4a0f",
+      "judgment": "accept",
+      "basis": "現行全欄とmetadataを再読。参考は未提示の必要性でなくその約束へ限定、style/relationshipも親子や養育者を確定しない。気持ちと明日の見込みを両立し、約束の正当性や実行を保証しないため採用。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reason": "Owner revisions independently reread full current fields and metadata",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001276",
+          "reviewed_hash": "f23a29266343e37f8b19efc1b1da5e35fd153002ed0f2c3c60674517b373e3d6",
+          "judgment": "accept",
+          "basis": "程度差を影響の有無と分け、全員への同程度や小さい場合のゼロへ変えない。例文の範囲内の38が適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001277",
+          "reviewed_hash": "530b7ee063f79ba0f65f4e8c634c90a7323205bd88cb7761377c17c80e2bb71b",
+          "judgment": "revise",
+          "basis": "一般の箱の案内が個別商品の店内限定を解除しない内容・参考は適合。特定店の二表示を適用する課題なのでknowledgeはprovided_knowledgeへ整合したい。",
+          "issues": [
+            "店の特定の表示二つを適用するためknowledge_dependencyをprovided_knowledgeへ。本文・参考は適合。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001278",
+          "reviewed_hash": "ea309a259de52b46b834e0c008f2be69a7785f98ac45c3d6e02c82fd29729fa4",
+          "judgment": "accept",
+          "basis": "数える集合の二候補を短く確かめ、実地道路を知るような案内をしない。出発前の状態を保ち、二つ目の誤計数を勝手に確定しない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001279",
+          "reviewed_hash": "8be52eb7e66af70492881c6e0a314d23f72914a1aa1258a8f132af271e30d423",
+          "judgment": "accept",
+          "basis": "自分へのねぎらいで聞き手にもなる照れを受ける。具体的成果や心理効果を作らず、任意の声の問いも成立。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001280",
+          "reviewed_hash": "815aede186a08815639b6615de88a7b24394afd5f42b56ef9877b906a7d530f5",
+          "judgment": "revise",
+          "basis": "感情の緩みと明日の約束を伝える見込みを分ける内容は適合。ただ参考の必要な約束は規則の必要性を未提示で肯定し、meta親子/養育者は子どもを叱った人から関係を限定するため最小修正を依頼。",
+          "issues": [
+            "参考の必要な約束をその約束等へ。meta親子の時間/養育者は公開の子どもを叱った人という範囲へ戻す。"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "823230143f57d4584577d126d2e66dd0f3c42ef94c1816ee9be218ace57c4184",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

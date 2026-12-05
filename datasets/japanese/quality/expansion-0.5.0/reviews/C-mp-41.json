@@ -1,0 +1,89 @@
+{
+  "batch_id": "C-mp-41",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000716",
+      "reviewed_hash": "53387a5ea1209aa697447c56d2538e04622492d9636a788f9deff7c801bd79bc",
+      "judgment": "accept",
+      "basis": "内容への異議と知覚上の困難を区別。Bにも音量が唯一原因とはしない参考があり、音量増加必ず充足という不当保証をしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000717",
+      "reviewed_hash": "e1d6d9a226b2f2d3ae1101015f4cf95c53ffac4c9810a5c3dd71b06975ec7363",
+      "judgment": "accept",
+      "basis": "お節介への懸念と親切だったかの確認を反映し、同じ保証回避だけでsameに潰さない。本人の援助を相手が実際どう受けたかを決めない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000718",
+      "reviewed_hash": "05073a1e94a31cbc833087cbd0130717f52c33b2889b6fe8f9034b080a60d626",
+      "judgment": "accept",
+      "basis": "上着不足へ共通場面を修正した両全文を再読。一肌の援助申し出と一枚の衣服提供がどちらも自然に関連する。Bの自然な提供含意を許し、脱衣・手渡し完了を強制しない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000718",
+          "reviewed_hash": "c57337376260c2dea80bcfb59b5ad3c351fe74e453717b1f9305df5abd68f608",
+          "judgment": "revise",
+          "basis": "語義対照自体は理解できるが、衣装係が足りないという人手不足の直後の一枚脱ごうは関連性が弱く、言い間違い/冗談を排し字義だけ要求する入力になりやすい。両側で自然に成立する共通文脈へ再設計が必要。",
+          "issues": [
+            "語義対照自体は理解できるが、衣装係が足りないという人手不足の直後の一枚脱ごうは関連性が弱く、言い間違い/冗談を排し字義だけ要求する入力になりやすい。両側で自然に成立する共通文脈へ再設計が必要。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[*].messages[0].content",
+              "value": "例：劇で使う上着が足りないと話したら、先輩が「私も一肌/一枚脱ごう」と言った。両応答が自然に関係する共通場面へ。採用時はBの衣装提供という自然な主読みも参考/metaへ反映。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000719",
+      "reviewed_hash": "f9813fbc84e6afcf0611ca7faa482a1d7e8804b630d8fc511aa1587c26062c12",
+      "judgment": "accept",
+      "basis": "両全文再読。適期と適期経過を元の一文へ戻す明示的訂正として25へ再見積り。参考は腐敗・安全性を加えず一文条件を満たす。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000719",
+          "reviewed_hash": "be300123d997225d3148f8ca0ebea9025581825797f1e55dc332cf21aa022d41",
+          "judgment": "revise",
+          "basis": "原文がそのまま公開され、要求は一文への復元で参考も原文とほぼ一致。意味保持は正しいが46は過大で25程度の直接訂正課題が妥当。",
+          "issues": [
+            "原文がそのまま公開され、要求は一文への復元で参考も原文とほぼ一致。意味保持は正しいが46は過大で25程度の直接訂正課題が妥当。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "value": 25
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "value": "元の発話がそのまま公開され、一文のメモへ戻す直接的な訂正。食べ頃/過ぎたの範囲を腐敗へ強めず復元すればよい。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000720",
+      "reviewed_hash": "d85247845ca49369e5d4be1d112280adafc53e78b07bcda073d60a8819e8c99b",
+      "judgment": "accept",
+      "basis": "話し込む/夢中になるという状態説明は同じ主意図。ついを意図的な退屈目的へ反転せず、相手の感情も確定しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "141729f0282c89e2aea62ac62186d8664a4a4732a44a33c1cda38e157d3e39f6",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

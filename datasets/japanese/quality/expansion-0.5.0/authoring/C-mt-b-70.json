@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-70",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001436",
+      "authored_hash": "3cc5934328cb2ca95b348056733e86f599876a344299f4dd79c1e1084f846118",
+      "topic": "コートの左右と固定された得点欄",
+      "purpose": "新しい得点を位置ではなくチームへ帰属させる",
+      "style": "係へ伝える短い指示",
+      "relationship": "架空の得点表示を確認する人",
+      "structure": "初期点→コート交換→板の基準→曖昧実況→白の更新→所持だけ→青の新得点→誤欄の訂正",
+      "difficulty_basis": "先に適用した白の更新を保持し、最後の青の得点をコート右という競合手掛かりに惑わされず固定左欄へ適用する。最終の三/二はまだ履歴で計算されていない。",
+      "author_self_check": "実在競技の得点ルールは使わず、一点という公開判定だけを使う。"
+    },
+    {
+      "id": "ja-conversation-mt-001437",
+      "authored_hash": "96d4d9fa95873edc958d3bee41ff2b533c3f5acac708d0bcfcadf8a9110bb006",
+      "topic": "楽しい交流から静かな時間への切替",
+      "purpose": "一人の安堵を交流への不満にしない",
+      "style": "穏やかな普通体",
+      "relationship": "休日の現在の感覚を共有する人",
+      "structure": "両方の楽しさ→誤解への疑問→途中の意向→送信済み返事は別→今の切替",
+      "difficulty_basis": "本人が両方をよかったと言う範囲を保ち、訂正文や対人問題の解決へ戻らない。",
+      "author_self_check": "友人の返信内容や本人の性格傾向は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001438",
+      "authored_hash": "a5a6aa0f11aa9990391eba45604a316385ebee9f06ec660cd0272fd89cd74eff",
+      "topic": "資料の不在と配布しない閲覧方法",
+      "purpose": "紙をやめた更新を情報そのものの欠如にしない",
+      "style": "来場者への二文の敬体",
+      "relationship": "展示の案内を修正する人",
+      "structure": "資料なし→紙なし→画面閲覧→操作不可→別案内の時間→二文",
+      "difficulty_basis": "配布とその場の閲覧を分け、画面があることから操作や持帰りを補わない。",
+      "author_self_check": "画面の大きさや資料の内容は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001439",
+      "authored_hash": "acdde74740025e12df0c3ad20f53d62343109a20dc4d5d001ef233a2d5c4fe7d",
+      "topic": "靴音の伴奏による観客のない徒歩公演",
+      "purpose": "外部評価なしの自己完結した気分を受ける",
+      "style": "軽い普通体",
+      "relationship": "歩行中の感覚を話す人",
+      "structure": "足音のリズム→得意げ→伴奏→公演の比喩",
+      "difficulty_basis": "見立てを実際の舞台や他者からの評価へ拡張せず、本人の楽しさに応じる。",
+      "author_self_check": "音源の再生や実際の通行人の調査を要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001440",
+      "authored_hash": "1cf3bbb30031a62bcf114bfa64a6cff572ab81e70ea6c799782821c798148dd1",
+      "topic": "誰の回答を待つのかを作業主体から示す",
+      "purpose": "担当という役名と回答元を混ぜない",
+      "style": "表の短い状態表示",
+      "relationship": "社内業務の担当者",
+      "structure": "曖昧担当者→メーカー回答→送信済み→社内の待機は別→状態欄",
+      "difficulty_basis": "複数の待つ関係を区別し、本人の視点の現在状態だけに絞る。",
+      "author_self_check": "未返信を拒否や放置と断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "5d74ff82a9844ba963d27b0cf40bb451f9f3aaca0368b71d330be60e1779aad3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,92 @@
+{
+  "batch_id": "C-mt-b-60",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001384",
+      "authored_hash": "304c052983957bed0a703186500d24edc5341eb2e480f4a2d2448f89bb358c76",
+      "topic": "貸借の経路と返してもらうの受取者",
+      "purpose": "所有者を返却の相手へ置き換えない",
+      "style": "学習者への関係の説明",
+      "relationship": "貸借表現を学ぶ話し手",
+      "structure": "貸す/借りる→受益語→返却先と所有→母/叔母/本人→所在→弟へ再貸出→返却と受益→贈与との差→現所持→説明文→誤った読みの検討",
+      "difficulty_basis": "原案の貸主・所有者・弟から本人への返却・現在所持は直前assistantで全て説明済み。最終負荷は新たな経路推論でなく、その既知関係を使って母への直接返却という読みを短く訂正することとして61へ評価する。",
+      "author_self_check": "家族間の了解は公開されており無断再貸出の是非を論じる課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001385",
+      "authored_hash": "b4525aaf312919085b0ef35b13e1b36a69e35a29d2f45efce5e5cbbe93ff1561",
+      "topic": "手帳の色でなく分類名を求める",
+      "purpose": "用途と曜日を混同せず最終出力を絞る",
+      "style": "名称だけの短答",
+      "relationship": "手帳を整理する人",
+      "structure": "色の相談→二分類へ縮小→色は本人→凡例名→曜日と用途→二語",
+      "difficulty_basis": "途中の色選びを続けず、仕事が平日だけという先入観も入れない。",
+      "author_self_check": "実際の予定や仕事の内容は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001386",
+      "authored_hash": "1a318ba08b07a6381b9a96e8fcd2766f7411156d2b6012147edc593edc3de06c",
+      "topic": "同姓の店員呼出に反応した買い物客",
+      "purpose": "名前への反射を所属や用件への参加と混同しない",
+      "style": "気軽な普通体",
+      "relationship": "買い物中の小話の相手",
+      "structure": "同姓の放送→買い物客の振向き→用件無関係→一瞬の参加の比喩",
+      "difficulty_basis": "姓の一致と呼出対象を分け、比喩的な参加を実行や従業員の身分へ変えない。",
+      "author_self_check": "本人や店員の実名、放送の用件は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001387",
+      "authored_hash": "4ede2dc4638d4a2a4b34f54d6e0efe2139e0635251c4687a75ac3d743593549a",
+      "topic": "発案と実例補足の帰属訂正",
+      "purpose": "一人への全部帰属を役割ごとの記録へ戻す",
+      "style": "記録係への短い敬体",
+      "relationship": "会議で説明した人",
+      "structure": "出所の誤説明→補足分→相手の切替→双方の寄与→訂正依頼",
+      "difficulty_basis": "発案者の功績を認めるために本人の実際の補足まで消さず、正しい工程別の帰属にする。",
+      "author_self_check": "資料の内容や佐藤の感情を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001388",
+      "authored_hash": "11edfd7d5dd85e1e89521927237a457194988f6e2c2e0adcaa36d3b149a6a951",
+      "topic": "軽い格好の解決後に残る足元の確認",
+      "purpose": "曖昧語を解決した後の未確定条件だけ尋ねる",
+      "style": "友人への短い一問",
+      "relationship": "片付けに参加予定の人",
+      "structure": "薄着仮説→後続で汚れ許容→服は自選→足元未知→一点確認",
+      "difficulty_basis": "言葉の意味を聞き直さず、本人が次に必要とした実用条件の範囲へ進む。",
+      "author_self_check": "実際の天気や安全装備の判断は求められていない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001384",
+      "before_hash": "00eddda8a3b4ac9029da7f113a516d10edc27f71f4280dbf2473c9436dd21d32",
+      "after_hash": "304c052983957bed0a703186500d24edc5341eb2e480f4a2d2448f89bb358c76",
+      "reason": "著者自己点検で、直前assistantが原案の全関係を解決済みなのに74を付けた過大評価を61へ訂正。本文の長さや人物数を難度根拠にしない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001386",
+      "before_hash": "e89530610eee1f7be95016efc2c2748fe49a2b4ca7cd97176577ee3262658325",
+      "after_hash": "1a318ba08b07a6381b9a96e8fcd2766f7411156d2b6012147edc593edc3de06c",
+      "reason": "著者自己点検で旧時計停止の存在感案が1373の外した指輪の不在で存在感が増す構造に寄ると判断し、同姓呼出への反射と役割の違いへ全面再著述。",
+      "comparison_id": "ja-conversation-mt-001373",
+      "comparison_hash": "d6f717967e885f0a9206f94c96395be5ddb0c10d9adfa61888bd73c4375d221d",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001387",
+      "before_hash": "cd438bf3a9b299758ca34640c8e481311832139e8fba5d80e29ca92784af58f6",
+      "after_hash": "4ede2dc4638d4a2a4b34f54d6e0efe2139e0635251c4687a75ac3d743593549a",
+      "reason": "独立peer指摘に従い会議が近接過去という未提示限定を先ほどから除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "88cbf19efe0f00932a3cb4a508b9bd0735f45ec196860e38d9a081fd84da4aa1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

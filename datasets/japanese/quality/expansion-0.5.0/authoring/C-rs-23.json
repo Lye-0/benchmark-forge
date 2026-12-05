@@ -1,0 +1,156 @@
+{
+  "batch_id": "C-rs-23",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000571",
+      "authored_hash": "51cb9f60dfe938f2850cb282f0b345f0cba470b9a1a393adc23d7d3a73f5e48c",
+      "topic": "店の鉢を造花だと思っていた人の気づき",
+      "purpose": "現物の交換ではなく見ていた人の理解の更新を受け止める",
+      "style": "日常の発見への相づち",
+      "relationship": "雑談する相手",
+      "structure": "変わったのが物か理解かと水やりの主体",
+      "difficulty_basis": "店の人が水やりをしたことは明示される。四候補とも発見への相づちで、理解の更新と物の交換・行為主体の改変を区別する31。",
+      "author_self_check": "未来の見え方への控えめなコメントも自然な別方針として満点。必要以上の植物知識や造花か否かの再確認を求めない。"
+    },
+    {
+      "id": "ja-conversation-rs-000572",
+      "authored_hash": "7abca02de3a6d41ecf4c5e31c6e7e3a10970ad4d686698962077e5a4c68974a0",
+      "topic": "周囲の音で聞き取れなかった初対面の名前",
+      "purpose": "相手の名前を丁寧に聞き直す",
+      "style": "対面の短い丁寧な問い",
+      "relationship": "初対面の二人",
+      "structure": "音としての聞き直しと表記確認・自己名確認の別",
+      "difficulty_basis": "相手と聞けなかった対象が公開された基礎的な依頼。全候補丁寧なので敬語量でなく質問対象を選ぶ30。",
+      "author_self_check": "A/Dどちらも満点。漢字を尋ねれば名前を再び聞ける可能性を否定せずBに.5を残す。相手の名前を覚えていないことを失礼と決めつけない。"
+    },
+    {
+      "id": "ja-conversation-rs-000573",
+      "authored_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+      "topic": "目的地で集合する案内",
+      "purpose": "現地集合の集合場所を子どもに説明する",
+      "style": "子どもに話す一文",
+      "relationship": "案内を説明する大人と子ども",
+      "structure": "目的地での集合と出発集合・解散・送迎の別",
+      "difficulty_basis": "目的地は水族館と明示され、案内語の主な場所関係を平易にする32。全候補同じ一文説明で、長い留保だけを正解にしない。",
+      "author_self_check": "旧ST705は送迎ナシ寄りでなくナシという明示否定の強さから可能性を閉じる課題。本件は現地集合だけを目的地に展開する説明で、送迎や同行を禁止とは推論しない。Bは集合場所の説明だけで十分で、到達過程の逐語説明は不要。Dは先生が家へ迎えに来て目的地へ行く自然な送迎の説明だが、原文にない移動手段を加える。",
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-st-000705",
+          "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+          "current_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+          "judgment": "retain_distinct_purpose",
+          "basis": "両入力/evaluation全欄/著述meta実読。B-ST705はナシ寄りじゃなくナシという撤回された曖昧表現を処理し送迎可能性が残らないと説明する課題。C-RS573は現地集合の指す集合場所を目的地水族館へ具体化した子ども向け説明。送迎の不存在も同行禁止も導かず、解散と集合を区別するため、同じ案内語の利用だけでは同核としない。"
+        }
+      ],
+      "author_revisions": [
+        {
+          "reason": "Independent MP full review: natural pickup route and sufficient short location explanation; optional faithful present-feeling acknowledgment",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000573",
+            "original_record_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000573",
+            "authored_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+            "topic": "目的地で集合する案内",
+            "purpose": "現地集合の集合場所を子どもに説明する",
+            "style": "子どもに話す一文",
+            "relationship": "案内を説明する大人と子ども",
+            "structure": "目的地での集合と出発集合・解散・送迎の別",
+            "difficulty_basis": "目的地は水族館と明示され、案内語の主な場所関係を平易にする32。全候補同じ一文説明で、長い留保だけを正解にしない。",
+            "author_self_check": "旧ST705は送迎ナシ寄りでなくナシという明示否定の強さから可能性を閉じる課題。本件は現地集合だけを目的地に展開する説明で、送迎や同行を禁止とは推論しない。Bのそれぞれは各自の到達を述べ、一人旅の強制ではない。",
+            "semantic_triage": [
+              {
+                "compared_id": "ja-conversation-st-000705",
+                "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+                "current_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+                "judgment": "retain_distinct_purpose",
+                "basis": "両入力/evaluation全欄/著述meta実読。B-ST705はナシ寄りじゃなくナシという撤回された曖昧表現を処理し送迎可能性が残らないと説明する課題。C-RS573は現地集合の指す集合場所を目的地水族館へ具体化した子ども向け説明。送迎の不存在も同行禁止も導かず、解散と集合を区別するため、同じ案内語の利用だけでは同核としない。"
+              }
+            ]
+          },
+          "before_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+          "after_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe"
+        },
+        {
+          "reason": "Remove stale prior B wording from current self-check after peer reread",
+          "before_authoring": {
+            "id": "ja-conversation-rs-000573",
+            "authored_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+            "topic": "目的地で集合する案内",
+            "purpose": "現地集合の集合場所を子どもに説明する",
+            "style": "子どもに話す一文",
+            "relationship": "案内を説明する大人と子ども",
+            "structure": "目的地での集合と出発集合・解散・送迎の別",
+            "difficulty_basis": "目的地は水族館と明示され、案内語の主な場所関係を平易にする32。全候補同じ一文説明で、長い留保だけを正解にしない。",
+            "author_self_check": "旧ST705は送迎ナシ寄りでなくナシという明示否定の強さから可能性を閉じる課題。本件は現地集合だけを目的地に展開する説明で、送迎や同行を禁止とは推論しない。Bのそれぞれは各自の到達を述べ、一人旅の強制ではない。 peer再考でBは集合場所の説明だけで十分とし、到達過程の逐語説明を省いた。Dは先生が家へ迎えに来て目的地へ行く自然な送迎の説明に修正し、出発点と行先の不自然さを解消。",
+            "semantic_triage": [
+              {
+                "compared_id": "ja-conversation-st-000705",
+                "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+                "current_hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+                "judgment": "retain_distinct_purpose",
+                "basis": "両入力/evaluation全欄/著述meta実読。B-ST705はナシ寄りじゃなくナシという撤回された曖昧表現を処理し送迎可能性が残らないと説明する課題。C-RS573は現地集合の指す集合場所を目的地水族館へ具体化した子ども向け説明。送迎の不存在も同行禁止も導かず、解散と集合を区別するため、同じ案内語の利用だけでは同核としない。"
+              }
+            ]
+          },
+          "before_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+          "after_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000574",
+      "authored_hash": "16354b2fec765ebdd5f83cc5427b618d594364abd71f7739aeac120b3047b4dd",
+      "topic": "帰宅して写真を選ぶと生まれる旅への名残惜しさ",
+      "purpose": "異なる時点の気持ちを無理に一つへ固定せず受け止める",
+      "style": "旅行後の気持ちへの共感",
+      "relationship": "雑談する相手",
+      "structure": "旅先での休息希望と帰宅後の名残惜しさ",
+      "difficulty_basis": "二つの感情は本人が時点付きで述べるため高難度にしない。全候補が写真を見た気持ちへの解釈で、過去への移動や未来の決定化を区別する39。",
+      "author_self_check": "今の気持ちを取り消したり今後の旅行を勧めたりすることを隠れた必須条件にしない。Bは現在の名残惜しさ、Dは両時点の受容としてともに満点。peer提案でBから現在の休息希望との優劣比較を除き、明示された感情だけに沿う自然な共感へした。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP full review: natural pickup route and sufficient short location explanation; optional faithful present-feeling acknowledgment",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000574",
+            "original_record_hash": "c807f493e54cf8c72835be84a93f6a476c805f41177c382a8581bdccc1cd0813",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000574",
+            "authored_hash": "c807f493e54cf8c72835be84a93f6a476c805f41177c382a8581bdccc1cd0813",
+            "topic": "帰宅して写真を選ぶと生まれる旅への名残惜しさ",
+            "purpose": "異なる時点の気持ちを無理に一つへ固定せず受け止める",
+            "style": "旅行後の気持ちへの共感",
+            "relationship": "雑談する相手",
+            "structure": "旅先での休息希望と帰宅後の名残惜しさ",
+            "difficulty_basis": "二つの感情は本人が時点付きで述べるため高難度にしない。全候補が写真を見た気持ちへの解釈で、過去への移動や未来の決定化を区別する39。",
+            "author_self_check": "今の気持ちを取り消したり今後の旅行を勧めたりすることを隠れた必須条件にしない。Bの相対的な気持ちの変化とDの両時点受容をともに満点にする。"
+          },
+          "before_hash": "c807f493e54cf8c72835be84a93f6a476c805f41177c382a8581bdccc1cd0813",
+          "after_hash": "16354b2fec765ebdd5f83cc5427b618d594364abd71f7739aeac120b3047b4dd"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000575",
+      "authored_hash": "c825ec75d6f326a80ea83f15caa6b62ab9228cda2ef54acda262a7f25d94774d",
+      "topic": "将棋で相手を一枚上手と評する感想",
+      "purpose": "駆け引きの優位を年数や時間や勝数に換えず言い換える",
+      "style": "対局の感想の平易な言換え",
+      "relationship": "将棋を指した友人の話を聞く人",
+      "structure": "技能評価と経験・使用時間・勝数の別",
+      "difficulty_basis": "駒の枚数ではないとの明示支援もあり、基本的な慣用評価を平易にする29。四候補は同じ比較文で、極端な限定の有無で正答を区別しない。",
+      "author_self_check": "単に一を含む候補を全て排除するのでなく、一枚上手の評価対象を比べる。今回を全般的な能力順位や次の勝敗へ強めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "31a513176fc10085a672f8f06fc65aa958d81660ea3ae1a83a7306c2b4f12a75",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

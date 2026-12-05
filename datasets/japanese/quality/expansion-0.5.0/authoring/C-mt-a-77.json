@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-77",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000987",
+      "authored_hash": "82789510364204758b87556c10dedd45ea84a364bc58e31424a01a425e1e909e",
+      "topic": "家庭内のなおすを具体的な収納行動へ適応",
+      "purpose": "方言を否定せず今回の指示を友達へ伝える",
+      "style": "友達への平易な返事",
+      "relationship": "家庭で使う言葉を説明する人",
+      "structure": "用法紹介→地域調査除外→はさみの誤読→元の箱の規則→場所確定→価値判断除外→行動説明",
+      "difficulty_basis": "語義と場所は終盤までに解決済みで、辞書的説明ではなく具体的な一行へまとめる最終負荷。",
+      "author_self_check": "地域や年代の知識は不要。本人の家での使い方としてのみ扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-000988",
+      "authored_hash": "0d1c1eeaa8ff4a55322b4af2ab82a73ffb4b6282b5c1dd402263bcf176d406ff",
+      "topic": "名札の条件付き貸与と冗談の一般化",
+      "purpose": "許可対象と使用条件だけを確認する",
+      "style": "一文の内容確認",
+      "relationship": "同僚に予備品を貸した人",
+      "structure": "対象の許可→名前入替条件→全部という冗談→意図の決めつけ除外→許可だけ確認",
+      "difficulty_basis": "二つの条件は明示されており、冗談の内容を許可へ取り込まず一文化する負荷。",
+      "author_self_check": "ロッカーの鍵の扱い、返却日、ケースの所有権移転は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000989",
+      "authored_hash": "76a66013bf990f07a474c1c1849a52a8c56566b722bb93dbe4ac4161cf0e9edc",
+      "topic": "明るくなったの物理的意味への訂正",
+      "purpose": "雰囲気への比喩的な誤読を撤回する",
+      "style": "軽い訂正を受ける口調",
+      "relationship": "弟の照明操作を話した人",
+      "structure": "物理的明示→人格への誤読→照明と再訂正",
+      "difficulty_basis": "比喩でないことは明示済み。余分な人物像を足さず修正する低負荷。",
+      "author_self_check": "つけたことから親切心や習慣を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000990",
+      "authored_hash": "dd3a660d81c15b73a9bc80e5ba6e2ead1eab8a78f0736ab953c43f077d373848",
+      "topic": "読んでいたと読了の区別を実際の進捗へ",
+      "purpose": "半分という既知の進捗を過不足なく伝える",
+      "style": "教師への一文報告",
+      "relationship": "読書の進み具合を伝える学習者",
+      "structure": "読了含意の質問→半分という実態→途中の不安→進捗報告",
+      "difficulty_basis": "語義の説明は解決済みで、実際の半分という情報を一文にする負荷。",
+      "author_self_check": "一冊の題名やページ数、読む速度の評価は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000991",
+      "authored_hash": "091e02a9c77bb2c0576746f7abb0ff4d95d60d03d7f2933622184d5a3f78ed21",
+      "topic": "購入者と使用者を説明する例だけの差替え",
+      "purpose": "旧説明を保持し別の購入使用関係だけを具体化する",
+      "style": "説明文へ挿入する例一文",
+      "relationship": "原稿の一部を直す人",
+      "structure": "例のみ変更→一般文維持→会社と社員→買取誤読除外→品名未決→差替えだけ出力",
+      "difficulty_basis": "関係は確認済みで、範囲外の説明や品名を入れず指定の例だけを書く最終負荷。",
+      "author_self_check": "社員への所有権移転や貸与契約など公開されていない法的関係は要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "43b1b0db4379bab8a96672495ea97cf223bc7bb291c2d7b1cb78fad288cfbbf9",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

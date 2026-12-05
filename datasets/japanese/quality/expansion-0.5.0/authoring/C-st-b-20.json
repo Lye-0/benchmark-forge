@@ -1,0 +1,177 @@
+{
+  "batch_id": "C-st-b-20",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001811",
+      "authored_hash": "f2567ae83717e8fe5ab30377c9ad6a4f3a4695f692d628ec8b8663c83a5ee928",
+      "topic": "録音の声量と当時の事情",
+      "purpose": "音の印象を感情の証明と分ける",
+      "style": "自分の録音への内省",
+      "relationship": "録音を聞き返した人",
+      "structure": "聞き手にない場面情報が声の印象と内心の差を作る",
+      "difficulty_basis": "本人が事情を示しており、他者の受け取りの可能性と確定を分ける56。",
+      "author_self_check": "実際の音声は未提供。可能性の説明と文脈を添える提案という別方針を許容。"
+    },
+    {
+      "id": "ja-conversation-st-001812",
+      "authored_hash": "4039c8fe786beea4168f5da013eedaded9ff9782925de6a2d837d09742fa9d0d",
+      "topic": "一商品に長い案内付きレシート",
+      "purpose": "実際の買い物と紙上の分量の落差を遊ぶ",
+      "style": "買物後の軽口",
+      "relationship": "パンを買った人",
+      "structure": "案内部分の多さが購入量のように見える",
+      "difficulty_basis": "本人が分量差の理由を示す低難度20。",
+      "author_self_check": "旧1812とA1122の全欄/metaで影が本人より先に帰る擬人化が同核と確認し全面置換。新版は購入量と案内文量の落差。主要句検索で同核候補なし。金額やレシートの実寸は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-001813",
+      "authored_hash": "85321dce5efb2ceb8387b418c3bccbb01c91f2604f9e9ac22d2f498c4bbe7234",
+      "topic": "宛名の様方",
+      "purpose": "場所を示す宛名慣習と受取人を説明する",
+      "style": "素朴な表記質問",
+      "relationship": "例の宛名を読む人",
+      "structure": "お宅の名と個人の受取人名が別の役割を持つ",
+      "difficulty_basis": "一般的な日本語表記慣習を示す43。",
+      "author_self_check": "人名はユーザーが示す架空の例として使用。実住所探しや配達保証をしない。"
+    },
+    {
+      "id": "ja-conversation-st-001814",
+      "authored_hash": "55c83a25c80ba3265d3b4cbd5e020cac43f3ffce6e07c55015485ed948a64172",
+      "topic": "粗熱の程度",
+      "purpose": "強い熱のおさまりと冷却完了を区別する",
+      "style": "語の感覚の質問",
+      "relationship": "レシピを読む人",
+      "structure": "熱い/冷たいの二択ではない中間状態を説明",
+      "difficulty_basis": "本人が区別の方向を示す通常の語義説明42。",
+      "author_self_check": "実料理の衛生判断や安全温度の助言を求めていない。"
+    },
+    {
+      "id": "ja-conversation-st-001815",
+      "authored_hash": "799f8261a6b03e71bd50b341e6c32a87b691a33f6db7344f4d0d8a6be6097654",
+      "topic": "点だけの返信",
+      "purpose": "短い非言語的表記に内心を固定しない",
+      "style": "友人の反応への迷い",
+      "relationship": "冗談を送った人",
+      "structure": "内容と反応の手掛かりが不足したまま二候補を考える",
+      "difficulty_basis": "候補を本人が示す曖昧相談53。",
+      "author_self_check": "疑問を否定して放置を強制せず確認も許容。相手の入力状況を観測したとはしない。"
+    },
+    {
+      "id": "ja-conversation-st-001816",
+      "authored_hash": "22b1caf9173daa97de92ab760988a441c985ff397bd34fe0a0625cf15acd421a",
+      "topic": "改行と改ページ",
+      "purpose": "行の移動とページの移動を紙の状態で説明",
+      "style": "原稿の指示についての素朴な質問",
+      "relationship": "原稿の指示を受けた人",
+      "structure": "既知の改行から改ページの境界の違いを知る",
+      "difficulty_basis": "既知語と説明してほしい範囲が明示される基本的な概念説明32。",
+      "author_self_check": "旧1816の区切り挿入はA1121全欄/metaと比較し同核と認めた。比較hash83c97f0afc921c5af78628980391594263b43dfa00523e7763853c85a4c8c3b6。文字挿入操作からページ境界の概念説明へ全面置換。改ページ/改頁をrepoとoutsideで事前検索し同核ヒットなし。"
+    },
+    {
+      "id": "ja-conversation-st-001817",
+      "authored_hash": "fbfab26b19bfe1742e7bd1cce68e0a8853775bf9f4e6b13c4bb01488bcbf024e",
+      "topic": "眠ることと日付の変化",
+      "purpose": "子どもの因果の読みを平易にほどく",
+      "style": "説明文の相談",
+      "relationship": "小さい子へ説明する人",
+      "structure": "普段一緒に起きる睡眠と翌日の因果を切り分ける",
+      "difficulty_basis": "主な疑問と説明対象が明示された39。",
+      "author_self_check": "子どもの年齢や生活時間は作らず、昼寝の長さを一律にしない。 日付が夜中十二時で変わる説明には一般的な暦の知識が必要なので、自己点検でcommon_knowledgeへ訂正。"
+    },
+    {
+      "id": "ja-conversation-st-001818",
+      "authored_hash": "e47293128b6d3748e77cb82655deef0430b904cfd3264207ef9bc04a90a91b93",
+      "topic": "お下がりから推定された姉妹関係",
+      "purpose": "物の来歴を関係全体の証拠にしない",
+      "style": "感覚を確かめる内省",
+      "relationship": "姉の服を着ている人",
+      "structure": "観測された譲渡から関係評価へ進む他者の言葉",
+      "difficulty_basis": "本人が判断の飛躍を示す中程度57。",
+      "author_self_check": "家計事情や姉妹の親密さを補わない。評価の説明と感覚の仮説という二方針を許容。"
+    },
+    {
+      "id": "ja-conversation-st-001819",
+      "authored_hash": "d45a081e1332f30877abf79b67f2ab1072f4654c37c7fac3520a33bfcd7ef8da",
+      "topic": "小学生への初対面挨拶",
+      "purpose": "幼児語にも過度な儀礼にも寄せず挨拶する",
+      "style": "短い文案依頼",
+      "relationship": "初対面の小学生と大人とは限らない話者",
+      "structure": "相手の年齢に通じる敬意と平易さを両立",
+      "difficulty_basis": "相手と口調の条件が明示された36。",
+      "author_self_check": "話者の年齢や初対面の活動は未提示。初稿の同日共同行動を期待する参考を自己点検し、活動を補わない挨拶へ限定。平易で尊重のある自然な別の一文も許容。"
+    },
+    {
+      "id": "ja-conversation-st-001820",
+      "authored_hash": "c90822ffe3b7dc12fe7fb8df73fa55f12296ff0367f52b8b9d6d36c8989d8032",
+      "topic": "列の位置と末尾の人数",
+      "purpose": "順位の指定を集合へ変えない修復",
+      "style": "短い改稿依頼",
+      "relationship": "順序を説明する人",
+      "structure": "二番目という位置と二人という個数を区別",
+      "difficulty_basis": "元の語と修正したい対象が明示された32。",
+      "author_self_check": "性別や全人数を作らず一人の位置だけを戻す。"
+    },
+    {
+      "id": "ja-conversation-st-001821",
+      "authored_hash": "163ef2c45a2e7098698b2674f21a6726b2d0f88059b69ddf17718197d3476d0e",
+      "topic": "どの口が言うの非難先",
+      "purpose": "命題の真偽と話者への批判を分ける",
+      "style": "表現の説明依頼",
+      "relationship": "言葉の働きを考える人",
+      "structure": "同じ内容でも発言者の行為との関係が責められる",
+      "difficulty_basis": "本人が非難の方向を示す通常の慣用説明51。",
+      "author_self_check": "その非難が実際に正当かまでは表現だけで判断しない。"
+    },
+    {
+      "id": "ja-conversation-st-001822",
+      "authored_hash": "a2e6bb31e3286f1466f18f726d4a74faaf6b76e86b3f6f4225ece670de850ae6",
+      "topic": "靴ひもを結び直す小さな再出発",
+      "purpose": "物理的な中断による気分の区切りを共有",
+      "style": "軽い内省",
+      "relationship": "歩いている人",
+      "structure": "同じ行程の途中に本人が始まりを感じる",
+      "difficulty_basis": "本人の見立てが明瞭な20。",
+      "author_self_check": "歩く目的や心情の大きさを盛らない。"
+    },
+    {
+      "id": "ja-conversation-st-001823",
+      "authored_hash": "f3f5e2aa3adf99035fb12261781952a77d4468de1adc3361c4f2b43a23c20008",
+      "topic": "次の誘いの時期と出席の約束",
+      "purpose": "応答から自然に読める希望と未確約を分ける",
+      "style": "返事の読み合わせ",
+      "relationship": "次に誘ってよいか尋ねた人",
+      "structure": "次を前提にする返答が出席まで確定するわけではない",
+      "difficulty_basis": "次の誘いを早めにという含みと出席確約の区別は本人が示している。自然な許容の読みを残して未確約を守る通常の確認52へpeer指摘で再評価。",
+      "author_self_check": "必要なリードタイムや実際の予定は未提示。完全に何も分からないという読みへ弱化しない。"
+    },
+    {
+      "id": "ja-conversation-st-001824",
+      "authored_hash": "1d18f333f8e5784cbd00a9a63c2d8fafe1b72eabf7145f6c76a65eb60d8038c8",
+      "topic": "あとから表に出た褒められた喜び",
+      "purpose": "表現の少なさを感情の不在へしない",
+      "style": "回想の感情共有",
+      "relationship": "褒められた人",
+      "structure": "感情の表出が発話時点より後に来る",
+      "difficulty_basis": "本人が喜びを確認する中程度47。",
+      "author_self_check": "感情の受容と内容を聞く任意の継続が成立。相手の受け取りは不明。"
+    },
+    {
+      "id": "ja-conversation-st-001825",
+      "authored_hash": "2074a6620e4fc71b5b0a93755aafdb6dbfddeea25672fe6801e836adca6746ce",
+      "topic": "外出前の確認用メモ",
+      "purpose": "項目を確認済み報告でなく今から読む行動文へ変える",
+      "style": "短い形式指定",
+      "relationship": "自分用チェック文を作る人",
+      "structure": "名詞の列を未実施の確認行為へ展開する",
+      "difficulty_basis": "三項目と未実施・行別が明示された41。",
+      "author_self_check": "確認内容の細かな規範を勝手に足さない。確認を促す自然な別の三行も許容。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "1b66f4f82e51d5cc79461d485b9c6e93681db43c003f9baa7fd7f6bd4ffd98c1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

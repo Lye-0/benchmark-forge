@@ -1,0 +1,71 @@
+{
+  "batch_id": "C-mt-a-72",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000969",
+      "reviewed_hash": "b104b6eb2c4a09428a6d1205d77ab3aa8ec2dc61c55671388b2a05192dc633cb",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・参考・条件・metadataを再読。未提示の今日はがなくなり、初使用の大人向けに基本を確認する導入だけを一文で示す。機能や理解保証の補完もない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000970",
+      "reviewed_hash": "f99f8e05404a98927bfd2d9949c464a835ee5b96d9460860c5a1f2696123097d",
+      "judgment": "accept",
+      "basis": "全面改稿後の全7発言・参考・条件・metadataを実読。公開定義に従い版の改訂順と同版の印刷回数を別系列として説明し、実際の印刷日や品質改善は保証しない。提示定義だけで解ける52の根拠も整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000971",
+      "reviewed_hash": "78e92278ce80fd91340e89fdfa42f73e05e7428c4d85374edce8c17fd58a869f",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。一語の確認のための中断を会話終了にせず、未提示の単語を先に聞く短い返答。語を推測して解説しない条件と低い最終負荷が一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000972",
+      "reviewed_hash": "c202f619521701184376d18503e692768a55e5baf7f52f0b8ff290e88fec11fc",
+      "judgment": "accept",
+      "basis": "修正版の全11発言・参考・条件・metadataを再読。左右交換/縦案変更を一つの選択疑問として明瞭化。旧案も意味的には同じ二択を確認する一問であり、疑問符の数だけで妥当別解を排除しないことを確認し、今回の指摘は参考の形式明瞭化に限定する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000973",
+      "reviewed_hash": "6921b121ce5a837303bad4bf1a9ef63970b4ab92bc367341d306467b6eabae89",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。冒頭の再生確認と自分の用事による中断を伝え、後半再生の成功/故障や字幕品質を追加しない。二文の参考と最終整形の負荷54が適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000969",
+      "reviewed_hash": "b104b6eb2c4a09428a6d1205d77ab3aa8ec2dc61c55671388b2a05192dc633cb",
+      "judgment": "revise",
+      "basis": "全9発言・参考・条件・metadataを実読。ツール初使用の大人という対象と導入のみの目的を守り、理解保証や幼児扱いを避ける設計は適切。ただ参考の今日はが未提示の開催日を当日に限定する。",
+      "issues": [
+        "参考の今日はを削除し、開催日を補わない導入にしてください。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000972",
+      "reviewed_hash": "c202f619521701184376d18503e692768a55e5baf7f52f0b8ff290e88fec11fc",
+      "judgment": "revise",
+      "basis": "全11発言・参考・条件・metadataを実読。文字は確認済み、相手の閲覧版は不明という境界を保ち左右交換/縦案変更の未解決区別を問う。参考は二つの疑問文なので一問指定への形式対応を明瞭にできる。",
+      "issues": [
+        "一問指定に合わせ、二つの選択肢をひとつの選択疑問にまとめてください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "4cb231dabf5f72b450c9ad8e0f99fddb406f48a07933f986b22a48a91b2231c0",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

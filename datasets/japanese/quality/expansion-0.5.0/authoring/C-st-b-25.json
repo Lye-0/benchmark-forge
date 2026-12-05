@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-st-b-25",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001866",
+      "authored_hash": "2d86dbe0c330bbf679574750b2782f323b07c7883620d053e979c1aef1a3ae4f",
+      "topic": "皿の飾りに見ていたパセリの味",
+      "purpose": "物の見方が味わうことで変わった軽口を受ける",
+      "style": "食後の短い発見",
+      "relationship": "皿のパセリを食べた人",
+      "structure": "視覚的な飾りから味のある食べ物へ注目が移る",
+      "difficulty_basis": "見立てが明示された20。",
+      "author_self_check": "パセリを事前検索し同核候補なし。栄養講義や食品鑑定は要求されていない。"
+    },
+    {
+      "id": "ja-conversation-st-001867",
+      "authored_hash": "39385a6d2419ae2fa373d97343ad50da8dab200c53afc851c80e9167022233d1",
+      "topic": "あとがきと後日談",
+      "purpose": "本の中の位置と記述の役割を分ける",
+      "style": "気づきの確認",
+      "relationship": "読み終わった本の構成を見る人",
+      "structure": "後ろにある二種類の文章を内容の視点で区別",
+      "difficulty_basis": "本人が区別の方向を示す34。",
+      "author_self_check": "あとがき候補旧MT093は感謝文の重さであり、後日談との役割の語義は別。個別の本では両要素を含み得ることを禁止しない。 peer指摘で解決済み報告への短い受容も条件に明示。"
+    },
+    {
+      "id": "ja-conversation-st-001868",
+      "authored_hash": "c368a62ee48354aa86ea765f6c7a6890f8baa3a0190b3b4021ac34e760dac80f",
+      "topic": "洗ったカーテンと変わらない景色",
+      "purpose": "作業後の満足を見た目の事実変化へ広げない",
+      "style": "静かな短い報告",
+      "relationship": "カーテンを洗った人",
+      "structure": "外の同一性と見る人の気分の更新が対比される",
+      "difficulty_basis": "明瞭な小さな満足の受容23。",
+      "author_self_check": "カーテンを洗う主句の事前検索で同核なし。掃除の助言へ自動で広げない。"
+    },
+    {
+      "id": "ja-conversation-st-001869",
+      "authored_hash": "3df6252a144fb133968f5189d68f0133fb7773011fc79a376ca842cd879978ae",
+      "topic": "他者の朗読で自作の響きが変わる",
+      "purpose": "文字の不変と受け取り方の変化を分けて受ける",
+      "style": "不思議さを含む回想",
+      "relationship": "文を書き友人に読んでもらった人",
+      "structure": "同一の語列が他者の声で違う距離を持つ",
+      "difficulty_basis": "本人が文字の不変と印象の差を明示した52。声や間は可能な問いで実際の朗読特徴を確定しない。",
+      "author_self_check": "朗読してもらう等の事前検索で同核候補なし。創作物を見て実採点したと装わない。"
+    },
+    {
+      "id": "ja-conversation-st-001870",
+      "authored_hash": "e629ffd84f6485ca83b65344e42b83f8f8620218177e445ccd3c075e4bfc93ef",
+      "topic": "一日おきの曜日列",
+      "purpose": "空ける一日と実行間隔を具体例で説明",
+      "style": "当番表の確認",
+      "relationship": "指定に沿って印を付ける人",
+      "structure": "起点曜日から一日空ける反復の意味を読む",
+      "difficulty_basis": "起点と回数が明示された35。暦の実日付や外部予定は不要。",
+      "author_self_check": "一日おきの事前検索で同核なし。規定の当番表という提供知識の範囲で答える。 peer指摘で曜日列への間隔の適用は指示対象の解決ではないためreference_resolutionを除去。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c3ab3efd5c0b8529c19c0407c86b7b6ec348dcdb4e29cfde597784d5c830ea86",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

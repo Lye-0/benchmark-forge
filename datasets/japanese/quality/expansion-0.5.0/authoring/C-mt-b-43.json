@@ -1,0 +1,131 @@
+{
+  "batch_id": "C-mt-b-43",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001296",
+      "authored_hash": "ef53b2b4e8f2b059c955bc1cd0ae0acfde9fdf3008ab82cea947acdf2baf04ba",
+      "topic": "移動後に引用する向こう",
+      "purpose": "現在の視点と過去の指示対象を分ける",
+      "style": "建物名のみ",
+      "relationship": "架空の町を歩く二人",
+      "structure": "両岸の配置→初期視点→渡橋→過去の指示の引用→現在視点との区別→対象",
+      "difficulty_basis": "向こうの意味を現在位置で上書きせず、引用された時点の指示対象を回復する。",
+      "author_self_check": "実際の地図へアクセスしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001297",
+      "authored_hash": "90b7a8bb8cf981458bb2c434f7b7f9a22762815226e1344c3b2f9a264ed01f61",
+      "topic": "彫刻の変形と見え方",
+      "purpose": "見かけの変化を物の運動へしない",
+      "style": "展示紹介の一文",
+      "relationship": "展示を紹介する人",
+      "structure": "形変化の説明→動き誤認→視点の例→素材留保→一文",
+      "difficulty_basis": "見えるという情報の確度を保ち、素材や機構へ飛躍しない。",
+      "author_self_check": "実物の視覚確認はしていない。"
+    },
+    {
+      "id": "ja-conversation-mt-001298",
+      "authored_hash": "29101fcc370801742cdfa1eebb9dbd597b6bd7ad696d7cf5692173bb3e2aa4f4",
+      "topic": "外箱と中身の開封状態",
+      "purpose": "未開封と未使用の対象を分けて記す",
+      "style": "状態の短い説明",
+      "relationship": "画材を譲ろうとする人",
+      "structure": "誤った未開封→未使用の区別→箱の目的→蓋の状態→評価語不要→状態だけ",
+      "difficulty_basis": "包装と内容物の状態を混ぜず、価値判断や未定条件を足さない。",
+      "author_self_check": "譲渡を実行するタスクではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001299",
+      "authored_hash": "2dafdd0b49df2db1ea7a327291d0506dd9b7c9f710ed75203b34822f00a79a97",
+      "topic": "一人の効果音で驚く",
+      "purpose": "音を出す役と受ける役の一致を笑う",
+      "style": "軽い普通体",
+      "relationship": "部屋の小話の相手",
+      "structure": "予想外の音量→自分の反応→映画の比喩",
+      "difficulty_basis": "外部の観客や破損を作らず、自己完結した小話に応じる。",
+      "author_self_check": "故障や聴覚の診断はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001300",
+      "authored_hash": "9c3c27c5606423e813214e88835c5e3cb33a83f7a5e48604e5a7a8161f484741",
+      "topic": "早くする対象から具体時刻へ",
+      "purpose": "解決した意味でなく残る値を確認",
+      "style": "先輩への丁寧な一問",
+      "relationship": "会議時刻を調整する人",
+      "structure": "速度の誤読→相談対象→長さ維持→開始へ限定→新時刻未提示→質問",
+      "difficulty_basis": "早いの対象を解決後、未提示の値を埋めず必要な一点だけ尋ねる。",
+      "author_self_check": "予定表を更新する依頼ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001301",
+      "authored_hash": "4ec58176a368e5c104bc2a8c16e9121163ebdc2b191c10db1a97cb18a6e63a39",
+      "topic": "撮影者を紹介する関係節",
+      "purpose": "所有ののと被写体の関係を明確にする",
+      "style": "人物紹介の一文",
+      "relationship": "友人を紹介する人",
+      "structure": "のの曖昧さ→被写体と撮影者→所有者省略→紹介対象→一文",
+      "difficulty_basis": "誰の紹介かを写真の説明へ変えず、撮影者と被写体を保つ。",
+      "author_self_check": "写真の撮影時期や場所は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001302",
+      "authored_hash": "b3f8968f71743e99cd1e5380fc3139025a06e3e3689f342f0d970920c8db9bae",
+      "topic": "靴音の返事",
+      "purpose": "本人の無言と物の音を重ねる冗談を受ける",
+      "style": "軽い普通体",
+      "relationship": "移動の小話の相手",
+      "structure": "歩行音→繰返し→呼んでない返事の比喩",
+      "difficulty_basis": "本当の会話相手を作らず、音の見立てに沿う。",
+      "author_self_check": "床材や靴の材質を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001303",
+      "authored_hash": "543b7e0712702a3025b2175c4908a8685e56b3bbffa3353df2e3febaca491a3d",
+      "topic": "異なる時間帯でのおやすみ",
+      "purpose": "相手への挨拶を自身の行動予定と分ける",
+      "style": "友達への短い普通体",
+      "relationship": "異なる時差で連絡する友人",
+      "structure": "時間帯の違い→相手へ合わせる→訂正不要→本人は起きる→挨拶",
+      "difficulty_basis": "時刻の非対称を誤り扱いせず、宛先の行動へ挨拶を向ける。",
+      "author_self_check": "国名や実際の時差計算は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001304",
+      "authored_hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8",
+      "topic": "未完成小説の読み返し",
+      "purpose": "制作の再開と保存した意味を分ける",
+      "style": "穏やかな普通体",
+      "relationship": "昔の文章を読む人",
+      "structure": "未完成の再読→意図の発見→再開なし→保存の肯定→無駄でない感覚",
+      "difficulty_basis": "作品の完成度を改善する課題へせず、現在の読み返しの経験を受ける。",
+      "author_self_check": "本文の筋や当時の事情を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001305",
+      "authored_hash": "5cdf1a94e798583d16484223609beed48165f4639c374cd3599c5073b093ddbc",
+      "topic": "聞いていないの責任含意を避ける",
+      "purpose": "記憶の不確かさを責任追及へ変えず現在値を尋ねる",
+      "style": "同僚への丁寧な一文",
+      "relationship": "会議時刻を確認する参加者",
+      "structure": "否定報告の含意→記憶と事実の区別→確認対象→元時刻→変更未確定→一文",
+      "difficulty_basis": "覚えていないことから通知なしへ飛躍せず、謝罪による失念の確定も避けて必要な時刻だけ聞く。",
+      "author_self_check": "会議を実際に変更する依頼ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001300",
+      "before_hash": "5676a6e0044fd328828de51d774f9396fde1c9d806cdf1d27cd5655bc7813451",
+      "after_hash": "9c3c27c5606423e813214e88835c5e3cb33a83f7a5e48604e5a7a8161f484741",
+      "reason": "独立peer指摘により未伝達を未決定へ強めた条件とmetadataを未提示へ限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "72d77b0a1a32037c524f4e35fa27af5b4e276e95775c7acf49cedd4667288ce4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-61",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000921",
+      "authored_hash": "c724953faa8d8baa12964fad9512fd3e6686ecb3d81beff83a8150a0e34410a9",
+      "topic": "確認済みの対象を計算過程に限定する",
+      "purpose": "氏名掲載許可を資料全体の保証へ広げない",
+      "style": "資料の簡潔な注記",
+      "relationship": "共同資料の作成者",
+      "structure": "確認済み案→数字の範囲→計算とデータ→文章未完→名前許可→限定注記",
+      "difficulty_basis": "合計の足し算だけを確認し名前の掲載は了承済みという範囲は固定会話で解決済み。最終は確認した範囲を短い注記へ限定する整形負荷として評価する。",
+      "author_self_check": "田中の職位や計算結果の値を補わない。未確認箇所の列挙を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000922",
+      "authored_hash": "08db52eb20e06da5bda537cb6f7866e1a3da08a709f3673ae162988395587a4a",
+      "topic": "叔父さんのはの宛先と投函段階",
+      "purpose": "省略された物と関係を解き到着を補わない",
+      "style": "家族用の短い記録",
+      "relationship": "母の連絡を整理する人",
+      "structure": "外出の誤読→年賀状の話題→宛先確認→出すの意味→到着留保→記録",
+      "difficulty_basis": "のが作者でなく宛先を示す確認済みの関係を保ち、出したの動作を投函の完了にとどめる。",
+      "author_self_check": "年賀状の本文や投函時刻、叔父の住所は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000923",
+      "authored_hash": "db199ecbabf21ce3dde149fb69a01c2027fe89ef98a6a100d3b497ed133a4d3d",
+      "topic": "十年ぶりの主体を祭りから本人へ戻す",
+      "purpose": "出来事の頻度と本人の訪問間隔を分ける",
+      "style": "写真に添える短文",
+      "relationship": "久しぶりに祭りへ寄った本人",
+      "structure": "開催間隔の誤読→本人の最終訪問→立寄りの範囲→帰省との区別→一言",
+      "difficulty_basis": "何の十年ぶりかを明示しつつ、訂正のために開催状況や滞在範囲を新しく作らない。",
+      "author_self_check": "本人にはの一参考と訪問動詞の別参考を許容し、固定語句一致は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000924",
+      "authored_hash": "19f4d6e4734bb1b84a894f06b42f9f2ff6d9b3ff5526cfdc882e66e42527687a",
+      "topic": "透明傘の雨粒を眺める観察席",
+      "purpose": "比喩の水族館を実際の生物や訪問へしない",
+      "style": "軽い普通体",
+      "relationship": "雨の移動の小話の相手",
+      "structure": "透明傘→流れる雨粒→見学→魚なしの水族館",
+      "difficulty_basis": "雨への愚痴や対策相談に変えず、本人が楽しむ観察の見立てを受ける。",
+      "author_self_check": "実際の降水量や雨粒の科学的説明は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000925",
+      "authored_hash": "2f6f06da71a2a967deac11398f24dad27362b58718d85f5edf68bf7f92548d23",
+      "topic": "声だけという旧指示から全音声の別版へ",
+      "purpose": "音の選別と映像の除去を分け元ファイルを保持する",
+      "style": "担当者向けの一文指示",
+      "relationship": "編集依頼のメモを直す人",
+      "structure": "声だけの誤読→全音声→別版→元保持→形式は別→一文",
+      "difficulty_basis": "残すの対象を声の種類ではなく音声全体へ更新し、別版作成を元の破棄へ変えない。",
+      "author_self_check": "実際のファイル操作を実行したとは述べず、未決定の形式名を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000921",
+      "before_hash": "c168dfe05bd9fe0079c87fee823e1d6ef27469e19f7851a85af5176e24e90b7e",
+      "after_hash": "c724953faa8d8baa12964fad9512fd3e6686ecb3d81beff83a8150a0e34410a9",
+      "reason": "著者自己点検：合計の足し算だけを確認し名前の掲載は了承済みという範囲は固定会話で解決済み。最終は確認した範囲を短い注記へ限定する整形負荷として評価する。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3c3031b85668cd6ba6b1eef99234406aa54fadd5aa34bbfd15f159dd55a76599",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

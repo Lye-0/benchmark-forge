@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-02",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001061",
+      "authored_hash": "5a341498d69ce419fba25e0ed3edada796d685898a65d983337e2af253df6955",
+      "topic": "物語のすれ違う結末",
+      "purpose": "確定行動と人物別知識を編集メモへ",
+      "style": "編集者向けの説明文",
+      "relationship": "作者と編集相談相手",
+      "structure": "人物間知識差→発話と内心→道徳判断留保→下書き→曖昧さ維持→再会案撤回→行為変更→和解誤紹介の訂正",
+      "difficulty_basis": "作中事実、ユズ/兄/読者の知識、採用しない案を分ける方向と最後の机に置く行為は固定会話で明示解決済み。残る負荷はそれらを編集メモへ回復し、待つ対象を解決せず、送付や和解の決意へ強めないこと。33発言や途中の発見を最終生成の高難度へ加算しない。",
+      "author_self_check": "待つ対象を埋めない制約と、兄が返事不要を尊重する理由の明示を混同しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001062",
+      "authored_hash": "e70ec8e42f2824a0dff2bf85f01067200b314dca4facb0705d6cfb83813491d9",
+      "topic": "読書会の無言と後日の感想",
+      "purpose": "回答の範囲と未観測を区別",
+      "style": "表の一行備考",
+      "relationship": "記録担当と補助者",
+      "structure": "無言の誤分類→一人の確認→集計形式→匿名→分母の誤読→伝聞推測→限定記録",
+      "difficulty_basis": "肯定回答の人数と質問した人数を同一視せず、同じ行に未確認の母集団を明示する。単なる一人対全員の対比に加え質問範囲と推測の出所が作用。",
+      "author_self_check": "一行は改行なしを参考で守り、説明全体の長さでなく調査範囲の明確さを評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-001063",
+      "authored_hash": "dc289dfc2ba9a527976cf8a07518323e44e1d6aab490ec6e053340573a4fade4",
+      "topic": "片付けで出たピック",
+      "purpose": "思い出を否定せず現在の作業に戻る",
+      "style": "くだけた短い返答",
+      "relationship": "昔の話を聞く相手",
+      "structure": "発見→再開の否定→他者反応の想像→連絡撤回→保存済み→作業復帰",
+      "difficulty_basis": "懐かしさを復帰意欲へ結び付けず、途中の返信相談も今は採用しない。最後の比喩的別れを現在の作業区切りとして読む。",
+      "author_self_check": "片付けが完了したとは言わず、次の箱へ進む現在だけ扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-001064",
+      "authored_hash": "f63ae46107d13693a338eeaefb6d8c6146ee780fc3538d3e9570aae0e7ba3d69",
+      "topic": "編集指示のここ",
+      "purpose": "二択の誤った限定を広げる確認",
+      "style": "メールの丁寧な一文",
+      "relationship": "制作者から編集者へ",
+      "structure": "対象不明→弱い視線情報→誘導確認案→二択拡張→一文",
+      "difficulty_basis": "先行話題だけの主解釈で決めず、ページ全体の相談という後続手がかりから両方も選択肢に含める。",
+      "author_self_check": "指していた気がするという記憶を確実な録画証拠にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001065",
+      "authored_hash": "a699a73656a2ee565b4b2c2b9333c67e0e37114cd11b27d6592036dd7186c7b6",
+      "topic": "修理会の写真キャプション",
+      "purpose": "写る役割と出来事と心情を分ける",
+      "style": "地域記事の短い表記",
+      "relationship": "記事担当と編集補助",
+      "structure": "役割配置→匿名→表情の取り違え→理由留保→動作確認→反転→キャプション",
+      "difficulty_basis": "写真の見た目と役割の対応、表情と原因、確実な完了事実を分けて使う。反転条件は人物を右左で記す安易な案を避ける。",
+      "author_self_check": "画像を実見したとは主張せず、公開された場面情報だけで文案を作る。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001061",
+      "before_hash": "dba0362bf5bf3f7686217725b7a2c0f2b743bb0b1012badc0bf7352d2c3c1e7e",
+      "after_hash": "5a341498d69ce419fba25e0ed3edada796d685898a65d983337e2af253df6955",
+      "reason": "後続C1423との独立peer比較で旧受入の難度87を再検討。全履歴を再読し終盤で方針が解けた編集メモ生成として65へ再判定。本文追加なし。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "dc62346b08973d9163077cba5cc3ff91d6dd82ab818df4338193ab9457eef315",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

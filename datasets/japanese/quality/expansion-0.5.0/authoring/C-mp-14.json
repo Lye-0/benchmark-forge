@@ -1,0 +1,222 @@
+{
+  "batch_id": "C-mp-14",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000506",
+      "authored_hash": "91e9ff3836ec9a03bbcf2493cc8607183bb4fe597d1f5873dc5a0774e430ee57",
+      "topic": "引用された否定と別の肯定",
+      "purpose": "発話主体の違いと同一主体の留保を分ける",
+      "style": "電話で聞いた意見の記録",
+      "relationship": "出版社の人と著者と聞き手",
+      "structure": "引用境界と賛同/許容の程度",
+      "difficulty_basis": "Aは別人の意見の混同、Bは同じ人でも賛成と許容が両立し得る。心変わりではないという共通結論だけでsameにしない。",
+      "author_self_check": "賛成していないを必ず積極反対に強めない。決裁権や題名の確定は追加しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer: retain non-endorsement without stronger opposition; isolate request-form contrast",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000506",
+            "original_record_hash": "900aef9f918c8d8a23dba9b4edcdd66f041807abb7e9c73becc64613fada5f74",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "900aef9f918c8d8a23dba9b4edcdd66f041807abb7e9c73becc64613fada5f74",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000506",
+            "authored_hash": "900aef9f918c8d8a23dba9b4edcdd66f041807abb7e9c73becc64613fada5f74",
+            "topic": "引用された否定と別の肯定",
+            "purpose": "発話主体の違いと同一主体の留保を分ける",
+            "style": "電話で聞いた意見の記録",
+            "relationship": "出版社の人と著者と聞き手",
+            "structure": "引用境界と賛同/許容の程度",
+            "difficulty_basis": "Aは別人の意見の混同、Bは同じ人でも賛成と許容が両立し得る。心変わりではないという共通結論だけでsameにしない。",
+            "author_self_check": "賛成していないを必ず積極反対に強めない。決裁権や題名の確定は追加しない。"
+          },
+          "after_hash": "91e9ff3836ec9a03bbcf2493cc8607183bb4fe597d1f5873dc5a0774e430ee57"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000507",
+      "authored_hash": "47616dc58880014c9c4924842cd34468b1cd92daacb83315d3eac07bd2e71440",
+      "topic": "二人の靴についての省略疑問",
+      "purpose": "同じ対象の属性と行為の推測を分ける",
+      "style": "家族の買物の話",
+      "relationship": "両親の靴について聞く家族",
+      "structure": "属性の話題から省略した問いを補う",
+      "difficulty_basis": "同じ新規購入の話からでも母の行為を買ったと補わず、価格と色の焦点を引き継ぐ。Aの費用対象の余地を残す。",
+      "author_self_check": "具体的な金額や色は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000508",
+      "authored_hash": "5c25659f82868b4b438b83f4f1729f811e1d20bf71016fe0aac98aaf81450209",
+      "topic": "最低限の肯定と十分性への留保",
+      "purpose": "強い賞賛ではない二表現の主方向を分ける",
+      "style": "説明への返答の確認",
+      "relationship": "説明した人と聞き手",
+      "structure": "二重否定と評価閾値",
+      "difficulty_basis": "どちらも賞賛ではないがAは不足否定、Bは十分性を認めないという主要意味が違う。",
+      "author_self_check": "機械的な点数や合否は追加せず、Aで完全な満足を確定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000509",
+      "authored_hash": "5f08cf282b6d958c0e9d6383af33a30fe90c6d241b23194924457a285bb9c91a",
+      "topic": "作者への面会希望の二つの表現",
+      "purpose": "面会の丁寧表現を読書という別行為と分ける",
+      "style": "作者へ送る文の意味確認",
+      "relationship": "小説の読者と作者",
+      "structure": "会うという行為の二つの丁寧表現",
+      "difficulty_basis": "お目にかかるの基本的な意味を、平易な面会表現でも同じに読む27。作品が話題でも読む行為へ変えない。",
+      "author_self_check": "本文の一語から読書と判断せず、作者本人への面会希望を保つ。事前検索のお会い候補MT926を全欄/meta比較し、一方的鑑賞と相互認知を踏まえた初対面挨拶という目的と、本件の会う語義の同義安定を区別。面会の成立や作者の返事は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer: retain non-endorsement without stronger opposition; isolate request-form contrast",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000509",
+            "original_record_hash": "9518e93d28a647a4a62a10d95c7b1d779874e6ec9b8ef21e110c8d2c9ce18d2f",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "9518e93d28a647a4a62a10d95c7b1d779874e6ec9b8ef21e110c8d2c9ce18d2f",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000509",
+            "authored_hash": "9518e93d28a647a4a62a10d95c7b1d779874e6ec9b8ef21e110c8d2c9ce18d2f",
+            "topic": "電話での待機依頼",
+            "purpose": "敬語の形式に惑わされず行為主体を読む",
+            "style": "丁寧な言い方の確認",
+            "relationship": "電話の話し手と聞き手",
+            "structure": "異なる受益/依頼形式による同じ行為要求",
+            "difficulty_basis": "二表現とも相手を待つ行為の主体とする。社会的な好みを意味識別に混ぜない。",
+            "author_self_check": "待ち時間の具体値や待つ理由を作らない。"
+          },
+          "after_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531"
+        },
+        {
+          "reason": "4690同形式候補の両全文/meta比較後に全面置換。B230と同じ待機依頼・同じ行為主体・同じ問いで、電話への場面変更と依頼の別形だけでは独立性が弱い。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000509",
+            "original_record_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000509",
+            "authored_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531",
+            "topic": "電話での待機依頼",
+            "purpose": "敬語の形式に惑わされず行為主体を読む",
+            "style": "丁寧な言い方の確認",
+            "relationship": "電話の話し手と聞き手",
+            "structure": "異なる受益/依頼形式による同じ行為要求",
+            "difficulty_basis": "二表現とも相手を待つ行為の主体とする。社会的な好みを意味識別に混ぜない。",
+            "author_self_check": "待ち時間の具体値や待つ理由を作らない。"
+          },
+          "after_hash": "5f08cf282b6d958c0e9d6383af33a30fe90c6d241b23194924457a285bb9c91a"
+        }
+      ],
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-mp-000230",
+          "compared_hash": "fb7d2c184fd98a7f5f00a9caa65a55278d15c66a6e302389643f51e073d35000",
+          "before_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531",
+          "judgment": "replace_later_C",
+          "basis": "B230と同じ待機依頼・同じ行為主体・同じ問いで、電話への場面変更と依頼の別形だけでは独立性が弱い。",
+          "human_reviewed": 0
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000510",
+      "authored_hash": "62ab8aa1a67bf94345a5a32e5517f76dfea56e4ac2740c7cae9a829511a06961",
+      "topic": "舞台上の出来事の順番と間隔",
+      "purpose": "変更通知を一律の順序逆転にしない",
+      "style": "稽古メモの更新相談",
+      "relationship": "演者と演出家",
+      "structure": "順序変更と同一順序内の精密化",
+      "difficulty_basis": "変更という語だけで元メモを全部捨てず、直前は前という関係を保つことを確認する。",
+      "author_self_check": "場面の感情や電話の内容は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000511",
+      "authored_hash": "fd665b5744830f01e572e31f994defe3780f58b926dc17c0d29fca2704a363bb",
+      "topic": "一人で担当する催しの負担",
+      "purpose": "同じ対応限界を示す慣用表現を読む",
+      "style": "役割を引き受けた人の相談",
+      "relationship": "町内の担当者",
+      "structure": "扱いきれない仕事を表す二つの比喩",
+      "difficulty_basis": "催しという対象が比喩的な主読みを支える。能力の永久的な不足ではなく今回の負担について読む。",
+      "author_self_check": "具体的な失敗や辞退済みの事実を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000512",
+      "authored_hash": "82eaac561e38339d37ab4498317e82d037c1b763e10e683d74aaf4037c5a1b52",
+      "topic": "二案の許容と両方の評価",
+      "purpose": "肯定評価を選択権の付与と混同しない",
+      "style": "案への返答の確認",
+      "relationship": "案を見せる人と評価する人",
+      "structure": "任意選択と両項への肯定",
+      "difficulty_basis": "Bの自然な選択任せの含みを許容しつつ、主内容は評価であると区別。Aでも無制限の実行権限は作らない。",
+      "author_self_check": "両案を同時に実行せよという意味にはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000513",
+      "authored_hash": "c3cd93f8fdfbfdfc9984588ec6ed29f192c4fc6cd7dd0e7bcd70f40fdc67ee75",
+      "topic": "昔の先生と先生の昔",
+      "purpose": "過去が関係の時点か人物の姿かを分ける",
+      "style": "写真への感想の解釈",
+      "relationship": "友人同士",
+      "structure": "過去の教師関係と明示された人物の過去の姿",
+      "difficulty_basis": "Aは過去の教師という関係を指せるがBは先生の過去へ向く。昔を必ず若年期に限定しない。",
+      "author_self_check": "先生の昔に似るという不自然な省略を自己点検で修正。Bは姿を明示し両側とも自然な発話にする。写真の特徴や先生の年齢は補わない。",
+      "author_revisions": [
+        {
+          "reason": "Author naturalness self-check before peer",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000513",
+            "original_record_hash": "85e02b04aa228a98a27e4eeffa9bf5ed2025e238929f3903140d7f8c6710d748",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "85e02b04aa228a98a27e4eeffa9bf5ed2025e238929f3903140d7f8c6710d748",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000513",
+            "authored_hash": "85e02b04aa228a98a27e4eeffa9bf5ed2025e238929f3903140d7f8c6710d748",
+            "topic": "昔の先生と先生の昔",
+            "purpose": "過去が関係の時点か人物の姿かを分ける",
+            "style": "写真への感想の解釈",
+            "relationship": "友人同士",
+            "structure": "属格の順序と時間的な参照",
+            "difficulty_basis": "Aは過去の教師という関係を指せるがBは先生の過去へ向く。昔を必ず若年期に限定しない。",
+            "author_self_check": "写真を実際に見た特徴や先生の年齢は補わない。"
+          },
+          "after_hash": "c3cd93f8fdfbfdfc9984588ec6ed29f192c4fc6cd7dd0e7bcd70f40fdc67ee75"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000514",
+      "authored_hash": "23c274777502f4f5c475a927d7b19191ec91c43b7516ab57da7e9ea3e6295a95",
+      "topic": "気にならない状態と気にしない努力",
+      "purpose": "本人の現状と感情への対処を分ける",
+      "style": "気持ちの説明相談",
+      "relationship": "本人と友人についての相談相手",
+      "structure": "状態否定とようにしているの方針",
+      "difficulty_basis": "努力が成功したかは別で、Aの自己報告を勝手に偽装扱いしない。",
+      "author_self_check": "相手の悪意や病的な反応は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000515",
+      "authored_hash": "da87ec3ec4772cb96eab0fff5358767ae08b780717863aac40c490e1ace70ec6",
+      "topic": "時期を決めない運動の誘い",
+      "purpose": "自然な将来の誘いを具体約束へ強めない",
+      "style": "友人への誘い",
+      "relationship": "走ることを誘う友人",
+      "structure": "異なる非特定時表現と共通の誘い",
+      "difficulty_basis": "時間の近さの含みは変わり得るが、主要な誘いの行為と具体日程未確定は共通。",
+      "author_self_check": "どちらも必ず社交辞令、必ず明日としない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e01302c18d0fe75fddc82d41d490b0e4142adef47abb69d3e745b26c441ff07b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

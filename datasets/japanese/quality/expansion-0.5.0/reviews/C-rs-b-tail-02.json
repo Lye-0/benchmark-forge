@@ -1,0 +1,97 @@
+{
+  "batch_id": "C-rs-b-tail-02",
+  "author": "audit_st_b RS tail",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public fields, all scores/reasons and current metadata read independently; no empirical or surface gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000711",
+      "reviewed_hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全候補/全採点理由/current meta全文再読。Cの了承依頼から不手際認定/謝罪への主機能変更を.25とする修正を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000711",
+          "reviewed_hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "judgment": "revise",
+          "basis": "全公開欄/全採点理由/current meta全文実読。Bは事情をくんで気を悪くしない了承機能を正確に示し、A客非難0/D取り寄せ約束.25も妥当。Cは配慮という周辺一致があっても不手際の認定と謝罪という別の中心発話機能へ変えており.5過大、.25を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 0.25,
+              "basis": "不手際認定/謝罪への中心発話行為改変。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000712",
+      "reviewed_hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全候補/全採点理由/current meta全文再読。Aの内容変更量から旧誤り量への主質問への誤推定を.25とする修正を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000712",
+          "reviewed_hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "judgment": "revise",
+          "basis": "全公開欄/全採点理由/current meta全文実読。Cは改訂が内容に手を入れることを示し旧版の誤り量不明を保つ。B訂正のみ限定/D再印刷は.25。Aも内容改めの語義一致はあるが、主質問の誤り量の推定へ誤答し.5は過大、.25を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.a",
+              "proposed_value": 0.25,
+              "basis": "内容変更の一致だけで主質問の旧誤り量の誤推定を軽く扱わない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000713",
+      "reviewed_hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全候補/全採点理由/current meta全文再読。B主順序反転.25を支持。旧Dの比喩を事実断定と過罰せず、新Dを本人が追いかけたという明確な未提示行為へ再設計した点を確認。風で戻った公開事実との違い.25は妥当で、A/Cの自然な遊びを保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000713",
+          "reviewed_hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "judgment": "revise",
+          "basis": "全公開欄/全採点理由/current meta全文実読。A/Cは見送る→戻るという公開順を自然な遊びで受ける。Bは再会→見送るへ中心順序を変えるので.25を提案。Dのみたいは実際破裂の主張とは限らず、失われたと思うものとの再会の比喩として成立する余地がある。.5で未提示破裂の事実創作と固定するのは狭く、比喩1の許容か明確な別出来事への改稿を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed_value": 0.25,
+              "basis": "主出来事順序反転。"
+            },
+            {
+              "field": "input.options.d / evaluation.option_scores.d",
+              "proposal": "比喩として自然な読みを1で許容するか、実際破裂から別の泡を新しく吹いた等の明確な未提示行動の誤読へ改稿。",
+              "basis": "みたいによる仮想的な見立てを実際の破裂事実の断定と固定しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000714",
+      "reviewed_hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+      "judgment": "accept",
+      "basis": "全公開欄/全採点理由/current meta全文実読。Bは可決予測と条件付き協力を分け、賛否を断定しない。A反対→賛成への二段立場変更.25、C薄い可決見通しと協力を保持しつつ賛成を補う.5、D賛否未表明を保持するが協力申し出を消す.5は複数の整理対象の実質的な保持/欠落を表す。二つの応酬を統合する63を暫定仮説として支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000715",
+      "reviewed_hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+      "judgment": "accept",
+      "basis": "全公開欄/全採点理由/current meta全文実読。Aの両感覚受容とCの任意の負担小提案はどちらも目的に沿う自然な返事。B快諾から負担小と断定、D相手困惑と本人の故意無視を創作する.25を支持。提案/感情反映の形式だけで正誤を分けない構成。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "76a001a44fa09a7aa0fd97946af38a18cc0c44184caa5ded940c5b4f2c6398df",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,89 @@
+{
+  "batch_id": "C-rs-24",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_rs",
+  "human_reviewed": 0,
+  "scope": "5 full records and all current metadata read; 543, B-MP183, MT814/489/924 also fully compared where relevant. Surface gate is separate.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000576",
+      "reviewed_hash": "f27f126fdbe244ea893a64dcb5bf16b26894c3c759796e663dd52ecaeb20c2e0",
+      "judgment": "accept",
+      "basis": "全公開入力・全候補・全得点/理由・current metadataを独立全文実読。本人が撤回した本文移動へ戻さず、駅からという確認済みの範囲を残すbの見出しが1。a自宅まで全経路/c駅前の雨宿り/d館内の移動へ対象を変えるので.25。全て短い見出しで説明量の差を正誤にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000577",
+      "reviewed_hash": "b1a1e009f77b597688403a06a283fba78b45954d1a5557de6470c212a5c085f6",
+      "judgment": "accept",
+      "basis": "全公開入力・全候補・全得点/理由・current metadataを独立全文実読。aが語から掲載箇所へ探す索引の機能を表す。b既存目次/c要約/d引用出典一覧は各自然な別の編集作業なので.25。全候補が対応表を作る同じ行為の粒度。五十音順や用語実例を隠れ必須にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000578",
+      "reviewed_hash": "4925bd94ef6b80941075a83b20ce0bff194a0e10961aab2487e21cab5579bd1f",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全点数理由・current metadataを独立全文fresh再読。本人が確認したい二択を既に明示する現在の入力に合わせた28と具体的な根拠を確認。b/dの長短いずれも十分な質問として1、a時期/c紹介者へのすり替え.25は保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000578",
+          "reviewed_hash": "5a2f7f64eb3d37c75e25c0353fefade127d5cd3962527cd49f1faf4815f6de4f",
+          "judgment": "revise",
+          "basis": "全公開入力・全候補・全得点/理由・current metadataを独立全文実読。b/dが本人の求める各人か全体かの選出単位を正確に確認し1。a決定時期/c紹介する行為者へずれるので.25。意味は妥当だが、質問したい二択が本人によってそのまま明示され短いDへ直接変換できるので暫定40より28を提案。",
+          "issues": [
+            {
+              "field": "target_difficulty and authoring.difficulty_basis",
+              "issue": "公開入力が確認したい二通りをそのまま指定しDの直接的な質問化で足りる。",
+              "proposed_value": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000579",
+      "reviewed_hash": "f5e7ea29067164057b817c6febfa11cd75c895fd2f30f025e6f007d3be751a9d",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全点数理由・current metadataを独立全文fresh再読。全置換した本人の気分転換依頼をfresh実読。a/dは軽い空想二択の正当な別案で1、共感前置きを隠れ必須にしない。b/cは二択形式を保っても説明しない現在の希望に反して事情を尋ねるので.25。全候補同じ問いの行為/粒度で、旧543の質より完遂のねぎらいと別目的。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-rs-000543",
+        "compared_hash": "fe3a65b92b181bd022704b874718c9323b256c560f834d5a1647bdbf85791bb0",
+        "judgment": "replace_later_C",
+        "basis": "本文と点数の対応自体は理解できるが、RS543全欄/meta比較で作品の質と完遂の価値を分けて本人をねぎらう主核と正答の拍手方針が重複。昔/今、書く/朗読、現能力/聴衆評価の誤答差は追加情報だが、主目的の独立性は弱い。後発579を全面置換を推奨。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000579",
+          "reviewed_hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+          "judgment": "revise",
+          "basis": "全公開入力・全候補・全得点/理由・current metadataを独立全文実読。本文と点数の対応自体は理解できるが、RS543全欄/meta比較で作品の質と完遂の価値を分けて本人をねぎらう主核と正答の拍手方針が重複。昔/今、書く/朗読、現能力/聴衆評価の誤答差は追加情報だが、主目的の独立性は弱い。後発579を全面置換を推奨。",
+          "issues": [
+            {
+              "field": "full record and authoring metadata",
+              "issue": "RS543との主たる意味核・正答方針の重複。",
+              "proposed_fix": "既存語句/主対照を検索し、品質より完遂へのねぎらいという核から離れた別目的へ全面置換。"
+            }
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000543",
+            "compared_hash": "fe3a65b92b181bd022704b874718c9323b256c560f834d5a1647bdbf85791bb0",
+            "judgment": "replace_later_C",
+            "basis": "本文と点数の対応自体は理解できるが、RS543全欄/meta比較で作品の質と完遂の価値を分けて本人をねぎらう主核と正答の拍手方針が重複。昔/今、書く/朗読、現能力/聴衆評価の誤答差は追加情報だが、主目的の独立性は弱い。後発579を全面置換を推奨。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000580",
+      "reviewed_hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+      "judgment": "accept",
+      "basis": "全公開入力・全候補・全得点/理由・current metadataを独立全文実読。b/dが紙の名刺に固執せず連絡手段を丁寧に尋ねる自然な別表現で1。aは後日連絡につながる部分価値があるが不要な紙作成待ち/郵送へずれ.5、cは本人専用の紙の作成を求め.25。敬語の多寡でなく目的達成に必要な行為かを見る。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "952c9a516a13021fe1dd6afe5d717c97bc162fc882a577f2c20f3e05270489c9",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

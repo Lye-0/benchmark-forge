@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-09",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000466",
+      "authored_hash": "d5b5a6e1e341d809b8534085f03893f1e1574858647a524fb0f017287f46f5fc",
+      "topic": "取材で伝わる家族の話の出所",
+      "purpose": "話の主題と語り手と伝達経路を分ける",
+      "style": "記事の出典確認",
+      "relationship": "取材者と家族史を語る人",
+      "structure": "属格の意味と間接伝達の二層",
+      "difficulty_basis": "父の話の語り手か題材かは後続補足で明示され、固定assistantも出所に注意を向ける。祖父を伝達経路として保持する必要はあるが、未解決の多重視点を推論する負荷ではない。暫定62で実測ではない。",
+      "author_self_check": "発話者の父とユーザーの父を混同しない。伝聞を歴史的事実の確証にしない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer difficulty assessment",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000466",
+            "original_record_hash": "899d21a2a23c735907357b9e4f55b09c33d76d4b3242289b508960a21b9382ae",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "899d21a2a23c735907357b9e4f55b09c33d76d4b3242289b508960a21b9382ae",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000466",
+            "authored_hash": "899d21a2a23c735907357b9e4f55b09c33d76d4b3242289b508960a21b9382ae",
+            "topic": "取材で伝わる家族の話の出所",
+            "purpose": "話の主題と語り手と伝達経路を分ける",
+            "style": "記事の出典確認",
+            "relationship": "取材者と家族史を語る人",
+            "structure": "属格の意味と間接伝達の二層",
+            "difficulty_basis": "父も祖父も店との関係を持つため証言者候補になるが、補足で父の役割を固定して祖父の伝達役と区別する。出所の明示があるため唯一の解釈を隠さない。暫定見積り。",
+            "author_self_check": "発話者の父とユーザーの父を混同しない。伝聞を歴史的事実の確証にしない。"
+          },
+          "after_hash": "d5b5a6e1e341d809b8534085f03893f1e1574858647a524fb0f017287f46f5fc"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000467",
+      "authored_hash": "cf32f437b8950c1b052abe590336256070d67369a1857fb9e3eb1c28e3ba9e1a",
+      "topic": "着替えの追加と入替え",
+      "purpose": "追加する物の役割から既存物の扱いを読む",
+      "style": "持物の確認",
+      "relationship": "一緒に出掛ける友人",
+      "structure": "もう一枚と予備または代替の組合せ",
+      "difficulty_basis": "もう一枚だけなら追加とも読めるが、その役割が予備か代替かで元の一枚との関係が変わる。",
+      "author_self_check": "代わりを明示的な持参禁止へ強めない。汚れや破損の理由を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000468",
+      "authored_hash": "3bcd6a1905ce8fefe656ac7e9c6c8e9f3ee84750d2ab85792caebe39e5cbec7f",
+      "topic": "忘れ物の受取りに行く電話",
+      "purpose": "敬語の違いにかかわらず行為方向を保つ",
+      "style": "店舗への丁寧な問い合わせ",
+      "relationship": "忘れ物をした客と店舗",
+      "structure": "自己移動を表す二つの可否確認",
+      "difficulty_basis": "伺うという敬語でも行くという表現でも、自分が店へ受け取りに向かう主要な意味は同じ。",
+      "author_self_check": "店舗が保管済み、営業時間内、受渡し承認済みとまではしない。お預かり/お預けの二語対照ではない。"
+    },
+    {
+      "id": "ja-conversation-mp-000469",
+      "authored_hash": "5f030bf1d6cddf9ddc5e99f7419dc555620de946ab3cdbe95f7b0e616c0f83c0",
+      "topic": "発話否定の中の肯定命令と禁止",
+      "purpose": "言っていないの作用域と実際の指示を分ける",
+      "style": "先輩の返答の確認",
+      "relationship": "展示担当と先輩",
+      "structure": "命令の極性と引用外の否定の二層",
+      "difficulty_basis": "両方とも禁止の確定を退けるが、Aは減量命令の否認、Bは減量禁止の否認という主要意味が異なる。自然な婉曲的含みも残す。",
+      "author_self_check": "明言以外の含意を一切否定しない。発言していないから内心が逆と確定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000470",
+      "authored_hash": "69377a712940c8be01179dcc730f19b418fd1777a695fcf7fa3fcc0b1f207913",
+      "topic": "説明への疑問と通路の障害",
+      "purpose": "比喩と物理的対象を分け体験の確定を避ける",
+      "style": "読書会の発言の解釈",
+      "relationship": "読書会の参加者",
+      "structure": "そこが指す対象と引っかかるの多義",
+      "difficulty_basis": "Bでも物理的話題だから実体験の報告とは限らない。Aの納得の問題とBの通行上の障害という主な対象を区別する。",
+      "author_self_check": "車椅子を使うのが本人と限定せず、けがや完全な移動不能を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "877b9b507cf44c910567a7dd863bfbc19c0a5a2f22431f78ceaa7fc9bf5abdc8",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

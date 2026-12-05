@@ -1,0 +1,58 @@
+{
+  "batch_id": "C-mt-b-55",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories, all references, criteria, provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001361",
+      "reviewed_hash": "422ea029c36942774e5ffd57263091f61fac53eea1f681b8faa8ecc23cb1f2f7",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・参考・全条件・metadataを再読。別の慣用句へ置換せず、楽しくいろいろ話し合ったという平易な説明へ参考/条件/self_checkが揃い、声量や全員の笑いは未確定を保持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001362",
+      "reviewed_hash": "36b46985271161a017cbbd74111fcf58b74883200f35872db9c00f05ffe8654e",
+      "judgment": "accept",
+      "basis": "妹との貸し借りの用事がなくなる変化を、連絡不能や疎遠へ強めず受ける。参考二つとも本人の訂正を保持し、再貸与という解決策を押さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001363",
+      "reviewed_hash": "c35f2084e0ce53ffa6ed3ab832cd17b0bf53a18a86afa53265f4cdc3c8c010a2",
+      "judgment": "accept",
+      "basis": "一人一個という数と色の排他性を分け、三個以上という在庫条件で三人全員赤を許容する。未設定の重複禁止を導入しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001364",
+      "reviewed_hash": "604cc4959cf4ada967c8b4474cd607841ee4b938700646859dddd81aaa74cde7",
+      "judgment": "accept",
+      "basis": "向かいの人を特定せず、カーテンの同期を開演として受ける。視線や手振りを交流の事実として作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001365",
+      "reviewed_hash": "57c25eabf4eb10bfb7ad87ec2b170467db973a69099b5779fce19a5a729a857f",
+      "judgment": "accept",
+      "basis": "不明点の連絡を歓迎する姿勢を一文で示し、即答や全体改稿の約束を加えない。丁寧さと短さの軸も適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001361",
+      "reviewed_hash": "662fbcb8e0bd210ea6251e7ed155cd59949b8134c5eaacc32f1ece287d1c3c19",
+      "judgment": "revise",
+      "basis": "花に関する字義や声量/全員の笑いへ意味を足さない点は適切。ただし最終の慣用句なしという依頼に対し、参考が会話が弾んだという別の慣用表現を使い、self_checkも明示許容しているため平易な説明へ合わせたい。",
+      "issues": [
+        "最終userは慣用句なしと指定。参考とexpected/self_checkの会話が弾むを、思い出を楽しくいろいろ話し合った等の平易な説明へ合わせてください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "eb554f2736ce086d02fec0af0b73942ae28883a9ea39edd8533ccd44fb5dea8a",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

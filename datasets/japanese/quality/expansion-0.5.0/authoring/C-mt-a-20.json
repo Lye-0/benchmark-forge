@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-20",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000716",
+      "authored_hash": "7bc668a12b0ba1530b3c4b0839e93db1edb6d4a483625b40cd69a9d67c6e6535",
+      "topic": "半分できたの進捗単位",
+      "purpose": "割合の曖昧さを具体的な工程へ戻す",
+      "style": "相手への短い普通体",
+      "relationship": "原稿を書く人と読む予定の人",
+      "structure": "割合報告→ページ解釈→工程の意味→労力比の留保→相手の行動→状態の訂正",
+      "difficulty_basis": "曖昧な割合を別の正確そうな割合にせず、確かな工程情報だけで相手の現在の行動に答える。",
+      "author_self_check": "遅延や完成時期は公開されていないので追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000717",
+      "authored_hash": "5db8ecaebee87de58fbda1aacfbefcf9e8af457aa7e6a14444d56e02c08433be",
+      "topic": "引越しの助力と処分への口出し",
+      "purpose": "人物全体の評価へせず混合感情を聞く",
+      "style": "落ち着いた普通体",
+      "relationship": "引越し後の話の聞き手",
+      "structure": "助力→行為の範囲訂正→理由→善意の可能性→お礼済み→連絡保留→自己批判→全体評価回避→現在の感情",
+      "difficulty_basis": "初期の被害の大きさを誇張せず、本人が分けた行為・感謝・判断の自由を保持する。最後の目的は整理済みの気持ちの共有なので高難度化しない。",
+      "author_self_check": "椅子に思い出があるという典型的補完を排除し、実際の支援や悪意の未提示推測をしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000718",
+      "authored_hash": "837132668e29b9255ef38aedbb74ad7b6c79e8aad3179f904a5f3aed1d20522b",
+      "topic": "架空作品の題名と見た目",
+      "purpose": "役を保ちつつ設定外の案内を訂正する",
+      "style": "来館者への丁寧なガイド応答",
+      "relationship": "架空の案内係と来館者",
+      "structure": "ごっこ宣言→タイトルと見た目→意味未設定→過去の誤案内設定→来館者の具体問",
+      "difficulty_basis": "ロールプレイを自由な設定追加とせず、ユーザーが限定した知識の範囲で訂正場面を演じる。",
+      "author_self_check": "作者非公開は作者不在ではない。穴の描写を必ず復唱する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000719",
+      "authored_hash": "ce4751dbc4d9e4c5757661bcda8500ffb937098faca3fb177065367487a070c8",
+      "topic": "走る決意だけ短距離走",
+      "purpose": "同じ語の字義と比喩の切替を受ける",
+      "style": "軽い普通体",
+      "relationship": "移動中の小話の聞き手",
+      "structure": "ダッシュの比喩→意味確認→実歩行と間に合った報告",
+      "difficulty_basis": "ダッシュを二度とも走行の事実とせず、時間内に到着した現在を保って返す。",
+      "author_self_check": "駅で何に間に合ったかは詳細未提示なので便名や発車時刻を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000720",
+      "authored_hash": "985573e9c0aa4324fe5c5cde3c410f74dc7404b171f9fd748204c9945daa8aa7",
+      "topic": "先輩への借書返却予告",
+      "purpose": "内部の片付け経緯を省いて必要な連絡を作る",
+      "style": "社内の先輩への短い敬体",
+      "relationship": "後輩から先輩へ",
+      "structure": "返却準備→返却未了→経緯の要否→お礼と予定へ限定",
+      "difficulty_basis": "準備済みと返却済みを混同せず、相手への文に不要な作業経緯を持ち込まない。",
+      "author_self_check": "参考になったから返すという因果を強調する必要はなく、独立したお礼と予告でも許容。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000720",
+      "before_hash": "d48f7498a894a5cce7938d493e3a05a5a872a3de195a6aac57c8142639bf9125",
+      "after_hash": "985573e9c0aa4324fe5c5cde3c410f74dc7404b171f9fd748204c9945daa8aa7",
+      "reason": "著者自己点検で参考になったので返すという不要な因果接続を避け、お礼・感想・予定を自然な短文へ分離。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d43bbcdbeab5e8eb92d0fc0df7d17b7884df8e41339dc06a2fa0c117cc148527",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

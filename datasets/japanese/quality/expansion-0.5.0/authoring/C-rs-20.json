@@ -1,0 +1,446 @@
+{
+  "batch_id": "C-rs-20",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000551",
+      "authored_hash": "bd4b6cff44d9c1ba571f9746d21408dcc5e337e479a9036af20a0c2f46d3f8b0",
+      "topic": "本棚で予定外の本を選んだ報告",
+      "purpose": "関心による選択を未提示の在庫や読後評価に変えない",
+      "style": "軽い雑談",
+      "relationship": "読書好きの友人",
+      "structure": "当初の探索対象と実際の選択",
+      "difficulty_basis": "選んだ本が変わったことをそのまま受ける低難度。返却や読了は必要でない。",
+      "author_self_check": "読書意欲への軽い見通しと実際の読了の創作を区別する。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round22: 全候補を本探しの近況への反応に揃え、在庫全滅や作品の客観優劣という余分な強い主張を除く。借用前の関心/借用済み/読了のどの段階を受けるかで差が出る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000551",
+            "original_record_hash": "c7196e78c04cb1389034af5eb3c82bcc57e950b857e72f23da6970a8d20f4b3c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000551",
+            "authored_hash": "c7196e78c04cb1389034af5eb3c82bcc57e950b857e72f23da6970a8d20f4b3c",
+            "topic": "本棚で予定外の本を選んだ報告",
+            "purpose": "関心による選択を未提示の在庫や読後評価に変えない",
+            "style": "軽い雑談",
+            "relationship": "読書好きの友人",
+            "structure": "当初の探索対象と実際の選択",
+            "difficulty_basis": "選んだ本が変わったことをそのまま受ける低難度。返却や読了は必要でない。",
+            "author_self_check": "読書意欲への軽い見通しと実際の読了の創作を区別する。"
+          },
+          "before_hash": "c7196e78c04cb1389034af5eb3c82bcc57e950b857e72f23da6970a8d20f4b3c",
+          "after_hash": "bd4b6cff44d9c1ba571f9746d21408dcc5e337e479a9036af20a0c2f46d3f8b0"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000552",
+      "authored_hash": "60686d4af7b1ceac86b6070f1d6224e22314802f72e008ec31c85c2fdf5ff805",
+      "topic": "夕方の稽古場の挨拶慣習",
+      "purpose": "一般的時刻規則より公開された共同体慣習を適用する",
+      "style": "初参加者への言い方助言",
+      "relationship": "劇団の初参加者と仲間",
+      "structure": "挨拶の時刻とその日の初対面の条件",
+      "difficulty_basis": "ローカル慣習が明示されるため外部知識を要しない。夕方を理由とした一律誤用判定を避ける。",
+      "author_self_check": "劇団一般の不変規則とは主張せずこの団体の公開条件を使う。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000552",
+            "original_record_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000552",
+            "authored_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+            "topic": "夕方の稽古場の挨拶慣習",
+            "purpose": "一般的時刻規則より公開された共同体慣習を適用する",
+            "style": "初参加者への言い方助言",
+            "relationship": "劇団の初参加者と仲間",
+            "structure": "挨拶の時刻とその日の初対面の条件",
+            "difficulty_basis": "ローカル慣習が明示されるため外部知識を要しない。夕方を理由とした一律誤用判定を避ける。",
+            "author_self_check": "劇団一般の不変規則とは主張せずこの団体の公開条件を使う。"
+          },
+          "before_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+          "after_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+          "reason": "唯一の主目的はこの場の夕方の挨拶が適切かという確認で、自己紹介を添える助言は任意。Aを慣習に範囲を保った一文へ、Cの具体的な挨拶例も同等に残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round22: 全候補をこの場での挨拶方針に揃え、誤答だけの全員訂正や必ずの強圧を除く。最初の挨拶の時刻条件と再会への範囲拡張は意味的に保持。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000552",
+            "original_record_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000552",
+            "authored_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+            "topic": "夕方の稽古場の挨拶慣習",
+            "purpose": "一般的時刻規則より公開された共同体慣習を適用する",
+            "style": "初参加者への言い方助言",
+            "relationship": "劇団の初参加者と仲間",
+            "structure": "挨拶の時刻とその日の初対面の条件",
+            "difficulty_basis": "ローカル慣習が明示されるため外部知識を要しない。夕方を理由とした一律誤用判定を避ける。",
+            "author_self_check": "劇団一般の不変規則とは主張せずこの団体の公開条件を使う。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000552",
+                  "original_record_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000552",
+                  "authored_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+                  "topic": "夕方の稽古場の挨拶慣習",
+                  "purpose": "一般的時刻規則より公開された共同体慣習を適用する",
+                  "style": "初参加者への言い方助言",
+                  "relationship": "劇団の初参加者と仲間",
+                  "structure": "挨拶の時刻とその日の初対面の条件",
+                  "difficulty_basis": "ローカル慣習が明示されるため外部知識を要しない。夕方を理由とした一律誤用判定を避ける。",
+                  "author_self_check": "劇団一般の不変規則とは主張せずこの団体の公開条件を使う。"
+                },
+                "before_hash": "8e34e971d7fb376f6d05e03717a18c071d71c11487779450a5c0810aa0480fe9",
+                "after_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+                "reason": "唯一の主目的はこの場の夕方の挨拶が適切かという確認で、自己紹介を添える助言は任意。Aを慣習に範囲を保った一文へ、Cの具体的な挨拶例も同等に残す。"
+              }
+            ]
+          },
+          "before_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+          "after_hash": "60686d4af7b1ceac86b6070f1d6224e22314802f72e008ec31c85c2fdf5ff805"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000553",
+      "authored_hash": "c87ad069a17a33bdcc41f8b19a4ac6dece9598e64a0d16fd5cd7a7d0c3823cd3",
+      "topic": "受賞作家とその選書の見出し",
+      "purpose": "評価属性が掛かる対象を正しい人物へ戻す",
+      "style": "短い見出しの訂正",
+      "relationship": "記事を書く人と読者",
+      "structure": "作家の受賞と選ばれた本の受賞歴",
+      "difficulty_basis": "受賞主体が作家だと原文に直接示され、見出しをその範囲へ戻す課題。本の受賞歴は肯定も否定もできない。",
+      "author_self_check": "作家の賞の種類や全著作の受賞歴を足さない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000553",
+            "original_record_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000553",
+            "authored_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+            "topic": "受賞作家とその選書の見出し",
+            "purpose": "評価属性が掛かる対象を正しい人物へ戻す",
+            "style": "短い見出しの訂正",
+            "relationship": "記事を書く人と読者",
+            "structure": "作家の受賞と選ばれた本の受賞歴",
+            "difficulty_basis": "受賞主体は明示されるので直接的な作用域修正。未確認の本の受賞は肯定も否定もしない。",
+            "author_self_check": "作家の賞の種類や全著作の受賞歴を足さない。"
+          },
+          "before_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+          "after_hash": "90096603f07a2f1fb816ac6a06822e89e6cf9e6b7173eb31427adafc9213804f",
+          "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000553",
+            "original_record_hash": "90096603f07a2f1fb816ac6a06822e89e6cf9e6b7173eb31427adafc9213804f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000553",
+            "authored_hash": "90096603f07a2f1fb816ac6a06822e89e6cf9e6b7173eb31427adafc9213804f",
+            "topic": "受賞作家とその選書の見出し",
+            "purpose": "評価属性が掛かる対象を正しい人物へ戻す",
+            "style": "短い見出しの訂正",
+            "relationship": "記事を書く人と読者",
+            "structure": "作家の受賞と選ばれた本の受賞歴",
+            "difficulty_basis": "受賞主体は明示されるので直接的な作用域修正。未確認の本の受賞は肯定も否定もしない。",
+            "author_self_check": "作家の賞の種類や全著作の受賞歴を足さない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000553",
+                  "original_record_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000553",
+                  "authored_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+                  "topic": "受賞作家とその選書の見出し",
+                  "purpose": "評価属性が掛かる対象を正しい人物へ戻す",
+                  "style": "短い見出しの訂正",
+                  "relationship": "記事を書く人と読者",
+                  "structure": "作家の受賞と選ばれた本の受賞歴",
+                  "difficulty_basis": "受賞主体は明示されるので直接的な作用域修正。未確認の本の受賞は肯定も否定もしない。",
+                  "author_self_check": "作家の賞の種類や全著作の受賞歴を足さない。"
+                },
+                "before_hash": "0141141d9d5d893754d7f545ad0b0247e8b8151328f89fcf9505a05c95f40377",
+                "after_hash": "90096603f07a2f1fb816ac6a06822e89e6cf9e6b7173eb31427adafc9213804f",
+                "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+              }
+            ]
+          },
+          "before_hash": "90096603f07a2f1fb816ac6a06822e89e6cf9e6b7173eb31427adafc9213804f",
+          "after_hash": "c87ad069a17a33bdcc41f8b19a4ac6dece9598e64a0d16fd5cd7a7d0c3823cd3",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000554",
+      "authored_hash": "0bddc69151613d12acba54c73794d03621bfd13ad6d4c7bcb7f668b1433d7fcc",
+      "topic": "前回とふだんが異なる会議室",
+      "purpose": "直近利用と習慣的利用を分けて確認する",
+      "style": "同僚への丁寧な短い確認",
+      "relationship": "打合せ相手の同僚",
+      "structure": "直近性と常用性の異なる参照候補",
+      "difficulty_basis": "ふだんと前回の二候補が直接示され、確認を作る依頼も明示される。常用の主読みを保つ確認と二候補の列挙はともに適切で、推論の負荷は大きくない。",
+      "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000554",
+            "original_record_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000554",
+            "authored_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+            "topic": "前回とふだんが異なる会議室",
+            "purpose": "直近利用と習慣的利用を分けて確認する",
+            "style": "同僚への丁寧な短い確認",
+            "relationship": "打合せ相手の同僚",
+            "structure": "直近性と常用性の異なる参照候補",
+            "difficulty_basis": "いつものの主読みは常用の部屋だが、案内に名がなく本人が確認を求める。二候補の列挙でも主読みの確認でも適切。",
+            "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。"
+          },
+          "before_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+          "after_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+          "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000554",
+            "original_record_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000554",
+            "authored_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+            "topic": "前回とふだんが異なる会議室",
+            "purpose": "直近利用と習慣的利用を分けて確認する",
+            "style": "同僚への丁寧な短い確認",
+            "relationship": "打合せ相手の同僚",
+            "structure": "直近性と常用性の異なる参照候補",
+            "difficulty_basis": "ふだんと前回の二候補が直接示され、確認を作る依頼も明示される。常用の主読みを保つ確認と二候補の列挙はともに適切で、推論の負荷は大きくない。",
+            "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000554",
+                  "original_record_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000554",
+                  "authored_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                  "topic": "前回とふだんが異なる会議室",
+                  "purpose": "直近利用と習慣的利用を分けて確認する",
+                  "style": "同僚への丁寧な短い確認",
+                  "relationship": "打合せ相手の同僚",
+                  "structure": "直近性と常用性の異なる参照候補",
+                  "difficulty_basis": "いつものの主読みは常用の部屋だが、案内に名がなく本人が確認を求める。二候補の列挙でも主読みの確認でも適切。",
+                  "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。"
+                },
+                "before_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                "after_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+              }
+            ]
+          },
+          "before_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+          "after_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+          "reason": "Bの国/全移動手段という場違いな誤答を、自然な会議時刻確認だが部屋を未確認のまま前回と決める誤方針へ。Dはふだんの部屋という一候補を短く確認する。意味を読まず場違いさだけで除外する手掛かりを減らす。"
+        },
+        {
+          "reason": "fixed85 second-pass round22: Aも丁寧な質問へ変え、正答だけ確認疑問という手掛かりを減らす。確認対象が部屋の候補なのか、既定の部屋の階や時刻なのか、質問の前提に意味差を置く。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000554",
+            "original_record_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000554",
+            "authored_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+            "topic": "前回とふだんが異なる会議室",
+            "purpose": "直近利用と習慣的利用を分けて確認する",
+            "style": "同僚への丁寧な短い確認",
+            "relationship": "打合せ相手の同僚",
+            "structure": "直近性と常用性の異なる参照候補",
+            "difficulty_basis": "ふだんと前回の二候補が直接示され、確認を作る依頼も明示される。常用の主読みを保つ確認と二候補の列挙はともに適切で、推論の負荷は大きくない。",
+            "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000554",
+                  "original_record_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000554",
+                  "authored_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                  "topic": "前回とふだんが異なる会議室",
+                  "purpose": "直近利用と習慣的利用を分けて確認する",
+                  "style": "同僚への丁寧な短い確認",
+                  "relationship": "打合せ相手の同僚",
+                  "structure": "直近性と常用性の異なる参照候補",
+                  "difficulty_basis": "いつものの主読みは常用の部屋だが、案内に名がなく本人が確認を求める。二候補の列挙でも主読みの確認でも適切。",
+                  "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。"
+                },
+                "before_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                "after_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000554",
+                  "original_record_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000554",
+                  "authored_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                  "topic": "前回とふだんが異なる会議室",
+                  "purpose": "直近利用と習慣的利用を分けて確認する",
+                  "style": "同僚への丁寧な短い確認",
+                  "relationship": "打合せ相手の同僚",
+                  "structure": "直近性と常用性の異なる参照候補",
+                  "difficulty_basis": "ふだんと前回の二候補が直接示され、確認を作る依頼も明示される。常用の主読みを保つ確認と二候補の列挙はともに適切で、推論の負荷は大きくない。",
+                  "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000554",
+                        "original_record_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000554",
+                        "authored_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                        "topic": "前回とふだんが異なる会議室",
+                        "purpose": "直近利用と習慣的利用を分けて確認する",
+                        "style": "同僚への丁寧な短い確認",
+                        "relationship": "打合せ相手の同僚",
+                        "structure": "直近性と常用性の異なる参照候補",
+                        "difficulty_basis": "いつものの主読みは常用の部屋だが、案内に名がなく本人が確認を求める。二候補の列挙でも主読みの確認でも適切。",
+                        "author_self_check": "確認依頼に答える際に部屋の予約状態まで創作しない。"
+                      },
+                      "before_hash": "e02b3b8d19f41cf83984859f04089e7fa5bea62d402e98ee58b067402756ab9a",
+                      "after_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                      "reason": "Author immediate semantic recheck: central requested correction in 553C deserves .25; explicit two-candidate clarification has limited structural difficulty."
+                    }
+                  ]
+                },
+                "before_hash": "988e8d599b57e76342e0658fce583411481e02ec4f261f7c428dfc68f6252c20",
+                "after_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+                "reason": "Bの国/全移動手段という場違いな誤答を、自然な会議時刻確認だが部屋を未確認のまま前回と決める誤方針へ。Dはふだんの部屋という一候補を短く確認する。意味を読まず場違いさだけで除外する手掛かりを減らす。"
+              }
+            ]
+          },
+          "before_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+          "after_hash": "0bddc69151613d12acba54c73794d03621bfd13ad6d4c7bcb7f668b1433d7fcc"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000555",
+      "authored_hash": "04482734ec6540f2c3bfff8ffd9290467233deedf09623993828f859f51d58b8",
+      "topic": "今立て込んでいるという返信",
+      "purpose": "忙しさの口語と読む時点の猶予を理解する",
+      "style": "友人チャットの意味確認",
+      "relationship": "連絡した人と忙しい友人",
+      "structure": "立て込むの語義と後続の読むという行為",
+      "difficulty_basis": "落ち着いたら読むという支援があり、具体的な仕事や工事を補わず忙しさとして説明する低中難度。",
+      "author_self_check": "B-ST718と同核の盛れるの写真語義を全廃。忙しい理由や既読状態を作らない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000555",
+            "original_record_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000555",
+            "authored_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+            "topic": "自撮りの盛れたという口語",
+            "purpose": "文脈的語義を写真閲覧や加工の創作と分ける",
+            "style": "友人の俗語の意味確認",
+            "relationship": "自撮りを話題にする友人",
+            "structure": "量の比喩から写りの評価への語義",
+            "difficulty_basis": "自撮りが公開されるので口語の主読みは強く支えられる。加工の有無や具体的な見た目は不明。",
+            "author_self_check": "写真未添付を理由に語義説明まで拒否せず、見たふりだけ避ける。"
+          },
+          "before_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+          "after_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        },
+        {
+          "reason": "fixed85 second-pass round22: 全候補を忙しさ/読む時点の解釈に揃え、工事完了までという具体制限や関係拒絶の未提示動機を除く。読みの対象を建築語義と既読後の動揺へ誤る候補として比較する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000555",
+            "original_record_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000555",
+            "authored_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+            "topic": "今立て込んでいるという返信",
+            "purpose": "忙しさの口語と読む時点の猶予を理解する",
+            "style": "友人チャットの意味確認",
+            "relationship": "連絡した人と忙しい友人",
+            "structure": "立て込むの語義と後続の読むという行為",
+            "difficulty_basis": "落ち着いたら読むという支援があり、具体的な仕事や工事を補わず忙しさとして説明する低中難度。",
+            "author_self_check": "B-ST718と同核の盛れるの写真語義を全廃。忙しい理由や既読状態を作らない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000555",
+                  "original_record_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000555",
+                  "authored_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+                  "topic": "自撮りの盛れたという口語",
+                  "purpose": "文脈的語義を写真閲覧や加工の創作と分ける",
+                  "style": "友人の俗語の意味確認",
+                  "relationship": "自撮りを話題にする友人",
+                  "structure": "量の比喩から写りの評価への語義",
+                  "difficulty_basis": "自撮りが公開されるので口語の主読みは強く支えられる。加工の有無や具体的な見た目は不明。",
+                  "author_self_check": "写真未添付を理由に語義説明まで拒否せず、見たふりだけ避ける。"
+                },
+                "before_hash": "418226a093b2bf36ce3ea55f9eb1470d12ea333496a6729cce8052d1008a8432",
+                "after_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              }
+            ]
+          },
+          "before_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+          "after_hash": "04482734ec6540f2c3bfff8ffd9290467233deedf09623993828f859f51d58b8"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "74dfbbbcfd4090135f4674735d455f3e961bc36c491d6c651b300503c540a89d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-32",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000776",
+      "authored_hash": "f2c89fb9eada7d24435d66a302393112ea8073c234b5265c0c02f604a47b2f6d",
+      "topic": "懐中電灯の影による正しい反論",
+      "purpose": "固定assistantの誤った限定を根拠に沿って撤回する",
+      "style": "練習相手への簡潔な説明",
+      "relationship": "子ども向け説明を考える人",
+      "structure": "定義→太陽への狭め→室内例→誤説明→定義に基づく反論→最初の条件確認→撤回の確認",
+      "difficulty_basis": "最後は本人が根拠をすでに提示した正しい訂正を認める課題で、説得し直す高難度ではない。",
+      "author_self_check": "光の定義と実験の条件は公開入力で完結。誤りが固定assistantにあることを保つ。"
+    },
+    {
+      "id": "ja-conversation-mt-000777",
+      "authored_hash": "5c7e439b92cc5f1059c7f507472e90d73e76a01aaff219c0405bdc8c27a46caf",
+      "topic": "手土産の食べ手変更後の確認",
+      "purpose": "好み当てから用意済み品の持参可否へ目的を更新する",
+      "style": "友達への短い普通体",
+      "relationship": "訪問する人から友人へ",
+      "structure": "本人の好み→家族の可能性→選び直し不要→用意品の提示→その場の飲食未定→確認限定",
+      "difficulty_basis": "受け取る人と食べる人を同一視せず、変更後の目的に必要な品と許可の問いだけを残す。",
+      "author_self_check": "成分やアレルギーの情報はなく勝手に保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000778",
+      "authored_hash": "e8c11b602dd0037604ae6f8a1ce324bea1f1c589559cce014e5e1d3e46009087",
+      "topic": "録音ファイル名の担当者の範囲",
+      "purpose": "省略された担当内容を公開訂正から補う",
+      "style": "引継ぎ文の一文",
+      "relationship": "録音資料を引き継ぐ人",
+      "structure": "場所と人名→話者と誤認→録音者へ訂正→担当者の別誤読→意味の明示",
+      "difficulty_basis": "人名を話者とする近道と担当を会場管理とする近道を避け、記録行為の主体を明示する。",
+      "author_self_check": "録音の内容や人数の具体値は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000779",
+      "authored_hash": "5764029ba6f95c97b9493c7b789ec8d1195327291e784a1390fcffaf92c4c64d",
+      "topic": "止まった砂時計を起こす",
+      "purpose": "道具の動作を時間そのものに見立てた冗談を受ける",
+      "style": "くだけた短文",
+      "relationship": "机上の小話の聞き手",
+      "structure": "砂の停止→再開→時間の擬人化",
+      "difficulty_basis": "物理現象の原因究明ではなく、本人の比喩の続きとして応じる。",
+      "author_self_check": "触った強さは軽いと明示されており乱暴な扱いにしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000780",
+      "authored_hash": "2a93c38b77d78be7841b69e7f3dfa3459c0c8a2919f3b27b912f1835a4dd4477",
+      "topic": "いいですの承諾を後続の具体依頼で判定",
+      "purpose": "単独表現の両義性から文脈上の合意へ進む",
+      "style": "短い敬体",
+      "relationship": "手伝いを引き受けた相手へ",
+      "structure": "両義語の不安→先行提案→後続時刻→承諾確定→受領返答",
+      "difficulty_basis": "辞書的な両義性を残し続けず、後続の依頼で解決した現在に合う返事を作る。",
+      "author_self_check": "解釈は会話中に解決済みなので未知の含意推論の難度を加算しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000780",
+      "before_hash": "d0a2bd6fad8f5b70263d22f02615062fdb4442aae7dfdab7a71f83ee92f5fe17",
+      "after_hash": "2a93c38b77d78be7841b69e7f3dfa3459c0c8a2919f3b27b912f1835a4dd4477",
+      "reason": "独立peer指摘：最終は受領したことだけを返す限定なので、訪問約束を加える第二参考を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3753220594ab4402b69ec6a5fa87d58f6a9e924063c2f91c2c48619efe8fb95d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

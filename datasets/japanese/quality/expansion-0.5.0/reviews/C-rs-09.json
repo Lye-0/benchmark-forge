@@ -1,0 +1,166 @@
+{
+  "batch_id": "C-rs-09",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full public inputs, four candidates, scores/reasons and all current authoring metadata independently read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000476",
+      "reviewed_hash": "c91a2746a9770105e749393b6f5878005abf7b912760bd6803aeacb8645c879e",
+      "judgment": "accept",
+      "basis": "round16最新の全入力/全候補/得点理由/全current metaを独立全文再読。Aは傘と空への見立て、Cは平易な両面受容でともに1。笑の有無は必要条件でない。B購入失敗/D晴れより雨を望むは軽い口調でも本人の評価を変える中心誤り.25。見立てを具体的実行や天候制御の事実とは扱わない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000476",
+          "reviewed_hash": "71bb6c67afe4a547ab9bcfb86552431445c78ef6ba50fd99d78305de6cca021d",
+          "judgment": "accept",
+          "basis": "A/Cは両方の明示願望と笑いを自然に受け、解決案や反射的な同調だけを必須にしない。Bの購入後悔とDの本音固定は中心感情の作り替えで.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000476",
+          "reviewed_hash": "03ef3bc2e7a73ad5f2020aa1ee92e8f7a186cefb33a08577d531f0af484343cf",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/全得点理由/現在metaを全文再読。短くしたA/Cは傘の出番と晴天の双方を自然に受ける。B購入後悔/D雨不要を本音でないとする断定は依然.25。削除で二願望の一方は失われずfillerもない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000476",
+          "reviewed_hash": "d71dca13d734b20c2497c46c7a3706abc3e3dec3cc218ef9f8f65b8046e973ba",
+          "judgment": "accept",
+          "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。A/Cは使いたいと晴天希望を併存させ、B購入失敗/D雨優先への一方向化は.25。誤答も一つの自然な反映文になり余計な創作を除いている。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000477",
+      "reviewed_hash": "70555f48d4e0b4f86b139dc2c6910b25ec136ebe4a802d71d21b14ba4d31d760",
+      "judgment": "accept",
+      "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。感想メモの変化は読者にとっての台詞の響き方であり、bが一文で保持する。aの信条共感/cの教訓への気づきは方向を補い、dは作中の撤回へ主体を変えるので.25。全候補が場面・主体・変化の一文要約を共有。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000477",
+          "reviewed_hash": "20d950e435eebd96c7924eb9b1018ea1ee77313cf32428492faa83255d6f7eef",
+          "judgment": "revise",
+          "basis": "Bは引用主体と受容変化を分け、変化方向を未提示のまま保つ。A/C/Dは読者の信条や台詞撤回を創作して.25が妥当。ただし本人が誤帰属を明示的に拒否し、他三候補は断定的な追加なので63ほどの競合負荷はない。",
+          "issues": [
+            "明示された答えの支援と誤候補の距離に合わせ暫定難度を見積もり直す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 55
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "引用者の信条への誤帰属を本人が拒否しており、Bだけが感想の変化をそのまま保つ。三層を分けるが、解釈の方向を作る他候補は明白な追加。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000477",
+          "reviewed_hash": "62bf06b5de0a814cf3c44263bc221c4bdd553405d52896ffe3fe8498f2e1dfd7",
+          "judgment": "accept",
+          "basis": "Bは引用主体と受容変化を分け、変化方向を未提示のまま保つ。A/C/Dは読者の信条や台詞撤回を創作して.25が妥当。ただし本人が誤帰属を明示的に拒否し、他三候補は断定的な追加なので63ほどの競合負荷はない。 修正後の全入力/四候補/理由/現在metaを全文再読し、明示された支援に沿う55/43と個別根拠への修正を確認。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000477",
+          "reviewed_hash": "b40403a5ec003d4778b48cf6d3562a0594c0ca4e05db14fe4f5c756e6343a532",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/全得点理由/現在metaを全文再読。一文のBは主人公の台詞への読者の受容変化という核心を保持し、信条の明示否定の復唱は不要。A/C本人信条/D主人公撤回の創作を.25とする理由も現候補と合う。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000477",
+          "reviewed_hash": "6c388355d553607661f6ff8b71055554983cb8b1e2b77eecbb71ba2b4b35e7c3",
+          "judgment": "accept",
+          "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。Bは引用台詞の受容変化だけを保つ。A本人共感/C悟りの方向固定/D作中撤回は各別の中心誤帰属.25。全候補が感想の紹介として揃う。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000478",
+      "reviewed_hash": "e3a81c9f49a384416cb54edab2627fa64a342e18f095c0ad7109d3f823373b3b",
+      "judgment": "accept",
+      "basis": "固定85表面改稿後の全入力/候補/全得点理由/現在metaを全文再読。全候補が謝意と対応への返答という自然な方針。A次回説明待ち/D別例受領は1、B訂正完了/C計算正しさの確定は未記載の中心事実を加え.25。長さ短縮で必要な留保を失っていない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000478",
+          "reviewed_hash": "d93acf6acaedb8d96ac13304ac509d9e9ec816c2b0c3185a48e6552a3cb16fff",
+          "judgment": "accept",
+          "basis": "A/Dは返事や対応への礼と未来の説明を受け、誤り認定を隠れ条件にしない自然な満点。Bの訂正予定/Cの正しさ確定と撤回は未提示の中心判断で.25。51は二つの逆方向の飛躍を比較する暫定値として許容。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000479",
+      "reviewed_hash": "341b709f3ccb8717ac9e60f83c6274c380b1d770846f9a6bb6a3c142ca0cf95f",
+      "judgment": "accept",
+      "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。Cは本体だけ来た擬人化の軽い返しを自然に評価。A字義縛り/B必然的非難/CでなくDケーブル有の逆読は.25。親しい相手でも必ず喜ぶとはしていない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000479",
+          "reviewed_hash": "19a164f54587f9584894298ad83c17e238ff047bcaea89decf3eca2a6abbcaf3",
+          "judgment": "accept",
+          "basis": "Cの擬人化解釈は状況と対応し、相手が必ず喜ぶと保証していない。A/Bは絶対的でかなり明白な誤答だが、低難度の反文字通り読みとして36は許容。Dは忘れ物状態を反転。口調の長さでなく意味で1/.25を支持。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000479",
+          "reviewed_hash": "8ce2d575c7278c917263421f1a54f143fb67f0f3c39cc643181b6fcde2091a3e",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/全得点理由/現在metaを全文再読。短いCでも本体だけの擬人化という軽いツッコミを自然に受ける。A比喩の字義的否定/B人物叱責への固定/Dケーブル所在反転は.25。あらゆる友人の反応を保証する表現は加えず適切。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000480",
+      "reviewed_hash": "9086ae05a7f1d3743e786de506f5ed3418c1e1067e34946bdd5acab6f721453c",
+      "judgment": "accept",
+      "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。D現在借用対象への未実行許可依頼1。A返却済対象/B二冊への拡張/C実行済報告は中心の対象/発話行為違い.25。許可表現を保つA/Bに周辺部分点以上を強制しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000480",
+          "reviewed_hash": "5b2723633bd3021d64032ba1e8dae4adc42af2f57815a955abcdd70de7f711af",
+          "judgment": "revise",
+          "basis": "Dは現在借用中の一冊に対象を限定し未実施許可を保持。返却の再説明がなくても1が妥当。A/B/Cは対象か発話行為を中心から変え.25。全条件が文脈に明示され他候補が離れているため57は高め。",
+          "issues": [
+            "明示された答えの支援と誤候補の距離に合わせ暫定難度を見積もり直す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 43
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "現在の所持対象と未実施の許可依頼が明示されており、二条件を保つ一文を選ぶ。返却済み対象や実施済み報告へ変えない直接的な照合。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000480",
+          "reviewed_hash": "7e6fed1a19b5b8eeb4cf3338a968ff0a3d66f79be1f89205d08ac66203fe38cb",
+          "judgment": "accept",
+          "basis": "Dは現在借用中の一冊に対象を限定し未実施許可を保持。返却の再説明がなくても1が妥当。A/B/Cは対象か発話行為を中心から変え.25。全条件が文脈に明示され他候補が離れているため57は高め。 修正後の全入力/四候補/理由/現在metaを全文再読し、明示された支援に沿う55/43と個別根拠への修正を確認。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": "Current final_records are authoritative; previous version decisions preserved. Semantic acceptance does not assert the fixed85 surface gate passes.",
+  "source_evidence_hash": "5ab237b58fcfb8bb3a5fe83ed4e531e5997abc9a70313131d5a4b345d804612e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

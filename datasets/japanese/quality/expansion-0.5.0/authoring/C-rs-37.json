@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-37",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000641",
+      "authored_hash": "ba62e6bdaf326bb590181606efa938fa63c058d4889fa445aef3ef421dc98c55",
+      "topic": "貸す前に釘を刺す",
+      "purpose": "事前の注意と事後の叱責を区別する",
+      "style": "道具の貸借での注意の説明",
+      "relationship": "道具を貸す友人と借りる友人",
+      "structure": "注意する内容と発話時点",
+      "difficulty_basis": "実際の注意文と貸す時点が示される35。物理的な釘の操作や返却結果を作らない。",
+      "author_self_check": "強い威嚇や罰を含むことを必須にせず、前もって念を押す発話行為として読む。"
+    },
+    {
+      "id": "ja-conversation-rs-000642",
+      "authored_hash": "a642d0356e969eba802734804d6ea9b8df4ec40697e2a538f0e621af226fa57f",
+      "topic": "手塩にかけた花",
+      "purpose": "丹精の比喩を栽培技術と混同しない",
+      "style": "鉢植えの育て方の語感説明",
+      "relationship": "育てた花を紹介する知人と聞き手",
+      "structure": "育成への関与と具体的な方法の別",
+      "difficulty_basis": "花を育てた話として慣用句の通常の意味を選ぶ29。園芸知識や塩分への反応は不要。",
+      "author_self_check": "他人の助力が一切なかったとも、必ず美しく咲いたとも断定しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000643",
+      "authored_hash": "4c5996195b91cd7d32630ef7aee60d0e960b71dc8a750ad45966aa1650b49c6d",
+      "topic": "二つとない思い出の価値",
+      "purpose": "価値の強調を数量や未来の確定に変えない",
+      "style": "旅行の思い出の価値の説明",
+      "relationship": "家族旅行について話す友人同士",
+      "structure": "かけがえのなさと字義的な数量",
+      "difficulty_basis": "旅行の思い出という対象から価値の強調を読み、数量や再会不能を足さない37。",
+      "author_self_check": "祖母という語から健康状態や死別の見込みを推定しない。",
+      "author_revisions": [
+        {
+          "reason": "peer指摘：祖母から未提示年齢を加えたcurrent metaの語を訂正",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000643",
+            "original_record_hash": "4c5996195b91cd7d32630ef7aee60d0e960b71dc8a750ad45966aa1650b49c6d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000643",
+            "authored_hash": "4c5996195b91cd7d32630ef7aee60d0e960b71dc8a750ad45966aa1650b49c6d",
+            "topic": "二つとない思い出の価値",
+            "purpose": "価値の強調を数量や未来の確定に変えない",
+            "style": "旅行の思い出の価値の説明",
+            "relationship": "家族旅行について話す友人同士",
+            "structure": "かけがえのなさと字義的な数量",
+            "difficulty_basis": "旅行の思い出という対象から価値の強調を読み、数量や再会不能を足さない37。",
+            "author_self_check": "高齢の祖母という語から健康状態や死別の見込みを推定しない。"
+          },
+          "before_hash": "4c5996195b91cd7d32630ef7aee60d0e960b71dc8a750ad45966aa1650b49c6d",
+          "after_hash": "4c5996195b91cd7d32630ef7aee60d0e960b71dc8a750ad45966aa1650b49c6d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000644",
+      "authored_hash": "2c194c6566d8fdb894083603995068cecf0628c5a36edbe61714558b72dd2163",
+      "topic": "あっけなく修正が終わった驚き",
+      "purpose": "簡単な完了への予想との差を受ける",
+      "style": "設定修正後の拍子抜けの雑談",
+      "relationship": "作業の結果を共有する相手",
+      "structure": "構えた予想と実際の容易さ",
+      "difficulty_basis": "長くかかる予想と一箇所の修正完了が公開される34。あっけないから不満や後悔まで必須にはしない。",
+      "author_self_check": "修正の技術的原因を新たに推測したり、他の設定まで直ったと保証したりしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000645",
+      "authored_hash": "bd732b6b080b47e623ce7a092fa8810b81ddd16a7dbbf658ec5fd5b46b8b1c1f",
+      "topic": "結果をもったいぶって教えない態度",
+      "purpose": "じらす話し方への要求を理解する",
+      "style": "結果をじらす口語への要求の説明",
+      "relationship": "当選結果を話す友人たち",
+      "structure": "情報を持つことと開示を遅らせること",
+      "difficulty_basis": "知っている結果をなかなか言わない行動が示され、もったいぶる態度の対象を読む36。",
+      "author_self_check": "悪意や相手を傷つける計画は必須にせず、目の前の話し方への要求だけを説明する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4bfc287c78b02da5a34cd4201ccbbfabe6a17077016551ec4ed7c16bee3abab0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

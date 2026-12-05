@@ -1,0 +1,73 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-87.json",
+  "source_evidence_hash": "6e02e8684636034736f9b4c2bc816948c1d72edbb076dd7bbc31c165cdd04a75",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 87,
+    "snapshot": {
+      "index": 87,
+      "score": 0.132,
+      "a": "ja-conversation-rs-000280",
+      "b": "ja-conversation-st-001639",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "今すぐ鍵を借りたい。まず誰に声をかける?",
+      "input_b": "地域の集まりに初めて行く。場所は調べたけど、着いてから誰に声をかけたらいいのかが分からなくて、そこだけ緊張してる。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-06/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000280",
+          "original_record_hash": "0716bfe1acf25f559b9fad80f312f881621604e44751eeb4d539ad5532e13a77",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "0716bfe1acf25f559b9fad80f312f881621604e44751eeb4d539ad5532e13a77",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-06/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000280",
+              "authored_hash": "0716bfe1acf25f559b9fad80f312f881621604e44751eeb4d539ad5532e13a77",
+              "topic": "鍵の引き渡しと返却予定",
+              "purpose": "現在の所持者と将来の指示を区別",
+              "style": "短い実用相談",
+              "relationship": "共同施設の利用者",
+              "structure": "所持者の移転と条件付き将来行為",
+              "difficulty_basis": "三者の時系列を追い、返却指示を返却完了として扱わない。公開権限の更新課題とは異なる。",
+              "author_self_check": "意味重複候補を公開全文で比較し、表層の言い換えでなく異なる判断対象へ再設計。全候補の理由と配点を個別再確認。",
+              "_historical_revision_count_not_current_fields": 1
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-10/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001639",
+          "original_record_hash": "7f70d3fb152f53b3b52be45b1f73392343fe317380976c4d065d2e5e76273851",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "7f70d3fb152f53b3b52be45b1f73392343fe317380976c4d065d2e5e76273851",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-10/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001639",
+              "authored_hash": "7f70d3fb152f53b3b52be45b1f73392343fe317380976c4d065d2e5e76273851",
+              "topic": "初参加の到着後",
+              "purpose": "最初の対人行動を支える",
+              "style": "普通体",
+              "relationship": "地域行事の新参加者",
+              "structure": "地理情報は既知で接触手順が未知",
+              "difficulty_basis": "不安の対象が明示された通常の具体化。",
+              "author_self_check": "受付が必ずあるとも特定人物がいるとも保証しない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

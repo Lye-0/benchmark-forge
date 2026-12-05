@@ -1,0 +1,74 @@
+{
+  "batch_id": "C-mt-a-84",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001018",
+      "authored_hash": "0cc73874f004745b61ebd4a904077e7e887196e5fbbbb17ea50b5d31b3fc93a3",
+      "topic": "初案不採用後の本人の貢献を面接で説明",
+      "purpose": "提案の採否と後続の具体行動を分け他者の成果を奪わず答える",
+      "style": "面接官への具体的な敬体回答",
+      "relationship": "文化祭チーム経験を練習する応募者",
+      "structure": "役割確認→初案不採用→聞取整理→他者の図柄→問題仮説→友人の試行→非誘導記録→他者の位置修正→効果未測定→過大過小評価の除外→回答練習→追加質問",
+      "difficulty_basis": "初案不採用と後続貢献の両立、聞き取り/記録/観察/共有という回答骨格は終盤の固定assistantで明示済み。具体的な経験を回復して面接の敬体回答へする生成負荷として64。完成文そのものが未提示であることを未解決の推論と同視しない。",
+      "author_self_check": "公開の本人の経験だけを使用し、外部の採用知識や面接成功保証は不要。旧漫画保存の感情共有案はC1304全欄実比較で同核と認め別機能へ全面置換。"
+    },
+    {
+      "id": "ja-conversation-mt-001019",
+      "authored_hash": "b25836a055d5d0c30af5e007f6152cf88072e4b6f72aa1df736390325dcf849a",
+      "topic": "過去の季節料理の投稿から現在の提供可否を尋ねる",
+      "purpose": "写真を現在の提供証拠にせず予約前の一問を作る",
+      "style": "店への丁寧な確認",
+      "relationship": "古い店の投稿を見た人",
+      "structure": "料理の発見→投稿時期→季節限定の範囲→予約でなく提供可否→一問",
+      "difficulty_basis": "投稿の古さと現在未確認は解決済みで、予約をせず提供可否だけを問い合わせる短文化の負荷。",
+      "author_self_check": "現実の店の検索や予約を行ったとは主張しない。旧母撮影の景色送付案はB525全欄実比較で近似と認め別機能へ全面置換。"
+    },
+    {
+      "id": "ja-conversation-mt-001020",
+      "authored_hash": "a6ea644fc6c6bb6045b55872b085c28fe2461d3dd7ddc0b8309c6c14253e2758",
+      "topic": "読解で止まった印と誤答箇所の区別",
+      "purpose": "未解答の状態を保ち教師へ印の意味を説明する",
+      "style": "教師への一文報告",
+      "relationship": "問題文を読みながら印を付けた学習者",
+      "structure": "意味の途切れ→誤答の早合点→未解答と訂正→説明依頼",
+      "difficulty_basis": "最新発話で作業段階と目的が明示され、一文にする低中負荷。",
+      "author_self_check": "実際の問題文は提示されていないので内容の解説を始めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001018",
+      "before_hash": "d36a38ccbfe1da2b5c7db5755a8a99564c8240f052e9ae5a45d3a63b4ecae94d",
+      "after_hash": "ba85b802760e14e3d9f6cf42a4918147cb9e69da3b4f30a5130b1143b42e8e47",
+      "comparison_id": "ja-conversation-mt-001304",
+      "comparison_hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8",
+      "reason": "独立peer指摘後、比較対象の全履歴/参考/評価/metaを著者も実読し近似に同意。別の会話目的へ全文再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001019",
+      "before_hash": "eb884b21d7abf1cf39b0fd2574a207070e28a6cb1b5f0abdca77b7dd321db27b",
+      "after_hash": "b25836a055d5d0c30af5e007f6152cf88072e4b6f72aa1df736390325dcf849a",
+      "comparison_id": "ja-conversation-mt-000525",
+      "comparison_hash": "4bec5e196435e54b90d26093e87f094e1c14a4a7092b61bc8241177454322472",
+      "reason": "独立peer指摘後、比較対象の全履歴/参考/評価/metaを著者も実読し近似に同意。別の会話目的へ全文再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001018",
+      "before_hash": "ba85b802760e14e3d9f6cf42a4918147cb9e69da3b4f30a5130b1143b42e8e47",
+      "after_hash": "0cc73874f004745b61ebd4a904077e7e887196e5fbbbb17ea50b5d31b3fc93a3",
+      "before_difficulty_basis": "最後の質問への完成回答は提示されておらず、以前の複数の具体行動と他者の制作を回復し、初案不採用への反論ではなく本人の寄与を説明する。測定なしの効果保証や成果の横取りという誤りを区別する74。",
+      "after_difficulty_basis": "初案不採用と後続貢献の両立、聞き取り/記録/観察/共有という回答骨格は終盤の固定assistantで明示済み。具体的な経験を回復して面接の敬体回答へする生成負荷として64。完成文そのものが未提示であることを未解決の推論と同視しない。",
+      "reason": "独立peer指摘：必要な回答骨格は固定assistantに既出であり、74から64へ最終生成負荷を再判定。本文を追加して難しくはしない。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3f0a1e222341ee9b7d0e0b5b9e7f32e297027bedb9467e9b519889068a659d3c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

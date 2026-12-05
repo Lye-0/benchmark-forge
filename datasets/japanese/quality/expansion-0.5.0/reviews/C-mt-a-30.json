@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-30",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000766",
+      "reviewed_hash": "3756f1c0661fb0186ab54c510643e01009006afece7befb1e9e7881db1c459b9",
+      "judgment": "accept",
+      "basis": "修正後の全17発言・参考・全評価・metadataを再読。既にuserが決めた握りの変化と安全未確定の保持を二文へする負荷として58と再判定されている。参考は鍵を保持したまま指の力だけをゆるめ、相手の正体や感情語を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000767",
+      "reviewed_hash": "e58fe0558cf6e54654100aa1ddd5c8aac82cfda4a4dd541d9310054fec1314d9",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全欄を実読。適当の語義を理解した後の、真面目に適当を実行しようとした自己観察へ両参考が応じる。解説を繰り返さず、友人への批判や未提示の反応を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000768",
+      "reviewed_hash": "e69d69f0442bdfb4dbc119f3de2abfb43754fa5e22fc3951294d1fb3e58fa00c",
+      "judgment": "accept",
+      "basis": "全9発言と全欄を実読。視聴済みと解答済みから送信完了へ状態が更新され、参考は最新の提出表示を反映する。同時に上司の一覧まで更新済みと保証しない条件が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000769",
+      "reviewed_hash": "669ab87eec061f71cc24a639e1160cddc30d98fd97c1041274de88cbc08f308c",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全欄を実読。現住居への満足を保ち、旧台所へ戻りたいのでなく過去の自分をねぎらう共有へ応じる。料理の品目や現在の不満を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000770",
+      "reviewed_hash": "f06eee05cf8c2d0caaa8879abe08998dd7a62b16868ed9ff23d96668f2bf5263",
+      "judgment": "accept",
+      "basis": "全7発言・両参考・全欄を実読。通常の連体節読みの説明から、後で提示された先生の欠席という事実へ切り替え、学生全員への連絡範囲を両参考が維持する。欠席理由や連絡時点の因果を作らず一文または二文の別形式を許す。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000766",
+      "reviewed_hash": "138ba537687e203f1f90f12decd01af4d8a2ae56ad90774a0ece2aae0c6a86e6",
+      "judgment": "revise",
+      "basis": "全17発言・参考・評価・metadataを実読。鍵を保持して力のみゆるめる二文の参考は設定に忠実。ただし最後の前にuserが手の変化を具体的に指定しassistantも確認済みで、73の根拠は途中の検討を最終生成負荷へ残している。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "手を保持して少し力を抜くという動作は最後の前にuserが具体的に指定済みで、参考はその二文化。73は最終時点の生成負荷に比べ高め。",
+          "suggestion": "本文に負荷を追加せず、解決済み動作と明示制約を自然な二文へする負荷として再判定。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "411201209c013aa354f79002e391e12810bbdf49bd51b7548ba2c49be1a55bb6",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

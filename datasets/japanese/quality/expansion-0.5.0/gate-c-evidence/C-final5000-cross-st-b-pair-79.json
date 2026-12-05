@@ -1,0 +1,74 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-79.json",
+  "source_evidence_hash": "420fcd2349ee35abdc89b26436835330e28abefec12e0621f9e4f61450f5ccb4",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 79,
+    "snapshot": {
+      "index": 79,
+      "score": 0.134,
+      "a": "ja-conversation-rs-000596",
+      "b": "ja-extended-single_turn-000045",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "「雨が降った」と言うのと、どこが違う感じ?",
+      "input_b": "「雨が降っているので、外で遊ぶことはできません」を子供が言いそうな言い方に。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-28/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000596",
+          "original_record_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-28/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000596",
+              "authored_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+              "topic": "雨が降る出来事と雨に降られる本人の視点",
+              "purpose": "出来事を受ける側からの表現の違いを説明する",
+              "style": "友人の言い方の比較説明",
+              "relationship": "外出から戻った友人について話す人",
+              "structure": "天候の出来事とその影響を受ける本人側の視点",
+              "difficulty_basis": "受け身表現の視点の違いを説明する43。雨に遭った主旨は明瞭だが、どれほど困ったかや中止行動まで補わない。",
+              "author_self_check": "全候補同じ言い方の説明。衣服が濡れた程度や被害の具体物を創作せず、迷惑の強さを必須にしない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-01.jsonl",
+        "record": {
+          "problem_id": "ja-extended-single_turn-000045",
+          "original_record_hash": "b0e21f39ccfcae4dede7c796966392f42bdeb7475709d0938be77866f3670991",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "b0e21f39ccfcae4dede7c796966392f42bdeb7475709d0938be77866f3670991",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/st-a-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-single_turn-000045",
+              "evaluation_objective": "原因と結果を保ち日常の口調にする。",
+              "structure_signature": "理由文の口語化",
+              "topic": "「雨が降っているので、外で遊ぶことはできません」を子供が言いそうな言い方に。",
+              "difficulty_rationale": "因果が明示された一文。",
+              "knowledge_dependency": "language_only",
+              "knowledge_rationale": "発話の日本語・対人意図と明示された要求で判断できる。",
+              "self_concern": "参考回答は許容例。別表現を排除しないこと、設計難易度は未校正であることを独立レビューで再確認。",
+              "batch_id": "st-a-01",
+              "self_review": "入力・参考回答・期待条件・減点条件を作成時に照合。独立レビューではない。",
+              "topic_summary": "writing"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

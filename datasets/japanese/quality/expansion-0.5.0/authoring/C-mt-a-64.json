@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-a-64",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000936",
+      "authored_hash": "e4a3cec3c9ebe3f6d156c229f1d526a7e13f954584a63dc1f3263359da6585a7",
+      "topic": "すみませんの働きから未知の用件を聞く返答へ",
+      "purpose": "話者の背景を聞き手が既に知る情報へ移さない",
+      "style": "返答例と短い理由",
+      "relationship": "日本語学習者向けの練習を作る人",
+      "structure": "謝罪の一般化→注文→感謝との重なり→何でも可ではない→店員ロール→見送り→返答選択へ目的変更→役終了→新場面",
+      "difficulty_basis": "呼びかけへの用件確認という返答例は学習中に提示済みで、最終も用件未聴取と明示されている。新場面の背景を通行人の知識へ移さず、既知の返答型と短い理由を対応させる負荷として評価する。",
+      "author_self_check": "困っていますかという非断定の問いは許容。すみませんの唯一の機能を固定せず、少なくとも用件未提示の呼びかけに適する返事かで評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000937",
+      "authored_hash": "ed188a10b850a86f20d8993fd4dfc97e8f256dfcdc3b93e6158b0c12388130fc",
+      "topic": "窓を拭いて変わった曇り空の見え方",
+      "purpose": "外の変化と自分側の変化を混ぜず冗談を受ける",
+      "style": "短い普通体",
+      "relationship": "窓拭きの小話をする人",
+      "structure": "明るく見える→天気不変→自分側へのツッコミ",
+      "difficulty_basis": "視界の変化を晴天という外の事実へ置き換えない軽い応答。",
+      "author_self_check": "汚れの期間や家全体の状態は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000938",
+      "authored_hash": "ab317922fa0c4652657a85cdafc154d81b613a29a849c10f41eed0851166289f",
+      "topic": "古い方と片付けるの対象と処理の確認",
+      "purpose": "指示対象の解決を作業完了と混同しない",
+      "style": "職場への短い丁寧な返事",
+      "relationship": "相手の作業内容を聞いた人",
+      "structure": "二物の存在→話題の根拠→本人への確認→移動は未実施→理解の返事",
+      "difficulty_basis": "対象と動作は直前までに解決済みなので、それを短く再提示して了承する負荷。",
+      "author_self_check": "相手の役職や資料の保存期間を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000936",
+      "before_hash": "222fa5535363f79b204d9f126e296baa474225ae74f88deefda55fe1869c56db",
+      "after_hash": "e4a3cec3c9ebe3f6d156c229f1d526a7e13f954584a63dc1f3263359da6585a7",
+      "reason": "著者自己点検：返答型が既に説明され、最終の未知情報も明示されているため、長い学習過程を最終難度へ加算しない。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3ccee116f2e9173869f7a70a98f455a6519f61e6797137e01f6aad3a862d76ee",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

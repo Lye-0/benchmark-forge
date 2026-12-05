@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-47",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001321",
+      "authored_hash": "3287ea5627577adf636d24b169ee089b8b4d5dd5bda211939d2c9878f450270a",
+      "topic": "止まった時計の表示と故障の来歴",
+      "purpose": "客の推測を訂正し知らない物語を付けない",
+      "style": "古道具屋店主の丁寧な台詞",
+      "relationship": "創作の店主と客",
+      "structure": "販売用途→未確認修理→表示の違い→大げさな物語却下→選択理由→台詞へ→悲話回避→現状と修理可否→同時故障の推測",
+      "difficulty_basis": "表示時刻の違いだけで故障日時の違いまで証明できない。複数の知識範囲を保持して客の新しい飛躍を訂正する。",
+      "author_self_check": "店主の台詞に全設定の復唱は不要。時刻の違いだけで故障時期を確定させない。"
+    },
+    {
+      "id": "ja-conversation-mt-001322",
+      "authored_hash": "01c0577a1d9d5ca59a26d235ded346359366ae1dc602c30eddc3d62a2a7e8c62",
+      "topic": "手土産の話を終えて道案内を送る",
+      "purpose": "解決済みの配慮を再開せず次の用件へ移る",
+      "style": "友人への短い普通体",
+      "relationship": "家に友人を招く人",
+      "structure": "贈り物相談→合意済み→案内未送付→導入依頼→具体経路不要",
+      "difficulty_basis": "配慮の前件に引きずられず、現在の用件とこれから送る時制を保つ。",
+      "author_self_check": "招待日時や実際の住所は不明。"
+    },
+    {
+      "id": "ja-conversation-mt-001323",
+      "authored_hash": "c07a57a3bf8f159c246f89a4a6075aa1b3fa74b9303e92d69fae1f635cf7d2a6",
+      "topic": "資料全体の未読という誤解の訂正",
+      "purpose": "確認範囲だけを明示し責任論へ広げない",
+      "style": "会議での丁寧な補足",
+      "relationship": "資料を読む会議参加者",
+      "structure": "発言誤解→版と範囲→到着時点→非難しない→言い訳回避→二文補足",
+      "difficulty_basis": "旧版を確認した事実を残し、新版の未確認を相手への非難や案の質の評価に転じない。",
+      "author_self_check": "読んだと内容を承認したは同じではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001324",
+      "authored_hash": "f2369d491c2573f798aee602aac9308e099e973abd2aabd22c77124f73b756a2",
+      "topic": "取り込み後も外にいる腕の気分",
+      "purpose": "身体感覚の軽い擬人化に応じる",
+      "style": "くだけた短文",
+      "relationship": "洗濯後の雑談相手",
+      "structure": "取り込み済み→感覚確認→痛み否定→気分の比喩",
+      "difficulty_basis": "身体語でも公開文脈は比喩の雑談で、医学的判断の依頼ではない。",
+      "author_self_check": "実際の持続症状を無視させる一般助言にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001325",
+      "authored_hash": "4cd4e4d25ca015705a2cbafb425f738c57fc54c6f2137ae5b6ee07bd61611e3e",
+      "topic": "例題の区切りと最後の行為",
+      "purpose": "章や課題を取り違えず解説の再聴を記す",
+      "style": "学習メモの一行",
+      "relationship": "授業の予定を記録する生徒",
+      "structure": "その先の不明→例題の進度→後続で解決→同章確認→当日末尾だけ",
+      "difficulty_basis": "指示範囲の後続解決を採用し、解いた課題の反復と解説を聞く反復を分ける。",
+      "author_self_check": "実際の例題内容や授業日付は不要。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001321",
+      "before_hash": "f9ebc0e4e9f14bb7c403b7b97d55a02c8e3f687aad6349cb7632866c0e91ffc7",
+      "after_hash": "3287ea5627577adf636d24b169ee089b8b4d5dd5bda211939d2c9878f450270a",
+      "reason": "peer指摘により参考冒頭のいえが同時故障を否定する含意を除去。同時故障の可否不明と表示時刻の相違を明示分離。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "0069882cd72e028c80f81a3c245b4125b0cf7df3c5ee5a69a8c8b1e9f3499cff",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

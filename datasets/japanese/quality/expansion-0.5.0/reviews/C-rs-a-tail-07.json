@@ -1,0 +1,102 @@
+{
+  "batch_id": "C-rs-a-tail-07",
+  "author": "audit_st_a",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All public fields, options, scores/reasons and current metadata independently read. No empirical/surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000691",
+      "reviewed_hash": "34af74c11bea79488fb4434ffe22a2a9e0b3b01d3ced5edf43864fb4a6d83c7a",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current metaを全文再読。Cは主質問の本物の嬉しさと語の両立には応じる.5、当初の知識の追加誤りも明記され公平。A/Dの意味保持も妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000691",
+          "reviewed_hash": "e8c3a211dbd61e60efde522b700b7013ad1daf3842c9939b0658c98ae9f33a31",
+          "judgment": "revise",
+          "basis": "A/D根拠の外れと感情の本物さを区別する説明が自然。B演技0。Cは当初知識を誤るが、主質問の本当の喜びと語の両立は正しく答える独立部分があり.5提案（730Dと同じ基準）。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 0.5,
+              "basis": "本物の喜びと語の両立という主質問には正しく応じる独立部分。理由整合。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000692",
+      "reviewed_hash": "481c45186eb9a4791035bfb1aa780f1d533aaa1c55aa60dc7279cc8418ec81fd",
+      "judgment": "accept",
+      "basis": "A素直な受容/C小当たりの遊び/D任意質問は三つとも自然な満点。B一個を二個にし発見を否定0。朝ごはんの通常の補完も低リスクで許容。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000693",
+      "reviewed_hash": "b52bde737d70a9493134a154603cc9d22fd61b5a400b78a6b14711478199d122",
+      "judgment": "accept",
+      "basis": "全公開発話・四候補・全得点理由・current metadataを独立全文再読。Dは集まる日を選ぶという主意味と当日の細かな進行との違いに集中し、場所や時刻も相談する一般論を除いても質問へ十分に答える。語の範囲の区別を同時相談禁止へ強めず、A/D満点を支持。Bは進行表への取り違えで0、Cは日にちという独立した正しい説明を保つ一方開始終了時刻必須化が過剰で.5。必要な意味や自然な別解を削る修正ではない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000693",
+          "reviewed_hash": "bb30c55dad5f4b736e18eb4753bdc263efb70bcb51d0dd556260b1ff5b04a782",
+          "judgment": "accept",
+          "basis": "A/D日付選択と進行の別を保持。B進行表に置換0、C日付という主説明を正しく保ち時刻必須化を足す.5支持。実際の相談で時刻も決める余地を排除しない。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "Owner revision after root fresh design audit; canonical full reread complete, root follow-up tracked separately."
+    },
+    {
+      "id": "ja-conversation-rs-000694",
+      "reviewed_hash": "a2d04f7ecf246f52c0ab3dd27ab48dbf2348c47fb3aa2df57b30f60fd53b2a98",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current metaを全文再読。Cの自然な久しぶりの挨拶に続く相手への要求という意味差が残り、ぎこちない受身の表面だけで選べる問題を解消。B/Dの温かな返礼はともに満点。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000694",
+          "reviewed_hash": "e911c8db3dd46eb9c2d48e5018d9f7aa3112ec45a32224727c8d95ba2ea51f4c",
+          "judgment": "revise",
+          "basis": "B/D温かい久しぶりの返礼が適切、A重謝罪/約束は中心希望を外し.25。C責めの意図は誤答として成立するがご無沙汰されていますねはぎこちなく、自然な責め寄りの返信へ冒頭を変更提案。",
+          "issues": [
+            {
+              "field": "input.options.c.content",
+              "proposed_value": "本当にお久しぶりですね。次からは、もっとこまめに連絡をいただけると助かります。",
+              "basis": "不自然なご無沙汰の受身を避け、相手への要求という意味誤りを残す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000695",
+      "reviewed_hash": "a261d16c24308dc6364e34010371e9ba2817c5fb3c0eed96259859a677592055",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current metaを全文再読。仮の読みを本人が直接提示する支援に即した35と現在根拠を確認。実際の価格評価への同意も反対確信も勝手に確定しないA/Dが適合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000695",
+          "reviewed_hash": "dcd3f8e4fe81a254a0878c927371f5f25b5b82a96ef31e4a484568ef18326af6",
+          "judgment": "revise",
+          "basis": "A/D仮の譲歩の可能性を保ち、B確定同意/C高い確信も断定しない.25。本人が仮の読みを提示しかつ百歩譲って/としてもが明示支援するため44より35を提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 35,
+              "basis": "正しい仮の読みを質問で示す直接支援。現在根拠更新。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "3062cd50cf3276b70e41dc83f10d50914c300ae0361b21816a6bc4e05ab2c229",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

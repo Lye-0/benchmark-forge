@@ -1,0 +1,34 @@
+{
+  "source_evidence": "mt-triage-infra-4690.json",
+  "source_evidence_hash": "8c2062957d08536ba9ce35a0606a92f1780e32801791ff5ba87d4c8cb8d2747f",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "infra_10k",
+    "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+    "human_reviewed": 0,
+    "snapshot_records_scanned": 4690,
+    "scope": "Full current records and metadata where available; legacy metadata unavailable. Pair53 is author self-comparison, not independent peer.",
+    "pairs": [
+      {
+        "index": 53,
+        "a": "ja-conversation-mt-000489",
+        "a_hash": "5e97fe647fbad8538137eb7e7d81fc7c13aa49921dc533d333086f0d45a5177e",
+        "b": "ja-conversation-mt-000545",
+        "b_hash": "5c4bafbc3da957f707802a02daeb0ff9a48e09f2f04066267ce6893926cb3309",
+        "judgment": "author_self_comparison_requires_independent_review",
+        "basis": "両3発言・全参考・評価・metadataを読了。489は雨の帰宅後、濡れた靴下から着替える一時離席の報告を受ける。545は話す元気がなく帰宅報告だけして就寝する終了境界を尊重する。挨拶/不要な質問回避の一般能力は共通だが、行動への送り出しと会話を閉じる一言に具体差があると著者は判断。ただし両方infra_10k著述のため、独立判断としての受入にはしない。"
+      },
+      {
+        "index": 83,
+        "a": "ja-extended-multi_turn-000030",
+        "a_hash": "dffb82620dc61a8abe67b4e8beb52d2a6f1f5c6851ef6301973668038675432b",
+        "b": "ja-extended-multi_turn-000166",
+        "b_hash": "f13123e7b43efe76b1defa3e25a798de116da34a11b473b4204e76e7b6501d79",
+        "judgment": "old_core_overlap_replacement_already_in_review",
+        "basis": "両3発言・全参考・全条件を実読。030は完成の喜びも受け166は一言のみという差はあるが、日常行動後のもう寝る/おやすみを質問で引留めず短く閉じる核が重なる。rootによる166のヘッドホンを外しても曲が進み巻き戻して聴いた擬人化への全面改稿は別途全欄読了し、終了機能から別の会話目的へ変化している。",
+        "replacement_hash": "f49116c05277c2ae3b62f69d6d8aa2632b45db5b43e4a7a2d27a6249a846ef75",
+        "replacement_review": "baseline-replacements/root-01/review-mt.json"
+      }
+    ]
+  }
+}

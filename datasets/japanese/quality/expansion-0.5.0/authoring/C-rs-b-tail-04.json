@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-b-tail-04",
+  "kind": "response_selection",
+  "author": "audit_st_b RS tail",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000721",
+      "authored_hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+      "topic": "よりどりみどりの選択と料金",
+      "purpose": "選べる豊富さを無料や無制限にしない",
+      "style": "売り場の言葉の意味質問",
+      "relationship": "店の表現を聞いた人",
+      "structure": "語が示す選択肢と示さない価格の区別",
+      "difficulty_basis": "語の基本意味31。実際の店の料金を答える必要はない。",
+      "author_self_check": "よりどりみどりのrepo/outside入力一致なし。一張羅案はA_RS678の先行入力と同核なので保存前に撤回。全候補は説明二文、価格や数の異なる自然な読みを比較する。"
+    },
+    {
+      "id": "ja-conversation-rs-000722",
+      "authored_hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+      "topic": "自分で歩く子と抱っこの腕の名残",
+      "purpose": "嬉しさと身体に残る寂しさの比喩を受ける",
+      "style": "短い日常の内省",
+      "relationship": "子どもを抱いていた人",
+      "structure": "自立の喜びと抱いていた感覚の終わり",
+      "difficulty_basis": "二つの感覚が明示された38。年齢や親子関係を決めない。",
+      "author_self_check": "抱っこ/おろしての入力検索に同場面なし。親と断定せず抱いた人とする。全候補は気持ちへの受容の形式で、誤答は共感不足でなく語られた気持ちの変更による。"
+    },
+    {
+      "id": "ja-conversation-rs-000723",
+      "authored_hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+      "topic": "駅のない切符という創作題の印象",
+      "purpose": "字義の実現可能性でなく言葉の連想へ応じる",
+      "style": "創作の短い感想相談",
+      "relationship": "短編作者と読者役",
+      "structure": "矛盾する像から複数の印象が生まれる",
+      "difficulty_basis": "作業の種類が明示された41。印象は複数許され、作品内容は未提示。",
+      "author_self_check": "駅のない切符の事前入力一致なし。創作活動が公開目的なのでhobbies適合。B/Dは心細さと自由/不在の不思議さという異なる鑑賞方針。A/Cも題への感想形式だが字義修正の強制/筋の確定で失敗する。"
+    },
+    {
+      "id": "ja-conversation-rs-000724",
+      "authored_hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+      "topic": "一束と一本の数える単位",
+      "purpose": "まとまりの個数を含有本数へ変えない",
+      "style": "基本語の説明質問",
+      "relationship": "花の表現を確認する人",
+      "structure": "集合を数える単位と個体を数える単位",
+      "difficulty_basis": "基本的な数量表現の28。一般の束の固定本数という知識は不要。",
+      "author_self_check": "一束/ひと束の事前入力検索に一致なし。実際の花の種類や本数、値段を出さない。正答に説明が必要なため削らず、Dにも二単位の説明を与えて長さだけでは選べないか点検。 peer指摘でDは一束の第一質問への正しい回答が独立した部分価値を持つため.5へ。二質問をまとめて中心誤りと扱わない。"
+    },
+    {
+      "id": "ja-conversation-rs-000725",
+      "authored_hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+      "topic": "亡父をよい人だけでまとめる違和感",
+      "purpose": "死後も残る複雑な記憶を一つの評価へ強制しない",
+      "style": "言い切れない内省",
+      "relationship": "亡くなった父を思う本人",
+      "structure": "死後の美化と過去の関係の両立",
+      "difficulty_basis": "一面的な好評価への違和感は本人が明示する35。誤答の内心断定や美化の勧めは公開意図から遠く、難しい潜在感情の推理は要らない。",
+      "author_self_check": "亡くなって/いい人の事前入力検索に同核なし。死亡が公開されているので受けてよいが、死因・時期・後悔や許しは補わない。Aの短い受容とDの評価を決めない方針をともに認め、Bの反映/Cの提案を行為形式だけで減点しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "7a4141e2c8570a14854480cb164953bfd835129cf6554c9192654d727845fb88",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

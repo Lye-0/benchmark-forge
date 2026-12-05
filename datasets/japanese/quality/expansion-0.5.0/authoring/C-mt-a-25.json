@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-25",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000741",
+      "authored_hash": "1505644289179c8cb2607e3fe97fbda037aeab59a5c2f377c9a8de7082749287",
+      "topic": "ラジオへのおかえりの帰還対象",
+      "purpose": "過去と同一でない音への呼びかけを結ぶ",
+      "style": "小説の簡潔な結び二文",
+      "relationship": "作者と創作の相談相手",
+      "structure": "帰還語→祖父の生存と不在→放送の記憶→声の非同一→修理案撤回→電源→祖父の電話→紙のやり方→新しい音→電話終了→物理帰還でない→大げさな説明回避→二文",
+      "difficulty_basis": "多数の撤回案はあるが、最終userが現在の音の描写とラジオへの台詞という二文の構成を明示している。最終負荷は既知条件を忠実に組み立てる中程度で、33発言の長さを加算しない。",
+      "author_self_check": "泣く/懐かしいなどを必須にしない。おかえりの意味は読者に委ねてよく、解釈の説明自体は求めていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000742",
+      "authored_hash": "225ecb7d597b420baee3697982bbde437284b4ccfd53488127169de690eae2ea",
+      "topic": "短縮と根拠削除の取り違え",
+      "purpose": "効率化への賛同を保ち削る対象を訂正",
+      "style": "会議での穏やかな敬体",
+      "relationship": "参加者同士",
+      "structure": "短縮提案→根拠削除の解釈→重複対象→相手の意図留保→場内補足",
+      "difficulty_basis": "短いという抽象方針を情報種類の削減としないよう、本人が残す根拠と減らす反復を区別する。",
+      "author_self_check": "実際の議題の内容は不明で具体の根拠は生成しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000743",
+      "authored_hash": "c46dd1d785d474226bd1c0cea0d4fa2fcef2e0a68a8b480d56c2a37dd6dbb6c1",
+      "topic": "長く持つ服を着続ける義務感",
+      "purpose": "一部の決定だけを受け取り先へ進めない",
+      "style": "穏やかな普通体",
+      "relationship": "日常の気づきを聞く相手",
+      "structure": "着用中止→身体への解釈→義務の話へ訂正→処分保留→共有",
+      "difficulty_basis": "体形の一般論へ流れず、本人が決めた着用と未決の処分を分けて応じる。",
+      "author_self_check": "体形変化の理由や健康状態は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000744",
+      "authored_hash": "ffbbf1a2dbeb8bbfd79dd6432adf27714e1e21cc0010c6dfcd09f234a7b30476",
+      "topic": "作品札の状態の印",
+      "purpose": "売れたかという用途から印を回復する",
+      "style": "短い確認",
+      "relationship": "展示会受付と相談相手",
+      "structure": "三表示の定義→用途確認→対象照会",
+      "difficulty_basis": "番号や人物識別と状態表示を混同せず、求める用途から星を選ぶ。",
+      "author_self_check": "購入済みでも引渡し済みとは限らないため、その状態は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000745",
+      "authored_hash": "c26d440c139643db33be749fe11547712dd3101dbd0dc9793d10b7ab219a914a",
+      "topic": "風に手を振る袖",
+      "purpose": "家事後の擬人化と休憩を受ける",
+      "style": "短い普通体",
+      "relationship": "家の小話の聞き手",
+      "structure": "袖の動き→挨拶の比喩→外交委任と休憩",
+      "difficulty_basis": "物の動きを人の役目へ見立てた軽い会話として扱い、実際の対人行為にしない。",
+      "author_self_check": "天気予報や具体の来訪者を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000743",
+      "before_hash": "2830bf8623b82ecdbb9c9cbf1a4d30fe5e1f69ed25c764821b0cdbeaeb30ca04",
+      "after_hash": "c46dd1d785d474226bd1c0cea0d4fa2fcef2e0a68a8b480d56c2a37dd6dbb6c1",
+      "reason": "独立peer指摘により、着用をやめた日が当日とは未提示なので第二参考の今日はを削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "59d5f7961b0c8255ce131359c798e4b1429db22919ed6274ec918750e899adc6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

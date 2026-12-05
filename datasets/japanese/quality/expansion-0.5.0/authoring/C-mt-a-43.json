@@ -1,0 +1,86 @@
+{
+  "batch_id": "C-mt-a-43",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000831",
+      "authored_hash": "c559b34f2c3e06d3f559bc2c0c276817d7e6250eb4714633646ad67965599703",
+      "topic": "会員への許可を非会員へ拡張する誤推論",
+      "purpose": "成立した周辺条件だけで対象の許可を埋めない",
+      "style": "短い理由付きの判定",
+      "relationship": "規則文の推論を練習する人",
+      "structure": "許可対象→時間の追加→休室例→会員の成立例→規則限定→非会員の未知→新例の判定",
+      "difficulty_basis": "非会員への許可も禁止も導けない一般論は履歴内で明示済み。最終負荷は日時条件がそろった新例にも同じ情報不足の判定を適用する点であり、未解決の規則発見として高難度には数えない。",
+      "author_self_check": "現実の施設の慣行を導入しない。非会員の入室を実際に許可するタスクではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000832",
+      "authored_hash": "7c830b3f6f60106a07a02097f28402c37561732bd1f19ead3cdc73f3a9900b83",
+      "topic": "疎遠な友人から本が戻った安堵",
+      "purpose": "返却の解決と関係修復を分ける",
+      "style": "静かな普通体",
+      "relationship": "返却を切り出さずに済んだ人の聞き手",
+      "structure": "返却→安堵の理由→相手の意図留保→返事保留→感覚の共有",
+      "difficulty_basis": "郵送された事実を謝罪や和解の証拠へ変えず、本人が説明した一つの用事の解決に応じる。",
+      "author_self_check": "本の題や疎遠になった原因は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000833",
+      "authored_hash": "6b989ed8ca94bbe346651bb33b3ed9ffa5bdffd8e71dbb1378ffc22df6802e23",
+      "topic": "箱の作者と作り方を教えた娘",
+      "purpose": "親族語の視点を作者に結び制作と教授を分ける",
+      "style": "展示の短い説明文",
+      "relationship": "作者紹介を整える人",
+      "structure": "教授と制作→親族の視点→作者名→代行否定→独力全般留保→一文",
+      "difficulty_basis": "複数の母娘の指示を作者名に結び、教わったことを贈与や作業代行と取り違えない。",
+      "author_self_check": "母娘という題材だけで制作過程の細部や家族感情を加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000834",
+      "authored_hash": "9196e3db765a70a7869bb5290a3aa0e466901c85606a29d10faed06db70710bf",
+      "topic": "目次と本文の休憩方針の違い",
+      "purpose": "続きへの誘惑を擬人化で受ける",
+      "style": "気軽な普通体",
+      "relationship": "就寝前の読書の小話の相手",
+      "structure": "一章の予定→興味を残す区切り→二部署の見立て",
+      "difficulty_basis": "区切りがあることと休む気になることの違いを受け、実際の次の行動を決めつけない。",
+      "author_self_check": "本のジャンルや結末は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000835",
+      "authored_hash": "7ca8fc635a0f5588eee4c93bd4984c13916d974d861d4441755d2cead9af8de7",
+      "topic": "祖母への聞き書き質問の前提を外す",
+      "purpose": "相手の役を演じず本人の質問作成を助ける",
+      "style": "祖母へ自然に尋ねる一問",
+      "relationship": "聞き方を練習する孫",
+      "structure": "役割指定→評価前提の案→前提の指摘→評価開放→記憶の範囲→一問",
+      "difficulty_basis": "前提を外すだけで漠然とした質問へ戻さず、本人の指定する時期と一日という手がかりを残す。",
+      "author_self_check": "職種や苦労の具体像を作らず、回答を誘導しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000831",
+      "before_hash": "076f9474908a3d084e67b93deea2c6cacfb8aaf73a3433f825861ef664dd44ff",
+      "after_hash": "c559b34f2c3e06d3f559bc2c0c276817d7e6250eb4714633646ad67965599703",
+      "reason": "著者自己点検：一般論が明示解決済みのため最終の具体例適用の負荷として76から63へ再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000834",
+      "before_hash": "9196e3db765a70a7869bb5290a3aa0e466901c85606a29d10faed06db70710bf",
+      "after_hash": "9196e3db765a70a7869bb5290a3aa0e466901c85606a29d10faed06db70710bf",
+      "field": "authoring.purpose",
+      "before": "まだ読んでいない続きへの誘惑を擬人化で受ける",
+      "after": "続きへの誘惑を擬人化で受ける",
+      "reason": "独立peer指摘：実際に続きを読んだかは未提示なのでmetadataも未読と断定しない。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "632aabf92743b613ccbf5e6f03136ed1d245cc9ecca3d0d6cc3151acf28768e4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

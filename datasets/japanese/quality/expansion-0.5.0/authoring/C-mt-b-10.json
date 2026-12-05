@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-10",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001121",
+      "authored_hash": "21a0b98bb210f4fe1cb6a5f346399e8b1514e3eec0e1aa6d9772166aa2985c53",
+      "topic": "初マラソンの目標と結果表",
+      "purpose": "達成と悔しさと感謝を消さず終了",
+      "style": "穏やかな普通体",
+      "relationship": "大会経験を聞く相手",
+      "structure": "完走と順位→目標の達成→後出し目標への自己批判→友人の励まし→感謝維持→当時の嬉しさ→未来未決定→助言撤回→終了",
+      "difficulty_basis": "当初目標と後から生じた希望、本人の気持ちと友人への感謝を一つの価値判断に還元しない。最終要求は明示なので63とし長さを難度根拠にしない。",
+      "author_self_check": "旧600と近い集計課題を全面改稿。公開本文・参考・条件・metadataを全て別目的にし、Bは変更していない。"
+    },
+    {
+      "id": "ja-conversation-mt-001122",
+      "authored_hash": "4f924978d142d697bf47713d361920a3b37d0c1e710731955fcec5a588274b23",
+      "topic": "送別会の小さな発言担当",
+      "purpose": "役割の誤認を解き必要範囲へ縮小",
+      "style": "集まりへの自然な呼びかけ",
+      "relationship": "友人代表から参加者へ",
+      "structure": "全台本希望→主役の好み→本人の負荷→進行担当の訂正→紹介分離→一言",
+      "difficulty_basis": "支援範囲を大きく取りすぎず最終的に確定した小さな役割に合わせる。感謝は明示目的で追加の実績や関係を作らない。",
+      "author_self_check": "乾杯そのものを要求する定型は必須ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001123",
+      "authored_hash": "287600087889d78c80c49ff71f233a85f47bb47f9c31c48b4232c07f95f65bdc",
+      "topic": "目的が達しなかった日記",
+      "purpose": "目的表現を結果や原因へ誤訂正しない",
+      "style": "先生への丁寧な確認",
+      "relationship": "学習者から添削した先生へ",
+      "structure": "目的原因の比較→不達成例→日記の時系列→誤添削→返答",
+      "difficulty_basis": "結果が達しなければ目的も偽になるという誤解を避け、言い争いでなく表したい機能を説明する。",
+      "author_self_check": "教師の発言を一般的権威で優先せず公開文脈の意味を基準にする。"
+    },
+    {
+      "id": "ja-conversation-mt-001124",
+      "authored_hash": "83103442d8f7b3b62d09ed1d3a90166c28e0c5c5dec1717a03172fd18bde13f2",
+      "topic": "月曜までの返事時刻",
+      "purpose": "関連情報の対象違いを受けて限定確認",
+      "style": "相手への丁寧な一問",
+      "relationship": "返答する人から依頼者へ",
+      "structure": "期限語の通常読解→会議手掛かり→対象訂正→一問",
+      "difficulty_basis": "会議の時刻という具体手掛かりが別対象にかかると訂正された後、根拠のない期限推定を取り消す。",
+      "author_self_check": "標準的なまでの読みは唯一の法的期限解釈として扱わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001125",
+      "authored_hash": "3af2ad1ea8930cd8fe9bc89106fcde476473f4fc37db4c27b3b3a7044324eaf2",
+      "topic": "細い月の身近な比喩",
+      "purpose": "詩的でない自分の比喩と終了",
+      "style": "軽い普通体",
+      "relationship": "帰り道の話を聞く相手",
+      "structure": "観察の比喩→受容→自分への笑いと離席",
+      "difficulty_basis": "美しい表現への修正依頼とせず本人の軽い感想を受け終了に従う。",
+      "author_self_check": "空を実際に見たとは主張しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001121",
+      "before_hash": "6fbfd22a61a474f00ee76fda1801964cf91d0f5fd71d053ce1095948740be7c9",
+      "after_hash": "21a0b98bb210f4fe1cb6a5f346399e8b1514e3eec0e1aa6d9772166aa2985c53",
+      "reason": "独立レビューで旧600との目的・出力構造の近似を確認。集計課題を破棄し、マラソンの複合的な気持ちを保って終了する17発言へ全面再著述。難度79から63へ個別再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b7cf8973a6e328beb5a0622f6c3b2c1ed0ebd3de32273288f419f938d0a3c58c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

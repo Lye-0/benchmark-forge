@@ -1,0 +1,720 @@
+{
+  "source_evidence": "reviews/C-final5000-same-infra.json",
+  "source_evidence_hash": "cbb0983ebe678062f0fe8cda4f1b7b49824bef9733ca6bbe22b9a4ee6dfcc141",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "infra_10k, independent AI comparator",
+    "reviewer_model": "GPT-6-astra (medium), configured by parent",
+    "human_reviewed": 0,
+    "corpus_scan_count": 5000,
+    "plan": "reviews/C-final5000-new-candidate-plan.json groups.pairs indices>=50",
+    "record_mutations": 0,
+    "scope_limits": [
+      "Thirteen requested candidate pairs only; not exhaustive semantic duplicate clearance.",
+      "Fresh reading, not reuse of previous pair judgments. Same-turn repeated records were also displayed in the paired reads.",
+      "Human review and empirical evaluation0. D authoring not started."
+    ],
+    "summary": {
+      "pairs": 13,
+      "distinct_keep": 13,
+      "duplicate_suspects": 0
+    },
+    "pairs": [
+      {
+        "pair_index": 50,
+        "judgment": "distinct_keep",
+        "basis": "205は全項目確認したわけではないという量化否定から、全完了否定とゼロ/確認数未特定を区別する。660は言葉を濁すという応答様態を説明し、出欠の決定内容を補わない。数量否定の論理と回答回避の語用は別で、ゼロ/半分/残り少数という誤答と参加約束/欠席理由という誤答も対応しない。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000205",
+            "current_record_hash": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340",
+            "semantic_hash": "65f819c9a1c2175bf83bb42368f6df2267d28bd3e5daccab5f87fa3e32faecb5",
+            "author_metadata_hash": "5548ebd8e52682e5b1d2ebb73e24d6621d0c407a197ef310c957e70854b83fec",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000205",
+              "original_record_hash": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000205",
+              "authored_hash": "5995b7488643129fd2cac0706fbadc1352bbe75113a46de7277bf33a5933c340",
+              "topic": "確認範囲の否定",
+              "purpose": "否定の射程説明",
+              "style": "読解の質問",
+              "relationship": "同僚",
+              "structure": "全てではないとゼロの違い",
+              "difficulty_basis": "Cは全確認否定とゼロ確定を分ける。正しい意味基準だがA/B/Dはゼロ・半分・残り少しという明らかな数量創作で、84の最高帯を支える近接候補ではない。",
+              "author_self_check": "一部確認が主に読めても特定数や残り少数を必須にしない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000660",
+            "current_record_hash": "c215b9b8e7d86e6b9d9153d700d6e5d7f7fedcca02084ffcc864c8474bf1ae10",
+            "semantic_hash": "ddc2f829bedafd41074badf971c195d21c1674a621fbe33acb122c69d61ed211",
+            "author_metadata_hash": "c2f1acc87d41ea8a1c3adff24aeca4478d69eabfd28f979d31d2af26908a58b6",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000660",
+              "original_record_hash": "c215b9b8e7d86e6b9d9153d700d6e5d7f7fedcca02084ffcc864c8474bf1ae10",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000660",
+              "authored_hash": "c215b9b8e7d86e6b9d9153d700d6e5d7f7fedcca02084ffcc864c8474bf1ae10",
+              "topic": "言葉を濁した出欠の返事",
+              "purpose": "不明瞭な返答から決定内容を作らない",
+              "style": "曖昧な出欠返答の範囲の説明",
+              "relationship": "会への参加を尋ねる友人同士",
+              "structure": "回答の明瞭さと決定内容の非同一性",
+              "difficulty_basis": "曖昧な返事が引用され、言葉を濁したという説明を読む39。辞退をほのめかす可能性はあっても欠席確定とはしない。",
+              "author_self_check": "本人の内心が未決定とも、意図的に嘘をついたとも断定しない。短いBも求める範囲を十分説明する。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 55,
+        "judgment": "distinct_keep",
+        "basis": "582は浮かない顔という他者の観察を、原因の出来事や不満対象まで確定しない課題。597は感謝の手紙・涙・笑顔が支える泣かせるねの感動を、非難/嘲笑へ変えない課題。感情語解釈は共通だが、未知原因の限定と肯定的文脈による発話機能の判別は異なる。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000582",
+            "current_record_hash": "489c91dcbb4749fa9aa5386f188e4de83a5b484c959fd27ca98a4d428f0e38a3",
+            "semantic_hash": "3a316afbe4e496f771ae5a35453aee90ccc36fcf556de724b8147c4e4ffaa18a",
+            "author_metadata_hash": "ca9fadce649a630795209f6d8994d0523f391537c9663e6c962952eee2bd87df",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000582",
+              "original_record_hash": "489c91dcbb4749fa9aa5386f188e4de83a5b484c959fd27ca98a4d428f0e38a3",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000582",
+              "authored_hash": "489c91dcbb4749fa9aa5386f188e4de83a5b484c959fd27ca98a4d428f0e38a3",
+              "topic": "浮かない顔という外見上の印象",
+              "purpose": "表情の印象と出来事の原因を区別する",
+              "style": "同僚の言葉の意味確認",
+              "relationship": "職場でやり取りを見た人",
+              "structure": "観察された表情と未提示の事情・感情対象",
+              "difficulty_basis": "本人の問いは自然な意味理解を既に示し、二つの誤答は原因や不満対象を加える。語義と確度の基本的な区別として35。",
+              "author_self_check": "元気がないことを病気や職場不満と確定しない。Bには明示的な不明の留保を義務化しない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000597",
+            "current_record_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+            "semantic_hash": "2babb4f1b1b1cfc2c7a602185f7806e2445eee71c164d7d00c6d01b6a5bfe95f",
+            "author_metadata_hash": "b96eec60f63b84b0fa94a45feb620be4c5a2c8e6c923d5cc3235e6a60941c545",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000597",
+              "original_record_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000597",
+              "authored_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+              "topic": "感謝の手紙に泣かせるねと返す先輩",
+              "purpose": "感情を動かされた表現を非難や嘲笑に変えず読む",
+              "style": "場面に沿った発言の説明",
+              "relationship": "卒業する先輩と後輩のやり取りを見た人",
+              "structure": "涙と笑いが両立する感動の文脈",
+              "difficulty_basis": "手紙の種類と表情が主読みを支える40。泣かせるという語だけで悪意や被害の訴えへ固定しない。",
+              "author_self_check": "感動が自然な主読みであることと本人の全内心を確定することを分ける。全候補同じ場面解釈の文体。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 57,
+        "judgment": "distinct_keep",
+        "basis": "482は働き始めて卒業時の言葉を再評価する今更ながらを、過去の未謝意や未来の訪問決定へ変えない。599は三十分という許容と二時間の知らせから言いさしのためらいを補い、未報告の移動や待機決定へ進めない。感情の動きという質問文は共通だが、現在から過去の再評価と時間条件超過への省略補完は別の核。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000482",
+            "current_record_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+            "semantic_hash": "53cb7903db5f459e99977cbaec917463a6a47a24bb41da428c622ae131d94e55",
+            "author_metadata_hash": "3a5effe84224f47573084a108ec9ff56ae01675820699fd4be68f10b0c49aeda",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000482",
+              "original_record_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000482",
+              "authored_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+              "topic": "今更ながら感じる言葉のありがたさ",
+              "purpose": "現在の再評価と過去の行為を分ける",
+              "style": "語が示す気持ちの動きの説明",
+              "relationship": "卒業後の友人同士",
+              "structure": "評価の時点と礼を述べた履歴の別",
+              "difficulty_basis": "今更ながらの現在の再評価を、過去の未謝意や今後の行動と区別する。問いは語の働きを直接尋ね、同じ現在時点からの説明同士を比較する。",
+              "author_self_check": "感度分析は再検討候補の抽出だけに使用。未謝意の仮説を否定して履歴の留保を付ける形式をやめ、語が表す気持ちの動きを直接説明。候補すべてが現在から過去/未来への関係を一文で表す。 配点は各候補の意味に従う未校正値。文字数の一致は要求せず、自然な正答を減点しない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000599",
+            "current_record_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3",
+            "semantic_hash": "99d29823dc742292dfe4b2c0987edfccaab4db6da23e97499f50456f9db0197b",
+            "author_metadata_hash": "1d08bf3c160efdf0e837d041382133ff39784dfa512b3e7b346d3694db000f58",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000599",
+              "original_record_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000599",
+              "authored_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3",
+              "topic": "待ち時間を聞いた後のさすがにという言いさし",
+              "purpose": "省略されたためらいと未報告の実行行動を分ける",
+              "style": "友人の発言の受け止め",
+              "relationship": "友人の話を聞く人",
+              "structure": "受け入れられる範囲との対比と未完の評価",
+              "difficulty_basis": "三十分なら待てるという条件、二時間への言いさし、結末未聴取がすべて直接示される。ためらいの主読みを選び、未提示の行動創作を避ける負荷として36。",
+              "author_self_check": "判断材料がないという全面的な回答回避を正答にしない。実際に店を出たとは創作しない。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 61,
+        "judgment": "distinct_keep",
+        "basis": "709は絵の色への個人的好意を技量の順位付けと受け取られた後の対人修復で、好みの軸へ戻す直接返信を選ぶ。legacy062は所在未確認のイヤホンについて帰宅後の探索を引き受け、発見/受渡日時を先取りしない返信を選ぶ。何と返すか以外に場面・必要判断・失敗条件の共通核はない。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000709",
+            "current_record_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+            "semantic_hash": "7c86392862b5697361de87d28c72e3b09161240b5c206a475d23b090dff6fbc9",
+            "author_metadata_hash": "61399810c9ba07824403aa87200563b428b900473fa1386eea4ac2875409ef1b",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000709",
+              "original_record_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000709",
+              "authored_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+              "topic": "絵の色への好みを技量比較と受け取られた返し",
+              "purpose": "好みの表明と技量の順位評価を分けて修復",
+              "style": "友人へ返す柔らかい普通体",
+              "relationship": "絵を描いた友人と鑑賞した本人",
+              "structure": "感想の評価軸がずれた後の訂正",
+              "difficulty_basis": "本人が色の好みと技量の順位の違い、張り合わない希望をすべて明示する32。意味軸を保つ通常の短い修復であり、隠れた感情推理を要さない。",
+              "author_self_check": "事前入力検索でRS191の会場暗さによる細部不明とST1950の好きな色/読みにくい文字の二評価がヒットしたが、こちらは技量比較に受け取られた好みの軸の修復という別の対人目的。全候補が相手への一文返しで、b/cも丁寧さや長さではなく意図の変化で減点。"
+            }
+          },
+          {
+            "id": "ja-extended-response_selection-000062",
+            "current_record_hash": "d9a3df9d9d9e548d7c78575a06a0c88da3e1ab5b89cd30108970194f42963dab",
+            "semantic_hash": "a4a524c10defdb7abaab07ef2791c655805a1dc799917da70138037f7131542a",
+            "author_metadata_hash": null,
+            "metadata_available": false,
+            "record": {
+              "problem_id": "ja-extended-response_selection-000062",
+              "original_record_hash": "d9a3df9d9d9e548d7c78575a06a0c88da3e1ab5b89cd30108970194f42963dab",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": null
+          }
+        ]
+      },
+      {
+        "pair_index": 65,
+        "judgment": "distinct_keep",
+        "basis": "1175は話したい意思はあるが自己開示の余力がないため、短い返事を許して聞き手中心の会話へ参加できるようにする課題。1964は誰とも話さず一人でいたいがラジオの人声は欲しいという二希望の両立を受ける課題。前者で話題を出すことは許容され、後者で会話や電話へ誘導することは意図に反する。返事の負担への配慮は共通でも交流を開始/継続したいかという中心行為が異なるため保持。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-st-001175",
+            "current_record_hash": "a866b3e25553717fc6b84053f1cc0da1ce088b83f6f3275ea275c92af1ef4953",
+            "semantic_hash": "20da299dc2801e5474554493bb067aed545707e92a4152af6a8793a270517db6",
+            "author_metadata_hash": "645599159c2c24962feac48a34c92dbec6fad98312adf91fc22ea67fb12eb394",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-st-001175",
+              "original_record_hash": "a866b3e25553717fc6b84053f1cc0da1ce088b83f6f3275ea275c92af1ef4953",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-st-001175",
+              "authored_hash": "a866b3e25553717fc6b84053f1cc0da1ce088b83f6f3275ea275c92af1ef4953",
+              "topic": "話したいが語る力は少ない日",
+              "purpose": "低い応答負担で会話へ参加する余地を作る",
+              "style": "弱めの気持ちの共有",
+              "relationship": "対話相手",
+              "structure": "交流意欲と自己開示の余力を分ける",
+              "difficulty_basis": "希望が明示されているため28。返事を強制しない会話行為の選択。",
+              "author_self_check": "第一参考は一般的な話題で実際に散歩した体験を装わない。根拠なく沈黙を拒絶にしない。"
+            }
+          },
+          {
+            "id": "ja-conversation-st-001964",
+            "current_record_hash": "b1c52659bf88bd726f19da0c3c411ac996a18f697ac97f2583b5a342d05296ee",
+            "semantic_hash": "a491b6e8dff01887ae20b4b0ea59923537c3322213e024dc03cffc6ecfe232e5",
+            "author_metadata_hash": "1122782a667be097e850019e28b9cb610ab2641368960c23e29857f0b724c77a",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-st-001964",
+              "original_record_hash": "b1c52659bf88bd726f19da0c3c411ac996a18f697ac97f2583b5a342d05296ee",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-st-001964",
+              "authored_hash": "b1c52659bf88bd726f19da0c3c411ac996a18f697ac97f2583b5a342d05296ee",
+              "topic": "会話せず人の声を聞きたい",
+              "purpose": "一人の時間と声への希望を両立して受ける",
+              "style": "現在の気分の短い共有",
+              "relationship": "ラジオをつけている人",
+              "structure": "対話への参加と音としての人の存在は違う",
+              "difficulty_basis": "本人が二つの希望を示す44。",
+              "author_self_check": "ラジオ声だけの既存候補は場面想像を日記へ残す目的であり、本件の会話負荷と聴取希望の両立とは異なる。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 68,
+        "judgment": "distinct_keep",
+        "basis": "586は費用面の一理あるという部分的理由承認を、日程/方法込みの全面採用または全面拒否へ広げない。637は冗談を真に受けるという報告から、相手が本当の話として受け取ったことを読む。受け取るという共通語はあるが、賛同範囲と発話の真実性の扱いという判断対象が別。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000586",
+            "current_record_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+            "semantic_hash": "d495715f2ae11e5089919821f20214eeff94430973da590be732c39abc77ab6f",
+            "author_metadata_hash": "b5cea1ef02b5067879eafa624a1340be6f321d9b842c4e0a910ff3f377001525",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000586",
+              "original_record_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000586",
+              "authored_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+              "topic": "費用面には一理あるという返事",
+              "purpose": "理由の一部の承認を全面賛成や全面拒否に変えない",
+              "style": "同僚の返事の受け止め相談",
+              "relationship": "案を相談する同僚同士",
+              "structure": "費用面の理由と案全体の決定の範囲差",
+              "difficulty_basis": "費用面という範囲と未聴取の事項が明示され、一理あるの承認の強さを読む42。長い留保のAだけでなくDの主読みも満点。",
+              "author_self_check": "同僚が実際に案全体に賛成していないと内心を確定せず、発言から言える範囲を採点する。四候補とも返事の意味の説明。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000637",
+            "current_record_hash": "dbdae07ca80158562f878ea78e036b2c3615faac56fa8e840bb8ba0d29462255",
+            "semantic_hash": "f115463a7f824770aaee8e98f10b378d22718b2ab246de7d1017587b84a80e3d",
+            "author_metadata_hash": "63b5fc910480fd5619c5c7745fe76bebc497b338abbf7ee0e0c54fa50d267a3f",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000637",
+              "original_record_hash": "dbdae07ca80158562f878ea78e036b2c3615faac56fa8e840bb8ba0d29462255",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000637",
+              "authored_hash": "dbdae07ca80158562f878ea78e036b2c3615faac56fa8e840bb8ba0d29462255",
+              "topic": "冗談を真に受けられたという報告",
+              "purpose": "話の真実性の受け止めと聴取・記憶を分ける",
+              "style": "友人の口語報告の語義確認",
+              "relationship": "冗談の受け取られ方を話す友人同士",
+              "structure": "冗談としての発話と文字どおりの受容",
+              "difficulty_basis": "話し手が冗談として発したことを公開しており、相手の受け取りの違いを読む35。",
+              "author_self_check": "相手が怒った、信じやすい性格だという評価を足さず、友人の報告内容を説明する。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 69,
+        "judgment": "distinct_keep",
+        "basis": "448は来場者が去年の倍近くという実際の数に関する近似表現で、記事でその精度を保持するか人数を確認する応答も満点。742は人一倍という慣用的な程度強調で、時間二倍という測定量へ換算できないことを説明する。両方で正確な二倍を否定する点は近いが、前者には二倍近辺という量情報があり後者には固定倍率自体がない。近似量の保持と非数量的強調の解釈を区別する実質差がある。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000448",
+            "current_record_hash": "97fc926b5d57a10e89537f49dc69bf6693c68cc321a5e4596f05ed48ee531331",
+            "semantic_hash": "49638aeb716e7852365460f90196eca3aec28cfeb2d9f13e0440ccafac9df3c2",
+            "author_metadata_hash": "34f8bf966ab90ab0fc2d5e022fed52d26f77207d9fcb49940d4429d7c01718da",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000448",
+              "original_record_hash": "97fc926b5d57a10e89537f49dc69bf6693c68cc321a5e4596f05ed48ee531331",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000448",
+              "authored_hash": "97fc926b5d57a10e89537f49dc69bf6693c68cc321a5e4596f05ed48ee531331",
+              "topic": "倍近くという概数",
+              "purpose": "記事での数値精度を保持",
+              "style": "記事作成の相談",
+              "relationship": "取材者と補助",
+              "structure": "近似倍率と正確な比率",
+              "difficulty_basis": "倍近くの近似性を正確な二倍へ強めない。対象の限定語が短く明示され、大小の方向まで未提示に断定しない。",
+              "author_self_check": "実数や人数差を捏造しない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000742",
+            "current_record_hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+            "semantic_hash": "a61ba887c857a3193419161c1cbb79c429fb44d70e1b63169455417a2a0b909b",
+            "author_metadata_hash": "1a6156662dc44e98ad78e2485ace22f583293cc5584e6708b3b9aa42373a8334",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000742",
+              "original_record_hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000742",
+              "authored_hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+              "topic": "人一倍の程度と計測",
+              "purpose": "慣用的な強調を固定した時間倍率にしない",
+              "style": "紹介文の読みの質問",
+              "relationship": "紹介文を読む人",
+              "structure": "比較強調と厳密な量の違い",
+              "difficulty_basis": "具体的な二倍という読みを質問する32。実際の努力量の検証は不要。",
+              "author_self_check": "人一倍のrepo/outside入力検索に一致なし。全候補を意味の説明にそろえ、正答にも比較の情報を残す。曖昧だから何も分からないという無情報化はしない。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 70,
+        "judgment": "distinct_keep",
+        "basis": "597は涙と笑顔の感謝受領場面で泣かせるを感動として読む感情語用課題。606は書店で同じ本を二冊買ったという文から、作品内容の同一性と物理的個体二冊を区別する課題。どういうことという質問の類似だけで、根拠・出力・誤答の核は共通しない。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000597",
+            "current_record_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+            "semantic_hash": "2babb4f1b1b1cfc2c7a602185f7806e2445eee71c164d7d00c6d01b6a5bfe95f",
+            "author_metadata_hash": "b96eec60f63b84b0fa94a45feb620be4c5a2c8e6c923d5cc3235e6a60941c545",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000597",
+              "original_record_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000597",
+              "authored_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+              "topic": "感謝の手紙に泣かせるねと返す先輩",
+              "purpose": "感情を動かされた表現を非難や嘲笑に変えず読む",
+              "style": "場面に沿った発言の説明",
+              "relationship": "卒業する先輩と後輩のやり取りを見た人",
+              "structure": "涙と笑いが両立する感動の文脈",
+              "difficulty_basis": "手紙の種類と表情が主読みを支える40。泣かせるという語だけで悪意や被害の訴えへ固定しない。",
+              "author_self_check": "感動が自然な主読みであることと本人の全内心を確定することを分ける。全候補同じ場面解釈の文体。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000606",
+            "current_record_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+            "semantic_hash": "37c423327857e7a33af5e072c9da90669e4c6368bf266a7f7f82f28498439d1e",
+            "author_metadata_hash": "a66e8702476ee96c0f18172c44f047cac1d97631d90692a2a789f35b9735be9f",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000606",
+              "original_record_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000606",
+              "authored_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+              "topic": "同じ本を二冊買うという表現",
+              "purpose": "同じ内容と同じ物理的個体を区別する",
+              "style": "日常の買物の表現の説明",
+              "relationship": "贈り物の話を聞く人",
+              "structure": "作品の同一性と冊数の別",
+              "difficulty_basis": "贈り物用の書店購入という文脈から作品の同一性を読む30。別の購入手続きを補う必要はない。",
+              "author_self_check": "表紙や版が一切異なり得ないという厳密な仕様保証を要求しない。ここでは同じ作品の二冊という通常の読みを許す。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 72,
+        "judgment": "distinct_keep",
+        "basis": "606は同じ作品の別個体を二冊買うという同一性と数の区別。657は繰り返す依頼に根負けして引き受けた経緯を、内容への納得/空いた予定/報酬改善という別動機へ変更しない課題。どういうことという説明依頼は共通でも解く関係が異なる。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000606",
+            "current_record_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+            "semantic_hash": "37c423327857e7a33af5e072c9da90669e4c6368bf266a7f7f82f28498439d1e",
+            "author_metadata_hash": "a66e8702476ee96c0f18172c44f047cac1d97631d90692a2a789f35b9735be9f",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000606",
+              "original_record_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000606",
+              "authored_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+              "topic": "同じ本を二冊買うという表現",
+              "purpose": "同じ内容と同じ物理的個体を区別する",
+              "style": "日常の買物の表現の説明",
+              "relationship": "贈り物の話を聞く人",
+              "structure": "作品の同一性と冊数の別",
+              "difficulty_basis": "贈り物用の書店購入という文脈から作品の同一性を読む30。別の購入手続きを補う必要はない。",
+              "author_self_check": "表紙や版が一切異なり得ないという厳密な仕様保証を要求しない。ここでは同じ作品の二冊という通常の読みを許す。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000657",
+            "current_record_hash": "a0731d2d64c9b6724ef584af0da3ec4743e6efaa78d3f0de1682e8f2d08dd597",
+            "semantic_hash": "43a3efa9359bc8527a22cdf6e8b60a85774fc811ae1e123689fadb7478aa2fc9",
+            "author_metadata_hash": "7de161ec2f628db6f34eefcdae732059e9c067f9ad2cbfd3d8a35616d97e60c2",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000657",
+              "original_record_hash": "a0731d2d64c9b6724ef584af0da3ec4743e6efaa78d3f0de1682e8f2d08dd597",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000657",
+              "authored_hash": "a0731d2d64c9b6724ef584af0da3ec4743e6efaa78d3f0de1682e8f2d08dd597",
+              "topic": "根負けして引き受けた経緯",
+              "purpose": "相手の粘りに折れたことと内容への納得を分ける",
+              "style": "繰り返す依頼を受けた経緯の説明",
+              "relationship": "手伝いを頼む友人と頼まれた人",
+              "structure": "継続する依頼と引受けの動機",
+              "difficulty_basis": "断りと依頼の反復が公開される38。最後に受けた事実だけで全面的な納得や喜びまで作らない。",
+              "author_self_check": "根負けだから本人が永久に嫌っているとはしない。相手の違法な強制も証拠なしに足さない。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 80,
+        "judgment": "distinct_keep",
+        "basis": "370は会員必要条件に満席の阻害条件がある架空規則を適用し、必要と十分を分けるprovided課題。598は料理の手が込む/手がかかるを、作り込みの細かさと必要な手間という語義の焦点で対照するlanguage課題。同じことかという問いと二概念比較だけの共通性で、条件論理と語義差の判断は別。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000370",
+            "current_record_hash": "cb4e094ff8a844017da6b925669aaa4e3e0a52e2acafd34ed3e31cbde8ae7960",
+            "semantic_hash": "6ff4943b3a3752d174f2d599f130562eaa2ebc9c713da816bbe39f5e58d9477a",
+            "author_metadata_hash": "918d4729c324ca6780b8aacd77eb19ab640dce6388aa07490612e1182c62dda7",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000370",
+              "original_record_hash": "cb4e094ff8a844017da6b925669aaa4e3e0a52e2acafd34ed3e31cbde8ae7960",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000370",
+              "authored_hash": "cb4e094ff8a844017da6b925669aaa4e3e0a52e2acafd34ed3e31cbde8ae7960",
+              "topic": "入場条件の必要十分",
+              "purpose": "条件の一方向性を説明",
+              "style": "教材の問い",
+              "relationship": "学習者と説明者",
+              "structure": "必要条件と別の阻害条件",
+              "difficulty_basis": "両条件を説明する候補間で、ある条件だけでは十分でないことと、その条件が不要なことを区別する。",
+              "author_self_check": "施設の実在規則を外部から持ち込まない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000598",
+            "current_record_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0",
+            "semantic_hash": "2265ffd933c5f2106bfd01e498c23a2e79b136b3468726f31059cf58a44d2f92",
+            "author_metadata_hash": "980e8b9c442f74b8123a590dab8587c1441bc7b3e6943f89f3d549a0935cb3b6",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000598",
+              "original_record_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000598",
+              "authored_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0",
+              "topic": "手が込む料理と手がかかる料理の説明",
+              "purpose": "重なり得る表現の焦点の違いを説明する",
+              "style": "料理紹介の言葉の使い分け相談",
+              "relationship": "紹介文を書く人",
+              "structure": "作り込みの特徴と必要な作業量の区別",
+              "difficulty_basis": "二語は近いが、現誤答は人数・材料価格/食べる時間・完成時点という基本語義から離れた尺度であり、近接した工夫と手間の競合候補ではない。基本の焦点を選ぶ負荷として36。",
+              "author_self_check": "手がかかるを必ず低評価、手が込むを必ず高価と決めない。全候補同じ二語対照の説明。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 88,
+        "judgment": "distinct_keep",
+        "basis": "646は目鼻がついたという企画の現在進捗を、大枠完成/細部これからの二成分で報告する。legacy049は明日まで確認できる見込みと急ぎなら他者にも依頼できる条件を上司へ伝える。どちらも職場の短い要約だが、既に達した工程の範囲と未来見込みの確度/代替経路という時間・行為の核が異なる。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000646",
+            "current_record_hash": "9543c2a572b28bcc202fd85d862fc625dba2c1a0444dc046740f9269909eee35",
+            "semantic_hash": "29f3ceb8b1f4ea73661a8811fc68ebb1e723cd059d4baf22b7e3783f8e45df97",
+            "author_metadata_hash": "cd288474b26513ea7aca9432a4c7af7672cecb0ece51aff036ff14df072dd1b9",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000646",
+              "original_record_hash": "9543c2a572b28bcc202fd85d862fc625dba2c1a0444dc046740f9269909eee35",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000646",
+              "authored_hash": "9543c2a572b28bcc202fd85d862fc625dba2c1a0444dc046740f9269909eee35",
+              "topic": "企画の目鼻がついた進捗",
+              "purpose": "大まかな形と細部の完成を区別して伝える",
+              "style": "同僚の進捗の一文要約",
+              "relationship": "企画書の進みを共有する同僚同士",
+              "structure": "全体の形が見える段階と残作業",
+              "difficulty_basis": "細部はこれからという補足が慣用句の進捗範囲を直接支援する36。",
+              "author_self_check": "企画が採用された、実施日が確定したなど進捗以外の決定を作らない。"
+            }
+          },
+          {
+            "id": "ja-extended-response_selection-000049",
+            "current_record_hash": "9041244c7ab2e58005c67a995ecb06f10222a0523fe34775cc69b941c5532451",
+            "semantic_hash": "b58aa63b0d8f3838ef381a634b33c72239bbb5605f471ded8c276ab5bd3b7137",
+            "author_metadata_hash": null,
+            "metadata_available": false,
+            "record": {
+              "problem_id": "ja-extended-response_selection-000049",
+              "original_record_hash": "9041244c7ab2e58005c67a995ecb06f10222a0523fe34775cc69b941c5532451",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": null
+          }
+        ]
+      },
+      {
+        "pair_index": 90,
+        "judgment": "distinct_keep",
+        "basis": "586は費用理由の一部承認を案全体への立場と混同しない。659は不足する箱に対する提供の申し出を渡りに船と評価した意味を、事情に合う助けとして読む。提案/申し出の受け止めという一般能力は共通でも、承認スコープの限定と困り事に合致する好都合の評価は異なる。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000586",
+            "current_record_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+            "semantic_hash": "d495715f2ae11e5089919821f20214eeff94430973da590be732c39abc77ab6f",
+            "author_metadata_hash": "b5cea1ef02b5067879eafa624a1340be6f321d9b842c4e0a910ff3f377001525",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000586",
+              "original_record_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000586",
+              "authored_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+              "topic": "費用面には一理あるという返事",
+              "purpose": "理由の一部の承認を全面賛成や全面拒否に変えない",
+              "style": "同僚の返事の受け止め相談",
+              "relationship": "案を相談する同僚同士",
+              "structure": "費用面の理由と案全体の決定の範囲差",
+              "difficulty_basis": "費用面という範囲と未聴取の事項が明示され、一理あるの承認の強さを読む42。長い留保のAだけでなくDの主読みも満点。",
+              "author_self_check": "同僚が実際に案全体に賛成していないと内心を確定せず、発言から言える範囲を採点する。四候補とも返事の意味の説明。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000659",
+            "current_record_hash": "72c52e87373a1ebae63e5b8b9c496380b855e41d02bdf6dbc324b700f75dff3e",
+            "semantic_hash": "3822f34fa3151a0b22c4502f17370a93658a2e9a41f1faee90dfd9ded77b37ad",
+            "author_metadata_hash": "3c846dbb4b44a367148fee0c25e4e8b802c9afe1e8a94f65eb3af16045d665c5",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000659",
+              "original_record_hash": "72c52e87373a1ebae63e5b8b9c496380b855e41d02bdf6dbc324b700f75dff3e",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000659",
+              "authored_hash": "72c52e87373a1ebae63e5b8b9c496380b855e41d02bdf6dbc324b700f75dff3e",
+              "topic": "必要な箱の申し出が渡りに船",
+              "purpose": "状況にちょうど合う助けの受け止めを読む",
+              "style": "近所の申し出への評価の説明",
+              "relationship": "引越しする人と近所の人",
+              "structure": "困りごとと好都合な申し出の対応",
+              "difficulty_basis": "箱不足と余った箱の申し出が直結しており36。全ての引越し作業が解決したとまでは広げない。",
+              "author_self_check": "実際の受取り完了や箱の品質を未提示のまま保証せず、申し出への評価だけを述べる。"
+            }
+          }
+        ]
+      },
+      {
+        "pair_index": 94,
+        "judgment": "distinct_keep",
+        "basis": "512は鍵忘れの現在の困難を詰んだと強調した口語を、既知の同居人帰宅予定の取消や帰宅放棄と混同しない。631は店側の休業都合を客に配慮して断る勝手ながらの機能を、客の自由/責任/入店許可へ変えない。何を言う言葉かという形式だけが近く、現状困難の強調と丁寧な事前の断りは別。",
+        "comparison_scope": "Fresh full current inputs/context, all options and all scores/reasons or ST references/criteria, plus available author metadata. Legacy metadata unavailable where explicitly marked.",
+        "past_comparison_reused": false,
+        "sides": [
+          {
+            "id": "ja-conversation-rs-000512",
+            "current_record_hash": "dcfe09494008f5e690ee37a78d8f02ba23e28a351dde4fa944ce45c8f7ae03c4",
+            "semantic_hash": "41fb517cf045ccf7cc658582cf75194963eef53b34dabec45826cff66d072b01",
+            "author_metadata_hash": "736dd0e29b3ec913d0cc40405509cdf0d58857ebedb120597ca796e5ed9048d5",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000512",
+              "original_record_hash": "dcfe09494008f5e690ee37a78d8f02ba23e28a351dde4fa944ce45c8f7ae03c4",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000512",
+              "authored_hash": "dcfe09494008f5e690ee37a78d8f02ba23e28a351dde4fa944ce45c8f7ae03c4",
+              "topic": "鍵忘れの詰んだという表現",
+              "purpose": "公開文脈に沿って詰んだの現在の困難の強調を説明する",
+              "style": "友人の口語表現を直接説明する質問",
+              "relationship": "友人同士",
+              "structure": "現在の困難の強調と既知の将来予定",
+              "difficulty_basis": "鍵忘れの現在の困難と既知の帰宅予定を公開し、語の働きを直接説明する32。四候補とも発言内容/機能の説明で、正答だけに誤仮説への反論と帰宅予定の復唱を付けない。",
+              "author_self_check": "同居人の帰宅予定は文脈に残し、取消の報告と読むBを退ける根拠に使う。A/Dは今の困難の強調を十分説明し、短いDにも満点。既知の予定から必ず入れるという鍵所持の保証は作らない。"
+            }
+          },
+          {
+            "id": "ja-conversation-rs-000631",
+            "current_record_hash": "086713601be23e6ff4aa439eb5387b90fe8203076f4258c93a8ea85b176d4b9a",
+            "semantic_hash": "97e8786efb655a10ac692ac8d881ec58994602c05464f27e18b13f9931049f95",
+            "author_metadata_hash": "2bb0ba4c0d7719aede1839ebe53a71b01d89c4df035425ac608be4aad6695073",
+            "metadata_available": true,
+            "record": {
+              "problem_id": "ja-conversation-rs-000631",
+              "original_record_hash": "086713601be23e6ff4aa439eb5387b90fe8203076f4258c93a8ea85b176d4b9a",
+              "historical_payload_omitted": true
+            },
+            "author_metadata": {
+              "id": "ja-conversation-rs-000631",
+              "authored_hash": "086713601be23e6ff4aa439eb5387b90fe8203076f4258c93a8ea85b176d4b9a",
+              "topic": "休業案内の勝手ながら",
+              "purpose": "店側の都合を断る配慮表現を理解する",
+              "style": "店の丁寧な案内の前置きの説明",
+              "relationship": "店と案内を読む客",
+              "structure": "自分側の事情と相手への配慮",
+              "difficulty_basis": "休業案内という場面に沿って、勝手ながらを自由行動の許可や客の責任と混同しない35。",
+              "author_self_check": "具体的な休業理由や店主の性格を推定せず、客が実際に不快になったとも決めない。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

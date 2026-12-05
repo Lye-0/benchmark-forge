@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-82",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001496",
+      "authored_hash": "32ebaf42b59de53839739c8bacacd6516fbdb1ebc15bb768ffde70e8dde5f841",
+      "topic": "順番の更新中に入った休憩だけを案内する",
+      "purpose": "保持する進行情報と今発話する範囲を分ける",
+      "style": "客席への短い敬体",
+      "relationship": "発表会の進行係",
+      "structure": "元順→入替え→未公表→一区切り→休憩挿入→呼出し後回し→原因不明→今の範囲",
+      "difficulty_basis": "五分間の休憩だけという最新の発話範囲が直前で明示されている。演奏順の更新を全部再掲せず短い案内を作る低めの負荷。",
+      "author_self_check": "五分後の実際の再開完了や全員到着を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001497",
+      "authored_hash": "c974c58ff01a9aa6980706ac12de8eef575985a59a3b63ce4d2db3163ec6c6b7",
+      "topic": "質問の中身を撤回せず割込みだけ謝る",
+      "purpose": "謝罪の対象範囲を発話のタイミングに限定する",
+      "style": "先輩への自然な敬体",
+      "relationship": "説明中に質問した同僚",
+      "structure": "割込みへの謝罪→質問の必要維持→未回答→謝罪だけ",
+      "difficulty_basis": "対象が明示済みなので、簡潔な一文に不要な撤回を加えない。",
+      "author_self_check": "質問の具体的内容や職場の安全性は評価しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001498",
+      "authored_hash": "8866d4a8582499448efdef0e7cb765e47c4a9dc43d8d386351f49a9e92bc053d",
+      "topic": "もう一回の対象が歌でなく伴奏だけ",
+      "purpose": "確認した範囲を自分たちの動きに合わせて共有する",
+      "style": "隣への短い普通体",
+      "relationship": "合唱で隣に伝える歌い手",
+      "structure": "繰返しの省略→対象確認→伝達役→小節は不要→一言",
+      "difficulty_basis": "対象も動きも解決済みで、役割を越えた演奏指示を作らない。",
+      "author_self_check": "実曲の知識や音声は必要ない。"
+    },
+    {
+      "id": "ja-conversation-mt-001499",
+      "authored_hash": "f8b160daabf7d892310a38d5145d2f220a0df270b70d08869fcd33cfee92247c",
+      "topic": "かばんから立体作品になって出てくるハンカチ",
+      "purpose": "布の形の変化を作品ジャンルの冗談として受ける",
+      "style": "軽い普通体",
+      "relationship": "持ち物の形を笑う人",
+      "structure": "整えて入れる→出すと立体→彫刻の比喩",
+      "difficulty_basis": "形の変化を材質の変化や他者の行為へ補わない低負荷。",
+      "author_self_check": "濡れたか、何に押されたかは作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001500",
+      "authored_hash": "f7ef07ef8046da384c135db66bdc8a53a1c4d1bce8efe301556f6104776b7fe9",
+      "topic": "選ばずに検討を休むことを協力者へ伝える",
+      "purpose": "意思決定の保留を決着や助力の否定にしない",
+      "style": "友人への二文程度",
+      "relationship": "候補探しを手伝ってもらった人",
+      "structure": "検討休止→候補送付停止→助力は肯定→理由未整理→再開約束なし→返事",
+      "difficulty_basis": "方向は明示済みで、感謝と休止を両立させ未定の未来を作らない短文化。",
+      "author_self_check": "引越し理由や生活事情を推測しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001496",
+      "before_hash": "3a615aca21efe34df7ffda60fccefc506eaeb4ab7c5df7bd11af3923080f728b",
+      "after_hash": "32ebaf42b59de53839739c8bacacd6516fbdb1ebc15bb768ffde70e8dde5f841",
+      "reason": "著者自己再点検。五分間の休憩だけという最新の発話範囲が直前で明示されている。演奏順の更新を全部再掲せず短い案内を作る低めの負荷。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "c2a73b6a9dbb802535f14fced2f256283d74a738501d68306122404721f2cc39",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

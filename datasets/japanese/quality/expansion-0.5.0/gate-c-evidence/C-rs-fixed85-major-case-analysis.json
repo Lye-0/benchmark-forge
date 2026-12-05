@@ -1,0 +1,478 @@
+{
+  "source_evidence": "reviews/C-rs-fixed85-major-case-analysis.json",
+  "source_evidence_hash": "bf762a7876ee65126e1142de19b20d61c79f8d082c5ede0fb6d5cb5c838de602",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "author": "audit_rs",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "timestamp_utc": "2026-12-04T21:09:34.651449+00:00",
+    "scope": "14 selected cases of fixed85; all current public/evaluation/metadata fully read; advisory analysis, no draft or canonical changes",
+    "diagnostic_source": "C-rs-post175-85-after-second-pass-accepted.json",
+    "residual": "longest68.824% vs random43.824%; unresolved, not a numerical equality mandate",
+    "records": [
+      {
+        "id": "ja-conversation-rs-000506",
+        "current_hash": "d6b8a5b7e320b92e4ad46f80f2f68ca552ccf18121939199234870f3cb7a2b5e",
+        "classification": "necessary_scope",
+        "basis": "下書き閲覧と来週仕上げ合意の区別は問いの核心。Aの後半を落とすと引受範囲を答えず、否定を単なる拒否へ変えても不忠実。全候補は今は同じ解釈行為で、A39対他33–36の小差。ただし一つの慎重限定だけ正しい形式が累積すると留保語への近道は残る。",
+        "next_design_consideration": "保持し、pilotでは全候補に異なる条件関係の解釈が自然に必要な入力を比較する。",
+        "options": [
+          {
+            "id": "a",
+            "length": 39,
+            "score": 1.0,
+            "content": "下書きを見る返事ではあるけれど、来週の仕上げまで引き受けたとはまだ読めないね。"
+          },
+          {
+            "id": "b",
+            "length": 34,
+            "score": 0.25,
+            "content": "下書きを見るのは来週の仕上げの準備だから、引き受けた返事と読めるね。"
+          },
+          {
+            "id": "c",
+            "length": 33,
+            "score": 0.25,
+            "content": "期限が延びたので、今週の仕上げの申し出も取り消したという返事だね。"
+          },
+          {
+            "id": "d",
+            "length": 36,
+            "score": 0.25,
+            "content": "下書きが今日できるなら元の条件を満たすので、来週の仕上げも任せてよいね。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000517",
+        "current_hash": "fb4ad91bbb1c2b9ea6285ac24af796b78fd06dc38c09ce51028e324cd7663c1a",
+        "classification": "necessary_format",
+        "basis": "読書依頼と報告不要を一文に保つ二条件が必要。C30/B29はほぼ同語量で、Bは二文という明示違反。最長勝利は1字差でも診断では1件となるが、Cだけ情報量が多いわけではない。",
+        "next_design_consideration": "本文の一文形式差は保持。字数を揃えるため句読点を削る等はしない。",
+        "options": [
+          {
+            "id": "a",
+            "length": 26,
+            "score": 0.25,
+            "content": "資料を読む必要も、読んだと連絡する必要もありません。"
+          },
+          {
+            "id": "b",
+            "length": 29,
+            "score": 0.5,
+            "content": "資料をお読みのうえご参加ください。読了のご連絡は不要です。"
+          },
+          {
+            "id": "c",
+            "length": 30,
+            "score": 1.0,
+            "content": "読了のご連絡は不要ですが、資料をお読みのうえご参加ください。"
+          },
+          {
+            "id": "d",
+            "length": 28,
+            "score": 0.25,
+            "content": "資料を読んだ方だけ、必ず読了のご連絡をお願いいたします。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000528",
+        "current_hash": "93731c306c78b05da9849be58ed1b9ae611e629a07d2a919d10e44f71ad28fbb",
+        "classification": "necessary_scope",
+        "basis": "他作品の写真可と全体動画不可の二軸を保つ。A36に対しD28も満点、B29/C33も両軸を誤って説明する。Aの限定は必要だが最長と最短がともに満点になる構成でもある。",
+        "next_design_consideration": "必要な対象/媒体限定は保持。全ての応答に同じ全事実復唱を課すべきではない。",
+        "options": [
+          {
+            "id": "a",
+            "length": 36,
+            "score": 1,
+            "content": "ほかの作品は写真だけなら撮れるね。動画の禁止が解除されたわけではないよ。"
+          },
+          {
+            "id": "b",
+            "length": 29,
+            "score": 0.25,
+            "content": "その作品だけ撮影できないので、ほかは写真も動画も撮れるね。"
+          },
+          {
+            "id": "c",
+            "length": 33,
+            "score": 0.25,
+            "content": "写真の禁止が加わったので、ほかの作品も写真と動画の両方が禁止だね。"
+          },
+          {
+            "id": "d",
+            "length": 28,
+            "score": 1,
+            "content": "動画は引き続き禁止だよ。変わったのはその作品の写真だけ。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000537",
+        "current_hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+        "classification": "necessary_scope",
+        "basis": "申込と用紙入手は別行為で窓口/郵送条件も異なる。全候補が同じ短い案内、最長C31は誤答、B27/D30は満点。複数条件説明があること自体を欠点とはできない対照例。",
+        "next_design_consideration": "現版保持。候補の同じ行為と条件粒度の設計例として参照。",
+        "options": [
+          {
+            "id": "a",
+            "length": 28,
+            "score": 0.25,
+            "content": "申し込みも申込用紙の取り寄せも、郵送で受け付けています。"
+          },
+          {
+            "id": "b",
+            "length": 27,
+            "score": 1,
+            "content": "申し込みは窓口のみ。申込用紙は郵送で取り寄せられます。"
+          },
+          {
+            "id": "c",
+            "length": 31,
+            "score": 0.25,
+            "content": "郵送での取り扱いは一切ありません。すべて窓口をご利用ください。"
+          },
+          {
+            "id": "d",
+            "length": 30,
+            "score": 1,
+            "content": "申込用紙の取り寄せだけ郵送可。申し込みは窓口で受け付けます。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000539",
+        "current_hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+        "classification": "necessary_scope",
+        "basis": "既読三冊を消さず全作品未調査を保持する。全候補が訂正文/説明で、最長B38は未支持の全集合、C33/D36は満点。単純な短い肯否より必要な集合範囲が評価対象。",
+        "next_design_consideration": "現版保持。真偽と集合範囲で選べる対照例。",
+        "options": [
+          {
+            "id": "a",
+            "length": 35,
+            "score": 0.25,
+            "content": "この作家の本は一冊も読んだことがありません。先ほどの話は取り消します。"
+          },
+          {
+            "id": "b",
+            "length": 38,
+            "score": 0.25,
+            "content": "この作家の本は三冊しか出ていないので、全部読んだという説明で正しかったです。"
+          },
+          {
+            "id": "c",
+            "length": 33,
+            "score": 1,
+            "content": "全部読んだと言いましたが、読んだのは図書館の棚にあった三冊でした。"
+          },
+          {
+            "id": "d",
+            "length": 36,
+            "score": 1,
+            "content": "読んだのは三冊です。この作家の全作品を読んだかどうかは確認していません。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000542",
+        "current_hash": "76ae7b1a1b066a2fdf33a227572eabf4362cc50942d84a732a717b09f5404ef5",
+        "classification": "necessary_scope",
+        "basis": "塩量保持と酸味調整の二点は元の方針。B35は逆方針、C32は一部正しいが減塩創作.5、A30/D26は満点。最長誤答にも自然な二条件説明がある。",
+        "next_design_consideration": "現版保持。部分点は長さでなく保持された調整方針に基づく。",
+        "options": [
+          {
+            "id": "a",
+            "length": 30,
+            "score": 1,
+            "content": "レモン汁で酸味を加えて、塩の量を増やさずに味を引き締めます。"
+          },
+          {
+            "id": "b",
+            "length": 35,
+            "score": 0.25,
+            "content": "塩の量を増やして、レモン汁の酸っぱさが分からないくらい濃い味にします。"
+          },
+          {
+            "id": "c",
+            "length": 32,
+            "score": 0.5,
+            "content": "レモン汁を加えて味を引き締めます。これで料理の塩分も減らせます。"
+          },
+          {
+            "id": "d",
+            "length": 26,
+            "score": 1,
+            "content": "塩は増やさず、レモンの酸味で味にメリハリを付けます。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000546",
+        "current_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+        "classification": "necessary_scope",
+        "basis": "全候補が柔らかい持ち物案内。筆記具だけの限定を消す必要はなく、A/D24対B/C22の2字差。Bも筆記具＋服装、Cも持ち物＋歓迎で、誤答が別行為だから短いわけではない。",
+        "next_design_consideration": "ST-B助言どおり必要条件を保持。2字を埋めるfillerは不要。",
+        "options": [
+          {
+            "id": "a",
+            "length": 24,
+            "score": 1,
+            "content": "筆記具だけお持ちいただき、気軽にご参加ください。"
+          },
+          {
+            "id": "b",
+            "length": 22,
+            "score": 0.25,
+            "content": "筆記具をお持ちのうえ、正装でご参加ください。"
+          },
+          {
+            "id": "c",
+            "length": 22,
+            "score": 0.25,
+            "content": "持ち物は不要ですので、気軽にご参加ください。"
+          },
+          {
+            "id": "d",
+            "length": 24,
+            "score": 1,
+            "content": "当日は筆記具を一つお持ちいただければ大丈夫です。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000558",
+        "current_hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+        "classification": "necessary_scope",
+        "basis": "対象別表示であり全数値復唱は必須でない。B34とD26をともに満点、最長C35はラベル誤配分。具体性の量だけを満点条件にしない現版。",
+        "next_design_consideration": "現版保持。必要情報を全復唱と同一視しない対照例。",
+        "options": [
+          {
+            "id": "a",
+            "length": 30,
+            "score": 0.25,
+            "content": "100%が一つ出ていれば、左右も同じく満充電という意味だね。"
+          },
+          {
+            "id": "b",
+            "length": 34,
+            "score": 1.0,
+            "content": "100%はケースの残量だね。左右は別表示で、左20%、右70%だよ。"
+          },
+          {
+            "id": "c",
+            "length": 35,
+            "score": 0.25,
+            "content": "ケースの100%は左だけの満充電表示だから、左100%、右70%だね。"
+          },
+          {
+            "id": "d",
+            "length": 26,
+            "score": 1.0,
+            "content": "ケースだけが100%で、左右の残量はそれぞれ別だよ。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000559",
+        "current_hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+        "classification": "mixed_optional_expansion",
+        "basis": "時刻未知と伝言可は必要だが、C41の不在説明と柔らかい導入は全文必須ではなくD24で足りる。誤答A34/B32も同じ丁寧な電話行為。最長/最短双方満点なので単純な正答短縮では逆偏りになる。",
+        "next_design_consideration": "意味/敬体の受入れは保持。pilotでは同じ行為の候補がそれぞれ自然な対応根拠を持つ設計を参考に、必要なら入力目的から再考。",
+        "options": [
+          {
+            "id": "a",
+            "length": 34,
+            "score": 0.25,
+            "content": "担当は五分で戻りますので、そのままお待ちください。伝言は承れません。"
+          },
+          {
+            "id": "b",
+            "length": 32,
+            "score": 0.25,
+            "content": "担当者は本日休みです。明日必ず折り返しますので、ご安心ください。"
+          },
+          {
+            "id": "c",
+            "length": 41,
+            "score": 1,
+            "content": "ただいま席を外しており、戻りの時刻は分かりかねます。よろしければご伝言を承ります。"
+          },
+          {
+            "id": "d",
+            "length": 24,
+            "score": 1,
+            "content": "戻り時刻は未確認ですが、伝言はお預かりできます。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000519",
+        "current_hash": "ff5914e5918b838ede290784467d73a1e1b06b7460f1a45acb1a3c58503dc05c",
+        "classification": "residual_optional_expansion",
+        "basis": "全候補は同じ感情関係の解釈だが、満点D35は一般化した受容、B28は短い区別。誤答A33/C30も二対象を扱うため粒度差は小さい。最長だけ見る方法はなお勝つ。",
+        "next_design_consideration": "現版を数字だけで改稿しない。複数満点で生じるcase baseline50%と、最長100%を併記する。",
+        "options": [
+          {
+            "id": "a",
+            "length": 33,
+            "score": 0.25,
+            "content": "自分でも欲しくなってこそ、贈ってよかったという喜びなんだと思うよ。"
+          },
+          {
+            "id": "b",
+            "length": 28,
+            "score": 1.0,
+            "content": "贈って喜ばれるうれしさと、自分の好みは別でいいと思うよ。"
+          },
+          {
+            "id": "c",
+            "length": 30,
+            "score": 0.25,
+            "content": "相手が喜んだ分、自分でも同じのを使いたくなったんだと思うよ。"
+          },
+          {
+            "id": "d",
+            "length": 35,
+            "score": 1.0,
+            "content": "自分の好みとは違っても、相手が気に入ってくれたらうれしいことはあるね。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000533",
+        "current_hash": "2d1600f197968e4fde58fc5284329fd478044d9164abddde0ee7e8578a575a82",
+        "classification": "residual_optional_expansion",
+        "basis": "問いは再鑑賞拒否かなのでA30で十分。C41は前向き主読み＋選択未決定の追加留保を持つ長い満点。B37/D35も返事の解釈だが、それぞれ一つの結論へ収束する。Cの長さ全てを必須条件とは主張できない。",
+        "next_design_consideration": "pilot後の再考候補。Cを削って比率だけ変えるより、評価する選択段階を入力目的に明示するか候補全体の解釈粒度を設計し直す。",
+        "options": [
+          {
+            "id": "a",
+            "length": 30,
+            "score": 1,
+            "content": "嫌というより、二度見る良さを挙げた前向きな返しに聞こえるね。"
+          },
+          {
+            "id": "b",
+            "length": 37,
+            "score": 0.25,
+            "content": "二回目だと気づくことが限られるので、別の作品がいいという返事に聞こえるね。"
+          },
+          {
+            "id": "c",
+            "length": 41,
+            "score": 1,
+            "content": "二回目にも良さがあると言っているね。これを見るともう決めた、とまでは言えないけど。"
+          },
+          {
+            "id": "d",
+            "length": 35,
+            "score": 0.25,
+            "content": "二回目に見る楽しみがあるから、この映画に決めたという返事に聞こえるね。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000543",
+        "current_hash": "fe3a65b92b181bd022704b874718c9323b256c560f834d5a1647bdbf85791bb0",
+        "classification": "residual_optional_expansion",
+        "basis": "A46は完遂祝福＋本人の自己評価を認める二段、D17も十分な満点。誤答B30は聴衆評価、C29は評価優先の反転という一つの誤り。会話行為は近づいたが、長い正答の任意の二段支持という残存構成がある。",
+        "next_design_consideration": "pilot後の再考候補。自然な短い拍手を減点しない。長いAを単に短縮せず、応答方針全体の比較を見直す。",
+        "options": [
+          {
+            "id": "a",
+            "length": 46,
+            "score": 1,
+            "content": "最後まで読めたの、よかったね。やりきった自分を褒めたい気持ち、そのまま大事にしていいと思う。"
+          },
+          {
+            "id": "b",
+            "length": 30,
+            "score": 0.25,
+            "content": "最後まで読めたなら、聞いた人にも作品の良さが伝わったんだね。"
+          },
+          {
+            "id": "c",
+            "length": 29,
+            "score": 0.25,
+            "content": "読み切れたことより、まず作品の出来を確かめたいところだね。"
+          },
+          {
+            "id": "d",
+            "length": 17,
+            "score": 1,
+            "content": "読み切れた自分に、まずは拍手だね！"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000549",
+        "current_hash": "d85e0e2d8a1dd47059556f80313733d4b71cca934c3c50368f7d177d4c58f5b5",
+        "classification": "multiple_valid_baseline",
+        "basis": "A33/C29/D25の三つが自然な共感で満点、B32は意欲を完成へ変える。Aには任意の描く対象への広がりがあり必須ではない。random75%なので最長100%との差25ptは他caseのbaseline25%と同一視できない。",
+        "next_design_consideration": "満点を不当減点して正解数を減らさない。易しい広い許容のcaseとして保持可能だが、同種の感想課題の比重をpilot設計時に考える。",
+        "options": [
+          {
+            "id": "a",
+            "length": 33,
+            "score": 1,
+            "content": "色が見えると描きたい気分が動くね。何を描こうか考えるのも楽しそう。"
+          },
+          {
+            "id": "b",
+            "length": 32,
+            "score": 0.25,
+            "content": "その色で一枚描き終えたんだね。久しぶりの絵が形になってよかった。"
+          },
+          {
+            "id": "c",
+            "length": 29,
+            "score": 1.0,
+            "content": "削った色鉛筆から、描きたい気持ちが戻ってきた感じなんだね。"
+          },
+          {
+            "id": "d",
+            "length": 25,
+            "score": 1,
+            "content": "久しぶりの色が、描き始めるきっかけになりそうだね。"
+          }
+        ]
+      },
+      {
+        "id": "ja-conversation-rs-000560",
+        "current_hash": "6472b68240e8e35749c22f1887230d470cd75e8b4007c16d3ffe603cb27e8867",
+        "classification": "residual_optional_expansion",
+        "basis": "A54は暮らし終了の反映＋気持ちの時間差という任意の可能性、C33だけでも満点。B30/D31は後悔/整理完了という一つの読み。全候補を反映にした後もAだけ二段支持で長く、長い満点に複数条件が必須という説明は不適切。",
+        "next_design_consideration": "pilot後の優先再考候補。追加共感を禁じたり正答を短縮したりせず、入力で求める応答目的と候補方針を再設計する。",
+        "options": [
+          {
+            "id": "a",
+            "length": 54,
+            "score": 1,
+            "content": "鍵を返すと、ここでの暮らしが終わったことが急に実感になるんだね。すぐには気持ちが追いつかない感じもありそう。"
+          },
+          {
+            "id": "b",
+            "length": 30,
+            "score": 0.25,
+            "content": "鍵を返してみて、引っ越すべきではなかったと感じているんだね。"
+          },
+          {
+            "id": "c",
+            "length": 33,
+            "score": 1,
+            "content": "長く暮らした場所との区切りが、鍵を返した瞬間にはっきりしたんだね。"
+          },
+          {
+            "id": "d",
+            "length": 31,
+            "score": 0.25,
+            "content": "鍵を返したことで、もう気持ちの整理もついたと感じているんだね。"
+          }
+        ]
+      }
+    ]
+  }
+}

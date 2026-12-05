@@ -1,0 +1,142 @@
+{
+  "batch_id": "C-st-root-b-01",
+  "author": "root (AI)",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "全5の公開入力、全参考、条件、軸、分類、タグ、知識依存、難度、モデルID非公開の生成情報および全authoringmetadataを独立実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001901",
+      "reviewed_hash": "32e826419dec977e147cb9c7abff858af117cbb70fd36571446a3899adf1498c",
+      "judgment": "accept",
+      "basis": "全欄・全metadata独立実読。二つの条件付き発話とじゃによる会話的な合意方向の両方を認め、二人の内心も無条件の確定も保証しない参考は適合。条件文だから何も進んでいないとだけ断ずる評価ではないことをexpectedで確認。67の根拠も意味的競合に対応する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001902",
+      "reviewed_hash": "76a23b7f4b863541470eaa4cff01d37a080c22c3e47c8deb8b212d68afb675b5",
+      "judgment": "accept",
+      "basis": "修正版全欄・metadataを独立実読。今回限定とかもへの弱化を除き、元の断らないと思うという予測を保って性格と保証への強化だけを区別する参考とmetadataへ整合した。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001903",
+      "reviewed_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+      "judgment": "accept",
+      "basis": "公開全欄と現行全metadataを再読。難度根拠も追加の挑戦/今日はこれ以上電話しないへ揃い、電話が練習だったという未提示の固定が除かれた。短い受容と追加不要の境界が整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001904",
+      "reviewed_hash": "25cd0af0b2d91a2b849fb61f46377b3e4b097aa529a6fa27088db547e4fc315f",
+      "judgment": "accept",
+      "basis": "全欄・全metadata独立実読。本人が両替と説明した架空の出来事の記録の大げささへ応じ、会計知識や誤請求へ展開しない二参考と16が適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001905",
+      "reviewed_hash": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78",
+      "judgment": "accept",
+      "basis": "修正版全欄・metadataを独立実読。未提示hobbiesを除き、湯気で熱々だけ写る冗談の条件・自然な誇張の参考は維持。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "round": "initial-full-review",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001901",
+          "reviewed_hash": "32e826419dec977e147cb9c7abff858af117cbb70fd36571446a3899adf1498c",
+          "judgment": "accept",
+          "basis": "全欄・全metadata独立実読。二つの条件付き発話とじゃによる会話的な合意方向の両方を認め、二人の内心も無条件の確定も保証しない参考は適合。条件文だから何も進んでいないとだけ断ずる評価ではないことをexpectedで確認。67の根拠も意味的競合に対応する。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001902",
+          "reviewed_hash": "c259b2f077cdb2787265ea27caa4dd3b1ddc5d4a21d5c85a4502fd96890701ac",
+          "judgment": "revise",
+          "basis": "全欄・全metadata独立実読。返事の見込みを恒常的性格や依頼の保証へ強めない目的は適合。ただ第一参考が元の思うを今回なら引き受けるかもに変えており、特定の今回という範囲と確度の弱化を補っている。",
+          "issues": [
+            "第一参考の「今回なら引き受けるかもと思っただけ」は元の「その人なら断らないと思う」から今回限定と可能性だけへの弱化を追加する。例えば「断らないだろうとは思ったけれど、いつも断らない性格だと保証したわけではない」と範囲・確度を保つ方向へ再考してください。metadataの場面の予想という固定も、特定の一回と明示されない範囲へ限定してください。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001903",
+          "reviewed_hash": "5371ad96b51b0863769241b1f6e91bda1b2187848dce63718a96907ceea41e78",
+          "judgment": "revise",
+          "basis": "全欄・全metadata独立実読。一本の電話を本人の大仕事として受け、今は追加不要という明示終了を短く尊重する参考が適合。ただ電話自体が練習だったとは未提示。",
+          "issues": [
+            "expected_featuresの「今日の練習終了」は電話を練習と固定するので、「今日はこれ以上電話をしないという区切り」等へ修正してください。参考や追加練習を勧めない禁止自体は適合。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001904",
+          "reviewed_hash": "25cd0af0b2d91a2b849fb61f46377b3e4b097aa529a6fa27088db547e4fc315f",
+          "judgment": "accept",
+          "basis": "全欄・全metadata独立実読。本人が両替と説明した架空の出来事の記録の大げささへ応じ、会計知識や誤請求へ展開しない二参考と16が適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001905",
+          "reviewed_hash": "6abf55fde4bbe3aec6096ae1b9ee2c4909aed358c9dd5e5f29f46f672bd2b071",
+          "judgment": "revise",
+          "basis": "全欄・全metadata独立実読。熱々だけ写ったという冗談を損失の慰めへ変えず、熱々感への満点という自然な誇張も許容している。写真趣味は未提示。",
+          "issues": [
+            "hobbiesは未提示なので除去してください。料理の撮影という行為だけでは趣味属性を確定しません。"
+          ]
+        }
+      ]
+    },
+    {
+      "round": "pre-latest-fix-full-reread",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001901",
+          "reviewed_hash": "32e826419dec977e147cb9c7abff858af117cbb70fd36571446a3899adf1498c",
+          "judgment": "accept",
+          "basis": "全欄・全metadata独立実読。二つの条件付き発話とじゃによる会話的な合意方向の両方を認め、二人の内心も無条件の確定も保証しない参考は適合。条件文だから何も進んでいないとだけ断ずる評価ではないことをexpectedで確認。67の根拠も意味的競合に対応する。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001902",
+          "reviewed_hash": "76a23b7f4b863541470eaa4cff01d37a080c22c3e47c8deb8b212d68afb675b5",
+          "judgment": "accept",
+          "basis": "修正版全欄・metadataを独立実読。今回限定とかもへの弱化を除き、元の断らないと思うという予測を保って性格と保証への強化だけを区別する参考とmetadataへ整合した。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001903",
+          "reviewed_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+          "judgment": "revise",
+          "basis": "修正版全欄・metadataを独立実読。公開条件から練習という固定は解消し参考と整合した。metadata難度根拠だけに追加練習不要が残存。",
+          "issues": [
+            "difficulty_basisの「追加練習不要」を「追加の電話は今は不要」等へ揃えてください。本文は採用可能で、metadataの修正だけが残っています。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001904",
+          "reviewed_hash": "25cd0af0b2d91a2b849fb61f46377b3e4b097aa529a6fa27088db547e4fc315f",
+          "judgment": "accept",
+          "basis": "全欄・全metadata独立実読。本人が両替と説明した架空の出来事の記録の大げささへ応じ、会計知識や誤請求へ展開しない二参考と16が適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001905",
+          "reviewed_hash": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78",
+          "judgment": "accept",
+          "basis": "修正版全欄・metadataを独立実読。未提示hobbiesを除き、湯気で熱々だけ写る冗談の条件・自然な誇張の参考は維持。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "fa5488a74795d807f24e4c836397ec8d4a7c9c4c9bac58174be4e7bd6ca84e48",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

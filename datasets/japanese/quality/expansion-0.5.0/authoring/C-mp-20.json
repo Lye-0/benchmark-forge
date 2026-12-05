@@ -1,0 +1,189 @@
+{
+  "batch_id": "C-mp-20",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000556",
+      "authored_hash": "7e8cd614cd6730fccb620d19ac15753c19a72a525c42c63f01db3b96b26aadc4",
+      "topic": "完成報告と見てという呼びかけ",
+      "purpose": "報告からの含みと明示した依頼を分ける",
+      "style": "友人への短文相談",
+      "relationship": "作品を作った人と友人",
+      "structure": "報告行為と依頼行為",
+      "difficulty_basis": "見る希望は両方あり得るがAでは追加による明示が役立ち、Bは既に伝わる。",
+      "author_self_check": "作品の添付や友人の閲覧済みを実際の事実にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000557",
+      "authored_hash": "671a8bc5ade8e90d76880fe7c133358b48364494fdcce9b84a318cdbf89af544",
+      "topic": "自炊の例外を勧める誘い",
+      "purpose": "許容を促す含みと範囲の限定を分ける",
+      "style": "誘いの意味の確認",
+      "relationship": "自炊する本人と友人",
+      "structure": "軽い例外の勧めと時間範囲の限定",
+      "difficulty_basis": "同じ今日の外食提案でもAは負担を緩める勧め、Bは一日限定の主内容を保つ。明日の不確定だけでsameにはしない。",
+      "author_self_check": "節約や疲れという理由を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000558",
+      "authored_hash": "1fe926dbbb977cfb91227c320badce2f2a1ab6b658b62c19e01c3bed77c24e22",
+      "topic": "じゃないによる気付きと確認",
+      "purpose": "発話機能が違っても肯定的な内容を保つ",
+      "style": "友人の口語の確認",
+      "relationship": "窓辺の友人同士",
+      "structure": "驚き/指摘の違いと命題の肯定",
+      "difficulty_basis": "Aは発見Bは確認への指摘だが、主内容は雨が降っているという肯定で共通。口調から怒りを作らない。",
+      "author_self_check": "音声を聞いていないのでイントネーションを確定しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: pragmatic category and explicit self-report subject",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000558",
+            "original_record_hash": "9d8544e20e0924c9649bdb4a5f1f8723ad4b74ae6eb57800176cb3bd6786a30a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "9d8544e20e0924c9649bdb4a5f1f8723ad4b74ae6eb57800176cb3bd6786a30a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000558",
+            "authored_hash": "9d8544e20e0924c9649bdb4a5f1f8723ad4b74ae6eb57800176cb3bd6786a30a",
+            "topic": "じゃないによる気付きと確認",
+            "purpose": "発話機能が違っても肯定的な内容を保つ",
+            "style": "友人の口語の確認",
+            "relationship": "窓辺の友人同士",
+            "structure": "驚き/指摘の違いと命題の肯定",
+            "difficulty_basis": "Aは発見Bは確認への指摘だが、主内容は雨が降っているという肯定で共通。口調から怒りを作らない。",
+            "author_self_check": "音声を聞いていないのでイントネーションを確定しない。"
+          },
+          "after_hash": "1fe926dbbb977cfb91227c320badce2f2a1ab6b658b62c19e01c3bed77c24e22"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000559",
+      "authored_hash": "77281173f07740135338c3d4a1e0bbab064dfeb10478498d7f845b29bab0d50a",
+      "topic": "見る依頼と見せる許可の敬語",
+      "purpose": "同じ見る主体でも異なる発話行為を保つ",
+      "style": "接客の言い方確認",
+      "relationship": "店の人と客",
+      "structure": "尊敬表現の閲覧依頼と謙譲表現の提示許可",
+      "difficulty_basis": "見る主体は同じでも依頼される行為/許可の対象が異なる。文体好みで意味を不正解にしない。",
+      "author_self_check": "実際に新作を見せたという完了事実は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000560",
+      "authored_hash": "9f73b347acf824cb2a50c1a9f3fc620cf613f22684d1aa55a72717804fec63cf",
+      "topic": "私もという返事の発話者と受け手",
+      "purpose": "同じ言葉を経験した方向を省略の中で読む",
+      "style": "家族の会話の確認",
+      "relationship": "母ときょうだい",
+      "structure": "受身と能動における省略された相手",
+      "difficulty_basis": "Aは受け手の共有、Bは話者の共有。どちらも本人への現在依頼にしないが、誰の過去行為かは違う。",
+      "author_self_check": "Bの相手を母や本人に唯一固定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000561",
+      "authored_hash": "3a802deca9da32314bb8a90ec14f46a7c31803299448d42cb7b11f0511e4519c",
+      "topic": "電話をしてきた人の以前の予定",
+      "purpose": "過去の予定の極性と最新の連絡内容を分ける",
+      "style": "聞いた連絡の確認",
+      "relationship": "連絡を受けた人と聞き手",
+      "structure": "予定だったの含みと電話の未知内容",
+      "difficulty_basis": "現在不明という共通結論だけで同意図にせず、伝えられている元の予定は反対であると保持する。",
+      "author_self_check": "電話は必ず取消連絡という背景を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000562",
+      "authored_hash": "65b949b2644c1e4be1e3cd616298b2015094ddb2704baccd4f21a567e18af337",
+      "topic": "掃除に区切りがついた報告",
+      "purpose": "区切りを全体完成へ強めない",
+      "style": "友人への日常報告の確認",
+      "relationship": "掃除した本人と友人",
+      "structure": "区切りの二つの自然な言い換え",
+      "difficulty_basis": "両方区切りを述べ全範囲完了の保証はない。Aのやっと/Bのとりあえずの感触も許容するが主要意味は同じ。",
+      "author_self_check": "残っている具体的な場所は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000563",
+      "authored_hash": "bc369460a25890bf68ed0948dd1bc984353ee0d87854d1ab1acca0ef98c40b48",
+      "topic": "展示の二要件の優先と両立",
+      "purpose": "要件の削除と優先順位を混同しない",
+      "style": "配置担当への依頼相談",
+      "relationship": "展示主催者と配置担当",
+      "structure": "競合時の優先指定と未指定",
+      "difficulty_basis": "要件は同じだが競合時の扱いが異なる。具体的な会場知識を求めない。",
+      "author_self_check": "通路幅の規則を外部知識で必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000564",
+      "authored_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+      "topic": "修正不要という発言の帰属",
+      "purpose": "発言の否定と不要/禁止の違いを分ける",
+      "style": "同僚自身の説明を聞き直す相談",
+      "relationship": "案を作る同僚同士",
+      "structure": "発言作用域の否定と義務の欠如",
+      "difficulty_basis": "Aは不要と述べたという解釈を否定するが修正の必要を確定しない。Bは不要を述べるが禁止ではない。以前に不要と発言した事実は補わない。",
+      "author_self_check": "同僚が本人の文章を引用報告する曖昧さを共通文脈で除き、同僚自身の説明を問う。修正希望や具体箇所は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: pragmatic category and explicit self-report subject",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000564",
+            "original_record_hash": "f991485257384e09e4a5cf7608e60c6c8618c3be69797d8cede99bed1c3f2a2f",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "f991485257384e09e4a5cf7608e60c6c8618c3be69797d8cede99bed1c3f2a2f",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000564",
+            "authored_hash": "f991485257384e09e4a5cf7608e60c6c8618c3be69797d8cede99bed1c3f2a2f",
+            "topic": "修正不要という発言の帰属",
+            "purpose": "発言の否定と不要/禁止の違いを分ける",
+            "style": "同僚の訂正の確認",
+            "relationship": "案を作る同僚同士",
+            "structure": "発言作用域の否定と義務の欠如",
+            "difficulty_basis": "Aは不要発言を取り消すので不要を確定しない、Bは不要を述べるが禁止ではない。",
+            "author_self_check": "同僚の内心の修正希望や修正箇所を作らない。"
+          },
+          "after_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69"
+        },
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000564",
+            "original_record_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000564",
+            "authored_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+            "topic": "修正不要という発言の帰属",
+            "purpose": "発言の否定と不要/禁止の違いを分ける",
+            "style": "同僚自身の説明を聞き直す相談",
+            "relationship": "案を作る同僚同士",
+            "structure": "発言作用域の否定と義務の欠如",
+            "difficulty_basis": "Aは不要発言を取り消すので不要を確定しない、Bは不要を述べるが禁止ではない。",
+            "author_self_check": "同僚が本人の文章を引用報告する曖昧さを共通文脈で除き、同僚自身の説明を問う。修正希望や具体箇所は作らない。"
+          },
+          "after_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000565",
+      "authored_hash": "b9d12d9a91209e6629251519da54a95f93ba21ccd5d9ab8d270dbba2b473954a",
+      "topic": "新しい土地への定着の意向",
+      "purpose": "植物の比喩を具体行為の約束へ変えない",
+      "style": "友人の近況の確認",
+      "relationship": "転居した友人",
+      "structure": "生活基盤を表す二つの根の比喩",
+      "difficulty_basis": "転居の文脈が比喩的な定着を支える。つもりを永住の保証へ強めない。",
+      "author_self_check": "仕事や家族の具体計画を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c07dd5a9e04597ca307cba0b9321113fefb6d5b7d570506c0904f7c5f81d010e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

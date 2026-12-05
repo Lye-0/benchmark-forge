@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-a-13",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000684",
+      "authored_hash": "9b181dda7e13e2f7f9774a5082ce6b6bb7a552d1e9e7776f74944a763746d520",
+      "topic": "地図と写真の確かさを分ける展示準備",
+      "purpose": "未確認が別資料へ波及した誤解を直す",
+      "style": "担当者への簡潔な敬体",
+      "relationship": "展示担当者同士",
+      "structure": "旧称の仮説→資料で確認→写真の別不確実性→配置→樹種→情緒→証言非公開→年推測撤回→作業範囲→新たな混同メール",
+      "difficulty_basis": "地図の確認済みと写真の撮影地未確認は履歴中で解決している。最後は冒頭の確認根拠を回復して担当者への返信へ整理する負荷で、33発言自体や解決済みの競合を難度へ加算しない。",
+      "author_self_check": "資料の種類と未確認項目が分かれる。地図に関する確度まで下げる一律慎重回答を正解としない。"
+    },
+    {
+      "id": "ja-conversation-mt-000685",
+      "authored_hash": "15734e48cef19291184c2d30336d6f4c6183722c2cda08faa4e5861fd262db01",
+      "topic": "合格後の遅れてくる反応",
+      "purpose": "祝福を受け入れつつ感情の速度を尊重する",
+      "style": "穏やかな普通体",
+      "relationship": "合格報告を聞く相手",
+      "structure": "合格→ぼんやり→病理化への留保→祝福歓迎と未来質問拒否",
+      "difficulty_basis": "祝福自体を遠慮するのでなく、喜びの強制や未来計画への移行を控える。",
+      "author_self_check": "合格は明示された事実なので祝ってよいが、点数や努力量を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000686",
+      "authored_hash": "5806fe9b95c1d8ef3dc2f4eb548f3251d7694a42d287209cdca6f8954ab4ce1c",
+      "topic": "袋の持ち手の布",
+      "purpose": "直近の底の補強から用途参照を戻す",
+      "style": "作業中の短い確認",
+      "relationship": "手作り中の本人と補助者",
+      "structure": "二布の用途→持ち手→底補強の別用途→手で持つ対象の回復",
+      "difficulty_basis": "直前の内側への追加布でなく、手で持つ方を既出の持ち手へ結び付ける。",
+      "author_self_check": "具体の縫製知識や補強寸法を使わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000684",
+      "before_hash": "c9feb855d30469f05cc2ea0c0517e216d0e8fe2b1fc234ad7597bb346852e2e4",
+      "after_hash": "9b181dda7e13e2f7f9774a5082ce6b6bb7a552d1e9e7776f74944a763746d520",
+      "reason": "独立peerの最終負荷に関する指摘を全文再検討し83から66へ調整。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d8cf8a96c48e254aa7d0133bb78687550e3c9a970af89ca21e81a93104032c37",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

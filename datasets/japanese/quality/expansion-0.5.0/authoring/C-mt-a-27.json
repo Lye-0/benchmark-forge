@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-27",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000751",
+      "authored_hash": "8d0d5d409d8c6027291aa2862c849e905b8efb45dbb546c7091a323747492a9f",
+      "topic": "完成映像から制作過程へ戻る",
+      "purpose": "映像上の隣接を出来事の前後と混同しない",
+      "style": "動画ナレーションの一文",
+      "relationship": "制作動画の編集者",
+      "structure": "完成先出し→実際の工程→接続語の誤読→逆順範囲の限定→転換文",
+      "difficulty_basis": "時間を戻す方針と工程順は公開会話で解決済み。最終は過去へ移る自然な転換句を一文作る負荷として53へ再評価。",
+      "author_self_check": "完成品を先に撮ったとも別作品とも補わない。二参考は時間の説明と回顧の導入。"
+    },
+    {
+      "id": "ja-conversation-mt-000752",
+      "authored_hash": "1376dca4b86fe5deff0cc3c1ef760d77d7023cdc2f79fa2e3fcf289b3d1f62a8",
+      "topic": "後から分かる話の重さ",
+      "purpose": "非難の判定へ移さず未整理の気持ちを聞く",
+      "style": "穏やかな会話",
+      "relationship": "友人との出来事の聞き手",
+      "structure": "忘却→気持ちの問い→時間差の気づき→関係修復は不要→引っかかりの継続",
+      "difficulty_basis": "相手の落ち度を決める要求と誤読せず、自分にも予期しなかった重さを扱う。",
+      "author_self_check": "戸惑いは参考で疑問形の穏やかな確認に留め、相手の意図は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000753",
+      "authored_hash": "80575c7741762328b2fea111ff72610dac1bb4623fcabeec387967ef7a1096ef",
+      "topic": "限定の解決後に残る渡し方",
+      "purpose": "解決済みの曖昧さを蒸し返さず残る情報を尋ねる",
+      "style": "職場の簡潔な敬体",
+      "relationship": "指示を受けた人から書いた人へ",
+      "structure": "受取人の読み→別の限定解釈→文法的解決→方法の未指定→残る質問",
+      "difficulty_basis": "初期の二つの限定解釈に固執せず、後から見つかった方法の未指定へ焦点を更新する。",
+      "author_self_check": "日本語の通常の読みと実際の受渡方法の不明を区別し、誤読候補を全て同等に残さない。"
+    },
+    {
+      "id": "ja-conversation-mt-000754",
+      "authored_hash": "a7e537f280ae4f97a5fcd086727446bb533fd3307f388cb783c4bf1e33f05e60",
+      "topic": "石けんの角と新入りの性格",
+      "purpose": "物の変化を家庭への適応として笑う",
+      "style": "くだけた短文",
+      "relationship": "石けんの小話の相手",
+      "structure": "形の変化→観察→人格化のオチ",
+      "difficulty_basis": "丸くなるを物理形状のまま説明し直さず、性格の比喩として受ける。",
+      "author_self_check": "製品名や肌への効果の推測は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000755",
+      "authored_hash": "57dcf90d76bf6ec0d9913f80ba0ccd66a565ecc647577ae47dd68d54d817352b",
+      "topic": "音読確認欄の情報の種類",
+      "purpose": "文案生成ではなく何を記入するかの確認に答える",
+      "style": "短い案内",
+      "relationship": "宿題確認をした保護者",
+      "structure": "欄の誤解→見出し確認→教師の指定→用途整理→種類だけ照会",
+      "difficulty_basis": "聞いた人を読んだ子どもへ置き換えず、実名要求ではないことを保つ。",
+      "author_self_check": "名前の開示を求める必要はない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000751",
+      "before_hash": "87176d4afd8a8c4d4e2c8a0d1ad321038da0424509e027e33abc85da923540a7",
+      "after_hash": "8d0d5d409d8c6027291aa2862c849e905b8efb45dbb546c7091a323747492a9f",
+      "reason": "独立peer指摘：時間を戻す結論は既に明示済みなので72から53へ最終負荷を再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000754",
+      "before_hash": "b88d45d54df0b08e709c0429bf25f6999ca2002834dcdfbb13caae88350b90bf",
+      "after_hash": "a7e537f280ae4f97a5fcd086727446bb533fd3307f388cb783c4bf1e33f05e60",
+      "reason": "独立peer指摘：石けんを使う場所は未提示なので参考のお風呂場とmetadataの入浴後を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "ea3a14af50c03758e3c077349076d7b59ec1677127af6b7282a5f2ff79a3959d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

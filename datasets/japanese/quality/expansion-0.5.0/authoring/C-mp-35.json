@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-35",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000686",
+      "authored_hash": "1cf4f3fd7978f93db546aeb07762d6e1ada7a77eef147cd9e67bd7b023fce553",
+      "topic": "物語の兆しと実施場面",
+      "purpose": "ネット用語の予兆を実施済み報告にしない",
+      "style": "ドラマ感想の意味相談",
+      "relationship": "ドラマを見る友人同士",
+      "structure": "期待される展開と語られた行為",
+      "difficulty_basis": "Aの兆しとBの出来事としての説明を区別し、未来の告白も保証しない。",
+      "author_self_check": "登場人物や結末を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000687",
+      "authored_hash": "cc75f89e57f6e3e1d0d39fc49a5fe7a35f6accfe7af8fade5aecc8a22ad7cfb5",
+      "topic": "低い優先順位と判断との無関係",
+      "purpose": "程度の低さをゼロにせず評価を命令へ変えない",
+      "style": "選択基準の相談",
+      "relationship": "道具を選ぶ友人同士",
+      "structure": "優先度と関連性の別",
+      "difficulty_basis": "両方禁止命令でないという共通点に関わらず、Aに残る優先順位とBの無関係判断を分ける。",
+      "author_self_check": "具体的性能や値段を最優先と決めない。"
+    },
+    {
+      "id": "ja-conversation-mp-000688",
+      "authored_hash": "c697a58542e3e41e556fc73157087e96410667d98e6165b354765fc9defc5612",
+      "topic": "元の持ち主の参照範囲",
+      "purpose": "所有履歴と購入行為を分けながら参照候補を絞る",
+      "style": "古道具の札の読解",
+      "relationship": "購入検討者と売主",
+      "structure": "所有者の候補数と購入者の未確定",
+      "difficulty_basis": "Aは所有者の参照は絞れるが購入行為は残る。Bは参照自体にも候補があるため同じ未知に平板化しない。",
+      "author_self_check": "所有者一人という説明を売主自身を含むかの契約論へ広げず、以前の所有履歴の説明として読む。"
+    },
+    {
+      "id": "ja-conversation-mp-000689",
+      "authored_hash": "de76cb586a0ff41b9dc18a61b8b0b20b5a859f5b268ada94968ea1afc393e4f4",
+      "topic": "預かりメモの簡潔な言換え依頼",
+      "purpose": "簡潔さの同義指定でも必要条件を落とさない",
+      "style": "友人向けメモ",
+      "relationship": "預ける本人と友人",
+      "structure": "短文化の二表現と条件保持",
+      "difficulty_basis": "短くという語の違いで内容の優先順位を勝手に変えない。",
+      "author_self_check": "水やり不要を一般的な植物管理の助言で上書きしない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: preserve unnecessary vs prohibited watering / replace duplicate invitation structure",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000689",
+            "original_record_hash": "67d40b411f336f67fc0fc26e73af0f75bb47971fcf60b91538f88671decf81ed",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "67d40b411f336f67fc0fc26e73af0f75bb47971fcf60b91538f88671decf81ed",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000689",
+            "authored_hash": "67d40b411f336f67fc0fc26e73af0f75bb47971fcf60b91538f88671decf81ed",
+            "topic": "預かりメモの簡潔な言換え依頼",
+            "purpose": "簡潔さの同義指定でも必要条件を落とさない",
+            "style": "友人向けメモ",
+            "relationship": "預ける本人と友人",
+            "structure": "短文化の二表現と条件保持",
+            "difficulty_basis": "短くという語の違いで内容の優先順位を勝手に変えない。",
+            "author_self_check": "水やり不要を一般的な植物管理の助言で上書きしない。"
+          },
+          "after_hash": "de76cb586a0ff41b9dc18a61b8b0b20b5a859f5b268ada94968ea1afc393e4f4"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000690",
+      "authored_hash": "03f21b6cb608cdd6d92ade972dd32cbc5f4f4b5e77e3a79d41d9b79df25ca640",
+      "topic": "都合の不成立と調整しない選択",
+      "purpose": "可能性と本人の行動方針を混同しない",
+      "style": "参加の返事の確認",
+      "relationship": "会合に誘う友人同士",
+      "structure": "自動的な成立状態と他動的な調整行為",
+      "difficulty_basis": "Aの不能を不本意とも悪意とも固定せず、Bの今回の選択は保つ。",
+      "author_self_check": "理由となる仕事や家庭の事情を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c5a1e50a404dfc1fb7f96aba9df62f8b2d210345bb075605c5fc26f6e08f9203",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

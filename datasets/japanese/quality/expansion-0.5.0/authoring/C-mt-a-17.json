@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-17",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000701",
+      "authored_hash": "a4b98af2479761fd9309e5817a1084197f68fb690d417877a6796dc26903f51a",
+      "topic": "子どもの写真の送り手を説明する",
+      "purpose": "省略された関係を主語へ組み込む",
+      "style": "簡潔な叙述文",
+      "relationship": "文章を書いている本人と確認相手",
+      "structure": "所有の曖昧さ→撮影者確定→焦点は人物関係→名前を出さない→主語置換",
+      "difficulty_basis": "写真の帰属を解消するだけでなく、親切という述語の主体を友達に保って関係節を構成する。",
+      "author_self_check": "実際の写真の様子や子どもの年齢は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000702",
+      "authored_hash": "f50aff94879efdf13736d93aae5eb1010c4828bb6c14a401ef80db076b9feb40",
+      "topic": "段落の仮名と役割の取り違え",
+      "purpose": "部分移動と段落全体移動の誤解を説明",
+      "style": "構成を確認する説明",
+      "relationship": "作文を書いた本人と相談相手",
+      "structure": "仮名定義→内容を見せない範囲→教師指摘→例存置→本人の誤返答→役割語で解説",
+      "difficulty_basis": "抽象的役割と仮名を対応させ、移動対象の部分/全体の違いを役割の語で説明する。前段で意味は整理済みなので最高難度とはしない。",
+      "author_self_check": "本文なしで具体の例や問題内容を創作する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000703",
+      "authored_hash": "2e8643928a71086d0265f234dffe52321b2faada0e8148ebfd492910ba4b5053",
+      "topic": "来客前の片付け相談から待機の雑談へ",
+      "purpose": "解決済みの選択を再相談にしない",
+      "style": "軽い普通体",
+      "relationship": "友人の来訪を待つ本人",
+      "structure": "片付け→対象限定→共通趣味→決定済み訂正→そわそわ→冗談",
+      "difficulty_basis": "冒頭の助言モードを解除し、最後は待つ本人の言い回しに沿う。未表明の友人の反応は保証しない。",
+      "author_self_check": "そわそわは明示されており、強い不安や社交の問題へ広げない。"
+    },
+    {
+      "id": "ja-conversation-mt-000704",
+      "authored_hash": "ecdb56500e40645a1ceaad7ac61c4a04f7aa6ec65888f0af5a72d049bb5dc219",
+      "topic": "意見不一致と反対の混同",
+      "purpose": "保留を否定側へ分類しない",
+      "style": "短い普通体",
+      "relationship": "集計を聞いた人への訂正",
+      "structure": "部分否定→実際の内訳→他者の推測→訂正文",
+      "difficulty_basis": "一致しない状態を二極の賛否へ押し込まず、未定という第三の状態を保つ。",
+      "author_self_check": "過去に反対したことまで否定するのでなく現在提示の状態について述べる。"
+    },
+    {
+      "id": "ja-conversation-mt-000705",
+      "authored_hash": "163df4adbe93fce3fba0fed39e6277b298131975bef8cd8d2da5708faea21100",
+      "topic": "左右未定のスリッパの配属",
+      "purpose": "実用の解決後に比喩を共有",
+      "style": "くだけた普通体",
+      "relationship": "朝の小話の聞き手",
+      "structure": "左右不明→同形の判明→割当ての比喩",
+      "difficulty_basis": "左右を特定する支援ではなく、本人が既に解決した話のオチに応じる。",
+      "author_self_check": "擬人化を実際の仕事や人物の話として解釈しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "50ac4ab9a43303d71d97c5f43838aea4285e80f4b67e0532ec957c28a12cfd13",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

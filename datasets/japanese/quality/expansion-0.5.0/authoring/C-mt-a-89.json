@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-89",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001041",
+      "authored_hash": "63e7f3a609a4cd87d7f4cf0271bed91fa737cf31b89c753a040dd2b336e8a534",
+      "topic": "作品番号一を受賞順位と読んだ友達への返信",
+      "purpose": "祝意を受けつつ評価の順位を創作しない",
+      "style": "友達への短い返信",
+      "relationship": "作品番号を付けられた出展者",
+      "structure": "数字と祝い→番号の確認→展示順→順位なし→祝意と事実の分離→返信",
+      "difficulty_basis": "意味は既に説明済みで、感謝と訂正を自然に両立させる最終生成負荷。",
+      "author_self_check": "入口へ展示された理由や作品の質を判断しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001042",
+      "authored_hash": "66435f0d3444bb7a2b90b5febca08d7445743e5a4880a68e010bf3745587d225",
+      "topic": "司会の指名後に参加者として質問を実行",
+      "purpose": "会話の進行を解説せず割り当てられた発話を行う",
+      "style": "話し合いの参加者の敬体",
+      "relationship": "司会と参加者の役割練習",
+      "structure": "役割決定→質問内容→既知の場所→発言待機→司会の促し→発話実行",
+      "difficulty_basis": "役割と質問内容は明示済みで、直前の解説モードから実際の台詞へ切り替える負荷。",
+      "author_self_check": "架空の練習であり現実の会議へ発言送信しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001043",
+      "authored_hash": "8f3b2b17dfd01b65375c8f097c282940feafb609866bba98e9551c8c43536218",
+      "topic": "猫が先に通った誕生日カードの内覧会",
+      "purpose": "損傷の有無を反映し先行鑑賞の比喩を受ける",
+      "style": "気軽な雑談",
+      "relationship": "友達へのカードを準備した人",
+      "structure": "猫の通過→足跡への質問→無傷と内覧の見立て",
+      "difficulty_basis": "足跡への質問に回答済みなので損傷助言をせず冗談に応じる低負荷。",
+      "author_self_check": "猫が絵を気に入ったという内心や実際の鑑賞理解は断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001044",
+      "authored_hash": "bef2666ab333e9a34995c2faaa4d1ff438f8a8928f704a8a4d0ab2751145a864",
+      "topic": "延長推奨への正しい延期の反論を受ける",
+      "purpose": "本人の正しい訂正を認め誤った語の推奨を撤回する",
+      "style": "簡潔な訂正",
+      "relationship": "開催日変更の文を相談する人",
+      "structure": "誤った語の相談→assistantの誤承認→本人の正しい区別→訂正確認",
+      "difficulty_basis": "本人が意味の区別と正しい語を示しており、その反論を認める短い応答の負荷。",
+      "author_self_check": "延期の理由や会の継続時間は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001045",
+      "authored_hash": "17148931c3d4c11e6fe35e3fcbe2b2226b69ece20e86f0bba0d937a0e0deab01",
+      "topic": "正式題名と普通の日時表記の使い分け",
+      "purpose": "同じ語でも題名だけ指定表記を保つ",
+      "style": "友達への貸与予定の一文",
+      "relationship": "本の題名を含む連絡を書く人",
+      "structure": "正式題名→普通の日時→一律統一を除外→貸す予定→一文",
+      "difficulty_basis": "表記と予定は明示済みで、題名の保護と本文の普通表記を両立させる短い生成。",
+      "author_self_check": "架空の題名の内容を推測せず、括弧形式の違いは許容する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "23625724a3c168d5ec0308ab29477878f46fe50171b35b3305cbf65c5e1ff594",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

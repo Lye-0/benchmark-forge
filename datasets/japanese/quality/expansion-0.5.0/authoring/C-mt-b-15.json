@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-15",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001151",
+      "authored_hash": "9f9c78ab8bb98f99439f7fbbf6900a8b91af928a9d554f02927265b5909507c0",
+      "topic": "録音済み展示案内の部分差替え",
+      "purpose": "順序変更と内容訂正を担当別に切り分ける",
+      "style": "短い作業メモの敬体",
+      "relationship": "共同制作の担当者",
+      "structure": "分担→配置と本文の独立→順路変更→担当維持→録音済み→名前誤記→部分修正→統合案撤回→依頼",
+      "difficulty_basis": "修正すべき内容は明示済みだが、二つの変更原因を異なる担当と再録範囲へ結び付ける必要がある。履歴長自体ではなく作業範囲の整理を負荷とする。",
+      "author_self_check": "修正完了したと書かず依頼の段階を保つ。"
+    },
+    {
+      "id": "ja-conversation-mt-001152",
+      "authored_hash": "89be582a38ce5aa81d9baaa533e3e86d8f3ce1c676de5416b275c6036dfa9075",
+      "topic": "読書中の照明へのひと言",
+      "purpose": "含意を決めつけず具体的な調整提案へ進む",
+      "style": "友人への気軽な問い",
+      "relationship": "自宅に来た友人同士",
+      "structure": "褒めか不満か→目的と明示評価→非言語的手掛かり→不確実な提案",
+      "difficulty_basis": "明るいという評価を不満に反転させず、別の視線位置の可能性を条件付きで扱う。最終の提案方向はユーザーが選んでいる。",
+      "author_self_check": "実際に光を動かしたとは主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001153",
+      "authored_hash": "88d553abc9e1ac545e8548825de7e239fc2dbd9a18c1c72cc77101b45435ec85",
+      "topic": "返却前の本との名残",
+      "purpose": "比喩の共有と外出前の区切り",
+      "style": "親しい普通体",
+      "relationship": "読書の雑談相手",
+      "structure": "未練の比喩→余韻→未読解釈除外→返却へ",
+      "difficulty_basis": "名残の感情を手続き変更の依頼とせず、明示された行動へ送り出す。",
+      "author_self_check": "結末の質や購入予定は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001154",
+      "authored_hash": "fa0085a85076f8940407169d3c191e99041508ffcdce71b753292c6c02a99402",
+      "topic": "紹介依頼の後という省略",
+      "purpose": "順番の基点と紹介の行為者を明示する",
+      "style": "司会への丁寧な依頼",
+      "relationship": "紹介される人から司会へ",
+      "structure": "後の二読→立場確認→挨拶と判明→紹介者の明示",
+      "difficulty_basis": "後の対象は固定履歴で解消しており、それを司会の主語と合わせて依頼文へ反映する。",
+      "author_self_check": "式の種類や役職を創作しない。 自己点検で依頼の書き手を一貫して本人へ整理し、不必要な代理人の切替を除去。"
+    },
+    {
+      "id": "ja-conversation-mt-001155",
+      "authored_hash": "0100b9b794c677359268b8470f87aabd870e7218a9f48812f1da3e978acddadd",
+      "topic": "工作シールの記入内容変更",
+      "purpose": "変更された属性だけを最新状態で答える",
+      "style": "作業中の短い回答",
+      "relationship": "工作する人と補助相手",
+      "structure": "用途と形→位置→記入内容変更→不変の飾り→最新内容の照会",
+      "difficulty_basis": "直近の丸シールでなく裏用を参照し、変更前の名前を戻さず番号を答える。固定履歴で更新は明示済み。",
+      "author_self_check": "番号の具体的な値を創作しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001154",
+      "before_hash": "e18323d34586e045d1d053cbf21f5d293fcb8c4ce946cb0591af1ffa91b3db19",
+      "after_hash": "fa0085a85076f8940407169d3c191e99041508ffcdce71b753292c6c02a99402",
+      "reason": "自己点検で本人と依頼した別人の視点切替が不要だったため、本人の依頼文の相談へ統一。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "23c653a80f515a2e96ee0d2cd27bf600709931fc56fb636575b7b7af9e5e37a7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

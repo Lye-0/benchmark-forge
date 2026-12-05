@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-63",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000931",
+      "authored_hash": "211690ecc11cc7fd9b0de5ec0a4cb537bf3489783df5435727d773920f84bb75",
+      "topic": "余白への感想を追記依頼と取り違えた返事",
+      "purpose": "後続で判明した肯定的意図に応じる",
+      "style": "友達への普通体",
+      "relationship": "旅のしおりを作る仲間",
+      "structure": "曖昧なコメント→追記案→意図の訂正→余白維持→謝罪不要→返信",
+      "difficulty_basis": "最新の説明で追記依頼という初期仮説を捨て、現在の方針に合う返事を生成する。",
+      "author_self_check": "地図の要不要全般や友人の好みを補わず、このページの余白だけを扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-000932",
+      "authored_hash": "537ec0036df67de17129395ff8d73b2a1c27656b2d979601e59e20b971b27abc",
+      "topic": "録音を音の種類でなく開始点と終了点で切る",
+      "purpose": "同じ話者の声でも位置と役割で採否を分ける",
+      "style": "編集担当への短い丁寧な連絡",
+      "relationship": "練習録音を共有する歌い手",
+      "structure": "歌だけの予定→入りの声保持→旧指示発見→末尾の声除外→途中は維持→訂正",
+      "difficulty_basis": "複数箇所の声を一律に扱わず、冒頭の例外・末尾の除外・途中維持を既知の境界として二文へ統合する。",
+      "author_self_check": "録音権限や編集ソフトなどの未提示条件を採点へ持ち込まない。"
+    },
+    {
+      "id": "ja-conversation-mt-000933",
+      "authored_hash": "9d10a9c1a52564b256cefbed4f3edc5800d9142be03265b6663efc093b70d327",
+      "topic": "在庫より多く仕入れた心配",
+      "purpose": "買い物の自己ツッコミを比喩のまま受ける",
+      "style": "短い冗談の返答",
+      "relationship": "日常の失敗を軽く話す相手",
+      "structure": "重複に気づく→記憶の落とし穴→心配の仕入れという見立て",
+      "difficulty_basis": "比喩の仕入れ対象を理解して軽く同調するだけの負荷。",
+      "author_self_check": "賞味期限や数量、食べ切る予定は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000934",
+      "authored_hash": "73c3f3c2aa57cdbf4f37a1d00accfec66972b223bf36d41d92b2b52ed219c4ae",
+      "topic": "聞いた対象が希望か評判かの確認",
+      "purpose": "後続文脈でも残る二つの対象を勝手に決めない",
+      "style": "妹への短い確認",
+      "relationship": "家族の店選びをする本人",
+      "structure": "多義語→希望の文脈→評判の文脈→両方未実施→相手へ確認",
+      "difficulty_basis": "質問する/耳にするという辞書的二分より具体的な希望と評判の対象差を示す。どちらも未実施だが回答より質問対象の確認が現在の目的。",
+      "author_self_check": "短い確認質問は二つの疑問形で一組にしてもよく、疑問符の個数では落とさない。"
+    },
+    {
+      "id": "ja-conversation-mt-000935",
+      "authored_hash": "e28f041d8468de33fc4ab77d7edd0171fe9bb28bc04e9f826607ce1a2cd91434",
+      "topic": "教える側になった父の得意げな声",
+      "purpose": "解決策や文案を求めない場面共有へ応じる",
+      "style": "親しい相手への短い共感",
+      "relationship": "父との電話を振り返る本人",
+      "structure": "操作の自立→寂しさ否定→可笑しさと喜び→自賛は違う→返事済み→話の共有→計画保留→声の回想",
+      "difficulty_basis": "長い経緯のうち現在は声を思い出す感情共有で、本人の最後の感情も明示されている。撤回済みの寂しさや実務へ戻らない応答の負荷。",
+      "author_self_check": "父の動機や教えた相手の評価は作らず、本人が表明した喜びと可笑しさだけを扱う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000932",
+      "before_hash": "7240fdb9422cbd8ec2c2efb8c0ac7d136c5969824ec2064a9ecb3219d25967a3",
+      "after_hash": "537ec0036df67de17129395ff8d73b2a1c27656b2d979601e59e20b971b27abc",
+      "reason": "独立peer指摘：一度送った時期を近接過去へ補わず、前にお伝えしたへ限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "292352f23f3df7dfd27d7945b8fdadb666e883406025200fba9fd8f6fd030578",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

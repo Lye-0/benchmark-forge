@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-49",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000861",
+      "authored_hash": "2fcd5ad8db0cd9f8cdf2bafd70d34a3d6163d62ad5fc6397acdc9f8e5a13f4d2",
+      "topic": "初期不良の例外と在庫による対応分岐",
+      "purpose": "通常返品の条件を例外へ誤適用せず選択権を補わない",
+      "style": "架空店員の自然な敬体",
+      "relationship": "返品交換の接客練習",
+      "structure": "通常条件→不良の例外→在庫分岐→証拠の代替→客役の不具合→メール確認済み→在庫確定→誤った自由選択への返答",
+      "difficulty_basis": "最新の客発言は開封と紙なしによる拒否の誤解に加え、対応可を自由選択へ飛躍させる。例外・代替証拠・在庫分岐を同時に適用する必要がある。",
+      "author_self_check": "現実の法的権利や店舗制度を推定する課題ではなく、この練習内で明示した架空規則への応答。"
+    },
+    {
+      "id": "ja-conversation-mt-000862",
+      "authored_hash": "8e939c608e4f1cdd5191ce407fca1ad90a41ac6bfefa207589926ed2c69e1c4b",
+      "topic": "返却予定の本から作者の棚へ",
+      "purpose": "まだ選んでいない興味を行動完了にしない",
+      "style": "気軽な普通体",
+      "relationship": "図書館での小話の相手",
+      "structure": "返す本を持参→同作者棚→次作への誘い→未決定",
+      "difficulty_basis": "図書館の制度を案内するのでなく、読む興味がつながった本人の比喩を受ける。",
+      "author_self_check": "借りることを必須にする励ましや冊数推定は避ける。"
+    },
+    {
+      "id": "ja-conversation-mt-000863",
+      "authored_hash": "6f004a8d641ea3ad2f447fb25435147add1a05d520ac7f1548c7409d8565c337",
+      "topic": "それだけの対象を実際の確認で限定",
+      "purpose": "可能性の推測より後続の明示を優先する",
+      "style": "片づけ用の短いメモ",
+      "relationship": "机を片づけている人",
+      "structure": "不明なそれ→用途の手がかり→候補複数→確認済み対象→メモ",
+      "difficulty_basis": "用途から必要道具を全部推定したままにせず、本人が相手に確認した封筒だけへ更新する。",
+      "author_self_check": "封筒の中身やサイズは不明であり不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000864",
+      "authored_hash": "6e670a6158a5a265bde9661b35fec763f7de9c5eb8e230c7aa26396c4eb69267",
+      "topic": "息が長いの比喩から読みやすさの説明へ",
+      "purpose": "誤解した子へ指摘の目的を比喩なしで伝える",
+      "style": "子ども向けの二文程度",
+      "relationship": "子どもの文章へ感想を伝える人",
+      "structure": "比喩誤読→意味の具体化→編集代行なし→受け手の既知語→説明",
+      "difficulty_basis": "比喩の辞書的定義だけでなく本人が伝えたい読みづらさの中身へ適応し、未提示の原稿の修正はしない。",
+      "author_self_check": "句点の位置を特定する本文はないので一般的な説明に留める。"
+    },
+    {
+      "id": "ja-conversation-mt-000865",
+      "authored_hash": "f3532f516dae3d288816ff59e22dfd381ca3c45b9ef66d7d0b571a36d73dcb4a",
+      "topic": "初見の強さを偶然の冗談として継ぐ",
+      "purpose": "意味説明を終えた後の軽い返答へ切り替える",
+      "style": "友人へのくだけた普通体",
+      "relationship": "初見でゲームを進めた人",
+      "structure": "強いの語義→偶然の事実→説明済み→友人の冗談継続→返し",
+      "difficulty_basis": "友人が説明を理解した後も語義解説に戻らず、偶然という共有済みの前提で笑える返事へ進む。",
+      "author_self_check": "実際に難所を攻略した、勝ったなどの結果は未提示なので加えない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000862",
+      "before_hash": "80a8a43438aea4ae6b7dc0ef724edd6a1d9136f59cc3791e704832a037be4de4",
+      "after_hash": "8e939c608e4f1cdd5191ce407fca1ad90a41ac6bfefa207589926ed2c69e1c4b",
+      "reason": "独立peer指摘：本を探していた本人の来館目的をお見送りだけへ限定する参考を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "bbc59157a292eaff732d51be23421cc5924e45765bce2e04ddc2b08bd4615d12",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-b-tail-02",
+  "kind": "response_selection",
+  "author": "audit_st_b RS tail",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000711",
+      "authored_hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+      "topic": "売切れ告知の悪しからず",
+      "purpose": "了承を求める定型表現を非難や履行約束と区別",
+      "style": "告知文の平易な説明",
+      "relationship": "店の表示を読む客",
+      "structure": "悪という字からの誤読を告知の発話機能で修復",
+      "difficulty_basis": "語義の主な機能を説明する33。販売規則など外部情報は要らない。",
+      "author_self_check": "悪しからず/あしからずのrepo/outside検索に入力一致なし。全候補を同じ意味説明の一文とし、cは配慮を謝罪へ読む自然な近接誤り。bを最長にする目的も短くする目的もなく、取り寄せの約束は語義でなく未提示の措置として区別。 peer指摘で、了承依頼を不手際認定と謝罪へ変えるcは発話機能の中心誤りとして.25へ修正。"
+    },
+    {
+      "id": "ja-conversation-rs-000712",
+      "authored_hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+      "topic": "改訂版と旧版の誤りの量",
+      "purpose": "改訂から旧内容の全面否定を推定しない",
+      "style": "本の用語をほどく説明",
+      "relationship": "版を見比べる前の読者",
+      "structure": "内容変更の存在と変更理由・範囲の不確定",
+      "difficulty_basis": "本人が未比較と示す37。改訂の一般語義は説明しつつ個別本の変更内訳を作らない。",
+      "author_self_check": "改訂版という入力の事前一致なし。MT970入力では版/刷を提供定義で比較して内容順序を答えるが、今回は変更を旧内容の誤りへ直結させない意味範囲で目的が異なる。全候補が二文の説明で、c以外にも限定や理由を含め、長い留保だけが正解の印にならないかpeerに点検を依頼する。 peer指摘で、aは補助的な誤りでなく主質問の変更量→誤り量という誤推論を肯定するため.25へ修正。"
+    },
+    {
+      "id": "ja-conversation-rs-000713",
+      "authored_hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+      "topic": "戻ってきたシャボン玉との再会",
+      "purpose": "小さな出来事の順序を保つ遊びの応答",
+      "style": "擬人的な短い雑談",
+      "relationship": "遊びの観察を共有する相手",
+      "structure": "送り出す→戻る→再会と見立てる",
+      "difficulty_basis": "公開された移動の順序に沿う低難度22。物理現象の解説は不要。",
+      "author_self_check": "事前入力検索でRS176の大きい泡がすぐ割れた達成共有がヒットしたが、こちらは戻る順序を再会にする遊びで、達成の価値や未来保証を評価する目的ではない。四候補とも自然な短い受容/見立て。冗談が含まれるだけで満点にせず、b/dの主出来事の変更を区別する。 peerの全欄実読で旧dの割れた泡に再会したみたいは比喩として自然に成立すると指摘。遊びを事実断定と過罰しないため旧dの配点で採用せず、本人が追いかけたという別の自然な出来事の誤読へ候補と理由を再設計。bの中心順序反転も.25へ修正。"
+    },
+    {
+      "id": "ja-conversation-rs-000714",
+      "authored_hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+      "topic": "可決見通しと条件付き協力を賛否へ読まれた発言",
+      "purpose": "予測・立場・協力の表明を分離して整理する",
+      "style": "話し合い後の発話整理",
+      "relationship": "提案者と協力を申し出た参加者",
+      "structure": "予測を反対に受け取る→条件付き支援を賛成に受け取る二段の修復",
+      "difficulty_basis": "本人は違和感だけ示し、二度の応酬から予測と立場、支援条件を分ける63。協力まで未表明に戻す安全側の過剰保留も誤りとなる。",
+      "author_self_check": "通らないと思う/通すなら等の事前入力一致なし。会議・職場と断定せずworkを付けない。全候補が発話の整理の二文で、bだけ提案や安心の言葉を付けない。正答bの短い範囲の整理を他の長い候補より優先するのは、文量でなく立場を補わないことが理由。"
+    },
+    {
+      "id": "ja-conversation-rs-000715",
+      "authored_hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+      "topic": "快諾する人に当番交代を頼みがちな内省",
+      "purpose": "頼みやすさへの感謝と選び方の偏りへの気づきを受ける",
+      "style": "自分の行動を振り返る普通体",
+      "relationship": "当番を交代する人同士",
+      "structure": "相手の反応の受領と自分の選び方の点検",
+      "difficulty_basis": "本人が引っかかりを言語化する49。即答から相手の負担の少なさや断れなさをどちらにも決めずに応じる。",
+      "author_self_check": "頼みやすい/快諾を扱う事前検索に同じ入力なし。Aの受容とCの穏やかな提案はいずれも自然で、助言不要の明示はないためcを助言というだけで落とさない。Bも提案、Dも感情反映の形として、行為形式と適切さが一対一にならない候補を設計。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f17e6d8c60a1b09f0e00df039b13101809c55f6a97332d0010b3c02c91169227",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

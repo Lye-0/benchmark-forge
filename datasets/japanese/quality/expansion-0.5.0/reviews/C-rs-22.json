@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-rs-22",
+  "reviewer": "audit_mp (independent AI)",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All5 public full records and all current authoring metadata actually read; 567 author revision reread. No real target/Judge calibration. Semantic acceptance does not certify the overall surface gate.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000566",
+      "reviewed_hash": "6da7ead1477ffa086dffdefe832feea8196b0a5b3fe2917b7ce45d06898a5c11",
+      "judgment": "accept",
+      "basis": "全公開入力・全四候補・全採点理由・現在authoring metadataを独立全文実読。行為者二者と横で見た本人をaが正確に受け、dの読後の感想という別の自然な共感も1。bは手を振り返された相手、cは手を振った主体と子どもの反応を作るので.25。全候補が短い好意的相づちで調子自体を正誤にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000567",
+      "reviewed_hash": "49d49cf6fde61f7d2e8beec19305463e2efc2f3e907fc447827ed733a047274b",
+      "judgment": "accept",
+      "basis": "全公開入力・全四候補・全採点理由・現在authoring metadataを独立全文実読。作者修正後の全公開欄・全候補・配点理由・current metaをfresh再読。もってこいの適性をcが平易に保持して1。a整備目的/b実際の利用頻度/d設備の存在は適性に代えて未提示の主張を置くので.25。全候補が静かな小道の同じ案内行為で、旧版の誤答だけの極端な限定を除去。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000567",
+          "reviewed_hash": "6ec5f7f68c1e2556e9fc4b8a8e78880f594888bf9e55b736128b2eca38223989",
+          "judgment": "revise",
+          "basis": "初版全欄実読。意味上は適性が正しいが、誤答三つだけがためだけ/必ず/ここしかないという極端な限定を持つ局所近道。自然な整備目的・利用実態・設備の異なる主張へ改稿を依頼。",
+          "issues": [
+            {
+              "field": "input.options a,b,d and explanations/current metadata",
+              "issue": "極端な限定の有無だけで候補を除外できる。意味に基づく自然な案内文同士へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000568",
+      "reviewed_hash": "4fec7f48134f6da85f291f3a2745e0927fecb2c1ae45aae7f8875201d78c7148",
+      "judgment": "accept",
+      "basis": "全公開入力・全四候補・全採点理由・現在authoring metadataを独立全文実読。aは記憶を比較して食い違う点を確かめたという公開行為を保持。bは不一致がないという結論、cは一致だけを選別記録、dは説明を統一する決定という未提示の別行為へ変えるので.25。食い違いの解消を隠れ必須にせず、全て同じ記録編集の粒度。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000569",
+      "reviewed_hash": "834648fb8abe34745a0968b67d35a7d1b292ad739bfeb6000bdef8f6bca62d41",
+      "judgment": "accept",
+      "basis": "全公開入力・全四候補・全採点理由・現在authoring metadataを独立全文実読。bは本人の録音と改善する音の依頼を保持、dも聞くの逐語反復がなくても自然に満たし1。aは改善指摘という価値は残るが手本再提示へ対象をずらすので.5、cは似ている音だけに焦点を変えて.25。全て丁寧な一文依頼で敬体を正誤手掛かりにしない。",
+      "issues": [],
+      "semantic_triage": {
+        "full_compared_ids": [
+          "ja-conversation-st-001226",
+          "ja-conversation-st-001811"
+        ],
+        "basis": "各全公開欄と全metadataを実読。幼少の質問する声による自己像の再会、声量の印象と本人の当時の感情の別に対し、本件は先生へ依頼する手本/本人録音の対象と改善点の目的を保持する。録音という場面語だけの一致。網羅的な重複不在の証明ではない。"
+      }
+    },
+    {
+      "id": "ja-conversation-rs-000570",
+      "reviewed_hash": "1991695389383c16ab0fb9b80247cb1f134b55c96573680eb775256c982f27ce",
+      "judgment": "accept",
+      "basis": "全公開入力・全四候補・全採点理由・現在authoring metadataを独立全文実読。c/dは不足する人手へ本人が行って手伝う申し出で、箱詰めの省略も文脈から補え1。aは現地に行くという部分的価値があり.5だが資材持参を中心にし不足内容を誤る。bは未相談の次回への先送りで.25。全て柔らかい申し出の中身で比較する。",
+      "issues": [],
+      "semantic_triage": {
+        "full_compared_ids": [
+          "ja-conversation-mp-000299",
+          "ja-extended-minimal_pair-000060"
+        ],
+        "basis": "両全公開欄（299は外部authoringも）を実読。299は猫の手を字義的動物依頼にしない同義安定、060は撤退/協力の対照と担当範囲。本件は資材が既に揃った状態から今不足している人手へ現実の助力を申し出る内容選択。動物・撤退の誤読を問題にしないため保持。比較から別件MP737同核を自己検出し作者置換へ送った。"
+      }
+    }
+  ],
+  "source_evidence_hash": "79bc851be8602e2bc526356979966c0b000f5c9c49eca3158a2d69df7e4ad1fc",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

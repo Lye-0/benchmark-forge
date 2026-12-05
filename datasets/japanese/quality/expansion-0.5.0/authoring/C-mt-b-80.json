@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-80",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001486",
+      "authored_hash": "ec775ab1f8c91b990153e93dbb254e0d897c59fd618d29339e1f207854650dc7",
+      "topic": "同じ宿と同室と予約担当を分ける返事",
+      "purpose": "共有範囲を一室や費用負担へ拡張しない",
+      "style": "友人への自然な一文",
+      "relationship": "家族旅行の部屋分けを話す人",
+      "structure": "同じ宿→二室→予約担当→未実施→費用別→友人の誤解→内訳→情報限定",
+      "difficulty_basis": "部屋の内訳と未予約は終盤までに解決済み。最終は夫婦一室と妹別室の予定を一文化する負荷であり、途中の費用確認を加算しない。",
+      "author_self_check": "家族関係や親しさの良し悪しを判断しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001487",
+      "authored_hash": "004175496930f4fc6c4c4b8867ccc1e62cdf1c9f77cb42b81b448e301cd3325a",
+      "topic": "失敗後の良かった実感を皮肉と誤読される",
+      "purpose": "出来事への評価の変化を一つの不満へ固定しない",
+      "style": "友人への口語の一文",
+      "relationship": "バスを逃して歩いた本人",
+      "structure": "皮肉の誤解→本人の実感→失敗全体は肯定しない→短い訂正",
+      "difficulty_basis": "読みは本人の説明で解決済みなので、後の実感だけを過不足なく伝える。",
+      "author_self_check": "皮肉は常に言葉の肯定形で判定できるとしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001488",
+      "authored_hash": "1541c5c0b948b33b4bdfff2d591ac82331c07563d44b0add54c02e1b02fc9985",
+      "topic": "最新版という名前でなく担当指定の参照先",
+      "purpose": "名前の評価語と現在の使用指定を区別する",
+      "style": "チームへの一文案内",
+      "relationship": "担当の指定を共有する同僚",
+      "structure": "ファイル名と更新の不一致→担当確認→参照先のみ→検証とは別→一文",
+      "difficulty_basis": "参照先は確認済みで、ラベルに引かれて旧対象へ戻らず名称を伝える。",
+      "author_self_check": "実ファイルへのアクセスを主張せず公開説明だけを扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-001489",
+      "authored_hash": "77312ba485d2745e2f34bf9737c6b69b370310c95655806a8f252159f01c9aac",
+      "topic": "手伝いへの感謝を年齢の評価にしない",
+      "purpose": "助けられた行為へ敬体の礼を向ける",
+      "style": "知人への自然な敬体",
+      "relationship": "荷物を手伝ってもらった人",
+      "structure": "年齢の褒め言葉を避ける→助かった事実→行為への礼",
+      "difficulty_basis": "本人の感謝を短く表すだけで年齢属性への評価を足さない。",
+      "author_self_check": "一言を厳密な一文指定へ狭めず自然な短い二節も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001490",
+      "authored_hash": "1dcfa006e10766bd326817a2147e15f100b2dccfb5f3e5759e25e51b6b1313c8",
+      "topic": "目的地まで行く前に地図の折り目をならす",
+      "purpose": "地図の物理的な状態を現地情報へ混同しない",
+      "style": "短い軽口",
+      "relationship": "紙地図を開いた人",
+      "structure": "目的地が折り目→住所も折れる→紙の地形",
+      "difficulty_basis": "比喩と未知の現地情報を分ける低い負荷。",
+      "author_self_check": "実際の道案内や地図閲覧は必要ない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001486",
+      "before_hash": "291ebb8c766ee269405688728d9d8df4bb65e30e7919fc1e95687c0dc14bc059",
+      "after_hash": "ec775ab1f8c91b990153e93dbb254e0d897c59fd618d29339e1f207854650dc7",
+      "reason": "著者自己点検で最終の既知内容の一文化として62→53へ再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001488",
+      "before_hash": "e327e9758d7b98a0e1b6c4b6978a79817c2ccdfe4f1ccd9724c4068eaac37cd1",
+      "after_hash": "1541c5c0b948b33b4bdfff2d591ac82331c07563d44b0add54c02e1b02fc9985",
+      "reason": "著者自己点検で日付入りという描写と日付なしの提示ファイル名の不一致を除去。参照先の名称は維持。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a46d51e503d511e42f2ba3d3276d4f385bfb046fdc63fc0de32f0728046e7d64",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

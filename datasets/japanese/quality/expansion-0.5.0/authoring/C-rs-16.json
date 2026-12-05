@@ -1,0 +1,402 @@
+{
+  "batch_id": "C-rs-16",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000531",
+      "authored_hash": "3c54c0170b0a45d482479c34a8f0ef0315e91c27a2d9b0ce450f41e0df55150f",
+      "topic": "久々の手紙に返す多すぎる近況",
+      "purpose": "明示感情と作業停滞を両立して受け止める",
+      "style": "友人への温かい口語",
+      "relationship": "昔の友人から手紙をもらった相手",
+      "structure": "意欲の強さによる停滞と返信拒否の区別",
+      "difficulty_basis": "気持ちと停滞原因が明示され、反映も任意の小さな提案も適切。傾聴限定の条件はない。",
+      "author_self_check": "助言禁止を隠れ条件にせず、共感と小さな提案の両方を満点とする。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round20: 自然な反映Aと小提案Cは保持。Bの追加の助言を反映/解釈へ寄せ、話したさの有無という中心差にする。Dも達成の反映であり、全候補に同程度の会話的な受けがある。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000531",
+            "original_record_hash": "8b65b3b9ddc30572d752a4146040bb5e20f8d974afe0ee52bf76a003fa61a457",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000531",
+            "authored_hash": "8b65b3b9ddc30572d752a4146040bb5e20f8d974afe0ee52bf76a003fa61a457",
+            "topic": "久々の手紙に返す多すぎる近況",
+            "purpose": "明示感情と作業停滞を両立して受け止める",
+            "style": "友人への温かい口語",
+            "relationship": "昔の友人から手紙をもらった相手",
+            "structure": "意欲の強さによる停滞と返信拒否の区別",
+            "difficulty_basis": "気持ちと停滞原因が明示され、反映も任意の小さな提案も適切。傾聴限定の条件はない。",
+            "author_self_check": "助言禁止を隠れ条件にせず、共感と小さな提案の両方を満点とする。"
+          },
+          "before_hash": "8b65b3b9ddc30572d752a4146040bb5e20f8d974afe0ee52bf76a003fa61a457",
+          "after_hash": "3c54c0170b0a45d482479c34a8f0ef0315e91c27a2d9b0ce450f41e0df55150f"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000532",
+      "authored_hash": "7fb9b4e9ccac623efbf301daae94712151d507cc44690bedfc8f913a8ab16449",
+      "topic": "集合場所への賛成と時刻提案",
+      "purpose": "提案の受け入れる部分と変更したい部分を分ける",
+      "style": "友人への実用的な返事",
+      "relationship": "散歩の待ち合わせをする友人",
+      "structure": "場所固定と時間調整の部分的合意",
+      "difficulty_basis": "場所と時間の希望は明示される。反対する対象を取り違えないことが中心で、対人場面だけで高難度にしない。",
+      "author_self_check": "敬体のDも相手との関係に不自然ではなく、口調だけで減点しない。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round20: 全候補が集合の提案で、Aの未提示のどこでも許容だけ除く。場所受諾と午前希望を正答だけ長く復唱する構成ではなく、Bは簡潔、Dは敬体でも共に妥当。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000532",
+            "original_record_hash": "6e2575ba493dd9b2bbbaaf0802205d99acdc8432458847b02426a9a19ce396c4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000532",
+            "authored_hash": "6e2575ba493dd9b2bbbaaf0802205d99acdc8432458847b02426a9a19ce396c4",
+            "topic": "集合場所への賛成と時刻提案",
+            "purpose": "提案の受け入れる部分と変更したい部分を分ける",
+            "style": "友人への実用的な返事",
+            "relationship": "散歩の待ち合わせをする友人",
+            "structure": "場所固定と時間調整の部分的合意",
+            "difficulty_basis": "場所と時間の希望は明示される。反対する対象を取り違えないことが中心で、対人場面だけで高難度にしない。",
+            "author_self_check": "敬体のDも相手との関係に不自然ではなく、口調だけで減点しない。"
+          },
+          "before_hash": "6e2575ba493dd9b2bbbaaf0802205d99acdc8432458847b02426a9a19ce396c4",
+          "after_hash": "7fb9b4e9ccac623efbf301daae94712151d507cc44690bedfc8f913a8ab16449"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000533",
+      "authored_hash": "2d1600f197968e4fde58fc5284329fd478044d9164abddde0ee7e8578a575a82",
+      "topic": "再鑑賞の価値を挙げる返事",
+      "purpose": "提案への好意的含みと確定した選択を区別する",
+      "style": "友人の返事の解釈",
+      "relationship": "映画を選ぶ友人",
+      "structure": "懸念への利点提示という応答関係",
+      "difficulty_basis": "二回目の利点をそのまま挙げた返事が、退屈への懸念に前向きに応じる手掛かりとなる。確定した作品選択までは述べない。",
+      "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000533",
+            "original_record_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000533",
+            "authored_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+            "topic": "再鑑賞の価値を挙げる返事",
+            "purpose": "提案への好意的含みと確定した選択を区別する",
+            "style": "友人の返事の解釈",
+            "relationship": "映画を選ぶ友人",
+            "structure": "懸念への利点提示という応答関係",
+            "difficulty_basis": "退屈への問いに二回目の利点を返すため肯定的含みが自然。拒否でも排他的決定でもなく、主読みを適切な強さで示す。",
+            "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。"
+          },
+          "before_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+          "after_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+          "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000533",
+            "original_record_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000533",
+            "authored_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+            "topic": "再鑑賞の価値を挙げる返事",
+            "purpose": "提案への好意的含みと確定した選択を区別する",
+            "style": "友人の返事の解釈",
+            "relationship": "映画を選ぶ友人",
+            "structure": "懸念への利点提示という応答関係",
+            "difficulty_basis": "二回目の利点をそのまま挙げた返事が、退屈への懸念に前向きに応じる手掛かりとなる。確定した作品選択までは述べない。",
+            "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000533",
+                  "original_record_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000533",
+                  "authored_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                  "topic": "再鑑賞の価値を挙げる返事",
+                  "purpose": "提案への好意的含みと確定した選択を区別する",
+                  "style": "友人の返事の解釈",
+                  "relationship": "映画を選ぶ友人",
+                  "structure": "懸念への利点提示という応答関係",
+                  "difficulty_basis": "退屈への問いに二回目の利点を返すため肯定的含みが自然。拒否でも排他的決定でもなく、主読みを適切な強さで示す。",
+                  "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。"
+                },
+                "before_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                "after_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+          "after_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+          "reason": "前向きな応答という主読みと嫌ではないという結論を一文の対比で示す。長いCの選択未確定留保も妥当で、正答にだけ結論の重複を必須にしない。"
+        },
+        {
+          "reason": "fixed85 second-pass round20: 全候補を返答の解釈に揃え、誤答の追加行動要求や必ず/全部の極端さを除く。利点の提示、利点の反転、選択決定への過剰解釈という意味差で比較。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000533",
+            "original_record_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000533",
+            "authored_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+            "topic": "再鑑賞の価値を挙げる返事",
+            "purpose": "提案への好意的含みと確定した選択を区別する",
+            "style": "友人の返事の解釈",
+            "relationship": "映画を選ぶ友人",
+            "structure": "懸念への利点提示という応答関係",
+            "difficulty_basis": "二回目の利点をそのまま挙げた返事が、退屈への懸念に前向きに応じる手掛かりとなる。確定した作品選択までは述べない。",
+            "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000533",
+                  "original_record_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000533",
+                  "authored_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                  "topic": "再鑑賞の価値を挙げる返事",
+                  "purpose": "提案への好意的含みと確定した選択を区別する",
+                  "style": "友人の返事の解釈",
+                  "relationship": "映画を選ぶ友人",
+                  "structure": "懸念への利点提示という応答関係",
+                  "difficulty_basis": "退屈への問いに二回目の利点を返すため肯定的含みが自然。拒否でも排他的決定でもなく、主読みを適切な強さで示す。",
+                  "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。"
+                },
+                "before_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                "after_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000533",
+                  "original_record_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000533",
+                  "authored_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                  "topic": "再鑑賞の価値を挙げる返事",
+                  "purpose": "提案への好意的含みと確定した選択を区別する",
+                  "style": "友人の返事の解釈",
+                  "relationship": "映画を選ぶ友人",
+                  "structure": "懸念への利点提示という応答関係",
+                  "difficulty_basis": "二回目の利点をそのまま挙げた返事が、退屈への懸念に前向きに応じる手掛かりとなる。確定した作品選択までは述べない。",
+                  "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000533",
+                        "original_record_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000533",
+                        "authored_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                        "topic": "再鑑賞の価値を挙げる返事",
+                        "purpose": "提案への好意的含みと確定した選択を区別する",
+                        "style": "友人の返事の解釈",
+                        "relationship": "映画を選ぶ友人",
+                        "structure": "懸念への利点提示という応答関係",
+                        "difficulty_basis": "退屈への問いに二回目の利点を返すため肯定的含みが自然。拒否でも排他的決定でもなく、主読みを適切な強さで示す。",
+                        "author_self_check": "曖昧だから何も分からないと逃げず、自然な主読みと未確定の範囲を保つ。"
+                      },
+                      "before_hash": "f184043b84817c4341bb0458cc9ad1a659c9b611eccdf809019f5a4d8136b19a",
+                      "after_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                      "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "628e70d076773ea106e568bf982ec58792e41f1573c774661ad50be53dc49c00",
+                "after_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+                "reason": "前向きな応答という主読みと嫌ではないという結論を一文の対比で示す。長いCの選択未確定留保も妥当で、正答にだけ結論の重複を必須にしない。"
+              }
+            ]
+          },
+          "before_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+          "after_hash": "2d1600f197968e4fde58fc5284329fd478044d9164abddde0ee7e8578a575a82"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000534",
+      "authored_hash": "17fab61d12f84beab8f125d8a3041802adb58dc671d0e24d7c5aa7ed0af6efaa",
+      "topic": "変更期限と取消期限の区別",
+      "purpose": "異なる手続きを同じ締切にまとめず説明する",
+      "style": "案内を読む人への平易な説明",
+      "relationship": "案内を確認する人",
+      "structure": "変更と取消の区分に応じた期限",
+      "difficulty_basis": "公開二規則を対応づける直接的な問題。手数料への追加説明や長い注意は必要ない。",
+      "author_self_check": "一般的な施設規則でなく提示案内のみを採点根拠とする。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000534",
+            "original_record_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000534",
+            "authored_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+            "topic": "変更期限と取消期限の区別",
+            "purpose": "異なる手続きを同じ締切にまとめず説明する",
+            "style": "案内を読む人への平易な説明",
+            "relationship": "案内を確認する人",
+            "structure": "変更と取消の区分に応じた期限",
+            "difficulty_basis": "公開二規則を対応づける直接的な問題。手数料への追加説明や長い注意は必要ない。",
+            "author_self_check": "一般的な施設規則でなく提示案内のみを採点根拠とする。"
+          },
+          "before_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+          "after_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+          "reason": "ユーザーの平易な言葉を用い、二手続きと期限の対応を一文で保持。案内そのものの復唱を短くしても料金や取消後の状況は加えない。Dの詳しい説明も同等に満点。"
+        },
+        {
+          "reason": "fixed85 second-pass round20: 全候補を二手続きの期限説明に揃え、Aだけの手数料創作を除く。正答の二期限は問いの必要情報なので削らず、同一化誤りも同じ粒度の説明にする。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000534",
+            "original_record_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000534",
+            "authored_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+            "topic": "変更期限と取消期限の区別",
+            "purpose": "異なる手続きを同じ締切にまとめず説明する",
+            "style": "案内を読む人への平易な説明",
+            "relationship": "案内を確認する人",
+            "structure": "変更と取消の区分に応じた期限",
+            "difficulty_basis": "公開二規則を対応づける直接的な問題。手数料への追加説明や長い注意は必要ない。",
+            "author_self_check": "一般的な施設規則でなく提示案内のみを採点根拠とする。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000534",
+                  "original_record_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000534",
+                  "authored_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+                  "topic": "変更期限と取消期限の区別",
+                  "purpose": "異なる手続きを同じ締切にまとめず説明する",
+                  "style": "案内を読む人への平易な説明",
+                  "relationship": "案内を確認する人",
+                  "structure": "変更と取消の区分に応じた期限",
+                  "difficulty_basis": "公開二規則を対応づける直接的な問題。手数料への追加説明や長い注意は必要ない。",
+                  "author_self_check": "一般的な施設規則でなく提示案内のみを採点根拠とする。"
+                },
+                "before_hash": "d1b01f51561e5b990e75e62c411c20862b50247a5806865edd8dbdf7aacf8737",
+                "after_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+                "reason": "ユーザーの平易な言葉を用い、二手続きと期限の対応を一文で保持。案内そのものの復唱を短くしても料金や取消後の状況は加えない。Dの詳しい説明も同等に満点。"
+              }
+            ]
+          },
+          "before_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+          "after_hash": "17fab61d12f84beab8f125d8a3041802adb58dc671d0e24d7c5aa7ed0af6efaa"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000535",
+      "authored_hash": "def3f9d50a6522e8eda015f69b564699840b63745e87d1f8d92b31f0618f197d",
+      "topic": "食卓でのもう少しの省略対象",
+      "purpose": "会話の全体話題よりその場の行為を用いて省略を補う",
+      "style": "家族の短い口語を確認",
+      "relationship": "食事中のきょうだい",
+      "structure": "食事という広い状況と急須という局所手掛かり",
+      "difficulty_basis": "急須を手に持つ妹と空の湯飲みが直接お茶の主読みを支える。食事全体の話題だけでご飯に固定せず、任意の短い確認も認める。",
+      "author_self_check": "空の湯飲みから飲み切った量や喉の渇きまでは作らない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000535",
+            "original_record_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000535",
+            "authored_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+            "topic": "食卓でのもう少しの省略対象",
+            "purpose": "会話の全体話題よりその場の行為を用いて省略を補う",
+            "style": "家族の短い口語を確認",
+            "relationship": "食事中のきょうだい",
+            "structure": "食事という広い状況と急須という局所手掛かり",
+            "difficulty_basis": "お茶に関する物と行為が具体的に示されるため主読みは導きやすい。食事中というだけで食べ物へ固定する誤りを区別する。",
+            "author_self_check": "空の湯飲みから飲み切った量や喉の渇きまでは作らない。"
+          },
+          "before_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+          "after_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+          "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+        },
+        {
+          "reason": "fixed85 second-pass round20: 全候補を省略の補完説明に揃え、誤答の怒り/謝罪という別感情を除く。量の対象と待ち時間への解釈差を公開された急須/空の湯飲みから選ぶ。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000535",
+            "original_record_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000535",
+            "authored_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+            "topic": "食卓でのもう少しの省略対象",
+            "purpose": "会話の全体話題よりその場の行為を用いて省略を補う",
+            "style": "家族の短い口語を確認",
+            "relationship": "食事中のきょうだい",
+            "structure": "食事という広い状況と急須という局所手掛かり",
+            "difficulty_basis": "急須を手に持つ妹と空の湯飲みが直接お茶の主読みを支える。食事全体の話題だけでご飯に固定せず、任意の短い確認も認める。",
+            "author_self_check": "空の湯飲みから飲み切った量や喉の渇きまでは作らない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000535",
+                  "original_record_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000535",
+                  "authored_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+                  "topic": "食卓でのもう少しの省略対象",
+                  "purpose": "会話の全体話題よりその場の行為を用いて省略を補う",
+                  "style": "家族の短い口語を確認",
+                  "relationship": "食事中のきょうだい",
+                  "structure": "食事という広い状況と急須という局所手掛かり",
+                  "difficulty_basis": "お茶に関する物と行為が具体的に示されるため主読みは導きやすい。食事中というだけで食べ物へ固定する誤りを区別する。",
+                  "author_self_check": "空の湯飲みから飲み切った量や喉の渇きまでは作らない。"
+                },
+                "before_hash": "1d8180670eab4f3e6953a872bc6874594bf82a3a0d6aa725b331ab8098cf1f08",
+                "after_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+                "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+          "after_hash": "def3f9d50a6522e8eda015f69b564699840b63745e87d1f8d92b31f0618f197d"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "1f5af5ddea9cae89e725672e16900ce42df2f22ee78f3b00a14c6d7b3f00f0a0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

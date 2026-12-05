@@ -1,0 +1,48 @@
+{
+  "batch_id": "C-mt-a-76",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000984",
+      "reviewed_hash": "595b185bc1a1bddd1bce4d8e95daac3533b18cfcd9d28279bab6e8e3c62274c4",
+      "judgment": "accept",
+      "basis": "修正版全33発言・参考・条件・metadataを再読。knowledge_dependencyがprovided_knowledgeになり、公開された自作規則への適用という設計と一致。赤二枚＋引いた赤一枚＝三点、青のみの交換資格と次手番前の補充時期を保つ説明も再確認。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000985",
+      "reviewed_hash": "f91d0848f2479156bea7264c80c455ac319c0bfcdbf7ee7e72175b81d4ed8b6b",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。後ろの末尾/裏面という二解釈を、クリップの存在や裏返さなかった非決定的情報から確定せず上司へ問う。作業を先走らない選択疑問は適切で、一問の形式も意味上で扱うことを確認。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000986",
+      "reviewed_hash": "736ee56506bd79315e8e733960228ee873c788b8dd744285a7115a71aaefc99b",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataとA832全欄を実比較。832は返却依頼という残務がなくなった安堵、986は喧嘩自体を未解決のまま共同作業の時間で少し楽になった感覚とassistantの早合点訂正。和解へ強めない一般軸は共通だが、解決した用事の有無と対話上の訂正機能に具体差があり保持。両参考は姉の内心を補わず部分的な楽さを受ける。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000984",
+      "reviewed_hash": "e3e9eb27e9e4708a2813ef4c28e975673b26dff3ae273b9c0ec2fc167ac00b84",
+      "judgment": "revise",
+      "basis": "全33発言・参考・条件・metadataを実読。赤二枚に引いた赤一枚を加えて三点。青だけが交換の支払いであり赤は出せず、場の補充も次の人の開始前という別の制約を統合する参考は適切。最終の実局面が未解決という71のbasisも妥当。ただし明示した自作規則への適用なので知識依存分類を揃えたい。",
+      "issues": [
+        "公開された架空規則への適用を必要とするためknowledge_dependencyをprovided_knowledgeへ変更してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "4d9e400304147657f68e4962bcd8fe1e6367bb062664ed659b84efb95b1b03fe",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

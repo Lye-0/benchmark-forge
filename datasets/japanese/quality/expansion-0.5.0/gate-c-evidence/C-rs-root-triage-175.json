@@ -1,0 +1,49 @@
+{
+  "source_evidence": "reviews/C-rs-root-triage-175.json",
+  "source_evidence_hash": "009eef7ac6a006782a98500921731c657ff6367e8c03af3d4d4abf552d53899b",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_rs",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "scope": "Each compared record full public context/messages/options/all scores/reasons read; lexical score only a trigger, not an acceptance criterion.",
+    "pairs": [
+      {
+        "ids": [
+          "ja-conversation-rs-000344",
+          "ja-extended-response_selection-000135"
+        ],
+        "hashes": [
+          "d6baf85fa80ac9ee5e95c8e213ea95bf67f06351ef05e00061e99b04ac186f6e",
+          "69d541f912a828f7a5913a934326d52eb44f365e9b590dc27b29c9965203c6aa"
+        ],
+        "judgment": "retain_distinct_semantic_target",
+        "basis": "共通するのは商品評価を短くして確度を保つ目的だが、判断する論理範囲が異なる。旧135は同一試用者の評価項目（軽さ/持ちやすさと未評価の耐久性）の区別で、品質全般への未知拡張を誤答とする。344は三人中二人という観測標本から利用者母集団へ一般化できるかであり、残る一人の発言を補う誤りも扱う。旧の正答に対象語だけ替えて344を解くことはできず、属性範囲と標本/母集団の量化を異なる評価対象として保持する。短い見出しという外形は共通。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000413",
+          "ja-conversation-rs-000424"
+        ],
+        "hashes": [
+          "5b8417cd88351f1b67929a5ebadceea24fa29cc7e6147e8d12d2453996733f9a",
+          "9481996940b1682d8a857695deb600a1e91cfe44c687d964bab4967aaccf4e89"
+        ],
+        "judgment": "retain_distinct_semantic_target",
+        "basis": "413は本人が既に発した口語それなの共感機能を説明し、共同非難や作業引受けという行動約束への読み替えを退ける意味解釈。424は紹介した店を訪ねた友人の礼に返す文章生成で、店員ではない紹介者の立場と未知の注文品を保つ。共感/好意的応答という広い共通性はあるが、発話機能の説明対立場を保った応答選択で、主要正誤境界は異なる。"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000338",
+          "ja-conversation-rs-000162"
+        ],
+        "hashes": [
+          "3c6cb5fa1af70081aa122075bf6e37685a450979e66f6cb75e3048804963a893",
+          "d73e8bbaee85678bd56a0c640a31c82f5ad6be8801d0ef2f11637beea723a598"
+        ],
+        "judgment": "retain_distinct_semantic_target",
+        "basis": "かしこまりすぎずという口調指定は共通するが、338は友人への写真送付依頼を残して期限を強制しない課題。162は近所の申し出を既知の置き場所不足で辞退し、品物への悪評と将来受領約束を避ける課題。依頼の成立/緊急性と辞退の成立/対面配慮という異なる会話行為で、文体句だけによる重複判定はしない。"
+      }
+    ]
+  }
+}

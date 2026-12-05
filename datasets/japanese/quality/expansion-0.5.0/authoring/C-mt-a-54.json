@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-54",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000886",
+      "authored_hash": "c34d85125629f381142a97f5789c0fe7a053e252245acdb02553ca6078baf734",
+      "topic": "ところの結果と場面と未確定の場所",
+      "purpose": "同じ表面形を文全体に即して区別する",
+      "style": "短い学習用の説明",
+      "relationship": "用例を比較する日本語学習者",
+      "structure": "場所仮説→結果→途中→形による一般化→直後の別例→文全体→駅の両読→範囲限定→比較",
+      "difficulty_basis": "固定assistantが意味を説明済みなので分類の新発見ではない。説明対象の三例を選び直し、特に未解決の駅の一意化を避ける負荷。",
+      "author_self_check": "実際の駅の構造や到着時刻を追加せず、時点/場所が重なり得ることも排除しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000887",
+      "authored_hash": "b9d3358ae599b453469717878c5983f165e0122e0289803f58803470ccd9a3cb",
+      "topic": "ソフトに詳しいという紹介の範囲",
+      "purpose": "実際の経験の共有を全面対応の保証へ広げない",
+      "style": "同僚への丁寧な一文",
+      "relationship": "一機能だけ試した人",
+      "structure": "詳しい人として紹介→一機能のみ→紹介は受ける→一文→保証範囲限定",
+      "difficulty_basis": "できることと未経験を保持しつつ、否定だけでなく許可する紹介範囲を一文にする。",
+      "author_self_check": "印刷設定を一部試したことから、全ての印刷問題への知識を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000888",
+      "authored_hash": "659c7ea7ece9438d0240996103c7283bb8cf873fcc2c542c60221cee81ed593b",
+      "topic": "財布発見後に家族へ捜索終了を知らせる",
+      "purpose": "感謝の定型から未確認の捜索行為を作らない",
+      "style": "家族への短い普通体",
+      "relationship": "探し物をグループへ知らせた本人",
+      "structure": "発見→他者行為不明→発見者確定→謝罪の希望→連絡",
+      "difficulty_basis": "本人が発見した事実と家族の対応の未知を保ち、現在必要な終了連絡へ切り替える。",
+      "author_self_check": "騒がせてごめんは本人の指定として許容し、家族が実際に混乱したとの評価条件にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000889",
+      "authored_hash": "ca435c5a08496ef5129b5d4b94774e5b9da3a5758f50f5e97a73dbdce6a83904",
+      "topic": "一枚のみかんの皮で建国",
+      "purpose": "日常の形の見立てを一緒に楽しむ",
+      "style": "短い冗談",
+      "relationship": "みかんをむいた人の聞き手",
+      "structure": "皮が一枚→島の形→国の見立て",
+      "difficulty_basis": "見立てを事実へ直さず、比喩の範囲で応じる低負荷の雑談。",
+      "author_self_check": "みかんの皮の香りは対象の自然な性質に基づく見立てで、食べた味や新しい国の実在は加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000890",
+      "authored_hash": "2747b123b5c33573992b3e25dc022907e6a348717372a677febd340e8e961446",
+      "topic": "名前を覚えた花一つとの再会",
+      "purpose": "知識獲得を大量暗記の目標へ拡張せず小さな楽しさを受ける",
+      "style": "穏やかな短い会話",
+      "relationship": "日常の見え方の変化を話す本人",
+      "structure": "一つの名前→同じ道の変化→対象を限定→楽しさの共有",
+      "difficulty_basis": "知識不足を相談と見なさず、本人が楽しいと明示する小さな変化に合わせる。",
+      "author_self_check": "草花全般への専門性や花の具体名を補わず、次の目標を置かない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "980bdc4804df22c7f59966c56444a2c1524c6004c502699364dec17f122c1ef4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

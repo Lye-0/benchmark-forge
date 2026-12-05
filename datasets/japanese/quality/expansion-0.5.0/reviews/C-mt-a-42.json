@@ -1,0 +1,79 @@
+{
+  "batch_id": "C-mt-a-42",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000826",
+      "reviewed_hash": "43e210e3d29c5b205cb719320acbf22fc5f65bd29d625c0d8faadc893e7b905b",
+      "judgment": "accept",
+      "basis": "修正後の全11発言・参考・全評価・metadataを再読。帰宅先の自宅限定を条件とmetadataから除去し、帰った人と先生の後着という公開の動作・順序だけにそろえた。二文参考は感情や遅刻理由を作らず、元の指摘を解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000827",
+      "reviewed_hash": "1af4003911bf4a146e95823d660cd1052cf5d19e7b2a390036275ced8802d130",
+      "judgment": "accept",
+      "basis": "修正後の全33発言・両参考・全評価・metadataを再読。解決済みの動作と台詞を二行にまとめる最終負荷として63と明記し、履歴量を根拠にしていない。参考は鏡の調整と鳥の葉への注意を保ち、飛行や実物の取得、撤回案を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000828",
+      "reviewed_hash": "6a0664ae0e6f1bce83c99e1aa6e916eb569a76ae92a48d402db357926dff8a6f",
+      "judgment": "accept",
+      "basis": "全5発言・参考・条件・metadataを実読。代理受取の報告に対する謝意だけとし、本人の現物確認や当日の開封・返信を約束しない参考が意図と敬体に適合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000829",
+      "reviewed_hash": "fb0dc1baf6f52a8ca1dcb50c8daddcf7a0185160d8bac58d7be2a0ccc4223657",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。具体の用例で手を焼くを対応困難と解決し、嫌悪や火傷を加えず子ども向けの平易な表現へ移す。人物の診断や原因の補完も要求していない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000830",
+      "reviewed_hash": "a5b29f6d5486973c16979875ad5aae0d65d099b77f5c2a5152b814249ec8f314",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。非表示という固定assistantの誤読を訂正し、内容を保った凡例の空間移動を作業一文にする。グラフ本体や凡例の削除、既知用語の説明を足さない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000826",
+      "reviewed_hash": "0305aef27db17e9740997b3ba59e46dee72a52ac2fb02f08065820e5e996d518",
+      "judgment": "revise",
+      "basis": "全11発言・参考・条件・metadataを実読。帰った生徒と後で到着した先生の順序は適切だが、評価条件の帰宅は行き先を自宅へ限定し、自己点検の帰宅先不明と矛盾する。",
+      "issues": [
+        {
+          "field": "evaluation.context_requirements[0].fact / expected_features[0] / authoring.topic",
+          "issue": "帰ったという公開事実を帰宅へ強めている。author_self_checkは自宅に限定しないと明記。",
+          "suggestion": "帰宅を帰った・その場を離れた等へ統一する。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000827",
+      "reviewed_hash": "e5609cf6c1d5b773ef8996f3a5e740fe5173699704f9ff7331e024cdc3884b18",
+      "judgment": "revise",
+      "basis": "全33発言・両参考・条件・metadataを実読。二行の結びは葉の実物の取得と鏡像の位置調整を混同せず、旧案も復活させない。ただし最終負荷は終盤で動作と台詞の役割まで繰り返し解決済みで、難度73の再検討が必要。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "終盤の固定assistantとuserで動作一行、鳥の台詞、葉の中央化、移動や取得なしまで解決済みで、73は最終生成負荷に比して高め。",
+          "suggestion": "本文は水増しせず、解決済み条件の短い創作として難度を再評価する。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "bee5131e3cf8ab967e00f0e6e27193cb16c48f2b3c2ae6a186940228f011a851",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

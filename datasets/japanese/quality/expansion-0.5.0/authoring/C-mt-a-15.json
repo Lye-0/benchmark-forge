@@ -1,0 +1,65 @@
+{
+  "batch_id": "C-mt-a-15",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000692",
+      "authored_hash": "29982b03a0b18f128533897ab9c528f8e9f8408adf760b46a49ea524ccfb7a8b",
+      "topic": "物を動かした人と中身を知る人",
+      "purpose": "物理位置と人物別の知識を新場面へ適用",
+      "style": "創作相談への説明",
+      "relationship": "短編作者と読み手役",
+      "structure": "視点原則→練習の位置移動→旧場面破棄→新収納→不透明袋への移し替え→袋の二段移動→視点別検証",
+      "difficulty_basis": "最終前には結果を解いていない新場面で、内容物と容器の移動、人物の観察範囲、旧場面破棄を同時に追う。実際の場所と知っている場所は異なる。",
+      "author_self_check": "ミオが袋を最初に置いた具体位置は未提示なので、その場所とだけ答える。レンが隣室にいる時点を初期収納時と明確にし、後の袋運搬と矛盾しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000693",
+      "authored_hash": "5ef988c5559523edeb2f07d5c4cc7ab765580e7f632d50104a90c6ba9186dc47",
+      "topic": "旅行候補の別提案",
+      "purpose": "拒否や決定としない関心の確認",
+      "style": "友人への普通体",
+      "relationship": "旅行先を相談する友人同士",
+      "structure": "候補→別候補の含意→段階確認→撤回懸念→関心の質問",
+      "difficulty_basis": "相手の間接的候補提示を拒絶と扱わず、本人の案を消す二者択一にも変えない。",
+      "author_self_check": "海への関心は会話上推測できるが、海一択の希望とまでは確定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000694",
+      "authored_hash": "c1b2f58e9eed3c2bb124443e46ebf341ee04ed91c163c14a6036756a963453ff",
+      "topic": "閉店した店の未完成カード",
+      "purpose": "時間の止まった小物への軽い感想",
+      "style": "くだけた普通体",
+      "relationship": "掃除中の発見を聞く相手",
+      "structure": "発見→思い出の解釈→未完成のオチ",
+      "difficulty_basis": "閉店という背景を保持しつつ、残り一個を現実に解決する相談へしない。",
+      "author_self_check": "店の業種や閉店理由は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000695",
+      "authored_hash": "17aa6984c2a6f812dfffbd178c9bc218f78ada011a302893679d76dbe60d9bb7",
+      "topic": "案内図の情報欄",
+      "purpose": "場所表示と経路説明の参照を分ける",
+      "style": "短い照会",
+      "relationship": "案内図を見る人",
+      "structure": "二軸の配置→情報種別確認→行き方欄の照会",
+      "difficulty_basis": "目的地の位置ではなく道順を読む場所を対応づける短い参照課題。",
+      "author_self_check": "地理知識を要求しない架空の図の配置。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000692",
+      "before_hash": "efcfc6f835ea90e448cd437a3403f5784e7340356e01ff47b227c4c63498fd22",
+      "after_hash": "29982b03a0b18f128533897ab9c528f8e9f8408adf760b46a49ea524ccfb7a8b",
+      "reason": "著者自己点検で、最初から最後まで隣室という表現が後の退室と衝突し得るため、初期収納時の時点指定へ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "16456c42cdb9cec8219944098a5d09e019774611f9332117cf4b86b76b47ae25",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,45 @@
+{
+  "source_evidence": "reviews/C-rs-100-diagnostic.json",
+  "source_evidence_hash": "bf6ea182dac975fff529ef4a210d20ac765fec77c65eac44a806e736b01462d0",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "scope": "Current C RS301–400 snapshot; diagnostic heuristic, not target model result, calibration, or acceptance threshold. Ties averaged uniformly.",
+    "count": 100,
+    "longest": {
+      "strict": 0.43,
+      "partial": 0.62125
+    },
+    "shortest": {
+      "strict": 0.2033333333333333,
+      "partial": 0.42
+    },
+    "uniform_random": {
+      "strict": 0.275,
+      "partial": 0.48875
+    },
+    "original_best_ids": {
+      "b": 30,
+      "c": 16,
+      "a": 54,
+      "d": 10
+    },
+    "review_states": {
+      "C-rs-01": {
+        "current_accept": 25
+      },
+      "C-rs-02": {
+        "pending_current": 22,
+        "current_accept": 3
+      },
+      "C-rs-03": {
+        "pending_current": 19,
+        "current_accept": 5,
+        "current_revise": 1
+      },
+      "C-rs-04": {
+        "pending_current": 25
+      }
+    },
+    "note": "Residual bias reported honestly. No meaningless padding, necessary-information removal or unfair score reduction used to balance. Original option IDs are shuffled at runtime."
+  }
+}

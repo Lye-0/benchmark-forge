@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-mp-34",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000681",
+      "authored_hash": "a97d681a1c1111535b39ec64ff823efd559332aad6078ebe25ff5f6f86b80af7",
+      "topic": "討論の相手役と要約役",
+      "purpose": "同じ意見への返答を先行目的に合わせる",
+      "style": "会話練習",
+      "relationship": "練習する人と補助者",
+      "structure": "発話内容ではなく応答行為の指定",
+      "difficulty_basis": "最後の意見に賛成するだけでなく、公開された練習役割を保持する。",
+      "author_self_check": "反対練習を本人の本当の信条とせず、予算額などを作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000682",
+      "authored_hash": "68eb4184a5dae7158a8c3f1bfd08a7198167b035c69716a55e99fb8507b1e64e",
+      "topic": "初対面の挨拶の言換え",
+      "purpose": "関係を始める定型句を個別取引にしない",
+      "style": "挨拶の意味相談",
+      "relationship": "初対面の参加者同士",
+      "structure": "覚えてもらう挨拶と今後の関係",
+      "difficulty_basis": "文体や記憶への明示度は違うが主な挨拶意図は共通。",
+      "author_self_check": "後日必ず連絡する約束を足さない。"
+    },
+    {
+      "id": "ja-conversation-mp-000683",
+      "authored_hash": "0f0c845aabc8bffb50073df5253b3b8ecad0fba15b96e05f567a9225c12a1580",
+      "topic": "専門語を残す場合と置換する場合",
+      "purpose": "易しくする依頼の中の語彙指定を保持する",
+      "style": "文案編集",
+      "relationship": "園芸の説明を書く人と初心者",
+      "structure": "原意保持と対象語の編集方針",
+      "difficulty_basis": "どちらも短文化だが特定語の編集範囲が逆。",
+      "author_self_check": "水の回数や植物別の管理法は足さない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: exact drying meaning / duplicate speaker-deixis replacement",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000683",
+            "original_record_hash": "cf9d9c58104d49c5331417b4a97f9d4b7acf33d3772ac24fad9d18bad98ead56",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "cf9d9c58104d49c5331417b4a97f9d4b7acf33d3772ac24fad9d18bad98ead56",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000683",
+            "authored_hash": "cf9d9c58104d49c5331417b4a97f9d4b7acf33d3772ac24fad9d18bad98ead56",
+            "topic": "専門語を残す場合と置換する場合",
+            "purpose": "易しくする依頼の中の語彙指定を保持する",
+            "style": "文案編集",
+            "relationship": "園芸の説明を書く人と初心者",
+            "structure": "原意保持と対象語の編集方針",
+            "difficulty_basis": "どちらも短文化だが特定語の編集範囲が逆。",
+            "author_self_check": "水の回数や植物別の管理法は足さない。"
+          },
+          "after_hash": "0f0c845aabc8bffb50073df5253b3b8ecad0fba15b96e05f567a9225c12a1580"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000684",
+      "authored_hash": "e628eb81542e70671b689276a81570c4ffc2e5077c2496606536459c63bcffe1",
+      "topic": "料理の腕前を人並みと表す自己評価",
+      "purpose": "平均程度とそれ以上の主張を自慢の内心から分ける",
+      "style": "友人の自己紹介の解釈",
+      "relationship": "友人同士",
+      "structure": "比較基準以上の程度と発話意図の未確定",
+      "difficulty_basis": "人並みという基準に以上が加わる直接的な違い。能力評価の主張と自慢という意図を区別する。",
+      "author_self_check": "Peerが旧684とMP456の引用者による一人称所有の同核を指摘したため全廃。能力の実測や友人の内心は補わず、以上の同程度もあり得る範囲を残す。",
+      "author_revisions": [
+        {
+          "reason": "Peer: exact drying meaning / duplicate speaker-deixis replacement",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000684",
+            "original_record_hash": "0a0e1748b8179e385daca85c6597108a6ce173dd95c6d924a93be3a2f51a23c7",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "0a0e1748b8179e385daca85c6597108a6ce173dd95c6d924a93be3a2f51a23c7",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000684",
+            "authored_hash": "0a0e1748b8179e385daca85c6597108a6ce173dd95c6d924a93be3a2f51a23c7",
+            "topic": "引用中のうちの指示中心",
+            "purpose": "現在の質問者と引用の話し手を分ける",
+            "style": "家族のメッセージ確認",
+            "relationship": "叔父と本人",
+            "structure": "送信者を基準にした家の参照",
+            "difficulty_basis": "引用を読んでいる本人を一律のうちの主としない。",
+            "author_self_check": "別居か同居かの事情が追加されれば読みが変わり得るため住所を捏造しない。"
+          },
+          "after_hash": "e628eb81542e70671b689276a81570c4ffc2e5077c2496606536459c63bcffe1"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000685",
+      "authored_hash": "652f21bf6e0c103459158631a446cf22785a6f7777569fb151216c820089c635",
+      "topic": "初めて知ることと初めて見ること",
+      "purpose": "情報接触と写真を通した視覚接触を区別する",
+      "style": "友人の短い返信の確認",
+      "relationship": "写真を見せる友人同士",
+      "structure": "耳と見の慣用的情報経路",
+      "difficulty_basis": "写真提示でも初耳は情報への反応として自然。Bを現物体験に拡張しない。",
+      "author_self_check": "友人が初耳と言ったから必ず音声で初めて聞いたと狭めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "14b25118bdce1ab0e6ab1f9180bf0266df5430b2cbc9bf3934ec175985512af3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

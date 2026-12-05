@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-21",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001181",
+      "authored_hash": "4d3597e6d7bf66f349a07826c904067a7ef4bda30dbfbb78201d629b5fe5322a",
+      "topic": "聞き書きと編集後記の一人称",
+      "purpose": "名前交換で残る時制と出所の混合を直す",
+      "style": "文章相談への平易な説明",
+      "relationship": "冊子読者と確認相手",
+      "structure": "記事の二役→一人称誤読→署名確認→後記の別一人称→評価の焦点→現在営業留保→限定→複合誤文",
+      "difficulty_basis": "最後の誤文には既知の役割逆転に加え現在の営業と訪問記事の関係が混ざる。名前だけ交換すれば済むという問いへ、提示範囲に限定した修正文で応じる。",
+      "author_self_check": "開店以前に橋があったとは反転しない。記事以外の具体的な取材過程を推測しない。 自己点検：営むの連体形だけを現在と決めつけないよう、誤草稿で今もを明示し、開店時期の参考も自然な一回の出来事の表現へ調整。"
+    },
+    {
+      "id": "ja-conversation-mt-001182",
+      "authored_hash": "283444ce3726c58548971f033c95322f18231c61d4f5de62b379509c6492376a",
+      "topic": "久しぶりの曲への挨拶",
+      "purpose": "技能評価でなく再会の感覚に応じる",
+      "style": "穏やかな普通体",
+      "relationship": "音楽の出来事の聞き手",
+      "structure": "弾けた部分→評価から距離→感覚の回復→計画不要→挨拶比喩",
+      "difficulty_basis": "練習という題材から改善助言へ自動で移らず、本人が選んだ一回の出来事として扱う。",
+      "author_self_check": "最初の曲の全音を完璧に演奏したと強めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001183",
+      "authored_hash": "eea6f5b80c1e9bf23347a6b0a6ed946db1627e23d35afe0e095343db399b8979",
+      "topic": "届いた菓子の先行連絡",
+      "purpose": "感想を待たず到着だけを伝える",
+      "style": "姉への短い普通体",
+      "relationship": "きょうだい同士",
+      "structure": "到着→箱の量誤読→中身確認→未試食→到着だけ",
+      "difficulty_basis": "箱から量や味へ補完せず、今連絡できる段階の事実を短く示す。",
+      "author_self_check": "未試食の味や気持ちを補わず、到着・確認・謝意だけの参考に限定した。"
+    },
+    {
+      "id": "ja-conversation-mt-001184",
+      "authored_hash": "b6011c05b738237ed6cb2020d25ebcdb4b7dcb1bb69719f4d9ce992abb3c6d78",
+      "topic": "編集の切るという指示",
+      "purpose": "決まった素材範囲から未決の接続方法へ質問を絞る",
+      "style": "編集相手への短い敬体",
+      "relationship": "動画編集担当者同士",
+      "structure": "切るの二読→素材存置→接続方法未定→限定確認",
+      "difficulty_basis": "削除という初期の読みを捨て、未解決の接続方法だけを確認する。",
+      "author_self_check": "現物動画や編集ソフトの知識を要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001185",
+      "authored_hash": "60d5a943a2d40c26d61b7afe150bca8055bf4cadb0e67a599dd63f17e79987ea",
+      "topic": "すれ違う同じ鞄",
+      "purpose": "物だけの再会の冗談を受けて区切る",
+      "style": "くだけた普通体",
+      "relationship": "移動中の短い雑談相手",
+      "structure": "同型の発見→鞄の擬人化→人の非交流→電車で区切り",
+      "difficulty_basis": "物の比喩を人の過去の関係にしない低い負荷。",
+      "author_self_check": "鞄のブランドを補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001181",
+      "before_hash": "8a718ed8457e1a3f4e52872066fdddc06a8bfdc1e2f57f1d084528dbf31ad333",
+      "after_hash": "4d3597e6d7bf66f349a07826c904067a7ef4bda30dbfbb78201d629b5fe5322a",
+      "reason": "自己点検：営むの連体形だけを現在と決めつけないよう、誤草稿で今もを明示し、開店時期の参考も自然な一回の出来事の表現へ調整。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001183",
+      "before_hash": "767790e9eabacd615842130d687c775acecdf708d8805de6abc2eda9e7590daf",
+      "after_hash": "eea6f5b80c1e9bf23347a6b0a6ed946db1627e23d35afe0e095343db399b8979",
+      "reason": "自己点検：食べるの楽しみという未提示感情を使う参考を除去し、事実と謝意の一案を残す。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "4a66ece3ba981f0258cf0865fa9ae7287e64bf7c19e7e7f51ff8eeacec972eca",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

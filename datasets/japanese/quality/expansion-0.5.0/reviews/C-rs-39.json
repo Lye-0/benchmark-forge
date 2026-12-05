@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-39",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All public fields/options/scores/reasons/current metadata independently read; no empirical/surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000651",
+      "reviewed_hash": "381012e0b2657ab3734162b2219d2f3a5410eee36ebddc7c489b6eb5b9e9e3cf",
+      "judgment": "accept",
+      "basis": "B情報ごとの喜び/心配を保ちA不変/C喜びだけ/D結果確定の悲しみは変化を取り違える.25。本人の気持ちを説明し病名や説得を要さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000652",
+      "reviewed_hash": "da3bc61773ad39ab3878e1e6f5a96d34af02899a8609e22795c64d79f1cbb382",
+      "judgment": "accept",
+      "basis": "C三人の評価内容の一致であり、A同時/B代表一人/D事前調整は明示条件との不一致や未提示事実.25。発話時刻と内容の一致を分ける32支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000653",
+      "reviewed_hash": "fc91984b6efd37f32e0c7b9b01b6866cf3c738b38f08b04a1b7d0b7aa179d7ef",
+      "judgment": "accept",
+      "basis": "A長く根づいた熱心な関心を保つ。B仕事都合だけ/C新しい関心/D関心消失は強さや継続を変え.25。専門資格や人格を作らない35支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000654",
+      "reviewed_hash": "650a14e0c70ad0f7b71580474f88518c607daf716df8b0c4b5928f3705b47d48",
+      "judgment": "accept",
+      "basis": "B勧める働きかけの強さを説明し内容の妥当性と分ける。A物理力/C専門家証明/D何も言わないは対象・行為の変更.25。動機や悪意を隠れ基準にせず38支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000655",
+      "reviewed_hash": "76cba2fce2c370f3196dd59174be0e7783edac57debfe7d794ab1f70dc99f46c",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読。四候補とも再制作意欲を受ける自然な方針に揃い、B他者依頼/C前作不満は公開されたよい経験という原因を変える.25、A/D自然な軽い受容は満点。旧不自然な字義/失敗化の目印を解消し現根拠も整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000655",
+          "reviewed_hash": "f84689d1c066dedbfd13cd2e786f513d696974fc54b4d34d5369273da77a419c",
+          "judgment": "revise",
+          "basis": "A/Dよい反応から再制作の意欲への受容は自然。Bしおりを食べる味/C喜ばれたのを失敗とする説明は不自然な誤答の目印が強いため、他者からの依頼/前作不満によるやり直しという自然な意欲の原因の取り違えへ再設計提案。",
+          "issues": [
+            {
+              "field": "input.options.b.content",
+              "proposed_value": "友人にまた作ってと頼まれたから、追加で作ろうと思ったんだね。",
+              "basis": "本人発の意欲を未提示依頼へ変える自然な応答。.25と理由/meta整合。"
+            },
+            {
+              "field": "input.options.c.content",
+              "proposed_value": "前の出来には満足できなくて、作り直したくなったんだね。",
+              "basis": "喜ばれた成功からの意欲を前作不満による作直しへ変更する自然な応答。.25と理由/meta整合。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "f01dbe36e277fe787bb25d4bdf4eb338fc9e76c837a65646ec248c3d729fd8eb",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

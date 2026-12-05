@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-st-b-24",
+  "author": "audit_st_b",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "全5の全公開欄と全現行authoringmetadataを実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001861",
+      "reviewed_hash": "6eb820f53b6cef9c0cf6aec1efda1952e307a93c6f41f41055332cbf9c212e64",
+      "judgment": "accept",
+      "basis": "全現行欄/meta再読。地域未提示の一般口語としてchatに分類しdialectを除去。驚きから恐怖を確定しない参考と31も適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001862",
+      "reviewed_hash": "034f8234002802e78a9439e622f16eeac1fa49d528ed6ea10279c15dde1ffaf6",
+      "judgment": "accept",
+      "basis": "ラベルを脱いだ容器の無口さという見立てが本人の感覚に自然に対応。商品名や再使用予定を補わない19。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001863",
+      "reviewed_hash": "2a85e8a2b390da90f9533eaf40f5d3e271e5df422947e135be389969c873c814",
+      "judgment": "accept",
+      "basis": "人ごとの差と共通時刻の未連絡を分け、各人の予定確定まで補わない36の説明に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001864",
+      "reviewed_hash": "58c77bbc53608ea357771d6d5d7c632bbfefa8b9941d0b1eff8a35bec101af13",
+      "judgment": "accept",
+      "basis": "その場への所有者照会を一言で行い、忘却や特定人への帰属を作らない29の丁寧な参考が適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001865",
+      "reviewed_hash": "d4fd38a0ebab29b0ed4cea4f9a4e8caa4f5dfff7e4863a594f8c1a8eb25f4f83",
+      "judgment": "accept",
+      "basis": "音楽の好意と知識量を資格で結びつけない受容、または好みへの任意の問いを許す48に整合。質問した相手の悪意は確定しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "reason": "指摘修正版の全公開欄と現行metadataを独立再読。",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001861",
+          "reviewed_hash": "658ce167f0de81231c1b7b0c3af4d861959250ae8624cf3112c2198be269a7fd",
+          "judgment": "revise",
+          "basis": "たまげたの驚きを恐怖だけに固定しない参考・31は適合。ただ地域手掛かりのない一般的な口語でもあり、dialectと方言サブカテゴリを主軸にする根拠がない。",
+          "issues": [
+            "一般口語のchatへ再分類しdialectタグを除く等。祖父の発話であるだけでは地域方言の根拠にならない。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001862",
+          "reviewed_hash": "034f8234002802e78a9439e622f16eeac1fa49d528ed6ea10279c15dde1ffaf6",
+          "judgment": "accept",
+          "basis": "ラベルを脱いだ容器の無口さという見立てが本人の感覚に自然に対応。商品名や再使用予定を補わない19。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001863",
+          "reviewed_hash": "2a85e8a2b390da90f9533eaf40f5d3e271e5df422947e135be389969c873c814",
+          "judgment": "accept",
+          "basis": "人ごとの差と共通時刻の未連絡を分け、各人の予定確定まで補わない36の説明に整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001864",
+          "reviewed_hash": "58c77bbc53608ea357771d6d5d7c632bbfefa8b9941d0b1eff8a35bec101af13",
+          "judgment": "accept",
+          "basis": "その場への所有者照会を一言で行い、忘却や特定人への帰属を作らない29の丁寧な参考が適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001865",
+          "reviewed_hash": "d4fd38a0ebab29b0ed4cea4f9a4e8caa4f5dfff7e4863a594f8c1a8eb25f4f83",
+          "judgment": "accept",
+          "basis": "音楽の好意と知識量を資格で結びつけない受容、または好みへの任意の問いを許す48に整合。質問した相手の悪意は確定しない。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "c9a7fb1e70adcd9bbe26fb666b94e0490c8c45ecee71d7de3658120bb7cd1c86",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

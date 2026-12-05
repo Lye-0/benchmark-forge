@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-59",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000911",
+      "authored_hash": "fb52855e7ffd22453225bc452e7936eb1ed969ffecee8ebb2576be8262e9d8cc",
+      "topic": "入替え前後で変わる上の絵の参照",
+      "purpose": "相対位置の旧参照を固定した絵の名称へ戻す",
+      "style": "最終配置の一行メモ",
+      "relationship": "二枚を額へ配置する人",
+      "structure": "旧配置→落ち着いたの曖昧性→色変更否定→位置変更採用→未組立→時点の混乱→最終配置",
+      "difficulty_basis": "最終の上森/下海は第8発言で固定assistantが明示済み。現在位置だけを一行で再提示する負荷として評価し、途中の曖昧性解決を加算しない。",
+      "author_self_check": "絵の色合いや海が実際に暗い等の未提示描写を加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000912",
+      "authored_hash": "72ad362817b574ad6441eff43725770fad0265c5e14d80bd8767929185eab36e",
+      "topic": "休むを練習終了でなく拍の無音へ解く",
+      "purpose": "音名の説明から動作だけの練習メモへ切り替える",
+      "style": "短い順序メモ",
+      "relationship": "楽器を練習する初心者",
+      "structure": "休むの誤解→四拍の指定→音名と継続→音名不要→動作列",
+      "difficulty_basis": "休むの対象を一拍に限定し、音名を知った後の現在の出力目的に合わせる。",
+      "author_self_check": "実際の楽譜や演奏技能評価は不要。休符の種類の知識を前提にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000913",
+      "authored_hash": "66dce62a81232f3c6607387d0d18f118da558bd21e9b8eb9cebd965204d44bce",
+      "topic": "それ送っての対象確認後の受領応答",
+      "purpose": "省略対象の確認を新たな送付時刻の約束へ強めない",
+      "style": "友人への短い普通体",
+      "relationship": "写真とリストの話をしていた人",
+      "structure": "省略→二候補→後続確認→対象確定→返事の範囲",
+      "difficulty_basis": "それがリストであることは本人の確認と固定assistantで解決済み。最終は理解したとの短い返事だけで、送信時刻の約束を増やさない整形負荷に限る。",
+      "author_self_check": "写真が整理済みとはしない。リスト自体の内容を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000914",
+      "authored_hash": "d7aeba9b72cba23781ab89b562eaa9fd98dc419cf7cc0ead5e2f57f018d352af",
+      "topic": "運搬された移動の達成感",
+      "purpose": "実動作と本人の可笑しい自己評価の差を受ける",
+      "style": "短い軽口",
+      "relationship": "移動の小さな感覚を話す相手",
+      "structure": "長い移動→歩行なし→区切り→運搬実績の比喩",
+      "difficulty_basis": "階段の努力や健康の相談と取り違えず、本人の比喩に軽く応じる。",
+      "author_self_check": "移動距離や時間、仕事の内容を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000915",
+      "authored_hash": "09455d31fe310c85ed371cba15541e2f5c0abc6c814b04b5496a5a4ea421e456",
+      "topic": "名札の対象と置き場所の二重更新",
+      "purpose": "旧案の対象と場所を両方更新した案内へ置換する",
+      "style": "参加者向けの丁寧な一文",
+      "relationship": "案内文を差し替える担当者",
+      "structure": "全員の旧案→役で限定→氏名は非掲載→場所変更→担当未知→差替え",
+      "difficulty_basis": "対象と場所という別の更新を同時に維持し、未知の受渡し方法を補わない。",
+      "author_self_check": "説明役が現実に未決とはせず、案内に氏名を載せないだけと区別する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000911",
+      "before_hash": "4b78bed4946361f5e140201908ae11b066eed36e909588a068a6cb87bee0ac6e",
+      "after_hash": "fb52855e7ffd22453225bc452e7936eb1ed969ffecee8ebb2576be8262e9d8cc",
+      "reason": "独立peer指摘を確認：最終の上森/下海は第8発言で固定assistantが明示済み。現在位置だけを一行で再提示する負荷として評価し、途中の曖昧性解決を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000913",
+      "before_hash": "fa58dc9a51cfede89e27a7608e2c98c01d4cdd5c935382fadd1920a0a5007a1f",
+      "after_hash": "66dce62a81232f3c6607387d0d18f118da558bd21e9b8eb9cebd965204d44bce",
+      "reason": "独立peer指摘を確認：それがリストであることは本人の確認と固定assistantで解決済み。最終は理解したとの短い返事だけで、送信時刻の約束を増やさない整形負荷に限る。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "e01648f2c7ac179dadf6385c0f4633252e31c551dab824d26001be141368c9da",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

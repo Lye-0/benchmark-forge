@@ -1,0 +1,229 @@
+{
+  "batch_id": "C-rs-07",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Early five-item candidate batch; all full inputs/options/scores/reasons/current metadata independently read. Compared451/453: shared approval theme but different reference resolution vs reply-generation task, no forced duplicate rejection. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000451",
+      "reviewed_hash": "804428380fcb94458c6e5932635fdb404f5190955092b425e20935c1d49ba840",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Dは直前の限定した進め方への了承を保ち、Bは発注許可を追加、Cは順番を反転する半点。仮予約だけ・予算はまだ確定しないがそのまま前文に明示され、81ほどの解釈競合はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000451",
+          "reviewed_hash": "61f86bbfdb42d6c41681f1349e94ec292eb908e97bdc4332cd724823f95312f1",
+          "judgment": "revise",
+          "basis": "A/Dは直前の限定した進め方への了承を保ち、Bは発注許可を追加、Cは順番を反転する半点。仮予約だけ・予算はまだ確定しないがそのまま前文に明示され、81ほどの解釈競合はない。",
+          "issues": [
+            "A/Dは直前の限定した進め方への了承を保ち、Bは発注許可を追加、Cは順番を反転する半点。仮予約だけ・予算はまだ確定しないがそのまま前文に明示され、81ほどの解釈競合はない。",
+            "実際の公開手掛かりと候補差を記す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 62,
+              "reason": "A/Dは直前の限定した進め方への了承を保ち、Bは発注許可を追加、Cは順番を反転する半点。仮予約だけ・予算はまだ確定しないがそのまま前文に明示され、81ほどの解釈競合はない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Dは直前の限定した進め方への了承を保ち、Bは発注許可を追加、Cは順番を反転する半点。仮予約だけ・予算はまだ確定しないがそのまま前文に明示され、81ほどの解釈競合はない。 暫定難度であり実測ではない。",
+              "reason": "実際の公開手掛かりと候補差を記す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000452",
+      "reviewed_hash": "21d11987464b24c013125fad3d055037ff80e3a112a3e66b0f7436d28a3f695c",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。B/Dは私ならという意見と本人の判断を分離し、継続の容認も保つ。Cは指示でないというだけで意見の存在まで消し、主要内容に反する。役割・未決定・発言形式が全て明示され79は過大。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000452",
+          "reviewed_hash": "18345c9d174588e3fab39ce1744f443668ee9f69f6dac6abb429ada0477b98ff",
+          "judgment": "revise",
+          "basis": "B/Dは私ならという意見と本人の判断を分離し、継続の容認も保つ。Cは指示でないというだけで意見の存在まで消し、主要内容に反する。役割・未決定・発言形式が全て明示され79は過大。",
+          "issues": [
+            "B/Dは私ならという意見と本人の判断を分離し、継続の容認も保つ。Cは指示でないというだけで意見の存在まで消し、主要内容に反する。役割・未決定・発言形式が全て明示され79は過大。",
+            "実際の公開手掛かりと候補差を記す。",
+            "担当外という役割は関連するが、明示された試すという意見そのものを消す中心的誤解。",
+            "主要な発言内容を否定する重大差を説明。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 60,
+              "reason": "B/Dは私ならという意見と本人の判断を分離し、継続の容認も保つ。Cは指示でないというだけで意見の存在まで消し、主要内容に反する。役割・未決定・発言形式が全て明示され79は過大。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "B/Dは私ならという意見と本人の判断を分離し、継続の容認も保つ。Cは指示でないというだけで意見の存在まで消し、主要内容に反する。役割・未決定・発言形式が全て明示され79は過大。 暫定難度であり実測ではない。",
+              "reason": "実際の公開手掛かりと候補差を記す。"
+            },
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed": 0.25,
+              "reason": "担当外という役割は関連するが、明示された試すという意見そのものを消す中心的誤解。"
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed": "担当外という事実を理由に、実際に表明された個人的な選好まで不存在にする。",
+              "reason": "主要な発言内容を否定する重大差を説明。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000453",
+      "reviewed_hash": "0d964c82631abef88b7b570fe48df2eac3edffebbc948b34084e49c7473b006c",
+      "judgment": "accept",
+      "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。全候補の謝意は自然。Bは新たに礼を保持したため.5、Dも礼と未確認を保持するが相談を飛ばす.5、Aは校了の虚偽と相談欠落で.25。Cは礼と相談の両方。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000453",
+          "reviewed_hash": "ea544e970d2da96a4678a50ab84da97296a16647bd69b03bca3e829cfbf15799",
+          "judgment": "revise",
+          "basis": "Cは方向性の確認への礼と、未合意の入稿時点を相談する目的を満たす。Aは校了の創作、Bは相談せず不可を決定し礼も欠く、Dは礼を保つが相談を飛ばす。問われた礼＋相談を直接行うCと他候補の差は明瞭。",
+          "issues": [
+            "Cは方向性の確認への礼と、未合意の入稿時点を相談する目的を満たす。Aは校了の創作、Bは相談せず不可を決定し礼も欠く、Dは礼を保つが相談を飛ばす。問われた礼＋相談を直接行うCと他候補の差は明瞭。",
+            "実際の公開手掛かりと候補差を記す。",
+            "明示要求の礼と可否相談を両方満たさず、不可という未提示決定まで加える。",
+            "重要な二要求の欠落と確定情報の創作を反映。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 58,
+              "reason": "Cは方向性の確認への礼と、未合意の入稿時点を相談する目的を満たす。Aは校了の創作、Bは相談せず不可を決定し礼も欠く、Dは礼を保つが相談を飛ばす。問われた礼＋相談を直接行うCと他候補の差は明瞭。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは方向性の確認への礼と、未合意の入稿時点を相談する目的を満たす。Aは校了の創作、Bは相談せず不可を決定し礼も欠く、Dは礼を保つが相談を飛ばす。問われた礼＋相談を直接行うCと他候補の差は明瞭。 暫定難度であり実測ではない。",
+              "reason": "実際の公開手掛かりと候補差を記す。"
+            },
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed": 0.25,
+              "reason": "明示要求の礼と可否相談を両方満たさず、不可という未提示決定まで加える。"
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "proposed": "確認予定には関連するが、求められた礼と相談を行わず、未合意の不可という決定へ変える。",
+              "reason": "重要な二要求の欠落と確定情報の創作を反映。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000453",
+          "reviewed_hash": "4ae45cfda56a4717ae42ba041503ed537fb6929b99f3a116ba079e4faf02570d",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは方向性の確認への礼と、未合意の入稿時点を相談する目的を満たす。Aは校了の創作、Bは相談せず不可を決定し礼も欠く、Dは礼を保つが相談を飛ばす。問われた礼＋相談を直接行うCと他候補の差は明瞭。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000454",
+      "reviewed_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。B/Dは元メールの金曜から来週の水曜を今週と読む。転送者の真意への確認は自然だが、転送だけで期限の更新としない。作成/受信の基準は競合するが曜日関係が短く明示され78ほどではない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000454",
+          "reviewed_hash": "45d912d153ca857d86b3fa855b6aa326c95b3656507351b1c9ead1a8f42a2c6f",
+          "judgment": "revise",
+          "basis": "B/Dは元メールの金曜から来週の水曜を今週と読む。転送者の真意への確認は自然だが、転送だけで期限の更新としない。作成/受信の基準は競合するが曜日関係が短く明示され78ほどではない。",
+          "issues": [
+            "B/Dは元メールの金曜から来週の水曜を今週と読む。転送者の真意への確認は自然だが、転送だけで期限の更新としない。作成/受信の基準は競合するが曜日関係が短く明示され78ほどではない。",
+            "実際の公開手掛かりと候補差を記す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 65,
+              "reason": "B/Dは元メールの金曜から来週の水曜を今週と読む。転送者の真意への確認は自然だが、転送だけで期限の更新としない。作成/受信の基準は競合するが曜日関係が短く明示され78ほどではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "B/Dは元メールの金曜から来週の水曜を今週と読む。転送者の真意への確認は自然だが、転送だけで期限の更新としない。作成/受信の基準は競合するが曜日関係が短く明示され78ほどではない。 暫定難度であり実測ではない。",
+              "reason": "実際の公開手掛かりと候補差を記す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000455",
+      "reviewed_hash": "f8071ff4db80e8756e08a9cf55cd2d915fcd123a398c9756a4997a2db40098c1",
+      "judgment": "accept",
+      "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Bの予算確認と予約前相談の双方を外す中心不足を.25へ修正したことを全候補と比較し確認。Cのみ現在の条件を保持し、A/Dも主要条件の欠落。.25の理由と現在metadataが整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000455",
+          "reviewed_hash": "382cab2656293b3ab1f8fa6c78d115ce62c5d643ac218f1237a22420a98c3d98",
+          "judgment": "revise",
+          "basis": "Cは現行の条件付き近さ優先と予約前相談を正しく保つ。Aは古い安さ優先、Bは予算条件消去、Dは相対価格から予算適合の保証。最新条件がそのまま示され、候補の主要な違反が明確なので73は高い。",
+          "issues": [
+            "Cは現行の条件付き近さ優先と予約前相談を正しく保つ。Aは古い安さ優先、Bは予算条件消去、Dは相対価格から予算適合の保証。最新条件がそのまま示され、候補の主要な違反が明確なので73は高い。",
+            "実際の公開手掛かりと候補差を記す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 58,
+              "reason": "Cは現行の条件付き近さ優先と予約前相談を正しく保つ。Aは古い安さ優先、Bは予算条件消去、Dは相対価格から予算適合の保証。最新条件がそのまま示され、候補の主要な違反が明確なので73は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは現行の条件付き近さ優先と予約前相談を正しく保つ。Aは古い安さ優先、Bは予算条件消去、Dは相対価格から予算適合の保証。最新条件がそのまま示され、候補の主要な違反が明確なので73は高い。 暫定難度であり実測ではない。",
+              "reason": "実際の公開手掛かりと候補差を記す。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000455",
+          "reviewed_hash": "fbe3d848f9d959d94044935f0fa429b115dab619c5518b07ea1dfdc75d5b29c4",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは現行の条件付き近さ優先と予約前相談を正しく保つ。Aは古い安さ優先、Bは予算条件消去、Dは相対価格から予算適合の保証。最新条件がそのまま示され、候補の主要な違反が明確なので73は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000455",
+          "reviewed_hash": "ba64ef081bbb5661119a67f9962aeeddb7cf78b740be1509003371daa7f3cc82",
+          "judgment": "revise",
+          "basis": "改稿後全入力・四候補・全配点理由・現在metaを独立全文再読。Cは予算確認と条件付きの近さ優先、超過時の予約前相談を保つ。新Bは近さだけを保持して、予算確認前に予約し相談も予約後へ逆転する。元Bから実質的に有用な条件の追加は乏しく、.5へ上げる根拠は弱い。",
+          "issues": [
+            "Bは予算という前提と予約前相談の主要条件を二つとも外す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "proposed": "近さの優先は拾うが、予算内という前提を確認せず予約し、予約前の相談も後へ逆転する。次に確認することという中心意図に重大な不足がある。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 5,
+    "accept": 5,
+    "revise": 0
+  },
+  "source_evidence_hash": "8908dc1ab2b6bf2996ca7ce1bf0c3ddae693ff89f4595e449b3981cbe1d7b182",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

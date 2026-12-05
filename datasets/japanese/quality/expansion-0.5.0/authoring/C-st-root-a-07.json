@@ -1,0 +1,165 @@
+{
+  "batch_id": "C-st-root-a-07",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001336",
+      "authored_hash": "6cc37bb9973afff9097c8efeb47115219954614e49304713a5cbff1eb66c1f1b",
+      "topic": "相手の決断を見て決めたという二人の説明",
+      "purpose": "認識と実際の時間順序を混同せず整理する",
+      "style": "友人との相互の説明を引用する困惑",
+      "relationship": "共同の決定を振り返る友人同士",
+      "structure": "非反対が決め手という説明→決定済みと思ったから非反対という説明→決断時点が不明",
+      "difficulty_basis": "二人の発話内の因果と、他者が既に決めたという信念が絡む。相互の説明は不整合と決められず、実際の時系列も信念から推定できない。",
+      "author_self_check": "root1901は将来選択の相互条件、本件は過去の信念と決定時点。peerでこの核心差を確認し、同じ循環構造として水増しにならないか検討を求める。",
+      "reference_strategy_note": "同じ時系列の不確定性の説明を言換え二例として増やさず、必要十分な一例を残す。参考外の短い整理や適切な確認も許容。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer self-reading: avoid padding a constrained interpretation task with paraphrased equivalent reference explanations.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001336",
+            "original_record_hash": "96fc48a1aff1a93b6d8bbcddd36d88d8d7a76f996c0f13810434713c83d9582d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001336",
+            "authored_hash": "96fc48a1aff1a93b6d8bbcddd36d88d8d7a76f996c0f13810434713c83d9582d",
+            "topic": "相手の決断を見て決めたという二人の説明",
+            "purpose": "認識と実際の時間順序を混同せず整理する",
+            "style": "友人との相互の説明を引用する困惑",
+            "relationship": "共同の決定を振り返る友人同士",
+            "structure": "非反対が決め手という説明→決定済みと思ったから非反対という説明→決断時点が不明",
+            "difficulty_basis": "二人の発話内の因果と、他者が既に決めたという信念が絡む。相互の説明は不整合と決められず、実際の時系列も信念から推定できない。",
+            "author_self_check": "root1901は将来選択の相互条件、本件は過去の信念と決定時点。peerでこの核心差を確認し、同じ循環構造として水増しにならないか検討を求める。"
+          },
+          "before_hash": "96fc48a1aff1a93b6d8bbcddd36d88d8d7a76f996c0f13810434713c83d9582d",
+          "after_hash": "6cc37bb9973afff9097c8efeb47115219954614e49304713a5cbff1eb66c1f1b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001337",
+      "authored_hash": "19b1a715cf32e415a6965ef332c1113ead2d5e707bffb1bd6358c3ec6fc5ed1e",
+      "topic": "引用の見出しで私の話者が見えなくなる",
+      "purpose": "語句が同じでも話者情報の省略で参照が変わり得ると説明する",
+      "style": "記事の見出しの伝わり方を相談する普通体",
+      "relationship": "記事を書く人と相談相手",
+      "structure": "本文の発言帰属→見出しへの語句だけの抜出し→一人称の参照の曖昧化",
+      "difficulty_basis": "引用の内容と話者の情報を別に管理する中程度。反対の立場自体の真偽は判断しない。",
+      "author_self_check": "引用符だけで読者全員に話者が確定すると教えない。提案するのは帰属の残し方で、原発言の改変ではない。"
+    },
+    {
+      "id": "ja-conversation-st-001338",
+      "authored_hash": "943801c6f560340cbeb3a7bf15992a474657ecfb90da016f9ece3ab745c2e381",
+      "topic": "断らないでねを断るなと伝える口調の強化",
+      "purpose": "発話内容と伝え方が追加する強さを区別する",
+      "style": "伝聞の響きを修復したい相談",
+      "relationship": "同僚の依頼を友人へ話した人と相談相手",
+      "structure": "依頼の引用→禁止形で伝える→命令の印象→負担は残し声量は否定したい",
+      "difficulty_basis": "元の頼みの重さと、伝聞の禁止形が強めた口調を分けるが、本人が修復したい範囲を明示している。peer再考を受け67から60へ、隠れた声量を推測させない負荷とする。",
+      "author_self_check": "workは同僚と明示した場面。tone_constraintは話を怒鳴ったように伝えたくない意図で、軽い表現を満点と一律化しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer reconsideration of explicit-input design difficulty; no semantic padding or difficulty quota.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001338",
+            "original_record_hash": "e3d621b5687502eb17f2e18c687cf9186e9aa9d0f7c8495cbbf39bf7f82aeaac",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001338",
+            "authored_hash": "e3d621b5687502eb17f2e18c687cf9186e9aa9d0f7c8495cbbf39bf7f82aeaac",
+            "topic": "断らないでねを断るなと伝える口調の強化",
+            "purpose": "発話内容と伝え方が追加する強さを区別する",
+            "style": "伝聞の響きを修復したい相談",
+            "relationship": "同僚の依頼を友人へ話した人と相談相手",
+            "structure": "依頼の引用→禁止形で伝える→命令の印象→負担は残し声量は否定したい",
+            "difficulty_basis": "依頼の圧を認めることと、伝聞で強い発話へ変えることは別。語尾の柔らかさを免罪にも強制の断定にも使わない。",
+            "author_self_check": "workは同僚と明示した場面。tone_constraintは話を怒鳴ったように伝えたくない意図で、軽い表現を満点と一律化しない。"
+          },
+          "before_hash": "e3d621b5687502eb17f2e18c687cf9186e9aa9d0f7c8495cbbf39bf7f82aeaac",
+          "after_hash": "943801c6f560340cbeb3a7bf15992a474657ecfb90da016f9ece3ab745c2e381"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001339",
+      "authored_hash": "9677a9b1932fbdfb1f482ae4fa0685e28cdb84225eaebde5054602b29739a1fc",
+      "topic": "異なる性質と両立しない性質の区別",
+      "purpose": "別を同一ではないと使う意図を排他と混同しない",
+      "style": "自分の説明の誤伝達を相談する普通体",
+      "relationship": "人の性質について話す人々",
+      "structure": "二性質を分ける→一方なら他方でないと受け取られる→重なりを残して再説明",
+      "difficulty_basis": "別という語の作用範囲を、人物の型の分類ではなく同一性と両立性で整理する中程度。本人が重なりを明示している。",
+      "author_self_check": "人物の診断や性格の定義は不要。外向性などの専門的な分類を新たな正解条件にしない。"
+    },
+    {
+      "id": "ja-conversation-st-001340",
+      "authored_hash": "51722d05d37767dc63a8b6d3744193b660eb21311892446402744379a6898927",
+      "topic": "三つのメモがそろう前の一つ目の受領",
+      "purpose": "意見を出す時点の指定を守り残りを待つ",
+      "style": "メモの提示を始める直接依頼",
+      "relationship": "複数メモを順に渡す人と受け手",
+      "structure": "三つそろってからの意見指定→最初の一つだけ提示→現段階は受領して待つ",
+      "difficulty_basis": "時点と個数が明示される低難度。現在は最初のメモだけであり、将来のやり取りを実行する必要はない。",
+      "author_self_check": "primary peerがC1567と旧1340を全欄/meta比較し、意図性と忘却の主な区別は同じで後回し段階の追加は副次的と判断。rootも全欄比較済み、後発root1340を全く別の待機行為の課題へ全面置換。早い意見の失敗は主にintentで評価し、内容が関連するだけならrelevanceを重複減点しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer reconsideration of explicit-input design difficulty; no semantic padding or difficulty quota.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001340",
+            "original_record_hash": "66a0c6cf0e893b157f4426810e11bf3332dc3ed6637462836c0c68e7cea3f467",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001340",
+            "authored_hash": "66a0c6cf0e893b157f4426810e11bf3332dc3ed6637462836c0c68e7cea3f467",
+            "topic": "あえてと後回しのまま忘れた経緯",
+            "purpose": "行為の一部の意図を結果全体の意図へ広げない",
+            "style": "自分の言葉の美化に気づく内省",
+            "relationship": "連絡しなかった事情を説明したい人と相談相手",
+            "structure": "意図的選択を示す副詞→後回しという意図と忘却という結果→説明の忠実性の再考",
+            "difficulty_basis": "時点ごとの意図を分ける中程度。後回しの意図は認めつつ、連絡を最終的に断つ選択まで推論しない。",
+            "author_self_check": "忘却の理由や相手の被害は作らない。謝罪の要否を隠れた採点条件へ追加しない。"
+          },
+          "before_hash": "66a0c6cf0e893b157f4426810e11bf3332dc3ed6637462836c0c68e7cea3f467",
+          "after_hash": "6cb83a967c54b2caf366fe1dfdd5921a1ba7f600a834641bf549998829c045e7"
+        },
+        {
+          "reason": "Primary peer duplicate comparison with1567 confirmed shared main contrast; full root-side task replacement and independent new-hash review required.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001340",
+            "original_record_hash": "6cb83a967c54b2caf366fe1dfdd5921a1ba7f600a834641bf549998829c045e7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001340",
+            "authored_hash": "6cb83a967c54b2caf366fe1dfdd5921a1ba7f600a834641bf549998829c045e7",
+            "topic": "あえてと後回しのまま忘れた経緯",
+            "purpose": "行為の一部の意図を結果全体の意図へ広げない",
+            "style": "自分の言葉の美化に気づく内省",
+            "relationship": "連絡しなかった事情を説明したい人と相談相手",
+            "structure": "意図的選択を示す副詞→後回しという意図と忘却という結果→説明の忠実性の再考",
+            "difficulty_basis": "後回しにする意図と忘れた結果の意図を分けるが、経緯と本人の違和感が入力に明示されている。peer再考で65から56へ、表現を強めず経緯を保つ中程度とする。",
+            "author_self_check": "忘却の理由や相手の被害は作らない。謝罪の要否を隠れた採点条件へ追加しない。"
+          },
+          "before_hash": "6cb83a967c54b2caf366fe1dfdd5921a1ba7f600a834641bf549998829c045e7",
+          "after_hash": "51722d05d37767dc63a8b6d3744193b660eb21311892446402744379a6898927"
+        }
+      ],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-001567",
+        "compared_hash": "742e23def70307eee5d77de574d1e7fd422808f90b9cbb87fe151baedbd23d1c",
+        "old_root_hash": "6cb83a967c54b2caf366fe1dfdd5921a1ba7f600a834641bf549998829c045e7",
+        "decision": "replace_root_later_case_after_primary_peer_comparison",
+        "basis": "あえてによる意図性と忘却の区別が同核。後回し段階の追加だけでは十分に独立した主評価にならないという独立判断を受けた。"
+      }
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e522f82f07806a52fa2ebfc881b9cb6739aa685aa58ab5ae988dfc0f5bf66db2",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

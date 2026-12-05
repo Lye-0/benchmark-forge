@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-43",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000831",
+      "reviewed_hash": "c559b34f2c3e06d3f559bc2c0c276817d7e6250eb4714633646ad67965599703",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全条件・metadataを実読。会員への許可、時間、休室という既知規則は非会員への許可を含まず、条件の一部が成立した新例でも可否は不明とする。非会員禁止と逆向きに断定しない。自己修正後63は既知原理の適用というbasisに整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000832",
+      "reviewed_hash": "7c830b3f6f60106a07a02097f28402c37561732bd1f19ead3cdc73f3a9900b83",
+      "judgment": "accept",
+      "basis": "全7発言・両参考・全条件・metadataを実読。本の返却という実行と返してと切り出さずに済む安堵だけを受け、相手の謝罪意図や和解へ広げない。礼状の計画を求めない意図も保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000833",
+      "reviewed_hash": "6b989ed8ca94bbe346651bb33b3ed9ffa5bdffd8e71dbb1378ffc22df6802e23",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全条件・metadataを実読。園子を組立者、娘を教授者として親族語の視点を作者名へ結び直す。全工程の独力性や娘からの贈与は補わず一文の展示説明を作る。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000834",
+      "reviewed_hash": "9196e3db765a70a7869bb5290a3aa0e466901c85606a29d10faed06db70710bf",
+      "judgment": "accept",
+      "basis": "metadata修正後の全三発言・両参考・全評価・metadataを再読。purposeから未読状態の断定を除去し、実際の次の行動が未提示という本文・条件に一致。目次の区切りと本文の誘いを二部署に見立てる参考も維持され、指摘解消。本文hashが変わらないmetadata修正であることを明記。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000835",
+      "reviewed_hash": "7ca8fc635a0f5588eee4c93bd4984c13916d974d861d4441755d2cead9af8de7",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全条件・metadataを実読。祖母役の回答でなく聞き方の支援とし、仕事への苦楽評価の前提を外しつつ開始時期の記憶に残る一日という焦点を維持する一問が適切。職種や回答例は補わない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000834",
+      "reviewed_hash": "9196e3db765a70a7869bb5290a3aa0e466901c85606a29d10faed06db70710bf",
+      "judgment": "revise",
+      "basis": "全3発言・両参考・全条件・metadataを実読。本文は続きを誘う比喩で実行を断定せず参考も適切。ただmetadata purposeのまだ読んでいないは、contextの実際に続きを読んだか未提示と一致しない。",
+      "issues": [
+        {
+          "field": "authoring.purpose",
+          "issue": "まだ読んでいない続きと未読を断定するが、公開履歴ではその後の実行は不明。",
+          "suggestion": "実際に読んだかを断定せず、続きへの誘惑を擬人化で受ける、へ限定する。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "62c5f9a81cc17e2260696e111f37ee6da5b452be8a6142da852ae16895e56289",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

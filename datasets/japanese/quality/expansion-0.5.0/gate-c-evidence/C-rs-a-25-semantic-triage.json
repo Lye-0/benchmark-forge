@@ -1,0 +1,37 @@
+{
+  "source_evidence": "reviews/C-rs-a-25-semantic-triage.json",
+  "source_evidence_hash": "f27d4f4ccdd39b9123fc4ee2c547e06d9cd1771dc513b09e9d966b009fb18f0e",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_a (author self-comparison, not independent acceptance)",
+    "model": "GPT-6-astra (medium)",
+    "scope": "機械候補25組のうち、上記2組だけを全欄比較した意味判断。残る候補を自動採用/重複不存在とはしない。",
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-rs-000683",
+          "ja-conversation-st-001651"
+        ],
+        "read_hashes": [
+          "b3a2015aec316abc59afb2a23dc6ed150550290e4576f582c5b25bef1baf658b",
+          "25264d9e169ce5b5485c1946e2642595c19b4590725c7a649b5344f1828606f8"
+        ],
+        "judgment": "replace_later",
+        "basis": "両全公開欄/meta実読。小さい自分の音が思ったより反響する場面を受け、響きの規模を実際の行為や人数へ変えないという主核が近い。咳/拍手と建物への比喩の違いだけでは十分でないためRS683を索引から本の別の道をたどる報告へ全面置換。",
+        "after_hash": "b42fe00b25b032ab5e29258108a5064b31f709b3b3b64820b8ce578ce177df4b"
+      },
+      {
+        "ids": [
+          "ja-conversation-rs-000668",
+          "ja-extended-single_turn-000222"
+        ],
+        "read_hashes": [
+          "e4f44911cd674fc3263af20fd53b2fd4dad4c75266be32e1b30c6ed410a8eaf4",
+          "b6c33ac2e3848bd8df172af5b2ce9467ec51a72dca4f2b0d861f4063f8abe8ca"
+        ],
+        "judgment": "retain",
+        "basis": "両全公開欄/生成情報と新RSのauthoringを実読。旧ST222はおねがしの明白な誤記を修正し挨拶の追加を避ける範囲制限。新RS668は一様から一応という同音の語義修復に際し、本当にという感謝の強化と一様にという別の意味への文法的整形を区別する。範囲指定の一般技能は共通でも、意味と含みを保つ候補間の競合が新しく、単に別のキー誤記への置換とはしない。"
+      }
+    ]
+  }
+}

@@ -71,7 +71,14 @@ def test_gate_rejects_unlisted_copies_and_physical_tampering(tmp_path):
         VALIDATE(root, 4, index)
 
 
-def test_gate_verifies_semantics_unchanged_since_independent_reading(tmp_path):
+@pytest.mark.parametrize(
+    "review_kind",
+    [
+        "new_individually_authored_independent_ai_review",
+        "existing_id_individually_reauthored_independent_ai_review",
+    ],
+)
+def test_gate_verifies_semantics_unchanged_since_independent_reading(tmp_path, review_kind):
     import copy
 
     root, index = fixture_release(tmp_path)
@@ -84,7 +91,7 @@ def test_gate_verifies_semantics_unchanged_since_independent_reading(tmp_path):
     evidence = json.loads(index.read_text(encoding="utf-8"))
     entry = next(e for e in evidence["records"] if e["id"] == pid)
     entry.update(
-        kind="new_individually_authored_independent_ai_review",
+        kind=review_kind,
         reviewed_hash=reviewed_hash,
         reviewer="fixture-peer",
         evidence="review.json",
@@ -155,3 +162,42 @@ def test_gate_rejects_unperformed_partial_score_calibration_claim(tmp_path):
     manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
     with pytest.raises(ValueError, match="calibration has not been performed"):
         VALIDATE(root, 4)
+
+
+def test_authoring_summary_uses_reviewed_replacement_instead_of_old_topic(tmp_path):
+    summarize = runpy.run_path(
+        str(Path(__file__).resolve().parents[1] / "scripts/summarize_japanese_authoring.py")
+    )["summarize"]
+    root, index = fixture_release(tmp_path)
+    evidence = json.loads(index.read_text(encoding="utf-8"))
+    entry = evidence["records"][0]
+    pid = entry["id"]
+    entry.update(
+        kind="existing_id_individually_reauthored_independent_ai_review",
+        reviewed_hash=entry["final_hash"],
+    )
+    index.write_text(json.dumps(evidence), encoding="utf-8")
+    quality = root / "quality"
+    quality.mkdir()
+    index = index.rename(quality / "review-index.json")
+    (quality / "old-authoring.json").write_text(
+        json.dumps({"records": [{"problem_id": pid, "topic": "old topic"}]}),
+        encoding="utf-8",
+    )
+    replacement = quality / "baseline-replacements/peer-authoring.json"
+    replacement.parent.mkdir()
+    authored = {"id": pid, "authored_hash": entry["reviewed_hash"], "topic": "new topic"}
+    document = {"authoring": {"records": [authored]}}
+    replacement.write_text(json.dumps(document), encoding="utf-8")
+    report = summarize(root, index)
+    assert report["current_reauthored_existing_authoring_hashes_verified"] == 1
+    assert report["descriptors_by_type"]["single_turn"]["topic"]["most_common_raw_labels"] == {
+        "new topic": 1
+    }
+    authored["authored_hash"] = "0" * 64
+    replacement.write_text(json.dumps(document), encoding="utf-8")
+    with pytest.raises(ValueError, match="Replacement authoring hash"):
+        summarize(root, index)
+    replacement.unlink()
+    with pytest.raises(ValueError, match="Missing current replacement"):
+        summarize(root, index)

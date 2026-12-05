@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-a-tail-01",
+  "kind": "response_selection",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000661",
+      "authored_hash": "66e729d79a41fd11f9b26a4a24bb21a90d60b5fa5ffeca15656defd199cd85a9",
+      "topic": "こけら落としの初めての主体",
+      "purpose": "劇場の開始と劇団の経歴を区別する",
+      "style": "公演案内への意味確認",
+      "relationship": "観客と説明相手",
+      "structure": "既存の劇団と新劇場が同時に存在する",
+      "difficulty_basis": "疑問点は明示された36。名称の初回性の対象を取り違える候補を区別する。",
+      "author_self_check": "こけら落としをrepo/全outside jsonlで事前検索し既存核なし。全候補は同じ用語説明の行為。正答二例は直接定義とお披露目の説明で、長さを理由に意味を削らない。"
+    },
+    {
+      "id": "ja-conversation-rs-000662",
+      "authored_hash": "3f4a09a21d9eccb14d8c5d1c5f5983326ab1f9e26b53a2542b64f8714c68cef8",
+      "topic": "居留守の語義と未提示の事情",
+      "purpose": "分かる行動から相手や動機を作らない",
+      "style": "既知の意味を踏まえた追加質問",
+      "relationship": "友人の発言を聞いた人",
+      "structure": "語が表す行動と具体的な事情の範囲を分ける",
+      "difficulty_basis": "既知と未知が本人から示される39。嫌いな訪問者というもっともらしい動機を補う候補との差。",
+      "author_self_check": "居留守を事前検索し同核ヒットなし。道徳批判や非常識な反応を誤答にせず、全候補を意味範囲の回答へ揃えた。短い直接回答も満点。"
+    },
+    {
+      "id": "ja-conversation-rs-000663",
+      "authored_hash": "6506e221b4f070a728c102ea77dca48e9196313c139f60a93c76b7bb399abc5e",
+      "topic": "教える練習への協力を受ける",
+      "purpose": "気楽な招待を雑な扱いにも完璧な約束にもしない",
+      "style": "友人への口語の返答文案",
+      "relationship": "教える練習をする人と協力する友人",
+      "structure": "練習への許容と相手への配慮を返答で両立",
+      "difficulty_basis": "意図と避けたい言い方は明示された43。失敗禁止に振るか、相手の異議を封じるかという応答差を読む。",
+      "author_self_check": "練習台をrepo/outsideで事前検索し核なし。全候補は同じ友人への礼付き返答で同程度の具体性。誤答を敬語や長さだけで目立たせていない。 rootのfresh指摘で、相手に発言をさせたという未提示の因果を除去。Aは礼と完璧さの約束という誤りに限定した自然な返答へ修正。"
+    },
+    {
+      "id": "ja-conversation-rs-000664",
+      "authored_hash": "07a968566835a187c818bee7f6de30cd47999747199e807528daa5939838cc7e",
+      "topic": "静かな部屋の内面の拍手",
+      "purpose": "創作上の音の比喩と現実の音を分ける",
+      "style": "一文の場面描写依頼",
+      "relationship": "短文の創作を依頼する人",
+      "structure": "同一の寝息場面で外的行動と内的反応の差を比較",
+      "difficulty_basis": "創作条件は明示された25。音に関する大げさな形容でも内面に限定されれば許される。",
+      "author_self_check": "無音の拍手の主要句を事前検索し核なし。全候補は一文の同場面。peer全読により、Aの客席が立つ自然な創作的含意を満点として認める。拍手という語の逐語一致は隠れ条件にしない。 rootのfresh指摘で、旧Cの拍手を飲み込む描写には外へ出さない拍手という自然な成立読みがあり、抑制一義の減点は狭いと判断。新Cは胸の内も静まる穏やかな鑑賞へ意味を変え、静けさは保つが中心の盛大な拍手を欠くため.25。長さ合わせは目的にしていない。"
+    },
+    {
+      "id": "ja-conversation-rs-000665",
+      "authored_hash": "5d6a686146f1e9b7c12ba0c512e8d366a8102bd83dd8a189a698aa9083576baa",
+      "topic": "動画に残った撮影者の笑い声",
+      "purpose": "姿ではない参加の記録を見いだした感覚を受ける",
+      "style": "出来事を見返した内省共有",
+      "relationship": "家族旅行の動画を撮った人",
+      "structure": "見えない本人が声によって記録されているという再発見",
+      "difficulty_basis": "本人の肯定的意味づけが明示された46。声の記録を受ける二つの自然な方針と、寂しさへ焦点を戻した対策/十分という評価の固定を分ける。",
+      "author_self_check": "自分が映る/撮る係等を事前検索。MT734/894入力は鏡像の人数/眠そうな表情の軽口で別目的。peer全読によりBの寂しさは公開の対比に基づく弱い共感として認め、明言された感情語だけを使わせる隠れ条件を除去した。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "ea10bc699f8d033341fa836ce5c830b3b1488c63e76eaf6b5fb5483249408e37",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,24 @@
+{
+  "source_evidence": "reviews/c-duplicate-triage-st-b-05.json",
+  "source_evidence_hash": "34a0765ff1d1142bc470e33ec4f965e41f9b7e62614887a5538173f039470ae7",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_b",
+    "model": "GPT-6-astra (medium)",
+    "read_scope": "Both complete records, references, all evaluation fields and authoring metadata actually read.",
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-st-001546",
+          "ja-conversation-st-000474"
+        ],
+        "hashes": [
+          "b8cae9823462659fc92b00d07e336e6eea0f1af3bbec434eaeaa7a2641b18dcc",
+          "58c418576111b6bc27925dd684b77fa2cede514731959b505120fe63eb403dd3"
+        ],
+        "decision": "keep_distinct",
+        "basis": "474は物理的な荷物を持っていないという字義の誤解を、心理的負担の慣用意味へ解くことが主目的。1546は心理的な負担という意味を前提に、特定の返事による負担の解消から全業務がなくなったと量化・範囲を強めないことが主目的。474の永久解決を保証しない条件はあるが、現在の複数業務と一懸念の範囲の読解を要求する設計ではない。同語だからではなくこの採点する対立の差で保持。1718はこの後者の対立まで同じだったため既に置換済み。"
+      }
+    ]
+  }
+}

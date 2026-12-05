@@ -26,10 +26,10 @@ from llm_benchmark.japanese_schema import JapaneseConfig, Manifest
 from llm_benchmark.storage import Store
 
 CURRENT = "ja-conversation@0.5.0"
-CURRENT_COUNT = 2000
-CURRENT_INFERENCE_CASES = 2300
-CURRENT_MANIFEST = "7935ea28256145b94bbe57c07645283b0442d0cf6395dcfbc03e48a500b6dcd5"
-CURRENT_FREEZE = "51fe2099f8a4e31e2f281949af1f5e669d868e69819f67b202deb2de970912ae"
+CURRENT_COUNT = 5000
+CURRENT_INFERENCE_CASES = 5750
+CURRENT_MANIFEST = "354debf1f44f57bb7fd2bcdb6631a84e62ba3f9e25996d527fa96b0f052cab36"
+CURRENT_FREEZE = "5699bf48417c54384f9694353315410df3d1bb9e69c2f5b395927b46141d3e37"
 OLD_FREEZE = "e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd"
 LEGACY = [
     (
@@ -108,8 +108,9 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
         (root.parents[1] / "docs/japanese/schemas/record.schema.json").read_text(encoding="utf-8")
     )
     validator = jsonschema.Draft202012Validator(schema)
-    # The 20 original shards retain their IDs, order and design difficulty.
-    # This release intentionally repairs the audited fields in 362 of the old 1,000 rows.
+    # The 20 original shards retain IDs/order; five individually reviewed cases were
+    # reauthored. RS061 consequently has a documented design-difficulty exception.
+    # 365 of the original 1,000 raw records changed; 635 remain byte-identical.
     changed = 0
     for part, old_part in zip(manifest.files[:20], previous.files, strict=True):
         data = (root / part.path).read_bytes().splitlines()
@@ -118,9 +119,12 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
         for line, old_line in zip(data, old_data, strict=True):
             row, old_row = json.loads(line), json.loads(old_line)
             assert row["problem_id"] == old_row["problem_id"]
-            assert row["target_difficulty"] == old_row["target_difficulty"]
+            if row["problem_id"] == "ja-extended-response_selection-000061":
+                assert (old_row["target_difficulty"], row["target_difficulty"]) == (44, 32)
+            else:
+                assert row["target_difficulty"] == old_row["target_difficulty"]
             changed += line != old_line
-    assert changed == 362
+    assert changed == 365
     for part in manifest.files:
         for line in (root / part.path).read_bytes().splitlines():
             validator.validate(json.loads(line))
@@ -128,10 +132,10 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
     result = import_repository_corpus(db)
     assert result == import_repository_corpus(db)
     assert result["report"]["types"] == {
-        "single_turn": 800,
-        "multi_turn": 600,
-        "minimal_pair": 300,
-        "response_selection": 300,
+        "single_turn": 2000,
+        "multi_turn": 1500,
+        "minimal_pair": 750,
+        "response_selection": 750,
     }
     frozen = build_japanese_set(
         db,

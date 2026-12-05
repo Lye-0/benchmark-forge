@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-27",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000591",
+      "authored_hash": "f5ae3f00537f44f837346d66a0903013aa3b4e3c6bf36222c1a36e1af726218f",
+      "topic": "店へ行く前に棚の目星をつける",
+      "purpose": "候補の見当をつける段階を平易に説明する",
+      "style": "友人の予定の言換え",
+      "relationship": "買物について話す友人同士",
+      "structure": "候補探索と購入・受領後の段階の別",
+      "difficulty_basis": "店に行く前の発言と慣用句から候補探索の段階を読む30。全候補が同じ事前行動の説明で、語感だけでなく行為段階を比較する。",
+      "author_self_check": "候補が一つに確定したとも実店舗に在庫があるとも保証しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000592",
+      "authored_hash": "a163355b451f3ac82e0503dcb7a3e180a2ffd90d5e00c8fc2bacc0d14ea6f046",
+      "topic": "子どもの無料人数と同行人数の上限",
+      "purpose": "料金特典の数量条件を入場禁止へ広げない",
+      "style": "案内文の自然な読みの確認",
+      "relationship": "施設案内を読む人",
+      "structure": "人数制限が無料扱いに掛かる範囲",
+      "difficulty_basis": "無料人数の条件であって入場人数禁止ではないという適切な主読みを、本人の問いが既に直接示している。未読の別案内も公開されるため、新しい推論を要する問題として高くせず32。数字の対象と無料という述語の範囲を確認する。",
+      "author_self_check": "三人目が有料なら必ず入れるとまでは保証しない。既存の展示入場/講座料金の区分とは異なり、同じ子どもの数量条件を入場可能人数へ移さない解釈が中心。",
+      "author_revisions": [
+        {
+          "reason": "Independent full review: direct correct hypothesis in question substantially supports answer; uncalibrated32",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000592",
+            "original_record_hash": "89dab74cc080c0134d0c9d0e3eecf74999b235391051ee1be23cafa082e03679",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000592",
+            "authored_hash": "89dab74cc080c0134d0c9d0e3eecf74999b235391051ee1be23cafa082e03679",
+            "topic": "子どもの無料人数と同行人数の上限",
+            "purpose": "料金特典の数量条件を入場禁止へ広げない",
+            "style": "案内文の自然な読みの確認",
+            "relationship": "施設案内を読む人",
+            "structure": "人数制限が無料扱いに掛かる範囲",
+            "difficulty_basis": "本人の主読みは適切で、数字の対象と無料という述語の範囲を対応させる46。新たな料金表を仮定せず二つの説明方針を許す。",
+            "author_self_check": "三人目が有料なら必ず入れるとまでは保証しない。既存の展示入場/講座料金の区分とは異なり、同じ子どもの数量条件を入場可能人数へ移さない解釈が中心。"
+          },
+          "before_hash": "89dab74cc080c0134d0c9d0e3eecf74999b235391051ee1be23cafa082e03679",
+          "after_hash": "a163355b451f3ac82e0503dcb7a3e180a2ffd90d5e00c8fc2bacc0d14ea6f046"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000593",
+      "authored_hash": "da8d1bfad110872a22d90550640c25221be6e37a813b17556bd47059f55a94d5",
+      "topic": "ドアが閉まる瞬間の惜しい不乗車",
+      "purpose": "肯定的な語を含む自嘲でも出来事の否定を保つ",
+      "style": "友人への軽い相づち",
+      "relationship": "雑談相手",
+      "structure": "絶妙の評価的語感と間に合わないという出来事",
+      "difficulty_basis": "乗れなかったことが公開され、絶妙だけで成功と解さない基礎的な口語理解29。四候補同じ笑いの調子に揃える。",
+      "author_self_check": "遅刻や次の予定への影響は不明のまま。軽い比喩Dを字義的矛盾として減点しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000594",
+      "authored_hash": "aa054196935ed457c54291c56c4ab592d3038427d08a44c2e807bcd670772507",
+      "topic": "覚えた言葉が急に目に留まる感覚",
+      "purpose": "気づきの変化と客観的な出現頻度を区別して共有する",
+      "style": "日常の言葉の発見への相づち",
+      "relationship": "雑談相手",
+      "structure": "認識の変化と過去の遭遇・社会的流行の不確定",
+      "difficulty_basis": "本人がかもと仮説を述べ、自然に受ける二方針を許す34。見かけた経験から未提示の過去や流行を確定しない。",
+      "author_self_check": "認知心理学の専門用語を答える課題にせず、普段の会話としての可能性の受容にする。"
+    },
+    {
+      "id": "ja-conversation-rs-000595",
+      "authored_hash": "38212ff45cebb7449e565146f07d5d1c9b192c9c7fba8f63433ff9cbdb38b696",
+      "topic": "企画を俯瞰するという会議での提案",
+      "purpose": "全体を見る視点を平易な作業として説明する",
+      "style": "仕事の言葉の説明",
+      "relationship": "会議に参加する人",
+      "structure": "検討する範囲・視点と実施段階・判断者の別",
+      "difficulty_basis": "俯瞰の基本語義を全体像の把握へ言い換える32。候補はいずれも企画への作業説明で、文字どおり高所に登るような不自然な誤答は使わない。",
+      "author_self_check": "企画の具体的な内容や結論は未提示のまま。全体を捉えることを批判・不採用と同一視しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "0fd9a2cce00295c22df1b80077f2a997228fd3521d054bb2913fd84dcdbe3fe3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

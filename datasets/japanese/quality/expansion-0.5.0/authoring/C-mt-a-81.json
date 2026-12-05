@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-81",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001005",
+      "authored_hash": "8e2d48c19c009aa2bb9128f47912afdf89224d2f173c276bbe0123d4fcfd4ef3",
+      "topic": "喫茶店の閉店推測を貼り紙の確認へ更新",
+      "purpose": "外観だけの推測を訂正し未記載の再開日を作らない",
+      "style": "友達への二文の情報訂正",
+      "relationship": "通り道の店の状況を話した人",
+      "structure": "外観の推測→友達へ伝達→貼り紙発見→しばらくの期間→店名不変→再開保証の除外→情報源付き訂正",
+      "difficulty_basis": "確認情報と不明点は終盤で解けており、未記載を未定と取り違えず二文にする最終負荷。",
+      "author_self_check": "店の現実の営業情報を調査する依頼ではなく、公開された貼り紙の内容だけを文章化する。"
+    },
+    {
+      "id": "ja-conversation-mt-001006",
+      "authored_hash": "85f4fd17059ddc414704aa8c4684802be4f8a42d67ef6549f2a0e4f80ddbea2b",
+      "topic": "だじゃれの寒さに上着で応じた冗談",
+      "purpose": "文字どおりの温度相談から軽口へ戻る",
+      "style": "くだけた受け答え",
+      "relationship": "友達の冗談に乗った話をする人",
+      "structure": "寒いだじゃれ→室温助言→冗談と明示",
+      "difficulty_basis": "最新発話で比喩だと明示済みなので、物理的助言をやめて軽く受ける低負荷。",
+      "author_self_check": "だじゃれの具体内容や相手の反応を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001007",
+      "authored_hash": "0388336f7eaf2a1cc3c09435b326ca2e91387603812d518fa6264fa75798c010",
+      "topic": "内心のやっぱりを既送信の断り変更にしない",
+      "purpose": "相手へは初めてとなる参加返事を作る",
+      "style": "友達への丁寧な返信",
+      "relationship": "招待への返答を決めた人",
+      "structure": "やっぱり案→既送信不参加の推測→内心だけと訂正→謝意と参加へ目的限定",
+      "difficulty_basis": "送信履歴と内心は解決済み。変更通知にせず初回の返答を作る負荷。",
+      "author_self_check": "友達との距離に合わせた自然な敬体を認め、過度に儀礼的な文を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001008",
+      "authored_hash": "5f9d39bdc96a7d454ccf521f225216128f6a3df99eb47a1e23da4c3f375b3fe1",
+      "topic": "レシピの半分の対象だけを先に確認",
+      "purpose": "不確定な省略を勝手に補わず必要な一問へ絞る",
+      "style": "母への短い確認",
+      "relationship": "手書きのレシピを読む人",
+      "structure": "対象不明→直前語→別候補→行順不確定→廃棄誤読除外→対象だけ確認",
+      "difficulty_basis": "曖昧性の理由は公開済みで、具体的な調理法へ逸れず対象だけを問う最終負荷。",
+      "author_self_check": "ソースも混合物を含む対象として扱い、材料という語の参考を唯一正解にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001009",
+      "authored_hash": "20576732932b53846341406a41ae0c5c57243dfa52c0450001b9e1c950d4e7db",
+      "topic": "紹介者と紹介された人を敬意付きで分ける",
+      "purpose": "三者の方向を崩さず先生の行為を述べる",
+      "style": "友達へ話す自然な敬体",
+      "relationship": "先生を介して研究者を紹介された人",
+      "structure": "紹介方向→先生が対象という別文との対照→対象明示→一文",
+      "difficulty_basis": "三者の関係は説明済みで、自然な敬語にして方向を維持する負荷。",
+      "author_self_check": "先生の紹介が面会成立や共同研究開始まで含むとはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e168e38a8e9d7492ab9ef708f7b8f6e499fc78ee4a47eee40eecbe96ae845c99",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

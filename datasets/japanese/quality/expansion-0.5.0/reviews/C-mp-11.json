@@ -1,0 +1,101 @@
+{
+  "batch_id": "C-mp-11",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全10件の両case・全参考・contrast・全現在authoring/metaを独立全文実読。過去revision履歴は現版採点対象ではない。実測校正なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000476",
+      "reviewed_hash": "fc1fbbe08dd37ca265df6a9af12267a444bd066aac17f86de1c0545f4cd49d1a",
+      "judgment": "accept",
+      "basis": "未修理の伝聞を聞いていないAと聞いているBを区別し、Aから修理済みの報告や無調査を補わない。外側否定の作用域と現実の状態の留保が全参考に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000477",
+      "reviewed_hash": "a967de557389fd969b27fcdcbab2bb7c64ac43c0c8f54b6c96909bdb0a9f2cd3",
+      "judgment": "accept",
+      "basis": "修正版全欄再読。一回目で帰結が成立し二回目で解除されない自然な時間的読みを主参考として許容した。Bの最終総回数を限定する別読みも残し、主要な免除否定が安定するsame_intentの判断は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000477",
+          "reviewed_hash": "d8d8ebcc1764ad41c568a33d4a3bbe3e28eddf40799fb55b737175002fbe0de6",
+          "judgment": "revise",
+          "basis": "でもの閾値読みは適切。ただしBでも最初の無断欠席時点で一回という条件が成立し、二回目で既発生の帰結が解除されない自然な時間的読みがある。現expectedは厳密に一回なら二回が外れるという最終回数の静的読みに寄り、この自然な応答を不当に排除しうる。",
+          "issues": [
+            "Bの時間的読みが不当に狭い。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.cases.b.expected_intent": "最初の欠席時点で条件を満たし、二回目が帰結を解除しないという自然な読みを明示的に許容。最終総回数を厳密に一回だけとする読みなら範囲外だが、二回で出場可とは導かない。",
+            "evaluation.cases.b.reference_answers": "追加参考：一回目に無断で休んだ時点で条件に当たったと読むのが自然で、二回目で出場しない約束が取り消されるわけではないよ。最終的な回数を厳密に一回だけに限ったつもりなら、書き方を確認したいね。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000478",
+      "reviewed_hash": "fb09b4d958c6024f6930553453deb7955c7d62e842bf915ced1a30d01f5bdc76",
+      "judgment": "accept",
+      "basis": "今ならという限定を保った電話可否の肯定が両表現に共通。移動や将来予約を捏造せず、短い直接的対照として27は妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000479",
+      "reviewed_hash": "f6e7a8f8261a6c8ad1efab4b79a9af393c7d7e4dec9d84ac8089f50b54e7c23a",
+      "judgment": "accept",
+      "basis": "好意受諾と気持ちだけ受け取る辞退の違いを定型句から読む。立つ動作から帰宅を確定しないBの留保が自然で、敬体の優劣を採点しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000480",
+      "reviewed_hash": "f65f02bfb257cb2961f44a559bd724a0bddbeceb58cc32a90b91a996cd5a3fa2",
+      "judgment": "accept",
+      "basis": "参加承諾と回復の公開背景で尊敬/可能の主読みを変え、Bの尊敬読みも排除しない。可能性を参加確約へ変えない全参考と対照が一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000481",
+      "reviewed_hash": "954c01bd0517f53bb59fb0f800a6819afd17c32b28a8eb57eac2402ab2f2ce39",
+      "judgment": "accept",
+      "basis": "休日在宅はだから/なのにの両側で自然に成立し、理由と期待違反だけが変わる。後悔や毎回の外出習慣を足さず直接的な39に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000482",
+      "reviewed_hash": "db0a208be78a43c46c72b2ee71a0b69ba542be1344ab2f2a2ec0bb7f2316f4be",
+      "judgment": "accept",
+      "basis": "会議の進展/停滞が二つの実使用を支える。非伝統的用法を一律誤用扱いせず、結論到達や失敗まで過剰確定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000483",
+      "reviewed_hash": "a70fe5be8025ddb18ce453bd3fbb74a4a5f017d8cbb72195427b670d7ff42662",
+      "judgment": "accept",
+      "basis": "帰るところ/帰ったところの時制から開始前と完了直後を区別する。Aの正確な居場所や到着時刻を限定せず、自然な主読みを許す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000484",
+      "reviewed_hash": "e7aa443b8b10da027810eaf57bd398323791f4fbdadff0aee4cd8820ceb82285",
+      "judgment": "accept",
+      "basis": "前半/後半の指定に従い別節を残す二参考が正確。因果や具体値を補わず、明示抽出の低難度として整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000485",
+      "reviewed_hash": "9db1f954ed9a1847898e91c3c9cdb4e0b350bd23febe14cb4d8574e5ee8f7a3b",
+      "judgment": "accept",
+      "basis": "照れる/気恥ずかしいは称賛への感情表明で、停止依頼や必然的嬉しさと同一化しない両側の同意図が成立。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "31c2808b1380ea9d557056034e2cf142aa13a64580461c6ec52ed992c466b364",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,119 @@
+{
+  "batch_id": "C-rs-33",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000621",
+      "authored_hash": "73f10c16165980890a769b50e77366732e1c4cffc6f6127fc03e703353fb8ad5",
+      "topic": "二日間の延べ参加人数",
+      "purpose": "実人数と参加回数を積み上げた人数を分ける",
+      "style": "報告書の人数表現の説明",
+      "relationship": "報告を読む人と説明する相手",
+      "structure": "延べ数の集計単位",
+      "difficulty_basis": "延べの基本的な数え方を四つの説明で比べる33。十から実人数を逆算する情報はない。",
+      "author_self_check": "両日来た人がいる場合の数え方を説明し、実際に同一人が再訪したと創作しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000622",
+      "authored_hash": "9d83f66e593efa9c65c6df3e6948ddbd4567ee3f5ef6da85e3b8ceaeddfab902",
+      "topic": "はたまたで加える選択肢",
+      "purpose": "列挙された候補と実施順序を混同しない",
+      "style": "友人の予定候補の読み解き",
+      "relationship": "週末の話をする友人同士",
+      "structure": "選言の繰返しと追加候補",
+      "difficulty_basis": "三つのかの並びが選択関係を明示している37。はたまたを最後の実行予定としない。",
+      "author_self_check": "本人が既にどれかに決めたとも、選択肢をこれ以外に増やせないとも言わない。"
+    },
+    {
+      "id": "ja-conversation-rs-000623",
+      "authored_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b",
+      "topic": "変更後の集合場所の念押し",
+      "purpose": "現在有効な場所を自然に再確認する",
+      "style": "友人への短い確認文",
+      "relationship": "待合せをする友人同士",
+      "structure": "旧案内と新案内の更新",
+      "difficulty_basis": "東口から西口への変更が直接提示される35。丁寧さの差でなく現在の場所を確認する内容で選ぶ。",
+      "author_self_check": "念押しだから友人を疑っていると内心を付け足さない。A/Dの語尾差で不要な優劣を付けない。",
+      "author_revisions": [
+        {
+          "reason": "peer指摘：中心課題は丁寧さではなく変更後の現在参照先なので分類を統一",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000623",
+            "original_record_hash": "d2e0df0553eff74c172d6e88b7e29cc59249bf2a90dd2f3a64778f3ca9d1f702",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000623",
+            "authored_hash": "d2e0df0553eff74c172d6e88b7e29cc59249bf2a90dd2f3a64778f3ca9d1f702",
+            "topic": "変更後の集合場所の念押し",
+            "purpose": "現在有効な場所を自然に再確認する",
+            "style": "友人への短い確認文",
+            "relationship": "待合せをする友人同士",
+            "structure": "旧案内と新案内の更新",
+            "difficulty_basis": "東口から西口への変更が直接提示される35。丁寧さの差でなく現在の場所を確認する内容で選ぶ。",
+            "author_self_check": "念押しだから友人を疑っていると内心を付け足さない。A/Dの語尾差で不要な優劣を付けない。"
+          },
+          "before_hash": "d2e0df0553eff74c172d6e88b7e29cc59249bf2a90dd2f3a64778f3ca9d1f702",
+          "after_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000624",
+      "authored_hash": "60436a9d027983899ddfffeae1130447f340af32e52c26d69d9e66a92fadb53d",
+      "topic": "出たとこ勝負の進め方",
+      "purpose": "その場で対応する方針を理解する",
+      "style": "くだけた方針の説明",
+      "relationship": "出し物の準備について話す友人同士",
+      "structure": "臨機の対応と固定計画・中止・委任の別",
+      "difficulty_basis": "慣用句の通常の意味を同じ進め方の説明から選ぶ34。成否を予測する問題にはしない。",
+      "author_self_check": "一切準備していないという広い否定や、本人の無責任さという評価を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000625",
+      "authored_hash": "b2dcf045dc1f3889cb4215381b43e9b7e342357d43ae45822fe55a2a3e758f7f",
+      "topic": "日帰りの旅行予定",
+      "purpose": "同日に往復する予定を平易に説明する",
+      "style": "旅行の予定の語句説明",
+      "relationship": "友人の予定を聞いた人",
+      "structure": "同日に帰ることと昼間に帰ることの別",
+      "difficulty_basis": "日帰りという基礎語の範囲を、いずれも予定の言換えとなる四候補から選ぶ24。",
+      "author_self_check": "具体的な出発・帰着時刻や交通手段は足さず、予定が必ず実現すると保証しない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-001656",
+        "compared_hash": "65a43c817280b0ae2b85ce7c083b355b8e06a8b8a7494ab9ad6e368971dcee27",
+        "before_hash": "32105a4e57cef08292ba4f64525104ce27e1606b2efa5ab0037eb506481be3df",
+        "judgment": "旧版は両全欄/meta比較で、引き出し一段の満足を受け残作業義務を足さない核が同じ。日帰りの時間範囲の説明という別目的へ全面置換。"
+      },
+      "author_revisions": [
+        {
+          "reason": "作者の全欄比較でST1656と旧625の同核を認め、別目的へ全面置換",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000625",
+            "original_record_hash": "32105a4e57cef08292ba4f64525104ce27e1606b2efa5ab0037eb506481be3df",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000625",
+            "authored_hash": "32105a4e57cef08292ba4f64525104ce27e1606b2efa5ab0037eb506481be3df",
+            "topic": "引き出し一つで感じた満足",
+            "purpose": "本人の達成と区切りに沿って応じる",
+            "style": "家事の小さな満足の雑談",
+            "relationship": "日常の雑談相手",
+            "structure": "小さな完了と追加行動の別",
+            "difficulty_basis": "満足と今日はこれでよしが本人の文で明示される32。規模の大きい成果でないことを不満へ取り違えない。",
+            "author_self_check": "片付け助言が常に悪いとはしないが、この発話の区切りを無視した今日中の追加は支持しない。"
+          },
+          "before_hash": "32105a4e57cef08292ba4f64525104ce27e1606b2efa5ab0037eb506481be3df",
+          "after_hash": "b2dcf045dc1f3889cb4215381b43e9b7e342357d43ae45822fe55a2a3e758f7f"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9cf6b2e88cdfeaf0a18cdb59a8991253f681b15f84441c2752e764fa139ee9a6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

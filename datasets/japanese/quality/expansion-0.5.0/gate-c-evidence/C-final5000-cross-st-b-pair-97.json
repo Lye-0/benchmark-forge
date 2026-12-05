@@ -1,0 +1,73 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-97.json",
+  "source_evidence_hash": "f211c2f1208351c6eae4bae027919c8a6a2f110ed3fe27252446ec567934c966",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 97,
+    "snapshot": {
+      "index": 97,
+      "score": 0.13,
+      "a": "ja-conversation-rs-000171",
+      "b": "ja-conversation-st-000502",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "スーパーで最後の一個のプリン買えた。地味に勝った気分",
+      "input_b": "お気に入りのペン、インク最後まで使い切った。地味に気持ちいい。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-01/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000171",
+          "original_record_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-01/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000171",
+              "authored_hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3",
+              "topic": "買物の小さな幸運",
+              "purpose": "喜びの共有",
+              "style": "軽い比喩的口語",
+              "relationship": "友人",
+              "structure": "購入報告と勝った気分",
+              "difficulty_basis": "勝利という比喩は軽く、他人への加害を含まない。",
+              "author_self_check": "プリンの味や品質は未知のまま扱う。",
+              "_historical_revision_count_not_current_fields": 1
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-st-a-05/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-000502",
+          "original_record_hash": "5bc64721b58d805558f7494633e9dc1225f8710f583fe154546d9f436dff28f5",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "5bc64721b58d805558f7494633e9dc1225f8710f583fe154546d9f436dff28f5",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-st-a-05/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-000502",
+              "authored_hash": "5bc64721b58d805558f7494633e9dc1225f8710f583fe154546d9f436dff28f5",
+              "topic": "筆記具",
+              "purpose": "使い切りの満足",
+              "style": "口語",
+              "relationship": "対話相手",
+              "structure": "物の消耗を達成として感じる",
+              "difficulty_basis": "明示された感情への比例した返答が中心。",
+              "author_self_check": "廃棄や詰替えをした事実は追加しない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

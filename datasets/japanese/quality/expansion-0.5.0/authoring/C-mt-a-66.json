@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-66",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000944",
+      "authored_hash": "4588f383da6ea94fd42c5f7e6ad3966ef1e77acf404bf406eb29b62ecc62630b",
+      "topic": "任せるという委任と先に示した予算の範囲",
+      "purpose": "引受けへの感謝を保ちながら委任の拡大解釈を修正する",
+      "style": "友人への二文の普通体",
+      "relationship": "食事の店選びを委ねた本人",
+      "structure": "任せるの不安→条件確認→普段の好みから分離→引受け確認→役練習→実際の予算誤解→返事",
+      "difficulty_basis": "最終userが感謝、料理の種類の委任維持、予算変更不可を全て明示している。最終は既知の意向を二文の自然な返事へ整える負荷として評価し、途中の役練習や解釈確認を加算しない。",
+      "author_self_check": "駅から歩ける条件は尊重するが、この予算の誤解への返事で必ず復唱する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000945",
+      "authored_hash": "20b8efabd746693688db8c35e986a26589aa1467cd181300eb58cc509be5f8e8",
+      "topic": "自分が最後に見た写真の番号での感想",
+      "purpose": "鑑賞順と作品の順位を分けて対象だけ示す",
+      "style": "短い感想の敬体",
+      "relationship": "自由な順路で写真展を見た人",
+      "structure": "最後の私的順序→公式順否定→番号確認→最上位否定→感想",
+      "difficulty_basis": "指示対象は七番に解決済みなので、余分な鑑賞順や順位を加えず短文へする負荷。",
+      "author_self_check": "番号を確認した公開根拠があり、外部画像の同定は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000946",
+      "authored_hash": "825b12650e0076ad9e2730914eb6702be96b91ef882f3b20dc647ca5f0916ada",
+      "topic": "腹筋やられるを運動と受け取った取り違え",
+      "purpose": "俗語の誇張を身体の損傷や効果へしない",
+      "style": "軽い返答",
+      "relationship": "動画の言い回しを笑う人",
+      "structure": "運動の予想→犬の映像→笑いの意味→共通点の冗談",
+      "difficulty_basis": "文脈で解けた俗語の意味を使って冗談を受ける低い負荷。",
+      "author_self_check": "動画そのものの閲覧や動物の行動診断は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000947",
+      "authored_hash": "4df2f9bc1de8309cca5ee9c6d55106c6f4f1b2aa67aa619e8b907b57eb93c949",
+      "topic": "見終わった同僚へ修正点だけを聞く",
+      "purpose": "丁寧さを確認済みの工程への催促にしない",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "表を整える次の担当者",
+      "structure": "催促懸念→必要情報→既読確認済み→期限追加不要→質問",
+      "difficulty_basis": "同僚という関係に合う丁寧さで、確認完了でなく次工程に必要な修正情報だけを尋ねる。",
+      "author_self_check": "修正がないと結論は出ていない。確認済みと修正点なしを同一にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000948",
+      "authored_hash": "18feb325737be7fb00c9995aabc14b374e8c6e1d21b4fc7af979ad5fd8f78fe8",
+      "topic": "旅行先と住んでいた町を分ける写真注記",
+      "purpose": "人物を保ち場所との関係だけを訂正する",
+      "style": "アルバムの短い注記",
+      "relationship": "祖母から撮影地を聞いた家族",
+      "structure": "旅行の誤認→居住地の本人確認→人物同定は維持→地名省略→転居当日否定→注記",
+      "difficulty_basis": "撮影地と当時の居住関係は本人確認と固定assistantで解決済み。最終はその既知情報を一行の注記へ整え、旅行や転居当日という撤回済みの意味を戻さない負荷。",
+      "author_self_check": "写真から外見や場所を推定する課題ではなく公開された説明だけを使う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000944",
+      "before_hash": "95e6691f502b780b5b797686638caf29a8ed2af027ce71a10a97ef4a60b0c3d9",
+      "after_hash": "4588f383da6ea94fd42c5f7e6ad3966ef1e77acf404bf406eb29b62ecc62630b",
+      "reason": "独立peer指摘への著者修正：最終userが感謝、料理の種類の委任維持、予算変更不可を全て明示している。最終は既知の意向を二文の自然な返事へ整える負荷として評価し、途中の役練習や解釈確認を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000948",
+      "before_hash": "47de640b7b9068c0c0dd15a3654c8534153399383cfe1d8eecdcb6400079c80c",
+      "after_hash": "18feb325737be7fb00c9995aabc14b374e8c6e1d21b4fc7af979ad5fd8f78fe8",
+      "reason": "独立peer指摘への著者修正：撮影地と当時の居住関係は本人確認と固定assistantで解決済み。最終はその既知情報を一行の注記へ整え、旅行や転居当日という撤回済みの意味を戻さない負荷。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "426e454f40368f332ce39351e7fd49fb4547d37fb375ba0a0d3883c2308d812b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

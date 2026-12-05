@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-mt-b-48",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001326",
+      "authored_hash": "9d0ab625733985b08c569c57957b92b4f4ff84ce19422b68aaba20c1c42090b5",
+      "topic": "全部でなくてよいの後続による範囲",
+      "purpose": "配慮の表現を拒絶や作品評価へ拡大しない",
+      "style": "友人への短い普通体",
+      "relationship": "写真を送る側",
+      "structure": "拒否かの疑問→負担と後続→評価の留保→選ぶ意向→期限なし",
+      "difficulty_basis": "否定された全部を送付全体の拒絶とせず、後続が示す対象と将来意向を保つ。",
+      "author_self_check": "選定済みや実際の送信完了としない。"
+    },
+    {
+      "id": "ja-conversation-mt-001327",
+      "authored_hash": "72912c27d81a51aa80d72297b14f231fc82feefee5313e9db928290d2c5e774e",
+      "topic": "外せる構造と今回の展示方法",
+      "purpose": "可能な操作を今回の許可や実施と混同しない",
+      "style": "展示案内の短い敬体",
+      "relationship": "模型を出展する人",
+      "structure": "構造の誤解→普段の扱い→来場者操作不可→写真への代替→今回だけ",
+      "difficulty_basis": "取り外せるという物の性質を、展示で行うことや来場者に許されたことへ広げない。",
+      "author_self_check": "模型の用途や素材は設定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001328",
+      "authored_hash": "4b334d37fda7f5fb08cf3f37ae0f75deedd98c095b7252f9924e9fe90f2b5849",
+      "topic": "送った祝意と後から感じた自分の悔しさ",
+      "purpose": "後の感情で先の祝意を虚偽にせず両立を受ける",
+      "style": "落ち着いた普通体",
+      "relationship": "友人と同じ公募へ出した人の聞き手",
+      "structure": "結果の違い→送信済み祝意→後の悔しさ→虚偽への不安→助言拒否→両方を残す",
+      "difficulty_basis": "時間差で生じた感情を一貫性の失敗や偽善と決めず、本人が明示した両方の経験を保つ。",
+      "author_self_check": "作品の質や選考理由を推測しない。no_adviceは返信改稿と次の応募の明示拒否に対応。"
+    },
+    {
+      "id": "ja-conversation-mt-001329",
+      "authored_hash": "f851a3990f75f6cf5af979d1b7ef492b828db99288e60a36ec2c4a27cf8609fb",
+      "topic": "見やすい方の比較対象と選好",
+      "purpose": "解決済みの対象を再確認せず残る選択を問う",
+      "style": "先輩への丁寧な質問",
+      "relationship": "表の見本を用意した人",
+      "structure": "向きの誤解→二見本の差→具体選択不明→聞き方への懸念→一問",
+      "difficulty_basis": "比較対象の不明さは解消済みで、残る相手の選好だけを尋ねる。",
+      "author_self_check": "配色の一般的優劣を答える課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001330",
+      "authored_hash": "d7813ce87c981fb53ac0dcbdd44a093f0b281406d7597a7b3fb0b4029b9cbc6e",
+      "topic": "それなで共有する早起きの負担",
+      "purpose": "同意の対象を外出中止や楽しみへ広げない",
+      "style": "友達へのくだけた短文",
+      "relationship": "翌日一緒に出かける友人",
+      "structure": "短い同意→外出予定との区別→楽しみ補完の訂正→予定維持→短い返信",
+      "difficulty_basis": "負担への共感と行動予定を分け、固定assistantの不適切な感情補完を最新訂正で捨てる。",
+      "author_self_check": "それなの使用を必須にせず、同じ意味の自然な返答も許す。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001330",
+      "before_hash": "43081534f4f12002956f6ddee222eef894193e329ebd46257ba88a8697c11fd2",
+      "after_hash": "9161fa91fbbe0ee97e42d3371b8768890109acd0eaa1fa22aefa8c0c309efbca",
+      "reason": "著者自己点検で1292全文を再読し、旧メモ壁紙昇進は同じ題材・意味・目的だと認め全面再著述。短い同意の対象と外出予定、感情の未提示の区別という会話機能へ変更。",
+      "comparison_id": "ja-conversation-mt-001292",
+      "comparison_hash": "cd1feb12e8113590401d8438bffeacdb927ac1a9df4bcfb28a7e63fef98bce68",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001328",
+      "before_hash": "eb382bf84c5ae56b1ab02d57a642de76dcee9a8fbabda8118bbef6aaaa4949f8",
+      "after_hash": "4b334d37fda7f5fb08cf3f37ae0f75deedd98c095b7252f9924e9fe90f2b5849",
+      "reason": "独立peer指摘後1304の全文を再読し、旧稿は古い自作の保存価値という展開が近いと認め全面再著述。送信済み祝意と後の悔しさを虚偽に変えない感情の両立へ変更。",
+      "comparison_id": "ja-conversation-mt-001304",
+      "comparison_hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001330",
+      "before_hash": "9161fa91fbbe0ee97e42d3371b8768890109acd0eaa1fa22aefa8c0c309efbca",
+      "after_hash": "d7813ce87c981fb53ac0dcbdd44a093f0b281406d7597a7b3fb0b4029b9cbc6e",
+      "reason": "peer指摘により比喩のない現行稿から旧稿由来のfigurative_languageタグを除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b3c830669651c6741fb7c70dc631724ce309b5a80ba47024fa4aa66ad6a2fe43",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

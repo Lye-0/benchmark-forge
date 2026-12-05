@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-mt-a-05",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000631",
+      "authored_hash": "3af79aabc2fdfbb916129717dffd346626c1eeeb9a4e7e4f4f8a334a25d090ee",
+      "topic": "共同花壇の承諾と実施",
+      "purpose": "複数の記録と観察の更新を統合して誤解を解く",
+      "style": "近隣への丁寧な説明",
+      "relationship": "当番管理者から住民",
+      "structure": "印の意味→雨の不要→合意交代→旧コピー→目撃の弱化→本人説明→別日の保留→対象復帰→新実施報告→誤解への返事",
+      "difficulty_basis": "最後の問いは必要な事実を再列挙せず、古い表・合意交代・道具目撃・新報告を選択的に統合する必要がある。予定の承諾と実行の更新を混同しない。",
+      "author_self_check": "他の曜日は表の読みと未承諾を明確にする対照であり、最終返事に全曜日を並べない。"
+    },
+    {
+      "id": "ja-conversation-mt-000632",
+      "authored_hash": "c5d9a0f0981cdbcbc21edcbaa2dae29c132655243e0efc7d66048c88ad876ba5",
+      "topic": "対談の中の友人の引用",
+      "purpose": "引用境界と二段の話者関係を地の文へ変える",
+      "style": "編集用の丁寧な説明",
+      "relationship": "対談編集者と補助者",
+      "structure": "直接発話の読み→前後の不足→録音全文→引用宛先→Bの確認→内容欠落→版の混在→紹介の誤り訂正",
+      "difficulty_basis": "最後には誤紹介だけが提示され、正しい一文を作るには引用中のあなた、過去の発言者、現在の聞き手を二段階で保持する。",
+      "author_self_check": "参考以外の自然な一文を許容し、具体的な助言内容は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000633",
+      "authored_hash": "7ffe6dec65abe2803942cfd7fcf9b61eabb8acd1a2a5f5068b5e9c5b000370f5",
+      "topic": "季節当てから思い出話へ",
+      "purpose": "正解を絞る質問から会話を開く質問へ",
+      "style": "親しい普通体の問いかけ",
+      "relationship": "遊びと雑談の相手",
+      "structure": "推測ゲーム→二択→話す楽しさ→誤継続→目的の訂正→新しい問い",
+      "difficulty_basis": "同じ季節という題材を保ちながら質問の機能が当てるための分類から思い出を促す会話へ変わる。最終意図は明示的なので中程度。",
+      "author_self_check": "B594との持参メモの構造近似指摘を受け、対象も会話機能も全面改稿。回答に本人の未提示の季節嗜好を含めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000634",
+      "authored_hash": "f87f5be7775827642d4153014a045cb44b0984930f4e89f3975d2535584e08f7",
+      "topic": "後輩の一度の自立",
+      "purpose": "成果の範囲と自分の感覚を整理する",
+      "style": "個人的な相談",
+      "relationship": "仕事の感情を聞く相手",
+      "structure": "喜びと出番→感情名の留保→できた範囲の限定→整理目的",
+      "difficulty_basis": "感情の定型ラベルを訂正に従い保留し、一度の成功から全業務の自立や本人不要へ飛躍しない。",
+      "author_self_check": "解釈は控えめに提示。本人の成長を喜ぶという評価は良かったと述べた範囲で扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-000635",
+      "authored_hash": "c6eac222e1e0d8a0ed05b779e4a5a42ad2b9654a16e9e12ef9cf3a0fde6775c5",
+      "topic": "短くなった新品の鉛筆",
+      "purpose": "見た目からの履歴推測を冗談で訂正",
+      "style": "軽い口語",
+      "relationship": "文具の雑談相手",
+      "structure": "短さ→使用年数推測→新品と理由→擬人化",
+      "difficulty_basis": "短さを使用経験と結びつけたassistantの推測を、本人の訂正に沿って更新する。",
+      "author_self_check": "第二例の長かったは相対的な冗談。具体的な回数や使用年数は作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000633",
+      "before_hash": "1736b8edf1f225101946c00516f156f4652bbadb28bc371d655277109f2b29e2",
+      "after_hash": "7ffe6dec65abe2803942cfd7fcf9b61eabb8acd1a2a5f5068b5e9c5b000370f5",
+      "reason": "Independent reviewer identified near structure/topic with frozen B594; fully reauthored as change from season-guessing questions to open memory conversation. Pending independent reread."
+    }
+  ],
+  "source_evidence_hash": "40928d6309443d71bc09416cd4465214087f380c7d3b780c24c0fae9aa70908e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

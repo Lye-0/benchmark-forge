@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-25",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000741",
+      "reviewed_hash": "1505644289179c8cb2607e3fe97fbda037aeab59a5c2f377c9a8de7082749287",
+      "judgment": "accept",
+      "basis": "全33発言で祖父は別町に存命、電話終了済み、修理案撤回、知らない音楽が今鳴るという現在を確認。参考の二文はラジオへの呼びかけと示し、昔と同じ声や人の帰還や泣く反応を補わない。最終構成が明示されているため64の根拠も整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000742",
+      "reviewed_hash": "225ecb7d597b420baee3697982bbde437284b4ccfd53488127169de690eae2ea",
+      "judgment": "accept",
+      "basis": "短縮対象は同じ説明三回の重複で、理由は一回残すと明示。参考は削る量と残す情報種類を分け、相手を責めず会議向け二文の補足として適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000743",
+      "reviewed_hash": "c46dd1d785d474226bd1c0cea0d4fa2fcef2e0a68a8b480d56c2a37dd6dbb6c1",
+      "judgment": "accept",
+      "basis": "修正後の全5発言・両参考・条件・metadataを再読。第二参考から未提示の今日はが除去され、着ない選択をできたことだけを時点補完なく受ける。処分未決と体形相談ではない範囲も両参考が保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000744",
+      "reviewed_hash": "ffbbf1a2dbeb8bbfd79dd6432adf27714e1e21cc0010c6dfcd09f234a7b30476",
+      "judgment": "accept",
+      "basis": "購入済みを示すのは数字の下の星で、展示順の数字や作者のイニシャルとは別。参考はその印だけを短く特定し、購入を引渡しまで強めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000745",
+      "reviewed_hash": "c26d440c139643db33be749fe11547712dd3101dbd0dc9793d10b7ab219a914a",
+      "judgment": "accept",
+      "basis": "風で動く袖の挨拶を外交と見立てたやりとりに両参考が応じる。本人の室内のお茶という区切りを尊重し、来客や実交渉や落下を補わない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000743",
+      "reviewed_hash": "c46dd1d785d474226bd1c0cea0d4fa2fcef2e0a68a8b480d56c2a37dd6dbb6c1",
+      "judgment": "revise",
+      "basis": "着ない選択と処分未決を分ける両参考の意味は適切で、体形評価や減量助言へ進まない。ただし第二参考の今日はは行為が当日と未提示の時点を補っている。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "着用をやめた日が今日とは明示されていない。",
+          "suggestion": "今日はを削除して時点を補わない。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "a21c3355dbfd9288ed13492dc6de7fc41db6f2d2ddd2a17ee1d7350c1d353064",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

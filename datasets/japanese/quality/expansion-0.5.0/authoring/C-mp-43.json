@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-43",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000726",
+      "authored_hash": "95c5ff2200174a10a89c7ace1720fb86cabd45660ffce3780e8fc82fab81d12d",
+      "topic": "罪悪感と会話への負担",
+      "purpose": "共感の名付けを元の感情の範囲に合わせる",
+      "style": "友人への応答相談",
+      "relationship": "友人同士",
+      "structure": "道徳的な気がかりと広い心理的負担",
+      "difficulty_basis": "感情表現は明示されるが負担の理由を狭めない。",
+      "author_self_check": "話の内容や違法性、本人の反応を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000727",
+      "authored_hash": "e46acf88e925ca43dab5e4b14b5b155fe31b913e7c75d07fba7b5daeaac9a60b",
+      "topic": "頭の中の構想とまとまった案",
+      "purpose": "案の完成段階と組織上の承認を分ける",
+      "style": "企画資料の扱いを相談",
+      "relationship": "先輩と後輩",
+      "structure": "内々の案という位置付けとまとまった案という位置付け",
+      "difficulty_basis": "語義の違いから紹介の位置付けを分ける。両方とも組織上の承認・配布権限は別である。",
+      "author_self_check": "保存直後にまだ/もうの副詞差を除き名詞のみの対照へ統一。腹案の語義から内容が未熟・未完成とまでは決めない。",
+      "author_revisions": [
+        {
+          "reason": "一因子への統一と腹案の過剰な未完成解釈の除去。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000727",
+            "original_record_hash": "43edae0f867314cb805f1aef470a87122404654ffe6d492b26e3407489091586",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "43edae0f867314cb805f1aef470a87122404654ffe6d492b26e3407489091586",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000727",
+            "authored_hash": "43edae0f867314cb805f1aef470a87122404654ffe6d492b26e3407489091586",
+            "topic": "頭の中の構想とまとまった案",
+            "purpose": "案の完成段階と組織上の承認を分ける",
+            "style": "企画資料の扱いを相談",
+            "relationship": "先輩と後輩",
+            "structure": "構想段階と成案の段階",
+            "difficulty_basis": "段階表現に対応するまだ/もうを含む一つの対照で承認権限は補わない。",
+            "author_self_check": "まだともうを別の独立条件として増やした課題にしない。"
+          },
+          "after_hash": "e46acf88e925ca43dab5e4b14b5b155fe31b913e7c75d07fba7b5daeaac9a60b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000728",
+      "authored_hash": "3a0cd6993fb6c98ed4cf3ae590c6d43d8f9b09f387e17bf24031073bbe3516e3",
+      "topic": "発話の充足と断言の確度",
+      "purpose": "省略された説明対象を補い述べる量と確度を分ける",
+      "style": "発表後の言葉の解釈",
+      "relationship": "発表者と聞き手",
+      "structure": "残る説明と残る不確実性",
+      "difficulty_basis": "公開の直前話題から補えるが不確実性の原因までは限定しない。",
+      "author_self_check": "Aの追加説明が成功側とも失敗側とも決めない。"
+    },
+    {
+      "id": "ja-conversation-mp-000729",
+      "authored_hash": "4c6c3ab0ec89aa8c2873873aac7633827f69697fe13e72734fd7d6d1bde2a78b",
+      "topic": "一時的な休養希望の二表現",
+      "purpose": "休み方の含みを永久の中止意思に強めない",
+      "style": "作業後の友人への理解",
+      "relationship": "一緒に作業する友人",
+      "structure": "一時的休養と永続中止の別",
+      "difficulty_basis": "精神的気分転換と身体的休養の語感差はあり得るが双方の主な休養意図を保つ。",
+      "author_self_check": "友人の作業内容や健康状態を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000730",
+      "authored_hash": "cc8430ebb8e7c9d3cae4f77ddc5692157c1a98c183a02cb502232bbac879b0df",
+      "topic": "激化と盛り上がりの中断",
+      "purpose": "火と水の表面的な反対を成功した仲裁に置き換えない",
+      "style": "会合での発言の結果の解釈",
+      "relationship": "会合の参加者と聞き手",
+      "structure": "騒ぎの激化と勢いの阻害",
+      "difficulty_basis": "慣用的な作用は異なるがBを単純によい結果とはしない。",
+      "author_self_check": "実際の対立の有無や発言内容を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9787ae434b21659b9ee2a66a4c3063f2af327eb1f511e1536d43fcd07c5ce0a5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

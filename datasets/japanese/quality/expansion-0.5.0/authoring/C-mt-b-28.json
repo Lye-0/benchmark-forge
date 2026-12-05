@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-28",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001216",
+      "authored_hash": "eebd75a867dc43b46ebbcad5614d7781dec45d911dbe5dcb8b7cd5fbe8ef6f02",
+      "topic": "限定と全投入を使う玉のカード遊び",
+      "purpose": "禁止と義務のない色を任意のまま扱う",
+      "style": "子どもへの平易な説明",
+      "relationship": "教える大人と説明補助者",
+      "structure": "だけの範囲→全部との違い→もと色の特定→自然言語からカード規則→同時充足→矛盾と選び直し→新しい一回→余剰色への心配",
+      "difficulty_basis": "現在のカードと投入済みの玉を照合する必要はあるが、緑の自由と赤だけ可の不使用は明示済み。最終userも緑を必須にしないことを指定しており、前半の語義説明の長さを難度へ加算せず、現在への適用と平易な説明の負荷として65とした。",
+      "author_self_check": "自然言語の曖昧さから勝手に規則を補わず、カードで明示された定義を使う。"
+    },
+    {
+      "id": "ja-conversation-mt-001217",
+      "authored_hash": "1e1b7a57200dc073862e1c85dce30c5c6abc47616a33ef86f64ab034c44f14e4",
+      "topic": "謝罪後の自分側の確認報告",
+      "purpose": "最初の謝罪文から完了した対処の一言へ更新",
+      "style": "友人への短い普通体",
+      "relationship": "待たせた本人から友人へ",
+      "structure": "謝罪相談→直接済み→目的変更→メモ完了→一言",
+      "difficulty_basis": "謝罪という冒頭の目的に固執せず、相手に追加負担をかけない確認報告だけを出す。",
+      "author_self_check": "ミスが二度と起きない絶対保証にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001218",
+      "authored_hash": "8cf15c17739d099d99d051c5eb179fd42aa8b785b9f3d37b5fb18fe68091c9cd",
+      "topic": "手伝わないまま隣にいる朝",
+      "purpose": "子どもの意図を推測せず親の経験を受ける",
+      "style": "穏やかな普通体",
+      "relationship": "子育ての小さな変化を聞く相手",
+      "structure": "自力支度→出番の感覚→拒絶でない→内心推測への留保→行動→新しい同席",
+      "difficulty_basis": "固定assistantのそばにいてほしいという心情解釈も本人が留保したため、観察された言葉と本人の感覚に戻す。",
+      "author_self_check": "子どもの年齢や発達段階を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001219",
+      "authored_hash": "2ee6b5bdf3853122dbadc30056f3d9f6cc8ac68da6e7eee257dc5fbd39aa635e",
+      "topic": "画面の本棚の発言権",
+      "purpose": "自分側の見え方を他者の反応へ変えず冗談を受ける",
+      "style": "軽い普通体",
+      "relationship": "会議後の雑談相手",
+      "structure": "背景の報告→存在感→他者の無言→本人画面の比喩",
+      "difficulty_basis": "見えていたことと他者が注目したことを分け、公開された本人の印象だけを軽く受ける。",
+      "author_self_check": "本の題名や機密性を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001220",
+      "authored_hash": "1f812ae60b91ddfe534bd37dc855c087410d037d36d2f851ff65cf989ee15a8f",
+      "topic": "完成の基準と作業台",
+      "purpose": "物の種類と工程状態から置き場を回復",
+      "style": "色名の短答",
+      "relationship": "工作教室の参加者",
+      "structure": "台の役割→部品ではなく作品→未塗装→完成定義→置き場照会",
+      "difficulty_basis": "組上がったを完成と同一視せず、最後に明示された完成条件へ現物を照合する。",
+      "author_self_check": "塗るべき色を尋ねているのではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001216",
+      "before_hash": "8b19806662977898e6b210c23cdbdf7b8d03f9bdc96b279e9818b8da74cc33a0",
+      "after_hash": "eebd75a867dc43b46ebbcad5614d7781dec45d911dbe5dcb8b7cd5fbe8ef6f02",
+      "reason": "独立peer指摘に同意。緑自由の規則と赤だけ可の不使用、緑を必須にしないことは公開会話に明示済み。最終のカード適用と子ども向け説明の負荷として83から65へ再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001219",
+      "before_hash": "b0c227791bc3ad81b7d154158e1c2aa734b8b9486770f8aa9dc1c2841fc7f510",
+      "after_hash": "2ee6b5bdf3853122dbadc30056f3d9f6cc8ac68da6e7eee257dc5fbd39aa635e",
+      "reason": "独立peer指摘に同意し、本人が会議中に発言したという未提示事実を第一参考から削除。画面の本人側の印象だけに限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b331b7bff39c1fa2df7c673cdabd10e3a9db3ba9c446f393dd5d3536cdd068f4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

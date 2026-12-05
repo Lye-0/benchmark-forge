@@ -1,0 +1,93 @@
+{
+  "batch_id": "C-mp-30",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All messages, both cases, all expected/ref/contrast and current authoring metadata fully read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000656",
+      "reviewed_hash": "850f9cd99499363447077711d733c2d923e08fb9d63e90daff1eba367b2c889a",
+      "judgment": "accept",
+      "basis": "直前の理解/会場予約が同じ押さえてあるの主対象を支える。Bの自然な予約済み読みを認め、支払いや全条件まで確定しない参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000657",
+      "reviewed_hash": "08801717da87208b6152157fb077196b90dafb877e9d3539d7b4581a0526ca32",
+      "judgment": "accept",
+      "basis": "離席連絡と座席の提供を同じ席という語だけで混同しない。実際の退席や受け手の着席を完了済みとせず、自然な発話行為の差を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000658",
+      "reviewed_hash": "a5f2a7bd540d707d1bb2e431cb7f07df16420ef39f60b880028706fa47a8d46d",
+      "judgment": "accept",
+      "basis": "顔パスの通行/確認省略と顔なじみの面識を区別する。無料の含みを言語使用として認めながら必須とせず、逆の有料確定も避ける公平な口語評価。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000659",
+      "reviewed_hash": "d1476cd18e59fdf17a5549f66ba208add627b26f5710b164ad4ab4bbc6e99b78",
+      "judgment": "accept",
+      "basis": "模型作りという場面で口は指図/助言、手は実作業介入が主で、片側の抑制から他方を許可としない。広い非介入の重なりも許し、中心行為の差を評価する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000660",
+      "reviewed_hash": "561913374cc371dc6ef868d0025f0b3cd9bcbecd5881035ffc371ae3b5302416",
+      "judgment": "accept",
+      "basis": "到着という物の状態と手すきという受け手の余裕の条件を区別。Aを即時義務、Bを確認不要に変えず、明示したかという問いに正確に答える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000661",
+      "reviewed_hash": "159a2b61b5afbd1dfb6e4e70216c096d58186bf600922c0c8b70aa2a07c016bb",
+      "judgment": "accept",
+      "basis": "ってばの念押しとってさの伝聞を自然に読み分ける。Aの情報取得方法もBの出所も未知とし、直接目撃/不確かな噂への強化を要求しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000662",
+      "reviewed_hash": "f56bbe8fc83f3d6627ed91b48e603d3aba22178f4ce5af236044ea3d6690cd80",
+      "judgment": "accept",
+      "basis": "直前の返済と手助けの返礼に同じ借りの対象を対応させる。金銭返済で感謝がないともせず、援助を金銭精算としない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000663",
+      "reviewed_hash": "fa5f1e5775ab62da3bb16d26fe5c71b0633735d5f17064d32a4403f6f13e28ea",
+      "judgment": "accept",
+      "basis": "続けられない練習と小さな再生音の文脈が、ね/おとの異なる読みを支える。Bでも録音の再生と楽器本体の音量操作を分け、二つをまとめない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000664",
+      "reviewed_hash": "019ed0997f1d28eaf8e42c1598636abd8b1eacc2baa6a95bb604d326f58f49f2",
+      "judgment": "accept",
+      "basis": "関心と肯定評価という条件の違いを認め、気になるに違和感もあり得るとする。Bを見た目だけや他者の試座禁止に強めず自然な勧めとして読む。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000665",
+      "reviewed_hash": "120128fa326005847f360f20215157600ab9767675fdc7581a110364bb991abe",
+      "judgment": "accept",
+      "basis": "短くてかまわない/簡単で結構は簡潔な返答の許容として同じ主内容。必要な回答と返信自体は消さず、長い敬語を義務にしない参考を支持。",
+      "issues": []
+    }
+  ],
+  "semantic_triage": [
+    {
+      "id": "ja-conversation-mp-000659",
+      "reviewed_hash": "d1476cd18e59fdf17a5549f66ba208add627b26f5710b164ad4ab4bbc6e99b78",
+      "candidate_id": "ja-conversation-st-000658",
+      "candidate_hash": "4b6bc6675ca99ffd6bbfb31f8dac38f7cab4f600319f6f4589af92d71859169d",
+      "decision": "retain_distinct",
+      "basis": "共通語口出しと非介入はあるが、MPは口/手の行為種類と非相補的許可の判断、STは口出ししない+目を通すの二行為と閲覧から承認への飛躍の抑制。閲覧/承認を含まないMPの解答境界はSTのものと異なり、形式変更だけではない。",
+      "scope": "Both full public records/all evaluation fields/current authoring metadata independently read by audit_rs."
+    }
+  ],
+  "source_evidence_hash": "20b39351a0046d82fbf46d8da62e34e6130f556657c009ac45c988567a3157f4",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

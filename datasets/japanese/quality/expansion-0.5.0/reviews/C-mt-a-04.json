@@ -1,0 +1,101 @@
+{
+  "batch_id": "C-mt-a-04",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 10 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata were read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000621",
+      "reviewed_hash": "445fbc7e4f68dfd05cf159dcd46e332998ac9f4f7d0de0714a5c699e7e503acb",
+      "judgment": "accept",
+      "basis": "本人が先輩から借りた方向を正し、返却済みの後のお礼にする。参考は助かった事実を示し、発表成功や未返却へ変えない。一言は短いお礼として二文でも自然。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000622",
+      "reviewed_hash": "c677462c05882b6594515a525012e0491b59c7e3ff018cfddae37c12a4755644",
+      "judgment": "accept",
+      "basis": "酸味の強さと甘いパンとの相性が両立する食べ合わせの評価を受ける。両参考は審査の冗談を広げ調理指導や腐敗診断にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000623",
+      "reviewed_hash": "c03da3057ba2d650f298490a4c2fcd1b90bb8daeaa178e27b91b7a02beb429a5",
+      "judgment": "accept",
+      "basis": "図書館前は市役所の二つ先で、その一つ手前なら市役所の次。行きへの訂正と休止による変更を合わせ、未提示の停留所名を作らないメッセージ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000624",
+      "reviewed_hash": "f4a33287933b6e3eb9d77383b52e2a926fee58f6bdf814bce1bd50809e84e863",
+      "judgment": "accept",
+      "basis": "悔しさと準備終了への安心を片方へ還元せず、次回計画を留保して休む区切りに両参考が応じる。本気の欠如や敗北の肯定へ改変しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000625",
+      "reviewed_hash": "42b03fc80cf2be122c733cd6cebcdef60dab31d99a7d45b59fe31ec88ce40671",
+      "judgment": "accept",
+      "basis": "後の茶封筒に対応する中身を求める問いなので領収書が一意。容器名でなく内容名のみの条件と参考が一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000626",
+      "reviewed_hash": "9ff7cd890d6d88a11c4ecd432c6338ac0ddbe48329fcf59038c42d6c31bf7a4b",
+      "judgment": "accept",
+      "basis": "賛意から参加へ飛躍した初期リストを本人の不参加・物品協力の申し出へ更新。参考は不参加を非協力とせず貸出実行と申し出も分ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000627",
+      "reviewed_hash": "303e52031edf8000d6901dcc40e9f9f649243734fb0b6bd4b041876f597891a7",
+      "judgment": "accept",
+      "basis": "更新後の全欄を再読。固定assistantが正しい主観化を解決済みという最終時点の負荷を反映し55へ再評価。参考は少年の信念を保持し、父の意図の断定と伏せる手紙の開示を避ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000628",
+      "reviewed_hash": "5f366a96422a328e148f326db876ce553cdd0893109a1368c96e1b405b18ddd3",
+      "judgment": "accept",
+      "basis": "最初の靴下二枚だけという範囲の訂正を保ち、特別待遇の比喩に応じる。未完を性格評価や改善手順へ変えず二つの軽い参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000629",
+      "reviewed_hash": "a5ff8e0a3a2b728909a55322b4342f024f9bde8d8578f5baebd1bdc6a6d75575",
+      "judgment": "accept",
+      "basis": "解答でなく子どもが三つのお皿へ順に配り始める声かけを作る。参考は四個を漏らさず、三個一組という誤操作へ戻らず子ども自身の次の行動を促す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000630",
+      "reviewed_hash": "7fe30712d43bb3dd85d2c91af34e51fb8af0b99a7b5b138a25ef3e65d4251981",
+      "judgment": "accept",
+      "basis": "本人の笑いを伴うぼやきに合わせて正論による実行促進を引く。二参考は謝罪必須にせず軽い比喩応答を示し、今後絶対やらないとも決めない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000627",
+      "reviewed_hash": "303e52031edf8000d6901dcc40e9f9f649243734fb0b6bd4b041876f597891a7",
+      "judgment": "revise",
+      "basis": "少年の信念として紹介し父の悪意も手紙の真実性も確定しない参考は正確。ただし直前のassistantが正しい主観化案を提示済みで、最終は軽い言い換えなので79という難度根拠は過大。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "直近の正しい案の軽い言い換えで、既に解決済みの履歴内の競合を難度79の根拠にしている。",
+          "suggestion": "最終応答に残る負荷に合わせ難度と根拠を再評価。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "25488b0b08054a920b48584e488b3debc20f6d2606e58eb233f74b33b5d893c3",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

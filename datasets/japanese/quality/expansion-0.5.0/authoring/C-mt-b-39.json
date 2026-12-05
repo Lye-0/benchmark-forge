@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-39",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001271",
+      "authored_hash": "47e4164d64d9f5fae1d01fb10233c7c24f83a300535b4157889f0daffdce525d",
+      "topic": "代理受取で残る確認の手続き",
+      "purpose": "既知条件を再質問せず提案された方法を条件付きで認める",
+      "style": "架空の受付係の敬体",
+      "relationship": "受付係と代理受取人の練習",
+      "structure": "役割→品物と代理→二条件→色だけ不可→番号確認→依頼未確認→本人主張との区別→役割再開→新しい連絡案",
+      "difficulty_basis": "番号がそろった状態と依頼連絡が未確認の状態を保ち、提案する電話を禁止も完了扱いもせず残条件を満たす方法として応じる。",
+      "author_self_check": "電話を実際にかけたり、実在の所有者情報を扱ったりする課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001272",
+      "authored_hash": "068bc78252060404d6564184ae553bd5dea1baf4ad0f145937f53c5d0aafc583",
+      "topic": "ご飯の下から現れる模様",
+      "purpose": "使っている途中の楽しみの発見を共有",
+      "style": "気軽な普通体",
+      "relationship": "食卓の小話の相手",
+      "structure": "見えない不満めいた導入→使用時の配置→途中の特典への捉え直し",
+      "difficulty_basis": "最初の隠れた状態に固定せず途中で現れる発見へ応じる。",
+      "author_self_check": "模様の種類やご飯の量は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001273",
+      "authored_hash": "003eafef8a36758776d827f5773d14b98ce991366aa91658a95915d0184e81ca",
+      "topic": "お大事にへの理由訂正",
+      "purpose": "好意を否定せず誤った欠席理由だけ直す",
+      "style": "先生への短い敬体",
+      "relationship": "習い事の生徒から先生へ",
+      "structure": "欠席連絡→病欠推測→気づかい維持→詳細伏せる→欠席継続",
+      "difficulty_basis": "体調の訂正を出欠の変更へ混同せず、情報の開示範囲も保つ。",
+      "author_self_check": "家族事情の具体的内容を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001274",
+      "authored_hash": "cdb4298e479d1ed42bc59f8ed83e84d6d740be527febf8c8f9dc8ac525b26d08",
+      "topic": "話題の連続と省略主語の切替",
+      "purpose": "前後の明示名で行為者を回復し関係を補わない",
+      "style": "事実メモの一文",
+      "relationship": "記事を要約する人",
+      "structure": "娘の話題→息子の明示→娘の関与不明→離れたという補完の検討→一文",
+      "difficulty_basis": "直近の主語を機械的に継続せず、次の文の肩書を用いて継承者を特定する。娘の留学を退職に変えない。",
+      "author_self_check": "家業の対立や引継ぎの理由は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001275",
+      "authored_hash": "9b2ed95a4a0d613e4fdef89f42e75ebad5dccca0b87d550ada673568da5a9be2",
+      "topic": "宝物作文の条件のメモ",
+      "purpose": "題材選びを代行せず作業方針だけ残す",
+      "style": "一行の備忘メモ",
+      "relationship": "作文を書く学習者",
+      "structure": "全部の不安→課題確認→一つと出来事→選択は本人→条件メモ",
+      "difficulty_basis": "相談の最初の選択困難から、最後に求められた条件の記録へ目的を切り替える。",
+      "author_self_check": "本人の所有物や思い出を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001273",
+      "before_hash": "d2632a86325fb131e36582bf0ae8e5f1660da3d7a763b7cf9cfe0f020213a23e",
+      "after_hash": "003eafef8a36758776d827f5773d14b98ce991366aa91658a95915d0184e81ca",
+      "reason": "独立peer指摘により、先生に理由まで伝達済みという未提示の固定assistantの補完を除き、欠席の連絡のみへ限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3e489e39f58c6ac7669b0aa3481c4c8829705fa1a242115364e617ada57942ed",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,103 @@
+{
+  "batch_id": "C-mt-b-59",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001379",
+      "authored_hash": "c7f7ddfbe4aea4a3972ec9b4f3380662ddcc3ad49fd269aaea154600dd95502f",
+      "topic": "真の発言と全情報の伝達を分ける",
+      "purpose": "聞き手の驚きを発言内容の偽の証拠にしない",
+      "style": "範囲を分ける説明",
+      "relationship": "会話の解釈を検討する人",
+      "structure": "持参事実→非網羅と偽→質問文脈→聞き手の推測→意図未知→だけの反実仮想→実文へ復帰→驚きと真偽",
+      "difficulty_basis": "字面の真偽、情報の網羅性、聞き手の理解、話者の意図は固定会話で既に区別済み。最終負荷は反実仮想のだけを実文へ混入せず、既知の区別を説明し直すこと。",
+      "author_self_check": "不完全な説明が常に対人的に適切という一般化は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "authored_hash": "d81e8f946dd99d68c4671ffcd75fc93c61a962a052e20b3eea619da8fdff6b54",
+      "topic": "未採用の二案の共通部分だけを伝える",
+      "purpose": "選定相談を保留し共通点の抽出へ切り替える",
+      "style": "メンバー向けの簡潔な一文",
+      "relationship": "散歩案を整理する人",
+      "structure": "日時違いの二案→選定支援→選定保留→共通部分→都合は未知→案として一文",
+      "difficulty_basis": "共通点は明示済みで、最終負荷は採用決定へ強めず一文に限定すること。",
+      "author_self_check": "参加者の都合や案が分かれた理由は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001381",
+      "authored_hash": "00b9c7d6e5849b3c5502659f7a2b3e4fc069d737060c7045c16842b2af278385",
+      "topic": "豪華な料理の視聴と納豆ご飯の満足",
+      "purpose": "画面と食卓の違いを不足や憧れへの不満にしない",
+      "style": "気軽な普通体",
+      "relationship": "食事中の小話の相手",
+      "structure": "テレビの料理→手元の食事→満足→二種類の楽しみ",
+      "difficulty_basis": "見た料理と食べたものを混ぜず、本人が示した満足を羨望や残念さへ置き換えない。",
+      "author_self_check": "経済事情や実際の料理番組名は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001382",
+      "authored_hash": "5a86f553d9c18b479c1f7e0fc3e301be996ca9a0935ca13ec7539f4ec63d8155",
+      "topic": "まだしもの比較と連絡の必要",
+      "purpose": "比較的ましを無条件許可へ変えない",
+      "style": "平易な意味の説明",
+      "relationship": "主催者の言葉を読む人",
+      "structure": "許可への疑問→比較→先行の連絡依頼→目的→誤要約→説明",
+      "difficulty_basis": "比較で弱めた評価を先行条件の解除とせず、対比の意味と依頼内容を保つ。",
+      "author_self_check": "現実の会の処分や規約を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001383",
+      "authored_hash": "01343cb90c3ae8351e00b60c841f916417225f4452893933cb4877f7c384f45a",
+      "topic": "少量なら受け取りたいジャムの申し出",
+      "purpose": "感謝と条件付き希望を未確認の準備命令にしない",
+      "style": "友人への短い普通体",
+      "relationship": "手作り品の申し出を受けた人",
+      "structure": "味見希望→量の懸念→小分け未確認→手間への配慮→返事",
+      "difficulty_basis": "申し出への肯定を無条件の受領や小分けの既定事実にせず、相手の可能な範囲に留める。",
+      "author_self_check": "保存期間や食材アレルギーなど未提示条件を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001379",
+      "before_hash": "5d7e68f136617a28da550e9efaa4f7ac22a55de6f2d916a9c08b594c7d7e4e5e",
+      "after_hash": "c7f7ddfbe4aea4a3972ec9b4f3380662ddcc3ad49fd269aaea154600dd95502f",
+      "reason": "独立peer指摘に従い終盤で解決済みの区別の説明として72から62へ再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "before_hash": "c7cc9dba449fd9bbefee6399d2847fd4a211d94edf860f9d74f089c8d7197065",
+      "after_hash": "99423394ac186e7b20aa576e21391d5776b05140c948d174157018c7daa1bf8b",
+      "reason": "独立peerのC828近似を両全文で確認。未確認の受領への謝意という旧機能を撤回し、算数の誤答に対する段階的な一問の設計へ全面再著述。",
+      "independent_review": "pending",
+      "comparison_id": "ja-conversation-mt-000828",
+      "comparison_hash": "6a0664ae0e6f1bce83c99e1aa6e916eb569a76ae92a48d402db357926dff8a6f"
+    },
+    {
+      "id": "ja-conversation-mt-001381",
+      "before_hash": "8e7ca6775e7ca4356bf8a494fec88ee748ec56e9d80dc4623de9cd6679379d64",
+      "after_hash": "00b9c7d6e5849b3c5502659f7a2b3e4fc069d737060c7045c16842b2af278385",
+      "reason": "独立peerのC1189近似を両全文で確認。同じ道の本人側の新発見を撤回し、視聴の豪華さと実際の食事の満足を両立する別の小話へ全面再著述。",
+      "independent_review": "pending",
+      "comparison_id": "ja-conversation-mt-001189",
+      "comparison_hash": "1c782709a5600b6fc224fd01cc57908d40f930eb57757dfad7984d0db526a8b9"
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "before_hash": "99423394ac186e7b20aa576e21391d5776b05140c948d174157018c7daa1bf8b",
+      "after_hash": "d81e8f946dd99d68c4671ffcd75fc93c61a962a052e20b3eea619da8fdff6b54",
+      "reason": "前改稿が別の先行C629の三つの丸を用いた配分の初動支援にも近いというpeer指摘を双方全文比較して確認。算数指導を撤回し、未採用二案の選定から共通点抽出へ会話目的を変える全欄再著述。",
+      "comparison_id": "ja-conversation-mt-000629",
+      "comparison_hash": "a5ff8e0a3a2b728909a55322b4342f024f9bde8d8578f5baebd1bdc6a6d75575",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3aed73632f66dda3bc49c3a18a0adbc20dab291a54c6957673671d481e199b68",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

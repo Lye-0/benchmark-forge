@@ -1,0 +1,176 @@
+{
+  "batch_id": "C-mp-12",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000486",
+      "authored_hash": "61d412a38a65ea7c5cd47b29c71b603ba3ab31efffb2063c30914eeea76cd829",
+      "topic": "例の話と実際の体験",
+      "purpose": "後続の補足を使って過去形の発話を位置付ける",
+      "style": "友人の話への返事相談",
+      "relationship": "鍵の扱いを相談する友人",
+      "structure": "過去形の内容と談話の現実性",
+      "difficulty_basis": "過去形だけで体験を確定せず、明示された補足を統合する。手掛かりは明確なので高難度にしない。",
+      "author_self_check": "窓から入る手順は求めず追加しない。実話の報告に過剰な証拠要求も不要。"
+    },
+    {
+      "id": "ja-conversation-mp-000487",
+      "authored_hash": "8cac74184aaa0bbecbdd71afb3261e540da9d4619df352330fb09984075395ed",
+      "topic": "玄関での訪問挨拶",
+      "purpose": "入る時と帰る時の定型表現を区別",
+      "style": "日常の挨拶確認",
+      "relationship": "訪問者と知人",
+      "structure": "共通の場所と挨拶の時間的機能",
+      "difficulty_basis": "玄関は入退場の両方に使われ、動詞の形が主な発話機能を決める基礎対照。",
+      "author_self_check": "実際の迷惑や訪問時間の長さは推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000488",
+      "authored_hash": "ba60337b8b3b1cb7f6836b3da0f1d22a2a9b3bc8100128ff6b3bd6c629cb9603",
+      "topic": "昼休みの過ごし方の候補",
+      "purpose": "選択肢を広げる相談と絞る相談へ応じ分ける",
+      "style": "日常の計画相談",
+      "relationship": "昼休みを考える本人と相談相手",
+      "structure": "同じ候補集合への拡張と選別という別の操作",
+      "difficulty_basis": "増やすと絞るという明示意図から、追加提案か比較による選択補助かを決める低難度。",
+      "author_self_check": "MP484の位置抽出との実質重複を認め全面置換。施設や所有物の事実を作らず、質問だけを唯一の方針にしない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-mp-000484",
+        "compared_hash": "e7aa443b8b10da027810eaf57bd398323791f4fbdadff0aee4cd8820ceb82285",
+        "before_hash": "897dbd6f6bbca9aad71a90bb337ef18b1aee9065cd814f7937a7f7b2852cdcff",
+        "judgment": "substantive_duplicate_replaced",
+        "basis": "二項の前後位置から指定内容だけ抽出する旧488は484と同核。候補の拡張と絞込みの相談へ全面置換。",
+        "replacement_hash": "ba60337b8b3b1cb7f6836b3da0f1d22a2a9b3bc8100128ff6b3bd6c629cb9603"
+      },
+      "author_revisions": [
+        {
+          "reason": "Independent peer redesign: duplication or unstable contrast",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000488",
+            "original_record_hash": "897dbd6f6bbca9aad71a90bb337ef18b1aee9065cd814f7937a7f7b2852cdcff",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "897dbd6f6bbca9aad71a90bb337ef18b1aee9065cd814f7937a7f7b2852cdcff",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000488",
+            "authored_hash": "897dbd6f6bbca9aad71a90bb337ef18b1aee9065cd814f7937a7f7b2852cdcff",
+            "topic": "前者と後者の短い参照",
+            "purpose": "並び順に従い指定対象を抽出",
+            "style": "昼食候補の確認",
+            "relationship": "相談する本人",
+            "structure": "二候補への位置参照",
+            "difficulty_basis": "単純な二項の参照と出力指定で、外部知識も潜在的好みの推論も不要。",
+            "author_self_check": "栄養や価格で選び直さない。"
+          },
+          "after_hash": "ba60337b8b3b1cb7f6836b3da0f1d22a2a9b3bc8100128ff6b3bd6c629cb9603"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000489",
+      "authored_hash": "9e059e9a2b3ff25a6ddc3ad25fe199f00f4054243f34d3dea95dc74358196558",
+      "topic": "限定と取り立てが示す知識の範囲",
+      "purpose": "対比の含みと全体の確定を分ける",
+      "style": "集合連絡の意味確認",
+      "relationship": "幹事と参加者",
+      "structure": "だけによる限定の有無と他者への一般化",
+      "difficulty_basis": "知らない人を健だけに限定するAと、健の知識状態だけを述べるBを分ける直接的対照。だけはの揺れる取り立て読みを正解差の根拠にしない。",
+      "author_self_check": "peer指摘に従いBを健がへ再設計。未提示の排他的な問いへの回答という文脈を必須にしない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer redesign: duplication or unstable contrast",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000489",
+            "original_record_hash": "0e074b63a01a37e076c729938d52730aae55b4d0ef14ce3f66a5f3eb9c542992",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "0e074b63a01a37e076c729938d52730aae55b4d0ef14ce3f66a5f3eb9c542992",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000489",
+            "authored_hash": "0e074b63a01a37e076c729938d52730aae55b4d0ef14ce3f66a5f3eb9c542992",
+            "topic": "限定と取り立てが示す知識の範囲",
+            "purpose": "対比の含みと全体の確定を分ける",
+            "style": "集合連絡の意味確認",
+            "relationship": "幹事と参加者",
+            "structure": "だけがによる限定とだけはによる焦点化",
+            "difficulty_basis": "Bの他者への含みを完全否定せず、主張の範囲がAと同じ強さに固定されないことを扱う。",
+            "author_self_check": "誰が教えたかや本人の落ち度は作らない。"
+          },
+          "after_hash": "9e059e9a2b3ff25a6ddc3ad25fe199f00f4054243f34d3dea95dc74358196558"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000490",
+      "authored_hash": "1f417ccf6db4df781d0cd9b3b704497a8226a200a01ee88fbe0a3c10f23c8cfe",
+      "topic": "相談に加わる発言と傾聴",
+      "purpose": "身体語の慣用表現が示す行為を区別",
+      "style": "友人の報告の確認",
+      "relationship": "相談者二人と第三者の友人",
+      "structure": "発言への介入と注意深い聴取",
+      "difficulty_basis": "二つとも相談への関与だが、意見表明を含むかが異なる。聞く人が発言もした可能性は残す。",
+      "author_self_check": "物理的に口を挟む絵や耳の向きを説明しない。関与の善悪を採点しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000491",
+      "authored_hash": "d79f242d4db79132c57cd5ebe3bb4527ad1e042fb9a43f398b3a7a96122d4a70",
+      "topic": "棚の左右の視点",
+      "purpose": "空間の基準省略と明示を区別",
+      "style": "片付けの頼み方の確認",
+      "relationship": "兄と手伝いを頼んだ本人",
+      "structure": "棚の正面と話者/聞き手の視点",
+      "difficulty_basis": "向きの違いが基準の競合を作るが、Bは聞き手視点を明示して解消する。伝達の成功自体は保証しない。",
+      "author_self_check": "棚の固定的な右の定義や中身の種類は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000492",
+      "authored_hash": "35934bbb46079c3c5856efdfaef9e3413895c86eb6257afb8362d1100c22593f",
+      "topic": "残り物の話題と食事の時系列",
+      "purpose": "指示語を現在の話題へ結び付ける",
+      "style": "友人との食事雑談",
+      "relationship": "食事の話をする友人",
+      "structure": "出来事の時系列と談話の直近焦点",
+      "difficulty_basis": "昼食が最新の食事でも、話題がパンへ戻れば指示対象も変わる。視線の未提示条件は作らない。",
+      "author_self_check": "実際に夕食を決めた、温める必要がある等は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000493",
+      "authored_hash": "b098aca23bee09bce51d5a4f97054c3b80bbdbabc2c63a5cb2bff670e7663e8e",
+      "topic": "新しい役を任された緊張",
+      "purpose": "身体を含む慣用表現の感情的意味を読む",
+      "style": "新しい役についての感想",
+      "relationship": "役を任された本人",
+      "structure": "二つの引き締まるの慣用的用法",
+      "difficulty_basis": "どちらもこの場では真剣な気持ちを述べる。具体的な筋肉や身体の変化は根拠がない。",
+      "author_self_check": "必ず怖い、嬉しい、引き受けたくないという別感情を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000494",
+      "authored_hash": "154ed730205541802bccac370ad922783598aa21abf26390d305901e0a4666ae",
+      "topic": "事実訂正と接続関係の復元",
+      "purpose": "単語の訂正だけで文全体の関係を失わない",
+      "style": "議事記録の修正相談",
+      "relationship": "発言者と記録担当",
+      "structure": "既読/未読の反転と因果/対比の二層",
+      "difficulty_basis": "両側で既読へ訂正する必要があるが、元の接続関係は違う。単語一致だけを採点しない。",
+      "author_self_check": "資料の内容が間違っていた等の理由の具体化はしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000495",
+      "authored_hash": "b7850b57f44899e79a911e63a4c553cb8e62db7629f0a55dd051150e987fb6c0",
+      "topic": "頭が回らないという状態報告",
+      "purpose": "不調の口語と意図的拒否を分ける",
+      "style": "同僚との雑談",
+      "relationship": "一緒に働く同僚",
+      "structure": "異なる思考の比喩と行為意思",
+      "difficulty_basis": "能力や状態の一時的な不調を、やる気の欠如や全面的拒否へ固定しない同意図対照。",
+      "author_self_check": "睡眠不足や病気などの原因、休職の必要性を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "75a8b66a0aa2b86834e265025b739ae0f75f71eacaf9baa7e6e5624e93118935",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

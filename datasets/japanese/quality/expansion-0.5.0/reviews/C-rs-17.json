@@ -1,0 +1,133 @@
+{
+  "batch_id": "C-rs-17",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full inputs, four candidates, scores/reasons and current authoring metadata independently read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000536",
+      "reviewed_hash": "102e3e29c99193adf776db2d7e22ed2a6fc81e41d715f9173adc6877363b2a86",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/C任意の受取来訪1。B茶会招待/D本人の配達へ変更は丁寧さ同等でも主行動を変え.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000536",
+          "reviewed_hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+          "judgment": "accept",
+          "basis": "A/Cは任意の受取来訪を自然に誘い、B催しと日時強制/D訪問方向逆転は中心内容を変える。短いCを満点とする35の設計が適切。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000537",
+      "reviewed_hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+      "judgment": "accept",
+      "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。局所制度を根拠とするprovided_knowledgeへ整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000537",
+          "reviewed_hash": "4cda015b991c54969f1566b30a6c6431da8c28d927814c30a759da5f7999d1fb",
+          "judgment": "revise",
+          "basis": "B/Dは申込みと用紙入手という行為別に郵送可否を保ち、A両方郵送/C例外削除は.25。採点根拠は公開された局所制度なのでprovided_knowledgeへ分類を提案。",
+          "issues": [
+            "B/Dは申込みと用紙入手という行為別に郵送可否を保ち、A両方郵送/C例外削除は.25。採点根拠は公開された局所制度なのでprovided_knowledgeへ分類を提案。"
+          ],
+          "proposed_field_fixes": {
+            "knowledge_dependency": "provided_knowledge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000538",
+      "reviewed_hash": "6be71a6156e3b8077e99eacc2db59072b4655d76cd2425a9d827e641ed1ca7ac",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/Cは暗転時点という進行の区切り1。B照明下の場所/D次場面の位置を作るは.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000538",
+          "reviewed_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+          "judgment": "revise",
+          "basis": "A/Cは明かりが落ちる時点の区切り、B/Dは移動指示の創作で.25。条件節に時点があり場所指示なしも明示され、60より46を提案。",
+          "issues": [
+            "A/Cは明かりが落ちる時点の区切り、B/Dは移動指示の創作で.25。条件節に時点があり場所指示なしも明示され、60より46を提案。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 46
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000538",
+          "reviewed_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。明示条件節と指差しなしを踏まえる46へ整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000538",
+          "reviewed_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは稽古の時点を指す主読み、Cの確認も1。B/D位置への固定は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000539",
+      "reviewed_hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+      "judgment": "accept",
+      "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。直接示された既読三冊と未知全体という42へ整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000539",
+          "reviewed_hash": "7dba05a658ae814fd0c9249a58208eebc29aed14fe9e66365f630c83463d2d8d",
+          "judgment": "revise",
+          "basis": "C/Dは既読三冊を保ち全集合の不明だけ訂正。Aゼロ冊/B全著作三冊の虚偽は.25。本人が訂正範囲を明示するため52より42を提案。",
+          "issues": [
+            "C/Dは既読三冊を保ち全集合の不明だけ訂正。Aゼロ冊/B全著作三冊の虚偽は.25。本人が訂正範囲を明示するため52より42を提案。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000540",
+      "reviewed_hash": "ae3db5d24fec80159a19d4d27dca679cb35011748a944d4ef2fd78cca052a995",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/D試行への後押しと準備保証を区別1。B準備せず行く/C見送るはそれぞれ未提示方針/明示意向逆転.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000540",
+          "reviewed_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+          "judgment": "accept",
+          "basis": "A/Dは不安を越え試すという格言の機能を自然に読み、B準備不要の保証/C不参加は誤り。講演の実際の難易度を作らず45が妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000540",
+          "reviewed_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは試行後押しを短く保持し準備不要を保証しない。Aも1、B予習不要/C不参加.25。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 5,
+    "accept": 5,
+    "revise": 0
+  },
+  "source_evidence_hash": "1d7e5a9f705ab4d6cf5e92a3a1d9d31f741d096ec25a082214c3b79ec6aef62c",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-49",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000861",
+      "reviewed_hash": "2fcd5ad8db0cd9f8cdf2bafd70d34a3d6163d62ad5fc6397acdc9f8e5a13f4d2",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全条件・metadataを実読。初期不良の開封例外と紙/メールの代替確認を適用し、在庫ありなので交換とする。最新客の自由選択への飛躍に同意せず、現実の店舗制度を持ち込まない役の返答。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000862",
+      "reviewed_hash": "8e939c608e4f1cdd5191ce407fca1ad90a41ac6bfefa207589926ed2c69e1c4b",
+      "judgment": "accept",
+      "basis": "修正版の全三発言・両参考・全評価・metadataを再読。第二参考から返却だけが目的という限定を除き、本を探している途中に同作者の棚へ来た公開状況と矛盾しなくなった。貸出も返却も完了扱いせず次作への興味を受け、指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000863",
+      "reviewed_hash": "6f004a8d641ea3ad2f447fb25435147add1a05d520ac7f1548c7409d8565c337",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。用途だけでは複数候補だったそれを、弟への実際の確認後は封筒だけへ更新する。宛名の記入や鉛筆の持参を完了とせず片付けメモに限定。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000864",
+      "reviewed_hash": "6e670a6158a5a265bde9661b35fec763f7de9c5eb8e230c7aa26396c4eb69267",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。息の比喩で誤解した子へ、長い一文で中心を追いにくいことを既知の句点で説明する。未提示の原稿の代行修正や短ければよいという一般化をしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000865",
+      "reviewed_hash": "f3532f516dae3d288816ff59e22dfd381ca3c45b9ef66d7d0b571a36d73dcb4a",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全条件・metadataを実読。強いの意味と偶然の説明は共有済みとして、友人の冗談へ軽く返す。攻略知識や勝利の結果を自慢せず、筋力の話へ戻さない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000862",
+      "reviewed_hash": "80a8a43438aea4ae6b7dc0ef724edd6a1d9136f59cc3791e704832a037be4de4",
+      "judgment": "revise",
+      "basis": "全3発言・両参考・全条件・metadataを実読。返却本から同作者の次作への興味を受ける第一参考は適切。第二参考のお見送りだけのはずは、冒頭で本を探していた本人の目的を返却だけに限定してしまう。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "お見送りだけのはずと来館目的を返却のみに限定するが、冒頭は本を探していたと述べる。",
+          "suggestion": "だけのはずを除き、同作者への興味につながる範囲で受ける。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "a9226fb9cee3aa3bdbda8b99e48b9a91fa064da4dec85efead17d6b21ccc4b4a",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

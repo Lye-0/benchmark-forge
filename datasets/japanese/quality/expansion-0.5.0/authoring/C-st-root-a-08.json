@@ -1,0 +1,91 @@
+{
+  "batch_id": "C-st-root-a-08",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001341",
+      "authored_hash": "6fc88fe5ca4a159b8a26976d3436330818f0dccadaf7624a70e47ec756649531",
+      "topic": "無理という可否が意欲の二択に置き換えられる",
+      "purpose": "誤帰属の否定を反対の立場や能力の約束へ広げない",
+      "style": "人前での応酬をそのまま引用する困惑",
+      "relationship": "先輩とやり取りした人と相談相手",
+      "structure": "実行不可→意欲不足と伝聞→その帰属を否定→意欲ありと可否への別の圧力",
+      "difficulty_basis": "可否と意欲だけでなく、他者の要約を否定する発話の範囲が作用する。意欲への回答を求める形自体で可否が既定化しそうという対人負荷があり暫定78。",
+      "author_self_check": "先輩だけで学校/職場を限定しない。能力か意欲かの二択のどちらかへ本人を配置することを正解にしない。"
+    },
+    {
+      "id": "ja-conversation-st-001342",
+      "authored_hash": "57ba1506ecaf1293f1ad9e0a15e477def3432c86bb25648a2c446babf6543d7b",
+      "topic": "謝罪の反実的条件と二重否定を双方の意思確認へまとめる",
+      "purpose": "条件と留保と話者の範囲を保った報告の強さを判断する",
+      "style": "複雑な引用をどう要約するかの相談",
+      "relationship": "謝罪をめぐって話した人と相談相手",
+      "structure": "相手の先の謝罪を仮定→自分の意欲を二重否定で残す→相互確認の報告案",
+      "difficulty_basis": "条件の作用範囲、過去についての反実的な発話、二重否定の緩い肯定、片方の発話から相互の事実へ進む範囲が重なるため暫定81。文章量や語数ではなく、自然な条件付き肯定を認めつつ報告の確度を保つ負荷。",
+      "author_self_check": "不自然に入り組んだ発話になっていないか、公開入力に基づく自然な複数の読みを正当に許容しているかをpeerへ特に確認依頼。難度は未校正で、80枠維持のために本文を複雑化しない。"
+    },
+    {
+      "id": "ja-conversation-st-001343",
+      "authored_hash": "b50cd93349674b0dc8a2fd5c609fdffe82991836cea3dbed7b20be353a08c071",
+      "topic": "流暢さとは別の話の分かる人という評価",
+      "purpose": "言語運用の能力と対人理解の慣用的評価を分ける",
+      "style": "人物評の響きに気づく短い相談",
+      "relationship": "人物紹介を聞いた人と説明相手",
+      "structure": "流暢ではないという情報→慣用的な理解の人物評→字義の能力ではない読み",
+      "difficulty_basis": "慣用表現を日本語能力そのものへ限定しない中程度。評価者の実際の知識の正しさを証明する課題ではない。",
+      "author_self_check": "国籍や母語を推定しない。相手に都合のよい人という評価に使う可能性も文脈次第で認め、唯一の内心を固定しない。"
+    },
+    {
+      "id": "ja-conversation-st-001344",
+      "authored_hash": "e802fe8c7c47a79da1ca31da37cb974d2abcf0dea7c5e40889cc5a0814f54efe",
+      "topic": "頼む側のついでと作業する側の別の手間",
+      "purpose": "誰の行動に相対的な軽さかを分けて受ける",
+      "style": "負担の呼び方への率直な愚痴",
+      "relationship": "作業を依頼された人と話を聞く相手",
+      "structure": "依頼者にとっての移動上の付随→受け手には独立の作業→ついでの視点の差",
+      "difficulty_basis": "ついでという語を全員共通の作業量評価とせず、視点を分ける53。具体の手間は本人が示していない。",
+      "author_self_check": "愚痴への受容と相手の動機の悪意の確定を混同しない。職場に限定しない。"
+    },
+    {
+      "id": "ja-conversation-st-001345",
+      "authored_hash": "31b7d2388ec08afbd16627c69d58877accdb013000594d1efb2a7c46b366f381",
+      "topic": "会ってはいたが話すのが久しぶりという挨拶",
+      "purpose": "同じ再会でも挨拶が対象とする機会を分ける",
+      "style": "友人との挨拶のずれを振り返る普通体",
+      "relationship": "顔は合わせていた人同士",
+      "structure": "久しぶりの挨拶→先週の遭遇を指摘→会話機会に焦点があると本人が補う",
+      "difficulty_basis": "本人が焦点を補っている低中程度。久しぶりの日数の唯一の定義は不要。",
+      "author_self_check": "二参考は相づちと本人からの言い直し例という役割差を想定。単なる言換えの水増しならpeerで一例化を再考。",
+      "reference_strategy_note": "第一は聞き手として焦点を理解する応答、第二は本人が使える軽い言い直しの提案。相づちだけでも適切なら満点とし、提案を必須にしない。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer inspection: make the alternative response strategy actually distinct from a paraphrased understanding statement.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001345",
+            "original_record_hash": "4468810a6c411fe7ac130834ac50a33044a7a8bc8dfc225efe870052074f470a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001345",
+            "authored_hash": "4468810a6c411fe7ac130834ac50a33044a7a8bc8dfc225efe870052074f470a",
+            "topic": "会ってはいたが話すのが久しぶりという挨拶",
+            "purpose": "同じ再会でも挨拶が対象とする機会を分ける",
+            "style": "友人との挨拶のずれを振り返る普通体",
+            "relationship": "顔は合わせていた人同士",
+            "structure": "久しぶりの挨拶→先週の遭遇を指摘→会話機会に焦点があると本人が補う",
+            "difficulty_basis": "本人が焦点を補っている低中程度。久しぶりの日数の唯一の定義は不要。",
+            "author_self_check": "二参考は相づちと本人からの言い直し例という役割差を想定。単なる言換えの水増しならpeerで一例化を再考。"
+          },
+          "before_hash": "4468810a6c411fe7ac130834ac50a33044a7a8bc8dfc225efe870052074f470a",
+          "after_hash": "31b7d2388ec08afbd16627c69d58877accdb013000594d1efb2a7c46b366f381"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "5093ca3fd3aeaccf470c2e96b30f693c5d00ca5e549cbdbbdb98afb1635d09d3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

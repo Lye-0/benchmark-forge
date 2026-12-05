@@ -1,0 +1,122 @@
+{
+  "batch_id": "C-mt-b-11",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001126",
+      "authored_hash": "592e2139d4a54b60d95238d8dbe1de9ce9628443ad4ce1ac3f051ed52701fd92",
+      "topic": "代役日の小道具手順",
+      "purpose": "役名と当日の演者を対応させる",
+      "style": "一行の作業メモ",
+      "relationship": "舞台の小道具担当",
+      "structure": "役間の動作→代役→不変の演出→古い人名メモ→実名出力",
+      "difficulty_basis": "台本の受け手が変わっていないことと実演者が変わることを分け、方向を保って変換する。",
+      "author_self_check": "実在人物ではなく提示された役の対応だけで解ける。"
+    },
+    {
+      "id": "ja-conversation-mt-001127",
+      "authored_hash": "0cfba643cc687f3caaca7b4a4bf810a06a2b0235eea164d64ecd14137ade774a",
+      "topic": "晴れた後の展示場所",
+      "purpose": "通常の天候条件と現在の個別判断を分ける",
+      "style": "来場者への丁寧な案内",
+      "relationship": "会場係から来場者",
+      "structure": "基本配置→天候規則→残る状態と判断→同階移動→声かけ",
+      "difficulty_basis": "雨が止んだことを使用条件の自動回復とせず、現在の明示判断と実配置を使う。",
+      "author_self_check": "滑って事故が必ず起きる等の安全予測は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001128",
+      "authored_hash": "076e9ebacea0b3e9d76512b2e67b5698c0a3406b7f18b1c12c09c797b2b6f1fd",
+      "topic": "会報見出しの二種類の印",
+      "purpose": "校正完了と採択状態を分ける",
+      "style": "引継ぎの一行",
+      "relationship": "編集担当者間",
+      "structure": "二軸の記号→一軸の修正→状態混同→引継ぎ",
+      "difficulty_basis": "見える指摘がなくなったことを別軸の承認としない。最後の一文へ二つの状態を簡潔に残す。",
+      "author_self_check": "未決定は今回は会議未実施と明示されており単なる記載欠如から推論しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001129",
+      "authored_hash": "aa57cbfb43d8fa0d64a1cad9237e1f37487ed701520106796c5808bf72e27b08",
+      "topic": "折り紙の印刷面",
+      "purpose": "配置変化後の見える面を回復",
+      "style": "短い確認",
+      "relationship": "作業者と補助者",
+      "structure": "面の定義→内側指定→外面の照会",
+      "difficulty_basis": "表という一般語の見える側の連想を抑え、指定された折り方から反対面を選ぶ。",
+      "author_self_check": "片面印刷という文脈を保ち追加の図柄は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001130",
+      "authored_hash": "22c8635dedb7fe63beec3cbe49c3dce84d3c3a08034f10fa979742cd2c455c7f",
+      "topic": "質問のなかった会議後",
+      "purpose": "原因の判断を留保して身体感覚を受ける",
+      "style": "静かな普通体",
+      "relationship": "仕事の話の聞き手",
+      "structure": "観察→肯定原因の推測→不明と実感→評価との分離",
+      "difficulty_basis": "良い結果の物語にまとめず観察と感覚の異なる確度を保つ。",
+      "author_self_check": "肩の軽さを医学的改善と診断しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001131",
+      "authored_hash": "9f42245f3446d4e904fe9d766b245ce6c5379a136bb935c3b39b952fa530ba10",
+      "topic": "作品集の題と読了範囲",
+      "purpose": "名称訂正後に全体範囲も限定する",
+      "style": "読書記録の丁寧な一文",
+      "relationship": "読者と記録補助",
+      "structure": "題名の誤り→読了の確認→別冊留保→作品範囲の定義→一文",
+      "difficulty_basis": "題名だけ直せば済む初期案に戻らず、本文と作品全体の範囲差を保持して未読も区別する。",
+      "author_self_check": "実在の書籍知識は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001132",
+      "authored_hash": "9530e4a9d09bf2ea3d907dc83deb09b55921f42b7e1721c9efb09c265c09ac16",
+      "topic": "反射の自分に譲る",
+      "purpose": "自己反射の小さな勘違いを笑う",
+      "style": "軽い普通体",
+      "relationship": "散歩の雑談相手",
+      "structure": "相手への行為→状況理解→自己だったオチ",
+      "difficulty_basis": "分身を字義的存在にせず、反射による動きの対応を冗談として使える。",
+      "author_self_check": "向こうも譲るは反射の比喩で第三者の行動の創作ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001133",
+      "authored_hash": "30e7d44a0a475c870ce832ac5bfef44819a67cb05966c33d9a045f3613d08fe6",
+      "topic": "台車の空返却",
+      "purpose": "空のかかる対象を所有と動作から回復",
+      "style": "作業の口語説明",
+      "relationship": "借り手と相談相手",
+      "structure": "借用品限定→空の説明→箱の疑問→持帰り確認→省略の照会",
+      "difficulty_basis": "空を近くの容器の内部と機械的に結びつけず返却対象に合わせる。",
+      "author_self_check": "最初の一般推測は後の本人確認で確定する。"
+    },
+    {
+      "id": "ja-conversation-mt-001134",
+      "authored_hash": "106f2ef1fa4aad91c2c3859b59894abeb58656bc4ff6a3f78832e450d940dfdf",
+      "topic": "昔今の写真を並べる",
+      "purpose": "順番相談から比較方法の説明へ",
+      "style": "アルバムの短い解説",
+      "relationship": "写真をまとめる本人と読者",
+      "structure": "時系列案→時刻欠落→場所比較へ目的訂正→非同角度の説明",
+      "difficulty_basis": "写真の不足を埋める提案でなく、現在の比較の意味を明示したい暗黙依頼を捉える。",
+      "author_self_check": "場所の具体的変化や建物を実見したふりで補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001135",
+      "authored_hash": "26a9910d9134b60c2313e4450f8f36fedbcf9daf086b5139e18faaee1d8c6086",
+      "topic": "控えで済んだ回覧確認",
+      "purpose": "物理的な紙の経路と確認行為を別に更新",
+      "style": "近隣への短い丁寧体",
+      "relationship": "回覧担当の住民同士",
+      "structure": "順序→不在例外→旧返送予定→別媒体で確認完了→予定不要の通知",
+      "difficulty_basis": "本紙の所在だけで本人の未読を推測せず、控えという別経路の完了を旧予定へ反映する。",
+      "author_self_check": "制度上の本紙署名欄への転記は不明なので実施済みとはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2099214c41f3414d1dd6cdf79e1452db20825fde29b0d0b7d95d53a0fbdcab78",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

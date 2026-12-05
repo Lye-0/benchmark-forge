@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-14.json",
+  "source_evidence_hash": "d43e84fd2b1b438baa1e13b96cb32572ca17f5c795d58e2ae1503398f3ebda8a",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 14,
+    "snapshot": {
+      "index": 14,
+      "score": 0.208,
+      "a": "ja-conversation-mp-000504",
+      "b": "ja-conversation-rs-000639",
+      "kind_a": "minimal_pair",
+      "kind_b": "response_selection",
+      "input_a": "友人二人が意見を違えている。私は片方から「背中を押してほしい」と言われた。決断して動く勇気をくれ、という頼み?友人二人が意見を違えている。私は片方から「肩を持ってほしい」と言われた。決断して動く勇気をくれ、という頼み?",
+      "input_b": "何をしてほしいという頼み?"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-mp-13/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-mp-000504",
+          "original_record_hash": "93af8f5b2811dfb0b16668052d3a08e78553b9e4706cd27c017c3c6d7564e746",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "93af8f5b2811dfb0b16668052d3a08e78553b9e4706cd27c017c3c6d7564e746",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-mp-13/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-mp-000504",
+              "authored_hash": "93af8f5b2811dfb0b16668052d3a08e78553b9e4706cd27c017c3c6d7564e746",
+              "topic": "対立中に頼まれる二種類の支援",
+              "purpose": "励ましと立場の擁護を分ける",
+              "style": "友人からの頼みの確認",
+              "relationship": "二人の友人と相談された本人",
+              "structure": "身体語を使う支援行為の差",
+              "difficulty_basis": "どちらも支援だが、決断を促す働きと対立で支持する働きが異なる。",
+              "author_self_check": "どちらの意見が正しいか、支持すべきかは決めない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-36/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000639",
+          "original_record_hash": "7b44466626a6bec7330130fa81239555e4f0edeabd108ee296f4a799030a2771",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "7b44466626a6bec7330130fa81239555e4f0edeabd108ee296f4a799030a2771",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-36/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000639",
+              "authored_hash": "7b44466626a6bec7330130fa81239555e4f0edeabd108ee296f4a799030a2771",
+              "topic": "今回だけ大目に見てという依頼",
+              "purpose": "寛容を求める範囲と内容を理解する",
+              "style": "遅刻した友人の頼みの説明",
+              "relationship": "待合せをした友人同士",
+              "structure": "今回の許容と今後の規則変更の別",
+              "difficulty_basis": "五分の遅れと今回だけが示され、大目に見るという慣用的な依頼を読む32。",
+              "author_self_check": "依頼の意味を説明するのであって、受け手に必ず許す義務があるとはしない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

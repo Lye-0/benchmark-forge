@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-36",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000691",
+      "authored_hash": "4ec7add15b18e00e9e3fe72d149400500108643b67e9dc53e6ad96dd57b73b30",
+      "topic": "頼み事を言えなかった経緯",
+      "purpose": "同じ未発話を機会喪失と抑制に分ける",
+      "style": "友人の振り返り",
+      "relationship": "先輩に頼みたい友人と聞き手",
+      "structure": "未実行の原因を表す動詞",
+      "difficulty_basis": "両方話していない点を保ちつつ、意欲や忘却の理由は追加しない。",
+      "author_self_check": "先輩への恐怖や拒否予想を未提示の原因にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000692",
+      "authored_hash": "e2bb5d8f756a717ce24ec731f3c61308b6a973b659ea299e2755eb8967ad9bf0",
+      "topic": "問い合わせを一通にまとめる",
+      "purpose": "まとめ方の同義指定でも質問対象を保つ",
+      "style": "施設への問い合わせ文案",
+      "relationship": "利用検討者と施設",
+      "structure": "複数事項の同時照会",
+      "difficulty_basis": "両語はこの場面で一通へまとめる同じ指示となる。",
+      "author_self_check": "窓の安全性や予約成立の条件を勝手に付加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000693",
+      "authored_hash": "5246cedf498dddcc6e78966c86fd10267b0f17181a5b4acc5c072c94dcaabdea",
+      "topic": "一緒にやる対象の省略",
+      "purpose": "共同する人と並行する作業を前の問いで補う",
+      "style": "模型作りの予定確認",
+      "relationship": "本人と友人と先生",
+      "structure": "同伴者の結合と対象作業の同時進行",
+      "difficulty_basis": "人も模型も複数ある共通状況で、直前に問われた軸を使って一緒にの主読みを決める。",
+      "author_self_check": "作者横断点検で旧693の引用者に基づくこちらは684のうちと近いので全面置換。二模型の同時完成や特定の分担は足さない。",
+      "author_revisions": [
+        {
+          "reason": "Author duplicate prevention: old speaker-deixis structure too close to new684",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000693",
+            "original_record_hash": "b90041f9f2ca1e20b50b70b2b86cc7db143c8b019373556e6f3d2689718af4c0",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "b90041f9f2ca1e20b50b70b2b86cc7db143c8b019373556e6f3d2689718af4c0",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000693",
+            "authored_hash": "b90041f9f2ca1e20b50b70b2b86cc7db143c8b019373556e6f3d2689718af4c0",
+            "topic": "議事録で引用されたこちら",
+            "purpose": "記録の読者と発話時の組織側を分ける",
+            "style": "会合記録の担当確認",
+            "relationship": "二社の担当者",
+            "structure": "引用した担当者の所属に基づく組織参照",
+            "difficulty_basis": "単なる現在地ではなく会社側の参照を発話者に結びつける。",
+            "author_self_check": "具体的な記録者や承認者までは作らない。"
+          },
+          "after_hash": "5246cedf498dddcc6e78966c86fd10267b0f17181a5b4acc5c072c94dcaabdea"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000694",
+      "authored_hash": "29a5c9ec87dd73654393ed82a36701d0fe659d364278f61149250fc718a4db20",
+      "topic": "新しさの二つの基準",
+      "purpose": "対象の単なる新旧を基準となる時間軸に結びつける",
+      "style": "物の貸借の確認",
+      "relationship": "ラジオを貸す友人同士",
+      "structure": "取得時点と製造世代の逆転",
+      "difficulty_basis": "二つの公開された順序が反対なので、直前の比較軸を使う。確認を唯一の適切な応答としない。",
+      "author_self_check": "製品の性能や価値を型の新旧だけで決めない。"
+    },
+    {
+      "id": "ja-conversation-mp-000695",
+      "authored_hash": "d11234601883aa34c0f86658ef9c11f2f6a5761075fafc4080387ba8b2892bdd",
+      "topic": "人数の訂正と否定の曖昧さ",
+      "purpose": "一部とゼロの異なる訂正内容を同じ否定文に潰さない",
+      "style": "報告文の編集",
+      "relationship": "報告を書く担当者",
+      "structure": "数量の変更と否定作用域",
+      "difficulty_basis": "Aは質問実施者を残しBはゼロ。どちらも曖昧な書換えを避けるだけで同じ意味としない。",
+      "author_self_check": "質問しなかった原因や人数を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "107a7233ed4b213b4413fdfd3af457432346a0937cedbe8c3b5c6e491f72bf93",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

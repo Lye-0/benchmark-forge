@@ -1,0 +1,27 @@
+{
+  "source_evidence": "reviews/c-crossformat-triage-st-b-02.json",
+  "source_evidence_hash": "8eca5aebba906114c1e2cab3a5fe6408e17aa039f71bd41b8cb7239ed705ec5f",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_b",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "comparisons": [
+      {
+        "st_id": "ja-conversation-st-001516",
+        "st_before_hash": "d133e5f0358558dcc1238422b13104d266d5c9ab38ddc6667cf0fc4fa5fee959",
+        "other_id": "ja-conversation-mp-000404",
+        "other_hash": "763c1838e8ac93d0cc61c3d5cad02121f3dd11f5aa78281d5a42b30799642e2f",
+        "basis": "全入力/評価/参考/metadataを読了。回数と確約の問いの差はあるが、ワンチャンを可能性として説明し保証へ強めない核心が同じ。STを談話切替へ置換。"
+      },
+      {
+        "st_id": "ja-conversation-st-001581",
+        "st_before_hash": "793043c1e18af158a3c3679340c091d2b1b7f9c237b8749c8f134e8769c33233",
+        "other_id": "ja-conversation-mp-000314",
+        "other_hash": "bd37e9eae4864c6caf226720a36be461d45f847bf6ac705aaddd4b73a9ff6758",
+        "basis": "全入力/評価/参考/metadataを読了。直前作業を確定しない追加はあるが主語義の意図しない入眠という判定は同じ。STを物の受渡し直後のお礼短縮へ置換。"
+      }
+    ],
+    "status": "ST replacements pending independent audit_st_a full reread; MP author notified; canonical accepts untouched"
+  }
+}

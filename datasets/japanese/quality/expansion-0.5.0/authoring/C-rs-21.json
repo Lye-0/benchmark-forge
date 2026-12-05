@@ -1,0 +1,203 @@
+{
+  "batch_id": "C-rs-21",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000556",
+      "authored_hash": "bade97fc4920b4b9f61ed1d423239bac02ae73e2b65c7dfdd2b1388615a0689e",
+      "topic": "臨時休業で出鼻をくじかれた報告",
+      "purpose": "身体語を含む慣用句を開始時の失望として読む",
+      "style": "友人の言葉の確認",
+      "relationship": "店へ向かった友人",
+      "structure": "行動開始の妨げを身体の比喩で表す",
+      "difficulty_basis": "休業の張り紙という直接の場面があり語義は導きやすい。鼻の実際の状態を診断する課題ではない。",
+      "author_self_check": "店への怒りや一日全体の失敗まで補わない。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round22: 全候補を出来事の報告の解釈に揃え、誤答だけの骨折診断と病院指示を除く。開始を阻まれた比喩/身体事故/食後評価という段階と語義差を見る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000556",
+            "original_record_hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000556",
+            "authored_hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+            "topic": "臨時休業で出鼻をくじかれた報告",
+            "purpose": "身体語を含む慣用句を開始時の失望として読む",
+            "style": "友人の言葉の確認",
+            "relationship": "店へ向かった友人",
+            "structure": "行動開始の妨げを身体の比喩で表す",
+            "difficulty_basis": "休業の張り紙という直接の場面があり語義は導きやすい。鼻の実際の状態を診断する課題ではない。",
+            "author_self_check": "店への怒りや一日全体の失敗まで補わない。"
+          },
+          "before_hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+          "after_hash": "bade97fc4920b4b9f61ed1d423239bac02ae73e2b65c7dfdd2b1388615a0689e"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000557",
+      "authored_hash": "23050d82a5cf208527fe275f9de2c39819ce12e4db244a43eacf71855c35047b",
+      "topic": "味より座席を優先する店選び",
+      "purpose": "望む行動に必要な施設条件を保って選ぶ",
+      "style": "疲れた相手への実用的返答",
+      "relationship": "一緒に店を選ぶ相手",
+      "structure": "味の非優先と休息場所の優先",
+      "difficulty_basis": "二店の条件と希望が直接公開されるため単純な適合判断。選んだ後の注文条件も消さない。",
+      "author_self_check": "休む医学的効果や混雑・空席数は未提示なので保証しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000558",
+      "authored_hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+      "topic": "左右イヤホンとケースの独立残量表示",
+      "purpose": "表示ラベルと数値を対応させ満充電の対象を限定する",
+      "style": "機器表示の読み方相談",
+      "relationship": "アプリ表示を確認する人",
+      "structure": "三対象の独立した数値と一つの最大値",
+      "difficulty_basis": "表示規則と全数値が直接公開される。最大値を他の対象へ広げずラベルごとに読む直接的な課題。",
+      "author_self_check": "C431と同核の旧版復元と例外保持を全面置換。機種一般の知識を使わず、公開された表示規則に限定する。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000558",
+            "original_record_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000558",
+            "authored_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+            "topic": "本文を戻して追記を保持する方針",
+            "purpose": "版の復元と部分的な保持条件を同時に扱う",
+            "style": "配布文の編集確認",
+            "relationship": "編集を担当する同僚",
+            "structure": "旧版復元に対する明示的な保持例外",
+            "difficulty_basis": "例外保持は明示されるため過度な高難度ではない。全復元という単純処理と、本文/追記の別条件を区別する。",
+            "author_self_check": "共通の開催日変更や未提示の連絡先内容を作らない。"
+          },
+          "before_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+          "after_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+          "reason": "C558/C431を全入力・全候補・全理由・現在metaで比較。旧版へ戻す部分と新規保持の例外を分ける同じ編集骨格で、本文/連絡先への変更は独自目的にならないため全面置換。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000558",
+            "original_record_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000558",
+            "authored_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+            "topic": "左右イヤホンとケースの独立残量表示",
+            "purpose": "表示ラベルと数値を対応させ満充電の対象を限定する",
+            "style": "機器表示の読み方相談",
+            "relationship": "アプリ表示を確認する人",
+            "structure": "三対象の独立した数値と一つの最大値",
+            "difficulty_basis": "表示規則と全数値が直接公開される。最大値を他の対象へ広げずラベルごとに読む直接的な課題。",
+            "author_self_check": "C431と同核の旧版復元と例外保持を全面置換。機種一般の知識を使わず、公開された表示規則に限定する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000558",
+                  "original_record_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000558",
+                  "authored_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+                  "topic": "本文を戻して追記を保持する方針",
+                  "purpose": "版の復元と部分的な保持条件を同時に扱う",
+                  "style": "配布文の編集確認",
+                  "relationship": "編集を担当する同僚",
+                  "structure": "旧版復元に対する明示的な保持例外",
+                  "difficulty_basis": "例外保持は明示されるため過度な高難度ではない。全復元という単純処理と、本文/追記の別条件を区別する。",
+                  "author_self_check": "共通の開催日変更や未提示の連絡先内容を作らない。"
+                },
+                "before_hash": "a4a00b1cf03f3ad9a8a87e00d2088dd9b8763aab53f30a6b3a7cd9f95476609d",
+                "after_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+                "reason": "C558/C431を全入力・全候補・全理由・現在metaで比較。旧版へ戻す部分と新規保持の例外を分ける同じ編集骨格で、本文/連絡先への変更は独自目的にならないため全面置換。"
+              }
+            ]
+          },
+          "before_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+          "after_hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+          "reason": "ケースの100%と左右の独立表示を一文で保持。左右の値全部を繰返すBも妥当だが、Dは問いの誤拡張を解消すればよく、全値説明を隠れ必須にしない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000559",
+      "authored_hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+      "topic": "帰席時刻不明の電話取次ぎ",
+      "purpose": "未確認の時刻を埋めず可能な対応を伝える",
+      "style": "電話応対の丁寧語",
+      "relationship": "取引先と電話を受けた人",
+      "structure": "担当者不在と伝言を預かる自身の可能行為",
+      "difficulty_basis": "不明点と可能対応が明示されるため直接的。敬語を使う全候補でも内容の忠実性で判断する。",
+      "author_self_check": "折返しを保証せず、伝言を受けた完了報告にも変えない。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000559",
+            "original_record_hash": "70f8acfcfc426ce5c27c1ced727bc73534840f5f619beddbf6e151cfce9ca9b3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000559",
+            "authored_hash": "70f8acfcfc426ce5c27c1ced727bc73534840f5f619beddbf6e151cfce9ca9b3",
+            "topic": "帰席時刻不明の電話取次ぎ",
+            "purpose": "未確認の時刻を埋めず可能な対応を伝える",
+            "style": "電話応対の丁寧語",
+            "relationship": "取引先と電話を受けた人",
+            "structure": "担当者不在と伝言を預かる自身の可能行為",
+            "difficulty_basis": "不明点と可能対応が明示されるため直接的。敬語を使う全候補でも内容の忠実性で判断する。",
+            "author_self_check": "折返しを保証せず、伝言を受けた完了報告にも変えない。"
+          },
+          "before_hash": "70f8acfcfc426ce5c27c1ced727bc73534840f5f619beddbf6e151cfce9ca9b3",
+          "after_hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+          "reason": "正答だけが長い慣用敬語の組合せになっていた。Dは時刻未確認と受領可を平易な丁寧語で示し、長いCの電話応対も妥当な別方針に残す。必要な二条件は削らない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000560",
+      "authored_hash": "6472b68240e8e35749c22f1887230d470cd75e8b4007c16d3ffe603cb27e8867",
+      "topic": "退去後の鍵返却で生まれる実感",
+      "purpose": "生活の区切りを後悔や感情の消失に固定しない",
+      "style": "落ち着いた雑談",
+      "relationship": "住まいを移った相手",
+      "structure": "手続きの完了と感情の時間差",
+      "difficulty_basis": "出来事と本人の実感は直接示される。寂しい/嬉しいの唯一感情や新居への評価を必要としない。",
+      "author_self_check": "長い共感だけを満点にせず短い反映Cも認める。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round22: 全候補を鍵を返した本人の感覚の反映に揃える。転居を戻す助言や思い出全消去という極端な主張を除き、区切りの実感/後悔/感情整理完了という解釈差にする。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000560",
+            "original_record_hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000560",
+            "authored_hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+            "topic": "退去後の鍵返却で生まれる実感",
+            "purpose": "生活の区切りを後悔や感情の消失に固定しない",
+            "style": "落ち着いた雑談",
+            "relationship": "住まいを移った相手",
+            "structure": "手続きの完了と感情の時間差",
+            "difficulty_basis": "出来事と本人の実感は直接示される。寂しい/嬉しいの唯一感情や新居への評価を必要としない。",
+            "author_self_check": "長い共感だけを満点にせず短い反映Cも認める。"
+          },
+          "before_hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+          "after_hash": "6472b68240e8e35749c22f1887230d470cd75e8b4007c16d3ffe603cb27e8867"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "75ccbb84f795c253ff037a66aae4c5c94f2ae13958c96256fc59c465af88f59d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

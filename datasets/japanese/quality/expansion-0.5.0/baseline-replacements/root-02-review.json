@@ -1,0 +1,108 @@
+{
+  "reviewer": "Multiple independent reviewers; see per-record identity",
+  "reviewer_model": "See per-record model",
+  "final_records": [
+    {
+      "id": "ja-extended-response_selection-000033",
+      "reviewed_hash": "69f0a4fe2acd8dbcd7bc4195aa9de85f478a40ef8e65ca2601ea1f0c320d2757",
+      "judgment": "accept",
+      "basis": "修正版の全公開欄/全候補/全点数理由/current metaを独立全文再読。Aのご挨拶の見立てとDのかばんの約束という擬人的軽口の両方を適切な返しとして許容し、真の内心や給餌義務の確定とはしない。B接近先の反転とC未実行の摂食は.25で、軽い語尾でも意味が異なる。笑記号だけで正解を選べない修正も確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-extended-response_selection-000033",
+          "reviewed_hash": "a11b350fb67ecb5c44ed9fbc3c3dd6a4c55224f88e11421ac26dc86e7844a656",
+          "judgment": "revise",
+          "basis": "全公開欄/全配点理由/current authoring全文実読。犬の接近先/おやつ不存在を保持するA、嫌悪の確定B/食べた創作Cの区別は妥当。ただDは軽口の公開文脈で犬との擬人的な約束という冗談として自然に成立し、実際の義務を作るとだけ読む採点は狭い。Aだけ笑記号という表面差も点検したい。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.d / input.options",
+              "proposal": "Dの擬人的約束の軽口を自然な別解1として認めるか、明確な出来事の反転『かばんには見向きもしないで、あなたに一直線だったんだね笑。』等へ変更し.25。後者なら理由/metaも更新。B/Cの軽い調子も自然に揃え、笑記号を正答だけに置かない。"
+            }
+          ]
+        }
+      ],
+      "reviewer": "audit_mp (independent AI)",
+      "reviewer_model": "GPT-6-astra (medium)"
+    },
+    {
+      "id": "ja-extended-response_selection-000061",
+      "reviewed_hash": "5e4405c02ec80c2f6810ddaf9b327193cad194c6b9b9f3a82b835c8df0dc49c8",
+      "judgment": "accept",
+      "basis": "修正版の全公開欄/全候補/全点数理由/current metaを独立全文再読。目立たず支えたことと他の協力者の存在が公開される現版に即した32の再見積りを支持。Aは他者の貢献を否定しない語義説明、B/C/Dの唯一化/表の主役化/貢献不明化は中心誤りとして.25。旧敬語簡明化から別の意味判断へ置換済み。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-extended-response_selection-000061",
+          "reviewed_hash": "a2d9d5f6d73fe8715e5498c7e9b469834ba0d466f8ab7f7b277e9ca269d924e3",
+          "judgment": "revise",
+          "basis": "全公開欄/全配点理由/current authoring全文実読。影の立役者は目立たない重要な貢献者で、唯一性や他者の無貢献を含まないAが妥当。B唯一化/C表の主役/D貢献不明は中心意味の改変.25。全候補同じ意味説明。公開前提が目立たず支えた/他にも協力者ありと明示しており、44は支援に比べ高めで32を提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposal": 32,
+              "basis": "前提と問いが語の主な構成要素を既に示し、低い解釈負荷。現在版の支援をdifficulty_basisへ反映。"
+            }
+          ]
+        }
+      ],
+      "reviewer": "audit_mp (independent AI)",
+      "reviewer_model": "GPT-6-astra (medium)"
+    }
+  ],
+  "review_history": [
+    {
+      "batch_id": "baseline-root-replacement-02",
+      "author": "root (AI)",
+      "reviewer": "audit_mp (independent AI)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "human_reviewed": 0,
+      "scope": "Both current records with all input/options/scores/reasons and current authoring metadata fully read; no corpus writes or calibration claim.",
+      "final_records": [
+        {
+          "id": "ja-extended-response_selection-000033",
+          "reviewed_hash": "69f0a4fe2acd8dbcd7bc4195aa9de85f478a40ef8e65ca2601ea1f0c320d2757",
+          "judgment": "accept",
+          "basis": "修正版の全公開欄/全候補/全点数理由/current metaを独立全文再読。Aのご挨拶の見立てとDのかばんの約束という擬人的軽口の両方を適切な返しとして許容し、真の内心や給餌義務の確定とはしない。B接近先の反転とC未実行の摂食は.25で、軽い語尾でも意味が異なる。笑記号だけで正解を選べない修正も確認。",
+          "issues": [],
+          "review_history": [
+            {
+              "id": "ja-extended-response_selection-000033",
+              "reviewed_hash": "a11b350fb67ecb5c44ed9fbc3c3dd6a4c55224f88e11421ac26dc86e7844a656",
+              "judgment": "revise",
+              "basis": "全公開欄/全配点理由/current authoring全文実読。犬の接近先/おやつ不存在を保持するA、嫌悪の確定B/食べた創作Cの区別は妥当。ただDは軽口の公開文脈で犬との擬人的な約束という冗談として自然に成立し、実際の義務を作るとだけ読む採点は狭い。Aだけ笑記号という表面差も点検したい。",
+              "issues": [
+                {
+                  "field": "evaluation.option_scores.d / input.options",
+                  "proposal": "Dの擬人的約束の軽口を自然な別解1として認めるか、明確な出来事の反転『かばんには見向きもしないで、あなたに一直線だったんだね笑。』等へ変更し.25。後者なら理由/metaも更新。B/Cの軽い調子も自然に揃え、笑記号を正答だけに置かない。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ja-extended-response_selection-000061",
+          "reviewed_hash": "5e4405c02ec80c2f6810ddaf9b327193cad194c6b9b9f3a82b835c8df0dc49c8",
+          "judgment": "accept",
+          "basis": "修正版の全公開欄/全候補/全点数理由/current metaを独立全文再読。目立たず支えたことと他の協力者の存在が公開される現版に即した32の再見積りを支持。Aは他者の貢献を否定しない語義説明、B/C/Dの唯一化/表の主役化/貢献不明化は中心誤りとして.25。旧敬語簡明化から別の意味判断へ置換済み。",
+          "issues": [],
+          "review_history": [
+            {
+              "id": "ja-extended-response_selection-000061",
+              "reviewed_hash": "a2d9d5f6d73fe8715e5498c7e9b469834ba0d466f8ab7f7b277e9ca269d924e3",
+              "judgment": "revise",
+              "basis": "全公開欄/全配点理由/current authoring全文実読。影の立役者は目立たない重要な貢献者で、唯一性や他者の無貢献を含まないAが妥当。B唯一化/C表の主役/D貢献不明は中心意味の改変.25。全候補同じ意味説明。公開前提が目立たず支えた/他にも協力者ありと明示しており、44は支援に比べ高めで32を提案。",
+              "issues": [
+                {
+                  "field": "target_difficulty",
+                  "proposal": 32,
+                  "basis": "前提と問いが語の主な構成要素を既に示し、低い解釈負荷。現在版の支援をdifficulty_basisへ反映。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

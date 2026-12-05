@@ -1,0 +1,102 @@
+{
+  "batch_id": "C-mp-16",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全10件両case/全参考/contrast/全現在meta独立全文読了、実測なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000526",
+      "reviewed_hash": "5a4d09c1ae3139b20247c03c28964b26e195c4f07abd40436b6442456899824b",
+      "judgment": "accept",
+      "basis": "いっそは思い切る転換、せめては最低希望として一泊の意味づけが変わる。元日数や中止決定を作らず、短縮幅を数字で断定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000527",
+      "reviewed_hash": "f541b12d65a24a37495e13b2cb7de9036ff51dc9e0d6e3703babd359d8ced58f",
+      "judgment": "accept",
+      "basis": "修正版全欄再読。回想と現在の発見的タを許容し、過去時点の一意判定を除去。遊びより他を優先すべき判断という主内容の維持をsameの根拠とし、行動の未確定だけで関係を決めていない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000527",
+          "reviewed_hash": "40edf16e2fcc4b087a3576735875ef5c35923343250dd66e149063f97674d823",
+          "judgment": "revise",
+          "basis": "Aの規範判断から現在遊んでいるとは言えない設計は適切。Bのじゃなかったは過去場面の回想だけでなく、今気づいた「そうだ、遊んでいる場合じゃなかった」という発見・想起にも自然。過去場面に固定すると現状への気づきを排除する。",
+          "issues": [
+            "Aの規範判断から現在遊んでいるとは言えない設計は適切。Bのじゃなかったは過去場面の回想だけでなく、今気づいた「そうだ、遊んでいる場合じゃなかった」という発見・想起にも自然。過去場面に固定すると現状への気づきを排除する。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.cases.b.expected_intent": "過去場面への振り返りと、今の優先事項を思い出す発見的なタの両読みを許す。いずれも過去/現在の遊び実行は文だけで必須にしない。",
+            "evaluation.cases.b.reference_answers": "「過去を振り返る場合も、今になって遊ぶ場合ではないと気づいた場合もあるね。実際に今遊んでいるかはそれだけでは分からないよ。」等を追加。",
+            "evaluation.contrast": "different_intentの根拠を時間の一意反転でなく判断の提示/振り返り・気づきの違いへ再考、metaも更新。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000528",
+      "reviewed_hash": "5791b06d32ee45fce1ef22617cfd0fabd48180905aabb0fe54ec1524f6b0de93",
+      "judgment": "accept",
+      "basis": "待ち遠しい/待ちくたびれたの期待と疲労差はあるが、両側で早く読みたいへの同調が自然。Bに追加の共感を必須にせず作者への怒りも作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000529",
+      "reviewed_hash": "2ae78778eb01e00f1ccc1e2f2404fe47aac15d080470a284255278b0629a9c34",
+      "judgment": "accept",
+      "basis": "スロープの到達点で階段回避の根拠が変わる。観察した経路の報告と全経路不存在/設備の万能適合を分け、未提示の身体属性を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000530",
+      "reviewed_hash": "395d6283130180f3700d61d1b01bb6a3a05f6a70d086832f3611b7318d647df0",
+      "judgment": "accept",
+      "basis": "満席への配慮語の差は予約不可という主内容を変えない。明日の営業やキャンセル発生を固定せず低難度の同意図として整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000531",
+      "reviewed_hash": "f04aec1b16161ca6471faef816df8e4e0dc7c66dc1c7990d287b0353e94f3742",
+      "judgment": "accept",
+      "basis": "はの目的語/主語補完の主読みと留保を許し、私が明示されるBとの違いを保持。Aの相手側記憶の対象を祖父へ勝手に固定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000532",
+      "reviewed_hash": "bb6ee9043865e6e25a9546753f84a7a1c9a4a99a86c4baff004ce8fff740e13a",
+      "judgment": "accept",
+      "basis": "飼育という語彙が比喩の魚と重なっても、評価対象は生き生きした様子。既知の飼育得意を否定せず、比喩と背景の事実を分ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000533",
+      "reviewed_hash": "76bb1448825147d22ea9e197e28bfc664c407bbcbbd21294b662a075b6bb9565",
+      "judgment": "accept",
+      "basis": "全員の範囲撤回と来てという依頼撤回の違いを読む。いずれも実際来訪者ゼロや将来の手伝い不要と同義にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000534",
+      "reviewed_hash": "9ba1c54b88ec9a8a2eee699ae17300bc19764c4f4559ee08e09098b396bc346e",
+      "judgment": "accept",
+      "basis": "共同作業中の不足は協力を促し得るが買い出し命令へ固定しない。充足側では次作業への含みを認め、追加要求へ反転しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000535",
+      "reviewed_hash": "714bb6f46b3db55d45f29280c09ba361c77caf0747a6f035e118d42d615b96f7",
+      "judgment": "accept",
+      "basis": "三時間の会話という文脈が時間経過への没頭の読みを支える。別の予定や遅刻を作らず、自然な楽しさの含みも排除しない。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "0c40237fb6cb814ba152d3e72ed5ca2a2369a169dbc398f88e263e7340adad67",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

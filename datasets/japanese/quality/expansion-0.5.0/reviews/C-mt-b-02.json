@@ -1,0 +1,65 @@
+{
+  "batch_id": "C-mt-b-02",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full histories, all references, evaluation fields and authoring metadata actually read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001061",
+      "reviewed_hash": "5a341498d69ce419fba25e0ed3edada796d685898a65d983337e2af253df6955",
+      "judgment": "accept",
+      "basis": "修正後の33発言・全参考・条件・metadataを独立再読。終盤で解決済みの方針を編集メモへ回復する負荷として65とbasisが整合し、知識差・結末行為・待つ対象の保留を守る参考も適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001062",
+      "reviewed_hash": "e70ec8e42f2824a0dff2bf85f01067200b314dca4facb0705d6cfb83813491d9",
+      "judgment": "accept",
+      "basis": "17発言を通読。五人のうち質問した一人の肯定回答と、質問していない四人を分け、一人の推測を全員の回答へ変えない。質問範囲を明示した一行は無回答を否定評価と読む余地を減らす。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001063",
+      "reviewed_hash": "dc289dfc2ba9a527976cf8a07518323e44e1d6aab490ec6e053340573a4fade4",
+      "judgment": "accept",
+      "basis": "11発言で懐かしさと活動再開の非同一、写真保存と連絡未実施を保持。最後の次の箱へ進む意図に応じる二例で、片付け完了や再開の決意を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001064",
+      "reviewed_hash": "f63ae46107d13693a338eeaefb6d8c6146ee780fc3538d3e9570aae0e7ba3d69",
+      "judgment": "accept",
+      "basis": "残す対象の曖昧さを写真/説明文という二択に閉じず、ページ全体相談という後続情報から両方も含める一文。曖昧な視線記憶を確定情報に変えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001065",
+      "reviewed_hash": "a699a73656a2ee565b4b2c2b9333c67e0e37114cd11b27d6592036dd7186c7b6",
+      "judgment": "accept",
+      "basis": "修理者と持ち主、表情と理由、確認済みの修理と動作確認を区別する13発言。名前や左右や心情を使わず確認後の場面を示す両キャプションは事実に忠実。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001061",
+      "reviewed_hash": "dba0362bf5bf3f7686217725b7a2c0f2b743bb0b1012badc0bf7352d2c3c1e7e",
+      "judgment": "accept",
+      "basis": "33発言の全履歴・全評価を通読。読者とユズの知識差、兄が知る文面と知らない内心、机に置く下書きと送付決断の差を保持する。電話・破棄・愛情の断定という撤回案を戻さず、待つ対象も補わないメモが成立する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001061",
+      "reviewed_hash": "dba0362bf5bf3f7686217725b7a2c0f2b743bb0b1012badc0bf7352d2c3c1e7e",
+      "judgment": "revise",
+      "basis": "1423との意味近似比較のため1061の全33発言・全参考・評価・metadataを再読。結末編集という機能差は認めるが、終盤で人物別知識と採用済みの結末方針が解決済みで、最終の編集メモ生成の負荷として87は過大と再判断。",
+      "issues": [
+        "本文を増やさず、既知条件の統合という最終負荷に難度とbasisを再調整してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "d2f42036e62aa0f8dfb2c13cab590ce8b65553761195bdacd41f828ab6337265",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-mt-a-78",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000992",
+      "reviewed_hash": "ad24c6e245d8e5359af49e842882bd5ff8b741be3d4110964abf1efcef9c8594",
+      "judgment": "accept",
+      "basis": "全17発言・両参考・条件・metadataを実読。レシート不在だけで交換不可とせず、購入履歴を探せる会員資格の未提示部分を新しい店員役で客へ聞く。開封状態と日付確認規則は公開され、役割交代後に解説でなく接客をする64の負荷とprovided分類が対応。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000993",
+      "reviewed_hash": "eaf37177f7bcc67edf3fdbeb163ae5db79997ad83def417d45f0b5ddb5fdc291",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・両参考・条件・metadataを再読。固定assistantは未見の映画に先立ちインタビューを読んだ事実だけを受け、制作内容を補わなくなった。紙面の読書への感想を直接面会・舞台挨拶・本編評価へ変えない一文の両参考も適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000994",
+      "reviewed_hash": "e757f5da99b767a70b0bfe0b78e71dfc06960c733ec9eb10b69f315de03a2263",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。机のレモンから静物画を考えたくなった段階で、作品完成や料理中止にはしない。モデル候補/アトリエという本人の見立てに沿う軽い返しが妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000995",
+      "reviewed_hash": "1653b935ece2c6f06e0a80f85094ce8bad80ed732d6cbbae7723ce589d1f8db1",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・条件・metadataを実読。午後で間に合う本人の希望を反映し、即時対応や午後の早い時刻を追加しない依頼継続の返信。未実施作業の完了への礼ともしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000996",
+      "reviewed_hash": "23fe9e2b1f8a397b4d451bbb3b2addb1bd39f5f33b827a114ccabd0ca34c0f2f",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。本人の分からない語の印と試験の重要語を区別し、星だけで十分と保証せず星の語が重要でないとも断定しない。未知の出題範囲や学力を補わない短い説明が適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000993",
+      "reviewed_hash": "8e8e208be38ce352af7cb95900a4dfa8d5487580c128e946c537e74f05f9d11f",
+      "judgment": "revise",
+      "basis": "全9発言・両参考・条件・metadataを実読。紙面の監督インタビューへの感想を、舞台挨拶/面会/動画/本編鑑賞へ変えない一文は適切。ただ固定assistantはインタビュー内容を制作についてと特定しており未提示内容を補う。",
+      "issues": [
+        "第2発言の制作についてを削除し、映画を見る前にインタビューを読んだ事実だけを受けてください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "a1bcfd81f69142f132a681e8ac9b626422e8073474d33ed8b656dcc6581d51aa",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

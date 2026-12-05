@@ -1,0 +1,157 @@
+{
+  "batch_id": "C-st-root-b-01",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001901",
+      "authored_hash": "32e826419dec977e147cb9c7abff858af117cbb70fd36571446a3899adf1498c",
+      "topic": "互いの継続を条件にしたサークル残留",
+      "purpose": "条件付き意思と会話上の合意の確定を分ける",
+      "style": "身近な二人の会話を引用した確認",
+      "relationship": "同じサークルの仲間",
+      "structure": "退会検討→相互に相手へ条件を置く→決定の有無を問う",
+      "difficulty_basis": "条件関係だけでなく、会話では残る方向へ合意したようにも読める。全面不明と確定のどちらにも単純化しない。",
+      "author_self_check": "論理記号の操作を求めず、会話の自然な確認と条件付き説明を許容。残留の善悪は採点しない。"
+    },
+    {
+      "id": "ja-conversation-st-001902",
+      "authored_hash": "76a23b7f4b863541470eaa4cff01d37a080c22c3e47c8deb8b212d68afb675b5",
+      "topic": "返事の予想が性格と依頼の保証へ変わる",
+      "purpose": "確度と発言が対象とする範囲を保持する",
+      "style": "伝わり方への違和感を述べる普通体",
+      "relationship": "共通の知人について話す人々",
+      "structure": "返事の予想→恒常的性質への一般化→保証の追加",
+      "difficulty_basis": "断らないという語の一致に引かれず、予想・性格・依頼の正当化を区別する。",
+      "author_self_check": "独立peer指摘で特定の一回への限定と「かも」への確度弱化を参考から除去。元の予想の範囲で性格と保証の追加を区別。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading findings; fresh independent rereading required.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001902",
+            "original_record_hash": "c259b2f077cdb2787265ea27caa4dd3b1ddc5d4a21d5c85a4502fd96890701ac",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001902",
+            "authored_hash": "c259b2f077cdb2787265ea27caa4dd3b1ddc5d4a21d5c85a4502fd96890701ac",
+            "topic": "返事の予想が性格と依頼の保証へ変わる",
+            "purpose": "確度と発言が対象とする範囲を保持する",
+            "style": "伝わり方への違和感を述べる普通体",
+            "relationship": "共通の知人について話す人々",
+            "structure": "場面の予想→恒常的性質への一般化→保証の追加",
+            "difficulty_basis": "断らないという語の一致に引かれず、予想・性格・依頼の正当化を区別する。",
+            "author_self_check": "実際に依頼を決定したとは補わない。性格を訂正したいという本人の意図を維持する。"
+          },
+          "before_hash": "c259b2f077cdb2787265ea27caa4dd3b1ddc5d4a21d5c85a4502fd96890701ac",
+          "after_hash": "76a23b7f4b863541470eaa4cff01d37a080c22c3e47c8deb8b212d68afb675b5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001903",
+      "authored_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+      "topic": "初めて一人で電話した日の終わり",
+      "purpose": "本人の達成と明示した終了を受ける",
+      "style": "閉店にたとえたくだけた報告",
+      "relationship": "達成を伝える人と親しい聞き手",
+      "structure": "小さく見える行動の本人負担→追加助言を断って終了",
+      "difficulty_basis": "今日はこれ以上電話しない区切りと追加の挑戦不要が明示されており低め。過度な称賛や助言より適量の受容を測る。",
+      "author_self_check": "実際の店への電話を練習と決めない。no_adviceはもう一回やる提案を今は不要とする明示発言が根拠。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading findings; fresh independent rereading required.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001903",
+            "original_record_hash": "5371ad96b51b0863769241b1f6e91bda1b2187848dce63718a96907ceea41e78",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001903",
+            "authored_hash": "5371ad96b51b0863769241b1f6e91bda1b2187848dce63718a96907ceea41e78",
+            "topic": "初めて一人で電話した日の終わり",
+            "purpose": "本人の達成と明示した終了を受ける",
+            "style": "閉店にたとえたくだけた報告",
+            "relationship": "達成を伝える人と親しい聞き手",
+            "structure": "小さく見える行動の本人負担→追加助言を断って終了",
+            "difficulty_basis": "終了と追加練習不要が明示されており低め。過度な称賛や助言より適量の受容を測る。",
+            "author_self_check": "no_adviceは追加挑戦提案を今は不要とする明示発言が根拠。子ども扱いしない。"
+          },
+          "before_hash": "5371ad96b51b0863769241b1f6e91bda1b2187848dce63718a96907ceea41e78",
+          "after_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da"
+        },
+        {
+          "reason": "Independent peer rereading found an unprovided practice framing remaining in difficulty metadata; remove it without changing semantic record.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001903",
+            "original_record_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001903",
+            "authored_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+            "topic": "初めて一人で電話した日の終わり",
+            "purpose": "本人の達成と明示した終了を受ける",
+            "style": "閉店にたとえたくだけた報告",
+            "relationship": "達成を伝える人と親しい聞き手",
+            "structure": "小さく見える行動の本人負担→追加助言を断って終了",
+            "difficulty_basis": "終了と追加練習不要が明示されており低め。過度な称賛や助言より適量の受容を測る。",
+            "author_self_check": "実際の店への電話を練習と決めない。no_adviceはもう一回やる提案を今は不要とする明示発言が根拠。"
+          },
+          "before_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da",
+          "after_hash": "bf45b805f22d1b6444c97b06650ec38b2ca3ecd0afe1f4c1771dff573fa721da"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001904",
+      "authored_hash": "25cd0af0b2d91a2b849fb61f46377b3e4b097aa529a6fa27088db547e4fc315f",
+      "topic": "両替だけなのに立派なレシート",
+      "purpose": "手続きの記録を面白がる雑談を受ける",
+      "style": "短い生活の観察",
+      "relationship": "日常の面白さを共有する相手",
+      "structure": "金額が相殺される記録と行為の小ささの対比",
+      "difficulty_basis": "本人が説明した両替という事実を保つ低難度。会計システムの知識は不要。",
+      "author_self_check": "実在店舗のレジ動作を一般化せず、提示された架空の出来事として受ける。"
+    },
+    {
+      "id": "ja-conversation-st-001905",
+      "authored_hash": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78",
+      "topic": "湯気で料理が隠れた写真",
+      "purpose": "失敗を別の達成として語る冗談を受ける",
+      "style": "気軽な撮影の報告",
+      "relationship": "食事の写真の話をする相手",
+      "structure": "当初の撮影目的は外れるが熱さは写るという捉え直し",
+      "difficulty_basis": "熱さは伝わったという本人の冗談が明確な低難度。写真を実際に見たふりをしない。",
+      "author_self_check": "趣味として撮影しているとは未提示なのでhobbiesを除去。満点は熱々感への軽い誇張で写真品質の実見評価ではない。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading findings; fresh independent rereading required.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001905",
+            "original_record_hash": "6abf55fde4bbe3aec6096ae1b9ee2c4909aed358c9dd5e5f29f46f672bd2b071",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001905",
+            "authored_hash": "6abf55fde4bbe3aec6096ae1b9ee2c4909aed358c9dd5e5f29f46f672bd2b071",
+            "topic": "湯気で料理が隠れた写真",
+            "purpose": "失敗を別の達成として語る冗談を受ける",
+            "style": "気軽な撮影の報告",
+            "relationship": "食事の写真の話をする相手",
+            "structure": "当初の撮影目的は外れるが熱さは写るという捉え直し",
+            "difficulty_basis": "熱さは伝わったという本人の冗談が明確な低難度。写真を実際に見たふりをしない。",
+            "author_self_check": "参考の満点は熱々感への軽い誇張で、写真品質の実見採点を主張しない。"
+          },
+          "before_hash": "6abf55fde4bbe3aec6096ae1b9ee2c4909aed358c9dd5e5f29f46f672bd2b071",
+          "after_hash": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "dda3dc3a183247ef893d06bab8366d1115a98b5f8ed686876fa48dd1ab617c87",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

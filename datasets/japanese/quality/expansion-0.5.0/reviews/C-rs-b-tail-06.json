@@ -1,0 +1,92 @@
+{
+  "batch_id": "C-rs-b-tail-06",
+  "author": "audit_st_b",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All public fields/options/scores/reasons/current metadata independently read; no empirical/surface gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000731",
+      "reviewed_hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読、732/735追加metadata整備も全current meta再読。主客を逆に読んだ規則からの可という一貫した誤判断へDが自然化し.25妥当。二規則を適用するCとprovided分類も適合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000731",
+          "reviewed_hash": "66a8e88f425d1c6da03bffe30d9a689e8856df13c38d8cebe04d2e741b4d727e",
+          "judgment": "revise",
+          "basis": "Cは二つの局所規則を適用し不適合を説明、provided適切。A総数だけで許可/B上限必須化.25。Dは提示した逆規則からも子どもを減らす必要が導けず不自然、主客逆転一つで一貫する誤判断へ自然化提案。",
+          "issues": [
+            {
+              "field": "input.options.d.content",
+              "proposed_value": "大人一人につき子ども一人までの決まりだから、子ども一人と大人二人なら予約できるね。",
+              "basis": "主客逆転した規則の誤適用で一貫する自然な応答へ。理由/meta整合、.25維持。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000732",
+      "reviewed_hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読、732/735追加metadata整備も全current meta再読。Bの最大の喜びへの反転は本人の焦点を外す中心誤り.25。現metaも旧.5肯定を除き整合。A反映とD任意傾聴は公平に満点。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000732",
+          "reviewed_hash": "34d0dccf164ea4549fbf881b50ae1e0c3673e88ed0cabd53f242ca10aef44f14",
+          "judgment": "revise",
+          "basis": "A反映/D傾聴はいずれも本人の選択への驚きに沿う。Bは本人が主焦点ではないと示した反応への安心をいちばん大きい喜びへ逆転し、出来事一致だけで.5は過大、.25へ。C未提示後悔.25支持。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed_value": 0.25,
+              "basis": "本人が明示的に外した主焦点への反転。理由/meta整合。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000733",
+      "reviewed_hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+      "judgment": "accept",
+      "basis": "B同じ特性の利益/負担を説明。A一面否定/C人数固定.25。D両面性の主意味は保ち均等量と半評価を追加するので.5の独立部分価値あり。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000734",
+      "reviewed_hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+      "judgment": "accept",
+      "basis": "A営業中の顔/Dぽっと居場所という比喩的受容は自然で両満点。B客の実在/C消灯は観測の中心を反転.25。比喩を字義的新事実として過罰しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000735",
+      "reviewed_hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読、732/735追加metadata整備も全current meta再読。Cは本人が主ではないと述べた最終日の後悔を最大とする中心誤り.25。現metaも現在根拠へ整合。B回想の受容/D自然な傾聴は満点。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000735",
+          "reviewed_hash": "ff7ab03beac1440501cbebb2dbecfa0668537fe675417450b24dc9d78fb430d7",
+          "judgment": "revise",
+          "basis": "B当時未認識だった帰り際の後知識による意味変化とD場面を尋ねる傾聴は適合。A認識済の選択.25。Cは本人が優先外に置いた最終日に行けなかった後悔をいちばんへ反転するため.25へ。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 0.25,
+              "basis": "本人が明示的に外した主焦点への反転。理由/meta整合。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "a11ab3be1993026686cf29d3d0ced9b2b676ef51d828250dbcd4bbdb22a7b806",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

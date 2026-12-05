@@ -1,0 +1,73 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-58.json",
+  "source_evidence_hash": "57a82f1e32773dd962d020a0d320717baefd34bab65cd35f3694ede6b5ca3d8e",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 58,
+    "snapshot": {
+      "index": 58,
+      "score": 0.141,
+      "a": "ja-conversation-rs-000623",
+      "b": "ja-conversation-st-001755",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "短い確認のメッセージを作って。",
+      "input_b": "「ありがとう」を一度も使わずに、お礼のメッセージを書いてみたい。友達が重い荷物を駅まで運んでくれた。照れくさいので、短く一文で。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-33/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000623",
+          "original_record_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-33/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000623",
+              "authored_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b",
+              "topic": "変更後の集合場所の念押し",
+              "purpose": "現在有効な場所を自然に再確認する",
+              "style": "友人への短い確認文",
+              "relationship": "待合せをする友人同士",
+              "structure": "旧案内と新案内の更新",
+              "difficulty_basis": "東口から西口への変更が直接提示される35。丁寧さの差でなく現在の場所を確認する内容で選ぶ。",
+              "author_self_check": "念押しだから友人を疑っていると内心を付け足さない。A/Dの語尾差で不要な優劣を付けない。",
+              "_historical_revision_count_not_current_fields": 1
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-16/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001755",
+          "original_record_hash": "fdf10fc6148db393810e37c291bd4c725150c66f280246c58c9d8f5a058e6287",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "fdf10fc6148db393810e37c291bd4c725150c66f280246c58c9d8f5a058e6287",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-16/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001755",
+              "authored_hash": "fdf10fc6148db393810e37c291bd4c725150c66f280246c58c9d8f5a058e6287",
+              "topic": "語を指定しない感謝の伝達",
+              "purpose": "特定語なしで謝意を伝える",
+              "style": "親しい短文依頼",
+              "relationship": "荷物を運んでもらった友人",
+              "structure": "定型感謝語を避けても助力の受領を示す",
+              "difficulty_basis": "禁止語・一文・事実が明示された低中難度。",
+              "author_self_check": "荷物の中身や運んだ距離は作らない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

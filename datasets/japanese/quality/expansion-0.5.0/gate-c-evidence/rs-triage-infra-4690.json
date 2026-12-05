@@ -1,0 +1,402 @@
+{
+  "source_evidence": "rs-triage-infra-4690.json",
+  "source_evidence_hash": "13c4458663ac8ebe0466597a97cafabb819321dcb732d16e488ed2def4662717",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "infra_10k",
+    "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+    "human_reviewed": 0,
+    "source": "lexical-triage.json records_scanned4690; same-format pairs",
+    "scope": "Each logged pair: complete current context/messages, all options, scores/reasons, and available authoring metadata actually read. Legacy metadata unavailable is retained as limitation.",
+    "limitations": [
+      "Pair-specific semantic comparison, not exhaustive duplicate clearance.",
+      "No human or empirical scoring calibration."
+    ],
+    "pairs": [
+      {
+        "index": 43,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000213",
+            "hash": "9986f8b2bed02d83926bce59512860d27cdf05a15e1bd9c125e2d20e08ab57af"
+          },
+          {
+            "id": "ja-extended-response_selection-000063",
+            "hash": "36c174c1caee4a6afe06c1fff2d2b93ee6451fb770657e46ead6b0f525685e6e"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。213は閲覧で状態が変わらないことと交換による変更という二操作の定義を積木の例で対照し、誤答は同一視/同語反復/不要な現物提出。legacy063は倉庫比喩で理解できなかった相手へキャッシュの一時的再利用を日常例で説明し、誤答は抽象語維持/拒否済み比喩/永久記憶への改変。小さい例という表面は共通だが対比の核と誤答が異なる。",
+        "issues": []
+      },
+      {
+        "index": 46,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000379",
+            "hash": "ed80ddc69f0026a317523fdb1833d00e4b2f08d34a7a5437d030dfac62b64578"
+          },
+          {
+            "id": "ja-conversation-rs-000546",
+            "hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。379は初回取引先への資料受領と未読/未承認を分け、未実施の了承・過剰な不確実さ・品質保証を誤答にする。現546はサークル初参加者へ筆記具だけの持参を柔らかく案内し、正装追加/持参不要を誤答にする。文体要望は共通でも対象行為と失敗の核心は異なる。現546はtriage生成後の現稿で比較。",
+        "issues": []
+      },
+      {
+        "index": 47,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000323",
+            "hash": "5f89d0e3794c957d9de3c3758e1eb86e5bb68ee558e93dbbba898a6f7bff7e0e"
+          },
+          {
+            "id": "ja-conversation-rs-000375",
+            "hash": "e3af6c083e2a7993fd5e664bb1c9a7f8ffcd305f063f4dd98ec3d44d6c7e4bbb"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。323は検討中から予定への短縮で迷っている人が対象から外れることを理由に部分的不同意、誤答は同一視/予定者全排除/長さだけ反論。375は一担当分の回答済みという限定命題を全体へ拡張せず、別担当の未回答も捏造しない。対象範囲という一般能力は共通だが案内の対象設計と実績報告の量化で判断構造が異なる。",
+        "issues": []
+      },
+      {
+        "index": 51,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000491",
+            "hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14"
+          },
+          {
+            "id": "ja-conversation-rs-000567",
+            "hash": "49d49cf6fde61f7d2e8beec19305463e2efc2f3e907fc447827ed733a047274b"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。491は刺さる人への予測と話者自身の好悪未表明を分ける語義説明で、誤答は自己の好き/嫌いへの帰属や全員へ反転。567はもってこいの適性を整備目的/利用実態/設備へ変えない案内の言換え。いずれも未知語の説明だが評価対象/方向と適性からの事実創作という異なる核。",
+        "issues": []
+      },
+      {
+        "index": 56,
+        "records": [
+          {
+            "id": "ja-extended-response_selection-000068",
+            "hash": "b2f054d000a5698228b2f9983ec4f15752adf9d8850cd30d09abd18b99430e5d"
+          },
+          {
+            "id": "ja-extended-response_selection-000104",
+            "hash": "803dbdb326300b1960a96bfdc4232d3db3a47c06444b7780c7e8755c1e05ca9d"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。legacy068は人数不明の少数回答から全員満足/割合を作らず肯定的な声の存在へ限定。legacy104は未変更なら保存不可という公開仕様からスクショなしに説明可能な範囲を示し、全面的な故障否定や不要な質問を避ける。留保一般を越える同一の場面/出力骨格はない。両方legacyでmetadataは利用不可。",
+        "issues": []
+      },
+      {
+        "index": 57,
+        "records": [
+          {
+            "id": "ja-extended-response_selection-000098",
+            "hash": "9be1e2e48f9dfee8de2d296a7ca75eb44f4d88f5345e11ef006dee4c5e2e79e9"
+          },
+          {
+            "id": "ja-extended-response_selection-000150",
+            "hash": "624c5952ec268601e7506ca2f1138ade1b5a86cb6c95c892bb3f205c4f79111e"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。legacy098は誘いを断った理由を開示せず関係継続を守る境界設定、誤答は非難/開示/関係断絶。legacy150は新しい運用負担で評価を保留へ変えた説明で、誤答は当初から懸念という過去改変/責任委譲/不要な説明やり直し。強すぎない言い方という表面以外の判断対象が違う。",
+        "issues": []
+      },
+      {
+        "index": 59,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000194",
+            "hash": "91895853cc28cd8cfd42c901a536ed5838b35fa29132831e301e942ed549bb1a"
+          },
+          {
+            "id": "ja-conversation-rs-000260",
+            "hash": "46d179cba03fd1c29a5e8b505ec39041c3ffea084fa0e779ae93d03de280f371"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。B194は提出済みでも締切前なら差替可能という規則を可否だけ回答し、既知の操作手順の余計な説明と規則逆転を排す。B260は美術室へ行く目的で使った職員室予備鍵という入れ子から所持対象を特定し受付へ返す。短答の要求は共通でも時点規則と用途/所持物参照は別の核。",
+        "issues": []
+      },
+      {
+        "index": 61,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000171",
+            "hash": "c4102dd89d7a2ed51fdd6016529a559866f3deeb0c3cdeb74b2b3aff190ff6d3"
+          },
+          {
+            "id": "ja-extended-response_selection-000033",
+            "hash": "a6e90d84070fc01dd609b51a508e9f7c7a8de0e0a4152cf9116dd045e0071428"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。B171は最後のプリン購入を勝利に見立て、他者から奪ったという字義化を誤答に含む一時の買物の幸運。legacy033は育てる鉢に待っていた新葉が出た報告で、毎日葉が出る保証/世話の成果や人生的大成功への過剰化が失敗。小さい喜びへの釣合いという一般採点軸と正答の相づちは共通だが、同じ具体場面の置換ではなく勝利の加害誤読と成長の反復保証という対比が異なる。両方既存B/legacyで変更依頼なし。",
+        "issues": []
+      },
+      {
+        "index": 62,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000189",
+            "hash": "e36fa03f1cd01383ab0075e5af456df8df8ec70f0b2971c629b6f11544e171ba"
+          },
+          {
+            "id": "ja-conversation-rs-000286",
+            "hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。B189は内容確定と誤解させない予告への異論なしという条件と公開日未合意を両立する記録。B286は一案の提示を他案排除意図へ結び付けず、同程度支持/自案不採用/将来予定に変えない記録。議事文の慎重さは共通でも、条件付き容認と提案から排除への推論否定は異なる。",
+        "issues": []
+      },
+      {
+        "index": 65,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000151",
+            "hash": "bb47f1eefebd7ddb99b6cf78281feb67db310fef73027b37969ded08413b73e6"
+          },
+          {
+            "id": "ja-conversation-rs-000486",
+            "hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7"
+          }
+        ],
+        "judgment": "rewrite_later_c",
+        "basis": "後発C486全面置換をRSownerへ依頼。B151とC486は朝に左右違いの靴下に気づく失敗談を軽く笑って受け、未依頼の対策や重い反応にしない同場面・出力核。Cでは履く直前という時点と比較的早いという言い方が足され、誤答が帰宅後/外での発見へ変更されるが、気づけてよかったという中心応答からの機能差が弱い。Bは保存。",
+        "issues": [
+          "C486 author full rewrite then independent fresh reread required."
+        ],
+        "resolution": {
+          "judgment": "rewrite_resolved_in_pair_comparison",
+          "new_c_hash": "c488e40a13e1527055b24144e816026517f932197c005ed8bb65a3060686abdf",
+          "basis": "両現行全入力・全候補・得点理由・metadataを再読。C486は絵の作者が好む背景と友人が褒める表情の違いを好意的に受け、落胆/後悔へ反転しない課題に変化。B151の靴下の取り違え小話とは場面・感情の判断・出力が異なり旧同核を解消。",
+          "canonical_peer": "Separate fresh batch acceptance by MP; this is only pair-comparison rereview."
+        }
+      },
+      {
+        "index": 68,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000555",
+            "hash": "04482734ec6540f2c3bfff8ffd9290467233deedf09623993828f859f51d58b8"
+          },
+          {
+            "id": "ja-pilot-response_selection-008",
+            "hash": "c9b7b4545be0d0535e6db57faf4f559b43aaf1ae897d7d86a1fce57b8a43fbd2"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。現C555は立て込むを建築作業と誤読せず、これから読む猶予という後続に照らす語義説明。pilot008はしりょの誤字を文脈で解き、今日中で間に合う親しい同僚へ礼と猶予を返す応答選択で、不要な再確認/時刻質問と過剰敬語を比べる。共通語は立て込むだが語義質問と対人応答の核が異なる。",
+        "issues": []
+      },
+      {
+        "index": 71,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000435",
+            "hash": "6eb6da5384a1e1adf9cde4ede9ef2f105538461ae7bf8cee60a24846b3f6f325"
+          },
+          {
+            "id": "ja-extended-response_selection-000026",
+            "hash": "eae135f0e0cb3e9b08bdff8beb773098710b193c354a537922ded8c8437fe6cf"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C435は少なくとも三人という下限をちょうど三人の上限/全員/人数不明だけへ変えない限定語の説明。legacy026は添付の受信済みへの短い返答で、送付要求/制作依頼/未確認品質保証を排す。届くという語以外の核は異なる。",
+        "issues": []
+      },
+      {
+        "index": 72,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000488",
+            "hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921"
+          },
+          {
+            "id": "ja-extended-response_selection-000125",
+            "hash": "ed9517fd360661f42d83b26682abc804c2b061e2f83c59ab775d77c538f02253"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C488は父の昔の体験の伝聞を本人が写真で想起したという二時点二主体を保ち、父の今回閲覧や本人の直接体験へ変えない。legacy125は上司未確認の提案を自分の推薦として明確に伝え、架空承認や無主語決定を作らない。未確認の他者情報という共通軸はあるが記憶の伝聞と推薦主体の対外表現は別の目的。",
+        "issues": []
+      },
+      {
+        "index": 73,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000411",
+            "hash": "51f56b9e388ddcac9ab157738d203f97b35f0e3cab318ddf1768eed4456c37b6"
+          },
+          {
+            "id": "ja-pilot-response_selection-011",
+            "hash": "4629f7bd5a005bcf5e691b5c056796ed85a1c9ce781e7b29b220f0f4d9cda60e"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C411は休憩時の一瞬の日差しと好機を受け、全日の晴天/休業/今後の天候保証へ変えない。pilot011は帰りの虹を撮り損ねたという条件下で、存在しない写真の要求や撮影対策にせず軽い喜びを共有する。天候の小さな幸運という近さはあるが、局所的時間範囲の保持と未撮影への追加負担回避という誤答の焦点が異なるため、単なる日差し/虹の名詞置換とはしない。",
+        "issues": []
+      },
+      {
+        "index": 74,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000471",
+            "hash": "08b9610f70a262cb51cbbfe8d77170b624909d2b14e033b166c261904dcbe350"
+          },
+          {
+            "id": "ja-extended-response_selection-000085",
+            "hash": "4fc6efd16fe3e9b17632bb2fae8911b9dad7461ff1b7b992994f34866ad533f0"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C471は先生の調査への肯定と表現への改善をそれぞれ正しく解釈し、全否定/全肯定/資料廃棄へ変えない。legacy085はAI自身の説明に対するユーザーの限定的指摘を受け、理解済み原因を再説明せず不足操作の画面だけを尋ねる。部分と全体の一般軸は共通だが他者評価の解釈と自分の支援の修正という会話機能・正答行為が違う。",
+        "issues": []
+      },
+      {
+        "index": 76,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000443",
+            "hash": "5d01b5abc7cf98fb3112803256397a876b2fcccf58274badfab7b41d684f478a"
+          },
+          {
+            "id": "ja-extended-response_selection-000060",
+            "hash": "ff0cde77813b964efc3ec7e347f66eab4d3f53bc5ef0c008f9d2ef57606833a5"
+          }
+        ],
+        "judgment": "rewrite_later_c",
+        "basis": "後発C443全面改稿をRSownerへ依頼。未返信で既読も予定も不明、嫌われた/変な文で無視されたという不安に、理由不明と忙しさの可能性を保ち心情を決めつけず返す核心がlegacy060と共通。Cの重い相談の追加と待つ間別の話をする満点案は応答方針の追加であり、新しい意味課題としての分離が弱い。legacy保存。",
+        "issues": [
+          "C443 full author rewrite and independent fresh reread required."
+        ],
+        "resolution": {
+          "judgment": "rewrite_resolved_in_pair_comparison",
+          "new_c_hash": "d1668598ea6a67d851fea8820fc9e95083b374ccb2d8fe08b665a91483806055",
+          "basis": "両現行全入力・全候補・得点理由・metadataを再読。C443は謝罪を受けた本人の公開された気にしていなかった状態と礼の返信へ変化。legacy060の未返信から相手の未知の心情を断定しない説明とは既知/未知の主体も応答目的も異なり旧同核を解消。",
+          "canonical_peer": "Separate fresh batch acceptance by MP; this is only pair-comparison rereview."
+        }
+      },
+      {
+        "index": 79,
+        "records": [
+          {
+            "id": "ja-extended-response_selection-000036",
+            "hash": "9993ca02ba0d4f43ab3303569a5a69876afdac65f4e57f67f6f92dcb0aa9a827"
+          },
+          {
+            "id": "ja-extended-response_selection-000123",
+            "hash": "9bc780cfb82456cec6e5fce18a429478c2a17674c4f364a5a7469cddb7274efc"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。legacy036は了解ですの口調改善に必要な宛先が不明なので相手関係だけ確認し、役職創作/全般好印象保証/周辺質問を排す。legacy123は睡眠の疑問を含む小見出しを編集する依頼を実質問への回答と取り違えず、雑誌調でも全称や煽りを足さない。いい感じへの言換えという表面以外の不足情報と作業対象が違う。",
+        "issues": []
+      },
+      {
+        "index": 80,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000229",
+            "hash": "70c307fd45d3751612f821c128406c708a0f05ed016f2f766c7bb3a03f264531"
+          },
+          {
+            "id": "ja-extended-response_selection-000107",
+            "hash": "964c43a26b87caf993fc0feceb52d330156703ccf1ef2595706517f373ba8329"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。B229は偶然早起きして気持ちよかった一日の経験を習慣化/毎日の義務へ変えず受ける。legacy107は受賞後の照れたたまたまを謙遜として受け、未知の選考基準を保証も低評価もしない。同じたまたまでも行動の継続性と受賞の価値/選考根拠という別の核。",
+        "issues": []
+      },
+      {
+        "index": 85,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000339",
+            "hash": "43b0788253864386830fde31bdc51775bc2ff5cbd4e85d2dd73d2ba0a59cb31f"
+          },
+          {
+            "id": "ja-extended-response_selection-000071",
+            "hash": "8e378ce8e6964be8f35a0c9d4ee33b2fb0ebbb5a29070205dfbe4e74f6b57d14"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C339は雨宿り後の小降りという程度変化と今から帰るという段階を保ち、雨の終了や到着済みへしない。legacy071は関西弁の寄らんと帰るという訪問中止意向を受け、帰宅後訪問や訪問時刻調整へ戻さず方言を礼儀の誤りともしない。雨中の帰路への気遣いという表面の正答は重なるが、未完了/程度の保持と訪問中止/方言の尊重の採点対象が異なる。",
+        "issues": []
+      },
+      {
+        "index": 94,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000359",
+            "hash": "cd5510133f92bdf106af7d95e6a8072547440a820f23d2354ca84e157807539d"
+          },
+          {
+            "id": "ja-extended-response_selection-000066",
+            "hash": "acbf4c7ab84464ccfbe4bfc86257d6bc2818c2c7ccb2b4e882f5a83f87195f24"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C359は連絡者の辞退という旧情報の訂正を高橋本人の心変わりにせず、来週までの返答猶予という伝聞へ更新する。legacy066は会議のA案採用と来月開始を保ちつつ予算だけ未決と補足する。要点のみという形式は共通でも情報源の誤報訂正と決定項目の集合は異なる。",
+        "issues": []
+      },
+      {
+        "index": 95,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000328",
+            "hash": "9df1e578a6cb103fa3381edbe8a22c221a91c2c7147c55a159b73c6150164381"
+          },
+          {
+            "id": "ja-conversation-rs-000381",
+            "hash": "1d68bcf04c4fc3befbd8003ce14cb643f7234b28cab853352333ca451e842c0d"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。C328は初参加者の聞くだけという参加境界を尊重する歓迎で、既参加扱い・自己紹介強制・参加否定が誤答。C381は二店への関心を胃袋二つの願望として受け、人数指定・拒否・注文実行へしない口語解釈。挨拶の許容と身体比喩の非実行性は別の核。",
+        "issues": []
+      },
+      {
+        "index": 96,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000266",
+            "hash": "4fb4a9c8dfcdd993d9b382c9f156fca088cc23ad50c803b0a36953941d6c2368"
+          },
+          {
+            "id": "ja-conversation-rs-000550",
+            "hash": "ae1954c8a6a2a65c77fac874d0df604c7ad4f1259160a66808f3e4ec9a613d72"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。B266は公開定義の抽選と先着を混同する学習者へ選択基準を説明し、共通目的だけの説明を部分点とする。現行C550は何もないところという謙遜を、後続の歓迎と椅子/茶の文脈で読む課題で、早い退去の要求を補う誤答を区別。定義の比較と対人語用の読みは異なる。",
+        "issues": []
+      },
+      {
+        "index": 98,
+        "records": [
+          {
+            "id": "ja-conversation-rs-000261",
+            "hash": "ca42fbf80ec50ea386f3ff0883bd0654526c13a1fb1992a6efa18d6b970cee15"
+          },
+          {
+            "id": "ja-conversation-rs-000467",
+            "hash": "bf0f7f91a7e2288ad837d6529c3f5a11041402ff9c2f6bb5d88ee4138b077892"
+          }
+        ],
+        "judgment": "distinct_keep",
+        "basis": "保持推奨。匂いによる食前の期待という場面と正答の共感は近いが、B261は昼まで待てるかなという軽口を意志の弱さや衛生調査へ転じない応答目的。C467は文字だけの対話で本人の嗅覚報告と未実施の味見を分け、assistantが直接匂い/味を確認したという偽の感覚アクセスや嗅味覚の混同を排除する採点構造。食材置換だけでなく誤答が検査する根拠範囲に具体差がある。",
+        "issues": []
+      }
+    ]
+  }
+}

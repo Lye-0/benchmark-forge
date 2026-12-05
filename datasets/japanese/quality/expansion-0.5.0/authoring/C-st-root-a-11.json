@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-st-root-a-11",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001356",
+      "authored_hash": "1ec8303059086f74b9254a5e34bbf6f957bf90addbb129b5766655636e01c618",
+      "topic": "簡単でいいを内容削減でなく語彙の平明化に使う",
+      "purpose": "説明の情報量と表現の難しさを分ける",
+      "style": "自分の要望を補足する普通体",
+      "relationship": "説明を分かりやすくしてほしい人と応答相手",
+      "structure": "簡単という広い要求→省略ではないと限定→必要内容を保つ平明化",
+      "difficulty_basis": "本人が意味を明示する38。未提示の原文を作らず、どの次元を変えるかを正しく受ける。",
+      "author_self_check": "短い回答を無条件に満点にせず、情報量を保つ意図へ応じる。簡単の他の用法を誤用と一般化しない。"
+    },
+    {
+      "id": "ja-conversation-st-001357",
+      "authored_hash": "d50205b79d83fe608c21641cae79116258b65d9d8a06d850ffcd1349fd3ed805",
+      "topic": "そのくらい自分でを一度試す依頼へ変える",
+      "purpose": "自立した試行を求める意図を非難せず伝える",
+      "style": "口調を調整する一言の文案依頼",
+      "relationship": "手順を一緒に確認した相手へ試行を頼む人",
+      "structure": "責めるような原案→確認済み手順という根拠→まず一度試してほしい意図",
+      "difficulty_basis": "目的と口調と既知の手順を明示する低めの文案作成。職位や能力を推測する必要はない。",
+      "author_self_check": "相手の年齢や上下関係を作らず、確認したことを完全習得と同一視しない。"
+    },
+    {
+      "id": "ja-conversation-st-001358",
+      "authored_hash": "590ae2c9109d9cdb6b29f60f3160b5bf73da93bd534e588bb89d977f12cbdeb4",
+      "topic": "分かってるつもりの自己認識と成否の未確定",
+      "purpose": "認識の留保を客観的な不理解の告白へ固定しない",
+      "style": "自分の言葉の響きを確認する相談",
+      "relationship": "理解を断言する自信がまだない人と説明相手",
+      "structure": "つもりの形への疑問→本人は自信の留保→主観的認識と結果の区別",
+      "difficulty_basis": "本人が自信の程度を明示する41。過去に理解の穴が判明した話とは異なり、現在の成否は未提示。",
+      "author_self_check": "事前検索のroot1320は説明で実際の穴が見えた後の感情共有、本件は現在の言い方が不理解を意味するかという語用の説明。未提示の失敗を加えない。"
+    },
+    {
+      "id": "ja-conversation-st-001359",
+      "authored_hash": "b8fa23def25c76d4b24f3e29112444abdbe22dcde4782f3a176326c6c124bc6e",
+      "topic": "そばにいて落ち着いたことへの助かったという感謝",
+      "purpose": "受けた助けを実務的な役立ちだけに狭めない",
+      "style": "感謝の伝わり方を相談する普通体",
+      "relationship": "一緒に過ごした相手へお礼を言いたい人",
+      "structure": "助かったという語の印象への懸念→呼んだ目的は手伝いでない→本人の落ち着きを明示",
+      "difficulty_basis": "本人が何に感謝したいかを示す中程度。感謝表現の幅と受け取りの不確実さを保つ。",
+      "author_self_check": "気持ちが落ち着いたは本人の明示事項。外部の出来事や本人の疾患は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-001360",
+      "authored_hash": "3627d89fe3a7b3bbef5589dc61315026ef01bae84f02e687252934885494334a",
+      "topic": "持ってもらっていいという承諾形の依頼",
+      "purpose": "許可らしい語尾と実際の行為者の方向を分ける",
+      "style": "授受表現の一瞬の迷いを尋ねる口語",
+      "relationship": "相手へこの言葉で問いかける話者と説明相手",
+      "structure": "自分が発話側と明示→もらうを含む形→いいという許可の形への迷い→実際の行為者を確認",
+      "difficulty_basis": "基本形の役割を説明する38。場面の社会知識より、授受と語尾が合わさった機能を理解する。",
+      "author_self_check": "peer指摘により引用の話者を私が相手に言う場合と公開入力で明示し、聞く側の私との視点混同を防ぐ。品物や職場や実行済みの作業は設定しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer full-reading found the viewpoint of the quoted speaker underspecified; make the asking speaker explicit in public input.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001360",
+            "original_record_hash": "d6e71c0579b3510520f24514b84d1e5ec7052b47961c824672cdeeb2b1c0482b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001360",
+            "authored_hash": "d6e71c0579b3510520f24514b84d1e5ec7052b47961c824672cdeeb2b1c0482b",
+            "topic": "持ってもらっていいという承諾形の依頼",
+            "purpose": "許可らしい語尾と実際の行為者の方向を分ける",
+            "style": "授受表現の一瞬の迷いを尋ねる口語",
+            "relationship": "言い方を確認したい人と説明相手",
+            "structure": "もらうを含む依頼形→いいに注目した許可の仮説→行為者を確認",
+            "difficulty_basis": "基本形の役割を説明する38。場面の社会知識より、授受と語尾が合わさった機能を理解する。",
+            "author_self_check": "事前検索のC1024は貸本の持ってってよいという所有移転の幅、本件は授受補助を含む依頼の行為者。最初から品物や職場を設定しない。"
+          },
+          "before_hash": "d6e71c0579b3510520f24514b84d1e5ec7052b47961c824672cdeeb2b1c0482b",
+          "after_hash": "3627d89fe3a7b3bbef5589dc61315026ef01bae84f02e687252934885494334a"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "97bd33409afbfe9bc6c30c6eeb03a012e4ed47315c9ee9846f10c72b1ea823ee",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

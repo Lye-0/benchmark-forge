@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-08",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001106",
+      "authored_hash": "33843b51ecd5a4345ea3165c4af0d2c9b75a6e0f1490cb2c16fafafe9d294381",
+      "topic": "人数表現と引率込み定員",
+      "purpose": "語の範囲の練習を現実の連絡判断へ移す",
+      "style": "計画確認と返信案",
+      "relationship": "会の引率役と相談相手",
+      "structure": "上下限の説明→予定と実績→名簿の確定→別の同行者→会場上限→母集団の追加→誤った招待案",
+      "difficulty_basis": "前半の言語説明を踏まえ、最後に名簿の三人と定員に含む名簿外の本人を統合する。返事待ちと空き枠が同じでないことを新しい招待案へ適用する。",
+      "author_self_check": "過剰な数学ではなく母集団と確定範囲の読解。四人の実出席を未来の確定事実にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001107",
+      "authored_hash": "3414bcb3c03e02123e1624aeaacd647409be3490e0ea1ed5e59884ad42493829",
+      "topic": "二段階の半量レシピ",
+      "purpose": "配合比の変更と総量変更を別に記す",
+      "style": "短い展示カード",
+      "relationship": "料理会の記録担当と来場者",
+      "structure": "版の差→半分の対象曖昧→全量と確定→味の未確認→誤ラベル→記号未知の読者→改稿",
+      "difficulty_basis": "二回の半分は違う対象に作用し、単なる基本版半量とも砂糖だけ二度減量とも異なる。読者が版記号を知らない条件で明示する。",
+      "author_self_check": "実際の味や健康上の利点は配合から推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001108",
+      "authored_hash": "4456d667bb34fc0e598eff9401fd647c1f8b774d3f68bbb50c8a69277290602d",
+      "topic": "昔の話で笑う再会",
+      "purpose": "一回の感想を関係の診断へ変えない",
+      "style": "穏やかな普通体",
+      "relationship": "友人との近況の聞き手",
+      "structure": "出来事→感情の誤推測→楽さへ訂正→第三者の一般化→今回へ限定→結論不要",
+      "difficulty_basis": "同じ話という表面を退屈と固定せず、本人の限定的な肯定を尊重する。最後の意図は明示で高難度にはしない。",
+      "author_self_check": "再会の頻度や友人の感情を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001109",
+      "authored_hash": "f1a5d57b0e3607877253942f11e070d33d0e9c19daf3432a30ca0354ac80efd6",
+      "topic": "子どもの作文の具体化",
+      "purpose": "代筆でなく記憶を引き出す問いへ",
+      "style": "子どもに直接向ける普通体",
+      "relationship": "保護者の作文支援",
+      "structure": "語の反復→本人の声への懸念→抽象質問の不調→場面限定→一問",
+      "difficulty_basis": "改善しようとして本人の声を奪う代筆へ進まず、既知の結果を避けた具体化の問いへ切り替える。",
+      "author_self_check": "勝敗を採点側だけで推測せず公開済みと明記。"
+    },
+    {
+      "id": "ja-conversation-mt-001110",
+      "authored_hash": "d37ee64bf9d2182b50b7b0d114147c28ced74e1de45de44db911f36941407553",
+      "topic": "飲み物だけのごちそう",
+      "purpose": "費用負担の範囲を保つ謝意",
+      "style": "親しい先輩への丁寧な口語",
+      "relationship": "後輩から先輩へ",
+      "structure": "負担の申し出→範囲限定→将来約束の除外→口頭返答",
+      "difficulty_basis": "ごちそうさまの一般句に全食事の負担や返礼を付け足さず、今回の対象を明示する。",
+      "author_self_check": "飲み物までという別の負担を含意し得る参考を自己点検で除外。謝意の一例にし、別方針のない語尾違いを増やさない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001110",
+      "before_hash": "42c3350fe3d2e3c2b6b521bec5910cb2539c09b476f3d4c08a49c214947720ee",
+      "after_hash": "d37ee64bf9d2182b50b7b0d114147c28ced74e1de45de44db911f36941407553",
+      "reason": "自己点検で飲み物までという未提示の追加負担を含意し得る第二参考を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "c9262cb457ffc4323cf47354d546e0a826508c54479be3860a84a43c061acf4d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

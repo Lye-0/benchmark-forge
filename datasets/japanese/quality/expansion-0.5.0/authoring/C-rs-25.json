@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-25",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000581",
+      "authored_hash": "687bc8581be033a3c3da80982273ae31602a47998ec6eb86faf3f3458e8a9d43",
+      "topic": "販売写真の小物と届く菓子セット",
+      "purpose": "写真の演出物と販売内容を一文で分ける",
+      "style": "友人への商品内容の説明",
+      "relationship": "商品ページを見た友人同士",
+      "structure": "同じ写真内の販売物と非付属物",
+      "difficulty_basis": "注意書きが商品と二つの非付属物を明示する直接的な要約。全候補が届く物と付かない物の同じ粒度の案内で40。",
+      "author_self_check": "写真は見ていないため見た目や味を評価しない。部分点は保持した商品内容と誤った付属範囲で個別に判断する。"
+    },
+    {
+      "id": "ja-conversation-rs-000582",
+      "authored_hash": "489c91dcbb4749fa9aa5386f188e4de83a5b484c959fd27ca98a4d428f0e38a3",
+      "topic": "浮かない顔という外見上の印象",
+      "purpose": "表情の印象と出来事の原因を区別する",
+      "style": "同僚の言葉の意味確認",
+      "relationship": "職場でやり取りを見た人",
+      "structure": "観察された表情と未提示の事情・感情対象",
+      "difficulty_basis": "本人の問いは自然な意味理解を既に示し、二つの誤答は原因や不満対象を加える。語義と確度の基本的な区別として35。",
+      "author_self_check": "元気がないことを病気や職場不満と確定しない。Bには明示的な不明の留保を義務化しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000583",
+      "authored_hash": "10d3d1c06bf93418c7d5cea951f4e503a4d91d04e0b73cf50d6359a6eee86a45",
+      "topic": "駅からの距離を別の面から見る接続表現",
+      "purpose": "事実の訂正と観点の転換を分ける",
+      "style": "文章のつながりの説明",
+      "relationship": "文章を読む人と説明相手",
+      "structure": "同じ特徴への二つの見方",
+      "difficulty_basis": "前後の文が明示され、接続表現が示す観点の転換を説明する38。四候補とも前後の関係を説明し、単語の長短で正答を決めない。",
+      "author_self_check": "駅から遠いなら必ず静かという一般法則を教えず、この文章内の見方を説明する。"
+    },
+    {
+      "id": "ja-conversation-rs-000584",
+      "authored_hash": "a9615ddce514f21e959e64668b18aeb7e53c9b0e0ca7a302542301e46c2e4d16",
+      "topic": "保存時と食べる前で異なる温度の案内",
+      "purpose": "現在の段階に適用する指示だけを選ぶ",
+      "style": "保管場所の短い回答",
+      "relationship": "ラベルを読む人と回答相手",
+      "structure": "開封後の保存と食べる直前の準備の時点差",
+      "difficulty_basis": "現在が開封直後で食べるのは明日と明示され、ラベルの該当条件を選ぶ低難度22。全候補が場所だけで形式を揃える。",
+      "author_self_check": "実際の食品種類や保存期限、安全性を外部知識から追加しない。常温に戻す指示を保存期間全体へ広げない。"
+    },
+    {
+      "id": "ja-conversation-rs-000585",
+      "authored_hash": "96f161232dc149677e3a7e77598f6536d147bc3578b8f20be7bd05ebf587ded0",
+      "topic": "スマホなしの散歩ほど写真にしたい景色が見える",
+      "purpose": "撮りたい気持ちと実際の行動を分けて軽い可笑しさを共有する",
+      "style": "笑いを含む日常の報告への相づち",
+      "relationship": "雑談する相手",
+      "structure": "撮影欲求と携帯しなかった状況の対比",
+      "difficulty_basis": "本人が実際に散歩したことと撮りたい気持ちが明示される。全候補同じ軽い調子で、未提示の帰宅や不実行を足さない32。",
+      "author_self_check": "助言を明示禁止したタグは付けない。全候補に笑を置いて正答だけの表面記号を避ける。行動を変えず受け止める二つの自然な方針を満点とする。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "77bd4650f9dc0de1fc791cd51160573674275c003fd9e8246d8bff758c936256",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

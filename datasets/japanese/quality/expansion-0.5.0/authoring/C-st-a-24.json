@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-st-a-24",
+  "kind": "single_turn",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001266",
+      "authored_hash": "df942d8004ff8c990c7430c8d6ef319db2deef49f52915f3a83a55f704465008",
+      "topic": "お連れ様の同行関係",
+      "purpose": "丁寧な人物呼称を行為の方向へ読み込みすぎない",
+      "style": "理解した後の独り言",
+      "relationship": "店員の言葉を聞いた客",
+      "structure": "同行を表す呼称と連れる動作の主従の区別",
+      "difficulty_basis": "本人が意味を解決した32。語義の追加講義は任意。",
+      "author_self_check": "お連れ様の事前入力検索に同核候補なし。呼称だけから続柄を作らない。"
+    },
+    {
+      "id": "ja-conversation-st-001267",
+      "authored_hash": "a017604efbeb95f06ad4c207d6252c74722bdf0a1bd82641a5b7922aa52d3a1a",
+      "topic": "うっすらある記憶の記録",
+      "purpose": "記憶の有無と鮮明さの強化を分けて訂正",
+      "style": "発言メモの訂正相談",
+      "relationship": "記憶について話した本人",
+      "structure": "程度の副詞を変えたことで生じる確度の過大記録",
+      "difficulty_basis": "元表現と直したい点が明示された45。",
+      "author_self_check": "うっすらの事前入力検索に同核候補なし。能力や健康状態に理由を求めない。"
+    },
+    {
+      "id": "ja-conversation-st-001268",
+      "authored_hash": "84661206b475ca790514c7fed6d4d9872421c18d9894c9c05074070f872d1bd6",
+      "topic": "伯母の妹の人物特定",
+      "purpose": "親族呼称だけから一人へ固定しない",
+      "style": "親戚のメモの確認",
+      "relationship": "親戚の記録を読む人",
+      "structure": "親族呼称の基点と兄弟姉妹の複数性が未指定",
+      "difficulty_basis": "本人が不足する基点を示す46。複数の自然な候補を残す必要がある。",
+      "author_self_check": "伯母の妹の事前入力検索に同核候補なし。単なる人物名の交差対応ではなく系統と姉妹数の不足を扱う。 保存後自己点検で叔母は親より年下なのでその妹を母候補にする矛盾を発見。年長の伯母へ語を修正し、母や他の妹の候補が自然に成立する公開情報にした。"
+    },
+    {
+      "id": "ja-conversation-st-001269",
+      "authored_hash": "c2cd3fde88f4514357f3065a32bad9d9b3336106239793b8d879a4b02b66b62b",
+      "topic": "敬語中のくしゃみの音量",
+      "purpose": "会話の構えが別の振舞いへ及ぶ可笑しさ",
+      "style": "くだけた自己観察",
+      "relationship": "丁寧に電話する人",
+      "structure": "言葉のレジスターが身体的な音の調整へ広がる見立て",
+      "difficulty_basis": "明確な軽口22。しようとする意図を実際の成功へ変えない。",
+      "author_self_check": "くしゃみの既知1497は未遂への予告編の見立てで、本件は対人の会話モードが音の調整へ広がる目的。敬語との組合せ事前検索に同核なし。"
+    },
+    {
+      "id": "ja-conversation-st-001270",
+      "authored_hash": "f2c6b170b95d88c68051b33e6632ee0c091eb34bbceddb95a06a38477ba41764",
+      "topic": "君にだけは言われたくないという返し",
+      "purpose": "発言の内容と発言者への反発の対象を分ける",
+      "style": "やり取りを振り返る報告",
+      "relationship": "誰かに注意した人",
+      "structure": "反発先が命題の真偽ではなく発言者との関係へ向く",
+      "difficulty_basis": "主な区別は本人が示す49。理由と内容への賛否は未提示で保つ。",
+      "author_self_check": "君にだけの事前入力検索に同核候補なし。相手の発言から本人の過失を認定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c5729c0b2c903214203adfd147b6c271c5d5fcf19f15ded362ebf5fa6b9abbc5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

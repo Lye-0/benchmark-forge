@@ -1,0 +1,255 @@
+{
+  "batch_id": "C-mp-25",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000606",
+      "authored_hash": "001673d0bd6adc7cf7acc3c84ed0a42fa3df375077145fd27cdd7f10d2f8d243",
+      "topic": "意図的な非回答と現在の回答不能",
+      "purpose": "非発話を知識の欠如へ自動変換しない",
+      "style": "返事の意味の確認",
+      "relationship": "理由を尋ねられた友人",
+      "structure": "選択としての不回答と事情の未特定な不能",
+      "difficulty_basis": "Aは控える選択、Bはできない事情不明。両方知らないとは言わないが主たる立場は異なる。",
+      "author_self_check": "秘密の存在や口止めを作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000607",
+      "authored_hash": "54dac8d7e6dd842c476ef04c188f0ac433b0f959f273109ad85545482c941bb4",
+      "topic": "聞き流すことと聞き逃すこと",
+      "purpose": "注意の向け方と情報の取り逃しを分ける",
+      "style": "同僚の短い報告の確認",
+      "relationship": "仕事をする同僚",
+      "structure": "近い複合動詞の異なる主内容",
+      "difficulty_basis": "両方内容を十分把握していない可能性はあるが、主たる行為の特徴が違う。",
+      "author_self_check": "騒音や難聴など具体的原因を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000608",
+      "authored_hash": "23cefa295eaeb520ebb25d3c02c5020785cbc7d91e3ae59f6180a09f23a4eeb5",
+      "topic": "報告書の読み方の指定",
+      "purpose": "出力の長さでなく入力へ求められる読みを分ける",
+      "style": "依頼された作業の確認",
+      "relationship": "報告書を渡す人と読む人",
+      "structure": "焦点化のための省略と詳細理解の指定",
+      "difficulty_basis": "細部への指示が明示されているので直接的な中低難度。読むことと内容に同意することは別。",
+      "author_self_check": "どの結論が正しいかは補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000609",
+      "authored_hash": "af16e6c309b849fde2ec71900be15e27cb5df14c6c64e2e2265765941ebaf4da",
+      "topic": "次回へ残す案件と次回までに処理する案件",
+      "purpose": "次の機会と期限を区別する",
+      "style": "会議後の方針確認",
+      "relationship": "進行役と参加者",
+      "structure": "持越しの行先と完了期限",
+      "difficulty_basis": "指示を受けた本人の作業割当は未提示だが、案件を残すか終えるかの方針は異なる。",
+      "author_self_check": "具体的な期日や決定権者を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000610",
+      "authored_hash": "486cee26a6f729366f361c65f4ce9ea5d90aa8ac4a789c9b6a034933041717a6",
+      "topic": "嬉しさと恥ずかしさの併存と主評価",
+      "purpose": "二感情の存在とよりふさわしい気持ちの表現を区別する",
+      "style": "友人の感想の意味確認",
+      "relationship": "絵を褒められた友人",
+      "structure": "感情の並列と主評価を修正するというより",
+      "difficulty_basis": "Aは両感情の併存で同量は示さず、Bは恥ずかしいという主評価へ修正するが嬉しさの不存在を必須にしない。",
+      "author_self_check": "600と重なる同じ行為に積極/消極の反対感情を付ける構造を全廃。両語は共通に保ち感情間の関係だけを対照。",
+      "author_revisions": [
+        {
+          "reason": "Author selfcheck: one changed polarity; explicit local notation knowledge and directness",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000610",
+            "original_record_hash": "e34fa3db2f80c428b9aad0138d3b85c2319cc5b08bd903ffa020f9e01dbadd43",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "e34fa3db2f80c428b9aad0138d3b85c2319cc5b08bd903ffa020f9e01dbadd43",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000610",
+            "authored_hash": "e34fa3db2f80c428b9aad0138d3b85c2319cc5b08bd903ffa020f9e01dbadd43",
+            "topic": "消極的な参加と積極的な参加",
+            "purpose": "行くという行動意向だけで感情を同一化しない",
+            "style": "同僚の返答の確認",
+            "relationship": "研修を話す同僚",
+            "structure": "参加意向と動機の感情",
+            "difficulty_basis": "AとBは行くが共通でも感情の極性が違う。強制の事情などは作らない。",
+            "author_self_check": "乗り気の程度を最高評価へ固定しない。"
+          },
+          "after_hash": "740c1ddcc8fc26dfc9938c30e4f0bbe0dac361f76bab03aa25fe393590ae9192"
+        },
+        {
+          "reason": "Peer:600 semantic duplicate redesign;614 direct support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000610",
+            "original_record_hash": "740c1ddcc8fc26dfc9938c30e4f0bbe0dac361f76bab03aa25fe393590ae9192",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "740c1ddcc8fc26dfc9938c30e4f0bbe0dac361f76bab03aa25fe393590ae9192",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000610",
+            "authored_hash": "740c1ddcc8fc26dfc9938c30e4f0bbe0dac361f76bab03aa25fe393590ae9192",
+            "topic": "消極的な参加と積極的な参加",
+            "purpose": "行くという行動意向だけで感情を同一化しない",
+            "style": "同僚の返答の確認",
+            "relationship": "研修を話す同僚",
+            "structure": "同じ参加意向に続く感情の極性",
+            "difficulty_basis": "AとBは行くが共通でも感情の極性が違う。強制の事情などは作らない。",
+            "author_self_check": "肯否に加えて因果/譲歩も変わっていた初稿を自己点検し接続を除去。感情の強度は過大にしない。"
+          },
+          "after_hash": "486cee26a6f729366f361c65f4ce9ea5d90aa8ac4a789c9b6a034933041717a6"
+        }
+      ],
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-mp-000600",
+          "compared_hash": "91587c6d70b6d7541aa4ffdc28aa64e5f411647a89827fa51c2d6f958a2331dd",
+          "before_hash": "740c1ddcc8fc26dfc9938c30e4f0bbe0dac361f76bab03aa25fe393590ae9192",
+          "judgment": "substantive_duplicate_replaced",
+          "basis": "全両case/参照/meta比較で参加/承諾を保ちながら積極/消極感情の反転を読む同核と判断。感情同士の併存/主評価修正という別目的へ置換。",
+          "replacement_hash": "486cee26a6f729366f361c65f4ce9ea5d90aa8ac4a789c9b6a034933041717a6"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000611",
+      "authored_hash": "f31b65711e40b8962c07dc11cb6dcf4f78370d8f1883615935734086408522a2",
+      "topic": "付き合う範囲を決める満足の主体",
+      "purpose": "申し出の範囲と相手への命令を分ける",
+      "style": "友人の申し出の確認",
+      "relationship": "練習する本人と見守る友人",
+      "structure": "一人称/二人称の内的な終了基準",
+      "difficulty_basis": "Aは本人Bは友人の満足を基準とするが、申し出を命令に変えない。",
+      "author_self_check": "満足の具体的な技術基準や練習時間を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000612",
+      "authored_hash": "3e0a2fe16ad1ac299dfcaab707702308e1749f5195b034081b261b265e262069",
+      "topic": "予定項目に引いた線の意味",
+      "purpose": "共通の見た目に作者の表示意図を適用する",
+      "style": "手帳記録の確認",
+      "relationship": "予定表を書いた本人",
+      "structure": "取消と完了の同形の印",
+      "difficulty_basis": "線の意味を本人が取り消し/済んだ印と直接定義するため、公開された局所定義を適用する低難度。外見だけの普遍的意味を補わない。",
+      "author_self_check": "この本人の使い方を全ての予定表へ一般化しない。",
+      "author_revisions": [
+        {
+          "reason": "Author selfcheck: one changed polarity; explicit local notation knowledge and directness",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000612",
+            "original_record_hash": "a0a019767e646de005dec6a93646765af6c05326f7145c41964fd10d79090371",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "a0a019767e646de005dec6a93646765af6c05326f7145c41964fd10d79090371",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000612",
+            "authored_hash": "a0a019767e646de005dec6a93646765af6c05326f7145c41964fd10d79090371",
+            "topic": "予定項目に引いた線の意味",
+            "purpose": "共通の見た目に作者の表示意図を適用する",
+            "style": "手帳記録の確認",
+            "relationship": "予定表を書いた本人",
+            "structure": "取消と完了の同形の印",
+            "difficulty_basis": "見た目から万能な規則を作らず公開された本人の意味づけを使う。明示されるため高難度ではない。",
+            "author_self_check": "この本人の使い方を全ての予定表へ一般化しない。"
+          },
+          "after_hash": "3e0a2fe16ad1ac299dfcaab707702308e1749f5195b034081b261b265e262069"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000613",
+      "authored_hash": "81e4aa6f29505c0bde14485d20a81fe4f5d0082347d4932569ca0ae25e7d95e1",
+      "topic": "話が早いという評価の向き",
+      "purpose": "会話の進み方を発話速度や固定の賞賛へしない",
+      "style": "同僚の一言の確認",
+      "relationship": "相談する同僚と新しい相手",
+      "structure": "共有前提による効率と先走った結論",
+      "difficulty_basis": "Aの肯定的主読みとBの注意/皮肉の可能性を分け、Bで必ず怒りと断定しない。",
+      "author_self_check": "音声を聞いていないのでイントネーションを作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000614",
+      "authored_hash": "c9d68b7dab650cb4605ca3b0711a7b75f19aaf5f5f86274ccd753cdae8a11511",
+      "topic": "少し抜けるという一時離席",
+      "purpose": "背景の用事が変わっても所属の終了にしない",
+      "style": "会議中の連絡確認",
+      "relationship": "同僚同士",
+      "structure": "一時的に別の用事へ行く省略表現",
+      "difficulty_basis": "別用事で一時的に離れることとassistantの省略案内が直接示されるため、会議からの離席を補う単純課題。用事差を所属の終了へ変えない。",
+      "author_self_check": "すぐ何分で戻るという保証を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer:600 semantic duplicate redesign;614 direct support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000614",
+            "original_record_hash": "1a61f7afb17d5d85427ec7498c27d43e732174a16c119958f553ad7e1d9c8632",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "1a61f7afb17d5d85427ec7498c27d43e732174a16c119958f553ad7e1d9c8632",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000614",
+            "authored_hash": "1a61f7afb17d5d85427ec7498c27d43e732174a16c119958f553ad7e1d9c8632",
+            "topic": "少し抜けるという一時離席",
+            "purpose": "背景の用事が変わっても所属の終了にしない",
+            "style": "会議中の連絡確認",
+            "relationship": "同僚同士",
+            "structure": "一時的に別の用事へ行く省略表現",
+            "difficulty_basis": "離席の目的は違っても主たる通知は同じ一時離席。新たな役職退任にしない。",
+            "author_self_check": "すぐ何分で戻るという保証を作らない。"
+          },
+          "after_hash": "c9d68b7dab650cb4605ca3b0711a7b75f19aaf5f5f86274ccd753cdae8a11511"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000615",
+      "authored_hash": "8f76fa9b941fcbb1682d7fd3f0f46ee3472e1cee268a54ef9b851bb7e63e9861",
+      "topic": "計画の非実用性を批判する二つの比喩",
+      "purpose": "比喩による現実的な効用の否定を称賛や永久的不可能に変えない",
+      "style": "計画へのコメントの解釈",
+      "relationship": "計画を見せた人と知人",
+      "structure": "理屈だけの案と絵だけの餅の実効性の不足",
+      "difficulty_basis": "二つの慣用的批判の主旨が共通する41。語ごとの理論性/未実現の含みは残し、全く同じ語感を要求しない。",
+      "author_self_check": "事前に両主要句をrepo/outside全入力へ検索し未検出。比喩の中心を非実用性の評価として扱い、永久に改善不能・知人の悪意・具体的な問題箇所は補わない。",
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-mp-000370",
+          "compared_hash": "f007885a16b6d6cc433923d66c8727a7c1d91acd9c02e32c50bbc3f23ac4a7cd",
+          "before_hash": "730cb3d0d650c6946e3476d2f524a0ed049c5a5556293b63eb748ced588f83f5",
+          "judgment": "replace_later_C",
+          "basis": "370Aと同じ過去の時間提供への礼を未来の予約にしない核心を、別の礼の表現で繰り返しており新しい意味目的が弱い。",
+          "human_reviewed": 0
+        }
+      ],
+      "author_revisions": [
+        {
+          "reason": "4690同形式候補の両全文/meta比較後に全面置換。370Aと同じ過去の時間提供への礼を未来の予約にしない核心を、別の礼の表現で繰り返しており新しい意味目的が弱い。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000615",
+            "original_record_hash": "730cb3d0d650c6946e3476d2f524a0ed049c5a5556293b63eb748ced588f83f5",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "730cb3d0d650c6946e3476d2f524a0ed049c5a5556293b63eb748ced588f83f5",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000615",
+            "authored_hash": "730cb3d0d650c6946e3476d2f524a0ed049c5a5556293b63eb748ced588f83f5",
+            "topic": "打合せの時間への謝意",
+            "purpose": "受益の敬語を未来の時間確保にしない",
+            "style": "打合せ後のメール確認",
+            "relationship": "打合せ参加者",
+            "structure": "過去の時間提供への二つの感謝表現",
+            "difficulty_basis": "両方過去のお礼であり未来の依頼を追加しない。丁寧度による差を意味判定へ混ぜない。",
+            "author_self_check": "次回も会う約束や打合せ内容を作らない。"
+          },
+          "after_hash": "8f76fa9b941fcbb1682d7fd3f0f46ee3472e1cee268a54ef9b851bb7e63e9861"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4246b116fc767db1cc49455cc074a992a82613a3b217e4b571bbee60dc9f870e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

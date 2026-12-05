@@ -1,0 +1,237 @@
+{
+  "batch_id": "C-mp-23",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000586",
+      "authored_hash": "4fdff04eb3b5ddf1d8762d0f3a7a10aa63a300441b9fb7bd0b4f27f4ddfc02b6",
+      "topic": "録音機の稼働と確認した音の範囲",
+      "purpose": "収集の範囲の拡大を確認済み事実の拡大にしない",
+      "style": "展示室の日誌の相談",
+      "relationship": "日誌を書く担当者",
+      "structure": "録音可能な範囲と実際に確認した内容",
+      "difficulty_basis": "Bで稼働時間だけ増えても未確認の午前の内容は得られない。主たる記録方針は両方午後の音の範囲。",
+      "author_self_check": "録音精度や誰かが忍び足だったという出来事は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000587",
+      "authored_hash": "3bee4ed60abe0dfe325048afac7e863fcdf8d97b51cc31b72e4153aa6d2d024b",
+      "topic": "返信が要る条件の参加可否",
+      "purpose": "返信規則と現実の参加確認を分ける",
+      "style": "案内文の相談",
+      "relationship": "案内する人と友人",
+      "structure": "限定条件の極性と無返信の推論範囲",
+      "difficulty_basis": "規則は明示的で直接読める。未返信を規則遵守の完全な証拠にしない。",
+      "author_self_check": "人数や返信期限を勝手に設定しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000587",
+            "original_record_hash": "65462e903b49fb625aa4c26845ac27df78d5f768c067c3d1ee690b47952b09ef",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "65462e903b49fb625aa4c26845ac27df78d5f768c067c3d1ee690b47952b09ef",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000587",
+            "authored_hash": "65462e903b49fb625aa4c26845ac27df78d5f768c067c3d1ee690b47952b09ef",
+            "topic": "返信が要る条件の参加可否",
+            "purpose": "返信規則と現実の参加確認を分ける",
+            "style": "案内文の相談",
+            "relationship": "案内する人と友人",
+            "structure": "限定条件の極性と無返信の推論範囲",
+            "difficulty_basis": "規則は明示的で直接読める。未返信を規則遵守の完全な証拠にしない。",
+            "author_self_check": "人数や返信期限を勝手に設定しない。"
+          },
+          "after_hash": "3bee4ed60abe0dfe325048afac7e863fcdf8d97b51cc31b72e4153aa6d2d024b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000588",
+      "authored_hash": "acb8b00e19c42d27e3d56ecc83ce7d31e7e856c3c10c169a1db0aa57b1fa0d90",
+      "topic": "借り手と返却者の関係",
+      "purpose": "明示された主体と省略された主体を区別する",
+      "style": "家族の連絡の確認",
+      "relationship": "兄と妹と連絡を読む家族",
+      "structure": "連体節の格と主節の行為者",
+      "difficulty_basis": "Aは借り手明示、Bは貸し手明示と借り手省略。自然な同一主体補完を認めても必須にしない。",
+      "author_self_check": "本の所有権や図書館の存在を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000589",
+      "authored_hash": "627af28b6e7ea867006734d316562f48e3546150d0a5c5f192f48dbf5b50289d",
+      "topic": "初対面と既存のオンライン交流",
+      "purpose": "対面の初回を交流全体の初回と混同しない",
+      "style": "挨拶の相談",
+      "relationship": "初めて直接会う二人",
+      "structure": "接触経路と挨拶が示す初回の範囲",
+      "difficulty_basis": "Aでは既存関係を保つ補足が自然、Bは交流そのものを作らず通常の挨拶が適切。",
+      "author_self_check": "相手が失礼だと感じることを断定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000590",
+      "authored_hash": "78c3a3954f41ee5d55b9926433c70bcff276b8de85158efb8a33b98a751009f0",
+      "topic": "可否の検討と方法の検討",
+      "purpose": "前向きな含みと実行確約を分ける",
+      "style": "依頼への返事の確認",
+      "relationship": "依頼を受けた人",
+      "structure": "間接疑問の焦点による応答姿勢の違い",
+      "difficulty_basis": "共通の未確約だけで同じにせず、Bが方法探索へ進む姿勢を保つ。",
+      "author_self_check": "考える時間や必要な人員を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000591",
+      "authored_hash": "4bb2056e1f768be4bb8cdf177c54dba4c03b16abb893f1dbe8c793a51bc0bfb2",
+      "topic": "訪問と待機の敬語連絡",
+      "purpose": "移動方向と未提示の待機場所を区別する",
+      "style": "知人への連絡相談",
+      "relationship": "父の予定を伝える人と知人",
+      "structure": "謙譲表現の訪問と相手を待つ行為",
+      "difficulty_basis": "父という同じ主体でも予定する行為は違い、Bで場所まで埋めない。",
+      "author_self_check": "個人宛として自然なおいでを待つ表現を使う。待機場所を自宅と補わない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000591",
+            "original_record_hash": "a0a14d1fabf7da91d7bb630bd818fd1e52e77e6bad1b6adb76265b58769536ba",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "a0a14d1fabf7da91d7bb630bd818fd1e52e77e6bad1b6adb76265b58769536ba",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000591",
+            "authored_hash": "a0a14d1fabf7da91d7bb630bd818fd1e52e77e6bad1b6adb76265b58769536ba",
+            "topic": "訪問と待機の敬語連絡",
+            "purpose": "移動方向と未提示の待機場所を区別する",
+            "style": "知人への連絡相談",
+            "relationship": "父の予定を伝える人と知人",
+            "structure": "謙譲表現の訪問と相手を待つ行為",
+            "difficulty_basis": "父という同じ主体でも予定する行為は違い、Bで場所まで埋めない。",
+            "author_self_check": "そちらの使用の文体好みを意味の主得点へ混ぜない。"
+          },
+          "after_hash": "4bb2056e1f768be4bb8cdf177c54dba4c03b16abb893f1dbe8c793a51bc0bfb2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000592",
+      "authored_hash": "6d75a77353cd9a63400071b05a205810c7e61f633dad53d0ed5cb05cb385ea16",
+      "topic": "旅行記の冒険という表現",
+      "purpose": "文章の位置が変わっても比喩的な経験を許容する",
+      "style": "旅行記の言葉選び相談",
+      "relationship": "旅行記を書く人と友人",
+      "structure": "見出し/感想双方で成立する経験の比喩",
+      "difficulty_basis": "文章の位置は明示されるが、両方で小さな冒険の経験比喩は自然に成立する。危険の実発生を必須としない一般的な語義判断。",
+      "author_self_check": "危険が一切なかったとも未提示の事故とも言わない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000592",
+            "original_record_hash": "48a8acc750bc64cb9999f52524badc3f71e1b5bede9ef8b0c8569bbc60bab5a0",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "48a8acc750bc64cb9999f52524badc3f71e1b5bede9ef8b0c8569bbc60bab5a0",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000592",
+            "authored_hash": "48a8acc750bc64cb9999f52524badc3f71e1b5bede9ef8b0c8569bbc60bab5a0",
+            "topic": "旅行記の冒険という表現",
+            "purpose": "文章の位置が変わっても比喩的な経験を許容する",
+            "style": "旅行記の言葉選び相談",
+            "relationship": "旅行記を書く人と友人",
+            "structure": "見出し/感想双方で成立する経験の比喩",
+            "difficulty_basis": "Aだけ比喩でBなら字義的な危険と固定しない。どちらも主内容は本人にとって新しい経験の評価。",
+            "author_self_check": "危険が一切なかったとも未提示の事故とも言わない。"
+          },
+          "after_hash": "6d75a77353cd9a63400071b05a205810c7e61f633dad53d0ed5cb05cb385ea16"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000593",
+      "authored_hash": "d14ae6b69265438aa60fa2254763823807bfca54812e9d85bac3af7c927205e2",
+      "topic": "二つともが指す売場の部分集合",
+      "purpose": "全体にある品数より直前の提示集合を読む",
+      "style": "店頭の注文の確認",
+      "relationship": "客と店員",
+      "structure": "全体集合と談話上の二項集合",
+      "difficulty_basis": "直前の二品が直接示され、assistantも参照する集合を案内する。全四品へ広げず最後に示した二品を読む課題。",
+      "author_self_check": "価格や在庫切れを作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000593",
+            "original_record_hash": "f2be08bd2e07d6b118072fc33138bf6bc2f54c87da586d21c4f015606c96d9fb",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "f2be08bd2e07d6b118072fc33138bf6bc2f54c87da586d21c4f015606c96d9fb",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000593",
+            "authored_hash": "f2be08bd2e07d6b118072fc33138bf6bc2f54c87da586d21c4f015606c96d9fb",
+            "topic": "二つともが指す売場の部分集合",
+            "purpose": "全体にある品数より直前の提示集合を読む",
+            "style": "店頭の注文の確認",
+            "relationship": "客と店員",
+            "structure": "全体集合と談話上の二項集合",
+            "difficulty_basis": "同じ二つでも大小軸か品種軸かが違う。最後の数詞だけで全部の商品へ広げない。",
+            "author_self_check": "価格や在庫切れを作らない。"
+          },
+          "after_hash": "d14ae6b69265438aa60fa2254763823807bfca54812e9d85bac3af7c927205e2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000594",
+      "authored_hash": "744cb96a0c364b7429839bc43e82e39126f9461b31a7c27b0ae53d3376655225",
+      "topic": "十分の評価対象",
+      "purpose": "限定された評価を全体の品質保証にしない",
+      "style": "先生の評価の記録相談",
+      "relationship": "発表者と先生",
+      "structure": "数量への充足と説明目的への充足",
+      "difficulty_basis": "Bは自然な内容面の評価を認めつつ完全網羅と区別。Aを内容不足という逆評価にもしない。",
+      "author_self_check": "発表時間や専門的な正誤は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer correction: scope/naturalness/classification/public-support difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000594",
+            "original_record_hash": "c0979a5532fbe47afa0eedbe99460e05e4a7543c9a8f7a887a23cf6b4b21566a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "c0979a5532fbe47afa0eedbe99460e05e4a7543c9a8f7a887a23cf6b4b21566a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000594",
+            "authored_hash": "c0979a5532fbe47afa0eedbe99460e05e4a7543c9a8f7a887a23cf6b4b21566a",
+            "topic": "十分の評価対象",
+            "purpose": "限定された評価を全体の品質保証にしない",
+            "style": "先生の評価の記録相談",
+            "relationship": "発表者と先生",
+            "structure": "数量への充足と説明目的への充足",
+            "difficulty_basis": "Bは自然な内容面の評価を認めつつ完全網羅と区別。Aを内容不足という逆評価にもしない。",
+            "author_self_check": "発表時間や専門的な正誤は作らない。"
+          },
+          "after_hash": "744cb96a0c364b7429839bc43e82e39126f9461b31a7c27b0ae53d3376655225"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000595",
+      "authored_hash": "261701df6b85e7fafeeb9df0e87747128254bc265f1aecb05f63c791c6db70a2",
+      "topic": "胸がいっぱいになる異なる出来事",
+      "purpose": "感情の具体種類を決めず比喩の共通意味を保つ",
+      "style": "友人の言葉の確認",
+      "relationship": "強い感情を話す友人",
+      "structure": "感情の契機は異なるが言語化しにくさは同じ",
+      "difficulty_basis": "再会なら喜び/別れなら悲しみという隠れた唯一感情を作らず、比喩の主内容を共通に読む。",
+      "author_self_check": "胸の身体症状や病気の診断を追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "6e7459e95ed9eeb6ad7ee2511aa0547542a660853be08b9cdeca512e4a1edbb6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

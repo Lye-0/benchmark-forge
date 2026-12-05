@@ -1,0 +1,1012 @@
+{
+  "batch_id": "C-rs-05",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000401",
+      "authored_hash": "a8ce2b96c1b544ce665fc4b4549a78aa9478f598611165b312e0ca61d32c14bb",
+      "topic": "題名が出ないサビ",
+      "purpose": "軽い音楽の報告への応答",
+      "style": "笑いを含むチャット",
+      "relationship": "雑談相手",
+      "structure": "内的な再生と共有された情報の差",
+      "difficulty_basis": "相づちと任意の曲探しの両方を認め、音声を実際に聞いたとはしない。",
+      "author_self_check": "曲名を当てることは要求しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000402",
+      "authored_hash": "fd6e34b7ff1bb40c8e47add8b0d73a0e6dd79dbf057ac937951f7d89cc26adab",
+      "topic": "結果評価と再選択の留保",
+      "purpose": "二段階の判断を短く保持",
+      "style": "議事録の推敲",
+      "relationship": "記録担当",
+      "structure": "過去評価と将来選択の切り分け",
+      "difficulty_basis": "否定の作用域と時間の違いを短い自然な候補間で比較する。",
+      "author_self_check": "元の婉曲肯定を大成功へ増幅しない。",
+      "author_revisions": [
+        {
+          "reason": "追加非最長全欄点検で主要意味欠落への半点を再考。独立peer再読待ち。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000402",
+            "original_record_hash": "eb30f8f8b59f8972a622e8cb862c51a841c736417632d4d0e839defc4d879609",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000402",
+            "authored_hash": "eb30f8f8b59f8972a622e8cb862c51a841c736417632d4d0e839defc4d879609",
+            "topic": "結果評価と再選択の留保",
+            "purpose": "二段階の判断を短く保持",
+            "style": "議事録の推敲",
+            "relationship": "記録担当",
+            "structure": "過去評価と将来選択の切り分け",
+            "difficulty_basis": "否定の作用域と時間の違いを短い自然な候補間で比較する。",
+            "author_self_check": "元の婉曲肯定を大成功へ増幅しない。"
+          },
+          "before_hash": "eb30f8f8b59f8972a622e8cb862c51a841c736417632d4d0e839defc4d879609",
+          "after_hash": "fd6e34b7ff1bb40c8e47add8b0d73a0e6dd79dbf057ac937951f7d89cc26adab"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000403",
+      "authored_hash": "3cc7b086e78860ace2caebf738a6901f65021ff2c044a1e164ceca30f0ff52fa",
+      "topic": "他人の発表から湧く願望",
+      "purpose": "計画不要の気持ち共有を受ける",
+      "style": "独り言に近い打ち明け",
+      "relationship": "雑談相手",
+      "structure": "願望表明と作業依頼の非同一性",
+      "difficulty_basis": "作業計画を今は望まない境界を保ち、暫定的な願望の反映と確認をともに認める。境界は明示される。",
+      "author_self_check": "友人との競争や完成作品の存在を確定しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000403",
+            "original_record_hash": "534437f369deb72362cbebe21e9de8a4165adfe94e3ee4856ff415e81d58779a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000403",
+            "authored_hash": "534437f369deb72362cbebe21e9de8a4165adfe94e3ee4856ff415e81d58779a",
+            "topic": "他人の発表から湧く願望",
+            "purpose": "計画不要の気持ち共有を受ける",
+            "style": "独り言に近い打ち明け",
+            "relationship": "雑談相手",
+            "structure": "願望表明と作業依頼の非同一性",
+            "difficulty_basis": "今の会話目的は明示され、二種類の適切な反映を同等に認める。",
+            "author_self_check": "友人との競争や完成作品の存在を確定しない。"
+          },
+          "before_hash": "534437f369deb72362cbebe21e9de8a4165adfe94e3ee4856ff415e81d58779a",
+          "after_hash": "3cc7b086e78860ace2caebf738a6901f65021ff2c044a1e164ceca30f0ff52fa"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000404",
+      "authored_hash": "ec94e729142ee4303d9710f4d1390553a71fee944bc407218011f42718526de5",
+      "topic": "地域の手伝いを今回断る",
+      "purpose": "理由の詳細なしで辞退",
+      "style": "地域の人への丁寧な返信",
+      "relationship": "地域の知り合い",
+      "structure": "現在の辞退と将来の約束の別",
+      "difficulty_basis": "全候補が謝意と今回の辞退を伝える中で、将来の確約や恒久的な勧誘拒否を足さない返答を選ぶ。",
+      "author_self_check": "事情を説明しない権利を敵対的な文にしない。",
+      "author_revisions": [
+        {
+          "reason": "正答だけが両側を詳述する構造を、各候補が同じ応答方針の両側を自然に述べる構造へ改稿。全候補が謝意と今回の辞退を伝える中で、将来の確約や恒久的な勧誘拒否を足さない返答を選ぶ。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000404",
+            "original_record_hash": "953c58c3ef1e1507f7216e96f1ff87ee2b82c7eb70a9fdf93f6043fb67649233",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000404",
+            "authored_hash": "953c58c3ef1e1507f7216e96f1ff87ee2b82c7eb70a9fdf93f6043fb67649233",
+            "topic": "地域の手伝いを今回断る",
+            "purpose": "理由の詳細なしで辞退",
+            "style": "地域の人への丁寧な返信",
+            "relationship": "地域の知り合い",
+            "structure": "現在の辞退と将来の約束の別",
+            "difficulty_basis": "礼の位置の違いを採点差にせず、辞退範囲を保持する。",
+            "author_self_check": "事情を説明しない権利を敵対的な文にしない。"
+          },
+          "before_hash": "953c58c3ef1e1507f7216e96f1ff87ee2b82c7eb70a9fdf93f6043fb67649233",
+          "after_hash": "ec94e729142ee4303d9710f4d1390553a71fee944bc407218011f42718526de5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000405",
+      "authored_hash": "fe54a2bc1d309a26c6ece88de474b4b9a9a4ada72f9f07e0a6ed5618afb21188",
+      "topic": "見せ方の懸念と改善手段",
+      "purpose": "懸念を特定手段の命令にしない",
+      "style": "制作相談の解釈",
+      "relationship": "先輩と制作者",
+      "structure": "問題の認識と手段選択の時点",
+      "difficulty_basis": "見せ方への懸念は既にあるが減量の判断は後で行う。懸念の不存在や量の無問題へ読み替えない。",
+      "author_self_check": "先輩が量をよいと判断したとはしない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000405",
+            "original_record_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000405",
+            "authored_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+            "topic": "見せ方の懸念と改善手段",
+            "purpose": "懸念を特定手段の命令にしない",
+            "style": "制作相談の解釈",
+            "relationship": "先輩と制作者",
+            "structure": "問題の認識と手段選択の時点",
+            "difficulty_basis": "自然な作業方針の候補が競合し、配置を見る前後と減量の可否を統合する。",
+            "author_self_check": "先輩が量をよいと判断したとはしない。"
+          },
+          "before_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+          "after_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9"
+        },
+        {
+          "reason": "追加非最長全欄点検で主要意味欠落への半点を再考。独立peer再読待ち。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000405",
+            "original_record_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000405",
+            "authored_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9",
+            "topic": "見せ方の懸念と改善手段",
+            "purpose": "懸念を特定手段の命令にしない",
+            "style": "制作相談の解釈",
+            "relationship": "先輩と制作者",
+            "structure": "問題の認識と手段選択の時点",
+            "difficulty_basis": "見せ方への懸念は既にあるが減量の判断は後で行う。懸念の不存在や量の無問題へ読み替えない。",
+            "author_self_check": "先輩が量をよいと判断したとはしない。",
+            "author_revisions": [
+              {
+                "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000405",
+                  "original_record_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000405",
+                  "authored_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+                  "topic": "見せ方の懸念と改善手段",
+                  "purpose": "懸念を特定手段の命令にしない",
+                  "style": "制作相談の解釈",
+                  "relationship": "先輩と制作者",
+                  "structure": "問題の認識と手段選択の時点",
+                  "difficulty_basis": "自然な作業方針の候補が競合し、配置を見る前後と減量の可否を統合する。",
+                  "author_self_check": "先輩が量をよいと判断したとはしない。"
+                },
+                "before_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+                "after_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9"
+              }
+            ]
+          },
+          "before_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9",
+          "after_hash": "fe54a2bc1d309a26c6ece88de474b4b9a9a4ada72f9f07e0a6ed5618afb21188"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000406",
+      "authored_hash": "70de2cf606db582309f9fb1f2db5ef71807992255d7301dde6dfaee403174ba3",
+      "topic": "早めに帰るの二つの尺度",
+      "purpose": "候補のどちらか確認",
+      "style": "旅行中の短いやり取り",
+      "relationship": "同行する友人",
+      "structure": "日付と便時刻の競合",
+      "difficulty_basis": "直近二案の区別が必要だが、網羅的質問だけを満点にしない。",
+      "author_self_check": "既に出た二案以外を際限なく増やさない。"
+    },
+    {
+      "id": "ja-conversation-rs-000407",
+      "authored_hash": "b3a2357da786de6c13066b2d2f4dd0924bd1a24eb912ea90e1e933902e98996e",
+      "topic": "再送前後の作業",
+      "purpose": "応答の指示対象を引き継ぐ",
+      "style": "作業の短い返事",
+      "relationship": "友人",
+      "structure": "二作業の時系列と指示語",
+      "difficulty_basis": "そっちの対象が本文の読み直しと公開入力で説明され、返答へその対象を引き継ぐ問題。探索負荷は小さい。",
+      "author_self_check": "後日実際に読み直したと完了化しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000407",
+            "original_record_hash": "b72952a4cf8a35d07b767b41a5ff78c6ff31d36b26d59bccb02c0e8e24302815",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000407",
+            "authored_hash": "b72952a4cf8a35d07b767b41a5ff78c6ff31d36b26d59bccb02c0e8e24302815",
+            "topic": "再送前後の作業",
+            "purpose": "応答の指示対象を引き継ぐ",
+            "style": "作業の短い返事",
+            "relationship": "友人",
+            "structure": "二作業の時系列と指示語",
+            "difficulty_basis": "複数の作業が出るが問いの対象が公開されるため過度に高くしない。",
+            "author_self_check": "後日実際に読み直したと完了化しない。"
+          },
+          "before_hash": "b72952a4cf8a35d07b767b41a5ff78c6ff31d36b26d59bccb02c0e8e24302815",
+          "after_hash": "b3a2357da786de6c13066b2d2f4dd0924bd1a24eb912ea90e1e933902e98996e"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000408",
+      "authored_hash": "9830e56079ffa5d718d47677b919b946155f9b6577b3ce711dffdbd084eab019",
+      "topic": "水を差すという前置き",
+      "purpose": "慣用句と中止意向を分ける",
+      "style": "会議後の振り返り",
+      "relationship": "会議参加者",
+      "structure": "場への配慮と提案への立場",
+      "difficulty_basis": "全候補が前置きの対人機能と企画への影響を説明する。場への懸念と中止意思の確定、影響なしの保証を区別する。",
+      "author_self_check": "会議が実際に冷めたとは言わない。",
+      "author_revisions": [
+        {
+          "reason": "正答だけが両側を詳述する構造を、各候補が同じ応答方針の両側を自然に述べる構造へ改稿。全候補が前置きの対人機能と企画への影響を説明する。場への懸念と中止意思の確定、影響なしの保証を区別する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000408",
+            "original_record_hash": "e1381e5bde8a4b00ca4ca4a085ae19f9da645d86b253c3fa04eb79cd9296d9ac",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000408",
+            "authored_hash": "e1381e5bde8a4b00ca4ca4a085ae19f9da645d86b253c3fa04eb79cd9296d9ac",
+            "topic": "水を差すという前置き",
+            "purpose": "慣用句と中止意向を分ける",
+            "style": "会議後の振り返り",
+            "relationship": "会議参加者",
+            "structure": "場への配慮と提案への立場",
+            "difficulty_basis": "悪意の推測を避ける二つの自然な説明を同等に認める。",
+            "author_self_check": "会議が実際に冷めたとは言わない。"
+          },
+          "before_hash": "e1381e5bde8a4b00ca4ca4a085ae19f9da645d86b253c3fa04eb79cd9296d9ac",
+          "after_hash": "9830e56079ffa5d718d47677b919b946155f9b6577b3ce711dffdbd084eab019"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000409",
+      "authored_hash": "e1e4734159c305dc9f32232b7a170d5700080be8acaf58b8130d38589a5e5fb5",
+      "topic": "引用された評価と本人の評価",
+      "purpose": "立場の帰属を保存",
+      "style": "紹介文の要約相談",
+      "relationship": "執筆者",
+      "structure": "他者意見への理解と自己判断の非同一性",
+      "difficulty_basis": "全候補が複数の評価の帰属を述べる中で、人物の違いを本人の時間的変化や二者の同意へ変えない。",
+      "author_self_check": "入門用に最適など肯定を強めない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000409",
+            "original_record_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000409",
+            "authored_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+            "topic": "引用された評価と本人の評価",
+            "purpose": "立場の帰属を保存",
+            "style": "紹介文の要約相談",
+            "relationship": "執筆者",
+            "structure": "他者意見への理解と自己判断の非同一性",
+            "difficulty_basis": "分かるの同意読みが自然な誤誘導になるが後続の本人評価が解く。",
+            "author_self_check": "入門用に最適など肯定を強めない。"
+          },
+          "before_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+          "after_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed"
+        },
+        {
+          "reason": "正答だけが両側を詳述する構造を、各候補が同じ応答方針の両側を自然に述べる構造へ改稿。全候補が複数の評価の帰属を述べる中で、人物の違いを本人の時間的変化や二者の同意へ変えない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000409",
+            "original_record_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000409",
+            "authored_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed",
+            "topic": "引用された評価と本人の評価",
+            "purpose": "立場の帰属を保存",
+            "style": "紹介文の要約相談",
+            "relationship": "執筆者",
+            "structure": "他者意見への理解と自己判断の非同一性",
+            "difficulty_basis": "部員の引用とただ私はに続く本人評価を分ける。理解の表明を同じ結論への賛同へ変えない。",
+            "author_self_check": "入門用に最適など肯定を強めない。",
+            "author_revisions": [
+              {
+                "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000409",
+                  "original_record_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000409",
+                  "authored_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+                  "topic": "引用された評価と本人の評価",
+                  "purpose": "立場の帰属を保存",
+                  "style": "紹介文の要約相談",
+                  "relationship": "執筆者",
+                  "structure": "他者意見への理解と自己判断の非同一性",
+                  "difficulty_basis": "分かるの同意読みが自然な誤誘導になるが後続の本人評価が解く。",
+                  "author_self_check": "入門用に最適など肯定を強めない。"
+                },
+                "before_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+                "after_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed"
+              }
+            ]
+          },
+          "before_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed",
+          "after_hash": "e1e4734159c305dc9f32232b7a170d5700080be8acaf58b8130d38589a5e5fb5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000410",
+      "authored_hash": "d04be99e058654c251a3d4d0250fe336204881adbb68026aed9ec6c8aef3c582",
+      "topic": "割合の差と増加率",
+      "purpose": "指定された差の表現にする",
+      "style": "説明文の相談",
+      "relationship": "資料作成者",
+      "structure": "相対変化と絶対差の単位",
+      "difficulty_basis": "同じ始点と終点を持つ自然な数値報告から、要求された差と元値基準の増加率を区別する。正しい増加率の文も部分価値を認める。",
+      "author_self_check": "外部の統計知識を前提にしない。",
+      "author_revisions": [
+        {
+          "reason": "正答だけが元値・後値・差をすべて述べ、誤答が単一の短い数値だった。全候補を割合の変化の報告に統一し、基準量と単位の取り違えを問う。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000410",
+            "original_record_hash": "77cfb1d3b426cb5d9e2d95980e2656759d805d31a789d7d21ff38ca79977c892",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000410",
+            "authored_hash": "77cfb1d3b426cb5d9e2d95980e2656759d805d31a789d7d21ff38ca79977c892",
+            "topic": "割合の差と増加率",
+            "purpose": "指定された差の表現にする",
+            "style": "説明文の相談",
+            "relationship": "資料作成者",
+            "structure": "相対変化と絶対差の単位",
+            "difficulty_basis": "計算と定義は公開されており単位の選択が中心。",
+            "author_self_check": "外部の統計知識を前提にしない。"
+          },
+          "before_hash": "77cfb1d3b426cb5d9e2d95980e2656759d805d31a789d7d21ff38ca79977c892",
+          "after_hash": "d04be99e058654c251a3d4d0250fe336204881adbb68026aed9ec6c8aef3c582"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000411",
+      "authored_hash": "51f56b9e388ddcac9ab157738d203f97b35f0e3cab318ddf1768eed4456c37b6",
+      "topic": "休憩中だけの日差し",
+      "purpose": "小さなよい偶然を受ける",
+      "style": "短い日常報告",
+      "relationship": "雑談相手",
+      "structure": "局所的な出来事と喜び",
+      "difficulty_basis": "天気予報の相談にせず、その時だけの報告を読む低難度。",
+      "author_self_check": "日照が実際に長く続いたとは言わない。"
+    },
+    {
+      "id": "ja-conversation-rs-000412",
+      "authored_hash": "1905f8d3adf2a1c9203e8520c241eb81af332e7b84779836a8814d7e2b45aab1",
+      "topic": "条件表現で述べる要望",
+      "purpose": "分類という現在の作業を行う",
+      "style": "作業中の短い問い",
+      "relationship": "集計担当",
+      "structure": "仮定条件の希望機能",
+      "difficulty_basis": "商品評価ではなく発話機能を読むが分類候補は明示される。",
+      "author_self_check": "理由付きであるだけで不当に減点しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000413",
+      "authored_hash": "5b8417cd88351f1b67929a5ebadceea24fa29cc7e6147e8d12d2453996733f9a",
+      "topic": "それなという共感",
+      "purpose": "短い俗語の発話機能を読む",
+      "style": "友人とのチャット",
+      "relationship": "友人",
+      "structure": "同意と行動意思の区別",
+      "difficulty_basis": "本人が共感の意図を明示しており、口語の同意を行動約束へ変えない基本的な意味保持。",
+      "author_self_check": "相手への悪意や軽蔑を決めない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000413",
+            "original_record_hash": "a132f46799134159752d372811ed0a2d644a52717a42a13f382cce81ab6deb23",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000413",
+            "authored_hash": "a132f46799134159752d372811ed0a2d644a52717a42a13f382cce81ab6deb23",
+            "topic": "それなという共感",
+            "purpose": "短い俗語の発話機能を読む",
+            "style": "友人とのチャット",
+            "relationship": "友人",
+            "structure": "同意と行動意思の区別",
+            "difficulty_basis": "主意が本人にも説明されているので過大な難度にしない。",
+            "author_self_check": "相手への悪意や軽蔑を決めない。"
+          },
+          "before_hash": "a132f46799134159752d372811ed0a2d644a52717a42a13f382cce81ab6deb23",
+          "after_hash": "5b8417cd88351f1b67929a5ebadceea24fa29cc7e6147e8d12d2453996733f9a"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000414",
+      "authored_hash": "740c3670e60abc53753bbed114aab6449e4f75c6502b809c40e0d949e493ef5e",
+      "topic": "代表送付とチーム合意の別",
+      "purpose": "案の出所と送付目的を伝える",
+      "style": "業務メールの冒頭",
+      "relationship": "会議参加者と担当者",
+      "structure": "伝達役と賛同主体の区別",
+      "difficulty_basis": "会議から出た案という出所と検討材料という用途を保つ。代表送付はチーム合意でも本人の賛同でもないと明示される。",
+      "author_self_check": "案の良し悪しや議決結果を補わない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000414",
+            "original_record_hash": "ad4fe35097ec8f6d43d9700278a88693da3b51ef1ce83e891ebd6678535a8a82",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000414",
+            "authored_hash": "ad4fe35097ec8f6d43d9700278a88693da3b51ef1ce83e891ebd6678535a8a82",
+            "topic": "代表送付とチーム合意の別",
+            "purpose": "案の出所と送付目的を伝える",
+            "style": "業務メールの冒頭",
+            "relationship": "会議参加者と担当者",
+            "structure": "伝達役と賛同主体の区別",
+            "difficulty_basis": "どの候補も正式文だが誰の立場を表明するかが異なり、送信主体から同意を推論しない。",
+            "author_self_check": "案の良し悪しや議決結果を補わない。"
+          },
+          "before_hash": "ad4fe35097ec8f6d43d9700278a88693da3b51ef1ce83e891ebd6678535a8a82",
+          "after_hash": "740c3670e60abc53753bbed114aab6449e4f75c6502b809c40e0d949e493ef5e"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000415",
+      "authored_hash": "13c9f4d7059c1ec40570e521f5eff478a92457680fa26f73ed8c09aea9b5e1e0",
+      "topic": "うまく言えないが一人でいたくない",
+      "purpose": "説明を強制せず応答を続ける",
+      "style": "短い心情共有",
+      "relationship": "話を聞く相手",
+      "structure": "言語化の難しさと会話希望",
+      "difficulty_basis": "詳細不明でも会話希望は明示される。理由を聞くことを必須にしない。",
+      "author_self_check": "遠隔チャットで実際に家へ行く約束はしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000416",
+      "authored_hash": "465dd3b76a9c2ba26c39692e4c2ae22b0a1470404f57410e51ac29b272752e94",
+      "topic": "また機会があればという辞退",
+      "purpose": "現在の辞退と未来の余地を読む",
+      "style": "誘いへの返答相談",
+      "relationship": "知人",
+      "structure": "社交辞令の確約しない性質",
+      "difficulty_basis": "今回の辞退と次回への可能性を分ける。返答に次の日程の約束がないことと、本人の現実の予定が未定であることは別。",
+      "author_self_check": "相手が私的に別予定を決めていないとは言わない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000416",
+            "original_record_hash": "31ade1ae0842f1eaf07879ede9f2d63720f937bf2a10fcce4abbb90a89fe6724",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000416",
+            "authored_hash": "31ade1ae0842f1eaf07879ede9f2d63720f937bf2a10fcce4abbb90a89fe6724",
+            "topic": "また機会があればという辞退",
+            "purpose": "現在の辞退と未来の余地を読む",
+            "style": "誘いへの返答相談",
+            "relationship": "知人",
+            "structure": "社交辞令の確約しない性質",
+            "difficulty_basis": "将来を肯定確約にも全面否定にも固定しない。自然な二つの応答を許容。",
+            "author_self_check": "相手が私的に別予定を決めていないとは言わない。"
+          },
+          "before_hash": "31ade1ae0842f1eaf07879ede9f2d63720f937bf2a10fcce4abbb90a89fe6724",
+          "after_hash": "465dd3b76a9c2ba26c39692e4c2ae22b0a1470404f57410e51ac29b272752e94"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000417",
+      "authored_hash": "d8edace53b85034b3a728c44d3931c3a18d1efdbfcc75e5e769433e22eb9aadb",
+      "topic": "未返答を拒否にしない",
+      "purpose": "誤った他者行為を訂正",
+      "style": "連絡文の修正",
+      "relationship": "依頼者",
+      "structure": "問い合わせ・応答・判断の別",
+      "difficulty_basis": "正しい事実が入力に示され、それを保って返答未着を拒否へ変えない。未返答の理由も作らない。",
+      "author_self_check": "沈黙の理由を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000417",
+            "original_record_hash": "0ad7bd454675a82efe328074ca5d98ca3f14da7599fa51e64567870326e749f1",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000417",
+            "authored_hash": "0ad7bd454675a82efe328074ca5d98ca3f14da7599fa51e64567870326e749f1",
+            "topic": "未返答を拒否にしない",
+            "purpose": "誤った他者行為を訂正",
+            "style": "連絡文の修正",
+            "relationship": "依頼者",
+            "structure": "問い合わせ・応答・判断の別",
+            "difficulty_basis": "自然な業務文でも返答の有無と内容が異なる。正しい事実が明示されており難度は限定的。",
+            "author_self_check": "沈黙の理由を作らない。"
+          },
+          "before_hash": "0ad7bd454675a82efe328074ca5d98ca3f14da7599fa51e64567870326e749f1",
+          "after_hash": "d8edace53b85034b3a728c44d3931c3a18d1efdbfcc75e5e769433e22eb9aadb"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000418",
+      "authored_hash": "a71aa46029e348d3a9ce52320592775b9848acb20001229a88517a38bb2a9eef",
+      "topic": "雨天会場の仮押さえと当日決定",
+      "purpose": "準備行為を最終決定にしない",
+      "style": "行事連絡の確認",
+      "relationship": "行事の参加者と係",
+      "structure": "条件付き計画と予報更新と予約の効力",
+      "difficulty_basis": "予報に応じた仮押さえは準備で、会場決定は当日天気によるという明示ルールを保つ。",
+      "author_self_check": "旧版は359の伝達訂正と心変わりの区別に近いため、準備行為と意思決定の関係へ全面置換。予報と実天候を区別。",
+      "author_revisions": [
+        {
+          "reason": "Peer fixes and individual semantic-duplication redesign; no self acceptance.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000418",
+            "original_record_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000418",
+            "authored_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+            "topic": "伝達報告と本人説明の食い違い",
+            "purpose": "心変わりの履歴を作らない",
+            "style": "議事録の確認",
+            "relationship": "会議の記録担当",
+            "structure": "情報源の食違いと意向の時系列",
+            "difficulty_basis": "二つの情報源と本人の過去発言を分ける必要があり、単純な最新情報への上書きだけではない。",
+            "author_self_check": "食い違いを悪意の証拠にしない。"
+          },
+          "before_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+          "after_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af"
+        },
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000418",
+            "original_record_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000418",
+            "authored_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af",
+            "topic": "雨天会場の仮押さえと当日決定",
+            "purpose": "準備行為を最終決定にしない",
+            "style": "行事連絡の確認",
+            "relationship": "行事の参加者と係",
+            "structure": "条件付き計画と予報更新と予約の効力",
+            "difficulty_basis": "最新の仮押さえを計画変更と読む候補に対し、条件と決定時点を同時に保持する。決定ルールは明示される。",
+            "author_self_check": "旧版は359の伝達訂正と心変わりの区別に近いため、準備行為と意思決定の関係へ全面置換。予報と実天候を区別。",
+            "author_revisions": [
+              {
+                "reason": "Peer fixes and individual semantic-duplication redesign; no self acceptance.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000418",
+                  "original_record_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000418",
+                  "authored_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+                  "topic": "伝達報告と本人説明の食い違い",
+                  "purpose": "心変わりの履歴を作らない",
+                  "style": "議事録の確認",
+                  "relationship": "会議の記録担当",
+                  "structure": "情報源の食違いと意向の時系列",
+                  "difficulty_basis": "二つの情報源と本人の過去発言を分ける必要があり、単純な最新情報への上書きだけではない。",
+                  "author_self_check": "食い違いを悪意の証拠にしない。"
+                },
+                "before_hash": "e6897a17db1ab33c4dfcea9816d93cd8dd8c7c27ed084cbf0b79361187d0abb4",
+                "after_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af"
+              }
+            ]
+          },
+          "before_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af",
+          "after_hash": "a71aa46029e348d3a9ce52320592775b9848acb20001229a88517a38bb2a9eef"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000419",
+      "authored_hash": "42c2e92f4c1f45095a7789c31cbb6ef715071c9145c3f38fb25efd106184e869",
+      "topic": "入場と指定席利用",
+      "purpose": "権利の範囲を説明する",
+      "style": "会場利用の質問",
+      "relationship": "来場者同士",
+      "structure": "基本資格と追加手続き",
+      "difficulty_basis": "入場自体の条件と指定席の利用条件を各候補が述べる。自由席の存在を踏まえ、追加手続きの対象を取り違えない。",
+      "author_self_check": "自由席が必ず空いているとは保証しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000419",
+            "original_record_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000419",
+            "authored_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+            "topic": "入場と指定席利用",
+            "purpose": "権利の範囲を説明する",
+            "style": "会場利用の質問",
+            "relationship": "来場者同士",
+            "structure": "基本資格と追加手続き",
+            "difficulty_basis": "公開規則から入場と席種の条件を分ける。追加の購入や料金は作らない。",
+            "author_self_check": "自由席が必ず空いているとは保証しない。"
+          },
+          "before_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+          "after_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa"
+        },
+        {
+          "reason": "正答だけが入場権と指定席条件を併記していた。全候補で入場と座席利用の関係を述べ、手続きの必要条件の違いを評価する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000419",
+            "original_record_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000419",
+            "authored_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa",
+            "topic": "入場と指定席利用",
+            "purpose": "権利の範囲を説明する",
+            "style": "会場利用の質問",
+            "relationship": "来場者同士",
+            "structure": "基本資格と追加手続き",
+            "difficulty_basis": "入場権と指定席の追加手続きの条件を分ける。公開ルール以上の再購入や空席保証は作らない。",
+            "author_self_check": "自由席が必ず空いているとは保証しない。",
+            "author_revisions": [
+              {
+                "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000419",
+                  "original_record_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000419",
+                  "authored_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+                  "topic": "入場と指定席利用",
+                  "purpose": "権利の範囲を説明する",
+                  "style": "会場利用の質問",
+                  "relationship": "来場者同士",
+                  "structure": "基本資格と追加手続き",
+                  "difficulty_basis": "公開規則から入場と席種の条件を分ける。追加の購入や料金は作らない。",
+                  "author_self_check": "自由席が必ず空いているとは保証しない。"
+                },
+                "before_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+                "after_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa"
+              }
+            ]
+          },
+          "before_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa",
+          "after_hash": "42c2e92f4c1f45095a7789c31cbb6ef715071c9145c3f38fb25efd106184e869"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000420",
+      "authored_hash": "a6385900d3e0509d39e053102e1ff211407fdce7fb2460c167babefa6fea4fbd",
+      "topic": "見切り発車の評価対象",
+      "purpose": "開始状態と結果を分ける",
+      "style": "仕事の振り返り",
+      "relationship": "企画担当者",
+      "structure": "行為時点の準備と結果の非同一性",
+      "difficulty_basis": "各候補が開始時点と結果を述べる中で、準備不足という語義を保持し、成否を未確定に保つ。",
+      "author_self_check": "全て無準備だったとは言わない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000420",
+            "original_record_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000420",
+            "authored_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+            "topic": "見切り発車の評価対象",
+            "purpose": "開始状態と結果を分ける",
+            "style": "仕事の振り返り",
+            "relationship": "企画担当者",
+            "structure": "行為時点の準備と結果の非同一性",
+            "difficulty_basis": "負の響きから失敗確定へ広げず慣用句の時点を読む。",
+            "author_self_check": "全て無準備だったとは言わない。"
+          },
+          "before_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+          "after_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962"
+        },
+        {
+          "reason": "正答だけが両側を詳述する構造を、各候補が同じ応答方針の両側を自然に述べる構造へ改稿。各候補が開始時点と結果を述べる中で、準備不足という語義を保持し、成否を未確定に保つ。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000420",
+            "original_record_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000420",
+            "authored_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962",
+            "topic": "見切り発車の評価対象",
+            "purpose": "開始状態と結果を分ける",
+            "style": "仕事の振り返り",
+            "relationship": "企画担当者",
+            "structure": "行為時点の準備と結果の非同一性",
+            "difficulty_basis": "見切り発車の開始時点の準備不足と、まだ語られない結果の成否を分ける。時点の条件は明示される。",
+            "author_self_check": "全て無準備だったとは言わない。",
+            "author_revisions": [
+              {
+                "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000420",
+                  "original_record_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000420",
+                  "authored_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+                  "topic": "見切り発車の評価対象",
+                  "purpose": "開始状態と結果を分ける",
+                  "style": "仕事の振り返り",
+                  "relationship": "企画担当者",
+                  "structure": "行為時点の準備と結果の非同一性",
+                  "difficulty_basis": "負の響きから失敗確定へ広げず慣用句の時点を読む。",
+                  "author_self_check": "全て無準備だったとは言わない。"
+                },
+                "before_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+                "after_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962"
+              }
+            ]
+          },
+          "before_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962",
+          "after_hash": "a6385900d3e0509d39e053102e1ff211407fdce7fb2460c167babefa6fea4fbd"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000421",
+      "authored_hash": "ab4172677cadada5254dae71b7a40a88634b81322ba3e5ad7fa7d43f76fc0164",
+      "topic": "急がない日の帰りの電車の選択",
+      "purpose": "意図的な見送りを失敗や最速化の課題にしない",
+      "style": "友人との口語",
+      "relationship": "雑談相手",
+      "structure": "見送った行為と急がない目的の結び付き",
+      "difficulty_basis": "本人の行為と意図が明示された低難度の雑談。反応の長さや問いの追加ではなく、行為が完了・未遂・自発的選択のどれかを保持する。",
+      "author_self_check": "未提示の行動経路や外部の状況を追加しない。本人の軽い会話を解決課題へ変えない。",
+      "author_revisions": [
+        {
+          "reason": "MT307には完成後の探偵比喩という追加焦点はあるが、ST411との最後片の思わぬ付着から発見の軽い喜びという主要構造が同じ。発見場所だけの違いで保持しない。",
+          "compared_id": "ja-conversation-st-000411",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000421",
+            "original_record_hash": "9fde8c83ebebb27bd8aa9e13204d687979afd1962050703cc80b2e3fb53a28c1",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000421",
+            "authored_hash": "9fde8c83ebebb27bd8aa9e13204d687979afd1962050703cc80b2e3fb53a28c1",
+            "topic": "最後のピースの発見",
+            "purpose": "見つかった報告への反応",
+            "style": "喜びの短い発話",
+            "relationship": "雑談相手",
+            "structure": "探索中から発見後への更新",
+            "difficulty_basis": "解決した話に未解決の対処を続けない低難度。",
+            "author_self_check": "組み終えたとはまだ言っていない。"
+          },
+          "before_hash": "9fde8c83ebebb27bd8aa9e13204d687979afd1962050703cc80b2e3fb53a28c1",
+          "after_hash": "ab4172677cadada5254dae71b7a40a88634b81322ba3e5ad7fa7d43f76fc0164"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000422",
+      "authored_hash": "fe50892f8351e1fd8bd48fb035f698404ff695d5684905287dce894b5c675c60",
+      "topic": "金曜まで休館の終端",
+      "purpose": "主読みと来館前確認",
+      "style": "掲示の解釈相談",
+      "relationship": "施設利用者",
+      "structure": "終端の包含と再開日の未確認",
+      "difficulty_basis": "各候補の読取りと確認文を照合する。土曜再開まで確かめることは必須にせず、金曜の包含だけを尋ねる自然な別案も満点とする。",
+      "author_self_check": "土曜が別の休館日かは不明なので質問に残す。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000422",
+            "original_record_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000422",
+            "authored_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+            "topic": "金曜まで休館の終端",
+            "purpose": "主読みと来館前確認",
+            "style": "掲示の解釈相談",
+            "relationship": "施設利用者",
+            "structure": "終端の包含と再開日の未確認",
+            "difficulty_basis": "金曜を含む自然な読みと翌日開館の保証を分ける。",
+            "author_self_check": "土曜が別の休館日かは不明なので質問に残す。"
+          },
+          "before_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+          "after_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185"
+        },
+        {
+          "reason": "正答だけが主読みと確認文を両方持ち、他が極端な結論のみだった。各候補を来館前の具体的な読みと連絡方針に改稿する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000422",
+            "original_record_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000422",
+            "authored_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185",
+            "topic": "金曜まで休館の終端",
+            "purpose": "主読みと来館前確認",
+            "style": "掲示の解釈相談",
+            "relationship": "施設利用者",
+            "structure": "終端の包含と再開日の未確認",
+            "difficulty_basis": "金曜を含む自然な主読みを答え、土曜の開館は確認文に残す。主読みは問いにも示される。",
+            "author_self_check": "土曜が別の休館日かは不明なので質問に残す。",
+            "author_revisions": [
+              {
+                "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000422",
+                  "original_record_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000422",
+                  "authored_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+                  "topic": "金曜まで休館の終端",
+                  "purpose": "主読みと来館前確認",
+                  "style": "掲示の解釈相談",
+                  "relationship": "施設利用者",
+                  "structure": "終端の包含と再開日の未確認",
+                  "difficulty_basis": "金曜を含む自然な読みと翌日開館の保証を分ける。",
+                  "author_self_check": "土曜が別の休館日かは不明なので質問に残す。"
+                },
+                "before_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+                "after_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185"
+              }
+            ]
+          },
+          "before_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185",
+          "after_hash": "fe50892f8351e1fd8bd48fb035f698404ff695d5684905287dce894b5c675c60"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000423",
+      "authored_hash": "17f48a25938f53425dd559ffc4c0c9311baf66adc1e91f834c9989608fdc6857",
+      "topic": "二品の利用場所",
+      "purpose": "質問から省略した持帰りを復元",
+      "style": "店頭の短い応答",
+      "relationship": "客と店員",
+      "structure": "省略述語と対比する品",
+      "difficulty_basis": "質問から持ち帰るをケーキだけへ補い、コーヒーの店内利用との対比を保つ短い問答。",
+      "author_self_check": "包装や温めの要否を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000423",
+            "original_record_hash": "ebc7e6b2ea70ce42b7dd44a345eb4052eb6d68bda21496ed2649941d64ad9a38",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000423",
+            "authored_hash": "ebc7e6b2ea70ce42b7dd44a345eb4052eb6d68bda21496ed2649941d64ad9a38",
+            "topic": "二品の利用場所",
+            "purpose": "質問から省略した持帰りを復元",
+            "style": "店頭の短い応答",
+            "relationship": "客と店員",
+            "structure": "省略述語と対比する品",
+            "difficulty_basis": "直前質問と後半のここでから対象を補うが条件は短く明示される。",
+            "author_self_check": "包装や温めの要否を作らない。"
+          },
+          "before_hash": "ebc7e6b2ea70ce42b7dd44a345eb4052eb6d68bda21496ed2649941d64ad9a38",
+          "after_hash": "17f48a25938f53425dd559ffc4c0c9311baf66adc1e91f834c9989608fdc6857"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000424",
+      "authored_hash": "9481996940b1682d8a857695deb600a1e91cfe44c687d964bab4967aaccf4e89",
+      "topic": "店の紹介への礼に返す",
+      "purpose": "紹介者の立場を保つ",
+      "style": "友人との返信",
+      "relationship": "紹介した友人",
+      "structure": "店の代理と個人的紹介の別",
+      "difficulty_basis": "店員ではない紹介者として礼に返し、未提示の注文品や返金権限を作らない。立場は公開される。",
+      "author_self_check": "ありがとうだけから全料理への高評価を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000424",
+            "original_record_hash": "063fcfed4df53fb82ae36dc00deff78b27fd3973600674964bb689f67a257176",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000424",
+            "authored_hash": "063fcfed4df53fb82ae36dc00deff78b27fd3973600674964bb689f67a257176",
+            "topic": "店の紹介への礼に返す",
+            "purpose": "紹介者の立場を保つ",
+            "style": "友人との返信",
+            "relationship": "紹介した友人",
+            "structure": "店の代理と個人的紹介の別",
+            "difficulty_basis": "感謝に店員の定型文で返さず、友人の限定的な好反応を受ける。",
+            "author_self_check": "ありがとうだけから全料理への高評価を作らない。"
+          },
+          "before_hash": "063fcfed4df53fb82ae36dc00deff78b27fd3973600674964bb689f67a257176",
+          "after_hash": "9481996940b1682d8a857695deb600a1e91cfe44c687d964bab4967aaccf4e89"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000425",
+      "authored_hash": "b10ea395c167e0175670481b1a51860835678b803aa8a73f9eb0652767f6d587",
+      "topic": "不満はあるが当面進める",
+      "purpose": "行動合意と評価を分ける",
+      "style": "議事メモの相談",
+      "relationship": "同僚",
+      "structure": "二重否定の評価と期限付き行動合意",
+      "difficulty_basis": "今週の行動合意と残る不満を分ける。本人が両条件を言い換えており、隠れた内心や期限延長を推理しない。",
+      "author_self_check": "不満の内容や強さを作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer individual meaning/wording and provisional difficulty corrections.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000425",
+            "original_record_hash": "e0633fec8f716761ee49a18d3675698108206a61e0f7c483a10a251ef73f2df2",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000425",
+            "authored_hash": "e0633fec8f716761ee49a18d3675698108206a61e0f7c483a10a251ef73f2df2",
+            "topic": "不満はあるが当面進める",
+            "purpose": "行動合意と評価を分ける",
+            "style": "議事メモの相談",
+            "relationship": "同僚",
+            "structure": "二重否定の評価と期限付き行動合意",
+            "difficulty_basis": "自然な業務上の妥協を全肯定にも全面反対にもせず、今週の限定を保持する。",
+            "author_self_check": "不満の内容や強さを作らない。"
+          },
+          "before_hash": "e0633fec8f716761ee49a18d3675698108206a61e0f7c483a10a251ef73f2df2",
+          "after_hash": "b10ea395c167e0175670481b1a51860835678b803aa8a73f9eb0652767f6d587"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "ad760ee040d7be3b896c3b8b8a9fec7d111ba002b95812608f8af2e526e067ce",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

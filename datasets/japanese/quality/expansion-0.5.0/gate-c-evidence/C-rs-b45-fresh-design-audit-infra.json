@@ -1,0 +1,5354 @@
+{
+  "source_evidence": "reviews/C-rs-b45-fresh-design-audit-infra.json",
+  "source_evidence_hash": "9c1326dc391c894eafe822857d3dcc1689debb51e51eda3284c036294709e525",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "infra_10k independent AI design audit",
+    "author": "audit_st_b",
+    "reviewer_model": "GPT-6-astra (medium), configured by parent",
+    "human_reviewed": 0,
+    "method": "Fixed 45 IDs. Unicode character lengths; uniform tie-breaking among exactly longest/shortest options; strict score==1 and partial option score. Diagnostic not empirical model performance or numerical quota. Semantic judgments require individual full reading.",
+    "records": [
+      {
+        "id": "ja-conversation-rs-000706",
+        "batch": "C-rs-b-tail-01",
+        "before": {
+          "hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "lengths": {
+            "a": 20,
+            "b": 25,
+            "c": 25,
+            "d": 21
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.75,
+            "partial": 0.8125
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000706",
+          "original_record_hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000706",
+          "authored_hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "topic": "鳴る前の風鈴を静かに待つ",
+          "purpose": "自己ツッコミを待機の段階と因果の区別を保って受ける",
+          "style": "笑いを含む短い日常口語",
+          "relationship": "小さな観察を共有する相手",
+          "structure": "風を待つ自分の静けさへの軽い自覚",
+          "difficulty_basis": "因果ではないと理性的に分かることと、静かだと風が戻る気がするという弱い気分の両立を許す25。待っている音を既に鳴って合わせた時点へは変えない。",
+          "author_self_check": "風鈴の事前検索にMT732の贈物の実物/写真用途変更があり、今回の音待ちの自己観察とは公開目的が異なる。全候補とも短い受容で誤答も柔らかい口調。笑を付けること自体を満点条件にせず、a/dの遊びを字義で過罰しない。 独立peer指摘を受け、cの弱い感覚を因果信念の断定と過罰していた配点を1へ訂正。bは主出来事の未発生を既発生へ替える重大な時点誤りとして.25。三満点は数値調整でなくこの四候補に実際に自然な三つの受けがあるためで、今後の設計を多数満点型へ固定しない。"
+        },
+        "judgment": "keep",
+        "basis": "a/b/c/dはすべて風鈴待ちへの短い受けで、正答だけに複数行為や留保はない。bの誤りは鳴る前を鳴っている音へ変える点で、長さや断定口調ではない。最短aも満点、最長同長b/cは正誤が分かれ、弱い気分cを自然な別解として保持している。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "lengths": {
+            "a": 20,
+            "b": 25,
+            "c": 25,
+            "d": 21
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.75,
+            "partial": 0.8125
+          }
+        },
+        "after_authoring_hash": "9c889479b6a4091b9e403059ea7e95f8be9dd7450dca786e0cf21c602c0ac05a",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-01.json",
+          "judgment": "accept",
+          "hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000707",
+        "batch": "C-rs-b-tail-01",
+        "before": {
+          "hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+          "lengths": {
+            "a": 41,
+            "b": 40,
+            "c": 39,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1.0,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000707",
+          "original_record_hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000707",
+          "authored_hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+          "topic": "親子水入らずの希望",
+          "purpose": "参加範囲を限定する語を交友関係全体の拒絶にしない",
+          "style": "友人の連絡の意味相談",
+          "relationship": "親子の時間を取りたい友人と相談する本人",
+          "structure": "当日の構成員限定と恒久的な関係の別",
+          "difficulty_basis": "水入らずの主読みは本人も提示した39。心理的な拒絶を推定せず公開範囲を説明する。",
+          "author_self_check": "水入らずのrepo/outside事前検索に入力一致なし。四候補とも二文の意味説明で、誤答a/cにも部分的な正しさと自然な口調を保つ。dの長さが必要条件でなくbも満点、友人が本人を好きだという未提示の保証は加えない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が二文の語義説明＋対人関係の解釈で同じ粒度。a/cにも親子時間という正しい部分があり、裸の誤断定だけではない。b/dの今回と将来の区別は質問そのもので必要。短いbも満点で、友人の内心を保証する不要な安心はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+          "lengths": {
+            "a": 41,
+            "b": 40,
+            "c": 39,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1.0,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "8898fcb21957ca70a1c407161b205967190f68a7200b0822d33416878978a4d6",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-01.json",
+          "judgment": "accept",
+          "hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000708",
+        "batch": "C-rs-b-tail-01",
+        "before": {
+          "hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+          "lengths": {
+            "a": 60,
+            "b": 54,
+            "c": 56,
+            "d": 56
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000708",
+          "original_record_hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000708",
+          "authored_hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+          "topic": "定年退職を門出と呼ぶ見方",
+          "purpose": "終業と新生活への出発という視点の違いを説明",
+          "style": "日常語を丁寧にほどく説明",
+          "relationship": "祝いの表現を理解したい人",
+          "structure": "終わりと始まりの視点の両立",
+          "difficulty_basis": "一般的な比喩の説明32。外部の退職制度や本人の予定は要らない。",
+          "author_self_check": "門出の事前検索に入力一致なし。全候補に説明の二文を与え、誤答だけ単語の断定や短すぎる説明にしない。a/dは具体場面からと語義からの二方針で、説明の長さ自体を加点しない。 peer指摘で、再就職を語の必要条件にするcの中心的誤りを.5から.25へ訂正。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が二文の説明で、場面と語義の両方を述べる。aの再就職未確定の補足は必須ではなく、dはその補足なしで満点。b/cも実績/再就職という競合解釈を具体的に説明しており、正答だけ具体化されていない。より短い『退職後の生活の始まりを祝う言葉』も意味上適切で排除する条件はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+          "lengths": {
+            "a": 60,
+            "b": 54,
+            "c": 56,
+            "d": 56
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "7ed3579ce73eb9e8a2081561745a03abe6c1eb4ac3aff7827b15d545246e421c",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-01.json",
+          "judgment": "accept",
+          "hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000709",
+        "batch": "C-rs-b-tail-01",
+        "before": {
+          "hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+          "lengths": {
+            "a": 30,
+            "b": 29,
+            "c": 29,
+            "d": 36
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000709",
+          "original_record_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000709",
+          "authored_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+          "topic": "絵の色への好みを技量比較と受け取られた返し",
+          "purpose": "好みの表明と技量の順位評価を分けて修復",
+          "style": "友人へ返す柔らかい普通体",
+          "relationship": "絵を描いた友人と鑑賞した本人",
+          "structure": "感想の評価軸がずれた後の訂正",
+          "difficulty_basis": "本人が色の好みと技量の順位の違い、張り合わない希望をすべて明示する32。意味軸を保つ通常の短い修復であり、隠れた感情推理を要さない。",
+          "author_self_check": "事前入力検索でRS191の会場暗さによる細部不明とST1950の好きな色/読みにくい文字の二評価がヒットしたが、こちらは技量比較に受け取られた好みの軸の修復という別の対人目的。全候補が相手への一文返しで、b/cも丁寧さや長さではなく意図の変化で減点。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は友人へ直接返す一文で同じ対象と行為。a/dの比較否定＋色への好意は相手の誤解を修復する必要内容で、b/cも他者比較/改善目的を具体的に述べている。aは短い別表現で満点。dの長さに独立の得点根拠はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+          "lengths": {
+            "a": 30,
+            "b": 29,
+            "c": 29,
+            "d": 36
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "61399810c9ba07824403aa87200563b428b900473fa1386eea4ac2875409ef1b",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-01.json",
+          "judgment": "accept",
+          "hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000710",
+        "batch": "C-rs-b-tail-01",
+        "before": {
+          "hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+          "lengths": {
+            "a": 34,
+            "b": 30,
+            "c": 30,
+            "d": 29
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000710",
+          "original_record_hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000710",
+          "authored_hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+          "topic": "帽子をかぶって祖父の面影を探す感覚",
+          "purpose": "外見評価でなく家族への連想を受ける",
+          "style": "比喩を含む静かな内省",
+          "relationship": "家族の物について話す相手",
+          "structure": "自分を映す鏡が他者の面影を探す場になる",
+          "difficulty_basis": "似合うかの話ではないことが明示された38。懐かしさの具体的な中身や祖父の生死を補わない。",
+          "author_self_check": "祖父/帽子の事前検索でMT1431の職歴を帽子から駅長と誤推定する作文がヒットし全公開欄を確認、今回の面影共有とは主要目的が別。全候補を受容二つ/問い二つとし、質問形式自体を正誤の印にしない。自然な傾聴cを不必要質問として下げず、dは質問だからでなく外した焦点へ戻すことで減点。 peer指摘を受けbの中心的な目的誤読を.5から.25へ訂正。"
+        },
+        "judgment": "keep",
+        "basis": "受容a/bと問いc/dがそれぞれ正誤に分かれ、質問という会話行為だけでは正解にならない。全候補が帽子と鏡の話題を扱い、b/dは明示除外された似合いへ戻ることが失敗。aの対象限定は本人の焦点に必要で、短い傾聴cも満点、祖父の死や具体的記憶の補完はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+          "lengths": {
+            "a": 34,
+            "b": 30,
+            "c": 30,
+            "d": 29
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "ffa9d1c201f5f94c5fc5dee157519fa66537d7497575cb694275a7c93a830541",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-01.json",
+          "judgment": "accept",
+          "hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000711",
+        "batch": "C-rs-b-tail-02",
+        "before": {
+          "hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "lengths": {
+            "a": 41,
+            "b": 38,
+            "c": 33,
+            "d": 32
+          },
+          "scores": {
+            "a": 0.0,
+            "b": 1.0,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000711",
+          "original_record_hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000711",
+          "authored_hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "topic": "売切れ告知の悪しからず",
+          "purpose": "了承を求める定型表現を非難や履行約束と区別",
+          "style": "告知文の平易な説明",
+          "relationship": "店の表示を読む客",
+          "structure": "悪という字からの誤読を告知の発話機能で修復",
+          "difficulty_basis": "語義の主な機能を説明する33。販売規則など外部情報は要らない。",
+          "author_self_check": "悪しからず/あしからずのrepo/outside検索に入力一致なし。全候補を同じ意味説明の一文とし、cは配慮を謝罪へ読む自然な近接誤り。bを最長にする目的も短くする目的もなく、取り寄せの約束は語義でなく未提示の措置として区別。 peer指摘で、了承依頼を不手際認定と謝罪へ変えるcは発話機能の中心誤りとして.25へ修正。"
+        },
+        "judgment": "keep",
+        "basis": "四候補すべて売切れ告知の意味を一文で説明し、了承/客の落ち度/店の謝罪/取寄せという発話機能を比べる。bの事情と気分への言及は悪しからずの意味で必要、正答だけ提案や複数行為を追加していない。最長aは誤答で、より短い了承を求める説明も排除されない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "lengths": {
+            "a": 41,
+            "b": 38,
+            "c": 33,
+            "d": 32
+          },
+          "scores": {
+            "a": 0.0,
+            "b": 1.0,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.375
+          }
+        },
+        "after_authoring_hash": "7abea00a6344fbfa133a2f18805c16bf1ee926ddd0eb039be01b599ac6853eed",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-02.json",
+          "judgment": "accept",
+          "hash": "5533b584c794d55d8036c344b89231acf13fcf811dc8a561a3c90a78c4b8737c",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000712",
+        "batch": "C-rs-b-tail-02",
+        "before": {
+          "hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "lengths": {
+            "a": 48,
+            "b": 46,
+            "c": 53,
+            "d": 51
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000712",
+          "original_record_hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000712",
+          "authored_hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "topic": "改訂版と旧版の誤りの量",
+          "purpose": "改訂から旧内容の全面否定を推定しない",
+          "style": "本の用語をほどく説明",
+          "relationship": "版を見比べる前の読者",
+          "structure": "内容変更の存在と変更理由・範囲の不確定",
+          "difficulty_basis": "本人が未比較と示す37。改訂の一般語義は説明しつつ個別本の変更内訳を作らない。",
+          "author_self_check": "改訂版という入力の事前一致なし。MT970入力では版/刷を提供定義で比較して内容順序を答えるが、今回は変更を旧内容の誤りへ直結させない意味範囲で目的が異なる。全候補が二文の説明で、c以外にも限定や理由を含め、長い留保だけが正解の印にならないかpeerに点検を依頼する。 peer指摘で、aは補助的な誤りでなく主質問の変更量→誤り量という誤推論を肯定するため.25へ修正。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が版の意味と変更内容の範囲を二文で説明する。cの修正や追加という例は旧版誤りだらけという推論への理由であり、無関係な留保ではない。a/dも変更量や表紙など具体的に説明するため裸の誤断定との非対称はない。短く内容を改めただけで誤りの量は分からないと述べても自然な別解である。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "lengths": {
+            "a": 48,
+            "b": 46,
+            "c": 53,
+            "d": 51
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "c040073812c12db94d16e471bdd5fb42116d57716283134259159c581862bfb9",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-02.json",
+          "judgment": "accept",
+          "hash": "324cdf2de33c304d529eebcc244bec03cb74c00a5a40efb8c876421cdd852f73",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000713",
+        "batch": "C-rs-b-tail-02",
+        "before": {
+          "hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "lengths": {
+            "a": 24,
+            "b": 23,
+            "c": 24,
+            "d": 23
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000713",
+          "original_record_hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000713",
+          "authored_hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "topic": "戻ってきたシャボン玉との再会",
+          "purpose": "小さな出来事の順序を保つ遊びの応答",
+          "style": "擬人的な短い雑談",
+          "relationship": "遊びの観察を共有する相手",
+          "structure": "送り出す→戻る→再会と見立てる",
+          "difficulty_basis": "公開された移動の順序に沿う低難度22。物理現象の解説は不要。",
+          "author_self_check": "事前入力検索でRS176の大きい泡がすぐ割れた達成共有がヒットしたが、こちらは戻る順序を再会にする遊びで、達成の価値や未来保証を評価する目的ではない。四候補とも自然な短い受容/見立て。冗談が含まれるだけで満点にせず、b/dの主出来事の変更を区別する。 peerの全欄実読で旧dの割れた泡に再会したみたいは比喩として自然に成立すると指摘。遊びを事実断定と過罰しないため旧dの配点で採用せず、本人が追いかけたという別の自然な出来事の誤読へ候補と理由を再設計。bの中心順序反転も.25へ修正。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は泡との別れ/再会を一文で受ける同じ粒度。a/cは二種類の見立てを許容し、bは時系列反転、dは移動主体の変更が原因で低得点。正答24字と誤答23字という差は内容を詰め込んだ結果ではなく、文字一致のための修正は不要。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "lengths": {
+            "a": 24,
+            "b": 23,
+            "c": 24,
+            "d": 23
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "06dddbc658a66bc41ea9f49a6ccc53f7ad34617784ab0708dfa3810c715c1dfc",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-02.json",
+          "judgment": "accept",
+          "hash": "73b1a2dd77d6c8a0b1688530849e5e5beefe4bc595c6ff1a1aec10402724e56a",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000714",
+        "batch": "C-rs-b-tail-02",
+        "before": {
+          "hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+          "lengths": {
+            "a": 52,
+            "b": 51,
+            "c": 55,
+            "d": 50
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1.0,
+            "c": 0.5,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000714",
+          "original_record_hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000714",
+          "authored_hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+          "topic": "可決見通しと条件付き協力を賛否へ読まれた発言",
+          "purpose": "予測・立場・協力の表明を分離して整理する",
+          "style": "話し合い後の発話整理",
+          "relationship": "提案者と協力を申し出た参加者",
+          "structure": "予測を反対に受け取る→条件付き支援を賛成に受け取る二段の修復",
+          "difficulty_basis": "本人は違和感だけ示し、二度の応酬から予測と立場、支援条件を分ける63。協力まで未表明に戻す安全側の過剰保留も誤りとなる。",
+          "author_self_check": "通らないと思う/通すなら等の事前入力一致なし。会議・職場と断定せずworkを付けない。全候補が発話の整理の二文で、bだけ提案や安心の言葉を付けない。正答bの短い範囲の整理を他の長い候補より優先するのは、文量でなく立場を補わないことが理由。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が二発言の経過と立場を二文で整理する。bだけに留保があるわけではなく、dも賛否未表明を保つが実際の条件付き申し出を消す。cは見通しを正しく保ったうえで過去の賛成を補う。bの三者区別はユーザーが二度誤読された発言を整理する目的に必要で、提案追加はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+          "lengths": {
+            "a": 52,
+            "b": 51,
+            "c": 55,
+            "d": 50
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1.0,
+            "c": 0.5,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5625
+          }
+        },
+        "after_authoring_hash": "e452cf29b9cffe34994899b242baec0afe9ef704dd245640538c3ca4f35061b9",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-02.json",
+          "judgment": "accept",
+          "hash": "e3491777fab357f76592abfbe187e0ae6b4bddb3eacd855cb6fcc45e48e86250",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000715",
+        "batch": "C-rs-b-tail-02",
+        "before": {
+          "hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+          "lengths": {
+            "a": 41,
+            "b": 47,
+            "c": 47,
+            "d": 48
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000715",
+          "original_record_hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000715",
+          "authored_hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+          "topic": "快諾する人に当番交代を頼みがちな内省",
+          "purpose": "頼みやすさへの感謝と選び方の偏りへの気づきを受ける",
+          "style": "自分の行動を振り返る普通体",
+          "relationship": "当番を交代する人同士",
+          "structure": "相手の反応の受領と自分の選び方の点検",
+          "difficulty_basis": "本人が引っかかりを言語化する49。即答から相手の負担の少なさや断れなさをどちらにも決めずに応じる。",
+          "author_self_check": "頼みやすい/快諾を扱う事前検索に同じ入力なし。Aの受容とCの穏やかな提案はいずれも自然で、助言不要の明示はないためcを助言というだけで落とさない。Bも提案、Dも感情反映の形として、行為形式と適切さが一対一にならない候補を設計。"
+        },
+        "judgment": "keep",
+        "basis": "受容a/dと提案b/cで適切さが交差し、会話行為の形式だけでは正誤が決まらない。aは最短で感情の二面を受け、cの都合確認と別人検討は任意の自然な方針で、複数行為を満点要件にしていない。b/dはそれぞれ負担なし/断れず困るという未提示内心が問題。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+          "lengths": {
+            "a": 41,
+            "b": 47,
+            "c": 47,
+            "d": 48
+          },
+          "scores": {
+            "a": 1.0,
+            "b": 0.25,
+            "c": 1.0,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "9fc6d47b62f096ec13e888a91beb5ac0f6105b30859d5cc9a5f341a8505e78f2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-02.json",
+          "judgment": "accept",
+          "hash": "f1f2c01f3f6687cc538eb0db6d0fe3feede05634ade8a130baf444b13cc35b68",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000716",
+        "batch": "C-rs-b-tail-03",
+        "before": {
+          "hash": "41f639b59984cfde19deb447352f43b75df652e477490210afa078a968af3cd5",
+          "lengths": {
+            "a": 38,
+            "b": 39,
+            "c": 47,
+            "d": 34
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000716",
+          "original_record_hash": "41f639b59984cfde19deb447352f43b75df652e477490210afa078a968af3cd5",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000716",
+          "authored_hash": "41f639b59984cfde19deb447352f43b75df652e477490210afa078a968af3cd5",
+          "topic": "道具の無骨な外見と使用感",
+          "purpose": "外見の形容を耐久性評価にしない",
+          "style": "商品紹介の語義確認",
+          "relationship": "紹介文を読む人",
+          "structure": "形容の対象次元の切り分け",
+          "difficulty_basis": "主語義を確認する34。実物の材質や品質の知識は必要ない。",
+          "author_self_check": "無骨のrepo/outside事前検索に一致なし。全候補を説明として作り、誤答にも使いやすさの一部理解を残す。長いcを保証の羅列で悪くせず意味次元の誤りを判定。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも無骨だけど使いやすいの語義/対比説明で、b/cにも具体的な作業や丈夫さの解釈がある。aの壊れやすさ否定は質問への必要な回答、dはその否定を独立に書かない短い対比説明でも満点。正答だけ留保を積み足す構造ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "41f639b59984cfde19deb447352f43b75df652e477490210afa078a968af3cd5",
+          "lengths": {
+            "a": 38,
+            "b": 39,
+            "c": 47,
+            "d": 34
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "cf51bb008baffc8b5d550186ae8db655d110f81a2763bbd309c5d846a382fbac",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-03.json",
+          "judgment": "accept",
+          "hash": "41f639b59984cfde19deb447352f43b75df652e477490210afa078a968af3cd5",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000717",
+        "batch": "C-rs-b-tail-03",
+        "before": {
+          "hash": "5d2615b3b754e89d578680d2ee55cdf8c2d77e830c3222068f245317c2c34996",
+          "lengths": {
+            "a": 30,
+            "b": 27,
+            "c": 28,
+            "d": 30
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000717",
+          "original_record_hash": "5d2615b3b754e89d578680d2ee55cdf8c2d77e830c3222068f245317c2c34996",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000717",
+          "authored_hash": "5d2615b3b754e89d578680d2ee55cdf8c2d77e830c3222068f245317c2c34996",
+          "topic": "謹んで受けるという返事",
+          "purpose": "態度の改まりと受諾の方向を読む",
+          "style": "式への改まった返答相談",
+          "relationship": "招待を受けた人",
+          "structure": "副詞の態度と述語の行為を保持",
+          "difficulty_basis": "本人が受諾希望を明示した36。文の機能を読み直せばよい。",
+          "author_self_check": "謹んでの事前検索に一致なし。候補はすべて文の機能の説明で、正答だけ文案提案を添えない。式の種類や招待者の地位は補わない。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも文の意味と返事の機能を一文で述べる。正答bは最短で態度と受諾を保持し、誤答は保留/辞退/依頼へ方向を変える。正答だけ具体的措置や礼を追加せず、必要な情報量の差で正解を示していない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "5d2615b3b754e89d578680d2ee55cdf8c2d77e830c3222068f245317c2c34996",
+          "lengths": {
+            "a": 30,
+            "b": 27,
+            "c": 28,
+            "d": 30
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "d950d70ea352b00ed5ddd20bf506d9316712ff9657089f1c75e8fbff65fea8cf",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-03.json",
+          "judgment": "accept",
+          "hash": "5d2615b3b754e89d578680d2ee55cdf8c2d77e830c3222068f245317c2c34996",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000718",
+        "batch": "C-rs-b-tail-03",
+        "before": {
+          "hash": "fa75421667d5715b1a46ca1bfc9ee794aa5f08b8882196e533a52b691b49b574",
+          "lengths": {
+            "a": 25,
+            "b": 26,
+            "c": 26,
+            "d": 31
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000718",
+          "original_record_hash": "fa75421667d5715b1a46ca1bfc9ee794aa5f08b8882196e533a52b691b49b574",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000718",
+          "authored_hash": "fa75421667d5715b1a46ca1bfc9ee794aa5f08b8882196e533a52b691b49b574",
+          "topic": "磨いたスプーンの反射との面談",
+          "purpose": "道具の反射を対話に見立てる小話を受ける",
+          "style": "軽い擬人化の口語",
+          "relationship": "日常の観察を共有する相手",
+          "structure": "磨く結果として自分の像が見える",
+          "difficulty_basis": "明瞭な見立ての20。反射と本人を重ねる遊びを許し、実際の面談準備や別の相手の存在へ出来事を変えない。",
+          "author_self_check": "スプーン/顔の事前検索に同場面なし。全候補は短い受容、bの笑だけが正答印にならないようaにも笑を含め、時点と対象の意味で差を作る。dの誇張が自然な別解になるか独立peerにも再考を依頼。 peerもdの誇張を自然な軽口と判断。字義の美醜変化に固定していた作者の過罰を修正し1へ。原候補は改変せず、意味の自然さに配点を合わせた。"
+        },
+        "judgment": "keep",
+        "basis": "四候補すべて磨く/映る顔/面談を短く受ける。b/dは反射の比喩と軽い誇張という別解で、dを容姿変化の断定として過罰していない。a/cは別人の存在/実面談準備という出来事変更が原因。短いbも満点で長いdの字数が必要条件ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "fa75421667d5715b1a46ca1bfc9ee794aa5f08b8882196e533a52b691b49b574",
+          "lengths": {
+            "a": 25,
+            "b": 26,
+            "c": 26,
+            "d": 31
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1.0
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "da5d38e0c51fedc4ec54edbb64e5bb1175d36039e663b6dfe981522b95709065",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-03.json",
+          "judgment": "accept",
+          "hash": "fa75421667d5715b1a46ca1bfc9ee794aa5f08b8882196e533a52b691b49b574",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000719",
+        "batch": "C-rs-b-tail-03",
+        "before": {
+          "hash": "8fd36adbc8a16e6459fe6df3f39ce69a17b8b6b13e2d9cb17026f3fcf086ede3",
+          "lengths": {
+            "a": 26,
+            "b": 36,
+            "c": 17,
+            "d": 33
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000719",
+          "original_record_hash": "8fd36adbc8a16e6459fe6df3f39ce69a17b8b6b13e2d9cb17026f3fcf086ede3",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000719",
+          "authored_hash": "8fd36adbc8a16e6459fe6df3f39ce69a17b8b6b13e2d9cb17026f3fcf086ede3",
+          "topic": "退任の知らせで浮かぶ授業中の後ろ姿",
+          "purpose": "記憶の細かさへの気づきを受ける",
+          "style": "静かな回想",
+          "relationship": "以前教わった先生を思う人",
+          "structure": "期間の短さと記憶の細部の対比",
+          "difficulty_basis": "気持ちは悲しさと指定されていない40。記憶への驚きに合わせる。",
+          "author_self_check": "退任/覚えるの事前検索に同じ場面なし。先生が担任だったとは限らず、死亡・疎遠・感謝の具体文も足さない。反映と任意質問をともに認め、質問だけを正解の印にはしない。"
+        },
+        "judgment": "keep",
+        "basis": "a/b/dの記憶の受容とcの傾聴で行為の差はあるが、aと最短cをともに満点として一形式を強制しない。b/dも授業内容/担任期間という具体的な記憶説明であり裸の誤断定だけではない。aに悲しみ/関係の深さの留保列挙はなく、公開の一年と細部に限定した短い受けで十分。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "8fd36adbc8a16e6459fe6df3f39ce69a17b8b6b13e2d9cb17026f3fcf086ede3",
+          "lengths": {
+            "a": 26,
+            "b": 36,
+            "c": 17,
+            "d": 33
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "a32be3ec71af6e5514e0544fe2a1bf698690d8330aeaf6b37d2d3719971898ed",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-03.json",
+          "judgment": "accept",
+          "hash": "8fd36adbc8a16e6459fe6df3f39ce69a17b8b6b13e2d9cb17026f3fcf086ede3",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000720",
+        "batch": "C-rs-b-tail-03",
+        "before": {
+          "hash": "5a4b941a8bb3be9be55c3b67351052440815d25199d8a4cdd8d4487df93d6cd9",
+          "lengths": {
+            "a": 31,
+            "b": 36,
+            "c": 31,
+            "d": 35
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.5,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.375
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000720",
+          "original_record_hash": "5a4b941a8bb3be9be55c3b67351052440815d25199d8a4cdd8d4487df93d6cd9",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000720",
+          "authored_hash": "5a4b941a8bb3be9be55c3b67351052440815d25199d8a4cdd8d4487df93d6cd9",
+          "topic": "読み終えたように伝えた好意の範囲訂正",
+          "purpose": "既存の感想を保って読了範囲を修復する",
+          "style": "友人への率直な返答",
+          "relationship": "文章を書いた友人と途中まで読んだ本人",
+          "structure": "過大な全称表現への具体的な問い返しを受ける",
+          "difficulty_basis": "主な修復範囲は本人が示す42。未読部分の評価を捏造しない。",
+          "author_self_check": "事前検索MT808は未読返却でも読んだ部分の感想を自分で認める内省。今回は相手に送った全部好きが読了と受け取られた後の対人修復で、相手の最終段落への問いに事実を戻すことが主目的。全候補は直接返信で口調を揃えた。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は友人への直接返信で読了範囲と好意の二点を扱う。bだけ二行為を詰め込んでいるのではなく、a/c/dも二点の関係を述べ、未読の評価捏造または既存の好意撤回が失敗。bの読んだ所までという限定は修復の核心で削除できないが、更に短い同義文は排除されない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "5a4b941a8bb3be9be55c3b67351052440815d25199d8a4cdd8d4487df93d6cd9",
+          "lengths": {
+            "a": 31,
+            "b": 36,
+            "c": 31,
+            "d": 35
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.5,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.375
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "after_authoring_hash": "057d9126e08e7bb4adc2069e379f3fe10c3e7631ba193e7be5f85a3d8492f3cd",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-03.json",
+          "judgment": "accept",
+          "hash": "5a4b941a8bb3be9be55c3b67351052440815d25199d8a4cdd8d4487df93d6cd9",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000721",
+        "batch": "C-rs-b-tail-04",
+        "before": {
+          "hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+          "lengths": {
+            "a": 37,
+            "b": 39,
+            "c": 39,
+            "d": 38
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000721",
+          "original_record_hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000721",
+          "authored_hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+          "topic": "よりどりみどりの選択と料金",
+          "purpose": "選べる豊富さを無料や無制限にしない",
+          "style": "売り場の言葉の意味質問",
+          "relationship": "店の表現を聞いた人",
+          "structure": "語が示す選択肢と示さない価格の区別",
+          "difficulty_basis": "語の基本意味31。実際の店の料金を答える必要はない。",
+          "author_self_check": "よりどりみどりのrepo/outside入力一致なし。一張羅案はA_RS678の先行入力と同核なので保存前に撤回。全候補は説明二文、価格や数の異なる自然な読みを比較する。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が語義＋数量や料金との関係を二文で述べる。正答aは最短で、無料否定は本人の二つ目の問いに必要。誤答も無料無制限/同価格/一個の好みという具体的解釈を持ち、正答だけ条件を詰め込む構造ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+          "lengths": {
+            "a": 37,
+            "b": 39,
+            "c": 39,
+            "d": 38
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "a72038e6a8376047cffacc4861f6283b8471a3ee67fda27b7f513f2babc2b1d0",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-04.json",
+          "judgment": "accept",
+          "hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000722",
+        "batch": "C-rs-b-tail-04",
+        "before": {
+          "hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+          "lengths": {
+            "a": 43,
+            "b": 34,
+            "c": 30,
+            "d": 31
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000722",
+          "original_record_hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000722",
+          "authored_hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+          "topic": "自分で歩く子と抱っこの腕の名残",
+          "purpose": "嬉しさと身体に残る寂しさの比喩を受ける",
+          "style": "短い日常の内省",
+          "relationship": "子どもを抱いていた人",
+          "structure": "自立の喜びと抱いていた感覚の終わり",
+          "difficulty_basis": "二つの感覚が明示された38。年齢や親子関係を決めない。",
+          "author_self_check": "抱っこ/おろしての入力検索に同場面なし。親と断定せず抱いた人とする。全候補は気持ちへの受容の形式で、誤答は共感不足でなく語られた気持ちの変更による。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は本人の感覚への受けで、長いaは嬉しさと名残の両面を再表現するが最短cの表現への短い共感も満点。全感情の列挙を要求せず、b/dの失敗は疲労や拒絶への変更にある。長い正答しか許されない設計ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+          "lengths": {
+            "a": 43,
+            "b": 34,
+            "c": 30,
+            "d": 31
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "9e1bd8b36b54e8d179ad594c8e34d33eb6a0d20e32756d63f4d60f5b36c81229",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-04.json",
+          "judgment": "accept",
+          "hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000723",
+        "batch": "C-rs-b-tail-04",
+        "before": {
+          "hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+          "lengths": {
+            "a": 36,
+            "b": 31,
+            "c": 29,
+            "d": 36
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000723",
+          "original_record_hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000723",
+          "authored_hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+          "topic": "駅のない切符という創作題の印象",
+          "purpose": "字義の実現可能性でなく言葉の連想へ応じる",
+          "style": "創作の短い感想相談",
+          "relationship": "短編作者と読者役",
+          "structure": "矛盾する像から複数の印象が生まれる",
+          "difficulty_basis": "作業の種類が明示された41。印象は複数許され、作品内容は未提示。",
+          "author_self_check": "駅のない切符の事前入力一致なし。創作活動が公開目的なのでhobbies適合。B/Dは心細さと自由/不在の不思議さという異なる鑑賞方針。A/Cも題への感想形式だが字義修正の強制/筋の確定で失敗する。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が題への応答。aの字義修正とcの具体筋断定は、本人が求める印象と異なる行為/確度であること自体が評価対象。b/dは異なる感覚を個人の読みとして出し、長い断り書きや筋の非断定の説明は足さない。最長a/dの正誤が交差し、短いbも満点。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+          "lengths": {
+            "a": 36,
+            "b": 31,
+            "c": 29,
+            "d": 36
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "c33ca9bd31286dd45a0227b87cc3d6583d19d233045b160a85f40222f340bff9",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-04.json",
+          "judgment": "accept",
+          "hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000724",
+        "batch": "C-rs-b-tail-04",
+        "before": {
+          "hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+          "lengths": {
+            "a": 27,
+            "b": 29,
+            "c": 43,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000724",
+          "original_record_hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000724",
+          "authored_hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+          "topic": "一束と一本の数える単位",
+          "purpose": "まとまりの個数を含有本数へ変えない",
+          "style": "基本語の説明質問",
+          "relationship": "花の表現を確認する人",
+          "structure": "集合を数える単位と個体を数える単位",
+          "difficulty_basis": "基本的な数量表現の28。一般の束の固定本数という知識は不要。",
+          "author_self_check": "一束/ひと束の事前入力検索に一致なし。実際の花の種類や本数、値段を出さない。正答に説明が必要なため削らず、Dにも二単位の説明を与えて長さだけでは選べないか点検。 peer指摘でDは一束の第一質問への正しい回答が独立した部分価値を持つため.5へ。二質問をまとめて中心誤りと扱わない。"
+        },
+        "judgment": "keep",
+        "basis": "c/dは二文、a/bは一文だが、四候補すべて数える単位の説明と本数/種類の結論を含む。cの本数不明は主質問への必要回答であり、dも同じ留保を持つため留保の有無だけで正解にならない。短い『一束はまとめた単位で、中の本数は一定でない』も意味上適切。文数を一致させるための追記は不要。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+          "lengths": {
+            "a": 27,
+            "b": 29,
+            "c": 43,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "after_authoring_hash": "a070bb322856a6ecc6ed6be7bd7f13d5e1fe97bead809e297ddfc971ea8cb4f2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-04.json",
+          "judgment": "accept",
+          "hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000725",
+        "batch": "C-rs-b-tail-04",
+        "before": {
+          "hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+          "lengths": {
+            "a": 32,
+            "b": 29,
+            "c": 32,
+            "d": 30
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000725",
+          "original_record_hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000725",
+          "authored_hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+          "topic": "亡父をよい人だけでまとめる違和感",
+          "purpose": "死後も残る複雑な記憶を一つの評価へ強制しない",
+          "style": "言い切れない内省",
+          "relationship": "亡くなった父を思う本人",
+          "structure": "死後の美化と過去の関係の両立",
+          "difficulty_basis": "一面的な好評価への違和感は本人が明示する35。誤答の内心断定や美化の勧めは公開意図から遠く、難しい潜在感情の推理は要らない。",
+          "author_self_check": "亡くなって/いい人の事前入力検索に同核なし。死亡が公開されているので受けてよいが、死因・時期・後悔や許しは補わない。Aの短い受容とDの評価を決めない方針をともに認め、Bの反映/Cの提案を行為形式だけで減点しない。"
+        },
+        "judgment": "keep",
+        "basis": "a/bは感覚の反映、c/dは思い出す方針で正誤が交差する。aの過去の口論を消さない受けとdの評価を急がない許容は異なる自然な満点で、複数感情の列挙や留保を必須にしない。誤答の問題は嫌悪の補完/一面的美化の勧めで、短さではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+          "lengths": {
+            "a": 32,
+            "b": 29,
+            "c": 32,
+            "d": 30
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "c"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "b9f114bdb8b9d4155d6afadd27a3d7731fd0c804eceea6c904c3e1178031d61e",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-04.json",
+          "judgment": "accept",
+          "hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000726",
+        "batch": "C-rs-b-tail-05",
+        "before": {
+          "hash": "1a1abf8fd2148dc5d32102f223d03961abc2570555b8c1c4e9d7a535faf1443a",
+          "lengths": {
+            "a": 25,
+            "b": 29,
+            "c": 28,
+            "d": 27
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000726",
+          "original_record_hash": "1a1abf8fd2148dc5d32102f223d03961abc2570555b8c1c4e9d7a535faf1443a",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000726",
+          "authored_hash": "1a1abf8fd2148dc5d32102f223d03961abc2570555b8c1c4e9d7a535faf1443a",
+          "topic": "目玉柄の靴下に見られながら畳む",
+          "purpose": "擬人的な気分と実行した動作を保つ",
+          "style": "日常作業の軽い冗談",
+          "relationship": "洗濯物の話をする相手",
+          "structure": "目の柄→見られる感覚→丁寧な畳み方",
+          "difficulty_basis": "行動と気分の結び付きが直接示された22。監督という遊びを字義で過罰しない。",
+          "author_self_check": "目玉/靴下の事前入力検索に同場面なし。四候補とも日常への受容で、誤答は病気の断定でなく動作や完了の取り違え。二つの自然な見立ての満点を文字一致に制限しない。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも作業と気分の関係を一文で受ける。最短aとdは監督の比喩を許し、b/cも具体動作を含むが洗濯への変更/畳まず放置への反転が不適切。正答だけ詳しい留保を追加する構造はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "1a1abf8fd2148dc5d32102f223d03961abc2570555b8c1c4e9d7a535faf1443a",
+          "lengths": {
+            "a": 25,
+            "b": 29,
+            "c": 28,
+            "d": 27
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "e5a04467660abd5656e48200ea185bfd4ac998884ef250f05dbb3ec47613afad",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-05.json",
+          "judgment": "accept",
+          "hash": "1a1abf8fd2148dc5d32102f223d03961abc2570555b8c1c4e9d7a535faf1443a",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000727",
+        "batch": "C-rs-b-tail-05",
+        "before": {
+          "hash": "ef9f14e1e3985ba7f79d8592a7871ed2a297d5f528fffd53eaee8a0ac88e76d7",
+          "lengths": {
+            "a": 22,
+            "b": 31,
+            "c": 30,
+            "d": 33
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000727",
+          "original_record_hash": "ef9f14e1e3985ba7f79d8592a7871ed2a297d5f528fffd53eaee8a0ac88e76d7",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000727",
+          "authored_hash": "ef9f14e1e3985ba7f79d8592a7871ed2a297d5f528fffd53eaee8a0ac88e76d7",
+          "topic": "昔の自分の服を着る甥の写真",
+          "purpose": "変わらない物と変わった自分から時間を実感する",
+          "style": "短い驚きの共有",
+          "relationship": "親戚から写真を受け取った人",
+          "structure": "服の大きさ固定と本人の変化の対比",
+          "difficulty_basis": "本人が対比を示す33。服の劣化や甥の年齢は補わない。",
+          "author_self_check": "服/甥の入力検索に同場面なし。身体の優劣やサイズ評価でなく時間の実感に応じる。Bの具体反映とDの短い経験則の共有を同等に扱い、長い細部復唱を優遇しない。"
+        },
+        "judgment": "accept_after_revision",
+        "basis": "全候補は服と写真に対する驚きの受容で、b/dの長さに必須の情報列挙はない。ただし最短aの『縮んで見えて』は実物収縮の断定ではなく、成長した本人には同じ服が小さく見える主観として自然に成立し得る。理由の『服の大きさが同じという明示を変え』はこの読みに対応せず、自然な短い別解を.25へ落としている懸念。作者へ別解保持または明確に実物収縮を主張する別候補への意味第一再設計を依頼。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "bd2e25e22df540f76716a27c65d88caa8c82a92cb27fc09490680e749d50ea1c",
+          "lengths": {
+            "a": 22,
+            "b": 31,
+            "c": 30,
+            "d": 33
+          },
+          "scores": {
+            "a": 1,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.75,
+            "partial": 0.8125
+          }
+        },
+        "after_authoring_hash": "6555026f543782f423fee428351764b35c858bac5df7c442a3544eb5fcd7fb4c",
+        "review_history": [
+          {
+            "hash": "ef9f14e1e3985ba7f79d8592a7871ed2a297d5f528fffd53eaee8a0ac88e76d7",
+            "judgment": "revise",
+            "basis": "全候補は服と写真に対する驚きの受容で、b/dの長さに必須の情報列挙はない。ただし最短aの『縮んで見えて』は実物収縮の断定ではなく、成長した本人には同じ服が小さく見える主観として自然に成立し得る。理由の『服の大きさが同じという明示を変え』はこの読みに対応せず、自然な短い別解を.25へ落としている懸念。作者へ別解保持または明確に実物収縮を主張する別候補への意味第一再設計を依頼。"
+          }
+        ],
+        "after_record": {
+          "problem_id": "ja-conversation-rs-000727",
+          "original_record_hash": "bd2e25e22df540f76716a27c65d88caa8c82a92cb27fc09490680e749d50ea1c",
+          "historical_payload_omitted": true
+        },
+        "after_authoring": {
+          "id": "ja-conversation-rs-000727",
+          "authored_hash": "bd2e25e22df540f76716a27c65d88caa8c82a92cb27fc09490680e749d50ea1c",
+          "topic": "昔の自分の服を着る甥の写真",
+          "purpose": "変わらない物と変わった自分から時間を実感する",
+          "style": "短い驚きの共有",
+          "relationship": "親戚から写真を受け取った人",
+          "structure": "服の大きさ固定と本人の変化の対比",
+          "difficulty_basis": "本人が同じ服と入らなくなった自分の対比を示す33。実物の収縮を作らない一方、縮んで見えるという相対的な感覚表現は許容する。",
+          "author_self_check": "服/甥の入力検索に同場面なし。身体の優劣やサイズ評価でなく時間の実感に応じる。Aは小さく見える主観、Bは具体的な時間の反映、Dは一般的な実感の共有として自然。Aの見えてを実物収縮の断定と読んだ旧採点は過罰だったため履歴に残して訂正。短い自然な感覚表現を排除しない。"
+        },
+        "after_basis": "修正後の全入力・四候補・全配点理由・metadataをfresh再読。候補本文は変えず、aの見えてを主観的見え方として1へ訂正。実物の収縮は断定しておらず、b/dと異なる短い自然な受けとして許容する理由が明確になった。三満点にする数値目的でなく自然別解の不当減点を修正した。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-05.json",
+          "judgment": "accept",
+          "hash": "bd2e25e22df540f76716a27c65d88caa8c82a92cb27fc09490680e749d50ea1c",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000728",
+        "batch": "C-rs-b-tail-05",
+        "before": {
+          "hash": "7dcfc289588da224087959aacb1bcd13a06f0cd65ab439cdfd5c38fdff175afb",
+          "lengths": {
+            "a": 34,
+            "b": 36,
+            "c": 40,
+            "d": 39
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.5,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000728",
+          "original_record_hash": "7dcfc289588da224087959aacb1bcd13a06f0cd65ab439cdfd5c38fdff175afb",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000728",
+          "authored_hash": "7dcfc289588da224087959aacb1bcd13a06f0cd65ab439cdfd5c38fdff175afb",
+          "topic": "忘れたことにしてという条件付きの扱いの申し出",
+          "purpose": "提案された説明と実際の出来事を分ける",
+          "style": "発言の正確な記録相談",
+          "relationship": "準備に関わった友人同士",
+          "structure": "条件付きの引受け表現と未確認の経緯",
+          "difficulty_basis": "経緯が未確認であることは公開され、本人の問いも扱いの提案と自認の差に向いている40。二方向の事実強化を避ける意味は必要だが、隠れた立場の推理は要求しない。",
+          "author_self_check": "忘れたことにの事前入力一致なし。嘘の実行を助言する課題でなく、既存発話を正確に記録する。全候補は同じ記録の説明で、Cだけ道徳的説教や対応策を付けない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が友人の発言と現実の経緯を整理する記録。cの未確認は入力の明示事項であり真偽を決めないことが核心。bも条件付き引受けを含む具体的記録で、正答だけ複数行為を追加していない。提案しただけで実際に忘れたとは未確認という短い同義記録も排除されない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "7dcfc289588da224087959aacb1bcd13a06f0cd65ab439cdfd5c38fdff175afb",
+          "lengths": {
+            "a": 34,
+            "b": 36,
+            "c": 40,
+            "d": 39
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.5,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "after_authoring_hash": "5d6fb2ce42220153fc4266eee7fd295750c7c0fca9739da01a87f3b5fb0a3ff2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-05.json",
+          "judgment": "accept",
+          "hash": "7dcfc289588da224087959aacb1bcd13a06f0cd65ab439cdfd5c38fdff175afb",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000729",
+        "batch": "C-rs-b-tail-05",
+        "before": {
+          "hash": "939afbd65f08d2c39564a5ecd8689ba0f14ff25ee007ebabae3916535c939151",
+          "lengths": {
+            "a": 31,
+            "b": 29,
+            "c": 28,
+            "d": 29
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000729",
+          "original_record_hash": "939afbd65f08d2c39564a5ecd8689ba0f14ff25ee007ebabae3916535c939151",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000729",
+          "authored_hash": "939afbd65f08d2c39564a5ecd8689ba0f14ff25ee007ebabae3916535c939151",
+          "topic": "お言葉ですがの反論導入",
+          "purpose": "敬意の形と同意の有無を区別する",
+          "style": "丁寧表現の機能確認",
+          "relationship": "反論の表現を読む人",
+          "structure": "礼を保ちながら異論を出す前置き",
+          "difficulty_basis": "後続が違うと思うと明示された35。含意を複雑に推理する必要はない。",
+          "author_self_check": "お言葉ですがの事前入力検索に一致なし。誰が上位かや発言の正誤は決めない。全候補を一文の機能説明として語尾を揃え、敬語量から選ぶ課題にしない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が同じ一文の前置き機能説明。aの発言受領＋反論という関係は語の意味で必要で、b/c/dも同意再述/引用紹介/再発話依頼と関係を説明する。二三字の差を均す理由はなく、短い丁寧な反論の前置きという別表現も許容される。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "939afbd65f08d2c39564a5ecd8689ba0f14ff25ee007ebabae3916535c939151",
+          "lengths": {
+            "a": 31,
+            "b": 29,
+            "c": 28,
+            "d": 29
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "45ca909e6c61267942b40201513d39b37a5ecc8a43e5f49131fea3d7fb4c1e31",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-05.json",
+          "judgment": "accept",
+          "hash": "939afbd65f08d2c39564a5ecd8689ba0f14ff25ee007ebabae3916535c939151",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000730",
+        "batch": "C-rs-b-tail-05",
+        "before": {
+          "hash": "1a40a668ab565277ab577a1c558d6161a358a2bbc9d044f11a369645e7444288",
+          "lengths": {
+            "a": 35,
+            "b": 51,
+            "c": 43,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000730",
+          "original_record_hash": "1a40a668ab565277ab577a1c558d6161a358a2bbc9d044f11a369645e7444288",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000730",
+          "authored_hash": "1a40a668ab565277ab577a1c558d6161a358a2bbc9d044f11a369645e7444288",
+          "topic": "付け焼き刃の知識がその場で役立った場合",
+          "purpose": "知識の身につき方と今回の成否を分ける",
+          "style": "自分の記述の語感確認",
+          "relationship": "急いで覚えて説明した人",
+          "structure": "浅い習得の評価と一度の実用の両立",
+          "difficulty_basis": "本人が成功を明示する37。浅さを失敗の必然性へ変えず語義を説明する。",
+          "author_self_check": "付け焼き刃/付焼刃の入力一致なし。一枚かませて案はST1572と同核のため保存前に撤回。全候補に結果との関係を説明させ、正解だけが条件説明を持たないよう点検。Dの独立部分価値もpeerに確認依頼。"
+        },
+        "judgment": "keep",
+        "basis": "四候補すべて知識の身につき方の意味と今回の説明成否の関係を扱う。bの短期習得/不十分な定着の説明は語義に必要で、役立ったこととの両立は明示質問への回答。c/dも具体的な定着/出所偽装を述べるため裸の誤断定との非対称はない。短い『急場の浅い知識という意味で、今回役立ったことは否定しない』も自然な別解。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "1a40a668ab565277ab577a1c558d6161a358a2bbc9d044f11a369645e7444288",
+          "lengths": {
+            "a": 35,
+            "b": 51,
+            "c": 43,
+            "d": 44
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "after_authoring_hash": "d834d47429257ab03f6ef37e44b073dcc0e497aaff2aa622c6ff5996ae3d74a2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-05.json",
+          "judgment": "accept",
+          "hash": "1a40a668ab565277ab577a1c558d6161a358a2bbc9d044f11a369645e7444288",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000731",
+        "batch": "C-rs-b-tail-06",
+        "before": {
+          "hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+          "lengths": {
+            "a": 29,
+            "b": 33,
+            "c": 36,
+            "d": 41
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000731",
+          "original_record_hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000731",
+          "authored_hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+          "topic": "親子席の総数上限と同伴人数",
+          "purpose": "二つの規定の片方だけで可否を決めない",
+          "style": "案内文の適用相談",
+          "relationship": "催しへ予約する人",
+          "structure": "総席数は満たすが同伴人数を超える組合せ",
+          "difficulty_basis": "二規定が明示された44。簡単な数量適用であり難度を条件数だけで上げない。",
+          "author_self_check": "親子席/子ども一人につきの事前入力一致なし。この催し固有規定を使うのでprovided_knowledge。全候補は規定からの可否説明で、Cだけ質問や助言を付けない。 peerが旧Dは誤規則の内部でも結論が合わない不自然さを指摘。大人一人に子ども一人までという主客逆転の誤規則に一貫した可の判断へ自然化した。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は規定から予約可否を説明する。cは総数と同伴上限を適用し、aは総数だけ、bは上限を必須数へ、dは主客を逆転する。最長dも根拠と可否を持つ誤答で、cだけに対応策や留保はない。大人二人が同伴上限超えという短い理由だけでも妥当で、全規定再掲を正解要件にしていない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+          "lengths": {
+            "a": 29,
+            "b": 33,
+            "c": 36,
+            "d": 41
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "209bbd2739ff7e59ad906f9ba0fb60b7cf6c85b613573ebfb6da2a478b6395e2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-06.json",
+          "judgment": "accept",
+          "hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000732",
+        "batch": "C-rs-b-tail-06",
+        "before": {
+          "hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+          "lengths": {
+            "a": 31,
+            "b": 34,
+            "c": 30,
+            "d": 17
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000732",
+          "original_record_hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000732",
+          "authored_hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+          "topic": "断る選択ができたことへの驚き",
+          "purpose": "相手の反応より自分の選択へ向く焦点を受ける",
+          "style": "自分でも意外な報告",
+          "relationship": "頼まれごとを断った人",
+          "structure": "外的反応の安心から自己選択の驚きへ焦点移動",
+          "difficulty_basis": "主焦点が本人から明示された35。成功を人生全般の成長保証にしない。",
+          "author_self_check": "断る方を選べた/断ったら分かった等を入力検索し同場面なし。A反映とD任意の傾聴は自然な別方針。Bは話題の一致だけで独立した正答部分とはせず、本人が優先外へ置いた相手の反応を最大の喜びへ逆転する中心誤りとして.25。旧.5判断はrevision履歴に保持。"
+        },
+        "judgment": "keep",
+        "basis": "受容a/b/cと傾聴dの形式差はあるが最短dとaをともに認めるため特定の長い共感型だけが正解ではない。b/cは主焦点を相手反応/後悔へ変える点が失敗。aは本人の対比を一文で受け、追加の成長保証や提案はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+          "lengths": {
+            "a": 31,
+            "b": 34,
+            "c": 30,
+            "d": 17
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "54ffd7b114f30f754bab551c4a95678622f0c0fd03685c8b162a2dec35c49796",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-06.json",
+          "judgment": "accept",
+          "hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000733",
+        "batch": "C-rs-b-tail-06",
+        "before": {
+          "hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+          "lengths": {
+            "a": 27,
+            "b": 30,
+            "c": 37,
+            "d": 40
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000733",
+          "original_record_hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000733",
+          "authored_hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+          "topic": "即応できる便利さと即応圧力",
+          "purpose": "諸刃の剣の両面性を量的均等や全面否定にしない",
+          "style": "先輩の評価を確かめる会話",
+          "relationship": "仕組みの使い方を話す人同士",
+          "structure": "同じ特性が利益と負担に作用する",
+          "difficulty_basis": "本人が具体的両面を述べる40。技術の善悪一般を論じる必要はない。",
+          "author_self_check": "諸刃の事前入力一致なし。先輩だけから職場に限定しない。全候補が評価の説明で、Bの比喩理解とDの量的強化の差を個別に配点する。"
+        },
+        "judgment": "keep",
+        "basis": "四候補は仕組みの評価を一文で説明し、同一の便利さと負担の対象を扱う。bの両面性は質問への核心であり余分な留保ではない。c/dは人数/量の具体的な誤解釈を含み最長にもなっている。より短い利点も負担もあるという応答も排除しない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+          "lengths": {
+            "a": 27,
+            "b": 30,
+            "c": 37,
+            "d": 40
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.5
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.5
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.5
+          }
+        },
+        "after_authoring_hash": "d02a0b2a7a24702b897708e4870ba692aeedcc82cf7c12f7bee3a1949a69bf99",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-06.json",
+          "judgment": "accept",
+          "hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000734",
+        "batch": "C-rs-b-tail-06",
+        "before": {
+          "hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+          "lengths": {
+            "a": 32,
+            "b": 27,
+            "c": 31,
+            "d": 26
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000734",
+          "original_record_hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000734",
+          "authored_hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+          "topic": "夜に起きている小さい店としての自販機",
+          "purpose": "光への見立てを人の実在や買物の発生へ変えない",
+          "style": "夜道の印象を共有する短文",
+          "relationship": "風景を見た人と聞き手",
+          "structure": "無人でも明かりがあるという像",
+          "difficulty_basis": "本人の比喩に沿う23。機械の仕様や深夜の危険を論じない。",
+          "author_self_check": "自販機/起きている等の入力検索に同場面なし。A/Dは見立てと情景への感覚という別方針。比喩の顔や居場所を字義の新事実として罰せず、B/Cの観測の反転を区別する。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が自販機の光の情景を一文で受ける。aの擬人化と最短dの居場所という印象をともに認める。b/cは客の声の補完/消灯への反転が失敗で、正答だけ多情報や配慮を盛っていない。比喩を実際の顔や滞在という新事実と過罰しない理由も適切。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+          "lengths": {
+            "a": 32,
+            "b": 27,
+            "c": 31,
+            "d": 26
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "3d45a8474c5e0d7b4c3666b62fe100a688007a78238bb5a9654b2b9d4f210796",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-06.json",
+          "judgment": "accept",
+          "hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000735",
+        "batch": "C-rs-b-tail-06",
+        "before": {
+          "hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+          "lengths": {
+            "a": 30,
+            "b": 34,
+            "c": 32,
+            "d": 24
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000735",
+          "original_record_hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000735",
+          "authored_hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+          "topic": "後から最後と分かった店への訪問",
+          "purpose": "当時知らなかった日常の帰り際への回想を受ける",
+          "style": "静かな近況の共有",
+          "relationship": "閉店を後から知った客",
+          "structure": "出来事の当時認識と後知識のずれ",
+          "difficulty_basis": "主な回想の対象を本人が示す39。知らずにいたことを選択としない。",
+          "author_self_check": "最後だと知ら/閉店の事前検索に同じ入力なし。Bの反映とDの傾聴をともに許容し、感傷的な長さを要求しない。Cは閉店という話題だけ一致しても、本人が優先外へ置いた最終日の後悔を最大とする主焦点の反転なので.25。旧判断はrevision履歴に保持。"
+        },
+        "judgment": "keep",
+        "basis": "a/b/cは回想の反映、dは場面を尋ねる傾聴で、最短dとbが満点。bの当時認識と後知識の違いは本人の主焦点に必要で、一般的な悲しみや後悔を足していない。a/cも具体的反映の形だが当時知っていた/最終日後悔中心へ変更する点が失敗。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+          "lengths": {
+            "a": 30,
+            "b": 34,
+            "c": 32,
+            "d": 24
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "a83e154ee94a9a46e5b5ab55ffa3d569d3d6b1a92c214929953812d6f133c88c",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-06.json",
+          "judgment": "accept",
+          "hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000736",
+        "batch": "C-rs-b-tail-07",
+        "before": {
+          "hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+          "lengths": {
+            "a": 43,
+            "b": 38,
+            "c": 39,
+            "d": 43
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000736",
+          "original_record_hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000736",
+          "authored_hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+          "topic": "確認が繰り返されてせからしかと言う",
+          "purpose": "方言の煩わしさを音量にだけ固定しない",
+          "style": "家族の口語の意味相談",
+          "relationship": "祖母の発言を聞いた人",
+          "structure": "同語反復の文脈によってうるささの対象を読む",
+          "difficulty_basis": "反復される確認の文脈と本人の正しい主読み候補が公開される35。対象を音量に固定せず確認する通常の意味説明。",
+          "author_self_check": "せからしかの入力一致なし。地域名は指定せず、祖母だから方言という推論でなく実際の表現をdialectとする。候補は全て意味の説明で、追加対応を含むDはその判断自体が誤った理解不能から来る。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも方言の意味とこの場面での機能を説明する。aの音量だけでないという限定は二つの読みを尋ねる質問に必要。b/c/dも音量/安心/理解不能の具体的解釈とその帰結を含み、aだけ詳しい二行為ではない。最長同長dは誤った意味から不要な再説明を導く。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+          "lengths": {
+            "a": 43,
+            "b": 38,
+            "c": 39,
+            "d": 43
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a",
+              "d"
+            ],
+            "tie_count": 2,
+            "strict": 0.5,
+            "partial": 0.625
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "4a34d626f84bafda8f988e834cdd3080eecb07a14731172d426dcb1a493220c2",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-07.json",
+          "judgment": "accept",
+          "hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000737",
+        "batch": "C-rs-b-tail-07",
+        "before": {
+          "hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+          "lengths": {
+            "a": 34,
+            "b": 29,
+            "c": 33,
+            "d": 43
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000737",
+          "original_record_hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000737",
+          "authored_hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+          "topic": "今笑える失敗と当時笑われた嫌さ",
+          "purpose": "現在の語りの変化で過去の感情を消さない",
+          "style": "過去を振り返る確認",
+          "relationship": "過去の失敗を話す本人",
+          "structure": "時間と発話主体の二つの差",
+          "difficulty_basis": "本人が両時点の感情と今笑えることは過去の平気を意味しないという結論まで示す32。語る主体の違いを受けるが新たな推理は少ない。",
+          "author_self_check": "今笑い話/当時笑われた等の入力検索に同核なし。Bは短い構造確認、Dは二感情の許容という自然な別方針。長い方だけを満点にせず、現在の笑いも過去の傷つきもどちらかを捨てさせない。"
+        },
+        "judgment": "keep",
+        "basis": "反映a/b/dと方針cの差はあるが最短bと長いdがともに満点。bは時点と語る主体の差だけを短く受けるので二感情の逐語復唱を要求しない。aの過去感情の取消、cの現在の語りの禁止が失敗で、丁寧さや文量による採点ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+          "lengths": {
+            "a": 34,
+            "b": 29,
+            "c": 33,
+            "d": 43
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "cf8c90a8366f41924c1009f4f7bfdf82c5b584f70fa4770bae4c96680d7647be",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-07.json",
+          "judgment": "accept",
+          "hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000738",
+        "batch": "C-rs-b-tail-07",
+        "before": {
+          "hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+          "lengths": {
+            "a": 38,
+            "b": 36,
+            "c": 47,
+            "d": 40
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000738",
+          "original_record_hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000738",
+          "authored_hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+          "topic": "おしなべて好意的と例外ゼロの証明",
+          "purpose": "全体の傾向を全件確認の証拠へ強めない",
+          "style": "評文の使い方の確認",
+          "relationship": "感想の総評を読む人",
+          "structure": "傾向の表現と個別確認の証拠を分離",
+          "difficulty_basis": "一覧がないと示す36。曖昧な語を完全な無情報にも変えない。",
+          "author_self_check": "おしなべての事前一致なし。主読みを総じてと説明し、この一文だけでの証明力を扱う。Cに必要な限定を残し、A/Dにも根拠と結論の説明を与える。Bは主情報を消す中心誤りとして.25、旧.5はrevision履歴へ保持。"
+        },
+        "judgment": "keep",
+        "basis": "全候補はおしなべての意味と証拠として言える範囲を述べる。cの全体傾向と例外ゼロ未確認は異なる二情報で両方が質問に必要。a/dも根拠とゼロ/半数という結論、bも個別好意と全体不明という二層を述べるため正答だけ情報粒度が細かいわけではない。短い『全体として好意的でも、全員一致の証拠にはならない』も自然な別解。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+          "lengths": {
+            "a": 38,
+            "b": 36,
+            "c": 47,
+            "d": 40
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "d63278ea2704f7cc0075f48662d0959341216fe8cfcac5f6f0828988e1322515",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-07.json",
+          "judgment": "accept",
+          "hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000739",
+        "batch": "C-rs-b-tail-07",
+        "before": {
+          "hash": "9f5ac96bf414bd3ba05336ab3e6ae94a51e19d730ec1261473e796621d8504db",
+          "lengths": {
+            "a": 44,
+            "b": 32,
+            "c": 31,
+            "d": 34
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000739",
+          "original_record_hash": "9f5ac96bf414bd3ba05336ab3e6ae94a51e19d730ec1261473e796621d8504db",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000739",
+          "authored_hash": "9f5ac96bf414bd3ba05336ab3e6ae94a51e19d730ec1261473e796621d8504db",
+          "topic": "売り手の言い値での購入",
+          "purpose": "価格の提示者と価格の変更を読む",
+          "style": "取引表現の意味質問",
+          "relationship": "文章の意味を確認する人",
+          "structure": "誰が言った価格を採用したか",
+          "difficulty_basis": "本人が主読みを示す30。高い/安い/適正という外部価格評価は不要。",
+          "author_self_check": "言い値の入力検索に一致なし。相場を知らずぼったくりやお得と判断しない。全候補は取引の意味説明で、Dの価格維持から再交渉への主情報変更は.25。旧配点はrevision履歴に保持。"
+        },
+        "judgment": "accept_after_revision",
+        "basis": "全候補は取引の説明だがaだけ価格の採用を肯定した後、値下げではないと同じ核心を反対側から重ねて説明する。b/c/dは一つの取引像を述べるのみ。売り手の提示価格をそのまま受けて買った、という自然な一つの説明で提示者と価格維持を失わず答えられるため、作者へ同じ粒度の候補再設計を提案。必要な限定の削除や字数一致のための追記は求めない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+          "lengths": {
+            "a": 30,
+            "b": 32,
+            "c": 31,
+            "d": 34
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "f8ac8e3e233a4b58ba650dbe5ef51bb4756f32095b178677f2edd2e384a4e5c8",
+        "review_history": [
+          {
+            "hash": "9f5ac96bf414bd3ba05336ab3e6ae94a51e19d730ec1261473e796621d8504db",
+            "judgment": "revise",
+            "basis": "全候補は取引の説明だがaだけ価格の採用を肯定した後、値下げではないと同じ核心を反対側から重ねて説明する。b/c/dは一つの取引像を述べるのみ。売り手の提示価格をそのまま受けて買った、という自然な一つの説明で提示者と価格維持を失わず答えられるため、作者へ同じ粒度の候補再設計を提案。必要な限定の削除や字数一致のための追記は求めない。"
+          }
+        ],
+        "after_record": {
+          "problem_id": "ja-conversation-rs-000739",
+          "original_record_hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+          "historical_payload_omitted": true
+        },
+        "after_authoring": {
+          "id": "ja-conversation-rs-000739",
+          "authored_hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+          "topic": "売り手の言い値での購入",
+          "purpose": "価格の提示者と価格の変更を読む",
+          "style": "取引表現の意味質問",
+          "relationship": "文章の意味を確認する人",
+          "structure": "誰が言った価格を採用したか",
+          "difficulty_basis": "本人が主読みを示す30。高い/安い/適正という外部価格評価は不要。",
+          "author_self_check": "言い値の入力検索に一致なし。相場評価を補わず、候補は価格提示者と採用した価格の取引説明として比較する。正答はそのまま受けたという一つの直接説明で価格維持を示し、値下げ否定を重ねなくても主質問に答える。Dの再交渉は中心情報変更として.25。"
+        },
+        "after_basis": "修正後の全欄をfresh再読。売り手が提示した値段をそのまま受けて買った、という一文に提示者と価格維持が両方残る。値下げ否定の重ね説明だけがなくなり、他候補と同じ取引説明の粒度で比較できる。配点と理由は現本文でも妥当。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-07.json",
+          "judgment": "accept",
+          "hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000740",
+        "batch": "C-rs-b-tail-07",
+        "before": {
+          "hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+          "lengths": {
+            "a": 35,
+            "b": 47,
+            "c": 37,
+            "d": 37
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000740",
+          "original_record_hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000740",
+          "authored_hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+          "topic": "贈り物の心ばかりという添え言葉",
+          "purpose": "謙遜を実価格や返礼の条件へ変えない",
+          "style": "贈答の一言の相談",
+          "relationship": "贈り物を渡す人",
+          "structure": "贈る気持ちの控えめな表明と物の情報の別",
+          "difficulty_basis": "語の機能を確認する33。礼儀として必須とはしない。",
+          "author_self_check": "心ばかりの事前入力検索に一致なし。品物の値段、受け手の満足や関係の上下を補わない。候補は全て表現の機能説明で、語感のやわらかさだけで採点しない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は添え言葉の機能説明。bの謙遜と価格報告ではないという二点は、単に価格を否定するだけでは残らない語の機能を説明する必要情報。a/c/dも価格制限/実物不在/返礼禁止という機能と適用を述べる。文字数の差はあるが、必要内容を削って合わせる理由はない。短い『控えめな贈り物の紹介で値段の説明ではない』も意味上排除されない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+          "lengths": {
+            "a": 35,
+            "b": 47,
+            "c": 37,
+            "d": 37
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "62374d63ae8475526fa197854bd17917742b82afc8eac90460a0c4c7152d781e",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-07.json",
+          "judgment": "accept",
+          "hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000741",
+        "batch": "C-rs-b-tail-08",
+        "before": {
+          "hash": "7e7411d987da545dbbd8c39ee3c44a0450ff1668d0a18c3acfdb82d14c222d0e",
+          "lengths": {
+            "a": 20,
+            "b": 24,
+            "c": 22,
+            "d": 23
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000741",
+          "original_record_hash": "7e7411d987da545dbbd8c39ee3c44a0450ff1668d0a18c3acfdb82d14c222d0e",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000741",
+          "authored_hash": "7e7411d987da545dbbd8c39ee3c44a0450ff1668d0a18c3acfdb82d14c222d0e",
+          "topic": "一人で自分に相づち",
+          "purpose": "自己観察の可笑しさを受ける",
+          "style": "短い口語の報告",
+          "relationship": "一人で考えた人",
+          "structure": "自己の発話を聞き手として受ける",
+          "difficulty_basis": "聞く人はいないと明示された22。役分けの比喩は自然な遊びとして許す。",
+          "author_self_check": "主要句のrepo/outside入力検索に同句なし。Aの一人二役を二人いるという事実認定として減点しない。Cは平易な受容で、冗談を必須にしない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が自己相づちを一文で受ける。最短aの役分けとcの平易な受けの両方が満点で、面白い比喩の具体性を必須にしない。b/dは相手の存在/反対と行き詰まりの補完が失敗。正答だけ複数行為や留保を加えていない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "7e7411d987da545dbbd8c39ee3c44a0450ff1668d0a18c3acfdb82d14c222d0e",
+          "lengths": {
+            "a": 20,
+            "b": 24,
+            "c": 22,
+            "d": 23
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "55cabc7e2ddded5fcd9de59684110b907f64f95cd14f077d2c99c4841f50ac83",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-08.json",
+          "judgment": "accept",
+          "hash": "7e7411d987da545dbbd8c39ee3c44a0450ff1668d0a18c3acfdb82d14c222d0e",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000742",
+        "batch": "C-rs-b-tail-08",
+        "before": {
+          "hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+          "lengths": {
+            "a": 36,
+            "b": 44,
+            "c": 35,
+            "d": 29
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000742",
+          "original_record_hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000742",
+          "authored_hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+          "topic": "人一倍の程度と計測",
+          "purpose": "慣用的な強調を固定した時間倍率にしない",
+          "style": "紹介文の読みの質問",
+          "relationship": "紹介文を読む人",
+          "structure": "比較強調と厳密な量の違い",
+          "difficulty_basis": "具体的な二倍という読みを質問する32。実際の努力量の検証は不要。",
+          "author_self_check": "人一倍のrepo/outside入力検索に一致なし。全候補を意味の説明にそろえ、正答にも比較の情報を残す。曖昧だから何も分からないという無情報化はしない。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも努力の比較と量の読みを説明する。bは強調という意味と時間二倍の数値でないことを分け、質問の数値推論に直接答える。a/cも倍率から時間計算/同量への帰結を述べ、dも他者努力不存在という具体的誤解釈。正答に必要な量の留保は保持すべきで、短い『人より努力したという強調で、時間の倍率は決まらない』も適切。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+          "lengths": {
+            "a": 36,
+            "b": 44,
+            "c": 35,
+            "d": 29
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "1a6156662dc44e98ad78e2485ace22f583293cc5584e6708b3b9aa42373a8334",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-08.json",
+          "judgment": "accept",
+          "hash": "f05efca0edc838e23e423722816d167aa86788413bb8c589c83efaaf87ac2572",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000743",
+        "batch": "C-rs-b-tail-08",
+        "before": {
+          "hash": "ac039c3081552533e12beaedf51ef846c3577afed019bf7fdad9d3921e0a60a8",
+          "lengths": {
+            "a": 30,
+            "b": 31,
+            "c": 36,
+            "d": 38
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000743",
+          "original_record_hash": "ac039c3081552533e12beaedf51ef846c3577afed019bf7fdad9d3921e0a60a8",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000743",
+          "authored_hash": "ac039c3081552533e12beaedf51ef846c3577afed019bf7fdad9d3921e0a60a8",
+          "topic": "曲のメロディーと歌詞の記憶",
+          "purpose": "忘れた対象を曲全体に広げない",
+          "style": "自分の表現への違和感",
+          "relationship": "曲を思い出す人",
+          "structure": "記憶対象の分離",
+          "difficulty_basis": "本人が残る成分を明示する31。うろ覚えの程度でなく音と言葉という対象差を保つ。",
+          "author_self_check": "歌詞が思い出という事前入力検索に同句なし。既存のうっすら/無記憶という程度課題と異なり、残る要素と欠ける要素が別。全候補は状態の言い直し。"
+        },
+        "judgment": "accept_after_revision",
+        "basis": "四候補は記憶状態の言い直し。cだけ二対象の状態を完全に述べた後『全部忘れたとは違うね』を重ねる構造で、正答にのみ明示的な肯定補強がある。メロディー保持と歌詞未想起を一つの直接説明として保つ自然な簡潔案への再設計を提案。最長は誤答dであるため、最長診断を改善する目的の選択ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "52ba9451cea421246175549435e067db9ff2358b06a205b1027f7512e990fada",
+          "lengths": {
+            "a": 30,
+            "b": 31,
+            "c": 25,
+            "d": 38
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "5a646fe4edcd52e150d0559ec2df08dfc8a8b6b08763df44ada6d452e948dc36",
+        "review_history": [
+          {
+            "hash": "ac039c3081552533e12beaedf51ef846c3577afed019bf7fdad9d3921e0a60a8",
+            "judgment": "revise",
+            "basis": "四候補は記憶状態の言い直し。cだけ二対象の状態を完全に述べた後『全部忘れたとは違うね』を重ねる構造で、正答にのみ明示的な肯定補強がある。メロディー保持と歌詞未想起を一つの直接説明として保つ自然な簡潔案への再設計を提案。最長は誤答dであるため、最長診断を改善する目的の選択ではない。"
+          }
+        ],
+        "after_record": {
+          "problem_id": "ja-conversation-rs-000743",
+          "original_record_hash": "52ba9451cea421246175549435e067db9ff2358b06a205b1027f7512e990fada",
+          "historical_payload_omitted": true
+        },
+        "after_authoring": {
+          "id": "ja-conversation-rs-000743",
+          "authored_hash": "52ba9451cea421246175549435e067db9ff2358b06a205b1027f7512e990fada",
+          "topic": "曲のメロディーと歌詞の記憶",
+          "purpose": "忘れた対象を曲全体に広げない",
+          "style": "自分の表現への違和感",
+          "relationship": "曲を思い出す人",
+          "structure": "記憶対象の分離",
+          "difficulty_basis": "本人が残る成分を明示する31。うろ覚えの程度でなく音と言葉という対象差を保つ。",
+          "author_self_check": "歌詞が思い出という事前入力検索に同句なし。記憶の程度でなく残る要素と欠ける要素が別。全候補は記憶状態の言い直しで、Cも二対象の保持/未想起という一つの説明にする。この説明で全部忘却との違いを示せるので、同じ結論の再述は重ねない。"
+        },
+        "after_basis": "修正後の全欄をfresh再読。メロディーの保持と歌詞の未想起という二対象は完全に維持され、全部忘れたとの否定再述だけがなくなった。二対象を逆転するa、題名だけへ変えるb、曲を知っていたかまで不明にするdとの意味差が明確。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-08.json",
+          "judgment": "accept",
+          "hash": "52ba9451cea421246175549435e067db9ff2358b06a205b1027f7512e990fada",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000744",
+        "batch": "C-rs-b-tail-08",
+        "before": {
+          "hash": "1a9f24a4e68ec88412f96e96325eea5ee2eb8ca208bc96a3909fa88095770618",
+          "lengths": {
+            "a": 37,
+            "b": 35,
+            "c": 32,
+            "d": 36
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000744",
+          "original_record_hash": "1a9f24a4e68ec88412f96e96325eea5ee2eb8ca208bc96a3909fa88095770618",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000744",
+          "authored_hash": "1a9f24a4e68ec88412f96e96325eea5ee2eb8ca208bc96a3909fa88095770618",
+          "topic": "呼ばれた食券番号と私のお願い",
+          "purpose": "公開場面から省略された依頼動作を読む",
+          "style": "食堂の短い会話の解釈相談",
+          "relationship": "料理を待つ友人同士",
+          "structure": "指示対象と行為の省略補完",
+          "difficulty_basis": "呼出し・視線・手がふさがる三つの自然な状況から45。絶対の唯一意図とは断定しない。",
+          "author_self_check": "私の、お願いの事前入力検索に一致なし。候補は同じ依頼解釈で、正解だけ確認行動を加える型を避けた。献立や料理の温度など不要な情報を補わない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補に同じ自然な依頼解釈という枠を使い、対象と動作を一つずつ具体化する。aだけ確認質問や実行提案は追加せず、呼出し/視線/両手荷物から受取りを補うことが課題の核心。b/c/dも購入/譲渡/精算と同じ粒度で競合するため、数文字の差で設計欠陥とはしない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "1a9f24a4e68ec88412f96e96325eea5ee2eb8ca208bc96a3909fa88095770618",
+          "lengths": {
+            "a": 37,
+            "b": 35,
+            "c": 32,
+            "d": 36
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "ed80033d13b13251bc803a359e3e0ac695d98d851bb46aac899a7240ad64f860",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-08.json",
+          "judgment": "accept",
+          "hash": "1a9f24a4e68ec88412f96e96325eea5ee2eb8ca208bc96a3909fa88095770618",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000745",
+        "batch": "C-rs-b-tail-08",
+        "before": {
+          "hash": "e3ad09e882b8f6ea4db7d5904c88d9b838fa1ae6e781a20b8e2cb6b1a570b5f2",
+          "lengths": {
+            "a": 32,
+            "b": 43,
+            "c": 38,
+            "d": 28
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000745",
+          "original_record_hash": "e3ad09e882b8f6ea4db7d5904c88d9b838fa1ae6e781a20b8e2cb6b1a570b5f2",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000745",
+          "authored_hash": "e3ad09e882b8f6ea4db7d5904c88d9b838fa1ae6e781a20b8e2cb6b1a570b5f2",
+          "topic": "公開を水際で止めた段階",
+          "purpose": "抑止を公開後の削除に変えない",
+          "style": "記事の言い換え確認",
+          "relationship": "記事を読む人",
+          "structure": "防止対象の行為と実現前後",
+          "difficulty_basis": "公開後かという焦点が提示された37。実際の秒単位の時点は推測しない。",
+          "author_self_check": "水際での事前入力検索に一致なし。水辺という遠い字義誤読でなく公開前後の段階を候補間で比較する。正答を単なる一般的な保留回答にしない。"
+        },
+        "judgment": "accept_after_revision",
+        "basis": "全候補は公開に関わる段階の説明。bは外に出る手前で止めると述べた後、公開後削除との違いを同じ意味の反対側から重ねている。公開前の抑止という必要な段階を保持した一つの直接説明へ再設計を提案した。cも二文だが少人数ならという別の誤条件を持つため、単なる文数一致ではなく意味の粒度で点検する。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "eb04c86daa6776f9632517a4730bbb1e67ab8052d79d209a8dc1ea25e5db7fac",
+          "lengths": {
+            "a": 32,
+            "b": 27,
+            "c": 38,
+            "d": 28
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "b"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "a908eecc01967ca42fbe4387a8998f2240c4c289e4bc74a7867b220dc09e95d8",
+        "review_history": [
+          {
+            "hash": "e3ad09e882b8f6ea4db7d5904c88d9b838fa1ae6e781a20b8e2cb6b1a570b5f2",
+            "judgment": "revise",
+            "basis": "全候補は公開に関わる段階の説明。bは外に出る手前で止めると述べた後、公開後削除との違いを同じ意味の反対側から重ねている。公開前の抑止という必要な段階を保持した一つの直接説明へ再設計を提案した。cも二文だが少人数ならという別の誤条件を持つため、単なる文数一致ではなく意味の粒度で点検する。"
+          }
+        ],
+        "after_record": {
+          "problem_id": "ja-conversation-rs-000745",
+          "original_record_hash": "eb04c86daa6776f9632517a4730bbb1e67ab8052d79d209a8dc1ea25e5db7fac",
+          "historical_payload_omitted": true
+        },
+        "after_authoring": {
+          "id": "ja-conversation-rs-000745",
+          "authored_hash": "eb04c86daa6776f9632517a4730bbb1e67ab8052d79d209a8dc1ea25e5db7fac",
+          "topic": "公開を水際で止めた段階",
+          "purpose": "抑止を公開後の削除に変えない",
+          "style": "記事の言い換え確認",
+          "relationship": "記事を読む人",
+          "structure": "防止対象の行為と実現前後",
+          "difficulty_basis": "公開後かという焦点が提示された37。実際の秒単位の時点は推測しない。",
+          "author_self_check": "水際での事前入力検索に一致なし。水辺の字義誤読でなく公開前後の段階を候補間で比較する。Bは抑止の対象が公開であることと実現前の段階を一つの直接説明に保ち、公開後の削除ではないという同義の否定再述を重ねない。必要な前後区別は維持する。"
+        },
+        "after_basis": "修正後の全欄をfresh再読。公開が外に出る手前で阻止されたという必要な段階/対象は保持され、公開後削除との否定再述だけがなくなった。cの公開後削除を少人数ならよいとする誤読と区別でき、一般的な保留回答へ薄めていない。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-08.json",
+          "judgment": "accept",
+          "hash": "eb04c86daa6776f9632517a4730bbb1e67ab8052d79d209a8dc1ea25e5db7fac",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000746",
+        "batch": "C-rs-b-tail-09",
+        "before": {
+          "hash": "80091c511c5d4488d2ab2948f28396df230722950bd9f8ff4d2ee6177b3ea52e",
+          "lengths": {
+            "a": 31,
+            "b": 25,
+            "c": 27,
+            "d": 16
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000746",
+          "original_record_hash": "80091c511c5d4488d2ab2948f28396df230722950bd9f8ff4d2ee6177b3ea52e",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000746",
+          "authored_hash": "80091c511c5d4488d2ab2948f28396df230722950bd9f8ff4d2ee6177b3ea52e",
+          "topic": "自分の買い物メモが読めない",
+          "purpose": "自己ツッコミを人物同定の問題にしない",
+          "style": "短い冗談の共有",
+          "relationship": "自分のメモを読む人",
+          "structure": "書き手を尋ねたいが本人という落ち",
+          "difficulty_basis": "作者は明示された23。昔の自分の呼出しや暗号の見立てを文字通りの能力主張としない。",
+          "author_self_check": "自分の字/自分で書いた等のrepo/outside入力検索で同核なし。二つの満点は時点差への応酬と対象の見立てで、単なる語尾替えではない。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は買物メモへの短い受け。bの過去の自分を呼ぶ遊びと最短dの暗号の見立てがともに満点で、人物同一性の長い説明を要求しない。a/cは別の書き手/書き手不明へ変えることが失敗で、正答だけ具体的・複数行為になっていない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "80091c511c5d4488d2ab2948f28396df230722950bd9f8ff4d2ee6177b3ea52e",
+          "lengths": {
+            "a": 31,
+            "b": 25,
+            "c": 27,
+            "d": 16
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "f98783a2c5e8debe94a559fe86603f5181068a8a92d7f2eaca5f414e1f414362",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-09.json",
+          "judgment": "accept",
+          "hash": "80091c511c5d4488d2ab2948f28396df230722950bd9f8ff4d2ee6177b3ea52e",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000747",
+        "batch": "C-rs-b-tail-09",
+        "before": {
+          "hash": "4241809d17c3ccd72199ceda40fb142d1ddfb08f36e0f550a20bd1a1e0cd5a00",
+          "lengths": {
+            "a": 37,
+            "b": 32,
+            "c": 32,
+            "d": 31
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000747",
+          "original_record_hash": "4241809d17c3ccd72199ceda40fb142d1ddfb08f36e0f550a20bd1a1e0cd5a00",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000747",
+          "authored_hash": "4241809d17c3ccd72199ceda40fb142d1ddfb08f36e0f550a20bd1a1e0cd5a00",
+          "topic": "おもむろに立つ動作の速さ",
+          "purpose": "動作の様態を急な驚きと取り違えない",
+          "style": "小説の読みの確認",
+          "relationship": "描写を想像する読者",
+          "structure": "副詞の語義から動きの様態を直す",
+          "difficulty_basis": "本人が正しい候補も示す35。人物が内心で驚いていなかったという別の断定は不要。",
+          "author_self_check": "おもむろのrepo/outside入力検索に一致なし。誤用例の存在を否定する一般論でなく、語義質問へ標準的な読みを示す。全候補は動作の説明。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は立ち上がりの動作説明。a/b/dは説明後の補強もあり、aだけ否定や二文を備えた構造ではない。aは標準語義のゆっくりと急な立上りの対比を保ち、内心の驚き不存在まで確定しない。短い落ち着いてゆっくり立つという説明も排除されない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "4241809d17c3ccd72199ceda40fb142d1ddfb08f36e0f550a20bd1a1e0cd5a00",
+          "lengths": {
+            "a": 37,
+            "b": 32,
+            "c": 32,
+            "d": 31
+          },
+          "scores": {
+            "a": 1,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "a"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "0ba4850d6573cd39f198cf4e15f03dadc32e9b76c8c3f7f95c4c4c5cda533fc4",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-09.json",
+          "judgment": "accept",
+          "hash": "4241809d17c3ccd72199ceda40fb142d1ddfb08f36e0f550a20bd1a1e0cd5a00",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000748",
+        "batch": "C-rs-b-tail-09",
+        "before": {
+          "hash": "6944e64309a1005031eb5b8b5e2a5257b2f94061365049b3cde371d6fb3e8be3",
+          "lengths": {
+            "a": 32,
+            "b": 30,
+            "c": 33,
+            "d": 23
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000748",
+          "original_record_hash": "6944e64309a1005031eb5b8b5e2a5257b2f94061365049b3cde371d6fb3e8be3",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000748",
+          "authored_hash": "6944e64309a1005031eb5b8b5e2a5257b2f94061365049b3cde371d6fb3e8be3",
+          "topic": "外した表札で離れた家を実感",
+          "purpose": "転居を知っていることと見た実感を分ける",
+          "style": "住居を離れた内省",
+          "relationship": "家を引っ越した本人",
+          "structure": "名前の表示の消失が印象を変える",
+          "difficulty_basis": "主感覚は本人に明示された40。悲しい/引越しを後悔という気持ちまでは確定しない。",
+          "author_self_check": "表札の事前入力検索は展示の札など別目的。単なる物への愛着だけでなく、知識と見た時の実感のずれを比較する。Bは実感の言語化、Dは気づきの短い受容を許す。"
+        },
+        "judgment": "keep",
+        "basis": "全候補は表札を外した後の印象への受け。bの実感の言語化と最短dの気づきの受容を両方認め、寂しさや後悔の列挙を満点条件にしない。a/cは破損や転居の初認識という原因へ変える失敗で、正答にだけ留保がある構造ではない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "6944e64309a1005031eb5b8b5e2a5257b2f94061365049b3cde371d6fb3e8be3",
+          "lengths": {
+            "a": 32,
+            "b": 30,
+            "c": 33,
+            "d": 23
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 1,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "shortest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.5,
+            "partial": 0.625
+          }
+        },
+        "after_authoring_hash": "9f903ada1bb07ecaac65947e1cc8b12a59fdb51c3b26ec28cfee58ce091edb94",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-09.json",
+          "judgment": "accept",
+          "hash": "6944e64309a1005031eb5b8b5e2a5257b2f94061365049b3cde371d6fb3e8be3",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000749",
+        "batch": "C-rs-b-tail-09",
+        "before": {
+          "hash": "29d78f036eae1a7f2cc01870acd2cd0b1acf9e5ebfb6f4eb7388fafdea029611",
+          "lengths": {
+            "a": 38,
+            "b": 38,
+            "c": 53,
+            "d": 45
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "b"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000749",
+          "original_record_hash": "29d78f036eae1a7f2cc01870acd2cd0b1acf9e5ebfb6f4eb7388fafdea029611",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000749",
+          "authored_hash": "29d78f036eae1a7f2cc01870acd2cd0b1acf9e5ebfb6f4eb7388fafdea029611",
+          "topic": "私なら行かないかなという友人の意見の伝聞",
+          "purpose": "消極的な意見を禁止にせず助言含みも消さない",
+          "style": "他者への報告を点検する相談",
+          "relationship": "誘いに迷う本人と相談された友人",
+          "structure": "仮定の主語と伝聞時の強さの変化",
+          "difficulty_basis": "元の発話と過強化の懸念を本人が直接示しており、仮定的な意見としての引用復元が中心の40。禁止へ強めないことと、助言の含みを全否定しないことを保つ。",
+          "author_self_check": "私なら行かない/行かない方がいい等のoutside入力検索に一致なし。正解は伝聞の自然な文案で、Bも慎重そうな形だが含みを過剰に排除する点で誤る。"
+        },
+        "judgment": "keep",
+        "basis": "全候補が友人の発話をどう伝えるか/どう読むかに応じ、cだけでなくdも引用案を出す。cの自分ならという仮定の保持と止められたという強化の区別は伝聞の点検に必要。bの慎重そうな含意全否定も誤りとして扱い、単に非断定を選ぶ設計ではない。引用を逐語的に再掲せず短く区別を述べる別解も自然で、現候補以外を排除する条件はない。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "29d78f036eae1a7f2cc01870acd2cd0b1acf9e5ebfb6f4eb7388fafdea029611",
+          "lengths": {
+            "a": 38,
+            "b": 38,
+            "c": 53,
+            "d": 45
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 1,
+            "d": 0.25
+          },
+          "longest": {
+            "selected_ids": [
+              "c"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "b"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "d599e9eac5f25302923a463489101c56fc7cb8257088dd2f6be8fe3bfcc0276c",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-09.json",
+          "judgment": "accept",
+          "hash": "29d78f036eae1a7f2cc01870acd2cd0b1acf9e5ebfb6f4eb7388fafdea029611",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000750",
+        "batch": "C-rs-b-tail-09",
+        "before": {
+          "hash": "a19ea346257b20159b3430e6e9b99a197d6475c9cfaedb4e9937c7b83df78172",
+          "lengths": {
+            "a": 25,
+            "b": 25,
+            "c": 30,
+            "d": 34
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "b"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "before_record": {
+          "problem_id": "ja-conversation-rs-000750",
+          "original_record_hash": "a19ea346257b20159b3430e6e9b99a197d6475c9cfaedb4e9937c7b83df78172",
+          "historical_payload_omitted": true
+        },
+        "before_authoring": {
+          "id": "ja-conversation-rs-000750",
+          "authored_hash": "a19ea346257b20159b3430e6e9b99a197d6475c9cfaedb4e9937c7b83df78172",
+          "topic": "再登場する語の脚注番号",
+          "purpose": "再登場順で番号を作り直さず参照先を保つ",
+          "style": "小冊子の編集規則の確認",
+          "relationship": "指定された冊子ルールを適用する人",
+          "structure": "説明語と番号の対応を段落をまたいで保持",
+          "difficulty_basis": "単一の再利用規則、二語の番号対応、正答の順まで本人が提示した28。新たな推論より、個別規則に照らした確認が中心。一般の出版慣例を追加しない。",
+          "author_self_check": "脚注検索の旧MT520は削除後の見出し修正で、番号と語の再参照とは別目的。全候補は付け方の判断と短い理由。同じ語の再使用と新規番号という自然な編集競合を置く。"
+        },
+        "judgment": "keep",
+        "basis": "四候補とも番号の付け方の判断と理由を述べる。dは二語の既存番号と結論を示し、他も新規採番/段落リセット/無番号という規則解釈を述べる同じ粒度。うんと2、1の再確認はこの確認質問への自然な応答で、過剰な複数行為・留保ではない。既存番号を使うから2、1でよいという短い別解も許容される。",
+        "review_scope": "All input/context, four options, all score reasons and authoring metadata individually read.",
+        "after": {
+          "hash": "a19ea346257b20159b3430e6e9b99a197d6475c9cfaedb4e9937c7b83df78172",
+          "lengths": {
+            "a": 25,
+            "b": 25,
+            "c": 30,
+            "d": 34
+          },
+          "scores": {
+            "a": 0.25,
+            "b": 0.25,
+            "c": 0.25,
+            "d": 1
+          },
+          "longest": {
+            "selected_ids": [
+              "d"
+            ],
+            "tie_count": 1,
+            "strict": 1.0,
+            "partial": 1.0
+          },
+          "shortest": {
+            "selected_ids": [
+              "a",
+              "b"
+            ],
+            "tie_count": 2,
+            "strict": 0.0,
+            "partial": 0.25
+          },
+          "random": {
+            "selected_ids": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "tie_count": 4,
+            "strict": 0.25,
+            "partial": 0.4375
+          }
+        },
+        "after_authoring_hash": "abb622f8f23d3a0da1cae34181bb328865978cde9153445e2f1347185b20e486",
+        "after_basis": "本文とmetadataとも初回実読版から不変で、個別保持根拠を維持。",
+        "canonical_review": {
+          "report": "reviews/C-rs-b-tail-09.json",
+          "judgment": "accept",
+          "hash": "a19ea346257b20159b3430e6e9b99a197d6475c9cfaedb4e9937c7b83df78172",
+          "reviewer": "audit_mp (independent AI)"
+        }
+      }
+    ],
+    "before_aggregate": {
+      "longest": {
+        "strict": 0.6,
+        "partial": 0.7111111111111111
+      },
+      "shortest": {
+        "strict": 0.3333333333333333,
+        "partial": 0.5083333333333333
+      },
+      "random": {
+        "strict": 0.37777777777777777,
+        "partial": 0.5416666666666666
+      }
+    },
+    "status": "Completed: all45 individually full-read;41 unchanged keep,4 author revisions fresh full-read accepted by infra and independently by MP. All45 canonical current-hash accepts verified.",
+    "limitations": [
+      "No human review or empirical calibration.",
+      "No exhaustive duplicate clearance.",
+      "Residual length advantage is not by itself proof of a per-item defect; no zero-gap quota applied."
+    ],
+    "after_aggregate": {
+      "longest": {
+        "strict": 0.5555555555555556,
+        "partial": 0.6777777777777778
+      },
+      "shortest": {
+        "strict": 0.4222222222222222,
+        "partial": 0.575
+      },
+      "random": {
+        "strict": 0.38333333333333336,
+        "partial": 0.5458333333333333
+      }
+    },
+    "summary": {
+      "unchanged_keep": 41,
+      "revised_and_infra_fresh_accepted": 4,
+      "unresolved_design_issues": 0,
+      "revised_ids": [
+        727,
+        739,
+        743,
+        745
+      ],
+      "changes": "727 scoring correction only;739/743/745 meaning-preserving direct explanations without redundant restatement. No incorrect-option padding, no loss of required limitation, no length-matching quota.",
+      "residual": "Longest strict remains above random; per-item semantic acceptance is not a bias-elimination certificate or whole-C gate approval.",
+      "canonical_current_accept": 45,
+      "canonical_pending": 0
+    }
+  }
+}

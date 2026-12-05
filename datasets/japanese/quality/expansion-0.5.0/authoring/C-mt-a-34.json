@@ -1,0 +1,77 @@
+{
+  "batch_id": "C-mt-a-34",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000786",
+      "authored_hash": "79d8e3b692c775bcde5e146e0d230446cda213d777a714eb14a0b80c99d4d067",
+      "topic": "大きな誕生会から本人希望の昼へ",
+      "purpose": "企画者の残念さと本人の希望を分けて計画を更新する",
+      "style": "家族への自然な連絡",
+      "relationship": "母を祝う本人から離れた家族へ",
+      "structure": "大人数案→負担の理由→日程難→母の希望→企画者の感情→優先順位変更→通話範囲→家事担当→配達不可→受取確認→父参加→兄の未定→未予約→連絡",
+      "difficulty_basis": "感情の解釈と合意済みの予定を分け、初期の全員集合や夕方配達へ戻さず複数の現在情報を連絡へ整理する。決定は相談中に明示済みで難度は整理負荷に置く。",
+      "author_self_check": "兄の録画は任意で未確定。母や父の内心は断定せず、連絡文は唯一の言い回しや全旧案の再掲を要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000787",
+      "authored_hash": "c6546dcf13a402ac57fb5e7de9d9878ce4cbc8b52ba3b2d850a9ed2f000aa919",
+      "topic": "全員に聞いたと全員が答えたの違い",
+      "purpose": "働きかけの範囲を応答の完了へ変えない",
+      "style": "仕事の短い報告",
+      "relationship": "調査の連絡者",
+      "structure": "聞いたの報告→応答との区別→各範囲→無回答の賛否留保→訂正",
+      "difficulty_basis": "聞いたを回答を得たと解釈した相手へ、送付と回答の対象範囲を分ける。",
+      "author_self_check": "具体人数や未回答の理由は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000788",
+      "authored_hash": "861c4e048445aa1f4b74e48f37008863b988a97c87a1e82c237a92653d0c6e03",
+      "topic": "分からないと伝えられた喜び",
+      "purpose": "学習成果と不理解を表明した行動を分ける",
+      "style": "穏やかな普通体",
+      "relationship": "講座後の話を聞く相手",
+      "structure": "普段の隠し方→表明できた→理解未完了→喜びの対象→再解説不要",
+      "difficulty_basis": "知識の不足を解消する目的へ戻らず、本人が嬉しいと示した表明行動を受ける。",
+      "author_self_check": "旧兄弟料理の役割反転案が604と近いと自己検出し、話題と会話目的を全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-000789",
+      "authored_hash": "fd631f58bae39af7db346173f60f96768272b75a0fe78d2e7e2a42b5012c93f6",
+      "topic": "作業済み印を消した後の相談対象",
+      "purpose": "残る形の機能を打合せ目的から回復する",
+      "style": "形だけの短答",
+      "relationship": "打合せ準備中の人",
+      "structure": "印の定義→修正完了→一部消去→目的での照会",
+      "difficulty_basis": "直近の修正済み四角でなく、相談という機能から丸を選ぶ。",
+      "author_self_check": "線の存在を誤った削除ルールへ変更しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000790",
+      "authored_hash": "9792300e8d7af508b32fc3f363538cddd0d45b342f0aab33a150139f278a7ea7",
+      "topic": "空の水筒だけの散歩を回避",
+      "purpose": "未遂の出来事と現在の準備済みを保って笑う",
+      "style": "気軽な短文",
+      "relationship": "外出準備の小話の相手",
+      "structure": "忘れそう→気づきと修正→回避した比喩",
+      "difficulty_basis": "未遂の空容器持参を実行済みにせず、今は水がある状態を受ける。",
+      "author_self_check": "外出した後の具体的な出来事は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000788",
+      "before_hash": "7764191a1d8ab9ed8e79093e593f94c0b17248228bfc7af15ae50db625194f1b",
+      "after_hash": "861c4e048445aa1f4b74e48f37008863b988a97c87a1e82c237a92653d0c6e03",
+      "reason": "自己点検：604を全文比較し兄弟へ料理を教える役割反転の題材/目的の近似を検出。学習中の不理解表明の喜びへ全履歴/参考/評価/metadataを個別再著述。",
+      "comparison_id": "ja-conversation-mt-000604",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "c58fd6de5fb3d93a2b8592bd47a299a125f7e27d16d0aa402e3abd36c6591675",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

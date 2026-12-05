@@ -1,0 +1,73 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-88.json",
+  "source_evidence_hash": "888f731497ae4dd99bf303bc5e39840ec3b9dc471dbc78987b96faa3d7636f45",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 88,
+    "snapshot": {
+      "index": 88,
+      "score": 0.131,
+      "a": "ja-conversation-st-000709",
+      "b": "ja-extended-multi_turn-000177",
+      "kind_a": "single_turn",
+      "kind_b": "multi_turn",
+      "input_a": "パズル最後の一個入った!今日はこれで満足。達成感のおかわりはいらない。",
+      "input_b": "ずっと弾けなかった一小節、やっとつながった。そこだけ何度も練習していたんだね。そう!まだ一曲は無理だけど今日はこれで満足。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-st-b-05/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-000709",
+          "original_record_hash": "751a0f7dbd10b2649e89ac1e13611982682f0e7f4a44d5a6fcad4fa40a271153",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "751a0f7dbd10b2649e89ac1e13611982682f0e7f4a44d5a6fcad4fa40a271153",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-st-b-05/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-000709",
+              "authored_hash": "751a0f7dbd10b2649e89ac1e13611982682f0e7f4a44d5a6fcad4fa40a271153",
+              "topic": "パズル完成",
+              "purpose": "満足した状態への応答",
+              "style": "勢いある普通体",
+              "relationship": "雑談相手",
+              "structure": "喜びと追加課題不要の比喩",
+              "difficulty_basis": "おかわり不要を物理的飲食でなく達成追加の拒否と読む。",
+              "author_self_check": "本人が難しいパズルを解いたと補わない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/multi-turn/multi_turn-04.jsonl",
+        "record": {
+          "problem_id": "ja-extended-multi_turn-000177",
+          "original_record_hash": "d1bb9ac90b6000e86988f27c60768c8ec486faa07fad1871621abbbeb80e5b97",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "d1bb9ac90b6000e86988f27c60768c8ec486faa07fad1871621abbbeb80e5b97",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/mt-b-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-multi_turn-000177",
+              "purpose": [
+                "本人の満足に合わせ、小さな達成を自然に喜ぶ。"
+              ],
+              "structure_signature": "小さな達成の軽い共有",
+              "topic": "ずっと弾けなかった一小節、やっとつながった。",
+              "difficulty_rationale": "明示された満足の範囲に反応を合わせる。",
+              "knowledge_rationale": "楽器の専門知識は要らない。",
+              "history_length": 3,
+              "concerns": "難易度は暫定設計値。独立AIレビューと実測校正は未実施。参考回答以外の適切な応答も許容。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "batch_id": "C-mp-24",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 current complete cases/references/contrast/current metadata read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000596",
+      "reviewed_hash": "dd3f5871dc5e6d09e3557107cf1508f70077b2451d026ae4582d011a30fcda4f",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。自分なりと独力の依頼条件の差がimplicit_requestに整合。一般会話まで禁じない自然な範囲を保持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000596",
+          "reviewed_hash": "1f3f811eeb76f0c14a8c2d15ee91f778bf8f41d5a6f0d085fe7e077f39175962",
+          "judgment": "revise",
+          "basis": "自分なりの観点と自分だけでという独力条件を区別し、一般会話まで禁止しない参考は適切。ただ優先順位ではない分類へ。",
+          "issues": [
+            "二要件の優先順位でなく思考を求める依頼の方法条件を読む。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "subcategory_id",
+              "proposal": "implicit_request",
+              "reason": "二要件の優先順位でなく思考を求める依頼の方法条件を読む。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000597",
+      "reviewed_hash": "2f573c4422190cff789e5a726c920e5d4e2c03ae11a55ed8f4f53a750dd59ee4",
+      "judgment": "accept",
+      "basis": "説明しかねますの否定的可否が謙譲形でも維持されるsameを支持。知識不足や秘密という理由も後日説明の約束も作らない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000598",
+      "reviewed_hash": "5c75d89fa484e0e8184f912893ab60352eebbabba564e521d629102dba5fb7cd",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。直接の理由説明という支援を織り込む50へ整合し、未通知を未決定にしない採点も維持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000598",
+          "reviewed_hash": "55fac76068a2e8d8deb92ae00c8302803610b4ffe3ccc1330e9fc4dca6c407a2",
+          "judgment": "revise",
+          "basis": "公表前の既知と担当者未通知の知識差を両全文で確認。現実の未決定と本人が知らないを区別するdifferentは妥当。ただ最終発話が各理由を直接解説しており61から50程度へ。",
+          "issues": [
+            "最後の発話で非公開/未通知の事情を明示的に教える。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 50,
+              "reason": "最後の発話で非公開/未通知の事情を明示的に教える。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000599",
+      "reviewed_hash": "256c87d4eef517ade8f047f8d547b1cc99924ecf2f86b4c77c067e3c3e403f4f",
+      "judgment": "accept",
+      "basis": "偶発の出会いと手間を取った意図的面会を区別し、出張全体の目的へ広げない。どちらも目的不明という一点でsameにしない判断を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000600",
+      "reviewed_hash": "91587c6d70b6d7541aa4ffdc28aa64e5f411647a89827fa51c2d6f958a2331dd",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。両側同じ共通文脈で同僚が新たに係を務める引受側と明示され、感情の副詞だけの対照が成立。承諾を不承諾にも仕事完了にも変えない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000600",
+          "reviewed_hash": "38ea899b5acde7a7bdab943f66f89c86fa2d01fe08610e441ce17c8099fe51e9",
+          "judgment": "revise",
+          "basis": "しぶしぶと喜んでの感情差を承諾の有無に混ぜない狙いは妥当。ただ係の交代を承諾は自分から他人に交代する場合も自然で、同僚が係を引き受けたと両参考が固定する根拠は不足。",
+          "issues": [
+            "係の交代への承諾だけでは引受側か退く側か分からない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases common wording and contrast",
+              "proposal": "「同僚が、私に代わって係を務めることを『しぶしぶ/喜んで承諾した』と聞いた」等、同僚が引受側と共通文脈で明示。",
+              "reason": "係の交代への承諾だけでは引受側か退く側か分からない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000601",
+      "reviewed_hash": "ac9cbfa1d85f5db929ed896a003210a6a6e0080ed6ab28fa24ca04c8369ed524",
+      "judgment": "accept",
+      "basis": "どのみちの会話上の選択範囲とそれではの当該案を区別。全世界の方法調査を作らず、特定案否定から他案成功も導かない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000602",
+      "reviewed_hash": "0431955ae8c8ec1fe50bfa7cbd82cdb5f80f80f15e69fdb8c5e1beed0fe324c5",
+      "judgment": "accept",
+      "basis": "好意の転回と聴取ごとの増加を両全文で区別し、最初の嫌悪や具体回数は作らない。共通好意の結果だけでsameにしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000603",
+      "reviewed_hash": "57d57147af3a8318ba0e67b829745f61ef7bd6c63d43219ecdc61790dc2c1a57",
+      "judgment": "accept",
+      "basis": "ひとまずの暫定選択を未選択にしない一方、最終選択も絶対変更禁止へ強めない。両自然な選択段階を保持するdifferentに根拠がある。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000604",
+      "reviewed_hash": "5158a4ad4e6eb11b9e7d411d7d17f48a7775f9212aeb3ef3d906b85b9681a652",
+      "judgment": "accept",
+      "basis": "がは他者不参加を意味せず追加含みを失い、まででは追加と意外性が加わる。実際の参加人数や会長の慣行を作らない参考が妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000605",
+      "reviewed_hash": "35b0dfb19fae13b20b2f8c34de4c015fe56e0d84b7ab7a981b438864d024884a",
+      "judgment": "accept",
+      "basis": "必ずしも必要でないを自然な混在の含みとして許容しつつ、必要な回の存在を必須化せず忠実な言換えも示す。Bは全称肯定を崩すため異なる評価で39を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "91c2ac83cfe67308099bffa71a6409cc4f6bebfd45d0e202874f2e4d77a5d641",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

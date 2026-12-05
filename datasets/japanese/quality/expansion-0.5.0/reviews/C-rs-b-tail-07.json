@@ -1,0 +1,115 @@
+{
+  "batch_id": "C-rs-b-tail-07",
+  "author": "audit_st_b",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public fields, option scores/reasons and metadata independently read; no empirical/surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000736",
+      "reviewed_hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読。反復確認と本人提示の主読みがある35に整合。方言のわずらわしさを音量だけに固定しないAが適合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000736",
+          "reviewed_hash": "52d97483b9d6b197c1b2437894d4be83fe9d81d6bd67c9f027ffe87944699901",
+          "judgment": "revise",
+          "basis": "A反復確認への煩わしさの主読みが自然。B音量限定/C追加要望/D理解不能は対象・態度を変え.25。質問が正しい読みを挙げ反復も公開されるため46より35へ。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 35,
+              "basis": "正しい読みと文脈手掛かりが直接示される。現在根拠更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000737",
+      "reviewed_hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読。本人の両時点・結論の明示を踏まえる32に整合。短い構造確認も二感情受容も満点、過去の不快や今の笑いを消さない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000737",
+          "reviewed_hash": "e914bd569a8994172aa3b809d69acfc1ce721109dd7ec5757ef64e7c7b3cf440",
+          "judgment": "revise",
+          "basis": "B時点/主体の差を短く受ける応答とD両感情の共存は適合。A過去の嫌さ否定/C今の笑い禁止.25。本人が結論まで明示しており44より32へ。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 32,
+              "basis": "本人が両時点・結論を示す直接支援。現在根拠更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000738",
+      "reviewed_hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+      "judgment": "accept",
+      "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読。Bは全体傾向を全く不明へ変える中心情報の欠落で.25。個別好意という弱い含意だけを独立した半分としない理由に整合。C主読みと証拠範囲を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000738",
+          "reviewed_hash": "b9fc0d98017ab63c9ccaff08601062ab7b30d4a8ab4826edbb8445580d6e14a8",
+          "judgment": "revise",
+          "basis": "C全体傾向と例外ゼロの証明の別が適合。A全員厳密/D同数.25。Bは好意的な人の存在という弱い含意だけ残すが、おしなべての主情報である全体傾向を完全に消しており独立した依頼達成部分が弱いので.25へ提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed_value": 0.25,
+              "basis": "全体傾向の中心情報を消し、個別好意という弱い含意のみ。理由/meta整合。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000739",
+      "reviewed_hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+      "judgment": "accept",
+      "basis": "全公開発話・四候補・全配点理由・current metaを独立全文再読。Aは売り手の提示価格をそのまま採用するという必要な意味を一度で述べ、値下げ否定の再述なしで質問に十分答える。他候補も同じ取引説明で、Bは価格提示者、Cは原価との同定、Dは価格再交渉を取り違える中心誤り.25。情報削除による曖昧化はない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000739",
+          "reviewed_hash": "fbbabc9c8dbc0913413d4bfd914c896f1959de1c3a0e3d30f7a2609024e66f61",
+          "judgment": "revise",
+          "basis": "A提示値そのままの購入を保ちB/C別の価格.25。Dは主質問の値段そのままという意味を再交渉へ変え、提示から始まったという周辺情報だけで.5は過大、.25提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.d",
+              "proposed_value": 0.25,
+              "basis": "価格維持という主質問を再交渉へ変更、周辺の提示情報のみ。理由/meta整合。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000739",
+          "reviewed_hash": "9f5ac96bf414bd3ba05336ab3e6ae94a51e19d730ec1261473e796621d8504db",
+          "judgment": "accept",
+          "basis": "修正後全公開欄/四候補/全採点理由/current meta全文再読。Dは価格維持の主情報を再交渉へ変える.25、提示者に触れるだけで部分達成を過大評価しない理由に整合。A語の基本意味を保つ。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "Independent canonical full reread after owner revision requested by infra fresh design audit; infra follow-up tracked separately."
+    },
+    {
+      "id": "ja-conversation-rs-000740",
+      "reviewed_hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+      "judgment": "accept",
+      "basis": "B謙遜として気持ちを添える機能を説明し値段報告ではないと回答。A安価限定/C実物なし/D返礼禁止は語の機能を変え.25。贈答規範を隠れ必須にしない33妥当。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "e61c10a50fe1b99f14ff7fa45847c24689a1a296e1aaa0f4544d3673c0dad498",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

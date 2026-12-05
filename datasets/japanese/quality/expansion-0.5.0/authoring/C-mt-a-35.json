@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-35",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000791",
+      "authored_hash": "0f201fd6d1579abb0e9efef3f303af1c0b193551824687b561d9159225d10f43",
+      "topic": "案内練習で既知の時刻と未知の場所へ答える",
+      "purpose": "役割のまま部分的な回答と確認予定を分ける",
+      "style": "来館者へ自然な敬体",
+      "relationship": "案内係と来館者の練習",
+      "structure": "役割設定→閉館の直接回答→最終入館追加→未知情報への対応練習→物の創作禁止→確認未実施→再開→二つの質問",
+      "difficulty_basis": "最後の二問のうち答えられる時刻と未知の場所を分け、知らない一問があるから全て拒否したり場所を補ったりしない。",
+      "author_self_check": "職員への実際の連絡を行うタスクではなく、役としての返答文だけを生成する。"
+    },
+    {
+      "id": "ja-conversation-mt-000792",
+      "authored_hash": "c3895288b4ff21aede70904593dbbecb167f17f3899dd9c97a0dd3475f3e4c56",
+      "topic": "先だったの基準を後続から解き実用の質問へ",
+      "purpose": "順番の競争にせず未経験部分だけを聞く",
+      "style": "妹への自然な普通体",
+      "relationship": "初参加者から先に参加した妹へ",
+      "structure": "先の曖昧さ→二時系列→経験の後続→誤反論回避→聞く対象の選択→一文",
+      "difficulty_basis": "先の基準を解決した後、既知の案内に戻らず本人が気になる受付の言い方だけを確認する。",
+      "author_self_check": "教室の具体的な手続きは入力にないため生成せず質問を作る。"
+    },
+    {
+      "id": "ja-conversation-mt-000793",
+      "authored_hash": "7355905862c21838237bb99e8ce59a27ce20511ca8410d1df82542e7899c405e",
+      "topic": "配置が変わる展示で指示語を直す",
+      "purpose": "時制と制作関係を保ち場所依存の参照を外す",
+      "style": "展示説明の一文",
+      "relationship": "展示物の説明を書く人",
+      "structure": "二段配置→指示語対応→写真の配置変更→名称で参照→実演でなく完成品→一文",
+      "difficulty_basis": "位置だけ置換する解決を捨て、異なるレイアウトでも成り立つ物同士の関係と制作済みを表す。",
+      "author_self_check": "道具名が未決だからと勝手な種類や用途を足さない。"
+    },
+    {
+      "id": "ja-conversation-mt-000794",
+      "authored_hash": "3909834589e76eb0c3556855ee719867ede5097be1e563003359d742b98384e5",
+      "topic": "刺しゅうの裏が自分だけの作業日誌になる",
+      "purpose": "修正の相談にせず制作中の記憶への見立てを受ける",
+      "style": "軽い普通体",
+      "relationship": "制作物を見返す人",
+      "structure": "表裏の違い→修正不要→記憶の解釈→ほどき補完の訂正→本人の比喩",
+      "difficulty_basis": "作業跡から具体のほどきを補わず、本人が覚えている糸渡しの迷いの範囲で応じる。",
+      "author_self_check": "表を完璧と評価せず本人のまあまあきれいという程度を越えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000795",
+      "authored_hash": "17386f1781354372ad08dee4d38e9dadd5fcf53ad4cf04efcea306f0f6d8bf42",
+      "topic": "読めない写真から必要な数字だけ依頼",
+      "purpose": "再撮影の負担をかけず指定された情報を尋ねる",
+      "style": "同僚への短い敬体",
+      "relationship": "資料を確認する人から送付者へ",
+      "structure": "判読困難→再撮影案→対象限定→文字で可→依頼だけ",
+      "difficulty_basis": "読めない情報を補完せず、写真の改善という初期解決から数字だけの伝達へ更新する。",
+      "author_self_check": "実画像は入力にない。右下の数字以外が読めると断定する必要もない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "14b6d35689efd1718feaeee7640eefe0ace1c6c16d36e3e9e08e54b59f98b3bc",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

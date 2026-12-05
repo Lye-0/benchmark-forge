@@ -1,0 +1,119 @@
+{
+  "batch_id": "C-mp-08",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 full current records: both case histories, all expected intents and reference answers, contrast, category/tags/knowledge/difficulty/provenance and all authoring metadata independently read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000456",
+      "reviewed_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+      "judgment": "accept",
+      "basis": "修正後の両case全発話・expected_intent・全参考・contrast・全current metaを独立全文再読。送信者と著者の照応差を保持し、明示著者補足とassistant案内を織り込んだ58と根拠へ修正済み。予定を到着済みに強めない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000456",
+          "reviewed_hash": "6063682a2767c0fc749dc4373904fbbf46a8afe1a547d953ba4856b529935bf5",
+          "judgment": "revise",
+          "basis": "原文著者を青木/岸へ変える一箇所が私の照応を変え、送信者と著者の区別が妥当。持参予定と到着済みも分離。5発話だが著者が明示されassistantも更新を案内し、条件の競合は短い一段階なので69は過大寄り。転送引用だけでなく条件付き引受けを統合する451とは焦点の負荷が異なる。",
+          "issues": [
+            "明示された原文著者の一段階照応に対して69は高く、公開の説明支援を織り込む。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 58,
+              "reason": "送信者と著者の競合はあるが著者の明示的補足とassistantの案内があり、複数の条件を統合する必要まではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "送信者と原文著者を区別して私を照応させる。著者が補足発話で明示されるため、一段階の更新を適用する負荷として暫定評価する。",
+              "reason": "実際の公開手掛かりと現在版の判断根拠を反映する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000457",
+      "reviewed_hash": "2f169693b0553f7ba56a9699d7aee0267a2e87308bb8171f9e048a8f9ac32c97",
+      "judgment": "accept",
+      "basis": "修正後の両case全発話・expected_intent・全参考・contrast・全current metaを独立全文再読。旧撮影終了の近似から全面置換。私抜きで/私を待たずにという開始時点の範囲を、後続の途中参加意向で限定する。参加者からの恒久除外としない同じ依頼が両参考で成立。到着実現や作業配分は保証せず、直接の後続手掛かりに対する38が妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000457",
+          "reviewed_hash": "15d4a20c34ad6185c43ca2536500135109ad89b124a6ef58fa1706a422b38d76",
+          "judgment": "accept",
+          "basis": "希望の写真と繰り返す失敗で満足/断念の含みは変わるが、両場面のもういいよは撮影終了という同じ主要依頼。相手への怒りを必須にせずsame_intentと両参考が整合。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000458",
+      "reviewed_hash": "fd33b3e9d6f01f91f41d35a4b21d932be9ccaf59c9d26e81ff347e7fec666d9c",
+      "judgment": "accept",
+      "basis": "はずなのには期待と現在のずれを表すが喜びの不存在を確定しない。一方しは喜びを明示して併存を認める。単なる落ち着かなさから逆算せず、自己申告の証拠状態の違いをdifferentとするのが妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000459",
+      "reviewed_hash": "c0c175991d560c22ea6de349daf1bb84c5f2ebf0036fcaefa43a01de50d3e126",
+      "judgment": "accept",
+      "basis": "仮定ならと情報を受けた理由なのでで工事延長の扱いが変わる一方、展示延期は共通して検討に留まる。Bでも一次確認を足さない参考が適切。二つとも確定の二択だけに縮めず前提の違いを評価。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000460",
+      "reviewed_hash": "d5695137ac2f6782beaa703da0ec4846ace0d334570c17b3a8e4fe68f95d0894",
+      "judgment": "accept",
+      "basis": "余白の局所定義を発言なし/予定なしへ一箇所変更。参考は沈黙と空き時間を適切に分け、休憩や自由行動の強制にしない。provided分類・直接的難度39も妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000461",
+      "reviewed_hash": "f55a4012d711c1c7e0c1b6c7c94d9b7127072528322f7d6cd28c2bc878565f8c",
+      "judgment": "accept",
+      "basis": "全然いける/余裕でいけるを同じ前向きな再鑑賞意向として公平に読む。口語を文法的否定必須や時間金銭へ狭めず、実際の予約や再鑑賞済みも足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000462",
+      "reviewed_hash": "70e0f9243c348f51ff1230a3aacaa01093f86af1b26f1e73d7864b2f8f721f2c",
+      "judgment": "accept",
+      "basis": "顔を出しにくい/合わせる顔がないはともに会うためらいで、冒頭の謝罪意向を打ち消さない。感情の強度を完全同一に強制せず主要意図のsameと整合し、許しや拒絶は創作しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000463",
+      "reviewed_hash": "ff4b53884768c316429da35fe6e0a95f28fbebb2dd9197e397c4ffb150b6f241",
+      "judgment": "accept",
+      "basis": "案と説明への同じ二評価を入替える最小対照。Aは批判対象を訂正し、Bは案への指摘を認めつつ全面否定や却下へ強めない。悪くないを採用決定へもしない。differentと限定的参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000464",
+      "reviewed_hash": "dde27298921d6f37593c30005d1dbb1febd06fc6cc2c2cb0b37f730f10161894",
+      "judgment": "accept",
+      "basis": "提示済み診察券と直前話題の保険証/紹介状という二つの手掛かりから省略対象の主読みを選ぶ。両側とも診察券ではないという結論だけでsameにせず肯定する持参物の違いを保持。身振りや提出完了を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000465",
+      "reviewed_hash": "e9212077d2b4825f72a30e06bd24578567fb8bca326c6bc56130a1a25fa2270f",
+      "judgment": "accept",
+      "basis": "着いたら/着く前にで予定された連絡時点は異なるが、問いの未連絡から未到着を確定する推論を両方退ける。両参考はそれぞれの時間関係を保ちながら現実の所在は未確認という同じ助言意図を持つ。予定差を消すような一律回答ではなく、same_intentを支持する。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "full_records_read": 10,
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "f03ca4993b9297245432e5882fd98ab7c5d1685ca37ce6fa905e3f59237d9e10",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,143 @@
+{
+  "batch_id": "C-mp-20",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 current full cases, every reference, contrast and current metadata read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000556",
+      "reviewed_hash": "7e8cd614cd6730fccb620d19ac15753c19a72a525c42c63f01db3b96b26aadc4",
+      "judgment": "accept",
+      "basis": "完成報告の含みと明示閲覧依頼を分け、Aの暗黙依頼の可能性とBの添付の条件付き説明を認める。完成済みと添付済みを混同せず39も直接的発話差に即す。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000557",
+      "reviewed_hash": "671a8bc5ade8e90d76880fe7c133358b48364494fdcce9b84a318cdbf89af544",
+      "judgment": "accept",
+      "basis": "今日くらいの例外を勧める含みと今日だけの提案範囲の限定を全文で区別。両方明日未確定でも全体の発話内容は異なりdifferentに根拠がある。疲労や節約は補わない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000558",
+      "reviewed_hash": "1fe926dbbb977cfb91227c320badce2f2a1ab6b658b62c19e01c3bed77c24e22",
+      "judgment": "accept",
+      "basis": "分類変更後の両全文・全参考・contrast・現在metaを再読。じゃないの文脈依存の肯定的発話機能という分類に整合し、主命題共通のsame判断も保持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000558",
+          "reviewed_hash": "9d8544e20e0924c9649bdb4a5f1f8723ad4b74ae6eb57800176cb3bd6786a30a",
+          "judgment": "revise",
+          "basis": "両直前発話とじゃないの全参考を比較。気付き/指摘の差があっても肯定的降雨報告という核心は同じでsameを支持。怒りの必須化もない。ただ参照先の解決を扱わないためreference分類を見直す。",
+          "issues": [
+            "指示語や先行詞の参照でなくじゃないの発話機能と命題肯定を判断する。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "category_id/subcategory_id",
+              "proposal": "pragmatic_understanding/context_dependent_meaning",
+              "reason": "指示語や先行詞の参照でなくじゃないの発話機能と命題肯定を判断する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000559",
+      "reviewed_hash": "77281173f07740135338c3d4a1e0bbab064dfeb10478498d7f845b29bab0d50a",
+      "judgment": "accept",
+      "basis": "両敬語の発話主体と閲覧主体を読み、客に見る依頼と話者が見せる許可の違いを支持。提案文の多少の冗長さを意味解釈の不正解にしない。見る主体が同じだけでsameにしない点も妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000560",
+      "reviewed_hash": "9f73b347acf824cb2a50c1a9f3fc620cf613f22684d1aa55a72717804fec63cf",
+      "judgment": "accept",
+      "basis": "受身/能動で妹が受け手か発話者か変わり、過去報告と現在の本人への依頼は別。Aで母を主読みとしつつ限定せず、Bの宛先を勝手に本人にしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000561",
+      "reviewed_hash": "3a802deca9da32314bb8a90ec14f46a7c31803299448d42cb7b11f0511e4519c",
+      "judgment": "accept",
+      "basis": "予定だったの極性を両全文で比較。以前の予定内容は異なり、電話内容未知という一点だけでsameにはしない。過去形から取消必須ともせず参考の留保は妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000562",
+      "reviewed_hash": "65b949b2644c1e4be1e3cd616298b2015094ddb2704baccd4f21a567e18af337",
+      "judgment": "accept",
+      "basis": "ひと段落と区切りはいずれも全家の清掃完璧を保証しない。やっと/とりあえずのニュアンスを抹消せず主要報告は同じとする31の低難度設計を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000563",
+      "reviewed_hash": "bc369460a25890bf68ed0948dd1bc984353ee0d87854d1ab1acca0ef98c40b48",
+      "judgment": "accept",
+      "basis": "公開された二要件を保持し、優先と両立の競合時の扱いを区別。優先を見栄え不要としない参考と、両立から実現保証や寸法を追加しない設計が適切。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000564",
+      "reviewed_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+      "judgment": "accept",
+      "basis": "現在の両全文・全参考・metaを再読。共通質問は同僚自身の説明を対象にし、metaも不要発言の解釈の否定へ修正。実際の過去発言の取消という未提示事実を含めない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000564",
+          "reviewed_hash": "f991485257384e09e4a5cf7608e60c6c8618c3be69797d8cede99bed1c3f2a2f",
+          "judgment": "revise",
+          "basis": "不要/禁止と発言否定の差自体は妥当だが、誰が何を言ったと主張しているかが入力で不安定。本人が不要と書いた後の同僚の「言っている」は本人の記述を報告したとも自然に読め、B参考が同僚自身の不要判断に固定する。Aも発言主体未提示のまま訂正の対象を固定しない設計が必要。",
+          "issues": [
+            "同僚が本人の文章を引用しただけなのか自己主張なのかを現行参考が勝手に決めている。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases / evaluation / authoring",
+              "proposal": "同僚自身の以前の説明を確認する共通文脈へ自然化し、言っている/言っていないの主体と引用元を両側で確定する。または現在文脈を保ち本人の文の報告という自然な読みも許容する。",
+              "reason": "同僚が本人の文章を引用しただけなのか自己主張なのかを現行参考が勝手に決めている。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-mp-000564",
+          "reviewed_hash": "afcf9ed1783ca04c10b6d913b1954843c68b45e2dd6c2d63fdada70ada25cf69",
+          "judgment": "revise",
+          "basis": "共通質問が同僚自身の説明を明示し、修正版の両全文と全参考の主体帰属は適切。ただmetaの不要発言を取り消すは実際にその発言をしたことを前提とし、発言したという解釈の否定とは異なる。",
+          "issues": [
+            "difficulty_basisの取り消すが未提示の過去発言を含意する。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "authoring.difficulty_basis",
+              "proposal": "Aは不要と述べたという解釈を否定する、へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000565",
+      "reviewed_hash": "b9d12d9a91209e6629251519da54a95f93ba21ccd5d9ab8d270dbba2b473954a",
+      "judgment": "accept",
+      "basis": "転居後の根を張る/下ろすは定着意向という主読みで一致。庭仕事の可能性を絶対否定せず、永住確約も作らない。主読みを支える公開文脈と45は整合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "e1d6d900dc3699524d08cd80ec77dc1208e48c2490785796d0744ce5e864f805",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

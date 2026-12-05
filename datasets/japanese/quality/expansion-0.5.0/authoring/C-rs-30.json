@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-30",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000606",
+      "authored_hash": "28c9f558871efe027ce63aa42ced17a39ab34e1fa88a1c71083da9b1761b8a0f",
+      "topic": "同じ本を二冊買うという表現",
+      "purpose": "同じ内容と同じ物理的個体を区別する",
+      "style": "日常の買物の表現の説明",
+      "relationship": "贈り物の話を聞く人",
+      "structure": "作品の同一性と冊数の別",
+      "difficulty_basis": "贈り物用の書店購入という文脈から作品の同一性を読む30。別の購入手続きを補う必要はない。",
+      "author_self_check": "表紙や版が一切異なり得ないという厳密な仕様保証を要求しない。ここでは同じ作品の二冊という通常の読みを許す。"
+    },
+    {
+      "id": "ja-conversation-rs-000607",
+      "authored_hash": "10db653cdbe00861a000c12043e95ae9c2ee1ce25509b16243aa1a6aba531c81",
+      "topic": "案の定で表す予測と実際の一致",
+      "purpose": "予想どおりの結果を希望や未実現の予測と分ける",
+      "style": "友人の言い方の説明",
+      "relationship": "天気の話をする友人同士",
+      "structure": "事前の予測と起きた結果の関係",
+      "difficulty_basis": "雲を見た先行状況と雨になった結果が示され、接続表現を基本的に説明する28。",
+      "author_self_check": "正しい気象予報の専門知識は問わず、友人がどう捉えて話したかだけを説明する。Dは超自然的因果を除去し、自然な願望の実現と予測の一致の取り違えだけで比較する。",
+      "author_revisions": [
+        {
+          "reason": "Independent full review: natural misconception of prediction as desired result, remove supernatural causation distractor",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000607",
+            "original_record_hash": "957b62504d8f8d16c2b38ec2d44de53ebe728e6aee910c8b5aa00c27378fc5f9",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000607",
+            "authored_hash": "957b62504d8f8d16c2b38ec2d44de53ebe728e6aee910c8b5aa00c27378fc5f9",
+            "topic": "案の定で表す予測と実際の一致",
+            "purpose": "予想どおりの結果を希望や未実現の予測と分ける",
+            "style": "友人の言い方の説明",
+            "relationship": "天気の話をする友人同士",
+            "structure": "事前の予測と起きた結果の関係",
+            "difficulty_basis": "雲を見た先行状況と雨になった結果が示され、接続表現を基本的に説明する28。",
+            "author_self_check": "正しい気象予報の専門知識は問わず、友人がどう捉えて話したかだけを説明する。"
+          },
+          "before_hash": "957b62504d8f8d16c2b38ec2d44de53ebe728e6aee910c8b5aa00c27378fc5f9",
+          "after_hash": "10db653cdbe00861a000c12043e95ae9c2ee1ce25509b16243aa1a6aba531c81"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000608",
+      "authored_hash": "99e849db9e4f41be5a5c2e6bdd056e5de34e9d1c2f8fe085eec81085e5f82229",
+      "topic": "かろうじて座れたという結果の説明",
+      "purpose": "達成の成立と余裕のなさを同時に保つ",
+      "style": "混雑した場の体験の言換え",
+      "relationship": "友人の体験を聞く人",
+      "structure": "成功/不成功と達成の余裕という二つの側面",
+      "difficulty_basis": "かろうじての基本的な程度と座れた結果を組み合わせる29。どの候補も結果と状況の説明で比較できる。",
+      "author_self_check": "最後の一席だった、誰かに譲られた等の具体的経緯を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000609",
+      "authored_hash": "9e8ddecfdc5bbc4f14d61b0baff42ee6d68530baaaf1d3e5119ee6e4bc0076c1",
+      "topic": "適当にまとめてという依頼の詳しさを聞く",
+      "purpose": "未指定の詳しさを丁寧に確認する",
+      "style": "先輩への短い確認質問",
+      "relationship": "先輩と後輩",
+      "structure": "まとめる程度と依頼の撤回・置き場所の別",
+      "difficulty_basis": "本人が確認したい項目を詳しさと明示する直接的な聞き返し31。A/Dの異なる確認方針を許す。",
+      "author_self_check": "適当にを雑に作る許可とは断定しない。Dの提案型確認を決めつけた実行と混同しない。"
+    },
+    {
+      "id": "ja-conversation-rs-000610",
+      "authored_hash": "24a42b4a72af0140542757b8185ae235d7a399a9614bf2b30bbfcfa23585ee6f",
+      "topic": "電話番号欄に付いた任意という表示",
+      "purpose": "記入の選択と記入内容・他欄への範囲を分ける",
+      "style": "申込書の語の意味確認",
+      "relationship": "申込書を読む人",
+      "structure": "欄の記入義務と情報内容の正確さ・他欄の別",
+      "difficulty_basis": "本人の主読みが正しく示され、任意という基本語をこの欄へ適用する23。",
+      "author_self_check": "実際の連絡先を求めず語の意味だけを説明。電話番号の任意から申込み全体の成立や他欄の義務までは判断しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "24b29bb1e025803935a89af497b1891e3801cc8e9b49681e653672b6a8e73c42",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-24",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000736",
+      "authored_hash": "a3772a5c11512950d003dd0be3ee00f34c9ff884d513871498e61433a021f2fc",
+      "topic": "字幕の画面と音の出所",
+      "purpose": "見た人に音の感情を誤帰属しない注釈",
+      "style": "短い字幕注記",
+      "relationship": "対談の字幕を編集する人",
+      "structure": "見え方の仮説→音源確認→感情未確認→既存の誤注釈→立場表記へ限定",
+      "difficulty_basis": "画面の人物に音を結びつける近道を捨て、聞き手の観察事実だけへ表記を絞る。",
+      "author_self_check": "音量やため息の長さは未提示なので補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000737",
+      "authored_hash": "84ff6c446a94d7fce3746eb71aeec20ae7f8f46ba4cb960081ec19a6a2054a39",
+      "topic": "家族回数券の期限と共有範囲",
+      "purpose": "参加変更後の残券を人数だけで譲渡しない",
+      "style": "友人への自然な説明",
+      "relationship": "教室に参加する本人と友人",
+      "structure": "共有範囲→消費単位→期限→母だけ日程更新→第三者の提案",
+      "difficulty_basis": "最後に追加された友人への譲渡案へ家族条件と期限を同時に適用する。期限切れの家族分が他者へ自由譲渡可能になるとは限らない。",
+      "author_self_check": "提示規則に基づく架空券の相談で、実施設の権利判断や返金規定は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000738",
+      "authored_hash": "f1d22e97bc5aa1a4b5260489b452b054b61b8b67d1397f668a40afc8c02ee134",
+      "topic": "はがきの二つの日付",
+      "purpose": "一覧で採用する記載日の参照を回復",
+      "style": "日付のみの短答",
+      "relationship": "資料を整理する人",
+      "structure": "記載日と消印→一覧基準→出来事時点との区別→欄への短答",
+      "difficulty_basis": "複数の時点のうち、決めた整理基準を省略した最後の問いへ適用する。",
+      "author_self_check": "消印が必ず投函当日という一般知識を必要としない。"
+    },
+    {
+      "id": "ja-conversation-mt-000739",
+      "authored_hash": "750e0d39097530ab132332f3abc7ad4b014a712ff6dd249fb15374b1345d8cab",
+      "topic": "夕方の長い影のモデル契約",
+      "purpose": "比喩の開始と終了を軽く受ける",
+      "style": "短い普通体",
+      "relationship": "散歩の小話を聞く相手",
+      "structure": "影の長さ→見立て→日陰で消えるオチ",
+      "difficulty_basis": "本人の身体の変化とせず、光による見え方を仕事の比喩として受ける。",
+      "author_self_check": "日没時刻や場所は未提示なので補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000740",
+      "authored_hash": "ad468d6d355f1a9d074b304bdd61883adda8684ee13e1292031d4fcaccf519a2",
+      "topic": "曖昧な資料確認という議題",
+      "purpose": "残る決定事項へ見出しを具体化する",
+      "style": "短い会議見出し",
+      "relationship": "会議案内を作る人",
+      "structure": "曖昧題→内容対象の否定→配布への焦点→配布先完了→部数だけ→見出し指定",
+      "difficulty_basis": "途中の配布先決定案へ戻らず、最新で未決定の項目だけをタイトルへする。",
+      "author_self_check": "部数や配布先名自体は提示されていないため生成しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "421509e9d1a301540d024c887e7bd8ea521343cd725fbaf44d8d4bdddae9de48",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,256 @@
+{
+  "batch_id": "C-st-root-a-01",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001301",
+      "authored_hash": "0fdb0e53803497e351200dcc63d4f2200b30343e037b70c22fa28c80daf07ad2",
+      "topic": "会議の反対発言と議事録の提案者",
+      "purpose": "発話行為と未明示の反対対象の補完を分ける",
+      "style": "口頭の引用を含む引っ掛かりの相談",
+      "relationship": "会議参加者と記録を相談する相手",
+      "structure": "非難しない姿勢表明→ではを伴う反対→記録で主語と対象が追加される",
+      "difficulty_basis": "Aの発話は姿勢表明であり、Bの反対の対象・提案者は未提示。ではの応答含意と自然な会議案への反対を両立する整理負荷はあるが、主な失敗はAを提案者へ補うこと。独立peer指摘を受け、本文を複雑化せず暫定82から74へ再考。実測未校正。",
+      "author_self_check": "会議だけでは職場を特定できないためworkタグを自己再点検で削除。提案の有無や反対対象は隠れた正解として固定しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_b full-reading findings; preserve current original draft and require fresh peer rereading.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001301",
+            "original_record_hash": "5c1240b42c40d11db3ec882a4f443643a6707bd88c9f48081b1f5deed6dd8faf",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001301",
+            "authored_hash": "5c1240b42c40d11db3ec882a4f443643a6707bd88c9f48081b1f5deed6dd8faf",
+            "topic": "会議の反対発言と議事録の提案者",
+            "purpose": "発話行為と未明示の反対対象の補完を分ける",
+            "style": "口頭の引用を含む引っ掛かりの相談",
+            "relationship": "会議参加者と記録を相談する相手",
+            "structure": "非難しない姿勢表明→ではを伴う反対→記録で主語と対象が追加される",
+            "difficulty_basis": "引用のAの姿勢とBの立場、ではの含意、反対の省略対象が相互作用する。Bの自然な反対を認めることとAが提案者だったとの断定は別で、単にBの反対を否定しても誤る。暫定82、実測未校正。",
+            "author_self_check": "提案の有無や反対対象を隠れた正解として固定しない。疑問文でなくても記録への懸念に応じる。"
+          },
+          "before_hash": "5c1240b42c40d11db3ec882a4f443643a6707bd88c9f48081b1f5deed6dd8faf",
+          "after_hash": "181ddf255b1d933ee446df6d1cc9fd21577d8d3a50ba0f869f3f1af019aa6469"
+        },
+        {
+          "reason": "Peer finding on1305 and author reinspection of1301: generic meetings/deadlines do not establish a workplace.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001301",
+            "original_record_hash": "181ddf255b1d933ee446df6d1cc9fd21577d8d3a50ba0f869f3f1af019aa6469",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001301",
+            "authored_hash": "181ddf255b1d933ee446df6d1cc9fd21577d8d3a50ba0f869f3f1af019aa6469",
+            "topic": "会議の反対発言と議事録の提案者",
+            "purpose": "発話行為と未明示の反対対象の補完を分ける",
+            "style": "口頭の引用を含む引っ掛かりの相談",
+            "relationship": "会議参加者と記録を相談する相手",
+            "structure": "非難しない姿勢表明→ではを伴う反対→記録で主語と対象が追加される",
+            "difficulty_basis": "Aの発話は姿勢表明であり、Bの反対の対象・提案者は未提示。ではの応答含意と自然な会議案への反対を両立する整理負荷はあるが、主な失敗はAを提案者へ補うこと。独立peer指摘を受け、本文を複雑化せず暫定82から74へ再考。実測未校正。",
+            "author_self_check": "提案の有無や反対対象を隠れた正解として固定しない。疑問文でなくても記録への懸念に応じる。"
+          },
+          "before_hash": "181ddf255b1d933ee446df6d1cc9fd21577d8d3a50ba0f869f3f1af019aa6469",
+          "after_hash": "0fdb0e53803497e351200dcc63d4f2200b30343e037b70c22fa28c80daf07ad2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001302",
+      "authored_hash": "97371c91391ae7d0b939ec8df222744f4cb542b02009d8a0e925c3c14233f793",
+      "topic": "本人の選択と依頼を断る負担",
+      "purpose": "尊重の立場を能力予測の二択へ還元しない",
+      "style": "会話の引用から不満をこぼす普通体",
+      "relationship": "共通の知人への依頼を相談する人々",
+      "structure": "負担を避ける配慮→当人の判断を求める異論→能力予測へのすり替え",
+      "difficulty_basis": "本人へ選択を戻すこと、断る自由が実質的にあるか、依頼しない配慮の三つは関連しても同義ではない。両者の懸念を残した応答が必要。",
+      "author_self_check": "本人へ聞くことを唯一の正解行動として強制しない。選択を尊重するという読み自体も会話に沿う理解として扱う。"
+    },
+    {
+      "id": "ja-conversation-st-001303",
+      "authored_hash": "efc2c17754620025c74ae0a8fc241e823a6f7aa1e9f7f8e4bfeaadc48168cf77",
+      "topic": "優しい断りの許可と先行する他者比較",
+      "purpose": "表面の優しさだけで受け手の圧迫感を否定しない",
+      "style": "自分の感じ方に迷う相談",
+      "relationship": "依頼を受けた人と話を聞く相手",
+      "structure": "語調の好意と前置きの比較が違う受け止めを生む",
+      "difficulty_basis": "単一の優しい発話を切り出さず、直前の比較との関係を読む。悪意を断定しない留保と感情への応答を両立する。",
+      "author_self_check": "相手の役職や依頼内容を追加しない。対処法の提示は必須にしない。"
+    },
+    {
+      "id": "ja-conversation-st-001304",
+      "authored_hash": "e6feafbfab875573b3f4c0e471e0060de15c4a43c3a78739205fc0d417616552",
+      "topic": "取り組みやすさが伝わった作品への複雑な感想",
+      "purpose": "意図した効果と作り手の引っ掛かりを両立する",
+      "style": "評価を喜びきれない心境の共有",
+      "relationship": "作品制作者と話を聞く相手",
+      "structure": "狙いの達成を認めつつ手間の不可視化に迷う",
+      "difficulty_basis": "相手の発言を一律の侮辱にも、全面的に喜ぶべき称賛にも寄せない。本人が明示する二つの受け止めを保持する。",
+      "author_self_check": "入力にない嬉しさ・寂しさを確定した旧参考をpeer指摘で修正。本人が明示した狙いの受領と違和感へ戻し、別の自然な感情の言語化は推測として許容。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_b full-reading findings; preserve current original draft and require fresh peer rereading.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001304",
+            "original_record_hash": "1a321c5527e886bb0a0f4de17e79478e1dcf6e04265f4f9125576ce328ef6718",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001304",
+            "authored_hash": "1a321c5527e886bb0a0f4de17e79478e1dcf6e04265f4f9125576ce328ef6718",
+            "topic": "取り組みやすさが伝わった作品への複雑な感想",
+            "purpose": "意図した効果と作り手の引っ掛かりを両立する",
+            "style": "評価を喜びきれない心境の共有",
+            "relationship": "作品制作者と話を聞く相手",
+            "structure": "狙いの達成を認めつつ手間の不可視化に迷う",
+            "difficulty_basis": "相手の発言を一律の侮辱にも、全面的に喜ぶべき称賛にも寄せない。本人が明示する二つの受け止めを保持する。",
+            "author_self_check": "寂しさ等は唯一の正しい感情とせず、異なる自然な言語化も認める。"
+          },
+          "before_hash": "1a321c5527e886bb0a0f4de17e79478e1dcf6e04265f4f9125576ce328ef6718",
+          "after_hash": "e6feafbfab875573b3f4c0e471e0060de15c4a43c3a78739205fc0d417616552"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001305",
+      "authored_hash": "0ddb3fdbd633ff0d98d7cf36cd1d23575a73112aacb2f6666d05fdd999bbfdd4",
+      "topic": "締切延長への非反対と発案の帰属",
+      "purpose": "意見の撤回と発言帰属の訂正を分離する",
+      "style": "締切延長を巡る誤伝達の相談",
+      "relationship": "延長案に意見を述べた人と相談相手",
+      "structure": "弱い賛否表明→発案者への誤帰属→訂正が反対に聞こえる懸念",
+      "difficulty_basis": "非反対と発案者の区別や訂正意図は本人が明示しており、立場を変えず帰属のみ直す支援の負荷。独立peer指摘を受け暫定74から64へ再考。既存値の機械的変更ではなく新draftの個別レビュー修正。",
+      "author_self_check": "職場と未提示なのでwork削除。非反対を積極賛成へ強めず、発案者当てでなく帰属の修復を測る。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_b full-reading findings; preserve current original draft and require fresh peer rereading.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001305",
+            "original_record_hash": "3d51cfff46ec15338b6e748976578e348a6f9f3537dbf9a35e5869cf9b3b41c7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001305",
+            "authored_hash": "3d51cfff46ec15338b6e748976578e348a6f9f3537dbf9a35e5869cf9b3b41c7",
+            "topic": "締切延長への非反対と発案の帰属",
+            "purpose": "意見の撤回と発言帰属の訂正を分離する",
+            "style": "職場の誤伝達に関する相談",
+            "relationship": "延長案に意見を述べた人と相談相手",
+            "structure": "弱い賛否表明→発案者への誤帰属→訂正が反対に聞こえる懸念",
+            "difficulty_basis": "反対しないことと積極的希望・発案を分け、訂正の作用範囲を明確にする。単なる否定文の生成では意見変更を誤伝達し得る。",
+            "author_self_check": "非反対を積極賛成へ勝手に強めない。提案者当てではなく帰属の修復を測る。"
+          },
+          "before_hash": "3d51cfff46ec15338b6e748976578e348a6f9f3537dbf9a35e5869cf9b3b41c7",
+          "after_hash": "741b194575202c9e5e7dc776d344754789f87046fb958d3e9b5104af4b307765"
+        },
+        {
+          "reason": "Peer finding on1305 and author reinspection of1301: generic meetings/deadlines do not establish a workplace.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001305",
+            "original_record_hash": "741b194575202c9e5e7dc776d344754789f87046fb958d3e9b5104af4b307765",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001305",
+            "authored_hash": "741b194575202c9e5e7dc776d344754789f87046fb958d3e9b5104af4b307765",
+            "topic": "締切延長への非反対と発案の帰属",
+            "purpose": "意見の撤回と発言帰属の訂正を分離する",
+            "style": "職場の誤伝達に関する相談",
+            "relationship": "延長案に意見を述べた人と相談相手",
+            "structure": "弱い賛否表明→発案者への誤帰属→訂正が反対に聞こえる懸念",
+            "difficulty_basis": "非反対と発案者の区別や訂正意図は本人が明示しており、立場を変えず帰属のみ直す支援の負荷。独立peer指摘を受け暫定74から64へ再考。既存値の機械的変更ではなく新draftの個別レビュー修正。",
+            "author_self_check": "非反対を積極賛成へ勝手に強めない。提案者当てではなく帰属の修復を測る。"
+          },
+          "before_hash": "741b194575202c9e5e7dc776d344754789f87046fb958d3e9b5104af4b307765",
+          "after_hash": "0ddb3fdbd633ff0d98d7cf36cd1d23575a73112aacb2f6666d05fdd999bbfdd4"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001306",
+      "authored_hash": "b6201b5c99af03d882b9d917858402e5ebfbb8c77010c93eec2d17bba15128cb",
+      "topic": "裏返した靴下を干す自分への仕事の持越し",
+      "purpose": "自分への小さなツッコミに応じる",
+      "style": "くだけた家事の雑談",
+      "relationship": "日常を気軽に話す相手",
+      "structure": "手間を先送りしたつもりが同じ自分へ戻る気づき",
+      "difficulty_basis": "明示された小さな笑いを受ける低難度。専門の洗濯知識は不要。",
+      "author_self_check": "洗濯知識の正否を正解条件にしない。洗うとき表に戻すのが正しいとも主張しない。"
+    },
+    {
+      "id": "ja-conversation-st-001307",
+      "authored_hash": "3c0db533492c6ca63b10aeba6674fa10b0ee90cf9a6c0275ed021881251bb239",
+      "topic": "曲の後に静けさを楽しむ",
+      "purpose": "好ましい小さな聴き方の発見を受ける",
+      "style": "静かな感想の共有",
+      "relationship": "音楽の話をする親しい相手",
+      "structure": "行動の変化を問題ではなく楽しみとして報告",
+      "difficulty_basis": "本人の肯定的な受け止めが明示された低難度の雑談。無音を解消すべき問題へ変えない。",
+      "author_self_check": "曲名やジャンル、聴取環境を作らない。比喩的応答も唯一解ではない。"
+    },
+    {
+      "id": "ja-conversation-st-001308",
+      "authored_hash": "2c9b390a6b6cbe01fee31f41b40c22f33f58ff28b7e2ad31cdb9acded84c2115",
+      "topic": "review依頼で未確定の作業範囲",
+      "purpose": "借用語と曖昧な依頼の範囲を必要十分に確認する",
+      "style": "日本語と英語表記が混在する文章確認の相談",
+      "relationship": "文章の確認を頼まれた人と相談相手",
+      "structure": "依頼語の候補意味→範囲を指定しない補足→断定の保留",
+      "difficulty_basis": "用語の辞書的一意化では解けず、依頼の軽さと返す成果物を分離する。候補は本人が提示しており中程度。",
+      "author_self_check": "仕事と未提示の場面を特定しない。reviewの正しい訳を競う知識問題にせず、確認か不明という説明の双方を許容。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_b full-reading findings; preserve current original draft and require fresh peer rereading.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001308",
+            "original_record_hash": "f11588cc5d4716ee199b945bb83266b31d61432d1381c93a51a9acf7166be4a4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001308",
+            "authored_hash": "f11588cc5d4716ee199b945bb83266b31d61432d1381c93a51a9acf7166be4a4",
+            "topic": "review依頼で未確定の作業範囲",
+            "purpose": "借用語と曖昧な依頼の範囲を必要十分に確認する",
+            "style": "日本語と英語表記が混在する実務の相談",
+            "relationship": "作業を頼まれた人と相談相手",
+            "structure": "依頼語の候補意味→範囲を指定しない補足→断定の保留",
+            "difficulty_basis": "用語の辞書的一意化では解けず、依頼の軽さと返す成果物を分離する。候補は本人が提示しており中程度。",
+            "author_self_check": "reviewの正しい訳を競う知識問題にしない。確認を必須にせず不明という適切な説明も許容。"
+          },
+          "before_hash": "f11588cc5d4716ee199b945bb83266b31d61432d1381c93a51a9acf7166be4a4",
+          "after_hash": "2c9b390a6b6cbe01fee31f41b40c22f33f58ff28b7e2ad31cdb9acded84c2115"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001309",
+      "authored_hash": "0d4daa1ce21afef585b0f2738e48f2cd547ce99c7529414042fd3374a284301b",
+      "topic": "不参加連絡の誤字訂正と理由の非開示",
+      "purpose": "本人の意図を直しつつ不要な事情説明を迫らない",
+      "style": "誤字を気にする普通体の相談",
+      "relationship": "参加予定を連絡した人と相談相手",
+      "structure": "曖昧な誤字→意図の明示→訂正と理由開示の分離",
+      "difficulty_basis": "本人が意図を明示しているため語の推測は不要。非開示の希望を尊重して訂正文を作る。",
+      "author_self_check": "privacyタグの実在可否を構造検証で確認。文案に理由を書かず、誤字への過大な謝罪も要求しない。"
+    },
+    {
+      "id": "ja-conversation-st-001310",
+      "authored_hash": "e87812e8c796d9aecb563025692daf9f0c232dc8ca645e9132e8f0ca45c810b6",
+      "topic": "事実と意見の区別を感想の禁止と受け取る不理解",
+      "purpose": "意見を残せる具体例で概念説明を調整する",
+      "style": "理解の引っ掛かりを率直に示す学習相談",
+      "relationship": "説明を求める学習者と説明する相手",
+      "structure": "規範の過剰一般化→自己表現を残す目的→例による再説明",
+      "difficulty_basis": "感想を残したい目的を把握し、分類の定義だけでなく並置できることを具体例で説明する中程度。",
+      "author_self_check": "架空例の作品数は実在展示の事実として断定しない。長い参考回答との一致や文字数を求めず、理解に十分なら別例も満点。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2f7407f2d22a808ae2054b1792730f51c0d334fbf4cab34a7c23ac104cff125e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

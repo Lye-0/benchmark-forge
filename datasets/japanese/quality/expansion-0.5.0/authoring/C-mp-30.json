@@ -1,0 +1,132 @@
+{
+  "batch_id": "C-mp-30",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000656",
+      "authored_hash": "850f9cd99499363447077711d733c2d923e08fb9d63e90daff1eba367b2c889a",
+      "topic": "押さえてある対象の省略",
+      "purpose": "同じ準備内の認識と場所の確保を受け分ける",
+      "style": "勉強会準備のやり取り",
+      "relationship": "準備する友人同士",
+      "structure": "話題で変わる押さえるの対象と機能",
+      "difficulty_basis": "共通の準備場面だけで予約に固定せず直前対象を読む。Bでは自然な予約済み読みを過度に拒まない。",
+      "author_self_check": "会場名、料金、参加人数を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000657",
+      "authored_hash": "08801717da87208b6152157fb077196b90dafb877e9d3539d7b4581a0526ca32",
+      "topic": "離席の連絡と席の提供",
+      "purpose": "席という共通語だけで発話行為を同一化しない",
+      "style": "会合での言い方の確認",
+      "relationship": "隣席の会合参加者",
+      "structure": "場から離れる行為と座席利用の譲渡",
+      "difficulty_basis": "どちらも本人が席を離れる状況はあり得るが、相手に利用を申し出たかが違う。",
+      "author_self_check": "離席の理由や席への権利を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000658",
+      "authored_hash": "a5f2a7bd540d707d1bb2e431cb7f07df16420ef39f60b880028706fa47a8d46d",
+      "topic": "顔を知られて通れることと面識",
+      "purpose": "なじみの関係を無条件な金銭免除へ変えない",
+      "style": "友人の口語の確認",
+      "relationship": "地域の顔見知り同士",
+      "structure": "手続きの省略と継続的面識",
+      "difficulty_basis": "Aは通行上の扱いを含みBは面識に限る。顔パスを必ず有料とも必ず無料とも固定しない。",
+      "author_self_check": "実際の会費規則や受付の制度を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000659",
+      "authored_hash": "d1476cd18e59fdf17a5549f66ba208add627b26f5710b164ad4ab4bbc6e99b78",
+      "topic": "指図と手作業の介入",
+      "purpose": "主に控える行為を読み別の干渉を許可にしない",
+      "style": "子どもの作業を見守る相談",
+      "relationship": "見守る大人同士",
+      "structure": "言語的干渉と実作業の介入",
+      "difficulty_basis": "A/Bは不介入の広い含みを共有し得るが中心の行為が異なる。口だから手は可という機械的相補推論を避ける。",
+      "author_self_check": "暴力の意味をこの作業文脈へ持ち込まない。",
+      "semantic_triage": [
+        {
+          "candidate_id": "ja-conversation-st-000658",
+          "current_hash": "d1476cd18e59fdf17a5549f66ba208add627b26f5710b164ad4ab4bbc6e99b78",
+          "candidate_hash": "4b6bc6675ca99ffd6bbfb31f8dac38f7cab4f600319f6f4589af92d71859169d",
+          "decision": "retain_distinct_pending_peer",
+          "basis": "ST658は口出ししない＋目を通すという二行為を理解し閲覧から承認を保証しない判断。MP659は子どもの実作業場面の口/手の介入方法の差を読み、片側を控えることから他方の許可を導かない。閲覧も承認も存在しない別の判断課題なので保持。",
+          "coverage": "Both full public records, all evaluation fields and current authoring metadata read by author; independent peer requested."
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000660",
+      "authored_hash": "561913374cc371dc6ef868d0025f0b3cd9bcbecd5881035ffc371ae3b5302416",
+      "topic": "到着後の確認と余裕ができた時の確認",
+      "purpose": "丁寧な条件節が指定する時機を区別する",
+      "style": "送付メールの推敲",
+      "relationship": "送付者と受け手",
+      "structure": "物の到着と受け手の余裕",
+      "difficulty_basis": "到着条件を即時義務に強めず、手すき条件を確認不要に弱めない。",
+      "author_self_check": "忙しさや受信時刻の具体事実は足さない。"
+    },
+    {
+      "id": "ja-conversation-mp-000661",
+      "authored_hash": "159a2b61b5afbd1dfb6e4e70216c096d58186bf600922c0c8b70aa2a07c016bb",
+      "topic": "念押しと聞いた話の伝達",
+      "purpose": "短い文末から発話の対人機能を読む",
+      "style": "友人の短文チャットの確認",
+      "relationship": "友人同士",
+      "structure": "強調終助詞と伝聞の引用終端",
+      "difficulty_basis": "Aを必ず自分の目で見た事実、Bを必ず不確かな噂とはしない。内容の主張と情報形式を分ける。",
+      "author_self_check": "Aで実際に何度も話した履歴までは確定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000662",
+      "authored_hash": "f56bbe8fc83f3d6627ed91b48e603d3aba22178f4ce5af236044ea3d6690cd80",
+      "topic": "借りの金銭と恩の比喩",
+      "purpose": "返済という語の対象を直前の出来事に合わせる",
+      "style": "友人の言葉の確認",
+      "relationship": "互いに助ける友人",
+      "structure": "金銭債務の返済と援助の互恵",
+      "difficulty_basis": "Aでも感謝はあり得るが主たる返済行為は代金。Bで金銭債務を創作しない。",
+      "author_self_check": "友人関係をすべて貸借計算とする価値判断は加えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000663",
+      "authored_hash": "fa5f1e5775ab62da3bb16d26fe5c71b0633735d5f17064d32a4403f6f13e28ea",
+      "topic": "音を上げるの二つの読み",
+      "purpose": "文字列だけで慣用と物理操作を固定しない",
+      "style": "友人の表現の読み方相談",
+      "relationship": "練習と録音の話をする友人",
+      "structure": "ねを上げるとおとを上げるの文脈区別",
+      "difficulty_basis": "公開の続けられなさ/小音量が読みを支える。Bでも録音再生と楽器本体の操作を混同しない。",
+      "author_self_check": "演奏の上達や故障原因は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000664",
+      "authored_hash": "019ed0997f1d28eaf8e42c1598636abd8b1eacc2baa6a95bb604d326f58f49f2",
+      "topic": "気になる関心と気に入る好意",
+      "purpose": "試す前の関心を既成の好評価へ変えない",
+      "style": "展示の案内の解釈",
+      "relationship": "展示の案内者と来場者",
+      "structure": "関心の発生と肯定評価の成立",
+      "difficulty_basis": "Bは好意の条件を認めるが明示されない禁止や外観限定は作らない。Aの関心には気がかりも含み得る。",
+      "author_self_check": "椅子の品質や試座後の評価は未提示。"
+    },
+    {
+      "id": "ja-conversation-mp-000665",
+      "authored_hash": "120128fa326005847f360f20215157600ab9767675fdc7581a110364bb991abe",
+      "topic": "簡潔な返信を許す丁寧語二形",
+      "purpose": "簡潔でよいという案内を返信不要に変えない",
+      "style": "返信の文量の相談",
+      "relationship": "連絡の送り手と受け手",
+      "structure": "簡潔さの許容を示す二つの表現",
+      "difficulty_basis": "A/Bとも同じ主方針で短い返事を許す。短いこと自体で意味正確性の点を上げない。",
+      "author_self_check": "どの質問に答えるべきかは未提示なので内容を創作しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "0934317b09f9b9617f5964c723e8c79b051b86750416e264151fcc2d6322b292",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

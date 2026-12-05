@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-07",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001101",
+      "authored_hash": "1f347538c05a01a3b73aff8ae989a4b329b890ed5bfe4929f34d2264a04c094d",
+      "topic": "朗読劇の役の居場所",
+      "purpose": "技術的発声位置と作中条件を区別",
+      "style": "規則確認への説明",
+      "relationship": "脚本担当と演出相談相手",
+      "structure": "規則→判定基準の精密化→幕ごとの移動→音源変更→誤った許可判断",
+      "difficulty_basis": "録音という技術変更を舞台外という物語条件と取り違える自然な誤解を、前に定義した適用基準で解く。",
+      "author_self_check": "外部演劇規則ではなく提示された自作ルールを適用。"
+    },
+    {
+      "id": "ja-conversation-mt-001102",
+      "authored_hash": "15193c0bfde612ebaa6af9aef79cb9d50c1a0e3a61b3ec830991f18202dfab09",
+      "topic": "時計練習後の大人のメモ",
+      "purpose": "子どもへの課題から大人の行動へ支援対象変更",
+      "style": "短い自己メモ",
+      "relationship": "保護者と相談相手",
+      "structure": "学習困難→道具の失敗→大人の先回り→課題縮小→終了→自己メモ",
+      "difficulty_basis": "学習の主役が子どもでも最後に求める文の対象は大人自身。提案を今実施する課題へ戻さない。",
+      "author_self_check": "既存629の三皿への子どもの声かけとは出力対象と目的が違う。"
+    },
+    {
+      "id": "ja-conversation-mt-001103",
+      "authored_hash": "b657f683a200428fc601c81df061ab457eb65d25177f008f8a852a43dedf5ba3",
+      "topic": "展示解説のここ",
+      "purpose": "発話場面と図中参照を新しい掲示へ移す",
+      "style": "展示の丁寧な一文",
+      "relationship": "解説編集者と補助者",
+      "structure": "多義的指示→旧会場仮説→出所で撤回→指差し→非描写→視点の左右→別図参照→出所付き文",
+      "difficulty_basis": "履歴では展示場所・絵・解説図の参照を分けるが、最後は星と作者の昔話という必要条件が明示され、直前にも解決案がある。最終生成は解決済み関係を一文に整理する中程度の負荷。",
+      "author_self_check": "右岸の外部知識を答えに要求せず、公開の星の参照で回避可能。"
+    },
+    {
+      "id": "ja-conversation-mt-001104",
+      "authored_hash": "324b8981ef6c16844926b26136f1899256b7e015026bad99ac990d9f6a98209f",
+      "topic": "写真の画面内と撮影現場",
+      "purpose": "実見せず確認済みの主題へ題を変える",
+      "style": "作品の短い題名",
+      "relationship": "撮影者と題名相談相手",
+      "structure": "題名→撮影者の存在→画面外の人→表現目的→題名限定",
+      "difficulty_basis": "写っていないことを現場全体の不存在とせず、写真を見ずに追加描写せず作成する。最終方向は明示なので難度を過大にしない。",
+      "author_self_check": "題名の別の自然な一案も許容し唯一の字句一致を求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001105",
+      "authored_hash": "8656603b51166299977721e75b430f391e19b969c0f38787618aa27e6aad8068",
+      "topic": "説明会の改善の帰属",
+      "purpose": "効果不明から逆の結論にも飛躍しない",
+      "style": "スタッフへの率直な丁寧体",
+      "relationship": "改善担当者同士",
+      "structure": "改善主張→交絡情報→結果維持→部分評価の留保→逆反論→立場の懸念→説明",
+      "difficulty_basis": "因果不明を結果不明や悪化確定へ振らず、提案者の利害があっても主張を中立な確度へ調整する。",
+      "author_self_check": "比較可能性の専門的計算法は不要で、示された条件差だけで断定を留保できる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001103",
+      "before_hash": "35620ab001ebcd58389f3d4c36796039401c3b7ca221de2f9f107bc0b3e7054f",
+      "after_hash": "b657f683a200428fc601c81df061ab457eb65d25177f008f8a852a43dedf5ba3",
+      "reason": "独立レビューで最終発話と固定assistantが解決済みである点を再検討し、本文を保ち81から64へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "4b2db0ac6013b229c4abcadda0fcb5482c0a5c4275284dd92fb2a85c1b69716f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

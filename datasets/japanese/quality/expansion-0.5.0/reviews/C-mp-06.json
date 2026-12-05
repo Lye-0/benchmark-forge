@@ -1,0 +1,249 @@
+{
+  "batch_id": "C-mp-06",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全25件両case全history・全意図/参考・contrast・全metadataを独立全文読了。人手・実測なし。",
+  "summary": {
+    "accept": 25,
+    "revise": 0,
+    "full_records_read": 25,
+    "corrected_records_reread": 3
+  },
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000426",
+      "reviewed_hash": "9e3534b610e9489766d7440072ebeacc898a2cceef705d534fc6c39f091a5975",
+      "judgment": "accept",
+      "basis": "買物への付随と別行為を分け、訪問が唯一の外出目的かや友人への軽視は推測しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000427",
+      "reviewed_hash": "520c972361dc058bce3e5113a53028b46aad52777cd22ddc6ccffe83214ed48b",
+      "judgment": "accept",
+      "basis": "全文再読。Bを誰も来ないと思っていたという予測へ修正し、本人の意図を表すつもりとの混同を除去。逆命題への確信の留保も保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000427",
+          "reviewed_hash": "2c7aa1ff6beb6b13a38b7a2c2c7e5aaf46a02f966592f1532703c741b58b3303",
+          "judgment": "revise",
+          "basis": "無人予想の否定と来訪予想の否定を分け、逆命題への確信は要求しない。ただしB参考の来ないつもりという表現を自然化したい。",
+          "issues": [
+            "他者が来ないことへの予想を本人のつもりという意図表現にしない。確信までは不明という留保は保持。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[b].reference_answers",
+              "proposed": "「誰も来ないと思っていたという読みは自然だけれど」に自然化",
+              "reason": "他者が来ないことへの予想を本人のつもりという意図表現にしない。確信までは不明という留保は保持。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000428",
+      "reviewed_hash": "b5ff1609e1538a4a0767e4522afde927d7581dbb08ac4f36bb27f605a5ea1019",
+      "judgment": "accept",
+      "basis": "援助への恐縮・感謝と割込みの前置きを同じすみませんの場面差から読む。加害の告白へ限定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000429",
+      "reviewed_hash": "9719db6348eb828e4e0158204a26519e63f24e339f03d0ff96c8fe46666d902d",
+      "judgment": "accept",
+      "basis": "文の命題を保ちながら驚き/疑いの文末を変え、具体的店種や理由を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000430",
+      "reviewed_hash": "74f4648a5a96f2ea95f90cd10c6cb5075f025804809c7ee70849dff2c2b960e5",
+      "judgment": "accept",
+      "basis": "落選は悲しいという一般期待を押し付けず、本人の評価副詞に従い好都合かを読む。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000431",
+      "reviewed_hash": "56c2eb4196100932b623722510cf96d86b073c50c10438d63f8bebff10191e78",
+      "judgment": "accept",
+      "basis": "直近に出た宛名情報より先行の利用指定を保ち、敬称の自然な別形を排除しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000432",
+      "reviewed_hash": "ea96d48f1650cebb33fa756758e329c2e81c1f359b65e416936a2aec8eb389a7",
+      "judgment": "accept",
+      "basis": "完了済みの作業と未完了の作業を追い、あとの対象を未完了側へ補う。後片付けを追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000433",
+      "reviewed_hash": "891a48bfedaee5f8c62fce908ad58e60e38d1b615681944b393a516f1d73aa76",
+      "judgment": "accept",
+      "basis": "不知の申告と不知を装った申告を分け、Aの虚偽やBの悪意を決めつけない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000434",
+      "reviewed_hash": "5097a91264fa8b672c94ae225de292fe74e6517cffaafd618b72122ddeac3d59",
+      "judgment": "accept",
+      "basis": "全文再読。既存トラブルへの対処案という自然な文脈になり、そこまでの物理的到達/対応段階という一要因の語義対照を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000434",
+          "reviewed_hash": "03ccd9aec9ebf18a522aec95fb87311d1a60241313e98119d518248cb230abc2",
+          "judgment": "revise",
+          "basis": "場所への到達と対処の程度という比喩差は明確だが、討論で相手を訴える案という場面の語が不自然。",
+          "issues": [
+            "通常の討論の相手を訴えるという人工的な設定を避け、法的対処の程度という同じ焦点を自然な場面へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[b].messages[0].content",
+              "proposed": "友人がトラブルの相手を訴える案を出していた。私は「そこまで行くつもりはない」と答えた。",
+              "reason": "通常の討論の相手を訴えるという人工的な設定を避け、法的対処の程度という同じ焦点を自然な場面へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000435",
+      "reviewed_hash": "cf78b3a806171aaacb72a4785cbb4e93aac4a6d6094496866642bacf3cbb002f",
+      "judgment": "accept",
+      "basis": "まだの開始待ちともうの終了確認を主読みとして区別し、Bが必ず一口食べた後としない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000436",
+      "reviewed_hash": "d56b4ba2412610e7dca12132d3db134b9256f1022b28ec36ba06314280e86fb5",
+      "judgment": "accept",
+      "basis": "おかげの丁寧さの違いを感謝の意味反転にせず、好意的結果の公開文脈を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000437",
+      "reviewed_hash": "f5aafaa8c7fcfdd62ce81023c9cbcd4980045a3273006f5f1cb23e515d2dc2e9",
+      "judgment": "accept",
+      "basis": "音読者と書き手を分けて僕を解釈し、創作の語り手の可能性を両側で公平に残す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000438",
+      "reviewed_hash": "3561024a87827af6060f7f643b8de8de59bd416c8af52f9c3dec818f90629b98",
+      "judgment": "accept",
+      "basis": "うろ覚え/あやふやを完全な無記憶に変えず、正しい道順の創作もしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000439",
+      "reviewed_hash": "83c9db61aa852006d60b0a670274e293ec17aed56d138b78135fb60cb719d22a",
+      "judgment": "accept",
+      "basis": "全文再読。未提示の強風を前提化せず、温かい飲み物という関連話題へ自然に続ける例に変更。会話継続は質問必須ではないことも適切。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000439",
+          "reviewed_hash": "c9989a41949f7e558ef0e29f3ced9518962f026db71105a9c0197180e73c32aa",
+          "judgment": "revise",
+          "basis": "会話継続と切上げの方針に参考は概ね適合するが、Aの風が強かったもという質問が現在の強風を未提示で前提化する。",
+          "issues": [
+            "現在の強風や来る途中も強風という未提示の前提を持ち込まず、自然に話題を続ける質問へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[a].reference_answers",
+              "proposed": [
+                "そうですね。寒い日は、どんなふうに過ごすのがお好きですか。"
+              ],
+              "reason": "現在の強風や来る途中も強風という未提示の前提を持ち込まず、自然に話題を続ける質問へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000440",
+      "reviewed_hash": "bb915183cc4e11a280ea60c3c0b5b934380bcca51d80d51046ecdb1ea76e1198",
+      "judgment": "accept",
+      "basis": "公開された四数を昇順/降順に並べ、二番目の方向差を正しく説明する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000441",
+      "reviewed_hash": "068e81831b61e24747e32ee78893875b178945311ca31c080e9a87197c69bcc4",
+      "judgment": "accept",
+      "basis": "同じ依頼文の実際の使用と例示を分け、引用内容を実行指示へ格上げしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000442",
+      "reviewed_hash": "a0b97f77c5778673262444fe703f7d0bf4ebe8736823dda01ee780949509c30c",
+      "judgment": "accept",
+      "basis": "に決まっているの確信とと決まっているの既決報告を分け、どちらも会議の正式手続を勝手に足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000443",
+      "reviewed_hash": "727637e8dc72f93388ce12bca73343ae686fc2fb2559da235fdeb706354ce847",
+      "judgment": "accept",
+      "basis": "身体の露出と予算超過の自然な二用法を公開場面から区別する。RS432と主題重複を発見したためRS側を置換予定。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000444",
+      "reviewed_hash": "3510d34fea2a6b4fc990489b7b37815c85f45ad57e9ff7085b99d7b706e7a145",
+      "judgment": "accept",
+      "basis": "ちょい/少しの追加待機を同じ依頼として読み、秒数や待つ理由は作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000445",
+      "reviewed_hash": "389ad1e9087eb68d3a8c3a6d5bfdd6263b5e65d847b3005e18e9e81ac82240f4",
+      "judgment": "accept",
+      "basis": "二性質の対比を因果へ変えるAと因果を保持するBを区別し、科学的な素材因果を持ち込まない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000446",
+      "reviewed_hash": "93f50f155cc2fc23ca9de7bd1b89b0efb79a671dcce12a935b98e17611101476",
+      "judgment": "accept",
+      "basis": "急がなくてよい/急いでほしいを丁寧化しても保ち、未提示の締切は付けない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000447",
+      "reviewed_hash": "2d5c89194b55f470a92422f2b6b8c3d8a29c24824a7201e977c3539f5a6d5874",
+      "judgment": "accept",
+      "basis": "駐車場/宿の主読みからとまれるを解きつつ、場所だけで他の語義を絶対禁止しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000448",
+      "reviewed_hash": "b34e6068c39d34c593058fac28eacff08f5f71ba2d27b4c75d8b517a281da4eb",
+      "judgment": "accept",
+      "basis": "肯定/否定条件の範囲を分け、Aの使用時の支障懸念を論理的な必然へ強めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000449",
+      "reviewed_hash": "f43be130ca77b5d9601ed1798c135f459e2b29b1b54f2e305b5e8f9b79eb402b",
+      "judgment": "accept",
+      "basis": "現代口語の全然大丈夫を肯定的受諾として読み、古い規範を押し付けず実行完了までは保証しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000450",
+      "reviewed_hash": "2b1c329083d568f1f4646845be34cc7115b312731885d456a8bb775effdb86b2",
+      "judgment": "accept",
+      "basis": "読者に示された心内の引用と登場人物が聞ける発声を分け、別経路の知識の余地を残す。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "dd7afa814ee98f194ceb5c793c8e6a2297dc354d2da2162c1381abdd486e105c",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

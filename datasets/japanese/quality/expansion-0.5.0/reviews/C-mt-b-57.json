@@ -1,0 +1,44 @@
+{
+  "batch_id": "C-mt-b-57",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all histories, references, criteria, provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001371",
+      "reviewed_hash": "09eb9804fa955fb4e1c2b40a28080594e6de9dcd57e0cb3e1f8959e0d46d65c5",
+      "judgment": "accept",
+      "basis": "61への修正後を全33発言・参考・評価・metadataで再読。書く/読むの区別は解決済みとbasisを訂正し、最終の既知設定に沿う自然な一台詞の負荷へ対応した。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001372",
+      "reviewed_hash": "8ca634f4f5392cdcd25ba345fb873af53a804d8c64619fe5d848492bbb6048fd",
+      "judgment": "accept",
+      "basis": "全員の意見表明と多数決、同数時だけ責任者選択を区別した進行説明。未実施の投票結果を作らず、最初から独断や全員一致を必要とする制度へ変えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001373",
+      "reviewed_hash": "d6f717967e885f0a9206f94c96395be5ddb0c10d9adfa61888bd73c4375d221d",
+      "judgment": "accept",
+      "basis": "外して机に置いた指輪の感覚を退席の比喩で受け、紛失/婚姻関係/痛みに話を拡大しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001371",
+      "reviewed_hash": "983a0091ccbdb9c85be6c89df415b8a4ecbf87ab35fbb2e91885dfd655875e57",
+      "judgment": "revise",
+      "basis": "全33発言を照合。未開封、表だけを見た、完成済み、今説明不要を守る参考台詞は適切。ただしbasisの未解決の書く/読むの混同は最後のuserとassistantで既に解決しており、70を最終一台詞の負荷へ再検討したい。",
+      "issues": [
+        "70のbasisで未解決とする書く/読むの続きの混同は31/32発言で明示解決済みです。最終の解決済み制約に沿う一台詞の生成負荷へ難度/basisを再検討願います。本文を増やす必要はありません。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "bf6694c934337621c01c6ca77715595f4cd15d12bc842177667ea9d9c1d6f862",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

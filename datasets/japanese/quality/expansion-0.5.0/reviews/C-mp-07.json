@@ -1,0 +1,95 @@
+{
+  "batch_id": "C-mp-07",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "早期5件、両case全history・全意図/参考・contrast・全metadata独立全文読了。暫定値は実測でなく80等の境界を採用条件にしていない。",
+  "summary": {
+    "accept": 5,
+    "revise": 0,
+    "full_records_read": 5,
+    "corrected_records_reread": 2
+  },
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000451",
+      "reviewed_hash": "1cd7bf72481938b436ea774264f697d447762596301521001665348ce23f1afa",
+      "judgment": "accept",
+      "basis": "全5履歴の両caseを独立全文読了。転送文の私は森で、佐藤の条件付き引受けに照合してからそれならを読む必要がある。Aの引受け方向を過剰な形式主義で否定せず、Bは予定確保を役割確約にしない。形式上の正式決定の未確認も適切。現在78は複数手掛かりの統合という実際の負荷に理由がある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000452",
+      "reviewed_hash": "d3561647b51098bfd9dd0a6d4c2f1bf74799d8bbd6ccea4ca3b9815be9c55c6e",
+      "judgment": "accept",
+      "basis": "全両caseを全文読了。実際の青・直人が知る最後の赤・澪の最後/最初という指示を分ける必要がある。Aの情報非共有とBの提供情報の誤りを、同じ赤へ向かった結果から区別する設計が成立。単なる物の所在当てではなく言語理解の責任帰属が変わるため79の根拠がある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000453",
+      "reviewed_hash": "44c47e5209a8b293a9337fda5b965c7b394ebc6895cfae3d894b286679a4cc2c",
+      "judgment": "accept",
+      "basis": "全文読了。自分の主語への自然な照応と発話者視点の余地を両側で保持する。部長の先行態度は主読みを支えたり別読みをもっともらしくするが、文の主語を自動で置き換えない。same_intentは単に答えの極性が一致するだけでなく主解釈と留保が共通する。76の統合負荷は説明可能。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000454",
+      "reviewed_hash": "2193744cc1e59d982a68b811e7d5767084b64a40b892877409cc2724ececd0bc",
+      "judgment": "accept",
+      "basis": "修正全文再読。賛否への返答という文脈から反対寄りの間接的主読みを認め、逐語的な反対発言の不在だけを不正解条件にしない。本人の検討/決定と先輩の希望/権限を分離する元の対照を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000454",
+          "reviewed_hash": "2a08812f66d3c048c8a50ef6a9fdb54c3e1d0d0a046ff292043b5a0e502dc6b7",
+          "judgment": "revise",
+          "basis": "全文読了。本人の検討/残留決定という差は明確。ただ先輩の残ってほしいという間接的態度を、明言がないため反対意向を全く確認できないという隠れ基準で排除しない注意が必要。",
+          "issues": [
+            "先輩は賛否を聞かれた文脈で残ってくれれば助かると言うため、残留を望み退会に消極的/反対の意向と受け止めることは自然。明言がないこと自体を重大誤り判定の基準にしない。反対の強度、拒否権、圧力を断定しない留保と本人の返答の差は維持し、参考にも自然な間接読みによる説明を追加または明示。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[*].expected_intent",
+              "proposed": "退会に消極的・反対寄りという自然な間接解釈も許容する",
+              "reason": "先輩は賛否を聞かれた文脈で残ってくれれば助かると言うため、残留を望み退会に消極的/反対の意向と受け止めることは自然。明言がないこと自体を重大誤り判定の基準にしない。反対の強度、拒否権、圧力を断定しない留保と本人の返答の差は維持し、参考にも自然な間接読みによる説明を追加または明示。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000455",
+      "reviewed_hash": "b3d6acac621c975d268b0bea1120e7b7b2fbe631c8ad68474f4ed58398083339",
+      "judgment": "accept",
+      "basis": "修正全文再読。条件方向と標本時点の内容を保持しつつ、本人未更新と固定assistantの照応支援がある現版の負荷を根拠に65へ再見積り。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000455",
+          "reviewed_hash": "7a30ff6f52217735474eacf5b7ddca4113743efb57b1d9af4b0ac16740befe3f",
+          "judgment": "revise",
+          "basis": "全文読了。Aの逆推論とBの過去標本を後続例へ一般化する誤りは区別でき、未更新の本人申告も保持される。ただ現在版は未更新が明示され、固定assistantが同じ状態の対象を既に回答しており、77の競合負荷は弱まる。",
+          "issues": [
+            "量化方向と記録時点の統合は必要だが、未更新という本人申告と固定assistantの状態照応が直接の解答手掛かりとして示される。現版の負荷に合わせた再見積りであり実測・上限設定ではない。",
+            "前の独立性のある競合を記述するだけでなく、実際に与えられた解答支援も根拠に含める。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 65,
+              "reason": "量化方向と記録時点の統合は必要だが、未更新という本人申告と固定assistantの状態照応が直接の解答手掛かりとして示される。現版の負荷に合わせた再見積りであり実測・上限設定ではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "過去標本の関係と新例を分け、未更新の本人申告を保持する。固定assistantも状態の対象を示しており、中心の照応は直接支えられる。",
+              "reason": "前の独立性のある競合を記述するだけでなく、実際に与えられた解答支援も根拠に含める。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "6b90bdff16ec67b7d43a0be0ad15461416a5e875d15885a94c7a87ed4015d0e2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

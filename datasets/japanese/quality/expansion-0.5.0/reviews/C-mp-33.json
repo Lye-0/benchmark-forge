@@ -1,0 +1,72 @@
+{
+  "batch_id": "C-mp-33",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000676",
+      "reviewed_hash": "3d083aaeae59acb27c25c07095ff1ee8c389225351e381d01d657c6506a0ba7a",
+      "judgment": "accept",
+      "basis": "自腹と立替の主な費用負担関係を分け、立替でも本人単独の返済義務を補わない。個人返済不確定という同じ結論だけでsameにはしない設計を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000677",
+      "reviewed_hash": "5c2a8ee5338687f67ff2a2cd67edf54f0b5e347a97e4ffa55655bd2aad0b1ae6",
+      "judgment": "accept",
+      "basis": "Aの流通とBの非引用という公開状況差を全参考で扱い、Bを消失という語義に無理に変えない。別経路や言い違いを確認対象に残すため不自然な文脈を誤義の根拠にしていない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000678",
+      "reviewed_hash": "2deb37fae20d47f99fbf21d962558a07789e9b936236fbd8b3399d25e76d3311",
+      "judgment": "accept",
+      "basis": "慣用句と平易な言換えの双方で無批判受容の禁止を保ち、虚偽確定に強めない。単語の違いだけをdifferentとしないsame判定が妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000679",
+      "reviewed_hash": "51a4cf271ec7334f2d3696a14bafc350174ef2d3ac5ac99f0d20e620aa6d833a",
+      "judgment": "accept",
+      "basis": "修正版の両case・全参考・対照・current metaを全文再読。質問内に予想失敗/意図的虚偽の対照が直接示される根拠へ改まり35と整合。意味は両側とも故意を補わないsameを維持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000679",
+          "reviewed_hash": "116fb577d2d7273e81253d0fb03af0873e3797abb34e92d90a735f8de0ae8a52",
+          "judgment": "revise",
+          "basis": "両側の問いが既に予想の失敗と意図的な嘘の対照を明示し、参考もその対照を肯定する。意味は妥当だが47より低め35程度の直接的な訂正課題と見積もるのが適切。",
+          "issues": [
+            "問い自体に正しい対照が示される直接的解答支援に対して暫定難度が高め。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "value": 35
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "value": "質問自体に予想の失敗と意図的な嘘の区別が示され、その妥当性を確認する直接的な訂正課題。目算も予想も故意を含まない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000680",
+      "reviewed_hash": "a2264610b0e5b032fe1519347ca3063c6f623facb192edc2c0ac13ee0f6ba4d9",
+      "judgment": "accept",
+      "basis": "比較語だけの違いとなった現版を全読。初使用と要領の一致は両立し、違う側にも戸惑い/料理失敗を補わない。35の直接比較として妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "73eac9cd97e2847e763924e7238a7bf2421d7e94a312a75b60e3201b01a2cfd2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

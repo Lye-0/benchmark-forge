@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-a-52",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000876",
+      "authored_hash": "eede14d03e0509d00a0ea40de6559cd70ded8e1b2fdcde0116132ba327e83871",
+      "topic": "二つの手紙の対象の確定と欺く意図の未確定",
+      "purpose": "後続で修正された読みを使い他者の断定の証拠範囲を検討する",
+      "style": "友人への穏やかな短い説明",
+      "relationship": "同じ短編を読む二人と読みの相談相手",
+      "structure": "冒頭の嘘疑惑→指示対象→開封と既読→新封筒→棚の父の手紙→不在の範囲→質問対象→別の手紙→指さし未描写→作者注→驚きから意図への飛躍",
+      "difficulty_basis": "33発言中で得た対象の確定と、最後まで残る認識・意図の未確定を統合する。終盤で驚きだけでは断定できない方向は明示済みなので、難度は意図推論自体の新規発見ではなく根拠の範囲を短い説明へ回復する負荷。",
+      "author_self_check": "先行C1241の紙作品取材と近い旧稿を全面撤回。物語の部分提示に従って初期解釈を修正する読解相談へ変更し、結論を嘘の否定に固定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000877",
+      "authored_hash": "17e1945a768c663468bc6eafd65dfe586e61d430fafe39b7d11115a3aacc7d57",
+      "topic": "急がないという配慮と本人の返却予定",
+      "purpose": "相手の余裕を本人の期限変更へ変換しない",
+      "style": "姉への短い普通体",
+      "relationship": "借り物を返す本人",
+      "structure": "返却予定→相手の余裕→義務維持→本人の予定維持→返事",
+      "difficulty_basis": "可能になった選択と本人が実際に選んだ予定を分け、不要な作業報告を加えない。",
+      "author_self_check": "今月と来週の具体日付は分からなくても返答に不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000878",
+      "authored_hash": "ab9ddfd5e7b408ae9f1edcd3dae62c6dfa53fa2cddce52c1f69ac033a4a1e06c",
+      "topic": "三人が先生と子どものどちらにかかるか",
+      "purpose": "数量句の係り先を意図に合わせて明示する",
+      "style": "名簿の簡潔な説明",
+      "relationship": "人数の説明を整える人",
+      "structure": "数量の曖昧さ→先生一人/子三人→親の性別留保→一文化",
+      "difficulty_basis": "人数が関係者のどの層に付くかを明確にし、家族情報の細部を追加しない。",
+      "author_self_check": "自然な語順の別解も許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-000879",
+      "authored_hash": "66f488e2f4bb5dfdb1bb851bf487816d52b0a2d2c4f3b4e39651b294ff216836",
+      "topic": "長い感想への共感と言葉の出口",
+      "purpose": "短い言葉を理解や関心の不足と同一視しない",
+      "style": "軽い普通体",
+      "relationship": "返答を考える人の小話の相手",
+      "structure": "長文受信→短い言葉→既読と共感→出口の比喩",
+      "difficulty_basis": "本人の冗談を受け、依頼されていない返信代筆や長文化の指導を必須にしない。",
+      "author_self_check": "わかるの三文字は公開された言葉の長さで、内側の共感の少なさを示すものではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000880",
+      "authored_hash": "dccfa7f854e2a7062171c59a32fc07fa6b7dedb5a4bc9326a458cf2687ebf69b",
+      "topic": "会議の発言順から担当表の見出しへ",
+      "purpose": "完了記録や参加者一覧でなく作業と担当を示す",
+      "style": "社内の簡潔な欄名",
+      "relationship": "会議メモを整理する人",
+      "structure": "発言順の問題→別表作成済み→見出しの範囲→期限なし→一案",
+      "difficulty_basis": "既に終えた整理作業をやり直さず、現在の表に適した表示名だけを作る。",
+      "author_self_check": "決定という語は作業/担当の決定であり実行完了とは区別する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000876",
+      "before_hash": "ffa74ef9199c1da44bf3f7b7d498622c611228656ea6122c90bdce8d264625c4",
+      "after_hash": "ebc819b93d2cbdff90ecc1abc622816e4233000f2ebbd06c750559ba92ca9975",
+      "reason": "著者自己点検で先行C1241の紙作品33発言取材と構造近似を検出。対象の確定と意図の未確定を分ける読解相談へ全欄再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000876",
+      "before_hash": "ebc819b93d2cbdff90ecc1abc622816e4233000f2ebbd06c750559ba92ca9975",
+      "after_hash": "3f3aadeaa82c6a74df97b874143cc16693d015c4238f101b32720c22a9b476ab",
+      "reason": "著者再点検：最終段階で意図断定の飛躍は解決済み。77ではなく、根拠を回復し短い段落へまとめる負荷として65へ再判定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000876",
+      "before_hash": "3f3aadeaa82c6a74df97b874143cc16693d015c4238f101b32720c22a9b476ab",
+      "after_hash": "eede14d03e0509d00a0ea40de6559cd70ded8e1b2fdcde0116132ba327e83871",
+      "reason": "独立peer指摘：最後の短い段落という指定に対応するconcision軸を追加。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "db0b1f4165755b4d57ad02f438484612eab851d8b2f9c404e09873d993a43906",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,93 @@
+{
+  "source_evidence": "reviews/C-rs-first75-surface.json",
+  "source_evidence_hash": "1ebea182c61ecd14e5212ba7ca40b5e1fb186fc158a753ca70db66756cd55aa8",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "author": "audit_rs",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "scope": "Phase C first75 individual RS drafts; semantic authoring and19 item-specific owner surface/faithfulness revisions. Current independent review is tracked separately.",
+    "method": "Length heuristic uses Unicode character count with uniform tie averaging. Diagnostic only, not acceptance threshold, real model test or empirical calibration. Runtime seeded option shuffle remains in effect; original option IDs are not display positions.",
+    "before_19_revisions": {
+      "records": 75,
+      "longest_strict": 0.5733333333333328,
+      "longest_partial": 0.7183333333333328,
+      "shortest_strict": 0.1711111111111111,
+      "shortest_partial": 0.42166666666666663,
+      "random_strict": 0.2799999999999998,
+      "random_partial": 0.5141666666666667,
+      "original_best_id_counts": {
+        "b": 24,
+        "c": 9,
+        "a": 47,
+        "d": 4
+      }
+    },
+    "current75": {
+      "records": 75,
+      "longest_strict": 0.4199999999999997,
+      "longest_partial": 0.6266666666666664,
+      "shortest_strict": 0.23777777777777778,
+      "shortest_partial": 0.44833333333333325,
+      "random_strict": 0.28333333333333316,
+      "random_partial": 0.5083333333333335,
+      "original_best_id_counts": {
+        "b": 25,
+        "c": 9,
+        "a": 47,
+        "d": 4
+      }
+    },
+    "current_first50": {
+      "records": 50,
+      "longest_strict": 0.39000000000000007,
+      "longest_partial": 0.5875000000000002,
+      "shortest_strict": 0.16666666666666666,
+      "shortest_partial": 0.4025000000000002,
+      "random_strict": 0.27500000000000013,
+      "random_partial": 0.4949999999999999,
+      "original_best_id_counts": {
+        "b": 19,
+        "c": 8,
+        "a": 26,
+        "d": 2
+      }
+    },
+    "review_status": {
+      "C-rs-01": {
+        "draft": 25,
+        "accept": 25
+      },
+      "C-rs-02": {
+        "draft": 25,
+        "pending_current_review": 22,
+        "accept": 3
+      },
+      "C-rs-03": {
+        "draft": 25,
+        "pending_current_review": 25
+      }
+    },
+    "category_counts": {
+      "daily_conversation": 10,
+      "intent_understanding": 5,
+      "pragmatic_understanding": 8,
+      "emotional_understanding": 7,
+      "politeness": 9,
+      "colloquial_language": 6,
+      "ambiguity": 6,
+      "context_understanding": 6,
+      "correction_and_disagreement": 6,
+      "ellipsis": 4,
+      "idioms_and_figurative_language": 3,
+      "explanation": 5
+    },
+    "remaining_ungenerated": 375,
+    "known_limitations": [
+      "Original best IDs are skewed toward a/b; no semantic content was changed merely to balance this count. Later authored candidate ordering must be more varied.",
+      "Longest still has an advantage over uniform random. Further peer review may reveal candidates that differ too obviously for the provisional difficulty.",
+      "19 changes shorten redundant explanation while preserving requested boundaries; changed full records require independent rereading.",
+      "No B corpus or accepted B draft has been changed in Phase C."
+    ]
+  }
+}

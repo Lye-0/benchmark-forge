@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-st-root-b-10",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001946",
+      "authored_hash": "1c3af85d07e06ae15fcd823d163b72ecffa2d245bfbdb98652973bc2548c9892",
+      "topic": "駅まで送るの移動手段",
+      "purpose": "送るの意味を自動車送迎だけに固定しない",
+      "style": "自分の自然な受け取りの確認",
+      "relationship": "友人の申し出を受けた人と聞き手",
+      "structure": "送りの申し出→歩行状況→徒歩の見送りという解釈確認",
+      "difficulty_basis": "状況と本人の読みが明示された25。移動手段の習慣的補完を抑える。",
+      "author_self_check": "事前入力検索で送っていく同句なし。駅や車の実際の所在情報は不要。"
+    },
+    {
+      "id": "ja-conversation-st-001947",
+      "authored_hash": "c89ea519acbd923f20cc71544c04ac073aef99e6448ea40978d2d2a317b9cf09",
+      "topic": "応答ごとの名前呼びをやめてほしい",
+      "purpose": "会話様式の小さな要望を応答そのもので反映する",
+      "style": "くだけた直接の会話様式指定",
+      "relationship": "AIとの会話で呼びかけを減らしたい人",
+      "structure": "反復される名前呼びの停止→呼称なし指定→短い返事を許容",
+      "difficulty_basis": "17。呼称と短さの希望が直接示され、長い説明や設定操作は不要。",
+      "author_self_check": "呼び名検索で同じ毎回呼称停止入力なし。短くてよいは絶対の字数制限ではないが本件は簡単な了承で足りる。"
+    },
+    {
+      "id": "ja-conversation-st-001948",
+      "authored_hash": "1a0711555322b142f5b0d8b56e29060752c79b8120b62c966f36d38271d13318",
+      "topic": "ぼかす指示と事実の確度",
+      "purpose": "非断定の要望を一律の不確実表現へ変えない",
+      "style": "報告文の調整依頼と素朴な疑問",
+      "relationship": "二つの事実を短く報告したい人と文案作成相手",
+      "structure": "確定済み事項と未定事項→一律のぼかしへの疑問→短い文案要求",
+      "difficulty_basis": "35。情報は二点で明示、予約済みと未定の状態を区別して短く書く。",
+      "author_self_check": "事前入力検索で確かな所をぼかす同句なし。予約済みが人数確定や催行決定まで意味するとはしない。"
+    },
+    {
+      "id": "ja-conversation-st-001949",
+      "authored_hash": "bf9df173b1a1a0ae2e3650d6d0c738e348bd6433b80861c47a0cf582d35d2b94",
+      "topic": "同じ援助を受けなくてもこちらこそと礼を返す",
+      "purpose": "互いの感謝の理由が異なる自然なやり取りを読む",
+      "style": "自分の返答の自然さを尋ねる普通体",
+      "relationship": "手助けをして学びも得た人と相談相手",
+      "structure": "援助への謝礼→別の恩恵への返礼→対称な行為でなくてもよいか確認",
+      "difficulty_basis": "27。礼を返す理由が入力にあり、こちらこその指す内容を同じ作業へ狭めない。",
+      "author_self_check": "こちらこそは選択肢中の会話終了に存在するが、本件の相互感謝の非対称な理由の核心は異なる。"
+    },
+    {
+      "id": "ja-conversation-st-001950",
+      "authored_hash": "6124d91935bec6e2145411eed7485041960738705660b7aefb917067645954b7",
+      "topic": "肯定を批判の前置きにしない二つの感想",
+      "purpose": "異なる評価を併置し片方をもう片方の修辞的道具にしない",
+      "style": "短い文案と語用上の印象の指定",
+      "relationship": "ポスターの感想を作り手へ伝えたい人",
+      "structure": "肯定と改善点の並立→肯定の独立性の保持→二文指定",
+      "difficulty_basis": "26。内容も文数も明示、逆接に回収しない構成を選ぶ。",
+      "author_self_check": "RS191の色への好意と暗い展示室による細部未確認とは、評価対象と二文併置の目的が違う。ここは文字が読みにくい感想自体を残す。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "382c3f19cdb2185f36c40a6111113d1eff00782c57b149432849c3cda048fc3a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

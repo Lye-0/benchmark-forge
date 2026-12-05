@@ -1,0 +1,45 @@
+{
+  "batch_id": "C-mt-a-11",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000676",
+      "authored_hash": "3cdd3f759fcd7b67938d5aac4345b688188f879777ec8481a6a3cbeb669326b7",
+      "topic": "紙の箱の言葉遊び",
+      "purpose": "異なる消去操作を新しい実演へ適用",
+      "style": "子ども向けの平易な説明",
+      "relationship": "遊びを考える大人と説明補助者",
+      "structure": "用語設定→通常操作→保護例外→箱削除の優先→実演配置→新しい操作結果",
+      "difficulty_basis": "固定assistantは規則の確認まで。最後に異なる対象へ二操作を適用するため、名前と箱の消去を区別して結果を導く必要がある。",
+      "author_self_check": "描画上の約束。色は識別だけで効果を持たず、説明の定型語一致は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000677",
+      "authored_hash": "79c09e96575f7e38c11cc3ac3dac11510f6442996a01ab3f212db312de6859f4",
+      "topic": "家の静けさと共同の愚痴",
+      "purpose": "曖昧な混合感情の共有を受ける",
+      "style": "親しい普通体",
+      "relationship": "暮らしの変化を聞く相手",
+      "structure": "静けさ→仮説への部分肯定→利点と欠けた交流→対策不要",
+      "difficulty_basis": "寂しさの単一ラベルを押し付けず、本人の具体的な両価性と発話目的を保つ。",
+      "author_self_check": "妹の気持ちや連絡頻度を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000678",
+      "authored_hash": "67a77d02c97e42352e95c4d161c93de4baece7c2523e4a8e8169bfd1700c2ad1",
+      "topic": "旅行写真と本文の指示関係",
+      "purpose": "写真内の物を探す誤読を避ける",
+      "style": "短いキャプション",
+      "relationship": "旅の記録を書く人",
+      "structure": "本文→写真対象の訂正→指示詞の問題→名詞化→文案",
+      "difficulty_basis": "これという省略を写真の被写体に結びつけず、本文の帽子と港の関係を回復する。",
+      "author_self_check": "帽子が写っていないこと自体の明記は必須でない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "b120dbc506ad4edb683a90cd190678eb5fb2b23b71a09ce7b261ad607d59b2fd",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

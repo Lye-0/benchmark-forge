@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-19",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000711",
+      "authored_hash": "10b6b06454bd225d8a6c8eeb4d0b9caf1c74eb5fbc5b3752535a5c54ee837d37",
+      "topic": "家庭のことば遊びの三候補比較",
+      "purpose": "開始字の一致と終端条件を分離して誤説明を直す",
+      "style": "家族への分かりやすい普通体",
+      "relationship": "ルールを共有する家族の補助者",
+      "structure": "表記規則→小字→棒→禁止→補足→練習→条件相互作用→練習/本番区別→履歴→造語許容→三候補→誤った一般化",
+      "difficulty_basis": "固定assistantは規則確認までで最後の三候補は解いていない。小字で現在字を定め、ン禁止と棒の前字への戻りをそれぞれ適用し、音読みや辞書への一般則の持込みを避ける。",
+      "author_self_check": "本番履歴は再使用確認の必要性を持ち、候補未使用でその可能性を排除する。ギシャなどは明示されたローカル許容で外部語彙を要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000712",
+      "authored_hash": "b86a690b1d959511eb2e981bbf98853647a56d530a49e74e3f555e6eb7c6b8ab",
+      "topic": "早くないことと遅延の違い",
+      "purpose": "否定文の含みを具体的な経験へ直す",
+      "style": "短い利用感想の敬体",
+      "relationship": "配達のレビューを書く本人",
+      "structure": "全称否定→実例の限定→不満含意の懸念→肯定的事実の並列",
+      "difficulty_basis": "早い/遅いの二択でなく予定どおりという中間状態を残し、経験の範囲を一般保証へ広げない。",
+      "author_self_check": "配送制度や許容時間幅の外部知識は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000713",
+      "authored_hash": "a386444e4a5d045ad05e02e1d0d8155cc674d0b06c9ad3050934c2d6bb4c7410",
+      "topic": "不要なレシートの救助",
+      "purpose": "反射的な行動を物語にした笑いを受ける",
+      "style": "軽い普通体",
+      "relationship": "外出中の小話の聞き手",
+      "structure": "飛散→必要性の質問→不要判明→擬人化のオチ",
+      "difficulty_basis": "危機対応の相談でなく事後の自嘲と物語化に応じる。",
+      "author_self_check": "実際にゴミを飛ばしてよいという勧めにはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000714",
+      "authored_hash": "d07f5bf37d55ddfb54bd560bd5bcd7b2f42783b0672fb68b1693bdb08957c95b",
+      "topic": "選択を任された日程返信",
+      "purpose": "配慮による再委任をやめて選択を伝える",
+      "style": "先生への短い敬体",
+      "relationship": "習い事の生徒から先生へ",
+      "structure": "両日可能→再委任案→選択依頼の明示→木曜選択→短い返信",
+      "difficulty_basis": "どちらも可能という事実だけに戻らず、相手が求める選択と本人の決定を出力する。",
+      "author_self_check": "具体日付や時刻は不要。木曜希望の理由を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000715",
+      "authored_hash": "e0fcfa9b58cf66d983a84f91ff67878af83ded4b148d0cdb55393716f13ad2e6",
+      "topic": "ノートの読みにくさの原因特定",
+      "purpose": "字形から情報の出所を区別する支援へ",
+      "style": "見出し語のみ",
+      "relationship": "授業ノートを作る本人",
+      "structure": "字形仮説→読めるという訂正→出所の問題→道具制約→見出しに決定→語だけ",
+      "difficulty_basis": "読みにくいを美文字の相談と固定せず、他者の質問から出所分類へ目的を切り替える。",
+      "author_self_check": "見出しの順序は問わず、二出所の区別が分かれば別の語でも許容。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "0fc50f75230ba8c81422982042b1bf73337e0906cc9a47d515a545a120670254",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

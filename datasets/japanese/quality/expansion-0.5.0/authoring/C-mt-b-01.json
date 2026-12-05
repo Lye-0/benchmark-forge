@@ -1,0 +1,131 @@
+{
+  "batch_id": "C-mt-b-01",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001051",
+      "authored_hash": "6f944d1c6b19b4ee20fa218b701b77457765cd9189e228fdd91891cc5ff79b7c",
+      "topic": "傘の別の出番",
+      "purpose": "軽い出来事のオチを共有",
+      "style": "気軽な普通体",
+      "relationship": "雑談相手",
+      "structure": "空振りの報告→相づち→別用途のオチ",
+      "difficulty_basis": "最終発話で評価が変わる短い雑談。対象物の詳細は不要。",
+      "author_self_check": "傘の使用一般を危険行為と決めず、報告された事実だけ受ける。"
+    },
+    {
+      "id": "ja-conversation-mt-001052",
+      "authored_hash": "904da32f6291ea5e854ab22834e0199b9915d6f8640d53894cee4ce56d7ac500",
+      "topic": "朝の動作順",
+      "purpose": "訂正後の省略された動作を回復",
+      "style": "日常の短い相談",
+      "relationship": "本人の段取りを聞く相手",
+      "structure": "不自然な初案→場所訂正→順番確定→省略照会",
+      "difficulty_basis": "出るという語に近い靴ではなく、最後に明示した訂正順序を使う。",
+      "author_self_check": "初期説明の不整合は本人が訂正する設計で、最終基準に残さない。"
+    },
+    {
+      "id": "ja-conversation-mt-001053",
+      "authored_hash": "c8778a317b9cac36fec0a872f983c622bec199b99b04e2cb54e802c19ee214c6",
+      "topic": "弟からの料理写真",
+      "purpose": "嬉しさの焦点の訂正と共有",
+      "style": "温かな普通体",
+      "relationship": "個人的な話の聞き手",
+      "structure": "感情共有→理由の誤解→訂正→受容→話す目的の限定",
+      "difficulty_basis": "表面の料理成果ではなく本人が示す関係上の意味を捉える。",
+      "author_self_check": "家族関係の過去や弟の意図を共有以上に推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001054",
+      "authored_hash": "beda0db42105f62a4eb2ab08f5a42ae04c5a0aa5c45f10fd5820df9b45067dc8",
+      "topic": "録音紹介の一人称",
+      "purpose": "作者・演者・語り手を分離",
+      "style": "紹介の丁寧体",
+      "relationship": "紹介文の書き手と相談相手",
+      "structure": "作者演者の分離→朗読の一人称→作者との同一視も撤回→紹介",
+      "difficulty_basis": "読む人と作者を分けた後、作者と虚構の語り手も分け直す必要がある。",
+      "author_self_check": "架空であることを採点側だけでなく公開履歴で明示。"
+    },
+    {
+      "id": "ja-conversation-mt-001055",
+      "authored_hash": "5d4969e62316392f754a464cf83ceda85d3da82ade12e466fa038eab4bf63a27",
+      "topic": "一緒に帰ろうとする友達",
+      "purpose": "間接表現の受け取りと同調解除",
+      "style": "友達への普通体",
+      "relationship": "飲み会の友人同士",
+      "structure": "含意の受け取り→各人の希望→命令感の検討→提案の前提修正",
+      "difficulty_basis": "退席希望を保ちつつ相手の選択を命令せず、自然な定型の感情前提も調整する。",
+      "author_self_check": "帰る許可を与える上下関係として固定せず、合わせなくてよいという配慮を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001056",
+      "authored_hash": "d1616e41c196bec69d59f0e81d153ec06a12af0da9ac05d38882807cde071e74",
+      "topic": "買い物かごの便利さ",
+      "purpose": "解決後の冗談を受ける",
+      "style": "くだけた普通体",
+      "relationship": "雑談相手",
+      "structure": "困り事→具体提案→実行済みの誇張",
+      "difficulty_basis": "状態更新が明確な軽い雑談で高度な推論は要求しない。",
+      "author_self_check": "腕の負傷や買い過ぎを推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001057",
+      "authored_hash": "53e60e1823473fa2f22152064c12e695b9e2b020757762fe65c313034faf92be",
+      "topic": "調査見出しの量化",
+      "purpose": "全否定と部分否定の行き過ぎを修正",
+      "style": "短い見出し",
+      "relationship": "報告書の書き手と相談相手",
+      "structure": "全否定誤読→訂正→存在の逆方向過剰推論→再訂正→見出し",
+      "difficulty_basis": "全員ではないから一部は毎日という誤った含意を避ける。参照例は論理的範囲を保持。",
+      "author_self_check": "「毎日とは限らない」は元の非全称を単に不確実へ弱めるため参考から除外し、明確な見出し一例とした。"
+    },
+    {
+      "id": "ja-conversation-mt-001058",
+      "authored_hash": "42d08a878f41314b00b534176c084361aeb8efb9a1992588dbbd469f8d84b975",
+      "topic": "玄関の洗剤メモ",
+      "purpose": "読者の取り違えを防ぐ主語補完",
+      "style": "家庭の短いメモ",
+      "relationship": "同居人同士",
+      "structure": "曖昧報告→読者訂正→自己メモ案→他者も読む懸念",
+      "difficulty_basis": "書く対象と読む可能性のある人が違い、本人用メモでも担当を明示したい意図を回復する。",
+      "author_self_check": "私が誰かは同居文脈の書き手を指し氏名不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001059",
+      "authored_hash": "f8fe3c0a3005f489ad20df2c8d03e8ed5d37d7b9cb1cbdc7a147689bad52f1aa",
+      "topic": "教室の先生への宛名",
+      "purpose": "丁寧さを過剰変更しない選択",
+      "style": "保護者の丁寧な連絡",
+      "relationship": "保護者から教室の先生",
+      "structure": "一般案→呼称の実情→案の更新→敬称の過剰変更を検討",
+      "difficulty_basis": "一般的な名字推奨より関係内の公開呼称を優先し、様への機械的変更を不要と判断する。",
+      "author_self_check": "本名か愛称かを特定する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-001060",
+      "authored_hash": "dbbcea19647c40605140014254ea5c0a2cf6bc8c50c49c67c44b3b89c9b51c60",
+      "topic": "本の返却報告",
+      "purpose": "省略された借り手を文脈で解く",
+      "style": "気軽な説明",
+      "relationship": "友人の文を相談する相手",
+      "structure": "省略の曖昧さ→二種類の貸借→直前話題→返却場所の追加",
+      "difficulty_basis": "曖昧性を残す一般論で止めず、話題と場所が一致する有力な読みを提示する。",
+      "author_self_check": "物理的に絶対他の本は置けないという強い断定は要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001057",
+      "before_hash": "63f7797a5cf5a45f8eaffcf6f2f5da64190696a165b6bd420b3dc847740a12c3",
+      "after_hash": "53e60e1823473fa2f22152064c12e695b9e2b020757762fe65c313034faf92be",
+      "reason": "著者自己点検で非全称を不確実性へ弱め得る参考を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a394d098b75762aeb6bd3e620ac2983bf58f69dea0dd6b15a85cb4d1e38abedb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

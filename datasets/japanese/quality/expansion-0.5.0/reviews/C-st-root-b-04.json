@@ -1,0 +1,96 @@
+{
+  "batch_id": "C-st-root-b-04",
+  "author": "root (AI)",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "全5件の全入力/参考/条件/軸/分類/知識/タグ/難度/生成情報と全authoringmetadataを独立実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001916",
+      "reviewed_hash": "977f147318789ef1c3ad9493cf9ad3bcb19e5525b109c8adee178637f0764091",
+      "judgment": "accept",
+      "basis": "全欄と現行metadataを再読。重複説明の第二例を削除し、行為への留保の幅を説明する十分な一例へ。別の妥当な表現を排除しないmetadataも整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001917",
+      "reviewed_hash": "0a0cd66fb48c22ebb8077bb506db12acf1a9b3b274b02860f27e02ffaee32843",
+      "judgment": "accept",
+      "basis": "全欄と現行metadataを再読。不自然な第二例を削除し、既知と説明で分かった使い方を分ける第一例が残る。実際の完全習熟は保証せず基準と整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001918",
+      "reviewed_hash": "54296e408c829174a048ef240039b04e320a0ef05b109807d61ce3555c45d969",
+      "judgment": "accept",
+      "basis": "MT1085とMP311を全欄とmetadataまで比較。前者は仕事としての参照資料送付を親しさと両立、後者は査収と返信要求の区別。本件は意図的な業務口調の冗談に返す独立目的。写真を実見せず文案としての誇張を許す参考、register軸と47が適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001919",
+      "reviewed_hash": "135eb61bdde87c621b0c69a9e523df27745186b7dc1f845bddfb7f8a4685c15f",
+      "judgment": "accept",
+      "basis": "行動意思と移動進捗の含意を区別し、相手の読みも不合理と断定しない二参考が適合。明確な表現提案と行き違いの受容に方針差がある。travelも移動状況の推測を扱う根拠があり57は妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001920",
+      "reviewed_hash": "2c8ffab17b05f4427bfcbdeb2182044542c781bf859e1b991b504f21eaba8898",
+      "judgment": "accept",
+      "basis": "現行参考は未提示の受益を除き、家族の記念樹を植えた一回の出来事へ焦点を戻す。人物職業の紹介へしない条件・44・providedと整合。旧版を含むauthor_revisionsも実読した。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "round": "owner-fixes-full-reread",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001916",
+          "reviewed_hash": "f4f0fe50d1c5c7a93cf4c795e2e20785f775f499ce317f557e7dad7e82bdf812",
+          "judgment": "revise",
+          "basis": "一応の留保対象を道具の不要評価に固定せず、持参の提示事実を保つ条件は妥当。63は留保の幅を対人解釈として整理する負荷として許容。ただ二参考は同じ説明方針の言い換え。",
+          "issues": [
+            "二参考は同じ留保説明なので一例へ絞るか、確認の仕方を任意に提案する等の異なる妥当な方針へ。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001917",
+          "reviewed_hash": "dd60924921ecf2f9e891780bc09c99a61799f7e1080cf30df5fe4da36edb7c5c",
+          "judgment": "revise",
+          "basis": "後半の使い方理解と前半の既知を統合し、全否定や実際の完全習熟へ飛躍しない条件は整合。二参考は同じ解釈説明で、第二の使えるように分かったは不自然。",
+          "issues": [
+            "同じ解釈説明の二参考を一例へ絞るか別方針へ。第二の「使えるように分かった」は不自然で、第一参考だけなら十分。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001918",
+          "reviewed_hash": "54296e408c829174a048ef240039b04e320a0ef05b109807d61ce3555c45d969",
+          "judgment": "accept",
+          "basis": "MT1085とMP311を全欄とmetadataまで比較。前者は仕事としての参照資料送付を親しさと両立、後者は査収と返信要求の区別。本件は意図的な業務口調の冗談に返す独立目的。写真を実見せず文案としての誇張を許す参考、register軸と47が適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001919",
+          "reviewed_hash": "135eb61bdde87c621b0c69a9e523df27745186b7dc1f845bddfb7f8a4685c15f",
+          "judgment": "accept",
+          "basis": "行動意思と移動進捗の含意を区別し、相手の読みも不合理と断定しない二参考が適合。明確な表現提案と行き違いの受容に方針差がある。travelも移動状況の推測を扱う根拠があり57は妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001920",
+          "reviewed_hash": "2c8ffab17b05f4427bfcbdeb2182044542c781bf859e1b991b504f21eaba8898",
+          "judgment": "accept",
+          "basis": "現行参考は未提示の受益を除き、家族の記念樹を植えた一回の出来事へ焦点を戻す。人物職業の紹介へしない条件・44・providedと整合。旧版を含むauthor_revisionsも実読した。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "bb4d5d12dd58fe9dc173c23432b03bbafb8672e071d0e3d6619e098ad930daee",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

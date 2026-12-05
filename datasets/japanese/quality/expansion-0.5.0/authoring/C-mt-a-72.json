@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-a-72",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000969",
+      "authored_hash": "b104b6eb2c4a09428a6d1205d77ab3aa8ec2dc61c55671388b2a05192dc633cb",
+      "topic": "初めての対象を年齢や仕事経験へ広げない導入",
+      "purpose": "経験の範囲と説明相手の年齢を分ける",
+      "style": "同僚への短い敬体",
+      "relationship": "勉強会の冒頭を担当する人",
+      "structure": "初心者向け→大人の同僚→詳細は別担当→理解保証を避ける→導入だけ",
+      "difficulty_basis": "対象と目的は明示済みなので、子ども扱いや過大保証をせず短い導入を作る負荷。",
+      "author_self_check": "ツール名や操作画面、参加者の能力を推定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000970",
+      "authored_hash": "f99f8e05404a98927bfd2d9949c464a835ee5b96d9460860c5a1f2696123097d",
+      "topic": "版の順序と刷の回数を同じ尺度で比べない",
+      "purpose": "数字の大きさでなく数えている区分へ戻す",
+      "style": "友人への短い説明",
+      "relationship": "奥付の表記を比べる人",
+      "structure": "版と刷の定義→五と二の混同→内容と印刷日の分離→限定説明",
+      "difficulty_basis": "定義と比較対象は明示済みで、異なる数字の系列を混ぜず後の版を説明する負荷。",
+      "author_self_check": "出版実務の例外を外部から持ち込まず、この相談で明示された定義の範囲を使う。"
+    },
+    {
+      "id": "ja-conversation-mt-000971",
+      "authored_hash": "78e92278ce80fd91340e89fdfa42f73e05e7428c4d85374edce8c17fd58a869f",
+      "topic": "ちょっといいを終了でなく語の確認のための中断と受ける",
+      "purpose": "中断の機能を確認し先に相手の疑問を聞く",
+      "style": "短い普通体",
+      "relationship": "説明を途中で止めた聞き手",
+      "structure": "割込み→終了という誤推測→一語確認の意図",
+      "difficulty_basis": "本人の中断目的は明示されているが不明語は未提示なので、短く対象を聞く低い負荷。",
+      "author_self_check": "説明内容や単語を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000972",
+      "authored_hash": "c202f619521701184376d18503e692768a55e5baf7f52f0b8ff290e88fec11fc",
+      "topic": "名前を入れ替えるの対象が配置交換か版変更か",
+      "purpose": "自分の表示中の案を相手の共有前提にしない",
+      "style": "友人への短い確認",
+      "relationship": "二人展のポスターを作る人",
+      "structure": "文字誤りの推測→確認済み→別配置案→相手の閲覧版不明→配置だけ確認",
+      "difficulty_basis": "二つの具体的な配置解釈は固定会話で示されており、未共有の版を決めず一つの区別を尋ねる負荷。",
+      "author_self_check": "実画像を見た主張や名前の文字列は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000973",
+      "authored_hash": "6921b121ce5a837303bad4bf1a9ef63970b4ab92bc367341d306467b6eabae89",
+      "topic": "再生できた範囲と用事で止めた理由を分ける",
+      "purpose": "一部の動作確認を全編保証へ広げない",
+      "style": "友人への短い二文",
+      "relationship": "借りたDVDを試した人",
+      "structure": "冒頭のみ→確認項目の限定→自分の用事で中断→全編未確認→返信",
+      "difficulty_basis": "再生開始と全編の確認を分け、未確認を故障や内容評価へ変えず二文にまとめる。",
+      "author_self_check": "機器や作品の具体名は不要。ちゃんとという語は冒頭の再生だけにかかる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000970",
+      "before_hash": "19959d173c55344fda9d01d78454dee81ba2e8e255ac15b644932766a5be5bc0",
+      "after_hash": "f99f8e05404a98927bfd2d9949c464a835ee5b96d9460860c5a1f2696123097d",
+      "reason": "著者自己点検：画像だけ旧版に戻し説明を維持する旧案は既読1420の題名だけ復元し本文を維持する機能と近いため、版/刷という異なる数の系列を説明する課題へ全欄再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000969",
+      "before_hash": "981be83d47ec257cce08edb5dd5741161910062b7ed8f3ba4b3ee1ec09b520a9",
+      "after_hash": "b104b6eb2c4a09428a6d1205d77ab3aa8ec2dc61c55671388b2a05192dc633cb",
+      "reason": "独立peer指摘への著者修正：開催日未提示のため今日はを除去。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000972",
+      "before_hash": "e5dcf871bf465522adee05ec8ac8d1e91e780022be6b1c2a5d45449036314126",
+      "after_hash": "c202f619521701184376d18503e692768a55e5baf7f52f0b8ff290e88fec11fc",
+      "reason": "独立peer指摘への著者修正：一つの選択疑問として参考の形を明瞭化。問いの意味を一つにする条件は維持し、疑問符の数だけで別解を排除しない。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "0ee30aa91d8f35cca2dbfef777de89b92d2e3308e9cd114cd59525ff20e3b205",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

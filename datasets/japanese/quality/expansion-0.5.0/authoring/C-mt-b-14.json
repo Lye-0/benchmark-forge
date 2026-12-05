@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-14",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001146",
+      "authored_hash": "d15dd960c4f7157afbed55e50b7465c8f85a1f5627894f5faa9474933b77dda5",
+      "topic": "落とし物放送の訂正",
+      "purpose": "日付の誤りより実用的な案内を優先する",
+      "style": "短い放送用敬体",
+      "relationship": "地域放送の担当者と文案補助",
+      "structure": "不足情報の質問→発見と保管の分離→非公開識別情報→放送回数変更→日付訂正→案内優先",
+      "difficulty_basis": "発見場所と受取先の混同を防ぎつつ、訂正された日付を必ず再説明するのでなく省くという最終目的へまとめる。",
+      "author_self_check": "刺繍があること自体も放送に足さず、実在の事務所情報は要求しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001147",
+      "authored_hash": "53f707ce1adf31f93837fdf6b58736c5635a70630a34b2ba7b4d26c3adaf8e5f",
+      "topic": "初参加の俳句会で聞く言葉",
+      "purpose": "知識習得の相談から質問行動の準備へ移る",
+      "style": "短い丁寧な質問",
+      "relationship": "初参加者と会の説明者",
+      "structure": "予習相談→知識説明の否定→沈黙の心配→質問準備→具体場面",
+      "difficulty_basis": "冒頭の俳句知識に答え続けず、最後に特定された聞き直しの発話を生成する。",
+      "author_self_check": "主催の対応や会の詳細を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001148",
+      "authored_hash": "f4e6a52467b110db3c92335323b268456723ad185230c05bd150231e8447dba7",
+      "topic": "家具写真の説明で残す関係",
+      "purpose": "削除対象と保持対象を省略表現から回復",
+      "style": "短い写真ラベル",
+      "relationship": "家族の品の説明を書いている人",
+      "structure": "文の主語確認→出来事訂正→用途限定→名前の要否→残す方の指示",
+      "difficulty_basis": "直近の姉の名前へ引かれず、残すと決めた修理者の関係を復元する。固定履歴で方針は決まっている。",
+      "author_self_check": "椅子の材質や修理内容は付け加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001149",
+      "authored_hash": "1986308eef19510767e544ecae212b760d74c23a8359cf6b0a31de983a9be912",
+      "topic": "洗濯物を畳む前の空想",
+      "purpose": "家事の冗談を軽く受ける",
+      "style": "くだけた普通体",
+      "relationship": "日常のひと言を交わす相手",
+      "structure": "感覚の報告→比喩応答→家事への区切り",
+      "difficulty_basis": "眠ったという事実に変えず、明瞭な比喩の共有に応じる低い負荷。",
+      "author_self_check": "夜に開こうは比喩上の提案で本人の予定の断定ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001150",
+      "authored_hash": "1dce1732d800ed1aa075dcdf1cc4280e7912cd741c44a157ebe642305658ba86",
+      "topic": "提出管理と公開名簿",
+      "purpose": "別目的の一覧を同一視した非難を正す",
+      "style": "友人へ落ち着いた普通体",
+      "relationship": "読書会参加者同士",
+      "structure": "掲載条件→不掲載からの推測訂正→本人報告→別一覧での非難→一覧の用途確認→説明",
+      "difficulty_basis": "最初の条件推論の訂正とは別に、最後に明かされた内部一覧の用途を適用して公開希望との見かけの矛盾を解く。",
+      "author_self_check": "非掲載希望が外部に完全匿名という広い保証になるとはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "90ec7e4f96a7bab92e4413dcdb004e6f1d9701f249b0b40eecbe9f478cbe7c1c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

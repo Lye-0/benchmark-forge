@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-23",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001191",
+      "authored_hash": "051d21005b3236b92097d8569e32d6fa33b7c6e76e3ad1176ca4364b2a84a263",
+      "topic": "司会練習の役と発話権",
+      "purpose": "正答の説明より本人に答える機会を作る",
+      "style": "会議司会の短い敬体",
+      "relationship": "司会役と提案者役",
+      "structure": "質問練習→案の制約→運用の問い→役外説明→再開→別参加者の誤解→役の確認→発話権の依頼",
+      "difficulty_basis": "司会から本人へ発話を回す目的は最後のuserが明示しており、未解決推論ではない。役外説明や参加者役の旧案へ戻らず、現在の役と明示目的に合う短い発話を作る中程度の負荷。",
+      "author_self_check": "参考外でも本人へ適切に話を振る発言を許す。誤解の正答の復唱を必須としない。"
+    },
+    {
+      "id": "ja-conversation-mt-001192",
+      "authored_hash": "4bf0f4ec0415628a87512c65c71b23cbfdc448f7af57c5b6e117d360a68566a6",
+      "topic": "必要条件を通行保証とする誤解",
+      "purpose": "予約の事実を保ち別の制限条件を説明",
+      "style": "友人への短い普通体",
+      "relationship": "見学予定の友人同士",
+      "structure": "文の含意→別条件→具体誤解→取り直し不要→訂正",
+      "difficulty_basis": "予約が必要という片方向を十分条件にせず、実際に示された閉園条件で修正する。",
+      "author_self_check": "現実の施設の天候や開園状況は調べない架空の案内。"
+    },
+    {
+      "id": "ja-conversation-mt-001193",
+      "authored_hash": "cbf392b63eb8e2dfe950dea1b1e62524bb8d3d9097c7cfdb1702dcb4cd0001a6",
+      "topic": "用のない祖父との電話",
+      "purpose": "情報交換以外のつながる時間を受ける",
+      "style": "穏やかな普通体",
+      "relationship": "電話後の報告を聞く相手",
+      "structure": "用事なし→前の義務感→準備なし→つながりの肯定",
+      "difficulty_basis": "短い内容を会話不足と問題化せず、本人の肯定的な意味づけに応じる。",
+      "author_self_check": "祖父側の感情や健康状態は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001194",
+      "authored_hash": "52fa37a62526186e790082d16a5040124d3f318781dec2a0465483797f157052",
+      "topic": "単語帳の意味欄の限定",
+      "purpose": "学習内容の提案から欄名の生成へ焦点を絞る",
+      "style": "短い見出し語",
+      "relationship": "単語帳を作る本人",
+      "structure": "紙幅→整理方針の選択→語義選定でない→欄名→一案",
+      "difficulty_basis": "当初の紙幅解決を続けず、選ばれた限定範囲を見出しで示すという最後の小さな依頼に従う。",
+      "author_self_check": "具体的な単語を知らなくても答えられる。"
+    },
+    {
+      "id": "ja-conversation-mt-001195",
+      "authored_hash": "f40b7e43ca2a91dfc5809a297264c3c56d9befd18af01dbce96b7ccc61df21c5",
+      "topic": "予約済みの空白の週末",
+      "purpose": "未定と意図的に空けることを分けて受ける",
+      "style": "軽い普通体",
+      "relationship": "週末の報告を聞く相手",
+      "structure": "空欄の報告→未定という誤読→意図的確保の訂正",
+      "difficulty_basis": "何も書いていないことから予定決めの相談とせず、決めた空白として本人の言葉を受ける低い負荷。",
+      "author_self_check": "自身1167との会話機能近似を自己点検で検出し別場面へ全面再著述。空白を寂しさや孤立の事実にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001191",
+      "before_hash": "3da28e5510073f264308a12994408ad76090f95e276ff03604f180a01936adbe",
+      "after_hash": "051d21005b3236b92097d8569e32d6fa33b7c6e76e3ad1176ca4364b2a84a263",
+      "reason": "自己点検：最終userが司会から本人へ話を振る目的と代答不要を明示しているため、既知役割の発話への適応として80から66へ修正。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001195",
+      "before_hash": "f1e7ecac7e526d25614398c5852a62126703fb5107d9439e5afd0c6ab98e0c82",
+      "after_hash": "f40b7e43ca2a91dfc5809a297264c3c56d9befd18af01dbce96b7ccc61df21c5",
+      "reason": "自己点検：動物との片側の相席という旧案が自身1167の片側チームに近く、また湯の用途の茶への補完があったため、空白の週末を意図的に確保した報告へ全面置換。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "89d18189bf11e67b054bbbee40eb86a6300ac8d81df6d69b23f33a058cf871f5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

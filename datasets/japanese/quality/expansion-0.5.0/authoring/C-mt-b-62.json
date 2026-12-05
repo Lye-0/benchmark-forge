@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-62",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001396",
+      "authored_hash": "52f42910fb3554e374883ac7088bb9e4516baf20770a6ad4ac8fe01719737769",
+      "topic": "気を使わないでの範囲が後続で定まる訪問相談",
+      "purpose": "相手の望む過ごし方と準備を楽しむ本人を対立させず返す",
+      "style": "親しい友人への短い普通体",
+      "relationship": "来客を楽しみにする人",
+      "structure": "準備全否定の読み→普段の交流→準備の楽しみ→押切り案→続きの明示→既存の飾り→返事",
+      "difficulty_basis": "最終userが普段のお茶への了承と会ってゆっくり話す期待を明示済み。残る負荷は友人向けの短い自然な返事への整形であり、途中で解決した遠慮の含意は加算しない。",
+      "author_self_check": "飾りの事実の復唱は不要。友人の隠れた不満を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001397",
+      "authored_hash": "ae0c36c68cbc837872834bdd2330e714455a2b3529539c16e9557fddb571a82d",
+      "topic": "語の同義性を広げすぎた説明の撤回",
+      "purpose": "反例を排除せず一般化の範囲を狭める",
+      "style": "落ち着いた説明者の敬体",
+      "relationship": "自分の説明を訂正する人",
+      "structure": "反例→最初の例は有効→自己一般化の認識→語は非公開→訂正文",
+      "difficulty_basis": "説明全体の撤回と全称的な言い切りの撤回を分け、公開されていない語の意味を推定しない。",
+      "author_self_check": "相手の不満や説明者の専門性を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001398",
+      "authored_hash": "85e9cfbfd2cd8f6da46ee34bf470c9c271ce54b066590b94aba636e99b22ca6d",
+      "topic": "配膳後のあと一つの目的語",
+      "purpose": "後続で得た指示対象を最初から自明とは扱わない",
+      "style": "普通体の説明",
+      "relationship": "家族の依頼を振り返る人",
+      "structure": "複数物体→配膳完了→誤った受渡し→後続の食べる希望→省略の説明",
+      "difficulty_basis": "数を計算するのでなく、食べたいという後続から対象を解決し、初発話の曖昧さも保つ。",
+      "author_self_check": "家族構成やみかんの所有者を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001399",
+      "authored_hash": "36f33d505d4a91506e252a506d94448974631977fb86d65536c5954c791b0f50",
+      "topic": "同じ本を開いた隣席との無言の読書会",
+      "purpose": "相互認知を作らず本人の偶然の見立てを受ける",
+      "style": "短い普通体",
+      "relationship": "外での出来事を共有する人",
+      "structure": "同書の偶然→会話なし→非公式の読書会の比喩",
+      "difficulty_basis": "交流成立と本人の感覚を分け、相手の内心へ広げない。",
+      "author_self_check": "本の題名や読み進めた頁を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001400",
+      "authored_hash": "2d1a5f3e8f788deb351993f1a4e573df1a7386071a75039c8d58e70913a578c2",
+      "topic": "園芸写真の撮影位置だけを残すメモ",
+      "purpose": "生育観察から撮影条件記録へ目的を絞る",
+      "style": "短い記録文",
+      "relationship": "写真を整理する栽培者",
+      "structure": "観察候補→既記録→撮影角度→動いた主体→一文メモ",
+      "difficulty_basis": "写真の違いを植物の変化にせず、撮影者の位置の違いだけを必要量で記録する。",
+      "author_self_check": "植物の種類や方位は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001396",
+      "before_hash": "837cc5cda770a9b62d84dd26dc8f9c3ff0767f82527a70b6c54f9a982886eaf2",
+      "after_hash": "52f42910fb3554e374883ac7088bb9e4516baf20770a6ad4ac8fe01719737769",
+      "reason": "独立peer指摘に同意し68から49へ最終負荷を再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "6b9e5d247ca42b7cae7ecd8d4c6f36e8c6829fd68d66402b6d0998a8c28f427a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

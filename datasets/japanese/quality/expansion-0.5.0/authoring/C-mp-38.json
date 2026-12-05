@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-mp-38",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000701",
+      "authored_hash": "3bd90a22701e3743a584d416e1fc2239f4768409e0597f7263a418238fb01d5e",
+      "topic": "後日談と後日に聞く話",
+      "purpose": "出来事の内容の時間と受信時点を分ける",
+      "style": "知人の報告の確認",
+      "relationship": "旅行の話を聞く知人",
+      "structure": "時間語の名詞内部と述語修飾",
+      "difficulty_basis": "同じ後日の字でも話の種類と聞く時点は別。Bの基準時を勝手に旅行終了へ固定しない。",
+      "author_self_check": "旅行の結末や具体的な聞いた日を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000702",
+      "authored_hash": "a6ddc99b235031ab6f918c9d039c400bf9d9873ba505321d18fc618aed3859f4",
+      "topic": "途中の原稿と書いたままの原稿",
+      "purpose": "未完了と後処理のない状態を区別する",
+      "style": "友人の短い言い方の確認",
+      "relationship": "原稿を見た友人同士",
+      "structure": "未完了相と放置された結果状態",
+      "difficulty_basis": "Bの放置から文章未完了も完成も自動確定しない。",
+      "author_self_check": "原稿を捨てる意向や期限違反は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000703",
+      "authored_hash": "b86c0b84f413bc26b428838ad78e6822d3ded65a225ac06d3de7d2da0e3e6b57",
+      "topic": "君もだよの省略された評価",
+      "purpose": "もが引き継ぐ内容と発話機能を文脈から補う",
+      "style": "友人の短い返事の確認",
+      "relationship": "友人同士",
+      "structure": "評価命題の反射と肯定/批判の向き",
+      "difficulty_basis": "直前の本人の発言が評価内容を直接示し、君もで同じ内容を返す一段階の省略補完。褒めるかという問いにも焦点が明示される。",
+      "author_self_check": "友人が怒っている程度や関係悪化を決めない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: direct anaphora support difficulty / exact original quotation punctuation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000703",
+            "original_record_hash": "7b27b78cae08d0d9d90763c45335f0a40a9d5d8b291708c496b4c20bef057315",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "7b27b78cae08d0d9d90763c45335f0a40a9d5d8b291708c496b4c20bef057315",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000703",
+            "authored_hash": "7b27b78cae08d0d9d90763c45335f0a40a9d5d8b291708c496b4c20bef057315",
+            "topic": "君もだよの省略された評価",
+            "purpose": "もが引き継ぐ内容と発話機能を文脈から補う",
+            "style": "友人の短い返事の確認",
+            "relationship": "友人同士",
+            "structure": "評価命題の反射と肯定/批判の向き",
+            "difficulty_basis": "も自体は褒め言葉でも非難でもなく、直前に省略内容がある。",
+            "author_self_check": "友人が怒っている程度や関係悪化を決めない。"
+          },
+          "after_hash": "b86c0b84f413bc26b428838ad78e6822d3ded65a225ac06d3de7d2da0e3e6b57"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000704",
+      "authored_hash": "7013139f4b65ec92869f7eec56a10d87a5971c315cf7eaf1dee19016d01f92d2",
+      "topic": "集計対象への包含と人数の計数",
+      "purpose": "数えるの補語による行為の違いを平易に説明する",
+      "style": "日本語の言換え相談",
+      "relationship": "説明者と学習者",
+      "structure": "集合への包含と集合の大きさ",
+      "difficulty_basis": "Aで入場料対象等を補わず、Bの対象も全来場者へ広げない。",
+      "author_self_check": "具体的な人数や人数制限を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000705",
+      "authored_hash": "f7486509f7d76dd7f2bc5477e697f767a7757fb4fa8db1a0e5b1d351f2d89183",
+      "topic": "自作の比喩の引用と説明",
+      "purpose": "後続のその一文を先行編集方針に結びつける",
+      "style": "短文の掲載準備",
+      "relationship": "自作文の作者と補助者",
+      "structure": "表記保持と意味保持の別",
+      "difficulty_basis": "引用は比喩を残し、説明は物理的に雨が人の仕事をしたとはしない。",
+      "author_self_check": "人物がなぜ留守かや建物の種類は追加しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: direct anaphora support difficulty / exact original quotation punctuation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000705",
+            "original_record_hash": "b158262aa4f920ad60e4f1a30ab33883688ae36c3875d75a3e41eefda3cac619",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "b158262aa4f920ad60e4f1a30ab33883688ae36c3875d75a3e41eefda3cac619",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000705",
+            "authored_hash": "b158262aa4f920ad60e4f1a30ab33883688ae36c3875d75a3e41eefda3cac619",
+            "topic": "自作の比喩の引用と説明",
+            "purpose": "後続のその一文を先行編集方針に結びつける",
+            "style": "短文の掲載準備",
+            "relationship": "自作文の作者と補助者",
+            "structure": "表記保持と意味保持の別",
+            "difficulty_basis": "引用は比喩を残し、説明は物理的に雨が人の仕事をしたとはしない。",
+            "author_self_check": "人物がなぜ留守かや建物の種類は追加しない。"
+          },
+          "after_hash": "f7486509f7d76dd7f2bc5477e697f767a7757fb4fa8db1a0e5b1d351f2d89183"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "230ed3fb6f8aaff8548592d5cf7807fc18871547ee4bc015aca84da9399fe72c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

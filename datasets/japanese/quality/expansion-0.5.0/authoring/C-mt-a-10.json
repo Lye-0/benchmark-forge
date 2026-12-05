@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-10",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000671",
+      "authored_hash": "175d80649b4fefe0e2ba83ff3ac57a62ef2ef2b8202b8988e769940051567012",
+      "topic": "公園照明の討論のまとめ",
+      "purpose": "立場の差と部分的接点を誇張せず報告",
+      "style": "中立的な短い記録",
+      "relationship": "討論記録の書き手と補助者",
+      "structure": "利点→懸念→代案→部分一致→時間保留→会の位置づけ→過剰下書き→新たな問い→全体まとめ",
+      "difficulty_basis": "最後に追加されたCの問いを以前の部分一致に吸収せず、発言者別の立場と会全体の決定権限を統合する。単に否定語を足すのでなく接点も残す。",
+      "author_self_check": "生態や照明工事の外部知識は不要。Cの問いを反対票として数えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000672",
+      "authored_hash": "5c0d875aa6d705b6c8257eedb7f8609aeeddb1fb87bba2c630bdba8ceb9d659a",
+      "topic": "転職の話を聞く返し",
+      "purpose": "情報質問から現在の語りを受ける相づちへ",
+      "style": "友人への普通体",
+      "relationship": "転職の話を聞く友人",
+      "structure": "質問相談→現在の話題→感情留保→質問過多の懸念→非質問の応答",
+      "difficulty_basis": "話題を新職へ先回りさせず、質問しない明示要求を満たす。共感のために悲しさを補う必要はない。",
+      "author_self_check": "この課題では反映型が自然な二例。異なる感情戦略を無理に作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000673",
+      "authored_hash": "ec38f43fff760a7261873bfbfcd84b8b174edba4e3e7ba76e5528af4b807a944",
+      "topic": "以前の先生への案内の返信",
+      "purpose": "親しみと将来の意思表明を分ける",
+      "style": "短い丁寧体",
+      "relationship": "元受講者から先生",
+      "structure": "案内→参加不明→過去謝意の範囲→再受講除外→懐かしさ",
+      "difficulty_basis": "既に述べた感情は利用できるが、過去の関係から将来の参加や再受講を推測しない。",
+      "author_self_check": "来場可否未定の明記は必須ではなく約束しないことが要件。"
+    },
+    {
+      "id": "ja-conversation-mt-000674",
+      "authored_hash": "511adf3ee331fec711ff190fbd9308461ac0ec573342055915437bcbf45dad64",
+      "topic": "古着を初めて着た気分",
+      "purpose": "物の履歴と本人の新しさを笑う",
+      "style": "軽い普通体",
+      "relationship": "服の雑談相手",
+      "structure": "新品かという問い→対象が服から本人へ→初日の再解釈",
+      "difficulty_basis": "新品という語が物の状態でなく本人の気分へ移る流れを追い、実際の使用歴を勝手に決めない。",
+      "author_self_check": "シャツの色や価格は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000675",
+      "authored_hash": "7f003fad8e3e3f371345b34421ba9e91cea880223fddfe32cda7c022b89dcc7e",
+      "topic": "用紙の訂正に使うペン",
+      "purpose": "削除後の書直しを訂正用途へ結びつける",
+      "style": "短い作業確認",
+      "relationship": "記入者と補助者",
+      "structure": "用途定義→消去手段→書直し色の照会",
+      "difficulty_basis": "消す手段という直近語に引かれず、書き直しの色を訂正の定義から回復する。",
+      "author_self_check": "実際の用紙の規則ではなく提示されたローカルルール。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f9d342694d58cfef29611112762539028332076033df7f360c18cbe61dae9112",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

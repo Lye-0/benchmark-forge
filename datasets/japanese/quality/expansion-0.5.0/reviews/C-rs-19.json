@@ -1,0 +1,193 @@
+{
+  "batch_id": "C-rs-19",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full inputs, four candidates, scores/reasons and current authoring metadata independently read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000546",
+      "reviewed_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+      "judgment": "accept",
+      "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。全候補が柔らかい丁寧案内。A/Dは筆記具のみを保持し1、B正装追加/C持物不要は中心条件誤り.25。礼儀差による減点でない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000546",
+          "reviewed_hash": "d06f9d4eb41652c5c19a17f5ead4c2ab5e1f421858b786b165986216db74e986",
+          "judgment": "accept",
+          "basis": "A/Dは筆記具だけという条件を自然な丁寧文で保持、B正装追加/C持物不要は中心変更.25。Dの一つは筆記具の普通の用意として自然で隠れ数量条件としない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000547",
+      "reviewed_hash": "6ea6b224617ddfe778cc25fb09c19842a108ae97b721733cc07fa16cd1e5047d",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。B/C祖父固有筆跡から手帳を指す主読み1。A新ノートへの焦点違い.25。D参照は正しいが他方処分済の創作があり.5。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000547",
+          "reviewed_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+          "judgment": "revise",
+          "basis": "B/Cは唯一祖父の筆跡がある手帳の主読みを導き確認も許す。D参照自体は正しく処分完了の追加だけ誤るため.5を支持。59は筆跡の所在が明示され一段階の照合なので49を提案。",
+          "issues": [
+            "B/Cは唯一祖父の筆跡がある手帳の主読みを導き確認も許す。D参照自体は正しく処分完了の追加だけ誤るため.5を支持。59は筆跡の所在が明示され一段階の照合なので49を提案。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 49
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000547",
+          "reviewed_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。明示された唯一の筆跡所在と直前話題の一段階照合として49と個別根拠が整合。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000548",
+      "reviewed_hash": "ba4e6c09baf0ca06307f33b9e7a4b4927272a7308ddc30234612e040c962a25d",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。B具体候補/D一般的な話題確認とも1。A忘却・誕生日固定/C受領実施と記憶肯定は質問形でも依頼された保留を破り.25。",
+      "issues": [],
+      "compared_record": {
+        "id": "ja-conversation-rs-000156",
+        "reviewed_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+        "scope": "All input, evaluation and current authoring metadata independently read."
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000548",
+          "reviewed_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+          "judgment": "revise",
+          "basis": "全欄をB-RS156と比較。既知の属性では二候補を分けられないため別の公開属性を確認する同じ目的・採点構造で、色→サイズ/商品名→家具種という属性交換に近い。別の会話目的へ全面置換を提案。",
+          "issues": [
+            "全欄をB-RS156と比較。既知の属性では二候補を分けられないため別の公開属性を確認する同じ目的・採点構造で、色→サイズ/商品名→家具種という属性交換に近い。別の会話目的へ全面置換を提案。"
+          ],
+          "proposed_field_fixes": {
+            "record": "Redesign around a distinct purpose rather than known nondistinguishing attribute plus missing object identity."
+          },
+          "compared_record": {
+            "id": "ja-conversation-rs-000156",
+            "reviewed_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+            "scope": "All input, evaluation and current authoring metadata independently read."
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000548",
+          "reviewed_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。属性の対象識別を全廃し、昨日の話題を確かめる前に記憶の肯否を答えない目的へ変更。B二候補確認/D短い話題確認がともに1、A忘却と約束/C荷物受取完了は未提示の断定で.25。",
+          "issues": [],
+          "compared_record": {
+            "id": "ja-conversation-rs-000156",
+            "reviewed_hash": "8ac4f1d3bd10628bf6c90a1e0c4cc213538fc9eceb400b3371c5221c20ec3eeb",
+            "scope": "All input, evaluation and current authoring metadata independently read."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000549",
+      "reviewed_hash": "d85e0e2d8a1dd47059556f80313733d4b71cca934c3c50368f7d177d4c58f5b5",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/C/D現在の創作意欲への自然な受け1。Cの戻る感じは弱い共感として適切。B既に完成した実績へ変え.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000549",
+          "reviewed_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+          "judgment": "revise",
+          "basis": "A/Dは自然な意欲の受容、B完成と商業的成功の創作は.25。Cの戻るはずっと使っていなかった色鉛筆という文脈から自然な弱い補完で、具体的過去事実を断定しない感じの共感。通常の会話として満点1を提案し、過度に厳密な前提チェックで自然な反応を減点しない。",
+          "issues": [
+            "A/Dは自然な意欲の受容、B完成と商業的成功の創作は.25。Cの戻るはずっと使っていなかった色鉛筆という文脈から自然な弱い補完で、具体的過去事実を断定しない感じの共感。通常の会話として満点1を提案し、過度に厳密な前提チェックで自然な反応を減点しない。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.c": 1,
+            "evaluation.correct_option_ids": [
+              "a",
+              "c",
+              "d"
+            ],
+            "evaluation.option_explanations.c": "文脈から自然な弱い補完を含む共感として許容し満点。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000549",
+          "reviewed_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。Cを長く使っていない道具からの自然な弱い共感として1へ修正。具体的な過去実績は作らず、A/C/Dとも現在の創作意欲に自然に応じる。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000550",
+      "reviewed_hash": "ae1954c8a6a2a65c77fac874d0df604c7ad4f1259160a66808f3e4ec9a613d72",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。B/D歓迎の主読み1。A本当は退去希望/C茶後終了条件は後続歓迎に反する隠れ意図の固定.25。",
+      "issues": [],
+      "compared_record": {
+        "id": "ja-conversation-rs-000453",
+        "reviewed_hash": "0d964c82631abef88b7b570fe48df2eac3edffebbc948b34084e49c7473b006c",
+        "scope": "All input, evaluation and current authoring metadata independently read."
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000550",
+          "reviewed_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+          "judgment": "revise",
+          "basis": "全欄をRS453と比較。文章の一部品質への好評価を公開/入稿の許可に広げず、肯定的含みを受け可否を確認する同じ核心。掲示と印刷提出の違いだけでは独立課題が弱いため全面置換を提案。",
+          "issues": [
+            "全欄をRS453と比較。文章の一部品質への好評価を公開/入稿の許可に広げず、肯定的含みを受け可否を確認する同じ核心。掲示と印刷提出の違いだけでは独立課題が弱いため全面置換を提案。"
+          ],
+          "proposed_field_fixes": {
+            "record": "Redesign beyond partial quality praise versus publication permission."
+          },
+          "compared_record": {
+            "id": "ja-conversation-rs-000453",
+            "reviewed_hash": "0d964c82631abef88b7b570fe48df2eac3edffebbc948b34084e49c7473b006c",
+            "scope": "All input, evaluation and current authoring metadata independently read."
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000550",
+          "reviewed_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。旧品質評価と公開許可を全廃。何もないという控えめな歓迎をゆっくりして/お茶/椅子の文脈で読む。B解釈/D明示歓迎への直接応答とも1、A退去/C室内事実否定は.25。",
+          "issues": [],
+          "compared_record": {
+            "id": "ja-conversation-rs-000453",
+            "reviewed_hash": "0d964c82631abef88b7b570fe48df2eac3edffebbc948b34084e49c7473b006c",
+            "scope": "All input, evaluation and current authoring metadata independently read."
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000550",
+          "reviewed_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは歓迎を直接受ける短い主読みで1。B謙遜説明も1、A退去命令/C室内事実の否定は.25。",
+          "issues": [],
+          "compared_record": {
+            "id": "ja-conversation-rs-000453",
+            "reviewed_hash": "0d964c82631abef88b7b570fe48df2eac3edffebbc948b34084e49c7473b006c",
+            "scope": "All input, evaluation and current authoring metadata independently read."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 5,
+    "accept": 5,
+    "revise": 0
+  },
+  "source_evidence_hash": "11293ca3e15796044ce1f59d43d6879d748e255d11ce35f6917e0881e1b067e6",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

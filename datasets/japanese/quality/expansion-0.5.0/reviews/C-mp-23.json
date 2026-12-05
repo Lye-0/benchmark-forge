@@ -1,0 +1,188 @@
+{
+  "batch_id": "C-mp-23",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 current full cases/references/contrasts/current metadata read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000586",
+      "reviewed_hash": "4fdff04eb3b5ddf1d8762d0f3a7a10aa63a300441b9fb7bd0b4f27f4ddfc02b6",
+      "judgment": "accept",
+      "basis": "録音範囲が増えても確認済みの内容は午後だけという主要記録方針が同じ。音がないことと歩行不存在も区別し、録音精度の事実を作らないsameを支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000587",
+      "reviewed_hash": "3bee4ed60abe0dfe325048afac7e863fcdf8d97b51cc31b72e4153aa6d2d024b",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。返信依頼の適用条件という目的に分類が整合し、無返信の現実の解釈は限定されている。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000587",
+          "reviewed_hash": "65462e903b49fb625aa4c26845ac27df78d5f768c067c3d1ee690b47952b09ef",
+          "judgment": "revise",
+          "basis": "返答を求める条件の肯否を保ち、無返信から現実の参加可否を確定しない参考は正確。ただ優先順位の比較がないのでpriorityを修正。",
+          "issues": [
+            "依頼の適用条件であり優先順位ではない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "subcategory_id",
+              "proposal": "implicit_request",
+              "reason": "依頼の適用条件であり優先順位ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000588",
+      "reviewed_hash": "acb8b00e19c42d27e3d56ecc83ce7d31e7e856c3c10c169a1db0aa57b1fa0d90",
+      "judgment": "accept",
+      "basis": "兄がの借り手明示と兄にの貸し手明示を区別。Bの妹借り手が自然な主読みでも代理返却を排さず、関係節の省略を過度に固定しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000589",
+      "reviewed_hash": "627af28b6e7ea867006734d316562f48e3546150d0a5c5f192f48dbf5b50289d",
+      "judgment": "accept",
+      "basis": "対面初回と交流初回を区別する異なる公開背景を読み、Aで初めましてを必ず失礼にせずBで話した経験を作らない。34の直接的な関係差に適合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000590",
+      "reviewed_hash": "78c3a3954f41ee5d55b9926433c70bcff276b8de85158efb8a33b98a751009f0",
+      "judgment": "accept",
+      "basis": "できるかとどうすればできるかは実行志向が異なり、共通未確約のみでsameにしない設計は妥当。Bの自然な前向きさもAの検討の余地も保つ。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000591",
+      "reviewed_hash": "4bb2056e1f768be4bb8cdf177c54dba4c03b16abb893f1dbe8c793a51bc0bfb2",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。おいでをお待ちしていますという自然な個人宛表現になり、父が訪問するAとの方向差と待機場所未知を保持する。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000591",
+          "reviewed_hash": "a0a14d1fabf7da91d7bb630bd818fd1e52e77e6bad1b6adb76265b58769536ba",
+          "judgment": "revise",
+          "basis": "父の訪問と待機の行為差、Bの待機場所未知は正確。Bのそちらをお待ちは人を指す読みが可能なものの、単独の知人宛では不自然さが目立つ。意味を変えず来訪を待つ自然な候補へ整える必要がある。",
+          "issues": [
+            "そちらをお待ちしていますはこの知人一人への文としてぎこちない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[1].messages[0].content and aligned metadata",
+              "proposal": "「父がおいでをお待ちしています」等、相手の来訪を待つ自然な表現へ。自宅という場所は引き続き補わない。",
+              "reason": "そちらをお待ちしていますはこの知人一人への文としてぎこちない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000592",
+      "reviewed_hash": "6d75a77353cd9a63400071b05a205810c7e61f633dad53d0ed5cb05cb385ea16",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。比喩分類と40の根拠は、旅行記の位置によらず小さな冒険の主意味が保たれる設計に整合。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000592",
+          "reviewed_hash": "48a8acc750bc64cb9999f52524badc3f71e1b5bede9ef8b0c8569bbc60bab5a0",
+          "judgment": "revise",
+          "basis": "見出しと感想でも冒険の比喩的主意味は保たれ、危険な事件を強制しないsameを支持。ただ参照対象の解決でなく比喩の語義安定性なので分類と55の難度を再考。",
+          "issues": [
+            "参照先でなく同じ比喩の語義安定性を扱う。",
+            "旅行記という共通の比喩文脈が直接与えられる。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "category_id/subcategory_id",
+              "proposal": "idioms_and_figurative_language/metaphor",
+              "reason": "参照先でなく同じ比喩の語義安定性を扱う。"
+            },
+            {
+              "field": "target_difficulty",
+              "proposal": 40,
+              "reason": "旅行記という共通の比喩文脈が直接与えられる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000593",
+      "reviewed_hash": "d14ae6b69265438aa60fa2254763823807bfca54812e9d85bac3af7c927205e2",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。直接示される二品とassistantの支援を明記する44へ整合し、参照集合の違いを保つ。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000593",
+          "reviewed_hash": "f2be08bd2e07d6b118072fc33138bf6bc2f54c87da586d21c4f015606c96d9fb",
+          "judgment": "revise",
+          "basis": "直前に選んだ二品を指す主読みを両全文で確認。全四種へ広げず、どちらの軸かも明示されassistantが手掛かりを教えるため58は高め。",
+          "issues": [
+            "直前の二品が明示されassistantもその参照を促す。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 44,
+              "reason": "直前の二品が明示されassistantもその参照を促す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000594",
+      "reviewed_hash": "744cb96a0c364b7429839bc43e82e39126f9461b31a7c27b0ae53d3376655225",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。直前の相談による評価の基準・参照を読むcontext/reference分類へ適合。分量充足と説明目的の充足を完全網羅に広げない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000594",
+          "reviewed_hash": "c0979a5532fbe47afa0eedbe99460e05e4a7543c9a8f7a887a23cf6b4b21566a",
+          "judgment": "revise",
+          "basis": "十分の基準を分量と伝わりやすさで区別し、Bも完全網羅の保証まで広げない。評価の焦点を読む問題で優先順位ではなくcontext referenceが適合。",
+          "issues": [
+            "優先順位でなく十分という評価の対象と基準を直前文脈から読む。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "category_id/subcategory_id",
+              "proposal": "context_understanding/reference",
+              "reason": "優先順位でなく十分という評価の対象と基準を直前文脈から読む。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000595",
+      "reviewed_hash": "261701df6b85e7fafeeb9df0e87747128254bc265f1aecb05f63c791c6db70a2",
+      "judgment": "accept",
+      "basis": "再会/別れの場面でも胸がいっぱいの強い感情という主要意味は同じで、喜び/悲しみだけに固定しない。満腹への誤読を退けつつ身体症状を診断しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "7b1c481e812204f3d184828350866a46a4c0e90350108c33cf9f92810e5a959e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

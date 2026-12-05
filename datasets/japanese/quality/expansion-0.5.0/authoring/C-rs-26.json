@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-26",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000586",
+      "authored_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+      "topic": "費用面には一理あるという返事",
+      "purpose": "理由の一部の承認を全面賛成や全面拒否に変えない",
+      "style": "同僚の返事の受け止め相談",
+      "relationship": "案を相談する同僚同士",
+      "structure": "費用面の理由と案全体の決定の範囲差",
+      "difficulty_basis": "費用面という範囲と未聴取の事項が明示され、一理あるの承認の強さを読む42。長い留保のAだけでなくDの主読みも満点。",
+      "author_self_check": "同僚が実際に案全体に賛成していないと内心を確定せず、発言から言える範囲を採点する。四候補とも返事の意味の説明。"
+    },
+    {
+      "id": "ja-conversation-rs-000587",
+      "authored_hash": "e97bedb5abe8dd306f8e72a553099db1f6c55f0c0ea6fe535184a161694f5084",
+      "topic": "頭で分かることと腹落ちの違い",
+      "purpose": "理解と納得の段階差を平易に説明する",
+      "style": "友人の言葉の意味説明",
+      "relationship": "説明を聞いた友人について話す人",
+      "structure": "認知的な理解と実感を伴う納得",
+      "difficulty_basis": "二つの語の対比が公開されるが、未納得を誤りの確信や実行順の迷いに限定しない語義理解が要る38。",
+      "author_self_check": "身体症状のような露骨な字義誤読を誤答にせず、いずれも認知や行動の自然な状態説明として比較する。 Cは理解の周辺一致だけで主な未納得の改変を軽く扱わず、Dと同様.25とする。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer full review: central non-conviction replaced by action-order uncertainty in C merits .25",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000587",
+            "original_record_hash": "f8153b866a66eca663700f53c2199e392b38278a0717e6844245899f96db6fe6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000587",
+            "authored_hash": "f8153b866a66eca663700f53c2199e392b38278a0717e6844245899f96db6fe6",
+            "topic": "頭で分かることと腹落ちの違い",
+            "purpose": "理解と納得の段階差を平易に説明する",
+            "style": "友人の言葉の意味説明",
+            "relationship": "説明を聞いた友人について話す人",
+            "structure": "認知的な理解と実感を伴う納得",
+            "difficulty_basis": "二つの語の対比が公開されるが、未納得を誤りの確信や実行順の迷いに限定しない語義理解が要る38。",
+            "author_self_check": "身体症状のような露骨な字義誤読を誤答にせず、いずれも認知や行動の自然な状態説明として比較する。"
+          },
+          "before_hash": "f8153b866a66eca663700f53c2199e392b38278a0717e6844245899f96db6fe6",
+          "after_hash": "e97bedb5abe8dd306f8e72a553099db1f6c55f0c0ea6fe535184a161694f5084"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000588",
+      "authored_hash": "0ad5a157edabffb01ca3692b85ae30b49264e22d2b9b960456e4980d1742f6f8",
+      "topic": "聞く側から話す側へ移りたい希望",
+      "purpose": "会話の役割を本人の希望に沿って切り替える",
+      "style": "くだけた会話の受け渡し",
+      "relationship": "会話相手",
+      "structure": "誰が話し誰が聞くかの交替",
+      "difficulty_basis": "話す側になりたい希望が明示される単純な応答27。質問の有無より誰が話す番になるかを比べる。",
+      "author_self_check": "具体的な話題や悩みを推測せず、本人に選択の余地を残す。A/Dの異なる促しをともに満点。"
+    },
+    {
+      "id": "ja-conversation-rs-000589",
+      "authored_hash": "4b9ed083bb5f92d59b3bd4ca69c28e4f3c1e7db18c8b260fb5a8acb2aeb5357a",
+      "topic": "食べた後で来た配達完了の通知",
+      "purpose": "出来事と通知の順序の可笑しさに応じる",
+      "style": "笑いを含む短い相づち",
+      "relationship": "雑談相手",
+      "structure": "実物到着・試食・通知の順序",
+      "difficulty_basis": "三つの順序が本人の文に明示される。全候補同じ軽い調子で、通知と実物を取り違えない28。",
+      "author_self_check": "配送会社の障害や遅延原因を創作しない。全候補に笑があり、表面記号だけで選べない。"
+    },
+    {
+      "id": "ja-conversation-rs-000590",
+      "authored_hash": "3b7a1e760d14d2a7c9f1cd65ccfc486c16c51f336dea078829a86ebf5a9b6396",
+      "topic": "二つ質問してよいかを尋ねる会話開始",
+      "purpose": "質問数と順番を区別して発話を受け入れる",
+      "style": "短い会話の入口",
+      "relationship": "初めて質問を切り出す相手",
+      "structure": "二つとも受けることと一つずつ聞くことの両立",
+      "difficulty_basis": "内容未提示の開始であり推測は不要。一つずつという順序指定を一つだけという数量制限と区別する低難度19。",
+      "author_self_check": "Bを質問で返しているというだけで減点しない。未公開の質問内容に応答したことにはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4e657a407b6e89380e53b00948b4990256a3365767255dae041a66b1156c431d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

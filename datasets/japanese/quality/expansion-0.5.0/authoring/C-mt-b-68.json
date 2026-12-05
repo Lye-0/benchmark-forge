@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-68",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001426",
+      "authored_hash": "cbc46442892e01713298cc5a7d6e0fd463f35ad12729bd363ae5df8fd3f7089d",
+      "topic": "古本の線の作者と理由を留保する感想",
+      "purpose": "他者の心情を確定せず読む痕跡との出会いを表す",
+      "style": "写真に添える二文の普通体",
+      "relationship": "古本を読んだ本人",
+      "structure": "線の推測→出所未知→自分の好み→線の理由複数→作者の署名ではない→発見場面→苦情不要→消去不要→感想",
+      "difficulty_basis": "未知の書込みの由来と本人の確かな感想を分ける。最後までに方針は明示済みなので、それを過剰断定なしの二文へ整える負荷。",
+      "author_self_check": "誰かが読んだ気配は本人の印象であり、本の実来歴の証明として採点しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001427",
+      "authored_hash": "7637b514280d1915927c86f1322d144d860b48ea6021469c9ebbaefea2a3ab45",
+      "topic": "玄関の内外を実行済みと混ぜず伝える",
+      "purpose": "待機場所だけを指定し戻る動作を補わない",
+      "style": "家族へ声をかける一文",
+      "relationship": "荷物を持って下りる本人",
+      "structure": "待機場所の誤読→内側→靴は既済→天候理由なし→外出不明→声かけ",
+      "difficulty_basis": "明示された待機場所を保ち、相手が既に外へ出たことを前提にしない短い生成。",
+      "author_self_check": "家の階数や荷物の種類は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001428",
+      "authored_hash": "fd327a72c412316bdcf2f57cc98a126e8f3cee6b003b40e50907d5d1dcfbe8ac",
+      "topic": "電話で変わらないと指された笑う前の癖",
+      "purpose": "抽象的な変化評価を後続の具体対象に戻す",
+      "style": "友人への軽い普通体",
+      "relationship": "久しぶりに電話した本人",
+      "structure": "変化対象の疑問→具体的癖→記憶の細かさ→嫌悪でない→返事",
+      "difficulty_basis": "後続の具体対象へ解釈を更新し、返しの対称性のために相手の外見まで作らない。",
+      "author_self_check": "本人が普段癖を意識していなかったという強い事実は参考で追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001429",
+      "authored_hash": "75061c02f4e2a677a8e5e8886cc1360e0fa8a91384ce508bf46f8477f1d0b0b9",
+      "topic": "ふたの開封成績だけの朝の良さ",
+      "purpose": "小さな成功を一日の予言にしない",
+      "style": "軽い普通体",
+      "relationship": "朝の小話の相手",
+      "structure": "開封成功→気分の整い→運勢ではない限定",
+      "difficulty_basis": "公開された小さな達成に合う反応で、後続の出来事を保証しない。",
+      "author_self_check": "食べた味の評価は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001430",
+      "authored_hash": "6a41827fd0c06e821d940934c29b5b805f2d489d242c07a3b90bc5f9ef2debc0",
+      "topic": "配信質問の時点を分散し必須件数にしない",
+      "purpose": "来た質問から一つと必ず一問を区別する",
+      "style": "視聴者への簡潔な敬体",
+      "relationship": "配信の進行を直す担当者",
+      "structure": "最後の一括→各区切り→総時間不変→質問なし可→他部分固定→二文",
+      "difficulty_basis": "時点の更新と条件付き件数を保持し、来ない質問を作る運用や全件回答へ広げない。",
+      "author_self_check": "一話題ごとの具体時間は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001429",
+      "before_hash": "7c478b1998fa6d4742b1effc75c431a024474c30a379f311d1aa747d7a64efe1",
+      "after_hash": "75061c02f4e2a677a8e5e8886cc1360e0fa8a91384ce508bf46f8477f1d0b0b9",
+      "reason": "独立peer指摘に従い、過去の朝の話を当日と確定させる今日を一日に置換。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "89728a7628a0794f158de8cf2312f1ae115de4ef24348fb84fb54894822d4ade",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

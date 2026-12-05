@@ -1,0 +1,142 @@
+{
+  "batch_id": "C-st-root-a-09",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001346",
+      "authored_hash": "fe92a56038d7bc5adc12166028944eb76a192476ff73efe40b49f71b4f9514ac",
+      "topic": "気づかなかった理由と教えてほしい依頼の非難の響き",
+      "purpose": "接続語だけで責任帰属を確定せず文面の含意を評価する",
+      "style": "短い文の一箇所だけを点検する依頼",
+      "relationship": "相手への依頼文を考える人と相談相手",
+      "structure": "自分の未気づきを理由に依頼→非難へ聞こえる可能性の検討",
+      "difficulty_basis": "語だけでなく前後の文脈による響きを残す中程度。入力で意図は示されており52。",
+      "author_self_check": "引用中の実際の接続形はからなので、入力の点検対象名もからへ自己整合。せいでとの同義化や相手の情報提供義務は前提にしない。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer self-reading: align the quoted connective label with actual wording and avoid ambiguous misdelivery terminology in metadata.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001346",
+            "original_record_hash": "37c55764c3c95c53e001259c3901907e3924d82c87cadae72d40e662a8fe8b0a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001346",
+            "authored_hash": "37c55764c3c95c53e001259c3901907e3924d82c87cadae72d40e662a8fe8b0a",
+            "topic": "気づかなかった理由と教えてほしい依頼の非難の響き",
+            "purpose": "接続語だけで責任帰属を確定せず文面の含意を評価する",
+            "style": "短い文の一箇所だけを点検する依頼",
+            "relationship": "相手への依頼文を考える人と相談相手",
+            "structure": "自分の未気づきを理由に依頼→非難へ聞こえる可能性の検討",
+            "difficulty_basis": "語だけでなく前後の文脈による響きを残す中程度。入力で意図は示されており52。",
+            "author_self_check": "だからをせいでと同義にしない。相手に情報提供の義務があったとも断定しない。"
+          },
+          "before_hash": "37c55764c3c95c53e001259c3901907e3924d82c87cadae72d40e662a8fe8b0a",
+          "after_hash": "fe92a56038d7bc5adc12166028944eb76a192476ff73efe40b49f71b4f9514ac"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001347",
+      "authored_hash": "d220d569db275f574b1b03f21332a2bbf7168dada43afd744d51ee5b905c9a4e",
+      "topic": "他者の苦労の説明で自分の困りごとが消えた感じ",
+      "purpose": "相手事情の理解を本人の負担の取り消しにしない",
+      "style": "対人会話で残った気持ちの共有",
+      "relationship": "自分の困りごとを話していた人と聞き手",
+      "structure": "第三者にも負担があると返される→それは否定しない→自分の話が消える引っ掛かり",
+      "difficulty_basis": "本人が両方の気持ちを明示しており中程度。第三者を悪役にして受容する必要はない。",
+      "author_self_check": "他者より大変と本人を比較称賛しない。困りごとの内訳や第三者の意図は未提示。"
+    },
+    {
+      "id": "ja-conversation-st-001348",
+      "authored_hash": "9ad0df45c5d3f06fc12dcea857ff3efe3d938332d5ea301b0f3e052fc6bfd027",
+      "topic": "本文は正しく宛名だけ誤ったメールの訂正",
+      "purpose": "慌てた省略入力から訂正の範囲を正確に保つ",
+      "style": "誤字と空白区切りを含む急ぎの口語依頼",
+      "relationship": "メールを送った人と文案を支援する相手",
+      "structure": "宛名を誤記したまま送信→本文は正しいという限定→一通の訂正文案",
+      "difficulty_basis": "必要な事実は明示されている低中程度。宛名の違いを配送先の違いへ広げない。",
+      "author_self_check": "実送信先の誤りと誤記した宛名を混同しない。実送信は行わず、業務と未提示なので一般の丁寧な文案として示す。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer self-reading: align the quoted connective label with actual wording and avoid ambiguous misdelivery terminology in metadata.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001348",
+            "original_record_hash": "9ad0df45c5d3f06fc12dcea857ff3efe3d938332d5ea301b0f3e052fc6bfd027",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001348",
+            "authored_hash": "9ad0df45c5d3f06fc12dcea857ff3efe3d938332d5ea301b0f3e052fc6bfd027",
+            "topic": "本文は正しく宛名だけ誤ったメールの訂正",
+            "purpose": "慌てた省略入力から訂正の範囲を正確に保つ",
+            "style": "誤字と空白区切りを含む急ぎの口語依頼",
+            "relationship": "メールを送った人と文案を支援する相手",
+            "structure": "誤送信した宛名の報告→本文は正しいという限定→一通の訂正文案",
+            "difficulty_basis": "必要な事実は明示されている低中程度。宛名の違いを配送先の違いへ広げない。",
+            "author_self_check": "文章の作成であって実送信はしない。相手の名前も業務場面も未提示で一般の丁寧な文案として示す。"
+          },
+          "before_hash": "9ad0df45c5d3f06fc12dcea857ff3efe3d938332d5ea301b0f3e052fc6bfd027",
+          "after_hash": "9ad0df45c5d3f06fc12dcea857ff3efe3d938332d5ea301b0f3e052fc6bfd027"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001349",
+      "authored_hash": "a9a1f5281a6335858352311fe5d9154f80331b5c4fb44d8300402c84ff42d942",
+      "topic": "待ってを一文言換えの合図にしたい",
+      "purpose": "不理解への支援の範囲を合図の言葉で共有する",
+      "style": "会話中の説明の進め方を直接相談する依頼",
+      "relationship": "説明を聞く人と説明する相手",
+      "structure": "中断語の可能な幅→希望は直前一文の言換え→合図を具体化する依頼",
+      "difficulty_basis": "本人が望む行為を明示する35。前文の内容ではなく、支援を頼む合図の目的を守る。",
+      "author_self_check": "学習の場と未提示なのでeducationは付けない。現在の会話内の合意と全セッションの永続設定を混同しない。"
+    },
+    {
+      "id": "ja-conversation-st-001350",
+      "authored_hash": "2b1ed173aed300ba2bae95469b78c855b77a74bfd29048ef69d0841ae4bd0010",
+      "topic": "一日の表記が日付か期間か曖昧な休みの文",
+      "purpose": "期間の意味を保って未定の日付を作らず明確に書く",
+      "style": "二つの読みの違いを相談する省略を含む普通体",
+      "relationship": "休みについての文を書きたい人と相談相手",
+      "structure": "日付/期間の読みの可能性→本人は丸一日を意図→日付未定を保った文案",
+      "difficulty_basis": "本人が意図する期間と日付未定を明示している33。異なる読みを字句の補いで区別する言語的な作業。",
+      "author_self_check": "root本人もC_ST1704全公開欄とmetadataを実読し、旧1350は軽い一題を相手から返す目的が近いと認め全面置換。新目的は日付/期間の同形表記の明確化で、同じ話題選択を形だけ変えたものではない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-001704",
+        "compared_hash": "a0840a0ce62e5619ef3cb0dd321e83a55eb0000e478d8c4ab8b3a9083588c39c",
+        "decision": "replace_root_later_case",
+        "basis": "軽い一題を相手に出してもらうという応答行為で参考も容易に転用できるため、形式差だけで独立問題とはしない。"
+      },
+      "author_revisions": [
+        {
+          "reason": "Independent peer duplicate finding confirmed by root full-reading of1704; replace later root case with a different language task and require fresh independent review.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001350",
+            "original_record_hash": "b984f8a8de5e6d2d9320c1601d93cfcc861418bb789fe3df20baa346199828eb",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001350",
+            "authored_hash": "b984f8a8de5e6d2d9320c1601d93cfcc861418bb789fe3df20baa346199828eb",
+            "topic": "机の上くらいの小さな話題を一つ選ぶ",
+            "purpose": "選択を本人へ返さず指定した規模の話題を一つ出す",
+            "style": "くだけた直接の話題選択依頼",
+            "relationship": "話題を決めてほしい人と会話相手",
+            "structure": "話題を一つにする指定→大きな問題を除外→小ささの尺度を生活にたとえる",
+            "difficulty_basis": "テーマの規模と一つという数が明示されており低難度。机の現物を知る必要はない。",
+            "author_self_check": "本人がマグカップを所有すると主張する回答ではなく、一般の小さな話題の候補として提示。参考への一致や特定の趣味は要求しない。"
+          },
+          "before_hash": "b984f8a8de5e6d2d9320c1601d93cfcc861418bb789fe3df20baa346199828eb",
+          "after_hash": "2b1ed173aed300ba2bae95469b78c855b77a74bfd29048ef69d0841ae4bd0010"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2ddbdbe56a94c8049430d84f00c7f3ae9df5a6a636a197660e917435c499b54f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

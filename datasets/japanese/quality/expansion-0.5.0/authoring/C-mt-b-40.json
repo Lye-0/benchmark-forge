@@ -1,0 +1,122 @@
+{
+  "batch_id": "C-mt-b-40",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001276",
+      "authored_hash": "f38286d8031dc7ea99e781738f41a3321b8f39c05cd0fbf45d925e6ccd16e1cb",
+      "topic": "閉店後も残る建物の道案内",
+      "purpose": "旧知の呼称を現在の観察可能な目印へ変える",
+      "style": "道案内の一文",
+      "relationship": "初めて来る友人へ案内する人",
+      "structure": "古い目印→建物は残る→新店→過去知識不要→左折と目的地の分離→一文",
+      "difficulty_basis": "店の閉鎖と建物の消失を混同せず、現在の目印だけで必要な操作を伝える。",
+      "author_self_check": "実在の住所や会場経路を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001277",
+      "authored_hash": "0794de8df106e622abd82946f8c51201afd124f7388471a220c16e291954c474",
+      "topic": "服の借り主と返却の代行者",
+      "purpose": "連体節内外の主体を明示して区別",
+      "style": "出来事の説明一文",
+      "relationship": "家族の用事を説明する人",
+      "structure": "通常読み→代理返却の実情→友人関係→一文",
+      "difficulty_basis": "貸借の主体と返却行為の主体を混ぜず、友人が誰との関係かも保つ。",
+      "author_self_check": "着用や汚れの事実を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001278",
+      "authored_hash": "af94192b25d1e1c394532632ab4390aa3163532cca540229dc0a00eaa64eef41",
+      "topic": "白紙の次月を開く感覚",
+      "purpose": "予定と月の意識を混同せず比喩へ応じる",
+      "style": "軽い普通体",
+      "relationship": "予定表を見た人の話の相手",
+      "structure": "未記入→気分の先行→未来受領の比喩",
+      "difficulty_basis": "カレンダーの空白を保ち、忙しさの感覚を確定予定へ変えない。",
+      "author_self_check": "予定管理の代行依頼ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001279",
+      "authored_hash": "fd995ac5c867599665de44515011f219fbddcd5ed114d4cab0a2481b9c28e53f",
+      "topic": "習得のための手伝い辞退",
+      "purpose": "協力拒絶と相手の評価を切り離す",
+      "style": "同僚への丁寧な短文",
+      "relationship": "作業を覚える人と申し出た同僚",
+      "structure": "協力の提案→自力の目的→不信ではない→相談余地→穏やかな辞退",
+      "difficulty_basis": "自分で行う理由を相手への不満へ変えず、今回の範囲を保つ。",
+      "author_self_check": "必ず後で手伝ってもらうとは約束しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001280",
+      "authored_hash": "1133c97c9abfa99460820c8d23c88d36028bf458a8d162a0afbbf4b69af3209d",
+      "topic": "自己紹介の後に残った余裕",
+      "purpose": "成果の対象を周囲の評価でなく本人の会話継続へ置く",
+      "style": "穏やかな普通体",
+      "relationship": "経験の小さな変化を話す人",
+      "structure": "苦手の背景→終えた感覚→外部評価なし→相手への注意→共有の目的",
+      "difficulty_basis": "成功を喝采や将来の克服へ強めず、本人が示した具体的変化を受ける。",
+      "author_self_check": "診断や治療の判断はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001281",
+      "authored_hash": "e5b8dcd985f2a1ffc6c12890ea4ad3524a09505b6a8bd9adb832d8273e22957c",
+      "topic": "カード種別と表裏の独立",
+      "purpose": "場面の印と内容の位置を分けて答える",
+      "style": "面だけの短答",
+      "relationship": "練習カードを持つ人",
+      "structure": "面と形の二軸→本番も同じ面→今の目的→面照会",
+      "difficulty_basis": "丸いという種類に惑わされず答えの所在を回復する。",
+      "author_self_check": "試験中の不正行為ではなく答えを見る許可が明示された練習。"
+    },
+    {
+      "id": "ja-conversation-mt-001282",
+      "authored_hash": "5939d5e74a01361766ed076cc325f0297b5bfbae44ba5679ce5e2c19e2854acb",
+      "topic": "注意色と操作の順序",
+      "purpose": "警告を全面禁止とせず条件付き操作にする",
+      "style": "説明書の一文",
+      "relationship": "利用手順を編集する人",
+      "structure": "色の誤解→操作対象限定→順序明示→全面禁止回避→一文",
+      "difficulty_basis": "注意を禁止に一般化せず、必要な前提条件と後続操作を短く結ぶ。",
+      "author_self_check": "実ファイルを削除する依頼ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001283",
+      "authored_hash": "a4d37eb5cfaacffd5a6eecf706eff26956372711cc257fd53aa123fd90964c46",
+      "topic": "ちょうどよかったの後続依頼",
+      "purpose": "含意が解けた後に実行前の具体確認へ進む",
+      "style": "友人への短い普通体",
+      "relationship": "手を貸せる来訪者",
+      "structure": "褒め言葉の予想→後続の依頼→意味解決→応諾と側の質問",
+      "difficulty_basis": "辞書的説明を続けず、本人の実際の次の発話目的へ移る。",
+      "author_self_check": "棚の重量や家具移動の安全条件を勝手に保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001284",
+      "authored_hash": "fcbe29a4a168f4296cfc0dc901a9ff40e5cc17cab0771c9c5f8c5acc1162a823",
+      "topic": "パン選び前の視察",
+      "purpose": "未決の選択を仕事の分業に見立てて共有",
+      "style": "気軽な普通体",
+      "relationship": "買物中の小話の聞き手",
+      "structure": "選択の迷い→空の一周→視察と購入の比喩",
+      "difficulty_basis": "一周したことを購入や退店の完了へ変えない。",
+      "author_self_check": "店の品揃えや本人の好みを作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001285",
+      "authored_hash": "1225a558961a709fc695e0d9a9f8e59f70ef585f3ffdda30d552d83ec99cdbea",
+      "topic": "講演メモの自分の疑問欄",
+      "purpose": "情報の再整理から欄の命名へ依頼範囲を絞る",
+      "style": "短い欄名",
+      "relationship": "講演を聞いてメモする人",
+      "structure": "順序記録の問題→左右の機能→左完成→解答不要→右欄名",
+      "difficulty_basis": "疑問があることを講演の誤りの確定へ変えず、名前だけという出力単位を守る。",
+      "author_self_check": "講演の内容や疑問の答えは未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "dcb015bef3dda9d6bc1006ebf3acf311834a4244b45ca8c8b011a22d0109e8ce",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

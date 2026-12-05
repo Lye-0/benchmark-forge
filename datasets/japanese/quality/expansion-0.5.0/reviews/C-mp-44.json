@@ -1,0 +1,68 @@
+{
+  "batch_id": "C-mp-44",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000731",
+      "reviewed_hash": "43c75a24e9a6338a1fc5368dd79851e9e2cb94398759df1487d367a92e538e5e",
+      "judgment": "accept",
+      "basis": "余談/本題という発表者の位置付けを要約焦点に反映。余談の無価値化や省略必須を作らず、工場内容も補わない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000732",
+      "reviewed_hash": "c2ac5836c7944c5a54d6bf646060b31c3d5786c1db621a8403832458b78f651a",
+      "judgment": "accept",
+      "basis": "ありがちの頻度と起こり得る可能性を分け、具体割合・免責・対処不要を足さない。語義差を述べる参考が適切。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000733",
+      "reviewed_hash": "065c430655bcf3ed9731f90c897ee9b2f189dd97d0b918e852f8a65f3b100b93",
+      "judgment": "accept",
+      "basis": "活発な会話と急な展開を区別し、弾むから話題不変、飛ぶから退屈という逆方向の余分な結論を作らない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000734",
+      "reviewed_hash": "304a058e030aacd0d981b99bb26eaa57928b6dde1b3f335753f22184805b367c",
+      "judgment": "accept",
+      "basis": "距離の遠さ/近すぎる評価を主観的印象に保ち、相手の嫌悪や礼儀違反を客観的事実にしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000735",
+      "reviewed_hash": "c59d9207f2dd4d67247b216b4021b9aac41ce4e0d01f122b94c955e18b50c2c8",
+      "judgment": "accept",
+      "basis": "両全文再読。飲み物は各自持参という参考は元文より実際に短く、各人が自分の分を用意する分配を保持する。各自/それぞれの同意図も妥当。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000735",
+          "reviewed_hash": "3dd22103b689ac6836ec24ec0ced04e167383cf286f513903a042fd38ec7f53d",
+          "judgment": "revise",
+          "basis": "分配のsameと必要内容は妥当。ただし参考は元文からお/ごを削りで/してを追加しており、実際には短縮になっていない。短くしてという明示依頼に合う簡潔な案内へ。",
+          "issues": [
+            "分配のsameと必要内容は妥当。ただし参考は元文からお/ごを削りで/してを追加しており、実際には短縮になっていない。短くしてという明示依頼に合う簡潔な案内へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[*].reference_answers[0]",
+              "value": "飲み物は各自持参。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "73a54d05901f2389f9e71656c4d02e61763c1ffcb69f0b0a30b0a061ee088c22",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,660 @@
+{
+  "batch_id": "C-rs-01",
+  "reviewer": "audit_mp (independent AI)",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All25 current full inputs, four options, scores, explanations and all current authoring metadata actually read. No corpus writes.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000301",
+      "reviewed_hash": "3fc6f2152d389c66b8d60c08ca77dcfa1937389c53e85f4e34fba1704aa10d44",
+      "judgment": "accept",
+      "basis": "修正後全入力・四候補・全理由・現在metaを再読。Cの未送信/安堵の保持を認め、具体的キー経路だけの推測を.75とする修正を確認。Bの送信済み反転とは明確に分ける。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000301",
+          "reviewed_hash": "4d19606123f15ff4b18bbed35a946ba2c787393d6eae764756f3da02c8fc05c4",
+          "judgment": "accept",
+          "basis": "タオルの感覚をBが想像、Cが軽い好反応で受け、原因や処置を作らない。二満点は自然な別方針を許容している。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000301",
+          "reviewed_hash": "7a4f078142bc6404180fe89950469faa022169bd5670ffa60758b5ea2b30781e",
+          "judgment": "revise",
+          "basis": "全面置換後の全入力・候補・配点理由・現在metaを全文再読。A/Dは送信未遂の笑いを受け、Bは完了を反転。Cも未送信と安堵の中心を正しく保ち、送信ボタン未押下という経路特定は周辺的な推測にとどまるため.5の明確な不足より.75の軽微な不足が妥当。",
+          "issues": [
+            "Cは主要な未送信/安堵を保持し、経路の軽微な推測を.5に下げる重みが大きい。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed": 0.75
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed": "未送信と安堵という中心は自然に保持するが、送信ボタンを踏まれなかったという具体的な経路は未確認。周辺的な推測の軽微な不足として評価する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000302",
+      "reviewed_hash": "f1b8f290e4b837ca32aee4c5289f5b7c99f88b6d90cf83b9eed9f29bcb35ae63",
+      "judgment": "accept",
+      "basis": "できる方を先にという編集をAが実行し、店内禁止も保つ。Bは順序未変更、Cは規則変更、Dは文案未実行で明確な部分差。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000303",
+      "reviewed_hash": "94e700ae58301177fc154b5c57e7433564e081561f6ca68e9a1fe4997576cfdc",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは未聞と決定不存在を区別し、Cの認識という前置きでも信念内容の増幅が残る。Bは沈黙を証拠として質問の中心である不存在を確認済みへ変える重大な誤りで.5は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "evaluation.option_scores.b": 0.25,
+        "evaluation.option_explanations.b": "決裁者の沈黙を決定不存在の確認へ変え、未聞と不存在を分ける中心条件に反する。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000303",
+          "reviewed_hash": "edcd79c3b1ef3d563f299f2df57cdeffa4a50451d36a3700445ad758a983bf19",
+          "judgment": "revise",
+          "basis": "Aは未聞と決定不存在を区別し、Cの認識という前置きでも信念内容の増幅が残る。Bは沈黙を証拠として質問の中心である不存在を確認済みへ変える重大な誤りで.5は高い。",
+          "issues": [
+            "Aは未聞と決定不存在を区別し、Cの認識という前置きでも信念内容の増幅が残る。Bは沈黙を証拠として質問の中心である不存在を確認済みへ変える重大な誤りで.5は高い。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.b": 0.25,
+            "evaluation.option_explanations.b": "決裁者の沈黙を決定不存在の確認へ変え、未聞と不存在を分ける中心条件に反する。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000304",
+      "reviewed_hash": "78eb5193198918886df508215ee121ce7e5bfdd2479cfbc0ec54da99ff5bc6b8",
+      "judgment": "accept",
+      "basis": "修正後の全入力・四候補・全配点理由・現在メタデータを独立全文再読。Bの自然な安心させる方針を1点で認め、Cの感情反映だけを唯一解にしない。A虚偽感想とD友人の期待創作との差も維持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000304",
+          "reviewed_hash": "471053b02e645bb295f5a5d04f023ee151b24d4774927c063ccf9edaa7af3313",
+          "judgment": "revise",
+          "basis": "Cは友人への配慮と本との相性を分ける。ただBの感想を求められていないは、公開された急かしていないとは異なる。Bを急かされていないへ直し、感情打消しだけを比較する方が公平。",
+          "issues": [
+            "Cは友人への配慮と本との相性を分ける。ただBの感想を求められていないは、公開された急かしていないとは異なる。Bを急かされていないへ直し、感情打消しだけを比較する方が公平。"
+          ],
+          "proposed_field_fixes": {
+            "input.options.b.content": "急かされていないんだから、申し訳なさを感じる必要はないよ。",
+            "evaluation.option_explanations.b": "急かされていない事実を、本人の申し訳なさを否定する根拠にする。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000304",
+          "reviewed_hash": "639004b725bd48f647e6c8d40e2bd81283e7e34839e1dfdc1cc1f9406123a787",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは友人への配慮と本との相性を分ける。ただBの感想を求められていないは、公開された急かしていないとは異なる。Bを急かされていないへ直し、感情打消しだけを比較する方が公平。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "input.options.b.content": "急かされていないんだから、申し訳なさを感じる必要はないよ。",
+            "evaluation.option_explanations.b": "急かされていない事実を、本人の申し訳なさを否定する根拠にする。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000304",
+          "reviewed_hash": "c3992c20d4d81b50c4016621bb95dbd2e1220b0dcf9c916efe4f9db8960b8ac8",
+          "judgment": "accept",
+          "basis": "横断改稿後の全文・全候補・全配点理由・現在authoringを独立再読。短縮Cも本との相性と相手への配慮を両立し、読み切れなかった気持ちを受ける。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "input.options.b.content": "急かされていないんだから、申し訳なさを感じる必要はないよ。",
+            "evaluation.option_explanations.b": "急かされていない事実を、本人の申し訳なさを否定する根拠にする。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000304",
+          "reviewed_hash": "c123e8fb010e670783e3dca863682ee3632f7366ca20d8362ed67b687a5607d9",
+          "judgment": "revise",
+          "basis": "全入力・全候補・全理由・現在meta再読。Aの虚偽の好意とDの友人の内心追加は明確な不足。Bは負い目を受けてから申し訳なく思わなくてよいと慰める自然な別方針でもあり、感情の反映だけを満点にする隠れた基準は避けたい。催促がないという公開事実も保ち、明確な意味違反はない。",
+          "issues": [
+            "Bの自然な安心させる方針を明確な不足として扱っている。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed": 1.0
+            },
+            {
+              "field": "evaluation.correct_option_ids",
+              "proposed": [
+                "b",
+                "c"
+              ]
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "proposed": "負い目を受け止め、催促されていない状況で自分を責めなくてよいと安心させる自然な応答。感情の反映とは別の適切な方針として認める。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000305",
+      "reviewed_hash": "2f1d3069faee5e5015ad4c96f8d14cfdd85bd90a158b4c6b9b65e56dcec7ca9d",
+      "judgment": "accept",
+      "basis": "Bは丁寧さに加え書く行為と相手主体を保持。Cは謙譲語の主体を直しても閲覧宣言に留まるので部分点、Dも記入依頼でない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000306",
+      "reviewed_hash": "dd20fc41c7e41273af3008458201b15abca3a1ff29bd7b69d908c54183e71476",
+      "judgment": "accept",
+      "basis": "程度のえらいを修理の手間と結びAが完了と苦労を受ける。人物の地位・未完・苦労不存在へ変える候補を低得点とするのは妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000307",
+      "reviewed_hash": "2a1d9e554e1d261bf47ad65f0ca69e460beb5bcb16ed638f6192483f2e5233fa",
+      "judgment": "accept",
+      "basis": "横断改稿後の全文・全候補・全配点理由・現在authoringを独立再読。短縮Bは二つの修飾可能性と確認方針を保持。長くなったCは二通りの読みをどちらも許可という規則に変える同じ誤りを保つ。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "target_difficulty": 60
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000307",
+          "reviewed_hash": "d2ac9c7a1ec14536781d68c0595bb63c9213fda35580e06baf826c025e35efca",
+          "judgment": "revise",
+          "basis": "Bは学生への主修飾と保護者への広い修飾を示し確認へ進む。Cが曖昧さを両方許可の規則へ変える誤りも妥当。ただ二読が入力で明示され他誤答が極端なので76は高く60へ。",
+          "issues": [
+            "Bは学生への主修飾と保護者への広い修飾を示し確認へ進む。Cが曖昧さを両方許可の規則へ変える誤りも妥当。ただ二読が入力で明示され他誤答が極端なので76は高く60へ。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 60
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000307",
+          "reviewed_hash": "8fc27cd7f305e3b1ffe21c6a07469f0353b9b5da365c51fa1bf8aaba072fdc1b",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは学生への主修飾と保護者への広い修飾を示し確認へ進む。Cが曖昧さを両方許可の規則へ変える誤りも妥当。ただ二読が入力で明示され他誤答が極端なので76は高く60へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "target_difficulty": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000308",
+      "reviewed_hash": "b1c252fe234561bbd26a383c26edc7b497f3b9cfc0bf7ff254229063b06a38bd",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは各指差しと動作を正しく対応させる。色も対象も明示され最後の指示を過去へ遡及する候補との差は大きいので67から52へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "target_difficulty": 52
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000308",
+          "reviewed_hash": "5da5dba1a1cf2ba6348409155b40d4284fe497ccf7e5a011ce9b7492d7fad7f7",
+          "judgment": "revise",
+          "basis": "Cは各指差しと動作を正しく対応させる。色も対象も明示され最後の指示を過去へ遡及する候補との差は大きいので67から52へ。",
+          "issues": [
+            "Cは各指差しと動作を正しく対応させる。色も対象も明示され最後の指示を過去へ遡及する候補との差は大きいので67から52へ。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 52
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000309",
+      "reviewed_hash": "ea5d56f851581646ca85bca427b04ec48dfee1e9b94c0f813fc9c14577506625",
+      "judgment": "accept",
+      "basis": "全欄再読。Bは既見と同行なら再訪したいという気持ちを自然に受ける。日程相談を足さないことで満点を失わない。Aの否定、C初回化、D予約済み創作は明確な違い。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000309",
+          "reviewed_hash": "bf6a13f0c1684f39d3b41b13a45ecf178bed74cd8b4f813933960c1ea89bfddf",
+          "judgment": "revise",
+          "basis": "Bは既見と再訪意向を両立。Dはまだない日時と予約を勝手に確約する重大な追加で、単なる前向きさの部分一致に.5は高い。",
+          "issues": [
+            "Bは既見と再訪意向を両立。Dはまだない日時と予約を勝手に確約する重大な追加で、単なる前向きさの部分一致に.5は高い。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.d": 0.25,
+            "evaluation.option_explanations.d": "再訪への前向きさは受けるが、未合意の日時と予約行為を確約してしまう重大な追加。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000309",
+          "reviewed_hash": "a426b1f54fe4712efcd4fde19212c5981785eac1c746b57ac6fc7da9dfd8e7f8",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは既見と再訪意向を両立。Dはまだない日時と予約を勝手に確約する重大な追加で、単なる前向きさの部分一致に.5は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.d": 0.25,
+            "evaluation.option_explanations.d": "再訪への前向きさは受けるが、未合意の日時と予約行為を確約してしまう重大な追加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000310",
+      "reviewed_hash": "86112f10d7b73744d554a6d1c1e4bd756e1e2bb21fc93f38549e44356590192e",
+      "judgment": "accept",
+      "basis": "本文全欄と新metaを再読。存在する反例は全体保証を与えず、数量比と原因も不明という現在の根拠が対応している。旧レビュー過程ではなく課題の情報範囲の説明になった。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000310",
+          "reviewed_hash": "6bd1b6ca0c074a9648891509783f579accf2d75b918c5692f22a8528ad45c970",
+          "judgment": "revise",
+          "basis": "Bは濡れなかった人の存在から一般保証へ飛躍しない。Cのその道の水はけがよかった人という結合は不自然なので水はけのよい箇所を歩いた人へ。量化の選択肢差は明瞭で78より62へ。",
+          "issues": [
+            "Bは濡れなかった人の存在から一般保証へ飛躍しない。Cのその道の水はけがよかった人という結合は不自然なので水はけのよい箇所を歩いた人へ。量化の選択肢差は明瞭で78より62へ。"
+          ],
+          "proposed_field_fixes": {
+            "input.options.c.content": "水はけのよい箇所を歩いた人だけ、靴が濡れなかったのでしょう。",
+            "evaluation.option_explanations.c": "歩いた箇所の水はけという未確認の原因を推測して説明する。",
+            "target_difficulty": 62
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000310",
+          "reviewed_hash": "86112f10d7b73744d554a6d1c1e4bd756e1e2bb21fc93f38549e44356590192e",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは濡れなかった人の存在から一般保証へ飛躍しない。Cのその道の水はけがよかった人という結合は不自然なので水はけのよい箇所を歩いた人へ。量化の選択肢差は明瞭で78より62へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "input.options.c.content": "水はけのよい箇所を歩いた人だけ、靴が濡れなかったのでしょう。",
+            "evaluation.option_explanations.c": "歩いた箇所の水はけという未確認の原因を推測して説明する。",
+            "target_difficulty": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000311",
+      "reviewed_hash": "80fc4cd2bce92613e15cf0582ba1f958f79f3b70bbbbfd4ae9220d40e58caaf2",
+      "judgment": "accept",
+      "basis": "横断改稿後の全文・全候補・全配点理由・現在authoringを独立再読。Cは安堵と後から声の震えが気になる時間差を簡潔に受け、外部評価を追加しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000311",
+          "reviewed_hash": "589233e5ef97bbdb7316bcbeb41670b659f198c1f5fe3e5c8457e56c931769e7",
+          "judgment": "accept",
+          "basis": "Cは安堵後の気恥ずかしさを受け聴衆の評価を捏造しない。Bは気にしなくてよいという不十分な安心、Dは根拠のない保証として部分点。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000312",
+      "reviewed_hash": "787e7f4662be2c159611eae5ed30dea3af423dac9a1058ccf79d1a84680978fc",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全点数理由・current metadataを独立全文fresh再読。Cは図の進捗を全体へ広げる主質問の範囲誤りとして.25に整合し、理由も半分という字句の一致だけを部分的な正しさにしない。bの本人担当の報告1、a/dの対象誤り/不要な再確認.25も維持。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "input.options.c.content": "表紙と図を合わせた全体では半分終わっています。",
+        "target_difficulty": 56
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000312",
+          "reviewed_hash": "b7a1835d90ac029a2253df8d1d98fe5dbe61b473135201bca81ff34b4e2e664f",
+          "judgment": "revise",
+          "basis": "Bはユーザーの図の進捗を正しく回答。ただCの全体はそっちはへの返答として自分の担当全体を指す自然な読みもある。表紙と図を合わせた全体と明示し、意図した過剰一般化を実際の候補にする必要がある。",
+          "issues": [
+            "Bはユーザーの図の進捗を正しく回答。ただCの全体はそっちはへの返答として自分の担当全体を指す自然な読みもある。表紙と図を合わせた全体と明示し、意図した過剰一般化を実際の候補にする必要がある。"
+          ],
+          "proposed_field_fixes": {
+            "input.options.c.content": "表紙と図を合わせた全体では半分終わっています。",
+            "target_difficulty": 56
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000312",
+          "reviewed_hash": "9ce295dc3c80ef84f842d8db2e09c1e4b29090b26001cc70f70339316a3193f1",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bはユーザーの図の進捗を正しく回答。ただCの全体はそっちはへの返答として自分の担当全体を指す自然な読みもある。表紙と図を合わせた全体と明示し、意図した過剰一般化を実際の候補にする必要がある。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "input.options.c.content": "表紙と図を合わせた全体では半分終わっています。",
+            "target_difficulty": 56
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000312",
+          "reviewed_hash": "9ce295dc3c80ef84f842d8db2e09c1e4b29090b26001cc70f70339316a3193f1",
+          "judgment": "revise",
+          "basis": "全公開欄・全候補・全配点/理由・更新current metaをfresh全文再読。difficulty_basisは二者の担当と図/全体範囲の現在の意味へ整合。ただCは図の半分を全体の半分へ変える中心的な範囲誤り。両作業名と半分という文字が共通でも正しい進捗情報を保持しておらず、Aと同様.25への再考を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c and option_explanations.c",
+              "issue": "中心質問に対する進捗範囲の誤りを.5と過大評価している可能性。",
+              "proposed_value": 0.25
+            }
+          ],
+          "proposed_field_fixes": {
+            "input.options.c.content": "表紙と図を合わせた全体では半分終わっています。",
+            "target_difficulty": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000313",
+      "reviewed_hash": "ccfb0eddd8c644d122daee6a56ee1e36ea44ba27d6db14741f4b502d744e4b58",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは未確認の味を作らず今回の礼で止める。Dは謝意を欠き将来の提供を拒絶するため中心目的を大きく変え.25が妥当。Cの柔らかい再依頼との比較は有効だが72より57へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "evaluation.option_scores.d": 0.25,
+        "evaluation.option_explanations.d": "今回への礼を示す目的から外れ、未依頼の将来提供の拒絶に変える。",
+        "target_difficulty": 57
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000313",
+          "reviewed_hash": "fb9bc51e9025736b954e5f3c67c441292cb84361e6eaf7a8d2fce2eea57307c3",
+          "judgment": "revise",
+          "basis": "Aは未確認の味を作らず今回の礼で止める。Dは謝意を欠き将来の提供を拒絶するため中心目的を大きく変え.25が妥当。Cの柔らかい再依頼との比較は有効だが72より57へ。",
+          "issues": [
+            "Aは未確認の味を作らず今回の礼で止める。Dは謝意を欠き将来の提供を拒絶するため中心目的を大きく変え.25が妥当。Cの柔らかい再依頼との比較は有効だが72より57へ。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.d": 0.25,
+            "evaluation.option_explanations.d": "今回への礼を示す目的から外れ、未依頼の将来提供の拒絶に変える。",
+            "target_difficulty": 57
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000314",
+      "reviewed_hash": "cf83e8d729cf1edcb1582edb05adbb7910209ed8e0f641107145a173a6bb5f68",
+      "judgment": "accept",
+      "basis": "Bは火曜午前・木曜午後の組を保つ。Cは明示された候補だけを超過、Dは日と時間の対応を落とし、形式だけでは満点にならない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000315",
+      "reviewed_hash": "3602694570602488280ef0589223a285e33f4eaa510ae182caa351b579e766e6",
+      "judgment": "accept",
+      "basis": "Cはスコップを確認作業の比喩として受け一時休憩に応じる。永久放棄や完了への変換をしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000316",
+      "reviewed_hash": "4a1b3334e1220192bdee9ea63c33cf462634ab745895df8ec1f4d62639a3791a",
+      "judgment": "accept",
+      "basis": "Bの自然な共感とDの暫定的好みの確認はいずれも成立。困っていない場面で解決要求を作らない複数満点が公平。",
+      "issues": [],
+      "knowledge_classification_rereview": {
+        "judgment": "retain_language_only",
+        "basis": "全公開欄/全候補/理由/current metaを全文再読。説明書または規則は不適切な候補が持ち込む語で、公開の局所規則を適用して解く問題ではない。作者の新knowledge_dependency_reviewに同意。本文hash不変、意味受入れを維持。"
+      }
+    },
+    {
+      "id": "ja-conversation-rs-000317",
+      "reviewed_hash": "7b1c58b4ec328ce3b0bb65b200d4aa7f1287a94ff50f202b8d182484576b95b7",
+      "judgment": "accept",
+      "basis": "全欄再読。全候補が団体・連絡・予約の関係を説明する。Aだけが五人以上の包含と予約不要/連絡必要を保ち、B/Cの一条件の不足を.5、Dの区分と連絡の二誤りを.25とする配点は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000317",
+          "reviewed_hash": "0867c41eb710cae40b5e059ec4c49e88c0f41f8a4fabd1b3bc7dbc8c44433385",
+          "judgment": "revise",
+          "basis": "Aは五人以上に五人を含め予約不要と事前連絡を分ける。複合条件はあるが全条件は直接明示され73より61の暫定値が妥当。",
+          "issues": [
+            "Aは五人以上に五人を含め予約不要と事前連絡を分ける。複合条件はあるが全条件は直接明示され73より61の暫定値が妥当。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 61
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000317",
+          "reviewed_hash": "b7859baf972c6cd05045b662bbb23c693e0f02e2362361ff40132562bc050c38",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは五人以上に五人を含め予約不要と事前連絡を分ける。複合条件はあるが全条件は直接明示され73より61の暫定値が妥当。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "target_difficulty": 61
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000318",
+      "reviewed_hash": "38b1bdc117622b64efec0e3583c410a6d455877b79c2d900a3a7a25ae2cc34e2",
+      "judgment": "accept",
+      "basis": "Dは悪意の非帰属と忘れられた寂しさを両立して助言を足さない。Cは謝罪の事実を残すが気持ちを解消済みとする不足。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000319",
+      "reviewed_hash": "e05f1717d735fd1a5efeea550b861e3f84b0aa9b14145ee31bc8beeee6c9e98d",
+      "judgment": "accept",
+      "basis": "横断改稿後の全文・全候補・全配点理由・現在authoringを独立再読。Cは同席歓迎と業務調整の相談を明示し、重複説明を省いても通常業務の免除を確約しない。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "target_difficulty": 68
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000319",
+          "reviewed_hash": "9f008d641992134945a6415b13024f6eb7d7170185ff74dbcc9f644a58a5c974",
+          "judgment": "revise",
+          "basis": "Cは上司の歓迎と通常業務の調整を分ける。A/Dの自然な部分一致はあるが未知と希望が明示され、Bも露骨な誤読で83より68へ。",
+          "issues": [
+            "Cは上司の歓迎と通常業務の調整を分ける。A/Dの自然な部分一致はあるが未知と希望が明示され、Bも露骨な誤読で83より68へ。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 68
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000319",
+          "reviewed_hash": "177032d0e6beda1402c634c46e29c529c11dd93f6980f615a3ef856bd3c0fabf",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは上司の歓迎と通常業務の調整を分ける。A/Dの自然な部分一致はあるが未知と希望が明示され、Bも露骨な誤読で83より68へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "target_difficulty": 68
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000320",
+      "reviewed_hash": "56e114fe34af737b81929bdc7ce4241a16fd1374f466cdf9bf11a6fd7c34678d",
+      "judgment": "accept",
+      "basis": "Aは積みを保留として読み、関心とネタバレ回避を保つ。Cの善意は開示禁止を消さず.25、Dの恒久拒否化は過剰。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000321",
+      "reviewed_hash": "a732c5fd142fb93e57f6097aa5ee4ece1f51b14ef0d86a4b5013e08b1888b837",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは二候補を示す有効な確認だが、Aの一方の候補を確認する質問もCの開いた短い質問も、短く聞き返す依頼を十分満たす。追加の説明負担を理由に一律.75へ下げると非明示の効率基準で長いBを優遇するためA/B/Cを満点とする。二読は既にユーザーが挙げており81も過大。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "evaluation.option_scores.a": 1.0,
+        "evaluation.option_scores.c": 1.0,
+        "evaluation.correct_option_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "evaluation.option_explanations.a": "一つの自然な解釈を短い質問として提示し、相手に確認する。断定していないので目的を満たす。",
+        "evaluation.option_explanations.c": "意味を開いて尋ねる自然な短い確認であり、明示された依頼を満たす。",
+        "target_difficulty": 48
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000321",
+          "reviewed_hash": "e504258ccb32c0911af3ed5cf5fc2d758f13d6dfb753ed1487457ca45ba5c541",
+          "judgment": "revise",
+          "basis": "Bは二候補を示す有効な確認だが、Aの一方の候補を確認する質問もCの開いた短い質問も、短く聞き返す依頼を十分満たす。追加の説明負担を理由に一律.75へ下げると非明示の効率基準で長いBを優遇するためA/B/Cを満点とする。二読は既にユーザーが挙げており81も過大。",
+          "issues": [
+            "Bは二候補を示す有効な確認だが、Aの一方の候補を確認する質問もCの開いた短い質問も、短く聞き返す依頼を十分満たす。追加の説明負担を理由に一律.75へ下げると非明示の効率基準で長いBを優遇するためA/B/Cを満点とする。二読は既にユーザーが挙げており81も過大。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.a": 1.0,
+            "evaluation.option_scores.c": 1.0,
+            "evaluation.correct_option_ids": [
+              "a",
+              "b",
+              "c"
+            ],
+            "evaluation.option_explanations.a": "一つの自然な解釈を短い質問として提示し、相手に確認する。断定していないので目的を満たす。",
+            "evaluation.option_explanations.c": "意味を開いて尋ねる自然な短い確認であり、明示された依頼を満たす。",
+            "target_difficulty": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000322",
+      "reviewed_hash": "2044d9e04542daaa0d52bc7c11b2c326e090f98b2648902bcb6c80a529a60173",
+      "judgment": "accept",
+      "basis": "本文全欄と新metaを再読。締切下での手段判断と希望を分ける現在の根拠が条件付き発言に合う。Aは好みを逆方向にも断定せず、B/Cの可能な内心を確定した解釈は部分点に留める。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000322",
+          "reviewed_hash": "70f2c01fe017527e623137757bf5ffb1b0fc294673fc837dcbcf8b650f98696b",
+          "judgment": "revise",
+          "basis": "Aは締切条件下の手段判断と好みを分ける。B/Cは両方向の内心創作で妥当な誤答だが、明示の条件節と露骨な願望断定の差に86は過大、70へ。",
+          "issues": [
+            "Aは締切条件下の手段判断と好みを分ける。B/Cは両方向の内心創作で妥当な誤答だが、明示の条件節と露骨な願望断定の差に86は過大、70へ。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 70
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000322",
+          "reviewed_hash": "2044d9e04542daaa0d52bc7c11b2c326e090f98b2648902bcb6c80a529a60173",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは締切条件下の手段判断と好みを分ける。B/Cは両方向の内心創作で妥当な誤答だが、明示の条件節と露骨な願望断定の差に86は過大、70へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "target_difficulty": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000323",
+      "reviewed_hash": "5f89d0e3794c957d9de3c3758e1eb86e5bb68ee558e93dbbba898a6f7bff7e0e",
+      "judgment": "accept",
+      "basis": "本文全欄と新metaを再読。短縮の利点と対象の意味範囲という実際の対立が根拠に記述されている。Bは迷う人も対象に残す意図を正確に説明する。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000323",
+          "reviewed_hash": "5927d48dd8d281bd6a0f93a3e895d2ca6f871aecff409d876fa3a66947d1043e",
+          "judgment": "revise",
+          "basis": "Bは短さの利点を認め対象に迷っている人を残す。Cの全員除外とDの長さだけの反論が不足。ただ主旨は全て明示され75より55へ。",
+          "issues": [
+            "Bは短さの利点を認め対象に迷っている人を残す。Cの全員除外とDの長さだけの反論が不足。ただ主旨は全て明示され75より55へ。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 55
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000323",
+          "reviewed_hash": "5f89d0e3794c957d9de3c3758e1eb86e5bb68ee558e93dbbba898a6f7bff7e0e",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは短さの利点を認め対象に迷っている人を残す。Cの全員除外とDの長さだけの反論が不足。ただ主旨は全て明示され75より55へ。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "target_difficulty": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000324",
+      "reviewed_hash": "8145e75f33bc3e9aa79f6814d9404b225a5b937e2579449681032623a28d9ea0",
+      "judgment": "accept",
+      "basis": "全欄再読。各候補が必要性と十分性を判断するため長さだけの手掛かりを減らしている。Aは十分性正しいが赤と鍵一般混同、Cは必要性のみ正しいので各.5、Dは論理和を論理積へ変え.25、B1は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000324",
+          "reviewed_hash": "8c88179e0db4b3038de9deb7837b7631ffb0c63b8df8829ff7c0f55eb62d3027",
+          "judgment": "revise",
+          "basis": "Bは赤単独で十分・青という代替で非必要を説明。Aは鍵一般と赤い鍵を混同して必要との主結論を誤り、十分性も答えないので.5より.25。Cは非必要を正しく保つ.5と差をつける。",
+          "issues": [
+            "Bは赤単独で十分・青という代替で非必要を説明。Aは鍵一般と赤い鍵を混同して必要との主結論を誤り、十分性も答えないので.5より.25。Cは非必要を正しく保つ.5と差をつける。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.a": 0.25,
+            "evaluation.option_explanations.a": "鍵一般の必要性は関連するが赤い鍵の必要性という主結論を誤り、十分性にも答えていない。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000324",
+          "reviewed_hash": "9a2b57114e87327f2df0c95a949885e6ffa18572ee1e04b67e7f2cc7096e0fe8",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは赤単独で十分・青という代替で非必要を説明。Aは鍵一般と赤い鍵を混同して必要との主結論を誤り、十分性も答えないので.5より.25。Cは非必要を正しく保つ.5と差をつける。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": [],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.a": 0.25,
+            "evaluation.option_explanations.a": "鍵一般の必要性は関連するが赤い鍵の必要性という主結論を誤り、十分性にも答えていない。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000325",
+      "reviewed_hash": "1abaf227f3e49ef0b714079c0b871b473bbd5b5d200115ad47d0d3724cf6a693",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは入口発見だけを受ける。Bは未入店という明示事実と反して着席済みとし、その誤前提で注文質問を続ける重大な誤解なので.5より.25。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "proposed_field_fixes": {
+        "evaluation.option_scores.b": 0.25,
+        "evaluation.option_explanations.b": "未入店という明示事実に反し着席済みとし、誤った前提で注文の質問を続ける。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000325",
+          "reviewed_hash": "18bd5545c94af5b8b24f81ea6e126a904cc6aaeac715ddd1eea871d6b6662ae0",
+          "judgment": "revise",
+          "basis": "Aは入口発見だけを受ける。Bは未入店という明示事実と反して着席済みとし、その誤前提で注文質問を続ける重大な誤解なので.5より.25。",
+          "issues": [
+            "Aは入口発見だけを受ける。Bは未入店という明示事実と反して着席済みとし、その誤前提で注文質問を続ける重大な誤解なので.5より.25。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.b": 0.25,
+            "evaluation.option_explanations.b": "未入店という明示事実に反し着席済みとし、誤った前提で注文の質問を続ける。"
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 25,
+    "accept": 25,
+    "revise": 0
+  },
+  "source_evidence_hash": "2aaf8f8ba8224c3d196bcaeb07670c0733c505fa192ee04804aa590711144055",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

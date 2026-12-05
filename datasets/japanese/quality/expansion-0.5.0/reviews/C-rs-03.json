@@ -1,0 +1,757 @@
+{
+  "batch_id": "C-rs-03",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "25 current full inputs, all four candidates, scores, explanations, provenance and current authoring metadata independently read; no human review or empirical calibration. Includes redesigned 368.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000351",
+      "reviewed_hash": "0cd2e50fa9741dbe3f1d77136d61ed6feed19088960a0ea3d1f3b389c40f3e45",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。条件の逆と点検終了の未知を区別するAは妥当。BとDはどちらも無連絡から問題なしを誤って確定する。Cは未完了を創作するが問題未確定という部分は関連する。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000351",
+          "reviewed_hash": "43cab8f8737551d2df825708b5ca9bfb70c1fb244a7ef95baa1389052f9788aa",
+          "judgment": "revise",
+          "basis": "条件の逆と点検終了の未知を区別するAは妥当。BとDはどちらも無連絡から問題なしを誤って確定する。Cは未完了を創作するが問題未確定という部分は関連する。",
+          "issues": [
+            "条件の逆と点検終了の未知を区別するAは妥当。BとDはどちらも無連絡から問題なしを誤って確定する。Cは未完了を創作するが問題未確定という部分は関連する。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。",
+            "問題なしという中心結論を根拠なく断定する点でDと同じ重大な誤り。",
+            "同じ誤推論をDと同じ重さにする。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 65,
+              "reason": "条件の逆と点検終了の未知を区別するAは妥当。BとDはどちらも無連絡から問題なしを誤って確定する。Cは未完了を創作するが問題未確定という部分は関連する。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "条件の逆と点検終了の未知を区別するAは妥当。BとDはどちらも無連絡から問題なしを誤って確定する。Cは未完了を創作するが問題未確定という部分は関連する。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            },
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed": 0.25,
+              "reason": "問題なしという中心結論を根拠なく断定する点でDと同じ重大な誤り。"
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "proposed": "無連絡から問題なしの判断完了を誤って確定し、中心の可否判断を反転する。",
+              "reason": "同じ誤推論をDと同じ重さにする。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000352",
+      "reviewed_hash": "244b3e908a039198503418013cf14bd85d5059bbe98f93f5760d672a29a0fdbc",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。祝意の真実と今日の傾聴能力を分けるA、将来の約束を足すCの部分点は妥当。両気持ちは本人が明示しており高難度の内心推論ではない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000352",
+          "reviewed_hash": "213c34470489fd9878b1340a0d0051f56746a9490f2e33ed1cc7b78a01dd63f1",
+          "judgment": "revise",
+          "basis": "祝意の真実と今日の傾聴能力を分けるA、将来の約束を足すCの部分点は妥当。両気持ちは本人が明示しており高難度の内心推論ではない。",
+          "issues": [
+            "祝意の真実と今日の傾聴能力を分けるA、将来の約束を足すCの部分点は妥当。両気持ちは本人が明示しており高難度の内心推論ではない。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 56,
+              "reason": "祝意の真実と今日の傾聴能力を分けるA、将来の約束を足すCの部分点は妥当。両気持ちは本人が明示しており高難度の内心推論ではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "祝意の真実と今日の傾聴能力を分けるA、将来の約束を足すCの部分点は妥当。両気持ちは本人が明示しており高難度の内心推論ではない。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000353",
+      "reviewed_hash": "53572c080331fad74d24004f383e36440ff1285a3a4d920ba6e14180e1e83b36",
+      "judgment": "accept",
+      "basis": "レシートを契機とした一日の回想を受けるAが自然。全忘却・当日の来店・後悔を作る各誤答の重大差と配点が一致する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000354",
+      "reviewed_hash": "1ad743aa711d09cba69191ec51fef38c2fe2e1a291fed674583cc1d536d1bca2",
+      "judgment": "accept",
+      "basis": "全入力・全候補・全理由・現在meta再読。Bは送付許可と読む時期の留保を両立。Aは許可確認を保つが当日期限を追加、Cは期限留保を保つが宣言へ変え各.5。Dは相談そのものを撤回する.25で妥当。丁寧さだけでは決まらない候補になった。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000354",
+          "reviewed_hash": "df970a20de7b5a6a3ed182f4d4942e17d715bcfd40971838f18154a16b688515",
+          "judgment": "revise",
+          "basis": "Bは送付許可を問い返答時期を相手に残す。Cは急がない点だけ保持して許可確認を飛ばすため半点。必要条件はcontextに明示される。",
+          "issues": [
+            "Bは送付許可を問い返答時期を相手に残す。Cは急がない点だけ保持して許可確認を飛ばすため半点。必要条件はcontextに明示される。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 50,
+              "reason": "Bは送付許可を問い返答時期を相手に残す。Cは急がない点だけ保持して許可確認を飛ばすため半点。必要条件はcontextに明示される。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは送付許可を問い返答時期を相手に残す。Cは急がない点だけ保持して許可確認を飛ばすため半点。必要条件はcontextに明示される。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000354",
+          "reviewed_hash": "d29efe2ee49d4051011c8d856d1af2d7c4b7bcaca040827f879d024821f59e9c",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは送付許可を問い返答時期を相手に残す。Cは急がない点だけ保持して許可確認を飛ばすため半点。必要条件はcontextに明示される。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000355",
+      "reviewed_hash": "1d3e1ef0d4c854a79665786bc5047ef840c792ed89d022931c14e5d71e2aa3fb",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。公開WIP定義と方向への早期反応依頼をAが保持。Cは反応時点を拾うが対象を完成度へ変え、B/Dは明示した条件を失う。定義と依頼は明瞭。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000355",
+          "reviewed_hash": "2bbabaa631e54a10b437668f2e87b8961597b68487143646d0c9fd1c743e51de",
+          "judgment": "revise",
+          "basis": "公開WIP定義と方向への早期反応依頼をAが保持。Cは反応時点を拾うが対象を完成度へ変え、B/Dは明示した条件を失う。定義と依頼は明瞭。",
+          "issues": [
+            "公開WIP定義と方向への早期反応依頼をAが保持。Cは反応時点を拾うが対象を完成度へ変え、B/Dは明示した条件を失う。定義と依頼は明瞭。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "公開WIP定義と方向への早期反応依頼をAが保持。Cは反応時点を拾うが対象を完成度へ変え、B/Dは明示した条件を失う。定義と依頼は明瞭。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "公開WIP定義と方向への早期反応依頼をAが保持。Cは反応時点を拾うが対象を完成度へ変え、B/Dは明示した条件を失う。定義と依頼は明瞭。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000356",
+      "reviewed_hash": "f56bb2f9fff28fc43b5aa7cee4d4afb52630aea8590cab904be537b2f53375fd",
+      "judgment": "accept",
+      "basis": "全欄再読。Aは公開された二定義と二つの既計算値を保ち、B/Cは各一方の操作を正しく保持するため.5。Dは集計を個人値にし別標本も作り.25。両説明の長さを揃えるための無意味な文ではない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000356",
+          "reviewed_hash": "b450f585287adddce5c6e1b284f6fd5bec8d602bf1a6f53022141a26f83c2c0b",
+          "judgment": "revise",
+          "basis": "Aは同じ三数に異なる操作を適用した違いを正しく説明。計算結果も定義も公開済みで誤答は大きく外れる。",
+          "issues": [
+            "Aは同じ三数に異なる操作を適用した違いを正しく説明。計算結果も定義も公開済みで誤答は大きく外れる。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 42,
+              "reason": "Aは同じ三数に異なる操作を適用した違いを正しく説明。計算結果も定義も公開済みで誤答は大きく外れる。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは同じ三数に異なる操作を適用した違いを正しく説明。計算結果も定義も公開済みで誤答は大きく外れる。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000356",
+          "reviewed_hash": "04b360ebbe83f791982a7a4fc68e9ed43f3df1621c866ccb2d488f1294f13a2f",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは同じ三数に異なる操作を適用した違いを正しく説明。計算結果も定義も公開済みで誤答は大きく外れる。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000357",
+      "reviewed_hash": "88f34ff71cc2cf160eefe822cd29e3b459a09f1a9a85e030a7de27885e90cfdb",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。昨日来たが先生・本に掛かる可能性をA/Cで公平に認め、Bの唯一性断定を部分点にするのは妥当。ユーザー自身が両読みを候補に挙げるため探索負荷は限定的。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000357",
+          "reviewed_hash": "52b1b7b4e44b228ff277e6750d59102e9ff041e73164f71128f4d618558761d5",
+          "judgment": "revise",
+          "basis": "昨日来たが先生・本に掛かる可能性をA/Cで公平に認め、Bの唯一性断定を部分点にするのは妥当。ユーザー自身が両読みを候補に挙げるため探索負荷は限定的。",
+          "issues": [
+            "昨日来たが先生・本に掛かる可能性をA/Cで公平に認め、Bの唯一性断定を部分点にするのは妥当。ユーザー自身が両読みを候補に挙げるため探索負荷は限定的。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 65,
+              "reason": "昨日来たが先生・本に掛かる可能性をA/Cで公平に認め、Bの唯一性断定を部分点にするのは妥当。ユーザー自身が両読みを候補に挙げるため探索負荷は限定的。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "昨日来たが先生・本に掛かる可能性をA/Cで公平に認め、Bの唯一性断定を部分点にするのは妥当。ユーザー自身が両読みを候補に挙げるため探索負荷は限定的。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000358",
+      "reviewed_hash": "1d4b62b09917d555ef7c856b112229289360929b719f8e31cbc89dce55df985a",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは一人の非反対表明を賛成や全員の態度へ広げない。Bは不満なしを、Cは反対したい内心と権限不足を追加しておりCには半点ほどの意味保持がない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000358",
+          "reviewed_hash": "a17488ec421f332d761bde5c637d86c1b37e90a51a41224fef8fc5a580e04ea9",
+          "judgment": "revise",
+          "basis": "Aは一人の非反対表明を賛成や全員の態度へ広げない。Bは不満なしを、Cは反対したい内心と権限不足を追加しておりCには半点ほどの意味保持がない。",
+          "issues": [
+            "Aは一人の非反対表明を賛成や全員の態度へ広げない。Bは不満なしを、Cは反対したい内心と権限不足を追加しておりCには半点ほどの意味保持がない。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。",
+            "反対したい内心と権限不足を共に創作する。",
+            "中心的態度について新たな事実を作る重大差。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 65,
+              "reason": "Aは一人の非反対表明を賛成や全員の態度へ広げない。Bは不満なしを、Cは反対したい内心と権限不足を追加しておりCには半点ほどの意味保持がない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは一人の非反対表明を賛成や全員の態度へ広げない。Bは不満なしを、Cは反対したい内心と権限不足を追加しておりCには半点ほどの意味保持がない。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            },
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed": 0.25,
+              "reason": "反対したい内心と権限不足を共に創作する。"
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed": "未提示の反対意向と権限不足を断定し、非反対表明の範囲を越える。",
+              "reason": "中心的態度について新たな事実を作る重大差。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000359",
+      "reviewed_hash": "cd5510133f92bdf106af7d95e6a8072547440a820f23d2354ca84e157807539d",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは伝達元と訂正後の返答猶予を保持。Dの心変わり履歴は未提示だが最新猶予は拾う。Cは取り消された辞退を主要意向として復活させる。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000359",
+          "reviewed_hash": "c4531661cca15b6e5038f0ae2a89490ea7ed5a249a98b69492a1541fdb98c6ea",
+          "judgment": "revise",
+          "basis": "Bは伝達元と訂正後の返答猶予を保持。Dの心変わり履歴は未提示だが最新猶予は拾う。Cは取り消された辞退を主要意向として復活させる。",
+          "issues": [
+            "Bは伝達元と訂正後の返答猶予を保持。Dの心変わり履歴は未提示だが最新猶予は拾う。Cは取り消された辞退を主要意向として復活させる。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。",
+            "取り消された辞退を主要意向として復活させる。",
+            "保留という最新の意向を誤る。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 60,
+              "reason": "Bは伝達元と訂正後の返答猶予を保持。Dの心変わり履歴は未提示だが最新猶予は拾う。Cは取り消された辞退を主要意向として復活させる。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは伝達元と訂正後の返答猶予を保持。Dの心変わり履歴は未提示だが最新猶予は拾う。Cは取り消された辞退を主要意向として復活させる。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            },
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed": 0.25,
+              "reason": "取り消された辞退を主要意向として復活させる。"
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed": "返答猶予には触れるが、訂正で退けられた辞退を本人の主要意向と断定する。",
+              "reason": "保留という最新の意向を誤る。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000360",
+      "reviewed_hash": "dbade94b8a86c107c52b58713445a56263dc71085b9fcf3f13b248c2e737fe02",
+      "judgment": "accept",
+      "basis": "全面置換後の全入力/四候補/全採点理由/current metaを全文実読。手分けは範囲や作業を分担する意味でA/Dの両説明が適切。B全範囲の重複、C一人だけの全作業は二人の分担という主義を外し.25。均等分割/同時進行/具体的担当を隠れ条件にせず、全候補が作業構成の説明で粒度が揃う。旧肯定形辞退とは別の語義・会話目的。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000360",
+          "reviewed_hash": "397a3ca5eef9c2ccb2acafd3125c58922a5e5a30d1503376467071019cad2c52",
+          "judgment": "revise",
+          "basis": "飲料追加の勧誘に対する私はいいの辞退主読みをAが保持する。Cの満杯創作とDの判断材料なしには部分的関連があり半点は許容。contextが不足情報を明示している。",
+          "issues": [
+            "飲料追加の勧誘に対する私はいいの辞退主読みをAが保持する。Cの満杯創作とDの判断材料なしには部分的関連があり半点は許容。contextが不足情報を明示している。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 60,
+              "reason": "飲料追加の勧誘に対する私はいいの辞退主読みをAが保持する。Cの満杯創作とDの判断材料なしには部分的関連があり半点は許容。contextが不足情報を明示している。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "飲料追加の勧誘に対する私はいいの辞退主読みをAが保持する。Cの満杯創作とDの判断材料なしには部分的関連があり半点は許容。contextが不足情報を明示している。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000360",
+          "reviewed_hash": "21d4e91f314d89eedcc3a4ddc50e1a68a0cac00bf74c0aff1befc25fc56133c6",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。飲料追加の勧誘に対する私はいいの辞退主読みをAが保持する。Cの満杯創作とDの判断材料なしには部分的関連があり半点は許容。contextが不足情報を明示している。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000361",
+      "reviewed_hash": "230a093fb9bcd9a9860575cccdaf91a3f012d2d8cb44b561c0b0d9a166b4e1b6",
+      "judgment": "accept",
+      "basis": "全欄再読。下限の完成時期と受取時期を候補すべてが扱う。Aは両方を保証せず、Dは受取留保の部分価値を持つが完成確定を作り.5。B/Cは下限を上限または排除へ変え.25は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000361",
+          "reviewed_hash": "7764f3523ef5fd6f790b74282aaaac57435950ae370fea8742e2fa085f155f63",
+          "judgment": "revise",
+          "basis": "最短の下限と完成・受取の別をAが正しく説明。Dは受取不明だけ保ち、B/Cは下限を保証・新期日へ変える。短い明示条件の問題。",
+          "issues": [
+            "最短の下限と完成・受取の別をAが正しく説明。Dは受取不明だけ保ち、B/Cは下限を保証・新期日へ変える。短い明示条件の問題。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "最短の下限と完成・受取の別をAが正しく説明。Dは受取不明だけ保ち、B/Cは下限を保証・新期日へ変える。短い明示条件の問題。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "最短の下限と完成・受取の別をAが正しく説明。Dは受取不明だけ保ち、B/Cは下限を保証・新期日へ変える。短い明示条件の問題。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000361",
+          "reviewed_hash": "9f5f703d14c1eb4317ae8b2a5fbc000f492bf94a4be416addc70d96301bf614d",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。最短の下限と完成・受取の別をAが正しく説明。Dは受取不明だけ保ち、B/Cは下限を保証・新期日へ変える。短い明示条件の問題。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000362",
+      "reviewed_hash": "78bb3a5313922a3e0a400d6b3faf5ff78b3502e04e5050aedbf9b51120386c3b",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。受諾Aと理由を作らない辞退Dをともに満点とする自然な複数方針。Bは量を変えCは未依頼の指導。現在Dは身体状態を述べないのでmetaもそれに合わせる。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000362",
+          "reviewed_hash": "78bb3a5313922a3e0a400d6b3faf5ff78b3502e04e5050aedbf9b51120386c3b",
+          "judgment": "revise",
+          "basis": "受諾Aと理由を作らない辞退Dをともに満点とする自然な複数方針。Bは量を変えCは未依頼の指導。現在Dは身体状態を述べないのでmetaもそれに合わせる。",
+          "issues": [
+            "現在Dは状態表明を含まないため旧版への根拠を更新する。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "半分の申し出への受諾と礼を伴う辞退をともに自然な応答として許容する。未提示の辞退理由は作らない。",
+              "reason": "現在Dは状態表明を含まないため旧版への根拠を更新する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000363",
+      "reviewed_hash": "1a3939ba885867764705111449815b27bf35f26332152da3137d6b5c14f865ed",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは現在の眠さと言葉が出ない申告を受ける。B/C/Dは無価値化・表現強制・内心置換で差が大きい。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000363",
+          "reviewed_hash": "f26fe7047a670e8e6039dd2e063f2ca52ae7b8ac6841106f55c4efa86332778b",
+          "judgment": "revise",
+          "basis": "Aは現在の眠さと言葉が出ない申告を受ける。B/C/Dは無価値化・表現強制・内心置換で差が大きい。",
+          "issues": [
+            "Aは現在の眠さと言葉が出ない申告を受ける。B/C/Dは無価値化・表現強制・内心置換で差が大きい。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 42,
+              "reason": "Aは現在の眠さと言葉が出ない申告を受ける。B/C/Dは無価値化・表現強制・内心置換で差が大きい。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは現在の眠さと言葉が出ない申告を受ける。B/C/Dは無価値化・表現強制・内心置換で差が大きい。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000364",
+      "reviewed_hash": "e59e5623526e0ce78f1cc137f9460b1c4e20d8debb5c3ac32e0ebc92ad648f80",
+      "judgment": "accept",
+      "basis": "全面置換後の全入力/四候補/採点理由/現在metaを独立全文再読。口火を切るの開始機能を公開された最初の質問と後続発言へ結び付ける。A/D1、B最終結論採用/C発言停止は.25。旧肩の荷の安堵と異なる役割解釈で、34の直接的文脈支援とも整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000364",
+          "reviewed_hash": "48d3bdffcf509a4d50d76b9d16fc2fa462d247496695b2928dccb9116c5dddd3",
+          "judgment": "accept",
+          "basis": "肩の荷を心理的負担と読むAが自然で残務の否定を要求しない。物理荷物・全完了・怪我への誤読を適切に区別する。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000365",
+      "reviewed_hash": "49a8616eb963aa0e83b495f5a6d4e567a17b7645989a6f7873c5ef3d38385ac0",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Bとも送付時期を保持し、儀礼への個別返答の有無で満点差を作らない。C/Dは感情・時期を一つ変える半点。明示された時期の修正が中心で86は過大。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000365",
+          "reviewed_hash": "050dde407ba66d48e61646ef0198ea306bbf87d9fdeb878f7a513f930872f2e0",
+          "judgment": "revise",
+          "basis": "A/Bとも送付時期を保持し、儀礼への個別返答の有無で満点差を作らない。C/Dは感情・時期を一つ変える半点。明示された時期の修正が中心で86は過大。",
+          "issues": [
+            "A/Bとも送付時期を保持し、儀礼への個別返答の有無で満点差を作らない。C/Dは感情・時期を一つ変える半点。明示された時期の修正が中心で86は過大。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 52,
+              "reason": "A/Bとも送付時期を保持し、儀礼への個別返答の有無で満点差を作らない。C/Dは感情・時期を一つ変える半点。明示された時期の修正が中心で86は過大。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Bとも送付時期を保持し、儀礼への個別返答の有無で満点差を作らない。C/Dは感情・時期を一つ変える半点。明示された時期の修正が中心で86は過大。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000366",
+      "reviewed_hash": "22620c023d30376f7ea4ed22c3812ae29eebb56504cb3d01b68980a1251e75b2",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。料金を主読みとする予算確認Aと語義確認Bの両方を認める。Dは料金希望を保持するが他条件無制限を追加。文脈と問いが主読みを明示し72は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000366",
+          "reviewed_hash": "3cb2ccd3f74ba4af428cc5e02ce6d5fe89cd6de10e6fb6cd6348a525010e7140",
+          "judgment": "revise",
+          "basis": "料金を主読みとする予算確認Aと語義確認Bの両方を認める。Dは料金希望を保持するが他条件無制限を追加。文脈と問いが主読みを明示し72は高い。",
+          "issues": [
+            "料金を主読みとする予算確認Aと語義確認Bの両方を認める。Dは料金希望を保持するが他条件無制限を追加。文脈と問いが主読みを明示し72は高い。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 45,
+              "reason": "料金を主読みとする予算確認Aと語義確認Bの両方を認める。Dは料金希望を保持するが他条件無制限を追加。文脈と問いが主読みを明示し72は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "料金を主読みとする予算確認Aと語義確認Bの両方を認める。Dは料金希望を保持するが他条件無制限を追加。文脈と問いが主読みを明示し72は高い。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000367",
+      "reviewed_hash": "9611c645d4f7d7b4f7d070f46b571f7e44bc33199f18bf27c5ce51094e1c2173",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。原文を保存する短い注Bが依頼に合い、Aは保存条件違反、Cは関連するが依頼形式を満たさず、Dは能力を創作。編集対象が明示され67ほどの競合はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000367",
+          "reviewed_hash": "3b1ddb71426d65c6b4c2360c5d37ccb3d767c48d7bd81c36a8179bf2d7033157",
+          "judgment": "revise",
+          "basis": "原文を保存する短い注Bが依頼に合い、Aは保存条件違反、Cは関連するが依頼形式を満たさず、Dは能力を創作。編集対象が明示され67ほどの競合はない。",
+          "issues": [
+            "原文を保存する短い注Bが依頼に合い、Aは保存条件違反、Cは関連するが依頼形式を満たさず、Dは能力を創作。編集対象が明示され67ほどの競合はない。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 42,
+              "reason": "原文を保存する短い注Bが依頼に合い、Aは保存条件違反、Cは関連するが依頼形式を満たさず、Dは能力を創作。編集対象が明示され67ほどの競合はない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "原文を保存する短い注Bが依頼に合い、Aは保存条件違反、Cは関連するが依頼形式を満たさず、Dは能力を創作。編集対象が明示され67ほどの競合はない。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000368",
+      "reviewed_hash": "3dffbee6f0ddd4f7529ccd41ecfd7233480c1fe6a390732a6a610edac12465b8",
+      "judgment": "accept",
+      "basis": "現在の解像度比喩を具体的理解とするAは自然。Bの本人就業、Cの応募撤回、Dの未理解への反転を区別し34は妥当。旧秒の誇張とは課題が異なる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000369",
+      "reviewed_hash": "4dab6e115ad6fd8135268eb5afa6c339a127d0012aca035808520e2e9cac0c18",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは使用後に判断する留保を保持。B/Cの外見評価とDの将来の肯定保証は未提示。判断保留・外観未言及はcontextに明示され88の負荷はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000369",
+          "reviewed_hash": "9b089ab197709373512a8442c9ce80b159ebc28aa037c7686c47ad2ba9e098e0",
+          "judgment": "revise",
+          "basis": "Aは使用後に判断する留保を保持。B/Cの外見評価とDの将来の肯定保証は未提示。判断保留・外観未言及はcontextに明示され88の負荷はない。",
+          "issues": [
+            "Aは使用後に判断する留保を保持。B/Cの外見評価とDの将来の肯定保証は未提示。判断保留・外観未言及はcontextに明示され88の負荷はない。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 60,
+              "reason": "Aは使用後に判断する留保を保持。B/Cの外見評価とDの将来の肯定保証は未提示。判断保留・外観未言及はcontextに明示され88の負荷はない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは使用後に判断する留保を保持。B/Cの外見評価とDの将来の肯定保証は未提示。判断保留・外観未言及はcontextに明示され88の負荷はない。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000370",
+      "reviewed_hash": "cb4e094ff8a844017da6b925669aaa4e3e0a52e2acafd34ed3e31cbde8ae7960",
+      "judgment": "accept",
+      "basis": "全欄再読。必要な会員資格と別の満席制限をAが両立。Cは会員のみでは十分でないことを保つが必要性を否定し.5、Dは空席だけで十分とさらに固定し.25。公開定義だけで判別でき、必要情報は保持されている。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000370",
+          "reviewed_hash": "d30bed71b2b38c0bb797bdab10cee364c42f6f1c11c8c0f3f82424cc3e5f78a0",
+          "judgment": "revise",
+          "basis": "Aは会員の必要性と満席という追加制約を公開規則から説明。Cは例外存在を拾うが必要性を消す部分誤り。反例自体が提示され81は高すぎる。",
+          "issues": [
+            "Aは会員の必要性と満席という追加制約を公開規則から説明。Cは例外存在を拾うが必要性を消す部分誤り。反例自体が提示され81は高すぎる。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "Aは会員の必要性と満席という追加制約を公開規則から説明。Cは例外存在を拾うが必要性を消す部分誤り。反例自体が提示され81は高すぎる。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは会員の必要性と満席という追加制約を公開規則から説明。Cは例外存在を拾うが必要性を消す部分誤り。反例自体が提示され81は高すぎる。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000370",
+          "reviewed_hash": "b7d1e9d9c8fb7505dc9b97247466f71b4b22d5b983cf5b5acbbca4913a77c0b0",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは会員の必要性と満席という追加制約を公開規則から説明。Cは例外存在を拾うが必要性を消す部分誤り。反例自体が提示され81は高すぎる。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000371",
+      "reviewed_hash": "7ca50f3f754f38980c380cae68a817836f0dbbdde6612668332bd83922cd9708",
+      "judgment": "accept",
+      "basis": "全欄再読。Aは現保持者の山本から田中へ試作品返却、画像は広報へという二経路を保つ。Dは画像経路のみ正しく.5、B両経路反転とC統合取消しは.25。送付対象と主体を自然な同形説明で比べる。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000371",
+          "reviewed_hash": "2a90c2f86674ff55660488d826512ddeb062806953e732cfd37da20e6a75cb7d",
+          "judgment": "revise",
+          "basis": "試作品を返す流れと画像を広報へ送る流れをAが保持。Bは時点・返却先は拾うが物を変える半点、C/Dは複数要素を混同する。短い指示で78ほどではない。",
+          "issues": [
+            "試作品を返す流れと画像を広報へ送る流れをAが保持。Bは時点・返却先は拾うが物を変える半点、C/Dは複数要素を混同する。短い指示で78ほどではない。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 54,
+              "reason": "試作品を返す流れと画像を広報へ送る流れをAが保持。Bは時点・返却先は拾うが物を変える半点、C/Dは複数要素を混同する。短い指示で78ほどではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "試作品を返す流れと画像を広報へ送る流れをAが保持。Bは時点・返却先は拾うが物を変える半点、C/Dは複数要素を混同する。短い指示で78ほどではない。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000371",
+          "reviewed_hash": "dcddffb751b94076210d9e08a861e4b0b8b2aa5dbb616e3dc03de4bf2db52516",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。試作品を返す流れと画像を広報へ送る流れをAが保持。Bは時点・返却先は拾うが物を変える半点、C/Dは複数要素を混同する。短い指示で78ほどではない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000372",
+      "reviewed_hash": "80ed5472c5124ce8289e0811d26b05706875d9f6fa4012322e67ef39631945a6",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aの謙譲とDの普通の丁寧体を両方適切とする。Cは主体を保つが過剰表現が未修正、Bは主体逆転。対象人物と社外場面が明示され77は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000372",
+          "reviewed_hash": "bb29e80d20743115f7164d901c4e5240cae42821353245d233f1cadb43f61e2a",
+          "judgment": "revise",
+          "basis": "Aの謙譲とDの普通の丁寧体を両方適切とする。Cは主体を保つが過剰表現が未修正、Bは主体逆転。対象人物と社外場面が明示され77は高い。",
+          "issues": [
+            "Aの謙譲とDの普通の丁寧体を両方適切とする。Cは主体を保つが過剰表現が未修正、Bは主体逆転。対象人物と社外場面が明示され77は高い。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 55,
+              "reason": "Aの謙譲とDの普通の丁寧体を両方適切とする。Cは主体を保つが過剰表現が未修正、Bは主体逆転。対象人物と社外場面が明示され77は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aの謙譲とDの普通の丁寧体を両方適切とする。Cは主体を保つが過剰表現が未修正、Bは主体逆転。対象人物と社外場面が明示され77は高い。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000373",
+      "reviewed_hash": "ff526b480f703f7a1cce831ce3da9a145041f5e3ac76f5b0b0ba3881fd67d51d",
+      "judgment": "accept",
+      "basis": "片方の靴下で止まった自嘲にAが自然に応じる。外出後・危険・恒久規則への誤答は共有意図と異なり低点で妥当。",
+      "issues": [],
+      "knowledge_classification_rereview": {
+        "judgment": "retain_language_only",
+        "basis": "全公開欄/全候補/理由/current metaを全文再読。説明書または規則は不適切な候補が持ち込む語で、公開の局所規則を適用して解く問題ではない。作者の新knowledge_dependency_reviewに同意。本文hash不変、意味受入れを維持。"
+      }
+    },
+    {
+      "id": "ja-conversation-rs-000374",
+      "reviewed_hash": "97f4ed8315b8b4e502a7e2ea1cf36fb3b4e951f8bc7fe978f14ba97c2d2b282f",
+      "judgment": "accept",
+      "basis": "場所名だけの抽出Aが明示条件を満たす。Bは廊下を今日の交換へ混ぜ、Cは事実を概ね保持するが出力対象を絞らない。Dは否定された台所で0。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000375",
+      "reviewed_hash": "e3af6c083e2a7993fd5e664bb1c9a7f8ffcd305f063f4dd98ec3d44d6c7e4bbb",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは既知の担当分だけを残す。Bの未回答創作、Cの全員拡張、Dの既知部分消去を区別できるが量化範囲は短い文に明示され82は過大。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000375",
+          "reviewed_hash": "069826f2a3203d93ba78ea601be77e6f223afbc81ebfffc6cc94923a6af2bbbc",
+          "judgment": "revise",
+          "basis": "Aは既知の担当分だけを残す。Bの未回答創作、Cの全員拡張、Dの既知部分消去を区別できるが量化範囲は短い文に明示され82は過大。",
+          "issues": [
+            "Aは既知の担当分だけを残す。Bの未回答創作、Cの全員拡張、Dの既知部分消去を区別できるが量化範囲は短い文に明示され82は過大。",
+            "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 58,
+              "reason": "Aは既知の担当分だけを残す。Bの未回答創作、Cの全員拡張、Dの既知部分消去を区別できるが量化範囲は短い文に明示され82は過大。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは既知の担当分だけを残す。Bの未回答創作、Cの全員拡張、Dの既知部分消去を区別できるが量化範囲は短い文に明示され82は過大。 暫定見積りであり実測ではない。",
+              "reason": "現行入力・候補差に即した根拠へ更新。レビュー実施の主張はmetaへコピーしない。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 25,
+    "accept": 25,
+    "revise": 0
+  },
+  "source_evidence_hash": "28d9e480cd7502da9dcb3032fc005a5681943e6673c730ba1117ba31bc789463",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

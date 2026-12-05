@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-22",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000566",
+      "authored_hash": "6da7ead1477ffa086dffdefe832feea8196b0a5b3fe2917b7ce45d06898a5c11",
+      "topic": "見守った手振りの交流から伝わる喜び",
+      "purpose": "自分が当事者ではない出来事の喜びを共有する",
+      "style": "日常の小さな出来事へのくだけた相づち",
+      "relationship": "雑談する相手",
+      "structure": "交流した二者と横で見ていた報告者",
+      "difficulty_basis": "行為者と観察者は公開文に明示され、同じ温かい相づちの中でその関係を保つ基礎的な選択。",
+      "author_self_check": "全候補が短い好意的な相づちで、肯定/否定の調子や丁寧さから答えを選ばせない。Dの話を聞いた感想も正当な方針として満点。車掌を含む先行入力の語句検索は未検出だが重複不存在の保証ではない。"
+    },
+    {
+      "id": "ja-conversation-rs-000567",
+      "authored_hash": "49d49cf6fde61f7d2e8beec19305463e2efc2f3e907fc447827ed733a047274b",
+      "topic": "散歩道の紹介に使うもってこい",
+      "purpose": "用途への適性を平易に言い換える",
+      "style": "案内文の一文言換え",
+      "relationship": "紹介文を書く人と読者",
+      "structure": "用途への適性と整備目的・利用実態・設備の区別",
+      "difficulty_basis": "もってこいの基本的な適性評価を、同じ案内文の整備目的・利用状況・設備の説明から区別する。慣用表現の理解が直接的な手掛かりになる27。",
+      "author_self_check": "全候補を同じ案内の一文にし、静かな小道という性質を保つ。peer指摘により誤答だけに極端な限定がある構造を除去し、自然な案内の中で適性と未提示の整備・利用・設備情報の差を評価する。文字数の一致は要求せず、配点は主内容の改変に基づく。",
+      "author_revisions": [
+        {
+          "reason": "MP fresh review: remove wrong-only extreme quantifier shortcut; keep meaningful natural guide statements",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000567",
+            "original_record_hash": "6ec5f7f68c1e2556e9fc4b8a8e78880f594888bf9e55b736128b2eca38223989",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000567",
+            "authored_hash": "6ec5f7f68c1e2556e9fc4b8a8e78880f594888bf9e55b736128b2eca38223989",
+            "topic": "散歩道の紹介に使うもってこい",
+            "purpose": "用途への適性を平易に言い換える",
+            "style": "案内文の一文言換え",
+            "relationship": "紹介文を書く人と読者",
+            "structure": "適性と設置目的・必然性・唯一性の区別",
+            "difficulty_basis": "慣用表現の基本的な適性評価を説明する課題で、誤答の限定は明瞭。文量や丁寧さではなく述語の意味を比べる27。",
+            "author_self_check": "全候補を同じ案内の一文にし、正答だけ留保を連ねない。原文の静かさを全候補で保持。もってこいの先行入力検索は未検出。"
+          },
+          "before_hash": "6ec5f7f68c1e2556e9fc4b8a8e78880f594888bf9e55b736128b2eca38223989",
+          "after_hash": "49d49cf6fde61f7d2e8beec19305463e2efc2f3e907fc447827ed733a047274b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000568",
+      "authored_hash": "4fec7f48134f6da85f291f3a2745e0927fecb2c1ae45aae7f8875201d78c7148",
+      "topic": "記憶を比較した記録と口裏合わせ",
+      "purpose": "説明をそろえる決定と記憶の照合を区別して訂正する",
+      "style": "作業記録の一文編集",
+      "relationship": "記録の書き手と読み手",
+      "structure": "比較行為と一致確認・選別・説明統一の結果の別",
+      "difficulty_basis": "実際の行為は公開される一方、整理・すり合わせといった自然な周辺表現が別の結果を持ち込む。全候補が同じ記録の文体で比較できる43。",
+      "author_self_check": "正答だけが長い否定説明にならず四候補とも行為の記録。食い違いの解消までは言われていない。口裏の先行入力検索は未検出。"
+    },
+    {
+      "id": "ja-conversation-rs-000569",
+      "authored_hash": "834648fb8abe34745a0968b67d35a7d1b292ad739bfeb6000bdef8f6bca62d41",
+      "topic": "発音の手本から自分の録音へのフィードバック",
+      "purpose": "学習者自身の音への具体的な指摘を依頼する",
+      "style": "先生への丁寧な一文依頼",
+      "relationship": "発音の先生と受講者",
+      "structure": "手本提示と本人の録音評価の対象・目的",
+      "difficulty_basis": "録音と改善対象は公開される直接的な依頼作成。全候補を丁寧な一文にし、敬体の有無でなく対象と求める指摘の違いを比べる37。",
+      "author_self_check": "Dは聞くという動詞を繰り返さなくても自然に依頼が成立するため満点。Aも改善点の依頼という価値は残し.5とする。例題追加の既存課題とは手本提示/本人の音評価という対象の違いが中心。"
+    },
+    {
+      "id": "ja-conversation-rs-000570",
+      "authored_hash": "1991695389383c16ab0fb9b80247cb1f134b55c96573680eb775256c982f27ce",
+      "topic": "準備の資材がそろった後に足りない手",
+      "purpose": "手が足りないという訴えを受けて助力を申し出る",
+      "style": "友人へのくだけた申し出",
+      "relationship": "催しを準備する友人同士",
+      "structure": "資材不足と作業者不足の区別",
+      "difficulty_basis": "箱とテープがそろったとの対比から人手を補う明瞭な場面。四候補とも申し出として自然だが、支援の内容が異なる35。",
+      "author_self_check": "全候補をじゃあで始まる柔らかい申し出にして断定/質問の形式を正答手掛かりにしない。C/D両方満点で、短い省略応答も許容する。人手の先行検索に夜間開館計画はあるが、本件は資材と人手の不足を区別して今の助力を申し出る別目的。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9e02c09b0515fa5607f924205c9a96b33e010bcd09228635e7ee4530a456bad4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

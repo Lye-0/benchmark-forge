@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-55",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001361",
+      "authored_hash": "422ea029c36942774e5ffd57263091f61fac53eea1f681b8faa8ecc23cb1f2f7",
+      "topic": "話に花が咲くの盛り上がりと声量",
+      "purpose": "慣用句の意味を具体的行動へ過剰に展開しない",
+      "style": "学習者への平易な説明",
+      "relationship": "日本語の文章を読む人",
+      "structure": "字義候補→用例→笑いへの飛躍→声量の疑問→説明",
+      "difficulty_basis": "文脈で慣用句を解決した後も、意味を笑いや大声の一つの情景に固定しない。",
+      "author_self_check": "最終要求が慣用句なしなので、別の慣用句で言い換えず平易な行為説明にする。声量や笑いの有無を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001362",
+      "authored_hash": "36b46985271161a017cbbd74111fcf58b74883200f35872db9c00f05ffe8654e",
+      "topic": "戻った漫画と消えた日常の用事",
+      "purpose": "物の回復を関係の不全へ置き換えない",
+      "style": "穏やかな普通体",
+      "relationship": "妹の引越し後の変化を話す人",
+      "structure": "全返却→棚と感覚の差→声のきっかけ→関係不全の否定→変化の共有",
+      "difficulty_basis": "比喩的なきっかけの話を、実際に会話不能や疎遠という強い状態にしない。",
+      "author_self_check": "距離や連絡頻度を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001363",
+      "authored_hash": "c35f2084e0ce53ffa6ed3ab832cd17b0bf53a18a86afa53265f4cdc3c8c010a2",
+      "topic": "一人一個ずつと種類の重複",
+      "purpose": "配分の個数を選択肢の排他性へ広げない",
+      "style": "学習者への直接の説明",
+      "relationship": "ゲームのルール文を読む人",
+      "structure": "ずつの疑問→数と色→禁止未設定→友人の反論→在庫条件→可否",
+      "difficulty_basis": "同じ物を同一の一個と同じ種類に分け、個数の分配と色の一意性を混同しない。",
+      "author_self_check": "実在ゲームのルールは使わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001364",
+      "authored_hash": "604cc4959cf4ada967c8b4474cd607841ee4b938700646859dddd81aaa74cde7",
+      "topic": "同時に開く二つのカーテンの開演",
+      "purpose": "同期した物の動きを対人の合図へしない",
+      "style": "軽い普通体",
+      "relationship": "朝の小話の聞き手",
+      "structure": "同時開閉→開演の比喩→人は不明→本人の気分",
+      "difficulty_basis": "同じタイミングだけを保ち、意図的な合図や交流を足さない。",
+      "author_self_check": "向かいの家の住人を特定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001365",
+      "authored_hash": "57c25eabf4eb10bfb7ad87ec2b170467db973a69099b5779fce19a5a729a857f",
+      "topic": "注意点の多い引継ぎへ質問の余地を添える",
+      "purpose": "支援の姿勢を無制限の即答約束へ変えない",
+      "style": "同僚への丁寧な一文",
+      "relationship": "引継ぎ資料を作る人",
+      "structure": "怖い文→修正範囲限定→質問歓迎→即答不可→禁止形回避→一文",
+      "difficulty_basis": "不明点連絡を歓迎することと回答時限の約束を分け、指定範囲だけを修正する。",
+      "author_self_check": "資料の具体内容や社内体制を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001361",
+      "before_hash": "662fbcb8e0bd210ea6251e7ed155cd59949b8134c5eaacc32f1ece287d1c3c19",
+      "after_hash": "422ea029c36942774e5ffd57263091f61fac53eea1f681b8faa8ecc23cb1f2f7",
+      "reason": "独立peer指摘に従い、慣用句なしの指定に対する会話が弾むという別の慣用表現を平易な説明へ変更。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "50e4903f8d567e55a1f44b9955c9ff72653158dc66b9d46965076de88036af1d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

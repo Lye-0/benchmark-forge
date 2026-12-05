@@ -1,0 +1,96 @@
+{
+  "batch_id": "C-mt-b-03",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All ten full histories, all references, evaluation fields and authoring metadata actually read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001066",
+      "reviewed_hash": "a84abb15aaf1adc835044627dbb4a5456618355553bdc255a7debf917d0a3269",
+      "judgment": "accept",
+      "basis": "同じ袋を抱えて目が合った場面を本人確認と呼ぶ冗談として受け、取り違えや盗みの事件を作らない二例。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001067",
+      "reviewed_hash": "4602383c2ec217d4530ff45e207a275fc6d8ab7d6f7b0077ece79e4a0f2ed286",
+      "judgment": "accept",
+      "basis": "白を使用済みという更新から残る青の用途を箱を閉じると解く。用途だけでも短い説明付きでも認める基準が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001068",
+      "reviewed_hash": "4992480a8ddb4f53c40eb87037044a826016c33a2ee033b8f08b261b0e912764",
+      "judgment": "accept",
+      "basis": "二時間昼寝の誇張と用事なしの補足を保持し、反省終了とお茶への離席を軽く受ける。睡眠の指導へ戻さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001069",
+      "reviewed_hash": "23445340b755dfcb4452fbce3cb19d3b9e4884f50c02c85c3b5cebdc2d20ccb1",
+      "judgment": "accept",
+      "basis": "修正後の全履歴・参考・条件・metadataを再読。未提示の日付が除かれ、解決済みの名前の謝罪を重ねず、借用へのお礼に限定する自然な文になった。返却済みともしていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001070",
+      "reviewed_hash": "d3827f7979d02d66552eaae508a2d4813428373367a113a3acb426285aa7e776",
+      "judgment": "accept",
+      "basis": "素材紹介の初期解釈を捨て、机に置いたまま触れられる案内へ変更。お手に取るを避けた二参考は許可と持上げ禁止を両立する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001071",
+      "reviewed_hash": "7895b16e521f43d855dc763b6d260eecd651fcdd1000d6eec67b8915dc7bde82",
+      "judgment": "accept",
+      "basis": "講評会の満席と展示の予約不要を別々に保持し、キャンセル待ち不可も明記する。催事全体の満員や予約必須へ広げない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001072",
+      "reviewed_hash": "16d261ca90754363b641fb7d33f037c8f81166e0873671fa525ff9d14a72fe55",
+      "judgment": "accept",
+      "basis": "左右違いのデザインを不備とする初期推測を訂正し、本人と友人が笑うやり取りを受ける。狙いは控えめな読みであって事前意図を確定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001073",
+      "reviewed_hash": "cd3b57b1e1a39223a7dd5fe63c3f206c8c2d4e9f6f664abe618666d68770d971",
+      "judgment": "accept",
+      "basis": "小さいのは帽子で大人用を子どもが持つという関係を確認し、本人の修正文に不必要な誤りを作らない。持つことと所有することを区別する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001074",
+      "reviewed_hash": "dcfa5855b56a6992aa54d3d8ba2caa942965219b08310ae618ba3c8e3d63e6f8",
+      "judgment": "accept",
+      "basis": "三種の印のうち次回対象は印なしの未検討二案と保持し、強調された線の見送り案を戻さない。次回の決定までは約束しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001075",
+      "reviewed_hash": "4a799c0ec49af89a6c9b67815457968fc8e3fc5420a6ebd32bca6e2d85ad0b71",
+      "judgment": "accept",
+      "basis": "猫のぬいぐるみを本人が置いた訂正を保持し、編み物が完成せず写真が増えた冗談を受ける。生きた猫への対処を提案しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001069",
+      "reviewed_hash": "b82b66270cb66be23741fa2bcc696a152276483c0fa7901b5e1a4fa1643c5358",
+      "judgment": "revise",
+      "basis": "名前のお詫び済み・道具返却未完了という履歴は参考に忠実だが、参考冒頭の「今日は」は掃除や貸与が当日という未提示時点を足すため削除が必要。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[0]",
+          "issue": "今日は introduces an unstated day; remove it."
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "67a0089d0cff1969fcf68db48d183863e4dfd793e2e343562ef944fa637a9036",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

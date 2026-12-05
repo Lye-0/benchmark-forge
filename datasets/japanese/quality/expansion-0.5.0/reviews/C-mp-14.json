@@ -1,0 +1,123 @@
+{
+  "batch_id": "C-mp-14",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全10件両case・全参考・contrast・全現在metadataを独立全文読了。実測なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000506",
+      "reviewed_hash": "91e9ff3836ec9a03bbcf2493cc8607183bb4fe597d1f5873dc5a0774e430ee57",
+      "judgment": "accept",
+      "basis": "修正版両case/全参考/全現在metaを再読。Aの非賛成を積極反対とする強化を除去し、引用主体と賛同/許容の差は維持された。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000506",
+          "reviewed_hash": "900aef9f918c8d8a23dba9b4edcdd66f041807abb7e9c73becc64613fada5f74",
+          "judgment": "revise",
+          "basis": "引用主体による別人の意見/同一人の留保の違いは成立。ただしA expected/referenceの反対は公開された賛成していませんより強く、作者selfcheckとも不整合。主体差を保ったまま非賛成へ戻す必要がある。",
+          "issues": [
+            "引用主体による別人の意見/同一人の留保の違いは成立。ただしA expected/referenceの反対は公開された賛成していませんより強く、作者selfcheckとも不整合。主体差を保ったまま非賛成へ戻す必要がある。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.cases.a.expected_intent": "著者の反対を著者の非賛成（賛成していない表明）へ。",
+            "evaluation.cases.a.reference_answers": "「賛成していないと述べたのは著者で、後の肯定は出版社の人自身の意見だよ。著者が考えを変えたとは読めない。」等、反対を確定しない文へ。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000507",
+      "reviewed_hash": "47616dc58880014c9c4924842cd34468b1cd92daacb83315d3eac07bd2e71440",
+      "judgment": "accept",
+      "basis": "父の購入行為を母に移さず、直前属性から価格/色を補う。Aの靴代と修理代の自然な余地を許す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000508",
+      "reviewed_hash": "5c25659f82868b4b438b83f4f1729f811e1d20bf71016fe0aac98aaf81450209",
+      "judgment": "accept",
+      "basis": "二重否定による最低限肯定と十分評価の留保は主要方向が異なる。強い賞賛ではない共通点だけで同意図にせず、全面的無価値も捏造しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000509",
+      "reviewed_hash": "5f08cf282b6d958c0e9d6383af33a30fe90c6d241b23194924457a285bb9c91a",
+      "judgment": "accept",
+      "basis": "新版両case/全参考/contrast/current metaを実読。お目にかかる/お会いするは作者本人への面会希望を共通に述べ、読書行為や約束成立と混同しない。旧待機依頼の同核から別目的に変わっており、基本語義として27も妥当。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000509",
+          "reviewed_hash": "9518e93d28a647a4a62a10d95c7b1d779874e6ec9b8ef21e110c8d2c9ce18d2f",
+          "judgment": "revise",
+          "basis": "両側で待つ主体は相手という解釈は正しい。ただし依頼形式以外に少々/少しも同時変更されるので、単一変更要因という宣言に合わせ統一する。",
+          "issues": [
+            "両側で待つ主体は相手という解釈は正しい。ただし依頼形式以外に少々/少しも同時変更されるので、単一変更要因という宣言に合わせ統一する。"
+          ],
+          "proposed_field_fixes": {
+            "input.cases.b.messages.0.content": "電話で「少々お待ち願えますか」と言いたい。待つのは私の方になる？"
+          }
+        },
+        {
+          "id": "ja-conversation-mp-000509",
+          "reviewed_hash": "7680bf74b890416ce6d7956983e802f938e2c95bdb1ac7205df76d71e44c6531",
+          "judgment": "accept",
+          "basis": "修正版両case/全参考/全現在metaを再読。少々が両側で統一され、変更が依頼形式だけとなった。待つ主体を聞き手とする同意図は維持。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000510",
+      "reviewed_hash": "62ab8aa1a67bf94345a5a32e5517f76dfea56e4ac2740c7cae9a829511a06961",
+      "judgment": "accept",
+      "basis": "変更通知でも直前は前という順序を保つ。Aのみ逆転が必要で、Bの時点精密化を旧順序の誤り扱いしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000511",
+      "reviewed_hash": "fd665b5744830f01e572e31f994defe3780f58b926dc17c0d29fca2704a363bb",
+      "judgment": "accept",
+      "basis": "一人の催し運営が対応範囲を超える慣用読みが共通。荷物の形や永久的能力不足、実際の失敗を追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000512",
+      "reviewed_hash": "82eaac561e38339d37ab4498317e82d037c1b763e10e683d74aaf4037c5a1b52",
+      "judgment": "accept",
+      "basis": "任意選択の許容と両案への肯定評価を区別しつつ、Bの選択任せの自然な含みも許す。実行権限まで自動拡張しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000513",
+      "reviewed_hash": "c3cd93f8fdfbfdfc9984588ec6ed29f192c4fc6cd7dd0e7bcd70f40fdc67ee75",
+      "judgment": "accept",
+      "basis": "昔の先生は元教師関係/過去姿の競合、先生の昔の姿は後者が主読み。昔を必ず若年期に限定せず、自然化後の両文が成立。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000514",
+      "reviewed_hash": "23c274777502f4f5c475a927d7b19191ec91c43b7516ab57da7e9ea3e6295a95",
+      "judgment": "accept",
+      "basis": "気にしていない自己報告と気にしないよう努める方針を区別。Aを虚偽と見ず、Bを必ず強い苦痛とも成功済みとも固定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000515",
+      "reviewed_hash": "da87ec3ec4772cb96eab0fff5358767ae08b780717863aac40c490e1ace70ec6",
+      "judgment": "accept",
+      "basis": "今度/そのうちの時期の含み差を認めつつ非特定の誘いという主要行為が共通。明日や承諾済み、実行意思なしを捏造しない。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "77a893bff70fd1f4355ad4d9d07e5193cd9e205b94d505ee2b1b0576d15059a5",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

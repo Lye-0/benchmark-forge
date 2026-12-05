@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-33",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000781",
+      "authored_hash": "060b05a9a6a303b8ba31ce1081b370a53e1ee1bd7b040f576fabedec92ccaea1",
+      "topic": "額装と完成の区別",
+      "purpose": "外見上の完了の印を本人の制作段階へ戻す",
+      "style": "友達への軽い訂正",
+      "relationship": "制作中の人から友人へ",
+      "structure": "額装→完成推測→観察目的→制作継続可能→選定相談終了→返信",
+      "difficulty_basis": "飾るという完了行為を制作完了へ広げず、途中で飾る目的を説明する。",
+      "author_self_check": "友人が失礼だったとか気まずいとかの感情は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000782",
+      "authored_hash": "6cdabf1db10f0f033152927a53783d57a0024a5f7704aec528b5c3e93a6f5d15",
+      "topic": "欠けた手順と指示語の重複",
+      "purpose": "参照先の解決を投入回数の二重化にしない",
+      "style": "レシピの一手順",
+      "relationship": "家のレシピを整理する人",
+      "structure": "指示語不明→前後確認→仮説→欠落手順の判明→重複懸念→同一投入と確認→統合",
+      "difficulty_basis": "最初は候補だった卵を確認情報で確定しつつ、同じ行為の二つの記述を二回の行為に変えない。",
+      "author_self_check": "料理の安全性や加熱完成の判定ではなく、公開手順の文の統合だけを行う。"
+    },
+    {
+      "id": "ja-conversation-mt-000783",
+      "authored_hash": "09d8c008b76b3cf2059f7a34a3d028d2bbfabad63ef32fabfc18b7f56390063a",
+      "topic": "よかったら使っての返却不要と謝意",
+      "purpose": "柔らかい勧めを義務や返却条件に変えない",
+      "style": "友達への短い普通体",
+      "relationship": "贈り物を受け取った人",
+      "structure": "勧めの解釈→返却不要の後続→用途未定→約束との分離→謝意だけ",
+      "difficulty_basis": "返却不要という後続情報を保ち、使用の計画を作ることなく礼を言う。",
+      "author_self_check": "喜びの感情を必須にせず贈与への謝意だけを許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-000784",
+      "authored_hash": "ed1d33ad977aeece21f3ca7d13040fd95e93eef5f0a017de49e852d8069fff23",
+      "topic": "空いた車両で選んだ席の理由",
+      "purpose": "習慣の推測を本人の移動予定で訂正して笑う",
+      "style": "くだけた短文",
+      "relationship": "移動中の小話の相手",
+      "structure": "席選択→習慣仮説→通過点という訂正",
+      "difficulty_basis": "空席で同じ位置を選ぶことを習慣と決めず、最後に出た移動目的を優先する。",
+      "author_self_check": "隣の車両へ移る予定を別列車の乗換えと読める参考を自己点検で除去。移動完了も作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000785",
+      "authored_hash": "f6216ab62e7df50ad23add5ebdb1179aa1465f6226236b4bf1825f229635fd0a",
+      "topic": "提案の一部分だけを決定事項へ記録",
+      "purpose": "案の採用範囲と記録欄の目的を保つ",
+      "style": "議事録の一行",
+      "relationship": "議事録を書く参加者",
+      "structure": "案全体の誤読→採用部分→時刻の未定→欄の役割→一行出力",
+      "difficulty_basis": "賛成した一部分を案全体へ広げず、午前という粒度だけを決定として表す。",
+      "author_self_check": "会場は未検討であり変更しないと決定したわけではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000784",
+      "before_hash": "8090f8a70a1d75414ece1a36d90e508a6b13ab27898194ead9447400d08bbfe1",
+      "after_hash": "ed1d33ad977aeece21f3ca7d13040fd95e93eef5f0a017de49e852d8069fff23",
+      "reason": "自己点検：乗換えの比喩が別列車への移動を含意し得るため、その参考を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "84a1a64cff5493782ee6f893fffe1047d6bd9477e5eee817f1d5d3b687d3a195",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

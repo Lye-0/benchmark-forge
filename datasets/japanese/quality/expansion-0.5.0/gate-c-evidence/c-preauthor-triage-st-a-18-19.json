@@ -1,0 +1,92 @@
+{
+  "source_evidence": "reviews/c-preauthor-triage-st-a-18-19.json",
+  "source_evidence_hash": "6676d27ce6dcc422ad7655fd8daace70d28ff0b495c0259d5729e5e7cceec69c",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "author": "audit_st_a",
+    "model": "GPT-6-astra (medium)",
+    "method": "主要句をrepo/outside全draftへ検索し、以下の意味上の比較対象は全公開欄と存在する現行authoring metadataを実読。全体の重複不存在を保証する機械検査ではない。",
+    "comparisons": [
+      {
+        "id": "ja-conversation-st-001226",
+        "current_hash": "9337e4d5ab1d4a6b83d354b78bebea81cfcde506745956ce77ee7fab7ee69050",
+        "compared_id": "ja-conversation-mt-001346",
+        "read_hash": "a68ba9e85e4b5305cc365c35997dd94a5883749b71828c9965e8f16c67bd7260",
+        "judgment": "retain_distinct",
+        "basis": "幼少期の自分の問いから自己像を感じる受容と、祖父の体験/作者/録音時点を紹介する三文の忠実性は別目的。"
+      },
+      {
+        "id": "ja-conversation-st-001226",
+        "current_hash": "9337e4d5ab1d4a6b83d354b78bebea81cfcde506745956ce77ee7fab7ee69050",
+        "compared_id": "ja-conversation-mt-000741",
+        "read_hash": "1505644289179c8cb2607e3fe97fbda037aeab59a5c2f377c9a8de7082749287",
+        "judgment": "retain_distinct",
+        "basis": "昔の自己への声の感覚の共有と、架空のラジオに未知の曲が戻る結び二文の作成は別目的。"
+      },
+      {
+        "id": "ja-conversation-st-001227",
+        "current_hash": "c1d2dd4af77e2c0d86586946dcae6eb5618202d69e5554ec45e5809605fa038b",
+        "compared_id": "ja-extended-minimal_pair-000096",
+        "read_hash": "bc88b4a4c48a73cf61c97bb01e564dba358fa6e2e54054d2956f961a9e5dd0fd",
+        "judgment": "retain_distinct",
+        "basis": "旧は任意/不利益なしが公開明示され上下関係が変わっても義務にしない。新は代理伝達の発意者を隠さず、任意性未確認を保証しない対人対応。"
+      },
+      {
+        "id": "ja-conversation-st-001228",
+        "current_hash": "832c45329523e2ccd4afd79127c40c037266d25af7b60bb7c817ef725d680de3",
+        "compared_id": "ja-conversation-st-001451",
+        "read_hash": "446714729c81bc020d6747445c47c8a8579f647f1143e5822231945a8e47e27e",
+        "judgment": "retain_distinct",
+        "basis": "留守電の母の声を名乗る前に分かる可笑しさと、急がない折返し希望の締め文案は異なる。"
+      },
+      {
+        "id": "ja-conversation-st-001229",
+        "current_hash": "3e96377d84194d4992c942281ffbca2e06aa478f1d74b9ec0c33746064436c34",
+        "compared_id": "ja-conversation-mt-001386",
+        "read_hash": "1a318ba08b07a6381b9a96e8fcd2766f7411156d2b6012147edc593edc3de06c",
+        "judgment": "retain_distinct",
+        "basis": "現行MTは同姓店員の放送への反応。検索時の旧時計案も電池の操作への自己訂正ではなく、現在の主場面も異なる。"
+      },
+      {
+        "id": "ja-conversation-st-001231",
+        "current_hash": "29605be6cffe736fbd6ec6f62cce1275e1aa143e256089f747f04d9f73f7cb8a",
+        "compared_id": "ja-conversation-mt-000864",
+        "read_hash": "6e670a6158a5a265bde9661b35fec763f7de9c5eb8e230c7aa26396c4eb69267",
+        "judgment": "retain_distinct",
+        "basis": "実際の音読の息継ぎ調整の丁寧な説明と、書いた文の中心を追いにくいという批評を子へ比喩なしで伝える課題は異なる。"
+      },
+      {
+        "id": "ja-conversation-st-001231",
+        "current_hash": "29605be6cffe736fbd6ec6f62cce1275e1aa143e256089f747f04d9f73f7cb8a",
+        "compared_id": "ja-conversation-mt-000602",
+        "read_hash": "0db472f4022bee761c9a2bfe028c9f0a7f85143f3115c9be00bd8dc1d670d87c",
+        "judgment": "retain_distinct",
+        "basis": "読点と息の関係の説明と、過去の引用の括弧整理で命令を実行しない編集判断は異なる。"
+      },
+      {
+        "id": "ja-conversation-st-001232",
+        "current_hash": "79a99896884584113078a1fe38f5a358c6879b1be843d54056ee3c48454808ee",
+        "compared_id": "ja-conversation-mt-001070",
+        "read_hash": "d3827f7979d02d66552eaae508a2d4813428373367a113a3acb426285aa7e776",
+        "judgment": "retain_distinct",
+        "basis": "飼い主の許可後の犬の回避行動に応じ距離を取る判断と、展示の触れる/持ち上げ不可という明示規則の表示文案は異なる。"
+      },
+      {
+        "id": "ja-conversation-st-001233",
+        "current_hash": "34650df9e001d01208192d1e20060b4cc9525512cc522321ab01a4f34fd4a1f8",
+        "compared_id": "ja-conversation-mt-000606",
+        "read_hash": "bbe0c379b3e4e6583e1001f821cf4271529611279978909f377eaa822414e783",
+        "judgment": "retain_distinct",
+        "basis": "MTのなんもは反応の不在で主目的は解決後の発表への送り出し。新は謝意に対する方言の返礼の語義。"
+      },
+      {
+        "id": "ja-conversation-st-001237",
+        "current_hash": "c2be5d167c5267324d37eb7a81876986deff614a24c861da228b9dd2d05c6f87",
+        "compared_id": "ja-conversation-st-001499",
+        "read_hash": "066672c994479b8b9e465493d79cf934482c7c91d6c1aadd6c5a103b78eef8de",
+        "judgment": "retain_distinct",
+        "basis": "他者が覚えていた過去の自分への感動と、自分に移った友人の口癖の現在の対人印象を考える相談は異なる。"
+      }
+    ]
+  }
+}

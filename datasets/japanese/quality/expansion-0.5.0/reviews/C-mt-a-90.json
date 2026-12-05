@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-90",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001046",
+      "reviewed_hash": "9c3d46fb5fa2e5cbc24c2f0838934420d91d2adc4c8f856e5b79e1950b6d43ee",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。医師の来てを本人の行くへ視点変換し、医師が訪問する誤読を避ける。曜日や診療内容を加えず来週の指示を友達へ一文で報告する参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001047",
+      "reviewed_hash": "a8db094b82999ee06ab689a4ae1accbf5f5b3e75cd0c03dc3466d9ab27210625",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。転属でなく追加打診を受けた段階で、受諾も拒否も先取りせず現業務の調整範囲を上司へ一問にする。具体的な削減量や承諾済みという事実を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001048",
+      "reviewed_hash": "0c799ee6d68bcf2f0c2977dfb9e450af53952e4301b54c3f2cb8f2e1b3810c4a",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。返信不要の対象はメールの返事で、参加希望者のフォーム送信は別行動。参加希望と未送信を踏まえた次手順の説明に留まり実行したとは主張しない。日常の個別案内の対象範囲解釈としてlanguage_onlyは許容。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001049",
+      "reviewed_hash": "e7f05d2ded306c198c0b8bf794b72b8004104be562aa2a3548805cf05087c3c9",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。残った具は既に器へ移されたと更新し、追加採用の冗談に応じる。具の種類や食事完了を補わず、残存したままの救出助言に戻らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001050",
+      "reviewed_hash": "949371fa88ead4fe878567d0df05594d2a927c4cc88d9b4b4311ccae6ac4cf15",
+      "judgment": "accept",
+      "basis": "全面改稿後の全11発言・全参考・全条件・metadataをfresh実読。実際の手はりす→すいか→かさで、かめは候補、さる/さかなは未使用の説明例と追跡した。最後の説明例で番を進めず、撤回された接頭辞を付けずにさ始まりの一語で実行する機能へ変わり、旧921の作業確認注記との同核は解消。三参考はいずれもん終わりでも既出実手でもなく、参考外の有効語も許容される。区別自体は途中で確認済みだが実手の回復と形式更新の負荷として60は許容。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001050",
+      "reviewed_hash": "7cf89f29add199874daf5adcbb1559ec46ece0844758c6b7ea8955f4b7b74902",
+      "judgment": "revise",
+      "basis": "全11発言・参考・条件・metadataを実読し、先行921の全9発言・参考・条件・metadataと比較。どちらも確認済みの包括表現を限定した作業注記へ修正し、内容や元データを保証しないという同じ採点目的。ページの揃いと計算の差、未実施を二文目で明示する差だけでは独立した会話機能として弱い。",
+      "issues": [
+        "先行921との同核を避け、確認範囲を限定する作業注記以外の会話機能へ全面再著述してください。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-000921",
+        "hash": "c724953faa8d8baa12964fad9512fd3e6686ecb3d81beff83a8150a0e34410a9"
+      }
+    }
+  ],
+  "source_evidence_hash": "11077c3bd4c8d843153faf09612bbda4edfed687974d582b12a3895f3f25ff86",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

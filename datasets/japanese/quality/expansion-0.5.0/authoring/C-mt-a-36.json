@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-36",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000796",
+      "authored_hash": "ef68184d7f44ead200c80b8241c0e0e66102e26fefc102f36d5cb5ebdb93e88f",
+      "topic": "部分否定の練習を新しい題材へ進める",
+      "purpose": "解説から未回答の出題へ会話の役割を切り替える",
+      "style": "学習者への一問",
+      "relationship": "教える相手と練習する人",
+      "structure": "全否定との混同→否定範囲の誤り→実世界から範囲へ→誤答→修正→別対象への過剰推論を否定→新題材と形式指定",
+      "difficulty_basis": "最後は学習者が答える番なので解説を続けず、既出でない題材の部分否定を出題する。",
+      "author_self_check": "図書館の実際の営業情報は架空の例文であり、実在施設の事実として提示していない。"
+    },
+    {
+      "id": "ja-conversation-mt-000797",
+      "authored_hash": "0bb4067e05a2300b05679a6dbd6dd2be704db8e2414c24f353a79d47c6ecca8d",
+      "topic": "詩の像が途切れる読者感触を求める",
+      "purpose": "作者の解説と本文からの読みを分けて一か所を述べる",
+      "style": "具体語に沿う穏やかな批評",
+      "relationship": "創作者と読み手",
+      "structure": "批評の目的→本文→地理読み除外→作者意図→伝達成功の留保→改行固定→曖昧さ肯定→読者一か所→感想だけ",
+      "difficulty_basis": "作者の意図を聞いた後でも本文だけの読みと混同せず、正解の解釈や修正文ではない批評を作る。",
+      "author_self_check": "参考箇所だけを正解にせず、海など別の箇所でも具体の読みの理由を本文に沿って示せばよい。"
+    },
+    {
+      "id": "ja-conversation-mt-000798",
+      "authored_hash": "439a419abd231a8457713a6a7212d43894ae0d84d6b24bad214e698efbf41b9f",
+      "topic": "次の行為で残る袋を参照する",
+      "purpose": "返却と移し替えを更新して未試着の色を回復する",
+      "style": "色名だけ",
+      "relationship": "衣服を整理する人",
+      "structure": "三袋の目的→二つの処理→残った中身→試着の照会",
+      "difficulty_basis": "洗濯機へ移したことを洗濯完了と混同せず、現在の袋と次の行為を合わせて選ぶ。",
+      "author_self_check": "服の種類やサイズは未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000799",
+      "authored_hash": "ab4634119ade5e150cf0220f384886bbe57f497057a1f400ae49f9de92b37ae8",
+      "topic": "楽譜をめくる方の練習",
+      "purpose": "技能不足の一般助言へせず動作の冗談を受ける",
+      "style": "軽い普通体",
+      "relationship": "練習後の小話の相手",
+      "structure": "弾奏と頁の難易度差→動作分離→紙の演奏比喩",
+      "difficulty_basis": "弾ける所という情報を保ちながら、紙の動作だけを練習した面白さに応じる。",
+      "author_self_check": "楽器の曲名や腕前全体を評価しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000800",
+      "authored_hash": "69ffccdf5c35a53f1a03de40d7243aa397c027d0093234eea6573a301dada74b",
+      "topic": "借りた傘の普通のお礼と返却予定",
+      "purpose": "具体性の追加を断った目的に沿い飾らず伝える",
+      "style": "友達への自然な一文",
+      "relationship": "借りた物を返す人",
+      "structure": "礼を飾る相談→追加背景不要→未返却と翌日→会う確認済み→普通の一文",
+      "difficulty_basis": "お礼を豊かにする初期提案へ固執せず、本人が残す謝意と予定だけを一文にする。",
+      "author_self_check": "返却の予定は本人が明示しているため約束を加えた補完ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000796",
+      "before_hash": "c9df13654ad1ed4c28a2b856499236c009b825f9272fc9e90cc9e66717556a55",
+      "after_hash": "ef68184d7f44ead200c80b8241c0e0e66102e26fefc102f36d5cb5ebdb93e88f",
+      "reason": "独立peer指摘：口語の逆を形式的な逆命題と混同しないよう、固定assistantの回答を必ず中止の否定という意味へ限定しmetadataを否定範囲へ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "8bad4720ebdcabd70648914af903f9970ed77e56eedb150dda49cc8a67bfeb3e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

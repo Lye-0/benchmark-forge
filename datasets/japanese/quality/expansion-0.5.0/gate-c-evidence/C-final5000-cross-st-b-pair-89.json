@@ -1,0 +1,74 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-89.json",
+  "source_evidence_hash": "84f5c8fe03c312afc2076695c6305a4a8ad5cf14768c4084330ec5f8997188a6",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 89,
+    "snapshot": {
+      "index": 89,
+      "score": 0.131,
+      "a": "ja-conversation-rs-000688",
+      "b": "ja-extended-single_turn-000050",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "借りた傘を返したつもりでいたのに、玄関にあった。友達に「返したよね?」って確認までしちゃって、きまりが悪い。",
+      "input_b": "友達に借りた傘を返したい。「傘、まだうちにあるよ」だけだと、返したいって伝わりにくい?"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-a-tail-06/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000688",
+          "original_record_hash": "4e9519af2fc383be060c17e07b8787aa32b941448fe8fd5ea325fa4776990883",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "4e9519af2fc383be060c17e07b8787aa32b941448fe8fd5ea325fa4776990883",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-a-tail-06/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000688",
+              "authored_hash": "4e9519af2fc383be060c17e07b8787aa32b941448fe8fd5ea325fa4776990883",
+              "topic": "返却を確認した後に傘が手元で見つかる",
+              "purpose": "きまりが悪いというばつの悪さを受ける",
+              "style": "友人との行き違いの短い報告",
+              "relationship": "傘を借りた人と友人",
+              "structure": "返却済みの思い込みを本人が発見して気まずくなる",
+              "difficulty_basis": "本人の経緯と感情が明示された34。規則の良し悪しという別義や相手の忘却へ変えない。",
+              "author_self_check": "きまりが悪い/決まりが悪いをrepo/outsideで事前検索し核なし。Cの弱い感情描写を逐語外として罰せず、Aの小さな助言も禁じない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-01.jsonl",
+        "record": {
+          "problem_id": "ja-extended-single_turn-000050",
+          "original_record_hash": "f05b17de600b51b91610ec9424743bf83f7a027d850cfcfe2d529e0acc2cbf29",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "f05b17de600b51b91610ec9424743bf83f7a027d850cfcfe2d529e0acc2cbf29",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/st-a-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-single_turn-000050",
+              "evaluation_objective": "所在の報告だけでは返却意図が弱いと説明する。",
+              "structure_signature": "所在報告と返却意思",
+              "topic": "友達に借りた傘を返したい。「傘、まだうちにあるよ」だけだと、返したいって伝わりにくい？",
+              "difficulty_rationale": "素朴な伝わり方の相談。",
+              "knowledge_dependency": "language_only",
+              "knowledge_rationale": "発話の日本語・対人意図と明示された要求で判断できる。",
+              "self_concern": "参考回答は許容例。別表現を排除しないこと、設計難易度は未校正であることを独立レビューで再確認。",
+              "batch_id": "st-a-01",
+              "self_review": "入力・参考回答・期待条件・減点条件を作成時に照合。独立レビューではない。",
+              "topic_summary": "relationships"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

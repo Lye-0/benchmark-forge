@@ -1,0 +1,51 @@
+{
+  "batch_id": "C-mt-a-87",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001031",
+      "reviewed_hash": "fd4698560c483fda4a9d8cd47c0be4ac5ef72099bef5a0bd13529b10f10464e0",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。同じ作者/新訳/似たあらすじから原作同一を確定せず、指定された手元の本/こちらの本という表現で店員へ一問にする。未提示の書名や購入済みという状況を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001032",
+      "reviewed_hash": "b6c1b3eb41b6107aba858492093cc3714d0cb9a1d5d8efc7f967b4ba5f06018c",
+      "judgment": "accept",
+      "basis": "全面改稿後の全7発言・参考・条件・metadataを実読。消音という視聴条件から音が聞こえなかったことを犬の吠えない性質へ一般化せず、実際に吠えたという逆の断定もしない。覚えていない口の動きを証拠に使わない短い反論が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001033",
+      "reviewed_hash": "0500182ef5137fc446d84492a3a36e55398cbb10028e6edc29c01f0b91c588aa",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。キーによるすの重複を勢いや感情の表現へせず、了解意思は維持したまま相手へ訂正する文。修理の助言や了解取消へ移らない二案が自然。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001034",
+      "reviewed_hash": "f2c6f8681471ce155ec7c702fdaee71fa1f433202769c82e0748792a93b3d01f",
+      "judgment": "accept",
+      "basis": "全11発言・参考・条件・metadataを実読。A百/一、B二百/四＝五十を追算し、合計でなく同じ面積当たりの平均を比べる説明を確認。実際に均等居住しているとはせず、既知計算を友達へ平易化する61の根拠とprovided分類が整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001035",
+      "reviewed_hash": "15cfbf9637b4a9a934a336b2115369527836a85a330d2321dce816b9770265a0",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。二個の百円/二百円で二百五十円という計算は保ち、未規定の三個会計へ拡張して五百五十円とも割引不可六百円とも確定しない。金額計算と適用条件の違いを理由にする参考が適切。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "29e94df08d7c297c86d2d4e6dc7764afc4425de87e4e7938cf58c1c16a78f3ef",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

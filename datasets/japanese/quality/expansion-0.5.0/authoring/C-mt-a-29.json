@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-29",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000761",
+      "authored_hash": "a2b3a0b1049268108f8edd69e380a56762fa9fdd19df1584d4a1df7a9138f58d",
+      "topic": "雨の日の図書室と喫茶室の経路",
+      "purpose": "近道の閉鎖と同行者変更後の経路を組み立てる",
+      "style": "相手に伝えられる具体的な案内",
+      "relationship": "家族で文化館へ行く人",
+      "structure": "館内接続→屋外近道の確認→同行者変更→雨閉鎖→エレベーター確認→目的時刻変更→通過/持込許可→近道誤認→全経路",
+      "difficulty_basis": "近く見える部屋同士を直結せず、最初に示されたロビーへの戻りを経路に組み込む。最後に正しい道順はまだ説明されていない。",
+      "author_self_check": "実在施設の知識は不要。経路以外の時間や旧同行者を必須再掲としない。"
+    },
+    {
+      "id": "ja-conversation-mt-000762",
+      "authored_hash": "99f5a8e2bc92674c3eb27b089ff598b49429213485b438834e9a45d882477545",
+      "topic": "前にも聞いたの後続で変わる含意",
+      "purpose": "拒否の推測から話の再開位置確認へ移る",
+      "style": "友人への一言",
+      "relationship": "話の続きを求めた友人へ",
+      "structure": "反復指摘→後続確認→結末への問い→拒否解釈撤回→再開位置質問",
+      "difficulty_basis": "単独なら否定的に読める発言を、後続の質問で修正する。最終は創作せず聞いた範囲を尋ねる。",
+      "author_self_check": "友人が退屈していなかったと内心まで断定する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000763",
+      "authored_hash": "2adbcd9f13f1d79f7e9188ca6a26476f900b1f044f7da7cbc6981b52cd8a7221",
+      "topic": "行き帰りで異なる切符の媒体",
+      "purpose": "直近のスクショ説明に引かれず帰りの対象を回復",
+      "style": "短い確認",
+      "relationship": "移動準備中の人",
+      "structure": "二媒体→スクショの追加→用途限定→帰路の省略照会",
+      "difficulty_basis": "最新に長く話したスクショでなく、帰る時という範囲から紙を選ぶ。",
+      "author_self_check": "実際の鉄道の扱いでなく公開された切符の条件による。"
+    },
+    {
+      "id": "ja-conversation-mt-000764",
+      "authored_hash": "8c45a725f818779d85fc5535098ad5a060f561d2b0479ed57994e670eefc56c5",
+      "topic": "靴下を足で拾った後の受渡し",
+      "purpose": "成功の次に残る小さな不便を笑う",
+      "style": "軽い普通体",
+      "relationship": "家の中の小話の聞き手",
+      "structure": "工夫の成功→称賛→後続作業の詰まりと冗談",
+      "difficulty_basis": "拾えた報告だけで完了とせず、最終の未完了の受渡しに応じる。",
+      "author_self_check": "実際の身体操作を勧める目的ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000765",
+      "authored_hash": "a426a5994061728b8caa75227916622890764e6ca07336ec89938bfd7b37e656",
+      "topic": "修正理由の確認先を案内する",
+      "purpose": "不知を隠さず許可された相手へつなぐ",
+      "style": "先輩から後輩への柔らかい敬体",
+      "relationship": "原稿に関わる同僚同士",
+      "structure": "理由不明→仲介案→直接確認の許可→冷たさを避ける文案",
+      "difficulty_basis": "自分が代行すると付け足さず、既に許可のある確認先を案内することで突き放さず応じる。",
+      "author_self_check": "編集長の多忙や不機嫌は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000761",
+      "before_hash": "57c2a99dc9c9653beba9fcd0cd3e0f44f31f5d3175b5b039887b5e43c11ef970",
+      "after_hash": "a2b3a0b1049268108f8edd69e380a56762fa9fdd19df1584d4a1df7a9138f58d",
+      "reason": "自己点検：外に出ると階段を使うの述語を分け、参考の不自然な階段に出るを修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d4acffea04ce17f4a29684e8014ac119b4d0ec61c2088217a40215761a274e68",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,85 @@
+{
+  "batch_id": "C-mt-a-85",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001021",
+      "authored_hash": "67ea6bbc68b9d4882187b355ad20fe33fdb12217eb0f5e1e4889732e40c0f870",
+      "topic": "掲載許可の範囲と感想の意味を別々に点検",
+      "purpose": "複数人の異なる許可と撤回を新しい下書きへ適用する",
+      "style": "草稿への具体的な指摘と短い修正文",
+      "relationship": "読書会の感想文を練習する人",
+      "structure": "個別許可→部分撤回→匿名方式確定→語義確認→初出の誤草稿→可否と修正依頼",
+      "difficulty_basis": "最後の草稿はまだ固定assistantが訂正しておらず、三人の許可範囲と語義・確度の誤りを別々に回復して適用する必要がある。規則は単純でも複数の表現上の飛躍を混ぜず指摘する73。",
+      "author_self_check": "実際の個人情報利用の法的判断ではなく、この公開された練習ルールへの適用。掲載可能な全発言の完全再掲は強制しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001022",
+      "authored_hash": "bdd36ab4289aca20fb17ff2a9cd5667d7849b6da9c56c6240fb1ea9bfa5edb49",
+      "topic": "入口の隣という連絡の最初の確認",
+      "purpose": "自分の経路を相手へ投影せず参照入口を特定する",
+      "style": "友達への短い質問",
+      "relationship": "二つの入口がある会場で合流する人",
+      "structure": "隣の連絡→二入口→自分の使用口と相手不明→呼称確定→左右は後→一問",
+      "difficulty_basis": "未確定の対象は説明済みで、必要な入口選択だけを明瞭に尋ねる負荷。",
+      "author_self_check": "駅の具体的な出口名や会場内部の形状は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001023",
+      "authored_hash": "f5b8ab899ec76e1a90bbace676b2a94f5edb3aa78c3c676f9d9c1ba3bac9f913",
+      "topic": "猫が増えたの写真と実物を補足",
+      "purpose": "既送信の比喩を家族へ分かる短文で明確化する",
+      "style": "家族チャットへの軽い補足",
+      "relationship": "写真立てに写真を追加した話をする人",
+      "structure": "猫増加の文→飼育開始と誤読→写真のみ→家族への補足",
+      "difficulty_basis": "事実と出力先は最新発話で明示され、補足文を作る低負荷。",
+      "author_self_check": "写真の猫が何匹写るか、実際に何匹飼っているかは未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001024",
+      "authored_hash": "85632b2fea1b095421ffa88cac0b890d11c42c3f599894c95e78f852dba3769a",
+      "topic": "解決や助言でなく聞いてくれたことへの感謝",
+      "purpose": "支援の実際の内容を過大にせずお礼を伝える",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "話を聞いてもらった人",
+      "structure": "助かった報告→支援対象の区別→助言なし→感謝文",
+      "difficulty_basis": "支援の内容は明示済みで、感謝を問題解決の成果へ変えず伝える負荷。",
+      "author_self_check": "相手の負担量や本人の問題の内容は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001025",
+      "authored_hash": "f5099e2bf80898a1e1f5fe7d536eaeb5ead5609d224c803235f37a171822131a",
+      "topic": "今回も同じ会場の共有されていない前提",
+      "purpose": "語義の説明でなく足りない場所名を確認する",
+      "style": "主催者への丁寧な一文",
+      "relationship": "初参加の案内を受け取った人",
+      "structure": "同じ会場の案内→初参加→会場名欠落→語義理解済み→会場名だけ→質問",
+      "difficulty_basis": "文の意味と参照対象の知識を区別することは明示済みで、不足情報だけを丁寧に聞く負荷。",
+      "author_self_check": "主催者が本人の初参加を忘れたという内心を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001023",
+      "before_hash": "f5b8ab899ec76e1a90bbace676b2a94f5edb3aa78c3c676f9d9c1ba3bac9f913",
+      "after_hash": "f5b8ab899ec76e1a90bbace676b2a94f5edb3aa78c3c676f9d9c1ba3bac9f913",
+      "before_relationship": "写真立てを増やした話をする人",
+      "after_relationship": "写真立てに写真を追加した話をする人",
+      "reason": "著者自己点検：写真立て自体を増やしたのではなく写真を追加したとmetadata限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001024",
+      "before_hash": "63e978c653e991ef153584ca94415c4be221fa356a9c82c4a52271bc3661cd04",
+      "after_hash": "85632b2fea1b095421ffa88cac0b890d11c42c3f599894c95e78f852dba3769a",
+      "reason": "著者自己点検：遮らず聞いたという根拠に限定し、参考の最後までを除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "10011072315ac461547fa3f67e0f08049f4470dbd766e53578e494c48d75ce91",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

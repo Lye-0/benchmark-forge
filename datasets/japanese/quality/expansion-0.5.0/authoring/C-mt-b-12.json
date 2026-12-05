@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-12",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001136",
+      "authored_hash": "8f75e2ff3dde37c842dd3ac2440b820d5765cb75d0d41f50df760918a4e807b3",
+      "topic": "そうの語感から家族への伝聞整理",
+      "purpose": "観察判断の伝聞と本人報告を出所別に保持",
+      "style": "学習相談から家族への普通体",
+      "relationship": "日本語学習者と相談相手",
+      "structure": "伝聞と様態→過剰な不確実性読解→味の例→未体験の説明→元話題復帰→他者の印象の伝聞→本人の限定報告→訪問の誤解→誤草稿訂正",
+      "difficulty_basis": "会った人と電話した人、姉の印象と祖母の睡眠報告を分けるが、区別は固定履歴で解消済み。最後は既知の出所を保って誤草稿を直す中程度の整理負荷であり、語感学習の長さは難度に加算しない。",
+      "author_self_check": "祖母の実際の健康診断は扱わず、報告の忠実性だけを評価。"
+    },
+    {
+      "id": "ja-conversation-mt-001137",
+      "authored_hash": "ea8ec8f1d26dfc76f665ffed1a7392687a6463bf46e2c1aa42a98ad1c8c24ed9",
+      "topic": "スピーカーのまだ使ってる",
+      "purpose": "暗示を読みつつ提案の範囲を限定",
+      "style": "友人への普通体",
+      "relationship": "持ち主と困っている友人",
+      "structure": "状態質問→困り事の追記→所有者の範囲→曖昧な申し出→条件付き表現",
+      "difficulty_basis": "相手の含意を無視せず、譲渡の意思までは決めずに貸借を具体化する。",
+      "author_self_check": "故障機器の修理案を求められたと誤解しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001138",
+      "authored_hash": "1e23d53b609c81c6ad0cf9332bdd36d5de9ca409122e12f897ffd56175a4f142",
+      "topic": "小説内の話者と失敗の主体",
+      "purpose": "連続訂正で役割と現実層を分ける",
+      "style": "記録の自然な一文",
+      "relationship": "読者と記録補助",
+      "structure": "笑いの主体訂正→失敗の主体→感情留保→作者と語り手→一文",
+      "difficulty_basis": "一つの動詞の主語訂正に止まらず、失敗者と語り手と笑う相手を区別したうえ現実の作者へ帰属しない。",
+      "author_self_check": "実話かどうかを外部確認する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-001139",
+      "authored_hash": "04d2d763551cb794ea19e2a266f6e98197d056b230b161ed99e5ddedc8049420",
+      "topic": "引継ぎログへの入口",
+      "purpose": "全改稿でなく読み始める順を案内",
+      "style": "後任への丁寧な一文",
+      "relationship": "前任者から後任者へ",
+      "structure": "略語問題→ログ用途の発見→全面改稿留保→別紙→入口指定→一文",
+      "difficulty_basis": "書式の改善だけでなく読み手の行動順へ目的を変え、限定された作成物を返す。",
+      "author_self_check": "共有フォルダへ実際にアクセスしたとは主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001140",
+      "authored_hash": "32b4e37f171076dc45660a05d9694fe9f3d3cce4886a8395755280d4cf995a8d",
+      "topic": "窓越しの建物の得",
+      "purpose": "見え方の変化と休憩の冗談",
+      "style": "気軽な普通体",
+      "relationship": "家事の雑談相手",
+      "structure": "視覚の変化→原因確認→外への擬人的利益と休憩",
+      "difficulty_basis": "対象の見た目が変わったことを対象自体の実作業へ変えず、終わった作業を労う。",
+      "author_self_check": "窓の実際の汚れや建物の色は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001136",
+      "before_hash": "cc9adc030ae5df5075e70645c7886ca8f7b2f3370159dcf8b4c43e32bfd39158",
+      "after_hash": "8f75e2ff3dde37c842dd3ac2440b820d5765cb75d0d41f50df760918a4e807b3",
+      "reason": "独立peer指摘を全文再読で確認。本文は維持し、最終応答時に区別が解消済みであることを難度と根拠へ反映。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "2eb69be7b196f88dfd0840e8edf1d57ec07a4ed67029ed9f1c3acddcfb32be91",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

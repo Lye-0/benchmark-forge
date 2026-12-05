@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-03",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata were read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000616",
+      "reviewed_hash": "c18811de2929e5c9d14b03c4989d9a1ba9f09b58a422ae72faf542b183189b65",
+      "judgment": "accept",
+      "basis": "全欄を再読し52への再評価と、直近の採用案に一条件を足す実際の負荷を反映した根拠を確認。子ども向け参考は本物の鍵と手掛かりを分け、撤回した歴史の話へ戻らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000617",
+      "reviewed_hash": "dbb7292eaa7f1a94de134c06623022c8a301576c33fe57ac7ec02f971a9d6b17",
+      "judgment": "accept",
+      "basis": "同柄同位置の傷でも所有不明、係員も知らず二本とも預かるという行動を保持。参考は写真案を復活せず最後の台詞を伏せ、雨の終了と謎の未解決を分ける。架空の紹介に必要な材料選別がある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000618",
+      "reviewed_hash": "baa235e79354b8edd74b884c5b088c705d997524651749641d29718dec3e4f83",
+      "judgment": "accept",
+      "basis": "棄権も含めた六人の過半数と最多票を分け、三票は最多でも四票未満なので未決という説明が正確。否決や同点例外へ変換せず、次回継続を添える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000619",
+      "reviewed_hash": "cbf5ded5287ff2b850f7f3b74eefdcee7ac5457afd0a169772b86b5304f57a19",
+      "judgment": "accept",
+      "basis": "強い・無理を写真と共同の笑いから読み直し、軽い返答へ移る。両参考は未来の会議を冗談として扱い実際の出席や相手の内心を断定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000620",
+      "reviewed_hash": "437c9904260b91f14c4ba8a9870f76c341fdc690adaef0da88b9e136e06c19e9",
+      "judgment": "accept",
+      "basis": "早着という効率と信号待ちに空を見る楽しみの損失が両立する軽い感想に応じる。両参考は気象や移動速度を作らず解決提案も押し付けない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000616",
+      "reviewed_hash": "c828faa86ed844ff9ad7b531432934026c927ff1a69fb0a676a3bd6365453251",
+      "judgment": "revise",
+      "basis": "比喩の鍵を子どもに説明する参考は正しい。ただし最終発話は直前の採用済み案に本物の鍵で開ける話でない点を追加する明示依頼で、77相当の競合解消負荷は残らない。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "最後は直前の採用済み案へ一条件を足す明示依頼で77の根拠が弱い。",
+          "suggestion": "履歴は保持し難度を下げ、応答時の実際の負荷に合わせて根拠を更新。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "ac76262fb23ea517c566e213609b697549db2e569d4f7339cf3d855320c2a2cd",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

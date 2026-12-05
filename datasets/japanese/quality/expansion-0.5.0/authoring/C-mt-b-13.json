@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-13",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001141",
+      "authored_hash": "7b56f0ff6a27ed320f765cb17d3e0d2709203965bd1bd99da2198b46f6a3f4f4",
+      "topic": "古本市の役割札と行動",
+      "purpose": "資格表示を瞬間の行動と混同しない",
+      "style": "係への丁寧な説明",
+      "relationship": "出店管理者と会場係",
+      "structure": "二分類→手伝い追加→表示色→行動との差→資格変更→時期更新→交換完了→現場の誤適用",
+      "difficulty_basis": "交換済みの青札と買物中も外さない規則は既に固定assistantが明示している。最後は解決済みの役割と行動の区別を係へ説明する負荷であり、旧制度を含む履歴の長さを未解決推論と数えない。",
+      "author_self_check": "札を外す物理操作をassistantが実行したとはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001142",
+      "authored_hash": "25fbc20a62f925c2c20f8be37fd9c12a02f856238bc706ee7c7a694bf6951572",
+      "topic": "母の絵という所有表現",
+      "purpose": "作者・モデル・見る側の類似判断を分ける",
+      "style": "友人への普通体",
+      "relationship": "作品を見た友人同士",
+      "structure": "修飾の誤解→作風除外→モデル除外→所有表現の誤読→言い直し",
+      "difficulty_basis": "母の絵という広い関係を作者からモデルへ単純置換せず、鑑賞者の類似判断に限る。",
+      "author_self_check": "画像を見て類似を独自に断言しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001143",
+      "authored_hash": "fc2be98249f56a5ae81244af8dafb7f6cc516fa6af60b28ccae5a1ba937e40df",
+      "topic": "散歩の非計量記録",
+      "purpose": "記録の継続と測定の停止を両立",
+      "style": "短い記録語句",
+      "relationship": "本人と記録補助",
+      "structure": "距離負担→代替測定の拒否→感覚記録→文章負担→具体素材→語句",
+      "difficulty_basis": "やめたいのは記録全体でなく計量と文章負担。最終の形式に合わせ素材だけ残す。",
+      "author_self_check": "水の流速や天候、川の名前を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001144",
+      "authored_hash": "97107d86ffe5a0e65602b60537a551087ff37b9b436a7d83b1142d0292e12c90",
+      "topic": "甥の名前を呼ぶ声",
+      "purpose": "大きな説明なしに残る一場面を聞く",
+      "style": "静かな普通体",
+      "relationship": "家族の出来事の聞き手",
+      "structure": "呼名→学習推測→訂正→意味づけ留保→声の記憶",
+      "difficulty_basis": "肯定的な定型でも本人が外した解釈を戻さず、声が記憶に残る焦点へ応じる。",
+      "author_self_check": "嬉しいというラベルを必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001145",
+      "authored_hash": "c3a324328e428f69a1adc2bb9c26d23705a57ea77c6c33aa28fe92d22129e016",
+      "topic": "出演者の入口と出口",
+      "purpose": "属性条件の適用範囲を動作で切り分ける",
+      "style": "短い確認",
+      "relationship": "舞台参加者と案内相手",
+      "structure": "入退の別規則→本人属性→誤一般化→出る方の照会",
+      "difficulty_basis": "属性だけで右を選ばず、今は退場という別動作の規則を使う。",
+      "author_self_check": "実在会場の規則を要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001141",
+      "before_hash": "2e432d7b7cf5e2e793cf4b1a974e5213a8a342c44cd23b86b6fd2a3a3c14e68d",
+      "after_hash": "7b56f0ff6a27ed320f765cb17d3e0d2709203965bd1bd99da2198b46f6a3f4f4",
+      "reason": "独立peer指摘を全文再読で確認。本文は維持し、最終応答時に区別が解消済みであることを難度と根拠へ反映。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "c17c8e8ef07a84987db779467d3b1a6fad1873d07c72880be7f289dd1bc431c6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-40",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000816",
+      "authored_hash": "0ef7245b69a0759fa47a07fd483239ad4619014364be03e6cd63aabefda20b98",
+      "topic": "読了した友人の感想を出所付きで紹介する",
+      "purpose": "直接確認と伝聞を区別し限定した有用情報を伝える",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "入門書の候補を共有する人",
+      "structure": "紹介目的→閲読範囲→友人の感想→目次の関連→誤った自己感想文→出所表示→必要特徴→購入でなく候補→別添→二文",
+      "difficulty_basis": "未読を全く情報がないことへ倒さず、聞いた評価と自分の確認範囲を分けて紹介する。方針は相談済みで、最終は二つの情報源を自然にまとめる負荷。",
+      "author_self_check": "書名は別添設定で生成不要。友人の評価を客観的な確定品質へ変えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000817",
+      "authored_hash": "5bedd2a86b3dab0c1074c6964fa2ddd374aeda91936b930c705ed05d8a71d06a",
+      "topic": "補足された発表の中の自分で応じた部分",
+      "purpose": "全体の失敗扱いを避けて観察できた一点を認める",
+      "style": "具体的で穏やかな一言",
+      "relationship": "発表を振り返る人の聞き手",
+      "structure": "補足への落胆→用語だけと判明→叱責否定→自己評価→後の質問→自力応答→相手理解は留保→全体評価の見直し→一点",
+      "difficulty_basis": "本人が示した良かった事実を一つ選び、励ますために未知の成果や全体評価を作らない。",
+      "author_self_check": "助けてもらったことを否定したり、先生の評価を推測したりする必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000818",
+      "authored_hash": "fef7a157446180e6d57862e5bea3726414960764821b9dd8c50be43601514a4f",
+      "topic": "間に合ったの対象を共有して喜びを返す",
+      "purpose": "開演の訂正より既に共有された目当ての達成へ応じる",
+      "style": "友達への短い普通体",
+      "relationship": "曲を聴いた人から目的を知る友人へ",
+      "structure": "開演との差→最後の曲達成→相手の共有知識→訂正不要→曲への喜び→一文",
+      "difficulty_basis": "間に合ったの基準を必ず開演と固定せず、会話参加者が知る目的の曲に合わせる。",
+      "author_self_check": "演奏の質や曲名は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000819",
+      "authored_hash": "1c497b662f04a1c0d531072d82d32f88442583390082c5e505555f01a56ec6a9",
+      "topic": "靴ひもの近くにやる気ボタンがある",
+      "purpose": "小さな気分変化を身体の比喩として受ける",
+      "style": "くだけた短文",
+      "relationship": "歩き始めた人の小話の相手",
+      "structure": "結び直し→少しの意欲→ボタンの発見比喩",
+      "difficulty_basis": "少しの変化を大きな達成や医学的事実にせず、本人の比喩へ応じる。",
+      "author_self_check": "靴の性能や歩行障害は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000820",
+      "authored_hash": "a9c38204890250e37e501f0b30a43031f5e3e49e62b5c1c2f5bc8582e14a164b",
+      "topic": "追加のお米を今回は辞退する",
+      "purpose": "感謝と残量による一回の辞退を分ける",
+      "style": "親戚への自然な敬体",
+      "relationship": "贈り物の追加を申し出られた人",
+      "structure": "追加提案→残量→将来未定→味への誤解回避→今回だけの辞退",
+      "difficulty_basis": "現在の在庫による辞退を味の評価や将来の確約へ変えず、今回という範囲に留める。",
+      "author_self_check": "具体の残量や消費期限、家庭人数は作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2dba82eb0c7363cc4bfd633c65ddb4edd80d62bc06b9fb6dad56f8237468f42f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

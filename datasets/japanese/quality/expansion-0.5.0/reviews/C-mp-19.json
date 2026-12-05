@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-mp-19",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全5件両case/全参考/contrast/全現在meta全文読了。553は自身が著述し全文を把握した現RS477とも比較。実測なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000551",
+      "reviewed_hash": "968cb96bcbb1540ec6e3175f6676a2b279eda21f335b3242c1571474557e3ba9",
+      "judgment": "accept",
+      "basis": "同一人物への対象としての置換は可能だが、姉が誰を作者と認識しているかの報告の含みを区別する。Aを形式論理だけで誤りとせず、Bにも面会約束を追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000552",
+      "reviewed_hash": "92c6e789c6aaa9e263368ac3e63a116726a95aee3cfb24008fadd4e89b874756",
+      "judgment": "accept",
+      "basis": "最初の席条件と直前の予定/店の情報で空いたの主対象の競合が変わる。両側で空席と確保済みを分けるため、確認する内容に実際の差がある。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000553",
+      "reviewed_hash": "ae334f689eead4248e46eb85d50982ad604dc90854a272130119c63d9f6f7325",
+      "judgment": "accept",
+      "basis": "置換後の両担当の構成・会議・同一発話と全参考/metaを全文再読。発話者所属だけによる私たちの主範囲の変化が自然で、聞き手を必ず含む固定も排し、広い範囲の条件付き読みも残す。旧引用誤帰属とは別の群参照問題。56は担当の明示支援を踏まえて妥当。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-rs-000477",
+        "compared_hash": "62bf06b5de0a814cf3c44263bc221c4bdd553405d52896ffe3fe8498f2e1dfd7",
+        "judgment": "substantive_overlap_requires_replacement",
+        "basis": "RS477を全入力/全候補/理由/metaと比較。どちらも読書会で登場人物の自己申告を、紹介係が読者本人の感想/信条へ置き換える誤要約を直す核が中心。Bの無自覚という解釈は追加差だがAは特に同じ構造・目的が強く、別目的への置換を推奨。"
+      },
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000553",
+          "reviewed_hash": "fd77daf57ef9c50f5868a55fc4e851a0ff29f461c05f73b9349cf0c55529683c",
+          "judgment": "revise",
+          "basis": "RS477を全入力/全候補/理由/metaと比較。どちらも読書会で登場人物の自己申告を、紹介係が読者本人の感想/信条へ置き換える誤要約を直す核が中心。Bの無自覚という解釈は追加差だがAは特に同じ構造・目的が強く、別目的への置換を推奨。",
+          "issues": [
+            "RS477を全入力/全候補/理由/metaと比較。どちらも読書会で登場人物の自己申告を、紹介係が読者本人の感想/信条へ置き換える誤要約を直す核が中心。Bの無自覚という解釈は追加差だがAは特に同じ構造・目的が強く、別目的への置換を推奨。"
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000477",
+            "compared_hash": "62bf06b5de0a814cf3c44263bc221c4bdd553405d52896ffe3fe8498f2e1dfd7",
+            "judgment": "substantive_overlap_requires_replacement",
+            "basis": "RS477を全入力/全候補/理由/metaと比較。どちらも読書会で登場人物の自己申告を、紹介係が読者本人の感想/信条へ置き換える誤要約を直す核が中心。Bの無自覚という解釈は追加差だがAは特に同じ構造・目的が強く、別目的への置換を推奨。"
+          },
+          "proposed_field_fixes": {
+            "record_and_authoring": "引用した物語の台詞を読者の結論にする紹介文訂正という構造から、別の会話目的へ全面置換。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000554",
+      "reviewed_hash": "367a62ef934a4eec89640ba9a2324b3ce1d97b38e2bc95d79acba529a5f58b78",
+      "judgment": "accept",
+      "basis": "過去の期待という別情報で強がりの可能性が変わるが、現在自己申告を嘘と決めない。両側の短い自然な共感を許し、内心を一意化しない採点が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000555",
+      "reviewed_hash": "d0c67fe04d2f38c812c821467007c3444ffe74f61f7186e8db6f741fa9356d73",
+      "judgment": "accept",
+      "basis": "両全文と全参考/metaを再読。未確認だから全員賛成と言わないAと、独立の反対発言があるBの証拠差を保持。反対総数・決議結果は付加しない。52への再見積りは明示された証拠有無からの直接判断に即す。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000555",
+          "reviewed_hash": "6e1a8e8e880e356f1ad62f69a19b69951a0dab688ca953c2a1013e57a248b06a",
+          "judgment": "revise",
+          "basis": "非断定の依頼と独立した反例の証拠を分離する採点は正しい。反対発言未聞/一人聞いたが直に明示されassistantも断定範囲を示すため63は高め、52へ再見積りを提案。",
+          "issues": [
+            "非断定の依頼と独立した反例の証拠を分離する採点は正しい。反対発言未聞/一人聞いたが直に明示されassistantも断定範囲を示すため63は高め、52へ再見積りを提案。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 52,
+            "authoring.difficulty_basis": "反対発言の有無が明示される解答支援を反映。全称非断定からの逆推論だけでなく、直接提示の根拠を選ぶ課題。"
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "accept": 3,
+    "revise": 2
+  },
+  "source_evidence_hash": "a09950a90cba2f1dcbe36ff3d1e8c19cc4e0efb7f2ba35d7ee9807f53d610f57",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

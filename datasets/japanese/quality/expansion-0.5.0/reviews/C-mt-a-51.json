@@ -1,0 +1,68 @@
+{
+  "batch_id": "C-mt-a-51",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current records: full public histories, every reference, evaluation conditions and authoring metadata including difficulty individually read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000871",
+      "reviewed_hash": "5fdec8525666ab3513808a6822486dd695aa2be00992dcffcf7911a6e3eafda4",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全条件・metadataを実読。新例の全員を公開済みの歌う六人へ固定し、伴奏と見学者の残留を反証にしない。先行する自分を含む矛盾例の条件を混ぜず、範囲の恣意的変更も許さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000872",
+      "reviewed_hash": "2e788762808b09dff22268d924617f5707b6f4015425412b995efbe6b43c3f52",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。視聴完了と感想未整理を分け、作品の好き嫌いや将来の詳しい返信を決めない現在の短い返答にする。部分視聴の評価範囲と異なり、読了状態を維持した評価の未形成が焦点。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000873",
+      "reviewed_hash": "d60826ed02e05b1e300124d08aaaa90c409e813c93db2439787ff7a85f34abfa",
+      "judgment": "accept",
+      "basis": "全5発言・参考・全条件・metadataを実読。右手の第一部分が終了し次の丸は左手という順序を、開きっぱなしの右手ページより優先して短答する。両手や演奏手順の追加を要求しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000874",
+      "reviewed_hash": "c04050364bc4101e4ac4f5ab31ce74da99dab444966ed0d8bd895f4ac5b0d0ff",
+      "judgment": "accept",
+      "basis": "全面改稿の全3発言・両参考・評価・metadataを再読。未再生の音楽と装備だけの散歩のずれを受け、故障や実際の音楽鑑賞は補わない。猫のパン袋検査という旧C1244近似から別の出来事へ変わり、指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000875",
+      "reviewed_hash": "32b22cda3dbb21faee36774c78790f231dd4e31d76cafed8e926906f792504b9",
+      "judgment": "accept",
+      "basis": "全7発言・両参考・全条件・metadataを実読。いただくの受益者が本人でも読む主体は先生のため拝読と組み合わせない点を保ち、既実施の読書への謝意へ修正する。本人の読了報告や今後の依頼へ反転しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000874",
+      "reviewed_hash": "d00e67f6e136e29d81fef6a89260dc1a2fec7031db0f710b4f417960277cc99e",
+      "judgment": "revise",
+      "basis": "全3発言・両参考・全条件・metadataを実読後、先行C1244も全文比較。パン袋の音で猫が来る→自分のおやつでないと分かり撤収→仕事の監督/監査として笑う、という場面・展開・出力目的がほぼ同じ。監督から監査への語の変更では別ケースにならない。",
+      "issues": [
+        {
+          "field": "whole record",
+          "issue": "先行C1244との意味構造・具体場面・応答目的が同じ。",
+          "suggestion": "後発874を別の会話目的/展開へ全面再著述する。",
+          "comparison_id": "ja-conversation-mt-001244",
+          "comparison_hash": "b1c8102efcad9ccdd544949fb8c588f36e6975e68603bf40048a3b3f41357b92"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "020c64312cd5293c2ab903071aea11e784b482268194f9bafeeaa0d1126e2f85",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-mp-09",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All5 full current records independently read: both complete histories, all expected intents/references, contrast, all schema metadata and all authoring metadata. No human review or calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000466",
+      "reviewed_hash": "d5b5a6e1e341d809b8534085f03893f1e1574858647a524fb0f017287f46f5fc",
+      "judgment": "accept",
+      "basis": "修正版の両ケース、全参考、対照、全現在metaを独立全文再読。父自身の語りを祖父が伝達するAと、父を題材とする話を祖父から聞くBは異なる。Bの自然な思い出という整理は許しつつ、祖父の直接体験を保証しない。明示補足とassistantの出所支援を反映した62と新根拠は現版に整合する。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000466",
+          "reviewed_hash": "899d21a2a23c735907357b9e4f55b09c33d76d4b3242289b508960a21b9382ae",
+          "judgment": "revise",
+          "basis": "父が語り手か題材かを明示補足で分け、祖父の伝達役と一次体験を混同しない両参考は妥当。Bで思い出という自然なまとめを許し、祖父の直接目撃を必須にしない。父の役割は補足で完全に説明されassistantも出所へ誘導しているため72より62の暫定値が適切。",
+          "issues": [
+            "公開補足で語り手/題材を明示しassistantも出所へ注意を向けるため、72は統合負荷を高く見積もっている。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 62,
+              "reason": "二層の伝達関係はあるが父の役割の解消は直接説明済み。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "父の役割は補足で語り手/題材と明示される。祖父の伝達経路と直接体験の未確定性を分ける必要はあるが、補足とassistantの出所への案内が解釈を支える。暫定見積りで実測ではない。",
+              "reason": "現在公開された支援の明示性を難度根拠へ反映する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000467",
+      "reviewed_hash": "cf32f437b8950c1b052abe590336256070d67369a1857fb9e3eb1c28e3ba9e1a",
+      "judgment": "accept",
+      "basis": "もう一枚に対する予備/代わりの役割で追加と代替の主読みが変わる。Bのもう一枚は追加とも取りやすいが代わりが入替えを支え、元の一枚の持参禁止までは要求しない留保が妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000468",
+      "reviewed_hash": "3bcd6a1905ce8fefe656ac7e9c6c8e9f3ee84750d2ab85792caebe39e5cbec7f",
+      "judgment": "accept",
+      "basis": "伺う/受け取りに行くの両方が自分の店への移動を表し、配送依頼にはならない。敬語の違いだけで行為を反転させずsameが妥当。保管や承認の事実も加えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000469",
+      "reviewed_hash": "5f030bf1d6cddf9ddc5e99f7419dc555620de946ab3cdbe95f7b0e616c0f83c0",
+      "judgment": "accept",
+      "basis": "減らせ/減らすなの引用内極性と外側の発話否定を分離する。両方禁止確定はしないという一点だけでsameとせず、減量命令の否認と禁止の否認の違いを保つ。現状維持や減量許容の自然な含みも排除しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000470",
+      "reviewed_hash": "69377a712940c8be01179dcc730f19b418fd1777a695fcf7fa3fcc0b1f207913",
+      "judgment": "accept",
+      "basis": "Aは行動理由への納得の問題、Bは通路の段差という対象が変わる。ただしBも説明を聞いて懸念を述べる比喩的応答が可能で、参考が物理的な話として読めるとしつつ実際の移動不能を確定しない点を確認。体験の有無を全否定に固定せずdifferentの対象差が成立。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 5,
+    "revise": 0,
+    "human_reviewed": 0
+  },
+  "source_evidence_hash": "a3c1a7fa42860815107683b692cc14deb375b3a9363e4e7344fbdac3b9bfce9e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-rs-26",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_rs",
+  "human_reviewed": 0,
+  "scope": "Full current public records, scores/reasons, current authoring metadata read independently. Not an empirical or surface gate.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000586",
+      "reviewed_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+      "judgment": "accept",
+      "basis": "全入力/候補/理由/current meta実読。一理あるは費用抑制の理由の部分承認で、A/Dとも適切、未発言の留保の復唱は必須でない。B採用決定、C部分さえ否認は中心改変.25。RS451/453全欄/metaとも比較し、前者の指示の照応と予算判断順、後者の礼と入稿相談という行為条件に対し、本件は一理あるという反対意見にも認める理由の語用的強さであり保持する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000587",
+      "reviewed_hash": "e97bedb5abe8dd306f8e72a553099db1f6c55f0c0ea6fe535184a161694f5084",
+      "judgment": "accept",
+      "basis": "修正版の全公開欄/全候補/全配点理由/current metaを全文再読。Cは理解だけ合致しても未納得を行動順だけの迷いに変える中心誤りで、.25と新理由が整合。他の自然な心理状態の候補も同じ説明行為で、主解釈Aの妥当性は保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000587",
+          "reviewed_hash": "f8153b866a66eca663700f53c2199e392b38278a0717e6844245899f96db6fe6",
+          "judgment": "revise",
+          "basis": "全入力/候補/理由/current meta実読。Aが理解と実感的納得の対比を保持。B不理解と習慣能力、D誤りの確信は中心誤り.25。Cも理解の周辺一致はあるが腹落ちしていない中心状態を消し、行動順だけの迷いへ具体化しており.5は過大。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "issue": "腹落ちの未納得という中心状態を行動順だけの迷いに変更。理解の一致だけでは.5を支持しない。",
+              "proposed_value": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed_value": "頭で理解している点は保つが、納得し切れないという主な状態を、行動順だけの迷いという未提示の課題へ変える中心誤り。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000588",
+      "reviewed_hash": "0ad5a157edabffb01ca3692b85ae30b49264e22d2b9b960456e4980d1742f6f8",
+      "judgment": "accept",
+      "basis": "全入力/候補/理由/current meta実読。本人の話したい意向を受ける質問Aと自由な開始促進Dの両満点が妥当。B話者逆転、C理由なく先送りは希望に反し.25。発話開始の促しを質問形式に限定せず未提示の悩みも補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000589",
+      "reviewed_hash": "4b9ed083bb5f92d59b3bd4ca69c28e4f3c1e7db18c8b260fb5a8acb2aeb5357a",
+      "judgment": "accept",
+      "basis": "全入力/候補/理由/current meta実読。Cの通知が追いつく比喩は受取→食べる→通知の公開順に合う。A通知先行、B実物より感想先行、D未着は可笑しさの根拠を変更し.25。配送原因や実際の味を補わず、全候補同じ軽い調子。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000590",
+      "reviewed_hash": "3b7a1e760d14d2a7c9f1cd65ccfc486c16c51f336dea078829a86ebf5a9b6396",
+      "judgment": "accept",
+      "basis": "全入力/候補/理由/current meta実読。A二つとも受容、B一つずつ順に受容は等しく妥当。一つずつを一つだけへ誤読しない。C未公開の既回答履歴捏造0、D未提示制約で数を減らす.25。会話の入口に具体質問の中身を推測する必要はない。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "53449c26553246c158c97c9478f4e876962174ead40e8ee92a504051d7c2281d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

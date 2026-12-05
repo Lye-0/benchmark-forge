@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-25",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001201",
+      "authored_hash": "c96889c57e7508ff71e633dbc237a83854332884e963a7470d4a7d25892fad57",
+      "topic": "合宿寝具の原則と個別案内",
+      "purpose": "例外を全員へ広げず連絡欄の範囲を整理",
+      "style": "短い持ち物案内",
+      "relationship": "合宿担当者から参加者へ",
+      "structure": "一般分担→毛布予約→個別例外→名前非公開→旧原稿→確認返信の段階→取消否定→例外案内優先→欄の範囲",
+      "difficulty_basis": "原則・個別例外・予約確認を別の軸として保持し、全体案内へ必要な範囲だけ出す。主要状態は明示されているので最終の統合負荷として評価。",
+      "author_self_check": "毛布の希望者数や未返信者の名前は作らない。 自己点検で毛布予約と個別案内をのでで結ぶ不要な因果を除き、二文で原則・例外と毛布を分離。"
+    },
+    {
+      "id": "ja-conversation-mt-001202",
+      "authored_hash": "172ed0825de2ab8942d09a93e0367e48822aaa0fa3ab495660a02d42ac199f03",
+      "topic": "無言のおかわりと本人の嬉しさ",
+      "purpose": "観察行動と他者評価を分けて自分の感情を聞く",
+      "style": "穏やかな普通体",
+      "relationship": "料理後の小話の聞き手",
+      "structure": "おかわり→嬉しさの明示→絶賛ではない→不満推測も除外→本人の瞬間へ",
+      "difficulty_basis": "おかわりから兄の内心を強く推測せず、既に明示された本人の感情を受ける。",
+      "author_self_check": "スープの具材や味の品質は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001203",
+      "authored_hash": "2e6c15e6474f4cdbb304d264b0ffbace4afdf9488d81c2a315b64ec88d05471a",
+      "topic": "会議時刻の基準確認",
+      "purpose": "日時誤りの指摘でなく解釈の確認として聞く",
+      "style": "初めての取引相手への簡潔な敬体",
+      "relationship": "会議参加者同士",
+      "structure": "URL受領→基準不明→居場所推測排除→誤りでない→謝意付き確認",
+      "difficulty_basis": "時差変換を勝手に行わず、曖昧な基準そのものを丁寧に尋ねる。",
+      "author_self_check": "日本時間の実UTCオフセットを知らなくても答えられる。"
+    },
+    {
+      "id": "ja-conversation-mt-001204",
+      "authored_hash": "2319d7544c9b66aba9fab391a819d7eba2ccd6a844a150b030babf218668a052",
+      "topic": "空席に遠慮するベンチ",
+      "purpose": "身体の習慣の小さな可笑しさを共有",
+      "style": "軽い普通体",
+      "relationship": "公園での小話の相手",
+      "structure": "無人でも端→習慣→空席への擬人化→移動で気づき",
+      "difficulty_basis": "見えない同席者を補わず、本人が示す習慣の冗談に応じる。",
+      "author_self_check": "他人の席を占有する勧めではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001205",
+      "authored_hash": "a4b01ee5069ffab2cbd146da2e8f2376b87bfafe39d4e12519532b1ac983e8b1",
+      "topic": "映画の点数から二つのメモ欄へ",
+      "purpose": "評価を統合せず書き分ける器だけを作る",
+      "style": "短い見出し語",
+      "relationship": "鑑賞記録を作る人",
+      "structure": "星の迷い→場面分離→短さ→内容未提示→欄名に限定",
+      "difficulty_basis": "一本の総合評価へ戻さず、内容を補完しないまま二方向の短い欄を作る。",
+      "author_self_check": "退屈だけを唯一の否定ラベルと強制せず自然な近い見出しも許す。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001201",
+      "before_hash": "533c9583a552ac81581430cf19349e6a226beb1d35c9d27f16a56020ebbcac24",
+      "after_hash": "c96889c57e7508ff71e633dbc237a83854332884e963a7470d4a7d25892fad57",
+      "reason": "自己点検：独立する毛布予約と個別案内優先を不要な因果接続にせず二文へ整理。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d15de5c34edd4b2c18b480b984dc90d90bae7ea8dde80c32f25d031e6c080529",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

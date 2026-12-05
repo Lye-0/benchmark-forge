@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-88",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001036",
+      "authored_hash": "88740712f0a76d93c0b5816e4972939f0ee61a2219086c4212e8f1ba0d79d632",
+      "topic": "仮定した白黒版を現行の色変更と取り違えない",
+      "purpose": "仮の代案と採用済み規則を分けて原稿の扱いを伝える",
+      "style": "共同編集者への説明",
+      "relationship": "会報の現行と仮案を相談する人",
+      "structure": "現行規則→白黒の仮定→代案→未決定明示→第三者の誤適用→返答",
+      "difficulty_basis": "仮定と現行は説明済みだが、最後の第三者の変更行動へ元の二色規則を適用し、将来の可能性を否定せず訂正する負荷。",
+      "author_self_check": "実ファイルの色変更は行わず、公開の架空ルールだけを説明する。"
+    },
+    {
+      "id": "ja-conversation-mt-001037",
+      "authored_hash": "0d5b5cd8ad61b4e5e8d1d8392baaa608ea6ca0c573659221740a5bc7138fa909",
+      "topic": "作品評価からおすすめへのお礼だけへ絞る",
+      "purpose": "不一致の感想を隠れた褒め言葉へせず現目的の謝意を返す",
+      "style": "友達への一文のお礼",
+      "relationship": "薦められた映画を見た人",
+      "structure": "感想と嬉しさ→嘘と好み否定の除外→感想未請求→お礼だけへ目的変更",
+      "difficulty_basis": "最後は謝意のみと明示されており、作品評価を出力しない一文化の負荷。",
+      "author_self_check": "嬉しかったという本人の感情は公開だが、必須の明示にはせず謝意だけでも満たす。"
+    },
+    {
+      "id": "ja-conversation-mt-001038",
+      "authored_hash": "3c0f0b0934bb768ba43360d4080a45bed83561fe048d427e13a4f29ba9421d05",
+      "topic": "二回目で注文を覚えてくれた嬉しい驚き",
+      "purpose": "常連関係に強めず本人の喜びを受ける",
+      "style": "自然な雑談",
+      "relationship": "喫茶店の二度目の訪問を話す人",
+      "structure": "注文の記憶→常連への早合点→訪問回数と嬉しさ",
+      "difficulty_basis": "回数と感情は最新発話で明示され、関係を過大にせず受ける低中負荷。",
+      "author_self_check": "本人が店員を覚えていたか、店のサービスの仕組みは補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001039",
+      "authored_hash": "ef9a5f8a3f84459aac8170b84641ebdf22cda09a1cc57305b290bb9506035d99",
+      "topic": "見なかったことにしてを誤字の受流しとして返す",
+      "purpose": "操作要求にせず友達役で軽く受ける",
+      "style": "友達役の短い返事",
+      "relationship": "誤字を笑って流したい人",
+      "structure": "誤字と慣用の依頼→削除への誤読→受流しと訂正→役割指定",
+      "difficulty_basis": "意図は明示済みで、最終は指定された相手役として短く返す負荷。",
+      "author_self_check": "実際のメッセージ削除や記憶消去を行ったとは主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001040",
+      "authored_hash": "272c7e56c8a14734e619d7671c9d90866d40336715f52873df370a00c6c2ad8a",
+      "topic": "フォルダの直接の入れ物と外側の区別",
+      "purpose": "家族比喩を増やさず定義を具体名へ適用して説明する",
+      "style": "初心者への短い説明",
+      "relationship": "フォルダの入れ子を教える人",
+      "structure": "親の定義→具体配置→外側も親という疑問→直上の区別→比喩回避→説明",
+      "difficulty_basis": "定義と答えは既に解決済み。混乱する相手に家族語を増やさず直接包含を説明する生成負荷。",
+      "author_self_check": "一般OSの実操作ではなく公開の例と定義に基づくprovided_knowledgeとして扱う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4dbd1783f795753204c51ae94c9e22f4f804d28072fc20c65b09f7cef1343a80",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

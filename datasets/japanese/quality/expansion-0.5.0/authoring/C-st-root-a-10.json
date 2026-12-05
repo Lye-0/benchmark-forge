@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-st-root-a-10",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001351",
+      "authored_hash": "43051db75322320c9c25e9b78bc4cb7b60d583e851dd58b16400167bdd1a04b1",
+      "topic": "質問に整理できないまま書いてよいか",
+      "purpose": "会話に入るための整形負担を本人へ求めない",
+      "style": "断片を含む短い許可の問い",
+      "relationship": "言葉にする前の人と会話相手",
+      "structure": "話題がまとまらない状態→質問形でなくても話せるか尋ねる",
+      "difficulty_basis": "整った質問を作る支援より、未整理のままの参加を認める低難度の意図対応。",
+      "author_self_check": "質問の形は本人の発話形式の話で、assistantへの質問禁止とは違うためno_questionsは付けない。何でも無条件に保存する機能の約束にしない。"
+    },
+    {
+      "id": "ja-conversation-st-001352",
+      "authored_hash": "7f75add7009ff2e3f67f558551683a70299bfcd777b518b109dff89a33720fb2",
+      "topic": "任せた後の別の意見と決め直しの指示",
+      "purpose": "決定権の委任を意見の禁止や撤回と一律に同一視しない",
+      "style": "返したい言葉を自分でためらう内省",
+      "relationship": "選択を任されて決めた人と聞き手",
+      "structure": "明示の委任→本人の決定→相手の別選択の感想→言うなと返すことへの迷い",
+      "difficulty_basis": "委任、事後評価、変更要求の可能性を分ける65。本人が違和感を示すが相手の要求の有無は未確定。",
+      "author_self_check": "root事前にC_ST1609全欄/meta実読。1609は別意見のまま決定を尊重する主読み、本件は実際の委任後の発言が意見か変更要求か未確定という核心差をpeerにも比較依頼。"
+    },
+    {
+      "id": "ja-conversation-st-001353",
+      "authored_hash": "f0e5f24035e4bad8ac2fbaa342788607e81c27cf97768c608aaa65eacd1b52a8",
+      "topic": "自分も作業することを含む共同の呼びかけ",
+      "purpose": "他者だけへの激励でなく本人の参加も伝える",
+      "style": "一言の文案を求める普通体",
+      "relationship": "自分も参加して共同作業を呼びかける人と支援相手",
+      "structure": "一般的なみんなへの激励→監督だけに見せたくない→本人参加を明示する短文",
+      "difficulty_basis": "目標と避けたい役割が明示される低めの作成。みんなでという語だけで必ず参加が保証されると説明する課題ではない。",
+      "author_self_check": "業務とは未提示なのでworkを自動付与しない。一緒にの表記一致でなく本人の参加を意味として満たすか評価。"
+    },
+    {
+      "id": "ja-conversation-st-001354",
+      "authored_hash": "7e248f2e366e77760df82cd886d72c7c24917b1f2d858686f288db3127201853",
+      "topic": "面白い試合から目が離せないと危険監視の違い",
+      "purpose": "同じ注意の持続が何に向くかを本人の文脈で読む",
+      "style": "慣用表現が別に伝わった報告",
+      "relationship": "試合の感想を話した人と聞き手",
+      "structure": "注意を引く慣用表現→けがへの心配で受け取られる→本人が面白さと修復",
+      "difficulty_basis": "本人が意図を明示した低中程度。慣用表現の一方の用法を全ての場面へ押し付けない。",
+      "author_self_check": "事前検索で目が離せの同核ヒットなし。競技や選手、実際の危険は作らず、hobbiesも名詞だけから自動付与しない。"
+    },
+    {
+      "id": "ja-conversation-st-001355",
+      "authored_hash": "729a79b4e93191aa1cca591d34173e545cc6103f2ea2cd85e100dbb6b5a8e295",
+      "topic": "曇りの日にコンビニまで出た写真の一言",
+      "purpose": "明日の計画を先回りせず今日の提示情報で文案を作る",
+      "style": "話題の範囲を指定する短い依頼",
+      "relationship": "写真へ言葉を付けたい人と支援相手",
+      "structure": "次の日の計画は保留→今の目的は写真の一言→使用する情景二点",
+      "difficulty_basis": "入力に必要な情景と作業範囲がある26。写真を見たふりをせず、予定相談へ広げない。",
+      "author_self_check": "文字数や参考文一致を固定しない。詩的な表現は許容するが、未提示の物や実感を具体的な既知事実にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9907c07ea46cd3e9630cce10007054420741b778aae4fdc219d0222ee46b4ffe",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

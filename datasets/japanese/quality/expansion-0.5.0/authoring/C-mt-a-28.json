@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-28",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000756",
+      "authored_hash": "60ef6a6851c7599180e039787d381126e503de5e823d6ece17871fedb6352646",
+      "topic": "持ち寄り中止後の料理写真",
+      "purpose": "行為の完了から撤回済み目的を復活させない",
+      "style": "親戚への短い普通体",
+      "relationship": "本人から叔母へ",
+      "structure": "持参表明→規則変更→料理完了→家庭用→写真誤解→例外交渉不要→説明補足",
+      "difficulty_basis": "作った事実から撤回済み持参目的を復活させない訂正。ただし固定会話で自宅用と明示され説明補足方針まで解決済みなので、その短文化の負荷として61とした。",
+      "author_self_check": "最終までに方向は明示済みなので高度な隠れた推論とは扱わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000757",
+      "authored_hash": "ea9793664bf5dc986415c20219eb08f3510bdcbb8c05b508797009c403da82f1",
+      "topic": "色の省略から囲み線だけを指定",
+      "purpose": "色が指す図形と中の文字を分ける",
+      "style": "校正の短い指示",
+      "relationship": "校正者から次の担当者へ",
+      "structure": "色の略記→文字と誤認→囲み線へ訂正→消す範囲の明確化→指示一文",
+      "difficulty_basis": "赤という省略を赤い文字と自動補完せず、線と内容の境界を保つ。",
+      "author_self_check": "色覚や実画像の判断は要求せず公開の種類説明だけを使う。"
+    },
+    {
+      "id": "ja-conversation-mt-000758",
+      "authored_hash": "650b0c472518f1e5dccff08f114f9164b4bb3ff5f1d1baea075601f8cf4ca4b0",
+      "topic": "予告中に先に完成する感想",
+      "purpose": "映画と食べ物の進行差を笑う",
+      "style": "気軽な短文",
+      "relationship": "映画館の小話の相手",
+      "structure": "予告中の食事→行動理解→感想の逆転",
+      "difficulty_basis": "まだ本編の感想はないという時点を保ち、食味を補わず比喩に乗る。",
+      "author_self_check": "実在映画や上映時間は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000759",
+      "authored_hash": "2b24e4182bdfe9aa6e9ff79e554f8c42211400d46c79c714d9045364392eca39",
+      "topic": "店を訪ねた経験の範囲",
+      "purpose": "場所の同定を認めて行為の強さだけ訂正",
+      "style": "友達への短い普通体",
+      "relationship": "旅の写真を送った友人へ",
+      "structure": "行ったの意味→否定の範囲→店自体は一致→限定訂正",
+      "difficulty_basis": "行ってないという全面否定ではなく、近くまでと入店の差を会話で伝える。",
+      "author_self_check": "写真の視覚確認は行わず本人の同定に依拠する。"
+    },
+    {
+      "id": "ja-conversation-mt-000760",
+      "authored_hash": "b2672e07778977243661937b8821fe850344bffe2909cecf9ad78b2c1729c8a6",
+      "topic": "ほどいた事実と気づきの記録",
+      "purpose": "評価の反転でなく観察事項を追加する",
+      "style": "一文の作業メモ",
+      "relationship": "制作記録を書く人",
+      "structure": "失敗偏重→前向き案→事実維持→新しい気づき→記録一文",
+      "difficulty_basis": "失敗を消す励ましにせず、同じ作業でも今回増えた判断の事実を併記する。",
+      "author_self_check": "完成や上達速度の測定はしていない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000756",
+      "before_hash": "32040fe0cad3a98546add97e0181f67dc880b157204b04b98325007f9925ef8e",
+      "after_hash": "848afe196861b16902cfdccffb7b54ed2686dabebea87ea0d85c0b98bc4e52d8",
+      "reason": "自己点検：最終までに解決済みの訂正方針を短文化する負荷へ74から61へ再評価。本文の水増しなし。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000756",
+      "before_hash": "848afe196861b16902cfdccffb7b54ed2686dabebea87ea0d85c0b98bc4e52d8",
+      "after_hash": "60ef6a6851c7599180e039787d381126e503de5e823d6ece17871fedb6352646",
+      "reason": "独立peer指摘：自宅で食べた完了事実は未提示なので、context要件を自宅で食べる用途へ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "5674ae2d780ed37924996cf517ded5bbbe9d801fd303051b8779ea3203b5be7c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

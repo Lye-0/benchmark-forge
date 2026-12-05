@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-56",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000896",
+      "authored_hash": "340a0cb263fb4cbf4529c73e1f239b7ec3c671c0986491cdc3279423f14ff32b",
+      "topic": "未鑑賞の感想から開催への挨拶へ",
+      "purpose": "作品評価と行事開催への祝意を切り分ける",
+      "style": "友人への短い普通体",
+      "relationship": "友人の初個展を訪れる本人",
+      "structure": "感想不安→未鑑賞→訪問約束の範囲→祝意の可否→自主個展→成果未知→挨拶へ切替→一言",
+      "difficulty_basis": "終盤で祝う対象は明示済み。長い準備話を感想生成へ戻さず、現在の開催祝いへ限定する負荷。",
+      "author_self_check": "祝いの言葉は本人が明示した意思。本人の喜びや作品の質を未提示に作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000897",
+      "authored_hash": "c7026854d662c165ea64454c46eda3560e0ff5d441e61e27c7017dac1a6ecc26",
+      "topic": "午後の仮押さえから一時間の確定へ",
+      "purpose": "空けるの二つの用法を更新場面で解く",
+      "style": "自分用の短い作業メモ",
+      "relationship": "予約表を操作する担当者",
+      "structure": "広い仮範囲→確定範囲→空けるの意味→操作前のメモ",
+      "difficulty_basis": "保留の広い範囲を現在確定した一時間へ狭め、更新済みの報告へ時制を進めない。",
+      "author_self_check": "具体の日付や午前の状態は未提示で追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000898",
+      "authored_hash": "f2d0d7f9b23758d811e59f773c1fe487e1ea01fb64f0857456d017a238575118",
+      "topic": "同時に落としたペンと同時のどうぞ",
+      "purpose": "偶然の短い同期を関係の発展へ広げず受ける",
+      "style": "軽い普通体",
+      "relationship": "公共の席での小話の相手",
+      "structure": "同時落下→同時発話→各自回収→一瞬のコンビ",
+      "difficulty_basis": "交流の小さな可笑しさを受け、以後の関係や取り違えを作らない。",
+      "author_self_check": "見知らぬ相手との出来事であり、連絡先交換や会話継続を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000899",
+      "authored_hash": "15b3c596bd30b4d98b9c1c1e99be585bec792627ce9953cffbf337b73ad9517b",
+      "topic": "棚の制作と塗装の省略主語",
+      "purpose": "動作ごとに行為者を明示して誤読を修正する",
+      "style": "写真に添える短い一文",
+      "relationship": "弟と別の工程を担当した本人",
+      "structure": "省略による誤読→担当の分離→写真説明の範囲→一文",
+      "difficulty_basis": "連体節の主語を主節まで引き継がず、二つの動作の主体だけを明示する。",
+      "author_self_check": "色選びという公開事実も、現在の目的に不要なら列挙を強制しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000900",
+      "authored_hash": "bd609bd3aa9fb1bac0e542b2e37ee3397f0496a6257239a1c75e0d58a5a6f34f",
+      "topic": "来客用になった旧自室との距離",
+      "purpose": "嫌悪や問題解決に変えず関係の変化を受ける",
+      "style": "穏やかな短い会話",
+      "relationship": "実家の変化を話す本人",
+      "structure": "既知の用途変更→困りなし→物は同じ→自分との関係→不思議さの共有",
+      "difficulty_basis": "否定している不満や復旧意図を補わず、明示された不思議さに合わせる。",
+      "author_self_check": "家族の動機や本人の帰省頻度を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000900",
+      "before_hash": "c17fb5408f7b749b2685290b53d031488c55b060e4077819249ae351e8e1c5c0",
+      "after_hash": "bd609bd3aa9fb1bac0e542b2e37ee3397f0496a6257239a1c75e0d58a5a6f34f",
+      "reason": "独立peer指摘：聞いていたという事前認知を了承へ強めた固定assistantを、事前に聞いていた変更へ限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "21cbc61258b2c42ea974b98e7ebeb87d64ce93904c093f5a70066fd9b226deeb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

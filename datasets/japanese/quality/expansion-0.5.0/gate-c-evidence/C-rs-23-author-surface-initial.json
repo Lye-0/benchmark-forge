@@ -1,0 +1,111 @@
+{
+  "source_evidence": "reviews/C-rs-23-author-surface-initial.json",
+  "source_evidence_hash": "9444bc0e48557c1590e4e7af0f70acc740d132e19e094cae22fe401f38b84b7c",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "batch_id": "C-rs-23",
+    "timestamp_utc": "2026-12-04T22:05:03.103281+00:00",
+    "scope": "Author self-check only, new5 denominator, peer pending; not empirical performance/calibration. Old175/fixed85 unmodified.",
+    "diagnostics": {
+      "random": {
+        "strict": 0.39999999999999997,
+        "partial": 0.5625
+      },
+      "longest": {
+        "strict": 0.7666666666666666,
+        "partial": 0.8250000000000001
+      },
+      "shortest": {
+        "strict": 0.06666666666666667,
+        "partial": 0.35
+      }
+    },
+    "records": [
+      {
+        "id": "ja-conversation-rs-000571",
+        "hash": "51cb9f60dfe938f2850cb282f0b345f0cba470b9a1a393adc23d7d3a73f5e48c",
+        "lengths": {
+          "a": 24,
+          "b": 24,
+          "c": 24,
+          "d": 27
+        },
+        "scores": {
+          "a": 0.25,
+          "b": 0.25,
+          "c": 1.0,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補が理解更新への相づち。物の交換/行為主体の取り違えを区別し、受け手の自然な予測も満点。"
+      },
+      {
+        "id": "ja-conversation-rs-000572",
+        "hash": "7abca02de3a6d41ecf4c5e31c6e7e3a10970ad4d686698962077e5a4c68974a0",
+        "lengths": {
+          "a": 26,
+          "b": 24,
+          "c": 26,
+          "d": 31
+        },
+        "scores": {
+          "a": 1.0,
+          "b": 0.5,
+          "c": 0.25,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補丁寧な確認依頼。聞けなかった相手名と表記/自己名を区別し、長い事情説明を必須にしない。"
+      },
+      {
+        "id": "ja-conversation-rs-000573",
+        "hash": "1999e200c780acd8dc2f6c5e82208d160e28fa855e76547753f42e4251ee234c",
+        "lengths": {
+          "a": 29,
+          "b": 31,
+          "c": 26,
+          "d": 31
+        },
+        "scores": {
+          "a": 0.25,
+          "b": 1.0,
+          "c": 0.25,
+          "d": 0.25
+        },
+        "semantic_surface_check": "全候補子どもへの一文説明。集合場所/出発集合/解散/送迎の行為を語の意味に沿って比べる。"
+      },
+      {
+        "id": "ja-conversation-rs-000574",
+        "hash": "c807f493e54cf8c72835be84a93f6a476c805f41177c382a8581bdccc1cd0813",
+        "lengths": {
+          "a": 32,
+          "b": 35,
+          "c": 31,
+          "d": 38
+        },
+        "scores": {
+          "a": 0.25,
+          "b": 1.0,
+          "c": 0.25,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補気持ちへの解釈。二時点の受容と自然な今の名残惜しさを満点とし、過去感情や将来決定の創作を区別。"
+      },
+      {
+        "id": "ja-conversation-rs-000575",
+        "hash": "c825ec75d6f326a80ea83f15caa6b62ab9228cda2ef54acda262a7f25d94774d",
+        "lengths": {
+          "a": 22,
+          "b": 22,
+          "c": 21,
+          "d": 22
+        },
+        "scores": {
+          "a": 1.0,
+          "b": 0.25,
+          "c": 0.25,
+          "d": 0.25
+        },
+        "semantic_surface_check": "全候補同じ今回の比較文。技能と年数/時間/勝数を区別し、誤答だけ強い限定語を入れない。"
+      }
+    ]
+  }
+}

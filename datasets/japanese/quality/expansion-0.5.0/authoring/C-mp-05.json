@@ -1,0 +1,425 @@
+{
+  "batch_id": "C-mp-05",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000401",
+      "authored_hash": "136cf53fd00eb8d83a79f75889d05f9a15edd7890542d9ba227e1b706e88aa59",
+      "topic": "降雨前の洗濯物",
+      "purpose": "試行と実現を分ける",
+      "style": "生活の報告",
+      "relationship": "同居人",
+      "structure": "達成と試行",
+      "difficulty_basis": "ようとしたから必ず失敗とも補わない短い判断。",
+      "author_self_check": "濡れたかどうかも未提示。"
+    },
+    {
+      "id": "ja-conversation-mp-000402",
+      "authored_hash": "04300d5e0b6ea096e7fc9c5f1b9ef07de0c226c688b4505e1d4e265fa646d787",
+      "topic": "受付の予約名確認",
+      "purpose": "丁寧さと行為方向",
+      "style": "接客文の確認",
+      "relationship": "受付と来客",
+      "structure": "尋ねる行為と伝える行為",
+      "difficulty_basis": "敬語らしい形だけで目的に合うと判断しない。",
+      "author_self_check": "具体的な予約名は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000403",
+      "authored_hash": "0726e6295fc83553bde3e01dc003c288190175f1589ce5afaab719d466a46722",
+      "topic": "原本と控えの局所呼称",
+      "purpose": "対象の対応と廃棄許可",
+      "style": "作業説明の確認",
+      "relationship": "書類整理担当",
+      "structure": "局所定義の参照と行為許可",
+      "difficulty_basis": "常識的な媒体より公開定義を優先し、対象と許可を分ける。",
+      "author_self_check": "紙の文字消去とも読める消すを処分へ統一。紙とデータのどちらにも自然な処分行為で比較する。法律上の原本の扱いは持ち込まない。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000403",
+            "original_record_hash": "b9938850b939e7b6f148f346034aa692fe92bcf24eced73ead6560bc471d21da",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "b9938850b939e7b6f148f346034aa692fe92bcf24eced73ead6560bc471d21da",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000403",
+            "authored_hash": "b9938850b939e7b6f148f346034aa692fe92bcf24eced73ead6560bc471d21da",
+            "topic": "原本と控えの局所呼称",
+            "purpose": "対象の対応と廃棄許可",
+            "style": "作業説明の確認",
+            "relationship": "書類整理担当",
+            "structure": "局所定義の参照と行為許可",
+            "difficulty_basis": "常識的な媒体より公開定義を優先し、対象と許可を分ける。",
+            "author_self_check": "法律上の原本の扱いは持ち込まない。"
+          },
+          "after_hash": "0726e6295fc83553bde3e01dc003c288190175f1589ce5afaab719d466a46722"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000404",
+      "authored_hash": "763c1838e8ac93d0cc61c3d5cad02121f3dd11f5aa78281d5a42b30799642e2f",
+      "topic": "間に合う可能性の口語",
+      "purpose": "可能性と確約",
+      "style": "職場のくだけた発話",
+      "relationship": "同僚",
+      "structure": "口語的可能性の言い換え",
+      "difficulty_basis": "ワンチャンを一回限定の機会に固定しない。",
+      "author_self_check": "成功率は数値化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000405",
+      "authored_hash": "4aa552b04593d7fb7b3b05568073862c8fdbf485a54d9846c39796dad84de36a",
+      "topic": "袋と中身の移動",
+      "purpose": "自然な省略補完を途中の省略だけで排除しない",
+      "style": "出来事の追跡",
+      "relationship": "きょうだいと友人",
+      "structure": "容器の主題と後続返却情報による補完",
+      "difficulty_basis": "途中の移動経緯は違うが後続の返却から袋という主読みを両側で認める。明示されない中間行為の不存在を強制しない。暫定見積りであり実測ではない。",
+      "author_self_check": "Aだけ一意回答不能を強制していた条件を撤回。袋の主読みは両側で自然としてsame_intentへ。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000405",
+            "original_record_hash": "685daf49cb150e99c624b1899d520c3de0924c72e44411c07120293e1f838e60",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "685daf49cb150e99c624b1899d520c3de0924c72e44411c07120293e1f838e60",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000405",
+            "authored_hash": "685daf49cb150e99c624b1899d520c3de0924c72e44411c07120293e1f838e60",
+            "topic": "袋と中身の移動",
+            "purpose": "物の所在と省略対象",
+            "style": "出来事の追跡",
+            "relationship": "きょうだいと友人",
+            "structure": "容器と内容物の照応",
+            "difficulty_basis": "直近の名詞だけでなく履歴上の所在と省略可能性を読む。",
+            "author_self_check": "書かれていない返却が絶対なかったとはしない。"
+          },
+          "after_hash": "4aa552b04593d7fb7b3b05568073862c8fdbf485a54d9846c39796dad84de36a"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000406",
+      "authored_hash": "3fe739ff8c7c8dbbb8bb14ba798609c2a085cc329028636b3f446a87fc4b81b3",
+      "topic": "司会から声への依頼",
+      "purpose": "共有促進と音量抑制",
+      "style": "場内の丁寧な依頼",
+      "relationship": "司会と参加者",
+      "structure": "到達条件から行動を復元",
+      "difficulty_basis": "どちらも停止とは限らないが主な行動方向は逆。",
+      "author_self_check": "発表か私語かは未提示なので、Aの共有促進の直接読みと私語制止の条件付き読みを両方認める。停止意図の絶対否定を要求しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000406",
+            "original_record_hash": "c2200de4f688c3060d2c31a5cdb9c76700cdac88d7949996942e288885763581",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "c2200de4f688c3060d2c31a5cdb9c76700cdac88d7949996942e288885763581",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000406",
+            "authored_hash": "c2200de4f688c3060d2c31a5cdb9c76700cdac88d7949996942e288885763581",
+            "topic": "司会から声への依頼",
+            "purpose": "共有促進と音量抑制",
+            "style": "場内の丁寧な依頼",
+            "relationship": "司会と参加者",
+            "structure": "到達条件から行動を復元",
+            "difficulty_basis": "どちらも停止とは限らないが主な行動方向は逆。",
+            "author_self_check": "二人が発表者か私語中かは未提示。"
+          },
+          "after_hash": "3fe739ff8c7c8dbbb8bb14ba798609c2a085cc329028636b3f446a87fc4b81b3"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000407",
+      "authored_hash": "29382ad76db8cd11f96a4b3727ac4d648d58ac069e31921cbd89c8749ecc73ad",
+      "topic": "迷った経緯の言い換え",
+      "purpose": "追加情報の要求と未知の事実",
+      "style": "短い作文依頼",
+      "relationship": "書き手と添削者",
+      "structure": "編集指示と情報不足",
+      "difficulty_basis": "追加指示があっても原因は未知。仮定表示した例も有効。",
+      "author_self_check": "駅周辺の構造や地図を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000408",
+      "authored_hash": "0d829e41b4b07d2cb37674a29a6e1fe0e20b33a6febe21e5ba0dd40fb7d9b887",
+      "topic": "予約受付の手段",
+      "purpose": "追加手段の未特定部分と限定",
+      "style": "窓口案内の確認",
+      "relationship": "相談を予約する人",
+      "structure": "追加手段と限定手段",
+      "difficulty_basis": "電話以外もあることから、その方法が窓口だと飛躍しない。限定側は文面が直接手掛かり。",
+      "author_self_check": "実際の窓口の運用を外部から仮定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000409",
+      "authored_hash": "125b53cebdccddd876ce6a33d42eab2bb82d3c0501aff084cb4aec1395ca539c",
+      "topic": "援助への感謝と恐縮",
+      "purpose": "併存感情を保持",
+      "style": "気持ちの打明け",
+      "relationship": "家族",
+      "structure": "並列の混合感情",
+      "difficulty_basis": "感謝を否定する逆接には読まない。",
+      "author_self_check": "援助を断る意向まで作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000410",
+      "authored_hash": "d77beddc2df8be15b1a1df13cdba3609ed987a1726898a765fca7b39d75ce1ba",
+      "topic": "バスの遅延と乗車の遅れ",
+      "purpose": "遅延主体を訂正",
+      "style": "メモの照合",
+      "relationship": "乗客と記録者",
+      "structure": "乗り物の遅延と乗客の乗り遅れ",
+      "difficulty_basis": "自然な二種類の遅延報告を同じ記録と照合する。Bは直接一致し、Aは出来事の主体と内容が違う。暫定見積りであり実測ではない。",
+      "author_self_check": "不自然なバスに乗る私という焦点文を避け、遅れたと乗れなかったの余分な不確定性を除去。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000410",
+            "original_record_hash": "0296dcffc240815201cfeec25a42099f4084cd11becc877eaeed3d177a1fe72b",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "0296dcffc240815201cfeec25a42099f4084cd11becc877eaeed3d177a1fe72b",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000410",
+            "authored_hash": "0296dcffc240815201cfeec25a42099f4084cd11becc877eaeed3d177a1fe72b",
+            "topic": "バスの遅延と乗車の遅れ",
+            "purpose": "遅延主体を訂正",
+            "style": "メモの照合",
+            "relationship": "乗客と記録者",
+            "structure": "焦点化された主語",
+            "difficulty_basis": "交通機関と本人の遅れを区別する。",
+            "author_self_check": "本人の遅れから乗車不能を必ずしも導かない。"
+          },
+          "after_hash": "d77beddc2df8be15b1a1df13cdba3609ed987a1726898a765fca7b39d75ce1ba"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000411",
+      "authored_hash": "26aa6be384234f7f6a372c893ef3108cd8749dea1937f5b4df12822cdba8828d",
+      "topic": "選考の狭き門",
+      "purpose": "空間の比喩を読む",
+      "style": "選考の伝聞",
+      "relationship": "応募を考える人",
+      "structure": "慣用句の言い換え",
+      "difficulty_basis": "文脈が比喩の対象を明示する。",
+      "author_self_check": "倍率や合格者数を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000412",
+      "authored_hash": "31ba831dd7c4fff97b8d07908548ce5168731af7835517860fa06ed7a34fe2d3",
+      "topic": "企画書の参加者定義",
+      "purpose": "局所定義と全称範囲",
+      "style": "記録文の確認",
+      "relationship": "運営担当",
+      "structure": "カテゴリー定義と誤要約",
+      "difficulty_basis": "同じ全員でも量化対象の定義を追う。",
+      "author_self_check": "案内送付が来場前とは限らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000413",
+      "authored_hash": "9bf6c58061c67a11a861b084e1c06871821ce916853d7d9e6ccf01e73e2922c5",
+      "topic": "手が空いた時の呼出し",
+      "purpose": "敬語の方向保持",
+      "style": "社内の依頼",
+      "relationship": "同僚",
+      "structure": "丁寧さと同一行為",
+      "difficulty_basis": "手段を指定していないことも保つ。",
+      "author_self_check": "電話や訪問を必須化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000414",
+      "authored_hash": "bc2274849f6c93da41057dc179057c53f1896a949557d852fe13cc4546d6d208",
+      "topic": "制作の確認と否定",
+      "purpose": "否定の作用域",
+      "style": "審査報告の照合",
+      "relationship": "審査員と記録者",
+      "structure": "確認の否定と否定の確認",
+      "difficulty_basis": "近い語順を構文で区別する。",
+      "author_self_check": "真の作者は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000415",
+      "authored_hash": "4575b36d4ee25697be883307c42ed57a28b2ad3d8cd315c064cf897a030feadb",
+      "topic": "翌日の献立の省略",
+      "purpose": "選択と追加を補う",
+      "style": "家族の短い相談",
+      "relationship": "家族",
+      "structure": "助詞から述語を復元",
+      "difficulty_basis": "定型の補完一つだけを正解にしない。",
+      "author_self_check": "でを魚の禁止にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000416",
+      "authored_hash": "84d3e80b625512114b7e24d60bae698c813bf93b21cd3508bbefaf9b6c4575f2",
+      "topic": "作業後の負担感",
+      "purpose": "口語的負担表現",
+      "style": "友人の短文",
+      "relationship": "友人",
+      "structure": "程度評価の言い換え",
+      "difficulty_basis": "失敗や疾病を診断しない低難度。",
+      "author_self_check": "助言を必須化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000417",
+      "authored_hash": "28f564d58bc74a3446429ddb26f70fdaa2f4591e78a551cc337ceb3b94bd40b9",
+      "topic": "今度の日曜の起点",
+      "purpose": "相対日付と不十分な二択",
+      "style": "約束の確認",
+      "relationship": "先輩と後輩",
+      "structure": "発話日と次の曜日",
+      "difficulty_basis": "日曜当日の用法差は許容し、月曜では誤った二択に無理に答えない。",
+      "author_self_check": "実在の日付や暦は不要。"
+    },
+    {
+      "id": "ja-conversation-mp-000418",
+      "authored_hash": "9f7fee81c714ebd1ba6adaefcad25cb00a7301907850a4eb9a75c0f9fe75ddd3",
+      "topic": "点と描かれた印",
+      "purpose": "定義と表現物の区別",
+      "style": "教材への疑問",
+      "relationship": "学習者と説明者",
+      "structure": "抽象対象と具体物",
+      "difficulty_basis": "双方の結論は矛盾しなくても主要な説明根拠が違う。",
+      "author_self_check": "数学一般の定義をBに押し付けない。"
+    },
+    {
+      "id": "ja-conversation-mp-000419",
+      "authored_hash": "9e51528f4606ec206da2bfd8e5691b11bd4b6026a2de6b385036d35b8be48d09",
+      "topic": "君らしいと表情",
+      "purpose": "非言語の手掛かりと内心の限界",
+      "style": "反応の相談",
+      "relationship": "友人",
+      "structure": "性格評価と案への支持",
+      "difficulty_basis": "共通の賛成未確定だけで同意図とせず自然な対人解釈を区別。",
+      "author_self_check": "表情から感情を唯一に診断しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000420",
+      "authored_hash": "d90615cc5278335e280c3516a9ba2e7194a4275f4c2a7ad5004e25b537ae19a7",
+      "topic": "朝の行動の文順",
+      "purpose": "時系列の編集指示",
+      "style": "文章操作",
+      "relationship": "書き手と編集者",
+      "structure": "順序の保持と変更",
+      "difficulty_basis": "逆順指定では行為の順序を変える。",
+      "author_self_check": "編集動詞を共通の書き換えてへ統一し、順番の保持と逆転だけを変更する。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000420",
+            "original_record_hash": "aa6a699d898ebeea4900e8c461909f672ac3364a9c9c5c923df210175d170292",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "aa6a699d898ebeea4900e8c461909f672ac3364a9c9c5c923df210175d170292",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000420",
+            "authored_hash": "aa6a699d898ebeea4900e8c461909f672ac3364a9c9c5c923df210175d170292",
+            "topic": "朝の行動の文順",
+            "purpose": "時系列の編集指示",
+            "style": "文章操作",
+            "relationship": "書き手と編集者",
+            "structure": "順序の保持と変更",
+            "difficulty_basis": "逆順指定では行為の順序を変える。",
+            "author_self_check": "別の行為を加えない。"
+          },
+          "after_hash": "d90615cc5278335e280c3516a9ba2e7194a4275f4c2a7ad5004e25b537ae19a7"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000421",
+      "authored_hash": "fe0d015aa9d817b2e0b0919e0a569d675603ae2f72c72bed545b177e217d8af7",
+      "topic": "議題の棚上げ",
+      "purpose": "一時留保と廃止",
+      "style": "会議の発話",
+      "relationship": "司会と参加者",
+      "structure": "慣用句の時間的限定",
+      "difficulty_basis": "再開日も永久中止も補わない。",
+      "author_self_check": "物理的な棚は要件にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000422",
+      "authored_hash": "19b9fbed851df519e227e30356d57bd76c7678a6df8707d078ef0f526edb6b4c",
+      "topic": "兄から弟への伝言止め",
+      "purpose": "親族関係と談話上の呼称",
+      "style": "家族の伝言確認",
+      "relationship": "三人のきょうだい",
+      "structure": "相対的親族名と既出人物",
+      "difficulty_basis": "兄から見た全ての年下を機械的に弟へ含めない。",
+      "author_self_check": "ユーザーを男性とは断定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000423",
+      "authored_hash": "483d79d7fd59c69ac9c5eed9a1bf6789f9fa5ab63e5dca6056bd0d8e4d4e5620",
+      "topic": "やるっきゃない",
+      "purpose": "必要性と意欲の別",
+      "style": "友人の口語",
+      "relationship": "友人",
+      "structure": "縮約された限定表現",
+      "difficulty_basis": "不可避の認識を積極的希望と混同しない。",
+      "author_self_check": "具体的な代替手段は創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000424",
+      "authored_hash": "3c1515a1897db9dd35df64419d318420f83cb21f69bde62c3a8fc55ecbef31d5",
+      "topic": "記載なしと制度廃止",
+      "purpose": "結論と根拠の誤り",
+      "style": "行き違いの訂正",
+      "relationship": "資料を読む二人",
+      "structure": "欠如対象と理由付け",
+      "difficulty_basis": "Bでは結論まで否定せず理由の誤りを訂正する。",
+      "author_self_check": "資料に載っている制度と自然に記述する。制度名や廃止日を補わない。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-05 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000424",
+            "original_record_hash": "0a41ad70b0631419ffa5db45a692ab28349f66030fd427a2f88c6d07cabbe2b5",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "0a41ad70b0631419ffa5db45a692ab28349f66030fd427a2f88c6d07cabbe2b5",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000424",
+            "authored_hash": "0a41ad70b0631419ffa5db45a692ab28349f66030fd427a2f88c6d07cabbe2b5",
+            "topic": "記載なしと制度廃止",
+            "purpose": "結論と根拠の誤り",
+            "style": "行き違いの訂正",
+            "relationship": "資料を読む二人",
+            "structure": "欠如対象と理由付け",
+            "difficulty_basis": "Bでは結論まで否定せず理由の誤りを訂正する。",
+            "author_self_check": "制度名や廃止日を補わない。"
+          },
+          "after_hash": "3c1515a1897db9dd35df64419d318420f83cb21f69bde62c3a8fc55ecbef31d5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000425",
+      "authored_hash": "805a5ad7fc52cebfa8d9eb31e868e9781c647f318528684a5eb0dc9c6048847a",
+      "topic": "以前の利用と現在",
+      "purpose": "過去の含意と確認",
+      "style": "調査結果の確認",
+      "relationship": "調査担当と利用者",
+      "structure": "過去と現在の認識状態",
+      "difficulty_basis": "以前はから今は違うと短絡せず明示情報を優先する。",
+      "author_self_check": "実際の運用を外部知識で決めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f587d12f8da7f2c084a519b9aaa4ef40b6c34c599a140f8ee4286ed408a21b60",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

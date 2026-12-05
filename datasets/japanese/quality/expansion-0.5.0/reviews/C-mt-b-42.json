@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-42",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all histories including both33-message histories, all references/evaluation/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001291",
+      "reviewed_hash": "21b3853438d2664747244e793eb29822985f4331211636de10417d0da56f06a4",
+      "judgment": "accept",
+      "basis": "修正後33発言・全参考/条件・metadataを再読。初期徒歩案の残り30分を確認。最終10:45では最速11:05着、最低鑑賞後11:50、帰着12:10で不可という結論も整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001292",
+      "reviewed_hash": "cd1feb12e8113590401d8438bffeacdb927ac1a9df4bcfb28a7e63fef98bce68",
+      "judgment": "accept",
+      "basis": "付箋が存在しながら意識されなくなった冗談を背景化の見立てで受け、用事完了や消失にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001293",
+      "reviewed_hash": "9cb3f983bf196637e2b16539ae714d2034b95467f76324ddbeb8852d02540e54",
+      "judgment": "accept",
+      "basis": "動作した試作品が展示台の寸法で今回使えないと限定し、故障や改作決定を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001294",
+      "reviewed_hash": "773705e2bc2e0b194df1106db9d07c62bd08a2188c2d30929ebaa1f18bdd2c02",
+      "judgment": "accept",
+      "basis": "既読範囲は確認済みなので再質問せず、三章までという普通体の前置き一文だけを出す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001295",
+      "reviewed_hash": "faa71b06ed94bcf024d974b991f8b404a966a8ccf0bfa6895b1c15e807fc82cc",
+      "judgment": "accept",
+      "basis": "修正後5発言・全参考/条件・metadataを再読。固定assistantもその場の検索に限定し、未提示の料理習慣の補完を除去。母への親近感を受ける両参考は適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001291",
+      "reviewed_hash": "d0e7b02eb93e29e24f8479d4af25adf246017fc39de74eac52dcb04f4ee1e9ae",
+      "judgment": "revise",
+      "basis": "33発言の最終再計算では10:45集合→最短11:05着→45分で11:50→駅12:10となり締切に間に合わない。最終参考は正しいが初期固定応答の余り時間に算術誤り。",
+      "issues": [
+        "第8発言の徒歩往復40分+鑑賞45分では10時から11:55の115分枠の残りは30分。十五分は算術誤りなので三十分へ。最終解答の計算は正しい。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001295",
+      "reviewed_hash": "684165c654690a00bfa03df42981ddad6fd73ce8ff4e99cf3a9b65366a945b32",
+      "judgment": "revise",
+      "basis": "検索を見た本人の親近感と最後の一緒に検索する比喩を受ける参考は適切。ただ固定assistantの習慣補完が残っている。",
+      "issues": [
+        "第2発言いつも作っているからという習慣は最初のuserに未提示。全部覚えていると思っていたのですね等へ、今回の確認から習慣を補わない形に。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "2da59fbe2d3f8ba2981fef03bbf45db34bbc94f67f34736664b67903de3e0f7e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

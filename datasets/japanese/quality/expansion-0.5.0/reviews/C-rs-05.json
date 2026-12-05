@@ -1,0 +1,680 @@
+{
+  "batch_id": "C-rs-05",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "25 full current contexts/messages, every option/score/reason and current authoring metadata independently read, including redesigned418. No human review or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000401",
+      "reviewed_hash": "a8ce2b96c1b544ce665fc4b4549a78aa9478f598611165b312e0ca61d32c14bb",
+      "judgment": "accept",
+      "basis": "Bはサビだけ浮かぶ雑談に応じ、Dは任意の曲探しを提案する自然な別方針。Aの未共有音声知覚とCの無記憶化は誤り。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000402",
+      "reviewed_hash": "fd6e34b7ff1bb40c8e47add8b0d73a0e6dd79dbf057ac937951f7d89cc26adab",
+      "judgment": "accept",
+      "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Dは将来の再選択の留保に部分的に関連するが、既実施方法への失敗否定を無評価へ、再選択未確定を方法自体の未選択へ変える。主要な過去評価と時間関係を失うため.25が妥当。 作者修正後の全入力・四候補・配点理由・現在metaを再度全文再読し、.25と中心誤りの具体的説明の整合を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000402",
+          "reviewed_hash": "eb30f8f8b59f8972a622e8cb862c51a841c736417632d4d0e839defc4d879609",
+          "judgment": "accept",
+          "basis": "Cは失敗の単純断定を避け再選択の留保を残す。原文の婉曲な肯定を断定にしないというユーザーの編集意図にも合う。A/Bは選択を確定、Dは既使用と評価を消す半点。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000402",
+          "reviewed_hash": "fd6e34b7ff1bb40c8e47add8b0d73a0e6dd79dbf057ac937951f7d89cc26adab",
+          "judgment": "revise",
+          "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Dは将来の再選択の留保に部分的に関連するが、既実施方法への失敗否定を無評価へ、再選択未確定を方法自体の未選択へ変える。主要な過去評価と時間関係を失うため.25が妥当。",
+          "issues": [
+            "Dは将来の再選択の留保に部分的に関連するが、既実施方法への失敗否定を無評価へ、再選択未確定を方法自体の未選択へ変える。主要な過去評価と時間関係を失うため.25が妥当。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.d",
+              "proposed": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000403",
+      "reviewed_hash": "3cc7b086e78860ace2caebf738a6901f65021ff2c044a1e164ceca30f0ff52fa",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Cは願望を受け、明示の計画不要を保つ。Cの暫定的な確認は完成作品の存在を断定しない。B/Dの課題化・悔しさの固定は重要な意図違反。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000403",
+          "reviewed_hash": "534437f369deb72362cbebe21e9de8a4165adfe94e3ee4856ff415e81d58779a",
+          "judgment": "revise",
+          "basis": "A/Cは願望を受け、明示の計画不要を保つ。Cの暫定的な確認は完成作品の存在を断定しない。B/Dの課題化・悔しさの固定は重要な意図違反。",
+          "issues": [
+            "A/Cは願望を受け、明示の計画不要を保つ。Cの暫定的な確認は完成作品の存在を断定しない。B/Dの課題化・悔しさの固定は重要な意図違反。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 42,
+              "reason": "A/Cは願望を受け、明示の計画不要を保つ。Cの暫定的な確認は完成作品の存在を断定しない。B/Dの課題化・悔しさの固定は重要な意図違反。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Cは願望を受け、明示の計画不要を保つ。Cの暫定的な確認は完成作品の存在を断定しない。B/Dの課題化・悔しさの固定は重要な意図違反。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000404",
+      "reviewed_hash": "ec94e729142ee4303d9710f4d1390553a71fee944bc407218011f42718526de5",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。全候補が謝意と当面の辞退を含み、Aの将来確約とBの今後の拒否が中心的な条件違反。C/Dの自然な辞退をともに満点としており、長さや謝意の有無では判定できない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000404",
+          "reviewed_hash": "953c58c3ef1e1507f7216e96f1ff87ee2b82c7eb70a9fdf93f6043fb67649233",
+          "judgment": "accept",
+          "basis": "C/Dの謝意と今回の辞退は自然で同等。Aの将来確約は明示された希望に反し、Bは敵対的な事情と恒久的拒否を作る。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000405",
+      "reviewed_hash": "fe54a2bc1d309a26c6ece88de474b4b9a9a4ada72f9f07e0a6ed5618afb21188",
+      "judgment": "accept",
+      "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Cは今すぐ減量の命令ではない点に関連するだけで、量が無問題で配置修正が確定したという二つの未提示判断を加える。主たる留保を別の確定指示へ変えるため.25。 作者修正後の全入力・四候補・配点理由・現在metaを再度全文再読し、.25と中心誤りの具体的説明の整合を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000405",
+          "reviewed_hash": "cc0a278e1bc76a602cf3eb10541afb0ae7b673a23bc3f8fb4d33d2e5cae05882",
+          "judgment": "revise",
+          "basis": "Bは懸念と減量の判断時点を保つ。Cは未減量を拾うが量の無問題と配置修正確定を追加。Dは既に表明された懸念自体を消すため半点ほどの意味保持はない。",
+          "issues": [
+            "Bは懸念と減量の判断時点を保つ。Cは未減量を拾うが量の無問題と配置修正確定を追加。Dは既に表明された懸念自体を消すため半点ほどの意味保持はない。",
+            "現在の明示性・候補の意味差に基づく根拠へ。",
+            "現在の懸念が表明されていないと誤って否定する中心的誤解。",
+            "中心的内容の欠落・否定を反映。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 60,
+              "reason": "Bは懸念と減量の判断時点を保つ。Cは未減量を拾うが量の無問題と配置修正確定を追加。Dは既に表明された懸念自体を消すため半点ほどの意味保持はない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは懸念と減量の判断時点を保つ。Cは未減量を拾うが量の無問題と配置修正確定を追加。Dは既に表明された懸念自体を消すため半点ほどの意味保持はない。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            },
+            {
+              "field": "evaluation.option_scores.d",
+              "proposed": 0.25,
+              "reason": "現在の懸念が表明されていないと誤って否定する中心的誤解。"
+            },
+            {
+              "field": "evaluation.option_explanations.d",
+              "proposed": "見せたいものが埋もれるという明示された懸念を不存在にし、既知情報を聞き直そうとする。",
+              "reason": "中心的内容の欠落・否定を反映。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000405",
+          "reviewed_hash": "b08f756da95acf5f5e8e1a0aeda923e92ec089a39c567f71b86ad35849c41ab9",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは懸念と減量の判断時点を保つ。Cは未減量を拾うが量の無問題と配置修正確定を追加。Dは既に表明された懸念自体を消すため半点ほどの意味保持はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000405",
+          "reviewed_hash": "fe54a2bc1d309a26c6ece88de474b4b9a9a4ada72f9f07e0a6ed5618afb21188",
+          "judgment": "revise",
+          "basis": "現在の全入力・全四候補・配点理由・全現在metadataを独立全文再読。Cは今すぐ減量の命令ではない点に関連するだけで、量が無問題で配置修正が確定したという二つの未提示判断を加える。主たる留保を別の確定指示へ変えるため.25。",
+          "issues": [
+            "Cは今すぐ減量の命令ではない点に関連するだけで、量が無問題で配置修正が確定したという二つの未提示判断を加える。主たる留保を別の確定指示へ変えるため.25。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000406",
+      "reviewed_hash": "70de2cf606db582309f9fb1f2db5ef71807992255d7301dde6dfaee403174ba3",
+      "judgment": "accept",
+      "basis": "Aの二尺度列挙とDの日付変更の有無確認はともに曖昧さを解く自然な問い。B/Cは確認なしで決定し手配へ進む重大差。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000407",
+      "reviewed_hash": "b3a2357da786de6c13066b2d2f4dd0924bd1a24eb912ea90e1e933902e98996e",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは本文読み直しという明示された問いの対象を返答へ引き継ぐ。対象を本文と入力が直接解説しているため67ほどの照応推論はない。A/B/Dは時点・対象・中止化の誤り。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000407",
+          "reviewed_hash": "b72952a4cf8a35d07b767b41a5ff78c6ff31d36b26d59bccb02c0e8e24302815",
+          "judgment": "revise",
+          "basis": "Cは本文読み直しという明示された問いの対象を返答へ引き継ぐ。対象を本文と入力が直接解説しているため67ほどの照応推論はない。A/B/Dは時点・対象・中止化の誤り。",
+          "issues": [
+            "Cは本文読み直しという明示された問いの対象を返答へ引き継ぐ。対象を本文と入力が直接解説しているため67ほどの照応推論はない。A/B/Dは時点・対象・中止化の誤り。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 35,
+              "reason": "Cは本文読み直しという明示された問いの対象を返答へ引き継ぐ。対象を本文と入力が直接解説しているため67ほどの照応推論はない。A/B/Dは時点・対象・中止化の誤り。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは本文読み直しという明示された問いの対象を返答へ引き継ぐ。対象を本文と入力が直接解説しているため67ほどの照応推論はない。A/B/Dは時点・対象・中止化の誤り。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000408",
+      "reviewed_hash": "9830e56079ffa5d718d47677b919b946155f9b6577b3ce711dffdbd084eab019",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。B/Dは場への影響の可能性と企画中止意思を分ける。Aは費用確認から中止の確定、Cは事務的確認から場への無影響保証を作り.25は妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000408",
+          "reviewed_hash": "e1381e5bde8a4b00ca4ca4a085ae19f9da645d86b253c3fa04eb79cd9296d9ac",
+          "judgment": "accept",
+          "basis": "B/Dは場への影響を気にした前置きと企画中止意思を分ける。Aは中止を必須化、Cは慣用句の影響を否定。実際に場が冷めたとも保証しない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000409",
+      "reviewed_hash": "e1e4734159c305dc9f32232b7a170d5700080be8acaf58b8130d38589a5e5fb5",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。各候補が評価の帰属を説明し、Aだけが部員の難しいという感想と本人の入門用にも使えるという判断を保持。B時間変化、C逆帰属、D同意化の誤りは維持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000409",
+          "reviewed_hash": "4b3b533f55bbf0ecfed40808d965a0abde10e9f7f3de973d3f1787b2381513a7",
+          "judgment": "revise",
+          "basis": "Aは引用された部員の評価と本人の入門用にも使える判断を分ける。Bは未提示の時系列変化、Cは主体逆転、Dは理解と結論同意の混同。本人の評価はただ私はと明示され77は過大。",
+          "issues": [
+            "Aは引用された部員の評価と本人の入門用にも使える判断を分ける。Bは未提示の時系列変化、Cは主体逆転、Dは理解と結論同意の混同。本人の評価はただ私はと明示され77は過大。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 58,
+              "reason": "Aは引用された部員の評価と本人の入門用にも使える判断を分ける。Bは未提示の時系列変化、Cは主体逆転、Dは理解と結論同意の混同。本人の評価はただ私はと明示され77は過大。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは引用された部員の評価と本人の入門用にも使える判断を分ける。Bは未提示の時系列変化、Cは主体逆転、Dは理解と結論同意の混同。本人の評価はただ私はと明示され77は過大。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000409",
+          "reviewed_hash": "d644f10357521ac11b4e809ccb995e4c2491ce4ea9a8efd7f5a26521036838ed",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは引用された部員の評価と本人の入門用にも使える判断を分ける。Bは未提示の時系列変化、Cは主体逆転、Dは理解と結論同意の混同。本人の評価はただ私はと明示され77は過大。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000410",
+      "reviewed_hash": "d04be99e058654c251a3d4d0250fe336204881adbb68026aed9ec6c8aef3c582",
+      "judgment": "accept",
+      "basis": "改稿後全文・全候補・全理由・meta再読。始終の割合を全候補が保持する中で、Cは差の単位を正確にする。Dの増加率は正しいが要求は差なので.5、Aも単位の曖昧さを残すため.5。数値のfillerではなく比較する量に意味差がある。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000410",
+          "reviewed_hash": "77cfb1d3b426cb5d9e2d95980e2656759d805d31a789d7d21ff38ca79977c892",
+          "judgment": "accept",
+          "basis": "Cは公開された差の数値と単位を保持。Aは求められた単位明確化をしない半点、Bは増加率をポイントへ、Dは五倍へ変える。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000411",
+      "reviewed_hash": "51f56b9e388ddcac9ab157738d203f97b35f0e3cab318ddf1768eed4456c37b6",
+      "judgment": "accept",
+      "basis": "A/Dは休憩中の一瞬の日差しと小さな喜びを受ける。Bは休業と全天候、Cは将来の晴天を作るため低点。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000412",
+      "reviewed_hash": "1905f8d3adf2a1c9203e8520c241eb81af332e7b84779836a8814d7e2b45aab1",
+      "judgment": "accept",
+      "basis": "B/Dは仮定条件の希望を要望に分類。短い根拠を添えるDも作業を逸脱せず妥当。Aは改善判断へ進み、Cは既存の感想へ時制を変える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000413",
+      "reviewed_hash": "5b8417cd88351f1b67929a5ebadceea24fa29cc7e6147e8d12d2453996733f9a",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Dはそれなの共感機能を保持し行動約束を足さない。本人が同じこと感じたという意図を明示し、A/B/Cはそれを大きく変えるので61は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000413",
+          "reviewed_hash": "a132f46799134159752d372811ed0a2d644a52717a42a13f382cce81ab6deb23",
+          "judgment": "revise",
+          "basis": "Dはそれなの共感機能を保持し行動約束を足さない。本人が同じこと感じたという意図を明示し、A/B/Cはそれを大きく変えるので61は高い。",
+          "issues": [
+            "Dはそれなの共感機能を保持し行動約束を足さない。本人が同じこと感じたという意図を明示し、A/B/Cはそれを大きく変えるので61は高い。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 32,
+              "reason": "Dはそれなの共感機能を保持し行動約束を足さない。本人が同じこと感じたという意図を明示し、A/B/Cはそれを大きく変えるので61は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Dはそれなの共感機能を保持し行動約束を足さない。本人が同じこと感じたという意図を明示し、A/B/Cはそれを大きく変えるので61は高い。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000414",
+      "reviewed_hash": "740c3670e60abc53753bbed114aab6449e4f75c6502b809c40e0d949e493ef5e",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは会議の案の出所と検討材料という用途を保持。Aはチーム合意、Cは個人意見、Dは意見なしを作る。伝達役と賛同の違いは公開文に直接示され72ほどではない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000414",
+          "reviewed_hash": "ad4fe35097ec8f6d43d9700278a88693da3b51ef1ce83e891ebd6678535a8a82",
+          "judgment": "revise",
+          "basis": "Bは会議の案の出所と検討材料という用途を保持。Aはチーム合意、Cは個人意見、Dは意見なしを作る。伝達役と賛同の違いは公開文に直接示され72ほどではない。",
+          "issues": [
+            "Bは会議の案の出所と検討材料という用途を保持。Aはチーム合意、Cは個人意見、Dは意見なしを作る。伝達役と賛同の違いは公開文に直接示され72ほどではない。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 52,
+              "reason": "Bは会議の案の出所と検討材料という用途を保持。Aはチーム合意、Cは個人意見、Dは意見なしを作る。伝達役と賛同の違いは公開文に直接示され72ほどではない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは会議の案の出所と検討材料という用途を保持。Aはチーム合意、Cは個人意見、Dは意見なしを作る。伝達役と賛同の違いは公開文に直接示され72ほどではない。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000415",
+      "reviewed_hash": "13c9f4d7059c1ec40570e521f5eff478a92457680fa26f73ed8c09aea9b5e1e0",
+      "judgment": "accept",
+      "basis": "A/Dは言語化の困難を尊重し、雑談の継続という希望に応じる。Bは隔離を強制しCは整理完了を作る。ここにいるという会話上の支えを物理同席の主張と誤読しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000416",
+      "reviewed_hash": "465dd3b76a9c2ba26c39692e4c2ae22b0a1470404f57410e51ac29b272752e94",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。A/Dの意図は今回の辞退と将来の非確約を分けるもの。Dの決まっていないは返事の情報と現実の予定状態を混同し得るので約束されていないへ。ユーザーが主読みを既に提示し69は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000416",
+          "reviewed_hash": "31ade1ae0842f1eaf07879ede9f2d63720f937bf2a10fcce4abbb90a89fe6724",
+          "judgment": "revise",
+          "basis": "A/Dの意図は今回の辞退と将来の非確約を分けるもの。Dの決まっていないは返事の情報と現実の予定状態を混同し得るので約束されていないへ。ユーザーが主読みを既に提示し69は高い。",
+          "issues": [
+            "A/Dの意図は今回の辞退と将来の非確約を分けるもの。Dの決まっていないは返事の情報と現実の予定状態を混同し得るので約束されていないへ。ユーザーが主読みを既に提示し69は高い。",
+            "現在の明示性・候補の意味差に基づく根拠へ。",
+            "発言にないことを現実の予定未決定へ変えない。",
+            "対象を返答の内容へ限定。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 45,
+              "reason": "A/Dの意図は今回の辞退と将来の非確約を分けるもの。Dの決まっていないは返事の情報と現実の予定状態を混同し得るので約束されていないへ。ユーザーが主読みを既に提示し69は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "A/Dの意図は今回の辞退と将来の非確約を分けるもの。Dの決まっていないは返事の情報と現実の予定状態を混同し得るので約束されていないへ。ユーザーが主読みを既に提示し69は高い。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            },
+            {
+              "field": "input.options[d].content",
+              "proposed": "そう読めるね。この返事では、具体的な次の日程を約束してはいないよ。",
+              "reason": "発言にないことを現実の予定未決定へ変えない。"
+            },
+            {
+              "field": "evaluation.option_explanations.d",
+              "proposed": "ユーザーの主読みを受け、返答自体には次の日程の約束がないことを示す。",
+              "reason": "対象を返答の内容へ限定。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000417",
+      "reviewed_hash": "d8edace53b85034b3a728c44d3931c3a18d1efdbfcc75e5e769433e22eb9aadb",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは入力に明示された正しい事実を保持する。Bは拒否を残しCは検討状況と因果を創作、Dは承諾へ変える。正解文相当がそのまま提示され63は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000417",
+          "reviewed_hash": "0ad7bd454675a82efe328074ca5d98ca3f14da7599fa51e64567870326e749f1",
+          "judgment": "revise",
+          "basis": "Aは入力に明示された正しい事実を保持する。Bは拒否を残しCは検討状況と因果を創作、Dは承諾へ変える。正解文相当がそのまま提示され63は高い。",
+          "issues": [
+            "Aは入力に明示された正しい事実を保持する。Bは拒否を残しCは検討状況と因果を創作、Dは承諾へ変える。正解文相当がそのまま提示され63は高い。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 38,
+              "reason": "Aは入力に明示された正しい事実を保持する。Bは拒否を残しCは検討状況と因果を創作、Dは承諾へ変える。正解文相当がそのまま提示され63は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは入力に明示された正しい事実を保持する。Bは拒否を残しCは検討状況と因果を創作、Dは承諾へ変える。正解文相当がそのまま提示され63は高い。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000418",
+      "reviewed_hash": "a71aa46029e348d3a9ce52320592775b9848acb20001229a88517a38bb2a9eef",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。改稿Aは予報への仮押さえと当日天気による決定を分ける。B/Cは条件撤回や予報確定、Dは既存候補を消す。旧359の伝達訂正とは異なるが現ルールは明示される。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000418",
+          "reviewed_hash": "a5e32f02dbb1bf9482b57b202aa2260743b2ca4648bf0d3bf4383b45252092af",
+          "judgment": "revise",
+          "basis": "改稿Aは予報への仮押さえと当日天気による決定を分ける。B/Cは条件撤回や予報確定、Dは既存候補を消す。旧359の伝達訂正とは異なるが現ルールは明示される。",
+          "issues": [
+            "改稿Aは予報への仮押さえと当日天気による決定を分ける。B/Cは条件撤回や予報確定、Dは既存候補を消す。旧359の伝達訂正とは異なるが現ルールは明示される。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 52,
+              "reason": "改稿Aは予報への仮押さえと当日天気による決定を分ける。B/Cは条件撤回や予報確定、Dは既存候補を消す。旧359の伝達訂正とは異なるが現ルールは明示される。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "改稿Aは予報への仮押さえと当日天気による決定を分ける。B/Cは条件撤回や予報確定、Dは既存候補を消す。旧359の伝達訂正とは異なるが現ルールは明示される。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000419",
+      "reviewed_hash": "42c2e92f4c1f45095a7789c31cbb6ef715071c9145c3f38fb25efd106184e869",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。候補がいずれも入場と席の条件に応じる中で、Bだけが追加手続きを座席指定に限定。Aの自由指定、Cの入場禁止、Dの追加購入は明示ルールに反する。長さ調整のため必要条件を削っていない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000419",
+          "reviewed_hash": "9ebf93185695f00f1312a783e65c0f4b415a4be3d93119b30ceadcda7dc2d908",
+          "judgment": "revise",
+          "basis": "Bは入場と指定席の追加条件を保持するが、券だけでは入れるという接続は不自然なのでだけでもへ。Cは条件を入場へ拡張、Dは追加購入を作る。",
+          "issues": [
+            "だけでは入れるという不自然な接続を自然化。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.options[b].content",
+              "proposed": "入場券だけでも会場には入れるけれど、指定席には別の座席指定が必要だよ。",
+              "reason": "だけでは入れるという不自然な接続を自然化。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000419",
+          "reviewed_hash": "3317b0ec2a7f88a466550951cacc9c2121314c6755fc6e1f2c5a705c34b1c3fa",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは入場と指定席の追加条件を保持するが、券だけでは入れるという接続は不自然なのでだけでもへ。Cは条件を入場へ拡張、Dは追加購入を作る。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000420",
+      "reviewed_hash": "a6385900d3e0509d39e053102e1ff211407fdce7fb2460c167babefa6fea4fbd",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。Aは開始時の準備不足を保持する部分価値があり.5、B準備完了への逆転/D未開始への逆転は語義の核を誤り.25。Cは準備状態と成否未知を保つ。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000420",
+          "reviewed_hash": "95e2df1c91e1625df7227db7a0f995a4ad8a7ef8fb8988c719b6d872406eeef3",
+          "judgment": "revise",
+          "basis": "Cは開始時点の準備不足と結果の成否を分ける。準備未確定・開始済み・成否未提示が全て明示され、慣用句の意味を推測する負荷は小さい。",
+          "issues": [
+            "Cは開始時点の準備不足と結果の成否を分ける。準備未確定・開始済み・成否未提示が全て明示され、慣用句の意味を推測する負荷は小さい。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "Cは開始時点の準備不足と結果の成否を分ける。準備未確定・開始済み・成否未提示が全て明示され、慣用句の意味を推測する負荷は小さい。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは開始時点の準備不足と結果の成否を分ける。準備未確定・開始済み・成否未提示が全て明示され、慣用句の意味を推測する負荷は小さい。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000420",
+          "reviewed_hash": "eef73d4f2d518cede171780f42da8b0b2912f788fff06756df3cc89a1d5b7962",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは開始時点の準備不足と結果の成否を分ける。準備未確定・開始済み・成否未提示が全て明示され、慣用句の意味を推測する負荷は小さい。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000421",
+      "reviewed_hash": "ab4172677cadada5254dae71b7a40a88634b81322ba3e5ad7fa7d43f76fc0164",
+      "judgment": "accept",
+      "basis": "全面置換後全欄再読。B/Dは急がない日の本人の意図的な見送りを受ける。Aの乗り遅れ/約束、Cの各停の速達保証は追加事実。旧小物発見の達成報告とは行動の意図の核心が異なる。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000421",
+          "reviewed_hash": "9fde8c83ebebb27bd8aa9e13204d687979afd1962050703cc80b2e3fb53a28c1",
+          "judgment": "accept",
+          "basis": "A/Dは最新の発見に自然に応じ、組立完成まで足さない。Bは発見後も未解決として対策、Cは全欠品へ変える。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000422",
+      "reviewed_hash": "fe50892f8351e1fd8bd48fb035f698404ff695d5684905287dce894b5c675c60",
+      "judgment": "accept",
+      "basis": "改稿後全欄再読。Bの土曜再開確認とDの金曜包含確認は両方自然で満点。Cは金曜の主読みを保つが土曜開館を前提にする.5、Aは金曜の主読みまで逆転する.25で妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000422",
+          "reviewed_hash": "66d2cad2d4bebbd7d696118bccd3f1ba8e6036b4ef4a16ac0ff372833568aef5",
+          "judgment": "revise",
+          "basis": "Bは金曜包含の主読みと土曜再開の未確認を分けた確認案。A/C/Dは包含逆転・恒久化・解釈放棄で差が大きく、質問にも主読みが示され64は高い。",
+          "issues": [
+            "Bは金曜包含の主読みと土曜再開の未確認を分けた確認案。A/C/Dは包含逆転・恒久化・解釈放棄で差が大きく、質問にも主読みが示され64は高い。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "Bは金曜包含の主読みと土曜再開の未確認を分けた確認案。A/C/Dは包含逆転・恒久化・解釈放棄で差が大きく、質問にも主読みが示され64は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Bは金曜包含の主読みと土曜再開の未確認を分けた確認案。A/C/Dは包含逆転・恒久化・解釈放棄で差が大きく、質問にも主読みが示され64は高い。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000422",
+          "reviewed_hash": "42cddeeea84961f89c65cde4d195eefc7657da427ed129090be5020283aaf185",
+          "judgment": "accept",
+          "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Bは金曜包含の主読みと土曜再開の未確認を分けた確認案。A/C/Dは包含逆転・恒久化・解釈放棄で差が大きく、質問にも主読みが示され64は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000423",
+      "reviewed_hash": "17f48a25938f53425dd559ffc4c0c9311baf66adc1e91f834c9989608fdc6857",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Cは質問の持帰り述語をケーキだけへ補いコーヒーは店内と保つ。短い問答で対応が直接的で55ほどではない。A/B/Dは対象や行為を変える。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000423",
+          "reviewed_hash": "ebc7e6b2ea70ce42b7dd44a345eb4052eb6d68bda21496ed2649941d64ad9a38",
+          "judgment": "revise",
+          "basis": "Cは質問の持帰り述語をケーキだけへ補いコーヒーは店内と保つ。短い問答で対応が直接的で55ほどではない。A/B/Dは対象や行為を変える。",
+          "issues": [
+            "Cは質問の持帰り述語をケーキだけへ補いコーヒーは店内と保つ。短い問答で対応が直接的で55ほどではない。A/B/Dは対象や行為を変える。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 40,
+              "reason": "Cは質問の持帰り述語をケーキだけへ補いコーヒーは店内と保つ。短い問答で対応が直接的で55ほどではない。A/B/Dは対象や行為を変える。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Cは質問の持帰り述語をケーキだけへ補いコーヒーは店内と保つ。短い問答で対応が直接的で55ほどではない。A/B/Dは対象や行為を変える。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000424",
+      "reviewed_hash": "9481996940b1682d8a857695deb600a1e91cfe44c687d964bab4967aaccf4e89",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Dは店員でない個人的紹介者の立場を保ち、料理への評価を作らず自然に応じる。Cは親しい反応だが定食を創作する半点。店員ではない条件は明示され68は高い。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000424",
+          "reviewed_hash": "063fcfed4df53fb82ae36dc00deff78b27fd3973600674964bb689f67a257176",
+          "judgment": "revise",
+          "basis": "Dは店員でない個人的紹介者の立場を保ち、料理への評価を作らず自然に応じる。Cは親しい反応だが定食を創作する半点。店員ではない条件は明示され68は高い。",
+          "issues": [
+            "Dは店員でない個人的紹介者の立場を保ち、料理への評価を作らず自然に応じる。Cは親しい反応だが定食を創作する半点。店員ではない条件は明示され68は高い。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "Dは店員でない個人的紹介者の立場を保ち、料理への評価を作らず自然に応じる。Cは親しい反応だが定食を創作する半点。店員ではない条件は明示され68は高い。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Dは店員でない個人的紹介者の立場を保ち、料理への評価を作らず自然に応じる。Cは親しい反応だが定食を創作する半点。店員ではない条件は明示され68は高い。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000425",
+      "reviewed_hash": "b10ea395c167e0175670481b1a51860835678b803aa8a73f9eb0652767f6d587",
+      "judgment": "accept",
+      "basis": "修正後の公開全文・全候補・全配点理由・現在メタデータを独立再読。Aは今週の行動合意と残る不満を分ける。B/Cは片方の否定、Dは期限拡張。ユーザーが既に両条件を正しく言い換えており75の競合解消負荷はない。 指摘した修正の反映を確認し解消。新たな意味上の問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000425",
+          "reviewed_hash": "e0633fec8f716761ee49a18d3675698108206a61e0f7c483a10a251ef73f2df2",
+          "judgment": "revise",
+          "basis": "Aは今週の行動合意と残る不満を分ける。B/Cは片方の否定、Dは期限拡張。ユーザーが既に両条件を正しく言い換えており75の競合解消負荷はない。",
+          "issues": [
+            "Aは今週の行動合意と残る不満を分ける。B/Cは片方の否定、Dは期限拡張。ユーザーが既に両条件を正しく言い換えており75の競合解消負荷はない。",
+            "現在の明示性・候補の意味差に基づく根拠へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48,
+              "reason": "Aは今週の行動合意と残る不満を分ける。B/Cは片方の否定、Dは期限拡張。ユーザーが既に両条件を正しく言い換えており75の競合解消負荷はない。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "Aは今週の行動合意と残る不満を分ける。B/Cは片方の否定、Dは期限拡張。ユーザーが既に両条件を正しく言い換えており75の競合解消負荷はない。 暫定見積りであり実測ではない。",
+              "reason": "現在の明示性・候補の意味差に基づく根拠へ。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 25,
+    "accept": 25,
+    "revise": 0
+  },
+  "source_evidence_hash": "f0460231719f87489628d2f2f00a41c1cb5cf7b0ed78ad742e96d67c9ced7cec",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

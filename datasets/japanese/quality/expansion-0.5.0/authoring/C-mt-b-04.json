@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-04",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001076",
+      "authored_hash": "dfaac31997bab020cbeb4239c944cfb0b36be25916e0a2e7fa84ffa995e1dbd8",
+      "topic": "自作ゲームの窓と灯り",
+      "purpose": "更新した規則を未検討の手順に適用",
+      "style": "説明練習への具体的訂正",
+      "relationship": "ゲーム作者と説明の練習相手",
+      "structure": "基本反転→誤説明→保護→消耗→処理順→実例→補修→複合札撤回→新しい三手への適用",
+      "difficulty_basis": "最後の誤答を直すには重複補修の無効、窓が守る一回の順序、別手の風連続許容を組み合わせる。既存の単純例の丸写しでは解けない。",
+      "author_self_check": "実在ゲームの外部規則を要求せず、最終状態は公開ルールから一意。"
+    },
+    {
+      "id": "ja-conversation-mt-001077",
+      "authored_hash": "42bf0867210c73ac6b439980dd30aae05bee6d380816b6829b6ad2fb127893bb",
+      "topic": "昔の作文と母の添え書き",
+      "purpose": "二つの異なる評価を統合しすぎず受ける",
+      "style": "静かな普通体",
+      "relationship": "家族の話を聞く相手",
+      "structure": "作品感想→感情名の訂正→別対象の引っかかり→全体否定回避→返信停止→聴く目的",
+      "difficulty_basis": "同じ届き物に二つの評価対象があり、片方の感情で全体を塗り替えず維持する。最後が明示的なので高難度へ膨らませない。",
+      "author_self_check": "母の動機や長期的家族関係は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001078",
+      "authored_hash": "53b54b1841eac36bf866f9e1d4b0aea210440987a2589c4138e02fcf2fa6ad5d",
+      "topic": "紹介文の誤認を含む引用",
+      "purpose": "発話内容と記録者の現在の知識を両立",
+      "style": "紹介の丁寧な一段落",
+      "relationship": "活動記録の書き手と相談相手",
+      "structure": "引用参照→実際の役割→書き手の知識更新→本人未訂正→忠実な引用と注記",
+      "difficulty_basis": "引用を正すため台詞を改変するか、忠実な引用を理由に事実も誤るかという二つの失敗を避け、出所と現実を分ける。",
+      "author_self_check": "引用内のあなたは誤った信念を含んでもユウを指し、事実上の選曲者に参照先を変えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001079",
+      "authored_hash": "46e0ea43becdef877b994aad84e9127f1a44b244a2c4d31d9d5f654b19aebefb",
+      "topic": "申込書の残る記入箇所",
+      "purpose": "訂正と完了を除いて未了対象を特定",
+      "style": "作業中の短い説明",
+      "relationship": "申込者と補助者",
+      "structure": "表裏配置→版の訂正→完了情報→未記入の照会",
+      "difficulty_basis": "最初の住所欄や直近の活動内容でなく、今回必要でまだ書いていないメールの場所を回復する。",
+      "author_self_check": "実際のメールアドレスを要求・創作せず欄の種類だけ答える。"
+    },
+    {
+      "id": "ja-conversation-mt-001080",
+      "authored_hash": "94e37247b0f7b37b14078531f0d1aa3ae8b1932b1fed5b40021b707b4b05e562",
+      "topic": "ゆで卵の自分表彰",
+      "purpose": "冗談の受容と食事への区切り",
+      "style": "軽い普通体",
+      "relationship": "雑談相手",
+      "structure": "小成功→共感→自分表彰の冗談と終了",
+      "difficulty_basis": "表彰を字義的な他者評価にせず軽い祝意を返す低負荷の会話。",
+      "author_self_check": "おいしく食べては願いで味の観察ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "b50d5fabfd13805f247aaa7b229dbd0434232a200cd38a540076da69c21737cd",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

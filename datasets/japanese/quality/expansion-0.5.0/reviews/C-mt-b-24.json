@@ -1,0 +1,58 @@
+{
+  "batch_id": "C-mt-b-24",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories, all references/evaluations/provenance and authoring metadata. No human or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001196",
+      "reviewed_hash": "b3cecad83f3bc0d58dc5218ee67f7e0dc155e81db2090938981bc8ca481f1826",
+      "judgment": "accept",
+      "basis": "修正後17発言・全参考/基準・更新metadataを全文再読。絶対日付と実施済みの一文再出力という最終負荷に52と根拠を合わせ、本文や条件は増やしていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001197",
+      "reviewed_hash": "d51dad55c09867ec926727fc2a5c3961ac847e53eaca21481ff7ba48a69c46de",
+      "judgment": "accept",
+      "basis": "訪問への楽しみを保ちつつ迎えの不確定と道順送付の予定を分け、送付済みや訪問拒否へ強めていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001198",
+      "reviewed_hash": "469a08f11e409a3ea6ae8657ab79c44e7eef7f82789663cda22e57d7b7b2ec56",
+      "judgment": "accept",
+      "basis": "購入者・発送者の訂正を保ちながら、姉に向けた選択援助への謝意だけへ絞る最終目的と参考が一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001199",
+      "reviewed_hash": "edaef268a922bc77b3f8b424b4bf11db0a49b634ae6eaad6e320b2a0c40eb17e",
+      "judgment": "accept",
+      "basis": "一周した案が採用された最新補足を守り、未決着という連想を避けた比喩応答が二通り用意されている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001200",
+      "reviewed_hash": "0145a0fff4fc769d1ff9733407c4a1c4820529947fc061402e233083d3d58bb7",
+      "judgment": "accept",
+      "basis": "割れた蓋を持つ小箱から糸という用途を復元し、蓋交換を用途変更と扱わず短く答える。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001196",
+      "reviewed_hash": "0b66da788965617380f2da6f3228c8c2a89fb7ea77e93afd5dd605e5dcf1f005",
+      "judgment": "revise",
+      "basis": "開始日と実施確認、引用から要約への変更は正しく反映されている。ただし固定assistantが日付・時制・要約形を全て解決済みで、最終はその一文の再出力。73は現在の負荷より高い。",
+      "issues": [
+        "本文を難しく増やさず、target_difficultyとdifficulty_basisを最終負荷に合わせて再検討。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "efdd1c2e25041386ca53978ca508060526ee895a45ee35a1059813e2e9c7efc7",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

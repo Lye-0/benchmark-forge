@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-b-57",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001371",
+      "authored_hash": "09eb9804fa955fb4e1c2b40a28080594e6de9dcd57e0cb3e1f8959e0d46d65c5",
+      "topic": "未開封の未来の自分への手紙を返す結び",
+      "purpose": "知らない中身を解決せず完成と読む時点を分ける",
+      "style": "物語中の自然な短い台詞",
+      "relationship": "創作の結びを推敲する人",
+      "structure": "未開封方針→宛先の表→偶然の拾得→大事さの問い→心境補完訂正→返却の姿勢→動作試案と訂正→成功保証拒否→表の時点→説明不要→続きの誤解→完成した手紙への台詞",
+      "difficulty_basis": "表で分かる来年と未読の中身、完成した手紙と将来の読書を保つ台詞を作る。書く/読むの区別は最終user前に明示解決済みなので、残る負荷は既知の設定に沿った自然な一台詞の生成であり、履歴長は加算しない。",
+      "author_self_check": "詩的な別の台詞も内容を補わず条件を守れば許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-001372",
+      "authored_hash": "8ca634f4f5392cdcd25ba345fb873af53a804d8c64619fe5d848492bbb6048fd",
+      "topic": "全員参加と全員一致を分ける進行",
+      "purpose": "参加者の範囲を意思決定方式へ拡大しない",
+      "style": "会議冒頭の短い敬体",
+      "relationship": "進行を準備する人",
+      "structure": "全員での誤解→多数決→同数例外→結果未定→進行説明",
+      "difficulty_basis": "全員という参加範囲を一致条件にせず、例外時の責任者の役割を一般の独断にしない。",
+      "author_self_check": "人数や票数を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001373",
+      "authored_hash": "d6f717967e885f0a9206f94c96395be5ddb0c10d9adfa61888bd73c4375d221d",
+      "topic": "外した指輪の小さな存在感",
+      "purpose": "物理的な感覚を人間関係の暗喩へ勝手に変えない",
+      "style": "穏やかな普通体",
+      "relationship": "日常の感覚を話す人",
+      "structure": "机へ置く→軽い感覚→接触の余韻→退席の比喩",
+      "difficulty_basis": "指輪という題材から関係性の物語を補わず、本人の身体感覚だけに応じる。",
+      "author_self_check": "指輪の用途や値段を仮定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001371",
+      "before_hash": "983a0091ccbdb9c85be6c89df415b8a4ecbf87ab35fbb2e91885dfd655875e57",
+      "after_hash": "09eb9804fa955fb4e1c2b40a28080594e6de9dcd57e0cb3e1f8959e0d46d65c5",
+      "reason": "独立peer指摘に同意し、解決済みの書く/読むの区別を未解決としたbasisを修正、70から最終生成負荷61へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b0a50b3b42cf57536dfeb9337c6258031054a1932aafdb2653e8ff0333901b55",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

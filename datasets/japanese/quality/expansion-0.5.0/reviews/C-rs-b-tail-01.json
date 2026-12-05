@@ -1,0 +1,124 @@
+{
+  "batch_id": "C-rs-b-tail-01",
+  "author": "audit_st_b RS tail",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public fields, full scores/reasons and current metadata independently read. No empirical or surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000706",
+      "reviewed_hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+      "judgment": "accept",
+      "basis": "本文全欄fresh実読後のmetadata-only修正を現在meta全文で再確認。因果ではないという理性的理解と弱い気分の両立を許し、未発生の音を既発生へ変えない現在のdifficulty_basisが配点/理由と整合。本文hash不変、旧指摘解消。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000706",
+          "reviewed_hash": "278277ceba4d49089b09fd6eee1200110d8614bb8efc77bb6d735e9a699455a0",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/全採点理由/current meta全文実読。A/Dの鳴る前に聴く本人まで静まる可笑しさは妥当。Cも因果はないと知りつつ静かな方が戻る気がするという弱い自己ツッコミとして自然に両立し、期待を事実認定と同一視して.5にするのは狭い。C1提案。Bは既に鳴る音に合わせる時点へ主出来事を変えるため、静かという一致だけで.5は過大、.25提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 1,
+              "basis": "理性的な因果否定と、そういう気がする弱い自己ツッコミは自然に両立。正答A/C/Dと理由/metaへ反映。"
+            },
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed_value": 0.25,
+              "basis": "主出来事の待機時点を既に鳴る段階へ変更。理由も具体化。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000706",
+          "reviewed_hash": "4cea34dc6c1a12522092bf830223e202953112283fbb973fdcd311c43f657e95",
+          "judgment": "revise",
+          "basis": "修正版全公開欄/全配点理由/current metaを全文再読。Cの弱い気分を1としBの時点変更を.25とする本文は適合。ただdifficulty_basisが旧期待否定のままで、新C許容の根拠と不整合。metadataのみ更新が必要。",
+          "issues": [
+            {
+              "field": "authoring.difficulty_basis",
+              "proposal": "旧「静かさを風を起こす期待にしない」を、理性的な因果否定と弱い気分は両立するが既に鳴った時点へ変えないという現在根拠へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000707",
+      "reviewed_hash": "86c195c3259eecdcbd2b0f868eca8358ed7273067fbd7ad83bb03c8c20a3f0be",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/全採点理由/current meta全文実読。親子だけという当日の希望を交友全体の拒絶へ広げないB/Dは妥当。A恒久拒否/C第三者の本人招待は中心意味を変更し.25。本人も主読みを示す基礎的な範囲確認で、友人が本当は好き等の保証はしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000708",
+      "reviewed_hash": "842a61df20a4dab8f6b2dc3a77cac273e6b3fed9608e449a44585a69070045ce",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全配点理由/current metaを全文再読。出発という共通語だけでなく再就職を必須化する中心誤りCを.25にした点を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000708",
+          "reviewed_hash": "a9fa9ce754a13530e168aca032492688cb17228ddbdc1c2fa6924bd9da44374c",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/全採点理由/current meta全文実読。A/Dは退職後の暮らしへの始まりという語義を保つ。B過去実績そのものへ変える.25は妥当。Cも出発の語だけを保持して次の勤め先を必須化する中心誤りで.5は過大、.25提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 0.25,
+              "basis": "再就職を必須にする中心誤り。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000709",
+      "reviewed_hash": "1f807f4c8ef42e8faf81cca03d9cdb3bfaf4157593324bd3718c499925849059",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全配点理由/current metaを全文再読。明示された評価軸を短く修復する現課題の32と新根拠を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000709",
+          "reviewed_hash": "dc23097cda570201bedec6e4abefb8bbb06d0e33cdf5398d5c1db21af7da4f79",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/全採点理由/current meta全文実読。A/Dは色への好みを技量順位にしない訂正、B順位評価/C改善目的の励ましは中心改変.25。全候補一文の返答で適切。問いが意図と対比軸を直接全部示すので45は支援に比べ高め、32へ現根拠に沿って再見積りを提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 32,
+              "basis": "問いが正しい評価軸と意図を直接説明する支援をdifficulty_basisへ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000710",
+      "reviewed_hash": "7c54561deadbed464b0c33702299b9f02fdfed3b13e1ea598c2eddc79f7435d8",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全配点理由/current metaを全文再読。明示的に外した外見向上を目的にするBの中心誤りを.25にした点を支持。受容A/質問Cとも妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000710",
+          "reviewed_hash": "e102057dfdc9089e4cec7c62818a0da3435c7030a64d1bae02812fc42b9fbcfa",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/全採点理由/current meta全文実読。面影への受容Aと本人に連想を委ねる質問Cが自然で、質問だけを不要としない。D服との似合いへ焦点移動.25も妥当。Bは祖父への連想を一部保つが、明示的に外した似合いの向上を目的にする中心誤りで.5過大、.25提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "proposed_value": 0.25,
+              "basis": "明示された目的の否定を逆転し外見の向上へ戻す中心誤り。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "478e5bcc0ecec3121148d17233dac178b8fa1a32abf5924ca1c77be8010ee4db",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

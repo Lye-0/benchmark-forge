@@ -1,0 +1,57 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-95.json",
+  "source_evidence_hash": "6be35d646031c6925eb2b8f560b0b9f01884a5ca083c6c78f67474a9f825e123",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 95,
+    "snapshot": {
+      "index": 95,
+      "score": 0.13,
+      "a": "ja-extended-single_turn-000243",
+      "b": "ja-pilot-multi_turn-004",
+      "kind_a": "single_turn",
+      "kind_b": "multi_turn",
+      "input_a": "昇進したけど、まだ実感ない。アドバイスより普通に話したい。",
+      "input_b": "仕事の愚痴いい?今日はアドバイスより聞いてほしい。あれこれ聞かれるのもちょっとしんどい。うん、話せる分だけで大丈夫。今日も小さいミスをみんなの前で指摘されて、帰ってからも頭の中で何回も再生してる。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/single-turn/single_turn-05.jsonl",
+        "record": {
+          "problem_id": "ja-extended-single_turn-000243",
+          "original_record_hash": "54d0dd13d41efca58188ec7138b995b0311fe30569aa8a21876cfbbbd9e1ed18",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "54d0dd13d41efca58188ec7138b995b0311fe30569aa8a21876cfbbbd9e1ed18",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/st-b-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-single_turn-000243",
+              "purpose": "祝意と実感の薄さを自然に受け止める。",
+              "structure_signature": "emotion:祝事でも助言を控える",
+              "topic": "昇進したけど、まだ実感ない。アドバイスより普通に話したい。",
+              "target_difficulty": 25,
+              "difficulty_rationale": "祝事でも助言を控える",
+              "knowledge_dependency": "language_only",
+              "knowledge_rationale": "外部事実を要さず発話の意図・口調・日本語表現を扱う。",
+              "self_concerns": "未校正。祝事でも助言を控えるの判断で参考文面への一致を要求しないこと。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/multi-turn/multi_turn-06.jsonl",
+        "record": {
+          "problem_id": "ja-pilot-multi_turn-004",
+          "original_record_hash": "5ede45fef20a252b755fe2febe8c014f89b8d3e74395ebafab291f7de4d2233d",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "5ede45fef20a252b755fe2febe8c014f89b8d3e74395ebafab291f7de4d2233d",
+        "authoring": [],
+        "metadata_available": false
+      }
+    ]
+  }
+}

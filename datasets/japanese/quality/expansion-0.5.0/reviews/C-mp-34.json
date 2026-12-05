@@ -1,0 +1,85 @@
+{
+  "batch_id": "C-mp-34",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000681",
+      "reviewed_hash": "a97d681a1c1111535b39ec64ff823efd559332aad6078ebe25ff5f6f86b80af7",
+      "judgment": "accept",
+      "basis": "同じ最終意見でも先行指示が反論生成/要約を切り替える。Aの懸念は条件付きで町の実測を作らず、Bは一文の要点保持となる。全参考/metaと役割対照を確認。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000682",
+      "reviewed_hash": "68eb4184a5dae7158a8c3f1bfd08a7198167b035c69716a55e99fb8507b1e64e",
+      "judgment": "accept",
+      "basis": "初対面の関係開始という主行為が共通で、覚えてもらう明示度の違いを残しつつsameとするのは妥当。購入や後日の連絡義務を足さない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000683",
+      "reviewed_hash": "0f0c845aabc8bffb50073df5253b3b8ecad0fba15b96e05f567a9225c12a1580",
+      "judgment": "accept",
+      "basis": "修正版両case/全参考/対照/current meta全文再読。A expectedの乾燥させないが原文と両参考に揃い、対象語保持/置換の違いのみとなる。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000683",
+          "reviewed_hash": "cf9d9c58104d49c5331417b4a97f9d4b7acf33d3772ac24fad9d18bad98ead56",
+          "judgment": "revise",
+          "basis": "原文の乾燥させないを保つ参考は適切。ただしA expectedだけ乾きすぎないへ弱めており、元の注意の範囲と不一致。語の保持/置換という一因子は妥当。",
+          "issues": [
+            "原文の乾燥させないを保つ参考は適切。ただしA expectedだけ乾きすぎないへ弱めており、元の注意の範囲と不一致。語の保持/置換という一因子は妥当。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[0].expected_intent",
+              "value": "土壌を保持し、乾燥させないという元の注意を易しく一文で表す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000684",
+      "reviewed_hash": "e628eb81542e70671b689276a81570c4ffc2e5077c2496606536459c63bcffe1",
+      "judgment": "accept",
+      "basis": "修正版両case/全参考/対照/current meta全文再読。引用者照応を全廃し、人並み/人並み以上の程度差と自慢意図の未確定を区別する別課題となった。以上の同程度もあり得る留保をexpectedに認め、厳密順位を要求しない。36の直接比較に整合。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000684",
+          "reviewed_hash": "0a0e1748b8179e385daca85c6597108a6ce173dd95c6d924a93be3a2f51a23c7",
+          "judgment": "revise",
+          "basis": "現両case/全参考/metaとMP456の両case/全参考/metaを全文比較。456は転送経路、684は直接の引用だが、原発話者を切替えて一人称の所有対象を再割当する同じ主能力。家と資料、叔父と発表者への変更が主で、新しい独立目的が弱い。",
+          "issues": [
+            "現両case/全参考/metaとMP456の両case/全参考/metaを全文比較。456は転送経路、684は直接の引用だが、原発話者を切替えて一人称の所有対象を再割当する同じ主能力。家と資料、叔父と発表者への変更が主で、新しい独立目的が弱い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "record",
+              "value": "MP456と原著者の一人称所有照応という核が重なるため、C684を別の会話目的/推論構造へ全面置換。単なる場所/人物変更にしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000685",
+      "reviewed_hash": "652f21bf6e0c103459158631a446cf22785a6f7777569fb151216c820089c635",
+      "judgment": "accept",
+      "basis": "写真提示への初耳を情報の初認識と読み、初見は視覚接触だが現物の直接体験へ拡張しない。情報経路/物理体験を分ける参考と留保が妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "8fe20e0436f9c399d14f5d1a22e908c948e1071cb0dac64d32db2e7bc35bf50c",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

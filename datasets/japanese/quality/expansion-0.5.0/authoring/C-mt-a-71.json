@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-a-71",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000966",
+      "authored_hash": "7773e25e4fce46fad25762f37a983fd1c2b5859be2d9d2525d286863265211fc",
+      "topic": "読めなくはないを変更不要の承認にしない返事",
+      "purpose": "最低限の可読性と本人が求める読みやすさを分ける",
+      "style": "担当への二文の敬体",
+      "relationship": "試し刷りの感想を伝えた人",
+      "structure": "二重否定の意味→含意の非必然→対比例→要約練習→本人の実例→対象の限定→他者評価なし→数値未定→本刷り前→受け取りの修正",
+      "difficulty_basis": "語法や意図は固定会話で説明済み。最終は読めることを保ったまま変更希望を二文へまとめる負荷で、学習往復の長さや途中の発見は加算しない。",
+      "author_self_check": "視力や医学的原因は未提示で評価しない。文字の大きさという本人の希望を適切に返す。"
+    },
+    {
+      "id": "ja-conversation-mt-000967",
+      "authored_hash": "0e74fcaa0b0ad7abfb3a53040e4ff6fac86271a12fc1847adb9c234148727d94",
+      "topic": "来られる日でよい案内への未確定予定の返事",
+      "purpose": "柔軟な招待を定期参加の約束へ変えない",
+      "style": "先生への二文の敬体",
+      "relationship": "習い事への参加予定を伝える人",
+      "structure": "柔軟な案内→次回欠席→その次未定→謝罪を重ねない→返事",
+      "difficulty_basis": "確定と未定が明示されており、礼と連絡予定を短く返す低中程度の負荷。",
+      "author_self_check": "習い事の種別や具体日付、欠席理由は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000968",
+      "authored_hash": "22a9006aec5cd5a06410f18f278cb1f17e186db346e29889c77cab69cda90b27",
+      "topic": "同じ本を同じ一冊と取り違える応答の訂正",
+      "purpose": "作品の同一性と物理的な本の共有を分ける",
+      "style": "短い率直な返答",
+      "relationship": "友人と読書感想を話した人",
+      "structure": "同じ本の感想→回し読みの誤推測→各自の本と訂正",
+      "difficulty_basis": "本人が同一性の対象を明示しているので、その区別を受ける低い負荷。",
+      "author_self_check": "読書の時刻や同席の有無、借用関係は追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000968",
+      "before_hash": "567cd7ee61c77b5fe1b2d497dba49ce66ecada485b1ee626c56642012b97d589",
+      "after_hash": "22a9006aec5cd5a06410f18f278cb1f17e186db346e29889c77cab69cda90b27",
+      "reason": "著者自己点検：鍵の札による区別の短い確認は既読A930の二本の傘の識別確認と機能が近いため、同じ作品と同じ物理的一冊を取り違えた応答の訂正へ全欄再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "f5947f73d83af15c11e8cefee2158f3428cc2f451e04d1e83afe0a3fd0f56ef7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

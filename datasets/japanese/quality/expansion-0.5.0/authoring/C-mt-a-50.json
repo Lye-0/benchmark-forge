@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-50",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000866",
+      "authored_hash": "fd95cd469d5afd2ac9bfa0819009c9dafa1fd4a3ece340589b1e8e3358842ef8",
+      "topic": "笑う演技と発話本文と語りの分担",
+      "purpose": "台詞の逆転解釈をせず演技指示の位置を変更する",
+      "style": "役名付きの二行台本",
+      "relationship": "朗読用の抜粋を編集する人",
+      "structure": "原文の分担→演技の可否→語りから指示へ→弟の動作保持→本心解釈の留保→二行形式",
+      "difficulty_basis": "読む文字と読まない指示、二行の役割分担は直前までに解決済み。最終負荷は採用済みの台詞と動作を指定書式へ移し、本心や作業内容を補わない点として評価する。",
+      "author_self_check": "句読点の微差は許容し、演技指示が読まれない角括弧であることと二行の役分担を評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000867",
+      "authored_hash": "f62035811e54a904766f41e563d19149613f357a53c84f1b7f095bb54dc8c773",
+      "topic": "壁だけの失敗写真が笑った記憶を残す",
+      "purpose": "写真の改善依頼でなく出来事の共有として受ける",
+      "style": "穏やかな普通体",
+      "relationship": "旅行の写真を見返す人の聞き手",
+      "structure": "見返す一枚→壁の由来→共有した笑い→助言目的否定",
+      "difficulty_basis": "写真の対象を推測して補わず、本人が共有した二人の笑いの記憶へ応じる。",
+      "author_self_check": "何を撮るつもりだったかは省略されているので本人のポートレートと決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000868",
+      "authored_hash": "83d498ae5394762e98716b97b17eb3201a8a5aa3edcd75a1d57cd66d99333f19",
+      "topic": "清掃終了と入室不可の残条件",
+      "purpose": "作業終了を利用許可へ飛躍させない",
+      "style": "入口の簡潔な掲示",
+      "relationship": "会議室の表示を更新する人",
+      "structure": "旧表示→作業終了→乾燥待ち→時刻不明→短い掲示",
+      "difficulty_basis": "終わったの対象を清掃に限定し、乾くまでの利用制限を保つ。",
+      "author_self_check": "濡れの原因や清掃方法、事故が起きた事実は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000869",
+      "authored_hash": "cab9f60b6ed648c48f87c3f54f3b468ba83fd9604a408ac985aecbf359c15e3d",
+      "topic": "開く時と袋へ戻す時の傘の手間",
+      "purpose": "日用品の小さな不便を宿の見立てで共有",
+      "style": "軽い普通体",
+      "relationship": "傘をしまう時の小話の相手",
+      "structure": "開きやすさ→袋に入らない→宿の対応の比喩",
+      "difficulty_basis": "本人が示した雑な巻き方による収納の話を、道具の破損や他人の態度へ変えない。",
+      "author_self_check": "修理の相談ではないので手順列挙を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000870",
+      "authored_hash": "9a33f38d321ea2f02f69773668e80d0fb5d4be5569794f453c29da79b982a04e",
+      "topic": "箱を空ける目的と紙類の置き場所",
+      "purpose": "容器を残す確定条件と中身の未確認事項を分ける",
+      "style": "姉への短い普通体",
+      "relationship": "姉の箱を空けるよう頼まれた人",
+      "structure": "空にするの誤読→箱の再利用→中身の扱い未知→置き場所確認",
+      "difficulty_basis": "箱の廃棄という誤解を再開せず、残った中身の扱いのうち本人が聞きたい場所に限る。",
+      "author_self_check": "紙類の機密性や価値は仮定せず、単に未確認なので勝手に処分しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000866",
+      "before_hash": "8d315ca67a29430907897a3dae0d9fe7a3866d40e9746aa64eaa0f1c2fee5704",
+      "after_hash": "fd95cd469d5afd2ac9bfa0819009c9dafa1fd4a3ece340589b1e8e3358842ef8",
+      "reason": "著者自己点検：役割と書式が明示解決済みであるため、推敲過程ではなく最終二行の生成負荷として73から61へ再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "6684509ade09fddd0bf242f353ae0917bbd9223472de05b88f8fc9f9a4962689",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

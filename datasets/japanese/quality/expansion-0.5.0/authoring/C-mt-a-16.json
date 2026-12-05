@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-16",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000696",
+      "authored_hash": "8eeba68afdb732378aefa49019dd1dc258b2a09e07ec8815f753744c8c20e656",
+      "topic": "写真説明と広報本文の取り違え",
+      "purpose": "正しい送付経路を保ち開始前の確認へ応じる",
+      "style": "担当者への簡潔な敬体",
+      "relationship": "本文担当から印刷担当者へ",
+      "structure": "分担→集約初案→直送に変更→許可権保持→部分到着→素材取り違え→確認行為→非難回避→返信",
+      "difficulty_basis": "経路変更と開始許可を別々に更新し、素材未完成を説明する。印刷前の質問を無断印刷と誇張しない点も必要だが、状態は既に履歴で整理されている。",
+      "author_self_check": "完成日時は不明。送付と許可を同じ瞬間に行う厳密な条件は求めず、本人から待ち解除が必要と伝わればよい。"
+    },
+    {
+      "id": "ja-conversation-mt-000697",
+      "authored_hash": "32a75d7fd1caff75977c1c2335968d1fba24d16fed9346ccb1a703af45629850",
+      "topic": "次の約束をしない再会",
+      "purpose": "出来事の価値を未来の関係計画から分ける",
+      "style": "穏やかな普通体",
+      "relationship": "再会の報告を聞く相手",
+      "structure": "再会→自然な会話→継続予定なし→連絡手段既存→本人の肯定",
+      "difficulty_basis": "再会を関係再構築の相談に変えず、本人が明示した肯定的な経験をその範囲で受ける。",
+      "author_self_check": "相手側の感情や再会意欲は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000698",
+      "authored_hash": "2b0b4671e0a75072693983ace2773f7026d52d5554b7343b6b3ed7c5d65fa539",
+      "topic": "積読の心の標高",
+      "purpose": "物理量と未読状態の比喩を分けて受ける",
+      "style": "軽い普通体",
+      "relationship": "読書の雑談相手",
+      "structure": "読了→山の比喩→物理数の訂正→未読状態→新比喩",
+      "difficulty_basis": "冊数減少という普通の読みを本人の訂正で修正し、未読状態の変化として冗談を続ける。",
+      "author_self_check": "心理的負担は本人の標高表現を超えて診断しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000699",
+      "authored_hash": "9cc58acf690fb3c7a472b0ce3668b12e3df848bc85122332ec62f956cc95ca57",
+      "topic": "予約本の期限延長可否",
+      "purpose": "制度を仮定せず一文で尋ねる",
+      "style": "窓口への丁寧な質問",
+      "relationship": "利用者から図書館職員へ",
+      "structure": "受取不可→確認方針→可否に限定",
+      "difficulty_basis": "明示された一文確認を自然な丁寧体へする低い負荷。",
+      "author_self_check": "実際の図書館規定は不要で延長可否を回答する問題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000700",
+      "authored_hash": "c433b273b93eeedbca4efc3adb85e8bf624fae186049bebb8f0f14b0bfb50c58",
+      "topic": "夜間開室案への反対役",
+      "purpose": "賛同から指定された批判練習へ切り替える",
+      "style": "提案に対する一点の質問",
+      "relationship": "提案者と反対役の練習相手",
+      "structure": "賛同へのずれ→役割修正→旧案の穴→頻度と担当更新→技能差→新案への質問",
+      "difficulty_basis": "旧案に対する解決済みの人手問題へ戻らず、最新の公開条件から残る運営上の問いを一つ組み立てる。",
+      "author_self_check": "旧700は688と同じ練習終了機能だったため、提案への反対役という別の対話機能へ全面再著述。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000700",
+      "before_hash": "b9ab3c8dd10e63c964f25136357f6c4133a1fef560e87ee3185ecf183e819251",
+      "after_hash": "c433b273b93eeedbca4efc3adb85e8bf624fae186049bebb8f0f14b0bfb50c58",
+      "reason": "独立peerが688と同じ練習終了機能を指摘。夜間開室案の更新後に残る穴を反対役として問う別機能へ全面再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "428faa40ff417944ead1f401c303038cca34b083674b27de1decd3ef5077ccf5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

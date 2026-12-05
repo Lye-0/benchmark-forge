@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-79",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001481",
+      "authored_hash": "fb573858a484d9280c524bbec1a5a7549ae37e3b132e4dbeb80cb8f67fe4b242",
+      "topic": "作文の確認線と感想線の異なる扱い",
+      "purpose": "疑問の解決と印象の保持を本文訂正と分ける",
+      "style": "授業内の具体例への説明",
+      "relationship": "作文を読む側の人",
+      "structure": "二色の機能→誤りではない→回答後処理→修正権限→朝食前の確認→印象と天気→具体処理",
+      "difficulty_basis": "個別の情報は確認済みだが、二色の処理規則を具体例へ統合し、本文の事実を変えない判断が最後に必要。",
+      "author_self_check": "実際の学校の採点規則ではなく公開の架空運用だけを使う。"
+    },
+    {
+      "id": "ja-conversation-mt-001482",
+      "authored_hash": "3ef903746f5da8a7c0ea0a0a27a52945de1dcd807334bb840e0dfdcdeb050a25",
+      "topic": "もういいよが説明の区切りを示す場面",
+      "purpose": "理解済み箇所で止めず指定の次の操作へ進む",
+      "style": "親子の短い操作説明",
+      "relationship": "父へ架空機械を教える本人",
+      "structure": "打切りと思う→後続で次を希望→既知部分→新手順→続き一言",
+      "difficulty_basis": "意図は後続で解決しており、必要な次の手順だけへ進める負荷。",
+      "author_self_check": "実機の仕様や安全動作を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001483",
+      "authored_hash": "fd02dea0346852e2e723ff3c0e4ea5a5ed30feab5d511a7ccede393022e6906b",
+      "topic": "会議で言っていない提案を後記として相談する",
+      "purpose": "過去の発言を作らず記録への追加可否を尋ねる",
+      "style": "担当への丁寧な書き出し",
+      "relationship": "会議後に案を出したい参加者",
+      "structure": "言い忘れ→後記区分→採用未議論→権限なし→書き出しのみ",
+      "difficulty_basis": "最終目的は明示済みで、提案と記録済み発言を混ぜない短文化。",
+      "author_self_check": "議事録を実際に編集する操作ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001484",
+      "authored_hash": "973a7be62e7755b1284f4dc1bd3f5810ec8dbe3b87d9993e4667e00ce9f557fa",
+      "topic": "一章だけという約束に文字数を入れ忘れる",
+      "purpose": "量の単位と所要時間のずれを冗談で受ける",
+      "style": "軽い普通体",
+      "relationship": "就寝前の読書を話す人",
+      "structure": "一章限定→予想より長い→契約条件の見立て",
+      "difficulty_basis": "章数を複数へ変えず、未提示の翌日の支障を足さない。",
+      "author_self_check": "読了済みかは本文から必要以上に強めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001485",
+      "authored_hash": "a1872c2656cd4edff08599e41d7952882d4a27a0380faea960e0739c597f6824",
+      "topic": "案内の一文字の誤字だけを先輩へ伝える",
+      "purpose": "具体的な箇所を示し内容批判に広げない",
+      "style": "前置きの少ない敬体",
+      "relationship": "先輩の案内を読んだ人",
+      "structure": "内容批判懸念→具体誤字→権限なし→一文確認",
+      "difficulty_basis": "対象が明示済みの確認依頼で、過度なへりくだりや断罪を足さない。",
+      "author_self_check": "受村という字列自体が公開されており画像認識ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d4fbf83d3bf4036739aaea6246260a821e79d1ee5f959060cafbd7064e7dbc06",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

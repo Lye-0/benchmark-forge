@@ -1,0 +1,91 @@
+{
+  "batch_id": "C-mt-b-59",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories, all references, criteria, provenance and authoring metadata; full comparisons C828/C735/C1189.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001379",
+      "reviewed_hash": "c7f7ddfbe4aea4a3972ec9b4f3380662ddcc3ad49fd269aaea154600dd95502f",
+      "judgment": "accept",
+      "basis": "最新版全17発言・参考・条件・metadataを再読。62は既知の真偽/非網羅/相手の理解/意図を説明する最終負荷に対応し、未解決の推論扱いを解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "reviewed_hash": "d81e8f946dd99d68c4671ffcd75fc93c61a962a052e20b3eea619da8fdff6b54",
+      "judgment": "accept",
+      "basis": "二度目の全面再著述後の全7発言・参考・評価・metadataを実読。未採用の二案から共通部分だけ抽出する目的へ変わり、旧礼と算数配分指導の近似を解消。案の共通点を決定事項へ強めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001381",
+      "reviewed_hash": "00b9c7d6e5849b3c5502659f7a2b3e4fc069d737060c7045c16842b2af278385",
+      "judgment": "accept",
+      "basis": "全面改稿後の全3発言・両参考・条件・metadataを実読。テレビで見る豪華な食事と本人が満足する納豆ご飯を分ける共有へ変更され、旧いつもの道の発見との近似を解消。いつものという表現も本人の明示内。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001382",
+      "reviewed_hash": "5a86f553d9c18b479c1f7e0fc3e301be996ca9a0935ca13ec7539f4ec63d8155",
+      "judgment": "accept",
+      "basis": "まだしもの比較を無条件の遅刻許可にせず、先行する連絡依頼を保持して平易に説明する。処分を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001383",
+      "reviewed_hash": "01343cb90c3ae8351e00b60c841f916417225f4452893933cb4877f7c384f45a",
+      "judgment": "accept",
+      "basis": "味見をしたい気持ちと量の上限を両立し、小分け未確認を命令や確約へ変えない。味の評価も実体験として作らず短い返事にする。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001379",
+      "reviewed_hash": "5d7e68f136617a28da550e9efaa4f7ac22a55de6f2d916a9c08b594c7d7e4e5e",
+      "judgment": "revise",
+      "basis": "内容の真偽、非網羅、相手の解釈、意図を分ける参考は適切。ただし終盤までに全てが明示解決済みで、72のbasisを最終の既知区別を説明する負荷へ再検討願う。",
+      "issues": [
+        "target_difficulty72を最終生成時の解決済み説明の負荷へ再検討願う。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "reviewed_hash": "c7cc9dba449fd9bbefee6399d2847fd4a211d94edf860f9d74f089c8d7197065",
+      "judgment": "revise",
+      "basis": "C828/C735を全文比較。通知を受けたが内容/現物は未確認、確認済みや返信時刻を作らず送付への短い礼だけという評価点・出力がC828と近い。候補/荷物の差や友人の普通体への変更では機能差が弱い。",
+      "issues": [
+        "C828と未確認/将来期限なしの礼のみという構造が近いため別の会話目的へ全面再著述願う。"
+      ],
+      "comparison_id": "ja-conversation-mt-000828",
+      "comparison_hash": "6a0664ae0e6f1bce83c99e1aa6e916eb569a76ae92a48d402db357926dff8a6f"
+    },
+    {
+      "id": "ja-conversation-mt-001381",
+      "reviewed_hash": "8e7ca6775e7ca4356bf8a494fec88ee748ec56e9d80dc4623de9cd6679379d64",
+      "judgment": "revise",
+      "basis": "C1189現稿を全文比較。既存のいつもの道で本人にとって新しく知った場所を、店/看板の新設へしない短い共有という場面・評価点・参考応答が近い。逆方向という契機以外の目的変更が必要。",
+      "issues": [
+        "先行C1189といつもの道の本人にとっての新発見を共有する意味/評価が近いため、別の会話機能へ全面再著述願う。"
+      ],
+      "comparison_id": "ja-conversation-mt-001189",
+      "comparison_hash": "1c782709a5600b6fc224fd01cc57908d40f930eb57757dfad7984d0db526a8b9"
+    },
+    {
+      "id": "ja-conversation-mt-001380",
+      "reviewed_hash": "99423394ac186e7b20aa576e21391d5776b05140c948d174157018c7daa1bf8b",
+      "judgment": "revise",
+      "basis": "全面改稿後の全7発言・参考・全条件・metadataを実読。旧お礼との重複は解消したが、C629を全文比較し、配分を誤解する子どもへ三つの丸を用い答えを明かさず最初の声かけを作るという評価/出力が再び近い。",
+      "issues": [
+        "C629と三人分の丸で配分誤解を直すため答えを保留し最初の声かけだけ作る骨格が近い。掛算/割算の差だけでなく算数配分指導以外の会話目的へ全面再著述願う。"
+      ],
+      "comparison_id": "ja-conversation-mt-000629",
+      "comparison_hash": "a5ff8e0a3a2b728909a55322b4342f024f9bde8d8578f5baebd1bdc6a6d75575"
+    }
+  ],
+  "source_evidence_hash": "4642b8373c58e793edbaa44938776acafe1487bb6cfd32ceec2ac4a36b2e4d58",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

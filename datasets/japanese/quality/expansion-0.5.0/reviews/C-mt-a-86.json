@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-mt-a-86",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001026",
+      "reviewed_hash": "00c50a3615f6c4bacb8a77261fd928ee73e6dfcee53cf4db1beef07a6ca57824",
+      "judgment": "accept",
+      "basis": "metadata修正版を含む全9発言・参考・条件・authoring全欄をfresh再読。鞄の所有者を限定しないrelationshipへ修正され、self_checkと整合。弟の現在位置でなく席の椅子の後ろという参照を保つ一文の参考も適切。本文hashは同一。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001027",
+      "reviewed_hash": "aa472d794d48eda6e1ff6fe6262f9bae157c5e95d54d77549ef42c144ee15415",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。三回続く一か所の工夫を全文の語句禁止へ広げた本人の誤読を説明し、未提示作文への添削や類語一覧へ進まない。具体的改善の先行提案を現在の依頼へ持ち越さない参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001028",
+      "reviewed_hash": "5967995ed05ef2f2fbdf0f7ddf257aa24bd1bdc9bcac3b4b52fc6b77c868a41a",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・条件・metadataを実読。片袖の新入生/ベテランという見立てを、一着の手入れ段階の差として受けて購入の誤解を修正する。素材や残りの手入れ完了を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001029",
+      "reviewed_hash": "2b4d15e03af068db3f60a2844b17c3ac149b3693da8477f56181090d337cad8c",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。本人の徒歩所要時間と泊まった夜の静かさという二体験を、全員/常時の保証にせず二文で記す。過剰な免責や設備情報を付けない自然な感想の範囲を確認。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001030",
+      "reviewed_hash": "8054f86b6cc38ff479c8ab0c3909aa32e4a22dc703613eeb12e0ceacecb15e59",
+      "judgment": "accept",
+      "basis": "全9発言・両参考・条件・metadataを実読。余白作成という目的だけで全体縮小/項目削減を決めず、提示の二案以外にも開いた一問で方法を確認する。削除権限や紙サイズ変更、実編集を補わない二案が適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001026",
+      "reviewed_hash": "00c50a3615f6c4bacb8a77261fd928ee73e6dfcee53cf4db1beef07a6ca57824",
+      "judgment": "revise",
+      "basis": "全9発言・参考・条件・metadataを実読。弟の席の椅子を基準に置いた鞄と窓際に立つ弟本人の位置を区別する一文は適切。metadata.relationshipだけ家族の鞄と所有者を補い、所有者を追加しないself_checkと矛盾する。",
+      "issues": [
+        "metadata.relationshipの家族のを削除し所有者未提示を保ってください。本文は変更不要。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "2d9e0572d87a9c5dd21da0d2f4ae17f222542cca91ceeb0a1e57dca3fb085451",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

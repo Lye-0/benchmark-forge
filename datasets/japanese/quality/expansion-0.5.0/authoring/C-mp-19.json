@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-mp-19",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000551",
+      "authored_hash": "968cb96bcbb1540ec6e3175f6676a2b279eda21f335b3242c1571474557e3ba9",
+      "topic": "筆名の作者に対する希望の報告",
+      "purpose": "対象の同一性と本人の認識を分ける",
+      "style": "第三者への伝達相談",
+      "relationship": "姉と作家と伝達者",
+      "structure": "同一人物の記述を意向報告へ代入する範囲",
+      "difficulty_basis": "Aでも対象としての実名置換は可能だが、通常の報告の認識の含みを区別する。Bでは知識の留保は不要、面会約束は両方未提示。",
+      "author_self_check": "筆名の秘密保持や公開可否を隠れた条件にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000552",
+      "authored_hash": "92c6e789c6aaa9e263368ac3e63a116726a95aee3cfb24008fadd4e89b874756",
+      "topic": "空いたという連絡の対象と席確保",
+      "purpose": "照応の競合と予約済みへの飛躍を分ける",
+      "style": "待ち合わせ前のチャット",
+      "relationship": "待ち合わせる友人",
+      "structure": "予定/席の空きと状態/行為の別",
+      "difficulty_basis": "Aは自然な対象の競合、Bは店へそろう。両方確認ができても主に未確定な事項が異なる。",
+      "author_self_check": "店の予約規則や移動時間は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000553",
+      "authored_hash": "ae334f689eead4248e46eb85d50982ad604dc90854a272130119c63d9f6f7325",
+      "topic": "担当ごとの会議の私たち",
+      "purpose": "一人称複数の範囲を発話者と所属から読む",
+      "style": "会議後の担当確認",
+      "relationship": "本人と校正同僚とデザイン担当者",
+      "structure": "発話者の所属と私たちの包含範囲",
+      "difficulty_basis": "担当別の会議という焦点から二人組への照応が自然。私たちは聞き手を必ず含む/含まないという固定を避けつつ主読みを示す。",
+      "author_self_check": "RS477と同核の旧読書会の誤帰属を全面置換。日本語私たちの範囲に絶対規則を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: substantive RS477 duplication replaced; explicit-evidence difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000553",
+            "original_record_hash": "fd77daf57ef9c50f5868a55fc4e851a0ff29f461c05f73b9349cf0c55529683c",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "fd77daf57ef9c50f5868a55fc4e851a0ff29f461c05f73b9349cf0c55529683c",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000553",
+            "authored_hash": "fd77daf57ef9c50f5868a55fc4e851a0ff29f461c05f73b9349cf0c55529683c",
+            "topic": "物語の自己申告と自覚していない気持ち",
+            "purpose": "読者の仮説を物語内の事実へ変えない",
+            "style": "読書会の紹介文相談",
+            "relationship": "読者と紹介係",
+            "structure": "自己申告と読者の疑問/無自覚という解釈の帰属",
+            "difficulty_basis": "同じ不適切要約でも残すべき読者の主張は異なる。Aを嘘と断定せずBも読者の解釈とする。",
+            "author_self_check": "実際の行動の内容や意図的虚偽を創作しない。"
+          },
+          "after_hash": "ae334f689eead4248e46eb85d50982ad604dc90854a272130119c63d9f6f7325"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000554",
+      "authored_hash": "367a62ef934a4eec89640ba9a2324b3ce1d97b38e2bc95d79acba529a5f58b78",
+      "topic": "失敗後の低期待という一言",
+      "purpose": "過去の気持ちを手掛かりにしつつ現在の自己申告を消さない",
+      "style": "友人への返信相談",
+      "relationship": "結果を知らせる友人",
+      "structure": "期待の整合性と強がりの可能性",
+      "difficulty_basis": "Aの強がりという可能性とBの文字通りとの整合の差を読むが内心は確定しない。両方で自然な短い共感を許容。",
+      "author_self_check": "期待と落胆を論理的同値にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000555",
+      "authored_hash": "d0c67fe04d2f38c812c821467007c3444ffe74f61f7186e8db6f741fa9356d73",
+      "topic": "全員賛成を避ける依頼と反対者の記録",
+      "purpose": "断定を避ける発話と独立の証拠を分ける",
+      "style": "会議記録の相談",
+      "relationship": "参加者と記録係",
+      "structure": "全称を述べないことと反例の有無の独立",
+      "difficulty_basis": "非断定の依頼と反対の独立証拠を分けるが、反対発言を聞いたかが直接示されるため判断への支援は大きい。Bでも反対者の総数は未知。",
+      "author_self_check": "決議の規則を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: substantive RS477 duplication replaced; explicit-evidence difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000555",
+            "original_record_hash": "6e1a8e8e880e356f1ad62f69a19b69951a0dab688ca953c2a1013e57a248b06a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "6e1a8e8e880e356f1ad62f69a19b69951a0dab688ca953c2a1013e57a248b06a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000555",
+            "authored_hash": "6e1a8e8e880e356f1ad62f69a19b69951a0dab688ca953c2a1013e57a248b06a",
+            "topic": "全員賛成を避ける依頼と反対者の記録",
+            "purpose": "断定を避ける発話と独立の証拠を分ける",
+            "style": "会議記録の相談",
+            "relationship": "参加者と記録係",
+            "structure": "全称を述べないことと反例の有無の独立",
+            "difficulty_basis": "否定表現だけから反対者あり/不明を一律に選ばず、独立の証拠を使う。Bでも反対者の総数は未知。",
+            "author_self_check": "決議の規則を作らない。"
+          },
+          "after_hash": "d0c67fe04d2f38c812c821467007c3444ffe74f61f7186e8db6f741fa9356d73"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9798997151fcd47edde5cd8480dacbd1f033b4278ae4699df854cdd2481a9ca9",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-b-52",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001346",
+      "authored_hash": "a68ba9e85e4b5305cc365c35997dd94a5883749b71828c9965e8f16c67bd7260",
+      "topic": "祖父の思い出の作者と今年の朗読",
+      "purpose": "話の時代と録音時点を分け家族へ紹介する",
+      "style": "家族への平易な三文程度",
+      "relationship": "録音を紹介する孫",
+      "structure": "執筆/声の分担→話の時代/今年→昔の声の誤読→編集→聞き手の世代→竹馬→誤った試案→再生への案内→文体→決定済み→在席→許可→編集省略→祖父の懸念→紹介",
+      "difficulty_basis": "作者と声の分担、昔の出来事と今年の録音、再生への誘いは履歴の試案と訂正で解決済み。最終負荷はこれらを家族に自然な三文程度でまとめることで、長い推敲の履歴自体を難度に加算しない。",
+      "author_self_check": "全設定の復唱を必須にせず、編集説明を省くことは許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-001347",
+      "authored_hash": "7c06ceffb19c4b3ac9bcc26ba83fe76d2c291797aa87f9bf14ea8cc726bb9e77",
+      "topic": "条件付きの椅子への関心に使用状況で返す",
+      "purpose": "含意を断定せず成立していない前提を伝える",
+      "style": "友人への短い普通体",
+      "relationship": "椅子について聞かれた持ち主",
+      "structure": "条件付き前置き→机に合う発言→使用中→譲渡条件なし→現状のみ",
+      "difficulty_basis": "間接的な関心を所有権移転の合意へ強めず、条件に対する現状で応じる。",
+      "author_self_check": "家具の価値や友人の内心を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001348",
+      "authored_hash": "91bdb25133b8db36062984a4aef3ccce113d6ab37c540b7e2f34be596a48ed60",
+      "topic": "伏せたコップの無言の会議",
+      "purpose": "並び方の擬人化を対人問題に変えず受ける",
+      "style": "くだけた短文",
+      "relationship": "片付け中の雑談相手",
+      "structure": "伏せた並び→背中の見立て→無言会議",
+      "difficulty_basis": "道具の向きに乗せた冗談を、実際の人間関係や破損へ変えない。",
+      "author_self_check": "コップの数や素材は特定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001346",
+      "before_hash": "86d29846b8211d76eb8fc9af9383c593df04b89ad69d288a1cc5c2fe13123a8f",
+      "after_hash": "a68ba9e85e4b5305cc365c35997dd94a5883749b71828c9965e8f16c67bd7260",
+      "reason": "peer指摘に同意し、解決済みの作者・声・時点と再生への締めの三文化という最終負荷として61へ再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d94af0eeb919ce1205cb627758c85e22bc4e9cb86982d96bf923537c383d30d3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

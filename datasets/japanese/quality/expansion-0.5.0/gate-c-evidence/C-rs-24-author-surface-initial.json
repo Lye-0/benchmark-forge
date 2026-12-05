@@ -1,0 +1,111 @@
+{
+  "source_evidence": "reviews/C-rs-24-author-surface-initial.json",
+  "source_evidence_hash": "af40a333b4b8fbbce92b37e07cef757f2c0ff28985e03e0c66d845b7f8a85866",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "batch_id": "C-rs-24",
+    "timestamp_utc": "2026-12-04T22:11:42.597416+00:00",
+    "scope": "Author self-check only, peer pending. New5 only, not empirical performance/calibration; old175/fixed85 unmodified.",
+    "diagnostics": {
+      "random": {
+        "strict": 0.4,
+        "partial": 0.5625
+      },
+      "longest": {
+        "strict": 0.30000000000000004,
+        "partial": 0.47500000000000003
+      },
+      "shortest": {
+        "strict": 0.26666666666666666,
+        "partial": 0.47500000000000003
+      }
+    },
+    "records": [
+      {
+        "id": "ja-conversation-rs-000576",
+        "hash": "f27f126fdbe244ea893a64dcb5bf16b26894c3c759796e663dd52ecaeb20c2e0",
+        "lengths": {
+          "a": 14,
+          "b": 13,
+          "c": 13,
+          "d": 13
+        },
+        "scores": {
+          "a": 0.25,
+          "b": 1.0,
+          "c": 0.25,
+          "d": 0.25
+        },
+        "semantic_surface_check": "全候補見出しだけで、移動の起点/範囲を比べる。正答のみ手段の復唱を求めず、同じ短い見出しで情報の忠実性を選ぶ。"
+      },
+      {
+        "id": "ja-conversation-rs-000577",
+        "hash": "b1a1e009f77b597688403a06a283fba78b45954d1a5557de6470c212a5c085f6",
+        "lengths": {
+          "a": 30,
+          "b": 30,
+          "c": 29,
+          "d": 31
+        },
+        "scores": {
+          "a": 1.0,
+          "b": 0.25,
+          "c": 0.25,
+          "d": 0.25
+        },
+        "semantic_surface_check": "全候補が二情報を対応させる一覧の作業メモ。同じ粒度で索引/目次/要約/出典の違いを比較。"
+      },
+      {
+        "id": "ja-conversation-rs-000578",
+        "hash": "5a2f7f64eb3d37c75e25c0353fefade127d5cd3962527cd49f1faf4815f6de4f",
+        "lengths": {
+          "a": 36,
+          "b": 38,
+          "c": 39,
+          "d": 23
+        },
+        "scores": {
+          "a": 0.25,
+          "b": 1.0,
+          "c": 0.25,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補問い返し。数量範囲と時期/紹介実行者を区別し、短いDも満点。"
+      },
+      {
+        "id": "ja-conversation-rs-000579",
+        "hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+        "lengths": {
+          "a": 33,
+          "b": 32,
+          "c": 35,
+          "d": 35
+        },
+        "scores": {
+          "a": 1.0,
+          "b": 0.25,
+          "c": 0.25,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補作品への感想を受ける応答。肯定の調子だけでなく過去作品/現在能力/将来決定の対象を区別。"
+      },
+      {
+        "id": "ja-conversation-rs-000580",
+        "hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+        "lengths": {
+          "a": 24,
+          "b": 25,
+          "c": 24,
+          "d": 25
+        },
+        "scores": {
+          "a": 0.5,
+          "b": 1.0,
+          "c": 0.25,
+          "d": 1.0
+        },
+        "semantic_surface_check": "全候補丁寧な依頼。名刺媒体の作成や郵送と連絡先の取得を比べ、簡潔なメールアドレス確認も満点。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "batch_id": "C-rs-28",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public fields and current authoring metadata read; no empirical or surface gate claim. Main phrase exact search found only this batch, not an exhaustive semantic duplicate guarantee.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000596",
+      "reviewed_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/配点理由/current meta独立全文実読。雨の出来事と本人がそれに遭う視点を分けるAは妥当。被害の具体的程度や衣服の濡れを必須にしない。B未来予測/D帰宅中止は時点や結果を補う.25、C原因への逆転0。全候補同じ説明行為。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000597",
+      "reviewed_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/配点理由/current meta独立全文実読。感謝の手紙と涙の笑顔から感動の主読みA/Dが自然。B責める/C誤字嘲笑は公開場面からの主要解釈を外す.25。全内心を知るとはせず、この文脈の自然な読みとして答える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000598",
+      "reviewed_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全候補/全配点理由/current metaを全文再読。二語の近さだけでなく、現誤答が人数/価格/完成時点という遠い尺度で基本語義判定にとどまる点に即した36と新根拠を支持。意味の焦点差と重なりを許す採点は保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000598",
+          "reviewed_hash": "980fa5f34170c574a9e0823c2d3e3dedca2372ccec85939f9c9c1764b3667431",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/配点理由/current meta独立全文実読。Aの作り込みと必要な労力という焦点差は正確で、同じ料理に両方成立することを排除しない。B人数/C価格と食事時間/D完成時点はいずれも基本語義を外す.25。意味採点は支持するが、候補には工夫と手間の近接した競合解釈がなく、48の難しさを支えない。36へ再見積りを提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 36,
+              "basis": "現版の公開支援と実際の選択肢競合に即したdifficulty_basisへ更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000599",
+      "reviewed_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/全候補/全配点理由/current metaを全文再読。条件・言いさし・結末未知が直接提示される支援に即した36と新根拠を支持。自然なためらいの主読みと行動結果未確定を両立するA/D採点を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000599",
+          "reviewed_hash": "db1e15abbb63d22b1281a8a882b8756c5de5c4c240290aed4c6760fd75a67539",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/配点理由/current meta独立全文実読。A/Dは三十分なら待てるとの対比からためらいを読む主解釈で、未完だから判断不可へ逃げない。B順番確保/C移動済は結末未聴取に反する.25。意味採点は支持。先行条件・言いさし・結末未知すべて明示され誤答も行動創作が直接的なので47より36が現版に即する。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 36,
+              "basis": "現版の公開支援と実際の選択肢競合に即したdifficulty_basisへ更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000600",
+      "reviewed_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/配点理由/current meta独立全文実読。横書きの二語を上下二行、順不同、ラベルだけという条件にA/D両方適合。B文字を縦列、C横一行の中心形式差.25。実値の改行数A/D1,B7,C0も確認したが、意味判断は全欄実読で行った。元の語順を隠れ必須にしない。",
+      "issues": [],
+      "additional_independent_triage": {
+        "compared_id": "ja-conversation-mt-000911",
+        "compared_hash": "fb52855e7ffd22453225bc452e7936eb1ed969ffecee8ebb2576be8262e9d8cc",
+        "current_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+        "judgment": "retain",
+        "basis": "RS600最新版全公開欄/metaとMT911全履歴/全採点/全metaを独立実読。前者は書字方向とラベル配置方向を同時に満たす出力で順不同、後者は位置入替履歴から最終の名前/上下対応を復元し旧順を捨てる目的。上下という語の共有のみで中心操作は異なる。"
+      }
+    }
+  ],
+  "source_evidence_hash": "ad4b3dbd4b43e2cfff67fdecf0361e3ec7fa3a4b0f5ed49b55c4d0f7006df741",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

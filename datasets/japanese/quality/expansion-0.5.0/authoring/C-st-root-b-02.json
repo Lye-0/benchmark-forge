@@ -1,0 +1,179 @@
+{
+  "batch_id": "C-st-root-b-02",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001906",
+      "authored_hash": "ff6e02c75a420c1d7769832a74e488d7e06bd57dbbcfa5a0977f2fe2ccf1f832",
+      "topic": "なかなか終わらない洗剤の残り",
+      "purpose": "日用品との長い別れにたとえた雑談を受ける",
+      "style": "生活の小さな観察と比喩の普通体",
+      "relationship": "日常の話を共有する相手",
+      "structure": "最後の一回と思う予想の反復を長い別れの挨拶へ見立てる",
+      "difficulty_basis": "比喩の対象は洗剤と明示されており低め。実際の対人別れや製品の使い方の相談へ転換しない。",
+      "author_self_check": "旧推薦二重否定はC_ST1043と独立全文比較で核心重複を指摘されたため、別の会話目的へ全面置換。1例は冗談、1例は軽い続きの質問として応答方針を変えた。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading: replace semantic duplicate1906, avoid prior-inability assumption and reference padding1908, reconsider explicit-condition difficulty1909.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001906",
+            "original_record_hash": "587a9cad978f9e9c1cc8d48b78ebe5be5642c216ed6b88f1e34a198f5428674c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001906",
+            "authored_hash": "587a9cad978f9e9c1cc8d48b78ebe5be5642c216ed6b88f1e34a198f5428674c",
+            "topic": "強い推薦への留保を含む二重否定",
+            "purpose": "推薦を否定しないことと推薦の強さを分ける",
+            "style": "友人の映画談義を引用する質問",
+            "relationship": "映画について話す複数の友人",
+            "structure": "強い推しに対する弱い否定回避を第三者が解釈",
+            "difficulty_basis": "否定解消だけでなく、先行する強い推薦との応答関係から留保を扱う。留保の内容は明示されず断定できない。",
+            "author_self_check": "映画の内容評価は不要。自然な弱い推薦の読みを排除しない。"
+          },
+          "before_hash": "587a9cad978f9e9c1cc8d48b78ebe5be5642c216ed6b88f1e34a198f5428674c",
+          "after_hash": "ff6e02c75a420c1d7769832a74e488d7e06bd57dbbcfa5a0977f2fe2ccf1f832"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001907",
+      "authored_hash": "8a3315521ad46f7b480b67e8bae87ed17c6f5b7a98d770c7e0c03b33967ad4c7",
+      "topic": "妹が子どもからママと呼ばれる視点の切替",
+      "purpose": "解決済みの参照の一瞬のずれを雑談として受ける",
+      "style": "家族のやり取りを笑う口語",
+      "relationship": "きょうだいの子と接した人と聞き手",
+      "structure": "子の呼称を自分の視点で受ける→すぐ本人が参照を修復",
+      "difficulty_basis": "参照先は本人が明示しているため低め。答え直す必要のない雑談の目的を維持する。",
+      "author_self_check": "親族名からユーザーを叔母または叔父の一方へ固定しない。"
+    },
+    {
+      "id": "ja-conversation-st-001908",
+      "authored_hash": "9abe6fb84fe5171bb0cd90ef87edbe8f4ef48c8a5243d4fa406bb65b6c9d3b6e",
+      "topic": "教えた後輩の成長と役割の変化",
+      "purpose": "喜びと引っ掛かりを後悔へまとめない",
+      "style": "複雑な気持ちを共有する普通体",
+      "relationship": "後輩へ教えた人と相談相手",
+      "structure": "教えた結果の成功→自己の役割への揺れ→後悔の否定",
+      "difficulty_basis": "一つの感情へ還元せず、明示した肯定と揺れを両立する中程度。速度以外の優劣を補わない。",
+      "author_self_check": "以前はできなかったと未提示の状態を加えない。後悔の否定を積極的喜びへ増幅せず、入力明示の速さへの嬉しさだけを保持する。",
+      "author_revisions": [
+        {
+          "reason": "Author self-reading before any independent peer decision; avoid certainty strengthening and overstated design difficulty.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001908",
+            "original_record_hash": "32ced1aa258cb4789736b5c494f752f53d5dc16a00a731e298b240440f43406a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001908",
+            "authored_hash": "32ced1aa258cb4789736b5c494f752f53d5dc16a00a731e298b240440f43406a",
+            "topic": "教えた後輩の成長と役割の変化",
+            "purpose": "喜びと引っ掛かりを後悔へまとめない",
+            "style": "複雑な気持ちを共有する普通体",
+            "relationship": "後輩へ教えた人と相談相手",
+            "structure": "教えた結果の成功→自己の役割への揺れ→後悔の否定",
+            "difficulty_basis": "一つの感情へ還元せず、明示した肯定と揺れを両立する中程度。速度以外の優劣を補わない。",
+            "author_self_check": "職場とは明示せず、教える場面として扱う。自信喪失や嫉妬と断定しない。"
+          },
+          "before_hash": "32ced1aa258cb4789736b5c494f752f53d5dc16a00a731e298b240440f43406a",
+          "after_hash": "f8955f902220ec3bdb7cbbdd916e15747011604ad7d591b853a7e359d8c1c018"
+        },
+        {
+          "reason": "Independent audit_st_a full-reading: replace semantic duplicate1906, avoid prior-inability assumption and reference padding1908, reconsider explicit-condition difficulty1909.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001908",
+            "original_record_hash": "f8955f902220ec3bdb7cbbdd916e15747011604ad7d591b853a7e359d8c1c018",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001908",
+            "authored_hash": "f8955f902220ec3bdb7cbbdd916e15747011604ad7d591b853a7e359d8c1c018",
+            "topic": "教えた後輩の成長と役割の変化",
+            "purpose": "喜びと引っ掛かりを後悔へまとめない",
+            "style": "複雑な気持ちを共有する普通体",
+            "relationship": "後輩へ教えた人と相談相手",
+            "structure": "教えた結果の成功→自己の役割への揺れ→後悔の否定",
+            "difficulty_basis": "一つの感情へ還元せず、明示した肯定と揺れを両立する中程度。速度以外の優劣を補わない。",
+            "author_self_check": "職場や嫉妬を未提示で確定しない。自己点検で「後悔していない」を「教えてよかった」へ強めた参考を、後悔否定の範囲へ戻した。"
+          },
+          "before_hash": "f8955f902220ec3bdb7cbbdd916e15747011604ad7d591b853a7e359d8c1c018",
+          "after_hash": "9abe6fb84fe5171bb0cd90ef87edbe8f4ef48c8a5243d4fa406bb65b6c9d3b6e"
+        }
+      ],
+      "reference_strategy_note": "二例が同じ反映の復唱に留まるとのpeer指摘を受け一例化。軽い理解表明等、別の自然な応答もexpectedの範囲で許容し、参考との一致は要求しない。"
+    },
+    {
+      "id": "ja-conversation-st-001909",
+      "authored_hash": "c6e1d65840664b26b2ab251b4ea03e6bca299fa16ed7f003783e6ef58339e4ef",
+      "topic": "感情への謝罪が全主張の承認へ広がる",
+      "purpose": "謝罪を残して同意の作用範囲を修復する",
+      "style": "友人との行き違いを相談する普通体",
+      "relationship": "意見の異なる友人同士",
+      "structure": "苦痛への謝罪→全論点の事実承認と解釈→謝罪を撤回しない訂正",
+      "difficulty_basis": "謝罪と全主張への同意の区別を、謝罪を撤回しない対人修復で保持する。本人が両者の区別と撤回不要を明示しているためpeer再考を受け61。真偽判断を外部の正解として足さない。",
+      "author_self_check": "法的責任や謝罪の効果を一般化しない。友人の解釈の意図は断定しない。",
+      "author_revisions": [
+        {
+          "reason": "Author self-reading before any independent peer decision; avoid certainty strengthening and overstated design difficulty.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001909",
+            "original_record_hash": "c8562a081b28c4cc2651c5f743557057bbc5db5e1d0afc389a579f7e5c9d4ded",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001909",
+            "authored_hash": "c8562a081b28c4cc2651c5f743557057bbc5db5e1d0afc389a579f7e5c9d4ded",
+            "topic": "感情への謝罪が全主張の承認へ広がる",
+            "purpose": "謝罪を残して同意の作用範囲を修復する",
+            "style": "友人との行き違いを相談する普通体",
+            "relationship": "意見の異なる友人同士",
+            "structure": "苦痛への謝罪→全論点の事実承認と解釈→謝罪を撤回しない訂正",
+            "difficulty_basis": "謝罪行為、相手の経験への受容、主張内容の真偽への同意が関連しても同義ではない。対人修復と事実判断を保持する。",
+            "author_self_check": "法的責任や謝罪の効果を一般化しない。友人の解釈の意図は断定しない。"
+          },
+          "before_hash": "c8562a081b28c4cc2651c5f743557057bbc5db5e1d0afc389a579f7e5c9d4ded",
+          "after_hash": "1a85ef1b0ba307ff8556b18b150b544b448ed8318b296eacc4b9af93c9237cfe"
+        },
+        {
+          "reason": "Independent audit_st_a full-reading: replace semantic duplicate1906, avoid prior-inability assumption and reference padding1908, reconsider explicit-condition difficulty1909.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001909",
+            "original_record_hash": "1a85ef1b0ba307ff8556b18b150b544b448ed8318b296eacc4b9af93c9237cfe",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001909",
+            "authored_hash": "1a85ef1b0ba307ff8556b18b150b544b448ed8318b296eacc4b9af93c9237cfe",
+            "topic": "感情への謝罪が全主張の承認へ広がる",
+            "purpose": "謝罪を残して同意の作用範囲を修復する",
+            "style": "友人との行き違いを相談する普通体",
+            "relationship": "意見の異なる友人同士",
+            "structure": "苦痛への謝罪→全論点の事実承認と解釈→謝罪を撤回しない訂正",
+            "difficulty_basis": "謝罪行為と全主張への同意は近くても同義でない。対人修復と事実判断を保持する負荷はあるが、本人が撤回不要を明示しているため、自己再考で76から68へ。",
+            "author_self_check": "法的責任や謝罪の効果を一般化しない。友人の解釈の意図は断定しない。"
+          },
+          "before_hash": "1a85ef1b0ba307ff8556b18b150b544b448ed8318b296eacc4b9af93c9237cfe",
+          "after_hash": "c6e1d65840664b26b2ab251b4ea03e6bca299fa16ed7f003783e6ef58339e4ef"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001910",
+      "authored_hash": "6538f4a55b26639a483a3e474082f0a8368d02624fa40101b863c5788e307e14",
+      "topic": "原因の記述が非難の含みへ変わる言い換え",
+      "purpose": "因果を保っても態度と受益の意味が変わることを捉える",
+      "style": "二つの表現を比べる違和感の共有",
+      "relationship": "発言を言い換えられた人と聞き手",
+      "structure": "受益を含む因果説明→負の責任帰属への変換→事実以上の違いへの気づき",
+      "difficulty_basis": "から/せいでだけでなく、やめてくれたという受益視点の喪失も扱う。語義を言うだけでなく発話者の態度の変化を統合する。",
+      "author_self_check": "せいでが常に強い非難になると絶対化せず、この対比での自然な響きを説明する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "6d9c17128e5d617a61907192bac3ae0a63bd0de66681aaa60f602d119390bc4d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

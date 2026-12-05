@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-st-root-b-05",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001921",
+      "authored_hash": "6e24dc0dc9fc7c22d0d4a49b5acf8eb7718566c3f50e35620863bd366a427360",
+      "topic": "質問で広げず軽い話題だけを求める",
+      "purpose": "ユーザーへ話題作りを戻さず小さな話を提供する",
+      "style": "くだけた直接依頼",
+      "relationship": "会話相手へ話題提供を頼む人",
+      "structure": "話題提供の依頼→本人への質問は今日は不要と範囲指定",
+      "difficulty_basis": "指定は明瞭な低めの応答調整。何を話してもよいので特定の知識や参考の話題への一致は不要。",
+      "author_self_check": "軽い話という希望を明示の短文指定と同一視せずbrief_answerを自己点検で除去。本人への質問で広げない要望にno_questionsを付与し、文字数固定や参考の題材一致は要求しない。",
+      "author_revisions": [
+        {
+          "reason": "Author self-inspection before independent reading: light topic does not necessarily mean an explicit short-answer instruction.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001921",
+            "original_record_hash": "64e7e0065e0c8f9e7e6eeb24ec0cb8990a48f29a9e0f3d931b6074466cef8df8",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001921",
+            "authored_hash": "64e7e0065e0c8f9e7e6eeb24ec0cb8990a48f29a9e0f3d931b6074466cef8df8",
+            "topic": "質問で広げず軽い話題だけを求める",
+            "purpose": "ユーザーへ話題作りを戻さず小さな話を提供する",
+            "style": "くだけた直接依頼",
+            "relationship": "会話相手へ話題提供を頼む人",
+            "structure": "話題提供の依頼→本人への質問は今日は不要と範囲指定",
+            "difficulty_basis": "指定は明瞭な低めの応答調整。何を話してもよいので特定の知識や参考の話題への一致は不要。",
+            "author_self_check": "brief_answerは軽い小話という依頼量に対応するが文字数固定ではない。no_questionsは本人への質問で広げないという明示要望に基づく。"
+          },
+          "before_hash": "64e7e0065e0c8f9e7e6eeb24ec0cb8990a48f29a9e0f3d931b6074466cef8df8",
+          "after_hash": "6e24dc0dc9fc7c22d0d4a49b5acf8eb7718566c3f50e35620863bd366a427360"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001922",
+      "authored_hash": "22ea416baf227179f516e04518524cd26ab103fd8070559329d5735b5d667a09",
+      "topic": "試験前に今読める短い言葉を求める",
+      "purpose": "励ましを名言や保証へ膨らませず適量で返す",
+      "style": "身体感覚を伴う短い支援依頼",
+      "relationship": "試験を控える人と声をかける相手",
+      "structure": "試験前の状態→名言でない短い言葉という出力量指定",
+      "difficulty_basis": "形式と量の希望が明示された低めの感情応答。過剰な説明や成果保証をしない。",
+      "author_self_check": "緊張という病因の診断をせず、具体の試験内容や準備の程度を補わない。"
+    },
+    {
+      "id": "ja-conversation-st-001923",
+      "authored_hash": "b92c103e520459d2ed5931fe6e605daaecea905428cdca8d9be8e448dbe61179",
+      "topic": "読み上げで候補のスラッシュ区切りが分かりづらい",
+      "purpose": "表記形式を聴取のしやすさに合わせる",
+      "style": "使う媒体を示した率直な形式要望",
+      "relationship": "読み上げで回答を聞く人と回答相手",
+      "structure": "音声利用の条件→区切り方の困り→今の会話での表記調整",
+      "difficulty_basis": "表示の趣味ではなく聴取の意味の取りやすさが目的と明示されている36。実設定の変更をする課題ではない。",
+      "author_self_check": "スラッシュ文字そのものの言及を一律禁止するのでなく、候補連結としての使い方が対象。例の持つ/置く以外の事情は作らない。"
+    },
+    {
+      "id": "ja-conversation-st-001924",
+      "authored_hash": "49360f0c694e5759fed8b18dfb8fa7d70a6de7faa6f0aa96af6745fe5a715aee",
+      "topic": "息をしないカレンダーと自分の比喩の焦点",
+      "purpose": "非字義表現を直す際の意味の変化を説明する",
+      "style": "比喩の一箇所だけを相談する文章作成",
+      "relationship": "表現を考える人と相談相手",
+      "structure": "予定密度の擬人化→主体を本人へ直す候補→共有点と焦点差の比較",
+      "difficulty_basis": "字義の不可能性ではなく比喩の焦点を比較する中程度。本人の疲弊が事実と示されたわけではない。",
+      "author_self_check": "自分が息してないという候補を実際の症状の報告へ変えない。解説はこの比喩の範囲へ限定。"
+    },
+    {
+      "id": "ja-conversation-st-001925",
+      "authored_hash": "44483a7ed7d54fbfd05ff44bad35957eb595a5283de11cc25e6ac6c7924f105f",
+      "topic": "友人宅から先に帰るときのお先に失礼します",
+      "purpose": "表現の使用可能性と関係に合う硬さを分ける",
+      "style": "挨拶の響きを相談する普通体",
+      "relationship": "友人宅を先に辞する人と相談相手",
+      "structure": "先の帰宅という機能→職場らしい硬さへの自覚→友人間の表現選択",
+      "difficulty_basis": "帰宅の主体と他者が残る状況を明示しており低中程度。正しい敬語一つを強制しない。",
+      "author_self_check": "友人宅の習慣や全員の年齢・上下関係を補わない。いま評価対話を終了したと取り違えず挨拶の相談へ答える。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d1f0213ea7c4c39641411327fe4993544b5d23f5f87d53869a58e91e1f7161f0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

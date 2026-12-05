@@ -10,8 +10,9 @@
 | ja-pilot@0.3.0 | 100 | 1.1.0 / 1.1.0 | dataset/ja-pilot/v0.3.0 | datasets/japanese/ja-pilot/0.3.0/ |
 | ja-expanded@0.1.0 | 1,000 | 1.2.0 / 1.2.0 | dataset/ja-expanded/v0.1.0 | datasets/japanese/ja-expanded/0.1.0/ |
 | ja-conversation@0.4.0 | 1,000 | 1.2.0 / 1.2.0 | dataset/ja-conversation/v0.4.0 | datasets/japanese/ |
+| ja-conversation@0.5.0（開発候補） | 5,000 | 1.2.0 / 1.2.0 | 未公開・最終検証後に作成 | datasets/japanese/ |
 
-旧3タグは同じコミット `3412975255a3962304339ccbb33b527949bac452` を指す注釈付きタグです。そのスナップショットには3版が共存しますが、各タグが対象とする正式版は上表の通りです。旧IDを遡って改名しません。新統合版はja-expanded@0.1.0から全レコードと問題IDを継承し、コーパスID・版・manifestのパス・配布メタデータを更新しました。全20本文ファイルは移動のみでバイト列が一致します。以後はja-conversationを一貫したIDとし、将来の改善・拡張は0.5.0以降、10,000件の本番候補は品質確認後に1.0.0を検討します。件数だけで本番版と認定しません。
+旧3タグは同じコミット `3412975255a3962304339ccbb33b527949bac452` を指す注釈付きタグです。そのスナップショットには3版が共存しますが、各タグが対象とする正式版は上表の通りです。旧IDを遡って改名しません。0.4.0統合版はja-expanded@0.1.0から全レコードと問題IDを継承し、コーパスID・版・manifestのパス・配布メタデータを更新しました。全20本文ファイルは移動のみでバイト列が一致します。以後はja-conversationを一貫したIDとし、将来の改善・拡張は0.5.0以降、10,000件の本番候補は品質確認後に1.0.0を検討します。件数だけで本番版と認定しません。
 
 旧タグにschema/rubric/tag定義も含まれます。共有record/manifest JSON Schemaはschema_versionで旧版を含め検証し、rubricは1.0.0がdocs/japanese/rubrics/、1.1.0がrubrics/v2/、1.2.0がrubrics/v3/です。新統合版でも共有資材を複製しません。品質記録はdatasets、移行仕様はdocs、一般の開発・人工負荷診断はdocs/development-reportsへ置きます。
 
@@ -25,7 +26,7 @@
 
 各旧JSONLのSHA-256・件数・バイト数はタグ内の当時のmanifestが正本です。移行前にgit archiveからmanifestと全JSONLのバイト一致を検証し、旧版を現在のツリーから除去しました。通常のコミットによる移行であり、Git履歴・既存タグの書き換えは行いません。
 
-新統合版の正規化manifest hashは `681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da`。seed=20261204、count=1000、allow_unreviewed=trueの固定セットhashは新統合版で `9b6df4b4fbac08dd4030f348b160022e3571f239347aec339e78d9d3e223144f`、旧ja-expanded@0.1.0では従来の `e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd` です。ID・manifestが違うため新旧のセットhashは区別します。
+公開済み0.4.0統合版の正規化manifest hashは `681be5a7166e87dffb4fd917063849fab98362733d0859d380fc52e38b3e87da`。seed=20261204、count=1000、allow_unreviewed=trueの固定セットhashは新統合版で `9b6df4b4fbac08dd4030f348b160022e3571f239347aec339e78d9d3e223144f`、旧ja-expanded@0.1.0では従来の `e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd` です。ID・manifestが違うため新旧のセットhashは区別します。
 
 既存SQLiteの旧コーパス、問題ID、manifest hash、抽出seed、固定セットhash、schema、rubric、採点版、推論・採点履歴は変更・削除しません。現在のコーパスだけを自動準備し、同一key/hashなら既存版を再利用、同一keyでhashが異なれば拒否します。旧結果を新IDへ自動的に紐付け直しません。旧版の再現には旧設定を、新統合版の新しい評価には新IDを使います。Gitで追跡しない実行結果は、従来通り自分のDB・私有アーカイブから利用します。
 
@@ -48,4 +49,13 @@ forge corpus-import /path/to/restored/datasets/japanese/ja-pilot/0.3.0
 
 ## 検証範囲
 
-回帰テストは旧3タグからのSHA-256一致・共有schema検証、新統合版の全1,000件一致、ST400/MT300/MP150ペア/RS150、既存DB保持、新旧の固定hash、空のDBでのWeb/CLI自動利用、改ざん拒否、Windows改行変換を含みます。CIでは履歴・タグを取得し、同じ検査をWindowsとLinuxで実行します。これはソフトウェアと移行の検証であり、日本語話者による人手レビュー・実モデル校正・得点の妥当性確認を意味しません。追加9,000件は生成していません。
+回帰テストは旧3タグからのSHA-256一致・共有schema検証、新統合版の全1,000件一致、ST400/MT300/MP150ペア/RS150、既存DB保持、新旧の固定hash、空のDBでのWeb/CLI自動利用、改ざん拒否、Windows改行変換を含みます。CIでは履歴・タグを取得し、同じ検査をWindowsとLinuxで実行します。これはソフトウェアと移行の検証であり、日本語話者による人手レビュー・実モデル校正・得点の妥当性確認を意味しません。これは0.4.0時点の検証記録です。新しい9,000件の拡張は別バージョン0.5.0として進めています。
+
+
+## 0.5.0開発候補の段階拡張
+
+現在の本文は5,000件・5,750推論ケース・43パートです。0.4.0を上書きせず、新しいコーパスkey/hashとして準備します。段階的な未公開候補の修正記録と最終受入はquality/expansion-0.5.0/で管理し、既存DBの同一key/hash不一致は引き続き拒否します。開発中の候補を実利用DBへ取り込んだ場合も、その保存済み版やセットを後の候補で読み替えません。
+
+C時点の正規化manifest hashは `354debf1f44f57bb7fd2bcdb6631a84e62ba3f9e25996d527fa96b0f052cab36`、seed=20261204・count=5000・allow_unreviewed=trueの単独固定セットhashは `5699bf48417c54384f9694353315410df3d1bb9e69c2f5b395927b46141d3e37` です。これは中間候補の実測ハッシュであり、未生成の10,000件版のハッシュではありません。最終タグは10,000件での検証とpush後のCI確認を終えてから作成します。
+
+元の1,000件はID・順序を保持し、365件の本文を改善し635件はバイト同一です。重複のため別目的へ再著述した旧ID5件と、RS061の難度44→32の例外は品質記録に根拠と独立再読を保存しています。古いGitタグの本文・manifest・固定セットhashは変更しません。人手確認・実モデル校正は0のままです。

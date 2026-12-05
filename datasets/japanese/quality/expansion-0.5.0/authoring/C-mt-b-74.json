@@ -1,0 +1,92 @@
+{
+  "batch_id": "C-mt-b-74",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001456",
+      "authored_hash": "5e95e5c05e77c921aa1478abdc2313b54a6b838ce7e9083b793445fc5ba7d4b9",
+      "topic": "修理教室から本の経験を話す会への目的変更",
+      "purpose": "古い下書きを見た相手へ現在の参加形態を説明する",
+      "style": "知人への自然な説明",
+      "relationship": "会を企画した人と古案を見た知人",
+      "structure": "経験の限界→修理受付から分離→思い出中心→持参任意→題変更→道具欄撤回→聞くだけ参加→旧下書きへの実応答",
+      "difficulty_basis": "企画の参加条件は固定会話で解決済み。最終は古案への誤解に関連する既知の参加方法をまとめる負荷で、33発言や途中の決定を加算しない。",
+      "author_self_check": "本の修理方法や著作物本文は提示不要。聞くだけでも歓迎という別の簡潔な応答も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001457",
+      "authored_hash": "bca7682732b7077e00323ffe806e2259887b907306799f9fe10c8a4f860a7984",
+      "topic": "駅の向こうという視点の未共有",
+      "purpose": "経路を推測せず出口側を確認する",
+      "style": "友人への短い質問",
+      "relationship": "駅で合流する友人",
+      "structure": "向こうの基準不明→出口なら共有可→経路推測不要→目印未提示→一問",
+      "difficulty_basis": "確認すべき区別は固定会話で解決済み。方角を断定せず質問にする負荷。",
+      "author_self_check": "方位知識や実駅の地図は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001458",
+      "authored_hash": "2c9b82bc5716b4efc200e0723d0bafdade1b19f229226ac6e5b538b2c93bd12c",
+      "topic": "詩の体言での結びに述語を足す助言の撤回",
+      "purpose": "文体と意味の意図を踏まえて過剰な文法修正を見直す",
+      "style": "率直な説明",
+      "relationship": "詩の書き手と助言者",
+      "structure": "述語補完の助言→像で終える意図→出来事未指定→詩の文体→助言だけ再検討",
+      "difficulty_basis": "表現意図は説明済みで、最終は元の助言の不足を認め意味を増やす補完を撤回する負荷。",
+      "author_self_check": "すべての省略を常に正しいと一般化せず、今回の詩の意図に即して説明する。"
+    },
+    {
+      "id": "ja-conversation-mt-001459",
+      "authored_hash": "603aa6ed91add71391744ff82545142926b8ebf153d0441b70f82c79469de8e4",
+      "topic": "駅の階段で友人に登頂を祝われる",
+      "purpose": "日常の移動を山登りに見立てた余韻を受ける",
+      "style": "軽い普通体",
+      "relationship": "駅での小話の相手",
+      "structure": "階段の息切れ→登頂の冗談→写真を撮りたい気分",
+      "difficulty_basis": "比喩と実際の行動段階を分ける低負荷。",
+      "author_self_check": "息切れの医学的な判断や普段の体力を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001460",
+      "authored_hash": "f7371d6b3562460e6b3eb21a3526099e64bfd20323b785e33315506ee61094b3",
+      "topic": "椅子の技術評価でなく好きな線を伝える",
+      "purpose": "観察した形への好みと使用感の評価を分ける",
+      "style": "友人への一言",
+      "relationship": "手作り椅子を見た人",
+      "structure": "上手い以外→好きな線→未着座→一言",
+      "difficulty_basis": "最終に必要な対象は明示済みで、未知の機能評価を加えない短文化。",
+      "author_self_check": "実際の画像を見たという主張をせず公開された好みだけを使う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001456",
+      "before_hash": "fafe279dfefced7f17e1225ee865d5baa89c868f7489c81ee900fb45114dda26",
+      "after_hash": "5e95e5c05e77c921aa1478abdc2313b54a6b838ce7e9083b793445fc5ba7d4b9",
+      "reason": "peer指摘を全文再点検。企画の参加条件は固定会話で解決済み。最終は古案への誤解に関連する既知の参加方法をまとめる負荷で、33発言や途中の決定を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001459",
+      "before_hash": "88e880ed6ccd8ab387f4dbc9a2b67df14d46d1dae59477a26e52d67c4abaf47d",
+      "after_hash": "603aa6ed91add71391744ff82545142926b8ebf153d0441b70f82c79469de8e4",
+      "reason": "peer指摘により階段後で改札へ向かう場面を改札前と限定した参考を駅でへ修正。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001458",
+      "before_hash": "981ec824a2f933a2e687812f62d544e5258abc7c3d5ee5d9c59c4fcd57e7651d",
+      "after_hash": "2c9b82bc5716b4efc200e0723d0bafdade1b19f229226ac6e5b538b2c93bd12c",
+      "reason": "peer指摘の先行A921と旧1458を全欄比較し確認範囲の限定注記が同じ目的と判断。詩の体言の結びへの過剰修正を撤回する会話へ全面再著述。",
+      "independent_review": "pending",
+      "comparison_id": "ja-conversation-mt-000921",
+      "comparison_hash": "c724953faa8d8baa12964fad9512fd3e6686ecb3d81beff83a8150a0e34410a9"
+    }
+  ],
+  "source_evidence_hash": "a503f1f4b21ed0906b955b061a407d7d43e6d937bc5d8cd0d39ed8fb74172eb1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

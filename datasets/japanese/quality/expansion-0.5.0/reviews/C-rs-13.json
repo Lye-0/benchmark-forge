@@ -1,0 +1,311 @@
+{
+  "batch_id": "C-rs-13",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All ten full inputs/options/scores/reasons and current metadata read; MP451/456 full comparison.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000506",
+      "reviewed_hash": "d6b8a5b7e320b92e4ad46f80f2f68ca552ccf18121939199234870f3cb7a2b5e",
+      "judgment": "accept",
+      "basis": "固定85第二巡改稿後の全入力/全候補/採点理由/全現在metaを独立全文再読。全候補が返事の解釈になり、Aだけに確認提案をさせる近道を除去。A閲覧の了承と来週の仕上げ確約を分け1、B/D確約拡張とC旧申し出撤回は.25。今週仕上げ禁止の創作なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000506",
+          "reviewed_hash": "6b7a6fb1bf5e201b1501a8cad80c067fc61bc835ff282a2feebbec732329b5ec",
+          "judgment": "revise",
+          "basis": "来週仕上げの引受けを下書き閲覧から確定しないAは妥当。B/Dは合意追加、Cは閲覧まで拒否へ飛躍。ただし「来週でもよくなった」は期限の緩和であって今週仕上げが不可能/条件不成立と決まるものではない。採点理由とmetaの条件が外れた/不成立の固定を除く必要。MP451も全欄比較し、第三者の辞退条件と予定確保の含意に対し、ここは期限の緩和後に閲覧という次段階のみ述べる範囲が主核で維持可能。",
+          "issues": [
+            "期限緩和を今週仕上げの不成立と固定する理由/meta。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.option_explanations.a",
+              "proposed": "今週中という条件のある申し出と、来週でもよいという期限緩和後の閲覧依頼を分ける。来週の仕上げまで引き受けたとは確定しない。"
+            },
+            {
+              "field": "evaluation.option_explanations.c",
+              "proposed": "来週でもよいという変更を、現在明示された閲覧依頼の否定へ広げる。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "元の今週中という条件付き申し出と、期限を緩めた後の閲覧依頼を統合する。今週仕上げが不可能とは決まらないが、来週仕上げへの引受けが明示されたわけでもない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000506",
+          "reviewed_hash": "ea30afa3222081ede0438c183c15e2d06f1fd0b51d496b38fd85a2d5a9da91e5",
+          "judgment": "accept",
+          "basis": "修正後全入力・四候補・配点理由・全現在metaを独立全文再読。今週の条件を期限緩和で自動消去しない理由へ直り、来週仕上げの合意未確認と整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000506",
+          "reviewed_hash": "75809d78772ef0e577c78f3f460aa73ce6fa93df4d1fd29d32652b99f53b1fbb",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは閲覧の範囲と来週の仕上げ合意を分ける目的を保持。B/D新条件引受確定/C閲覧拒絶は.25。今週中が実行不可能になったという旧過剰断定も復活していない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000507",
+      "reviewed_hash": "9653b0dbf1fb075258234965443fa4d79c7663aa2cce2ceb2af785f815a30d81",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。B/Dは有効なサビ範囲の頭からつなぐ主読みを示し1。A曲全体への範囲拡大/C直前後半だけ反復は.25。Dも確認でなく直接主読みを述べる自然な満点。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-mp-000456",
+        "compared_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+        "current_hash": "b3ae15620608804aa7562fd70f04e245af1dd11534a4c7bf747b72290247c75f",
+        "judgment": "substantive_duplicate_requires_redesign",
+        "basis": "MP456全case/ref/全metaと比較。転送文そのままの私を原著者へ戻し転送者へしない核が同じ。三人や預かる鍵へ変わっても本質的には名詞/人物の置換に近く、別目的へ全面置換推奨。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000507",
+          "reviewed_hash": "b3ae15620608804aa7562fd70f04e245af1dd11534a4c7bf747b72290247c75f",
+          "judgment": "revise",
+          "basis": "MP456全case/ref/全metaと比較。転送文そのままの私を原著者へ戻し転送者へしない核が同じ。三人や預かる鍵へ変わっても本質的には名詞/人物の置換に近く、別目的へ全面置換推奨。",
+          "issues": [
+            "MP456と転送文の私の原著者への帰属という実質同核。"
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000456",
+            "compared_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+            "current_hash": "b3ae15620608804aa7562fd70f04e245af1dd11534a4c7bf747b72290247c75f",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "MP456全case/ref/全metaと比較。転送文そのままの私を原著者へ戻し転送者へしない核が同じ。三人や預かる鍵へ変わっても本質的には名詞/人物の置換に近く、別目的へ全面置換推奨。"
+          },
+          "proposed_field_fixes": [
+            {
+              "field": "record_and_authoring",
+              "proposed": "引用文中の私を原著者へ戻すだけの課題から別の会話目的へ全面置換。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000507",
+          "reviewed_hash": "87741142036ed9d713e49dcd15ac6dc738aec28f6b95c17ef26747ef5852fbc2",
+          "judgment": "accept",
+          "basis": "修正後全入力・四候補・配点理由・全現在metaを独立全文再読。新課題は有効なサビ範囲と部分練習の開始点を読む。Bの主読みとDの限定確認を両方1とし、曲全体への確定/Aや後半のみCは.25。旧転送一人称とは別目的。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000456",
+            "compared_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+            "current_hash": "b3ae15620608804aa7562fd70f04e245af1dd11534a4c7bf747b72290247c75f",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "MP456全case/ref/全metaと比較。転送文そのままの私を原著者へ戻し転送者へしない核が同じ。三人や預かる鍵へ変わっても本質的には名詞/人物の置換に近く、別目的へ全面置換推奨。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000507",
+          "reviewed_hash": "ab603e8db0fcba11ccbc91be938312e6dfc7a2be40b7ca0c5669acb9fe3e8407",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは有効なサビ範囲から頭の主読み、D同じ読みの短い確認でともに1。A全曲変更/C後半のみ反復は.25。説明の追加をDに必須にしない。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000456",
+            "compared_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+            "current_hash": "b3ae15620608804aa7562fd70f04e245af1dd11534a4c7bf747b72290247c75f",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "MP456全case/ref/全metaと比較。転送文そのままの私を原著者へ戻し転送者へしない核が同じ。三人や預かる鍵へ変わっても本質的には名詞/人物の置換に近く、別目的へ全面置換推奨。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000508",
+      "reviewed_hash": "0394533679d7fe1293f7d0a33858dedc9dfe0ecf5137f32d7328a090f586cc4b",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。B/Dは期待と疲れに対する安堵を併存させ1。A楽しみ虚偽/C現在の安堵否定は各明示感情の一方を消し.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000508",
+          "reviewed_hash": "883655fdb8f3cb3af3dc183ce82439eb4741cbbe72034731b148646ec9b74ad6",
+          "judgment": "accept",
+          "basis": "楽しみと疲れからの安堵は両立可能というB/Dが公開背景を保持。A本心固定/C感情否定は.25。参加決定の追加はなく49内の明示感情の理解として妥当。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000509",
+      "reviewed_hash": "fe3605ad0f8526867f261c270719a483df09d3bfaac63d903f04caba6a27c1c9",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。A/Dは場所賛同と費用確認を両立1。B場所自体の否定/C全面採用は中心意向を変え.25。短いDにも採否保留の全文復唱不要。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000509",
+          "reviewed_hash": "2aebc792c83e0120163c14e7bfa8aa6140c378bfba6e0da55b97aab28355ea30",
+          "judgment": "accept",
+          "basis": "場所への賛同と費用保留をA/Dが順序に依存せず保持。B場所評価反転/C費用無視の決定は.25。長さ/肯定から始める順序を必須にしない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000509",
+          "reviewed_hash": "c299400ffb2cfefb9dc285613bceceefa94e25d6712a76acc415f4aa54a86f34",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A明示的採否保留/D場所への賛同と費用確認の簡潔な返答はどちらも自然な1。B場所評価逆転/C費用無関係の採用は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000510",
+      "reviewed_hash": "59b13eb4c8ff97845326e45a1d76523b9b29ad5b34a11e44afd2fa9aeb461eab",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。四候補とも朝の取り違えへの軽い見立てを許容。A皿/まな板の意図と結果逆転、Cパン投入済みを未投入へ変える内容差.25。B/Dは正しい取り違えを別の軽口で受け、実調理追加や行動指示を要求しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000510",
+          "reviewed_hash": "ba90dd26d56ece66216fe07b3e2ca1abbdc9b3aa79a392fecfba286e6e14aeb9",
+          "judgment": "accept",
+          "basis": "B/Dの軽い冗談が準備物取り違えを受け、A実施調理/C焦げの損失は創作.25。まな板の擬人化は実行主張ではなく自然な反応。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000510",
+          "reviewed_hash": "59f468f54289714c9b67c8b915a931512eae30537f7237cd2dd0e47eaf542d40",
+          "judgment": "accept",
+          "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。B/Dは物の取り違えへの軽い反応1。A全下準備完了/C焦げて作り直しは未提示の調理結果.25。擬人化は誤情報扱いしない。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000511",
+      "reviewed_hash": "c19841d3c41693eba4cfcb1a431144487f28faad91abce0058d7617aed17eed7",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。C外寸近似と内寸差を収納目的に合わせ1。D正しい内寸確認を保持し外寸同一化のみ周辺精度不足で.75。A収納同一保証/B置場変更の必要は中心の比較軸違い.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000511",
+          "reviewed_hash": "f1237fc374b4112c229628a0702b823bb86d8d1f57d0e8b7f38cbd32661fda0e",
+          "judgment": "accept",
+          "basis": "Dは主目的の収納を内寸確認へ正しく戻し、ほぼ同じを差なしとする周辺の程度強化のみなので.75支持。Aは内寸同一を保証する中心誤りで.25、Bは軸混同で.25、C全条件保持1。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000511",
+          "reviewed_hash": "7f28fba1833089498a34c987b2fa7c05a6a7da21ef77518f3b86927ffaea6b5a",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Cは外寸近似/内寸差と収納目的を一文で保つ。Dは核心の内寸確認を満たし外寸同一化のみ周辺の精度不足.75を維持するのが公平。A/B中心の比較軸誤り.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000512",
+      "reviewed_hash": "dcfe09494008f5e690ee37a78d8f02ba23e28a351dde4fa944ce45c8f7ae03c4",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。現在の困難の強調という語の働きを直接尋ね、全候補同じ説明機能。A/Dは帰宅予定の再列挙なしに十分、B予定取消/C帰宅拒否という別内容.25。既知の予定は根拠として公開に残し、将来必ず入れるという鍵の保証も追加しない。32と直接支援が整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000512",
+          "reviewed_hash": "aeaa6a7c36f31e02b2e31a4e724c0695ad2a1d9e4e6a0335231a89519f9aeb2d",
+          "judgment": "accept",
+          "basis": "A/Dは詰んだの強調と同居人の予定を両立。永久不能や鍵ありへ反転するB/Cは.25。帰宅時の確実な開錠までは保証しないmetaも適切。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000512",
+          "reviewed_hash": "13abc56ce72f87d3712185b34a2aa1d938cba3f23461db3f463e205e2a5054c9",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A/Dは今の困難の強調と既知の帰宅予定を保ち、具体的に鍵を持つ等は保証しない。B恒久不帰宅/C鍵ありを創作.25。短いAにも必要な条件は残る。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000512",
+          "reviewed_hash": "64c92d415a7651122066ba4d7fda79b92e28628db06e3bf98cd95e461b5a3c32",
+          "judgment": "accept",
+          "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。A/D現在の困難の強調を受け将来予定を消さず1。B帰宅予定消失/C入る希望なしは未提示の中心状態へ変更.25。帰宅後の必入室を保証していない。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000513",
+      "reviewed_hash": "5fe4623831728c8bff63ce142a35d9302191cc69ea5bbe41adaf00c037e93cf4",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。D在席中の否定へ戻す1。A全担当時間へ拡大/B交代後存在/C在席中まで未知はそれぞれ観測範囲を誤る.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000513",
+          "reviewed_hash": "757bd73151221e31b4ce07628327f7e90daa844f8b7226aca151a45882c0cab6",
+          "judgment": "revise",
+          "basis": "Dは元の観測時間の限定をそのまま戻す正答。A全日拡張/B未観測区間で存在/C記憶不確かを創作は.25。元の正答が全文で提示され最終依頼も範囲限定を明示し、52より40の直接的訂正が適切。",
+          "issues": [
+            "解答となる範囲の限定が原文と依頼の両方に明示。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 40
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "正しい元の観測範囲が全文で示され、最終依頼もその範囲へ戻すと明示する。未確認区間の有無を補わず、直接的な限定の復元を行う。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000513",
+          "reviewed_hash": "82f122d37ae8c41d23b37ead21d7e1d07d454de128b0325b7a20e047fd2dcb57",
+          "judgment": "accept",
+          "basis": "修正後全入力・四候補・配点理由・全現在metaを独立全文再読。元の在席中の範囲を直接戻す40の難度と実際の支援根拠への修正が整合。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000514",
+      "reviewed_hash": "c98f2fef47a8d3990e6d06be4bab98b61fe0b80a0be8a567a16d5a4d2470fb24",
+      "judgment": "accept",
+      "basis": "Bの一案確認とDの二択確認はどちらも未確定の復帰先だけを聞ける。写真を維持する条件の再質問を必要にせず1。A全体差戻し/C対象反転は.25。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000515",
+      "reviewed_hash": "35a054687aff2a77c884418d813313ba99a1df9f99fbb27c058ed72cc3dfcd57",
+      "judgment": "accept",
+      "basis": "第二巡round15の全入力/候補/採点理由/全current metaを独立全文再読。A対象の反論非発話のみを述べ1。B反論実行/C会議中全面無発言/D同意と意見変更は各主な発話/態度を創作.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000515",
+          "reviewed_hash": "8776479b910c9fd5c4e77e5671f29c18125bfd24f15dbad7752f8d2f3d828199",
+          "judgment": "accept",
+          "basis": "Aは特定反論の非実行だけを保持し、B反論成功/C会議全無言/D内心全面変化は過剰で.25。範囲を保つ慣用句説明として40妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000515",
+          "reviewed_hash": "87c432238524738fadc30f2356a35d9e7e556f0f79e6865af53f0c1056913f99",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aはその反論の非発話だけを述べ十分。B反論実行と成功/C全会議無言/D全内心変更は対象を拡張する中心誤り.25。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 10,
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "c3a4ba692baab955684f78d42ad5e0abd10632dae7e897599ea13e5d909ce894",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

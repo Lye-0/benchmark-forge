@@ -113,8 +113,8 @@
     "audit_st_a": {
       "type": "single_turn",
       "id_start": 801,
-      "id_end": 1400,
-      "count": 600,
+      "id_end": 1300,
+      "count": 525,
       "category_aims": {
         "daily_conversation": 106,
         "intent_understanding": 76,
@@ -129,13 +129,20 @@
         "explanation": 26,
         "idioms_and_figurative_language": 40
       },
-      "peer_reviewer": "audit_st_b"
+      "peer_reviewer": "audit_st_b",
+      "category_aims_note": "Original numerical aims were for600; root now authors the reserved final100 independently. Aggregate ST category aims remain unchanged; do not force categories.",
+      "additional_id_ranges": [
+        [
+          1376,
+          1400
+        ]
+      ]
     },
     "audit_st_b": {
       "type": "single_turn",
       "id_start": 1401,
-      "id_end": 2000,
-      "count": 600,
+      "id_end": 1900,
+      "count": 525,
       "category_aims": {
         "daily_conversation": 106,
         "intent_understanding": 76,
@@ -150,7 +157,14 @@
         "explanation": 26,
         "idioms_and_figurative_language": 40
       },
-      "peer_reviewer": "audit_st_a"
+      "peer_reviewer": "audit_st_a",
+      "category_aims_note": "Original numerical aims were for600; root now authors the reserved final100 independently. Aggregate ST category aims remain unchanged; do not force categories.",
+      "additional_id_ranges": [
+        [
+          1976,
+          2000
+        ]
+      ]
     },
     "audit_mt": {
       "type": "multi_turn",
@@ -218,8 +232,8 @@
     "audit_rs": {
       "type": "response_selection",
       "id_start": 301,
-      "id_end": 750,
-      "count": 450,
+      "id_end": 660,
+      "count": 355,
       "category_aims": {
         "daily_conversation": 65,
         "intent_understanding": 45,
@@ -234,7 +248,300 @@
         "explanation": 26,
         "idioms_and_figurative_language": 15
       },
-      "peer_reviewer": "audit_mp"
+      "peer_reviewer": "audit_mp",
+      "id_ranges": [
+        [
+          301,
+          560
+        ],
+        [
+          566,
+          660
+        ]
+      ],
+      "excluded_pilot_range": [
+        561,
+        565
+      ]
+    },
+    "root_st_a": {
+      "type": "single_turn",
+      "id_start": 1301,
+      "id_end": 1360,
+      "count": 60,
+      "creator": "root (AI)",
+      "model": "root model identifier not exposed",
+      "peer_reviewer": "audit_st_b"
+    },
+    "root_st_b": {
+      "type": "single_turn",
+      "id_start": 1901,
+      "id_end": 1950,
+      "count": 50,
+      "creator": "root (AI)",
+      "model": "root model identifier not exposed",
+      "peer_reviewer": "audit_st_a"
+    },
+    "audit_st_b_rs_pilot": {
+      "type": "response_selection",
+      "id_start": 561,
+      "id_end": 565,
+      "count": 5,
+      "creator": "audit_st_b RS pilot",
+      "model": "GPT-6-astra (medium)",
+      "peer_reviewer": "audit_mp",
+      "purpose": "Small fresh-author design pilot for the unresolved85 surface shortcut; not permission to mass-author or pass the C gate."
+    },
+    "audit_st_a_tail": {
+      "type": "single_turn",
+      "id_start": 1951,
+      "id_end": 1975,
+      "count": 25,
+      "peer_reviewer": "audit_st_b"
+    },
+    "audit_st_b_tail": {
+      "type": "single_turn",
+      "id_start": 1361,
+      "id_end": 1375,
+      "count": 15,
+      "peer_reviewer": "audit_st_a"
+    },
+    "audit_st_a_rs_tail": {
+      "type": "response_selection",
+      "id_start": 661,
+      "id_end": 705,
+      "count": 45,
+      "peer_reviewer": "audit_mp",
+      "start_condition": "After ST tail25 and same-format ST triage; explicit root start notification; same five-case meaning/surface review gate."
+    },
+    "audit_st_b_rs_tail": {
+      "type": "response_selection",
+      "id_start": 706,
+      "id_end": 750,
+      "count": 45,
+      "peer_reviewer": "audit_mp",
+      "start_condition": "Cross-format100 full comparisons and known individual defects independently reread; same five-case meaning/surface review gate."
     }
-  }
+  },
+  "assignment_revisions": [
+    {
+      "reason": "Root joins individual ST authoring while other six agents continue authorship and independent review. Unstarted tail ranges only; no overlap, no change to total target.",
+      "prior_ST_assignments": {
+        "audit_st_a": {
+          "type": "single_turn",
+          "id_start": 801,
+          "id_end": 1400,
+          "count": 600,
+          "category_aims": {
+            "daily_conversation": 106,
+            "intent_understanding": 76,
+            "context_understanding": 30,
+            "emotional_understanding": 80,
+            "politeness": 50,
+            "colloquial_language": 57,
+            "ambiguity": 37,
+            "ellipsis": 32,
+            "pragmatic_understanding": 34,
+            "correction_and_disagreement": 32,
+            "explanation": 26,
+            "idioms_and_figurative_language": 40
+          },
+          "peer_reviewer": "audit_st_b"
+        },
+        "audit_st_b": {
+          "type": "single_turn",
+          "id_start": 1401,
+          "id_end": 2000,
+          "count": 600,
+          "category_aims": {
+            "daily_conversation": 106,
+            "intent_understanding": 76,
+            "context_understanding": 29,
+            "emotional_understanding": 80,
+            "politeness": 51,
+            "colloquial_language": 56,
+            "ambiguity": 36,
+            "ellipsis": 33,
+            "pragmatic_understanding": 34,
+            "correction_and_disagreement": 33,
+            "explanation": 26,
+            "idioms_and_figurative_language": 40
+          },
+          "peer_reviewer": "audit_st_a"
+        }
+      },
+      "root_model_note": "Exact root model identifier unavailable; never substitute peer GPT-6-astra identity."
+    },
+    {
+      "reason": "Balance C completion and keep root integration/quality coordination available: unstarted final25 of each root range returns to the same ST authors, independently reviewed by opposite peer. No authored IDs reassigned; total1200 unchanged.",
+      "prior_assignments": {
+        "audit_st_a": {
+          "type": "single_turn",
+          "id_start": 801,
+          "id_end": 1300,
+          "count": 500,
+          "category_aims": {
+            "daily_conversation": 106,
+            "intent_understanding": 76,
+            "context_understanding": 30,
+            "emotional_understanding": 80,
+            "politeness": 50,
+            "colloquial_language": 57,
+            "ambiguity": 37,
+            "ellipsis": 32,
+            "pragmatic_understanding": 34,
+            "correction_and_disagreement": 32,
+            "explanation": 26,
+            "idioms_and_figurative_language": 40
+          },
+          "peer_reviewer": "audit_st_b",
+          "category_aims_note": "Original numerical aims were for600; root now authors the reserved final100 independently. Aggregate ST category aims remain unchanged; do not force categories."
+        },
+        "audit_st_b": {
+          "type": "single_turn",
+          "id_start": 1401,
+          "id_end": 1900,
+          "count": 500,
+          "category_aims": {
+            "daily_conversation": 106,
+            "intent_understanding": 76,
+            "context_understanding": 29,
+            "emotional_understanding": 80,
+            "politeness": 51,
+            "colloquial_language": 56,
+            "ambiguity": 36,
+            "ellipsis": 33,
+            "pragmatic_understanding": 34,
+            "correction_and_disagreement": 33,
+            "explanation": 26,
+            "idioms_and_figurative_language": 40
+          },
+          "peer_reviewer": "audit_st_a",
+          "category_aims_note": "Original numerical aims were for600; root now authors the reserved final100 independently. Aggregate ST category aims remain unchanged; do not force categories."
+        },
+        "root_st_a": {
+          "type": "single_turn",
+          "id_start": 1301,
+          "id_end": 1400,
+          "count": 100,
+          "creator": "root (AI)",
+          "model": "root model identifier not exposed",
+          "peer_reviewer": "audit_st_b"
+        },
+        "root_st_b": {
+          "type": "single_turn",
+          "id_start": 1901,
+          "id_end": 2000,
+          "count": 100,
+          "creator": "root (AI)",
+          "model": "root model identifier not exposed",
+          "peer_reviewer": "audit_st_a"
+        }
+      },
+      "new_root_total": 150,
+      "each_ST_agent_total": 525
+    },
+    {
+      "reason": "After two fixed85 repairs, longest shortcut remains about25 percentage points above random. A fresh-author five-case pilot tests meaning-first candidate design while old85 remain under review; no mass authoring resumes yet.",
+      "prior_RS_assignment": {
+        "type": "response_selection",
+        "id_start": 301,
+        "id_end": 750,
+        "count": 450,
+        "category_aims": {
+          "daily_conversation": 65,
+          "intent_understanding": 45,
+          "context_understanding": 29,
+          "emotional_understanding": 44,
+          "politeness": 60,
+          "colloquial_language": 40,
+          "ambiguity": 30,
+          "ellipsis": 23,
+          "pragmatic_understanding": 45,
+          "correction_and_disagreement": 28,
+          "explanation": 26,
+          "idioms_and_figurative_language": 15
+        },
+        "peer_reviewer": "audit_mp"
+      },
+      "new_RS_owner_count": 445,
+      "fresh_author_pilot": 5,
+      "total_RS_C_unchanged": 450
+    },
+    {
+      "reason": "Only unstarted40 root IDs reassigned to completed ST authors to free root for quality integration. All existing110 root drafts retain truthful creator/model. Total1200 unchanged.",
+      "prior_root_assignments": {
+        "root_st_a": {
+          "type": "single_turn",
+          "id_start": 1301,
+          "id_end": 1375,
+          "count": 75,
+          "creator": "root (AI)",
+          "model": "root model identifier not exposed",
+          "peer_reviewer": "audit_st_b"
+        },
+        "root_st_b": {
+          "type": "single_turn",
+          "id_start": 1901,
+          "id_end": 1975,
+          "count": 75,
+          "creator": "root (AI)",
+          "model": "root model identifier not exposed",
+          "peer_reviewer": "audit_st_a"
+        }
+      },
+      "new_root_total": 110
+    },
+    {
+      "reason": "Only unstarted90 RS tail IDs transfer to finished ST author for meaningful parallel individual design. Primary RS owner remains355 plus pilot5 and transferred90 equals450. No old diagnostics relabeled.",
+      "prior_RS_assignment": {
+        "type": "response_selection",
+        "id_start": 301,
+        "id_end": 750,
+        "count": 445,
+        "category_aims": {
+          "daily_conversation": 65,
+          "intent_understanding": 45,
+          "context_understanding": 29,
+          "emotional_understanding": 44,
+          "politeness": 60,
+          "colloquial_language": 40,
+          "ambiguity": 30,
+          "ellipsis": 23,
+          "pragmatic_understanding": 45,
+          "correction_and_disagreement": 28,
+          "explanation": 26,
+          "idioms_and_figurative_language": 15
+        },
+        "peer_reviewer": "audit_mp",
+        "id_ranges": [
+          [
+            301,
+            560
+          ],
+          [
+            566,
+            750
+          ]
+        ],
+        "excluded_pilot_range": [
+          561,
+          565
+        ]
+      }
+    },
+    {
+      "reason": "Only unstarted45RS tail IDs transfer to second finished ST author after cross100 triage to balance remaining authorship. No existing authored/reviewed IDs or creator identities relabeled. TotalRS450 unchanged.",
+      "prior_RS_tail_assignment": {
+        "type": "response_selection",
+        "id_start": 661,
+        "id_end": 750,
+        "count": 90,
+        "peer_reviewer": "audit_mp",
+        "start_condition": "After ST tail25 and same-format ST triage; explicit root start notification; same five-case meaning/surface review gate."
+      }
+    }
+  ],
+  "closeout_source_prior_b_manifest_hash": "418b5df0540fa306ec0fcdd2ffd2b38c85d6a33a7d716940266269a6024241e9",
+  "closeout_source_c_manifest_hash": "354debf1f44f57bb7fd2bcdb6631a84e62ba3f9e25996d527fa96b0f052cab36"
 }

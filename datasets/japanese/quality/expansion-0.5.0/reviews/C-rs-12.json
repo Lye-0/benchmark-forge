@@ -1,0 +1,360 @@
+{
+  "batch_id": "C-rs-12",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All ten full inputs/options/scores/reasons/current metadata read. RS454 and B-MP275 full inputs, evaluation and metadata compared.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000496",
+      "reviewed_hash": "39e4217ba651f1bc00ca86e22a91b015ee5ba7d844f0fd6774f92e90b2d33aa7",
+      "judgment": "accept",
+      "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。B/Dは購入なしの満足を受け1、A不満/C満足否定は本人明示と逆.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000496",
+          "reviewed_hash": "f31b8c3d319da6de1466694eaa8c127b24689f87ead44cef9c013aaa91334645",
+          "judgment": "accept",
+          "basis": "本人の明示満足をB/Dが受け、未購入から失敗/義務を作るA/Cは.25。気分への応答に商品獲得を条件にしない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000496",
+          "reviewed_hash": "c8f8cad4a336adfed7bb3feff1eed49934647ca52d47849edae5515ab368dc35",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。B/Dは購入なしでも見る満足を受け、A失敗感/C購買義務の非難は.25。短い反映で本人の満足を十分保持。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000497",
+      "reviewed_hash": "a1c91a0fcd6c6901fe3a4fe30fd441ab76f5a1bb2de114e126d281725c3beca3",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。静的本文コピーの条件を保持し、全候補とも現在の二媒体の状態を述べる同じ粒度へ。B訂正サイトと旧メール1、A/C各一媒体の正しい状態.5、D両逆0は二つの明示質問に対する独立部分として公平。対応提案や閲覧予測の付加を正答条件にせず32の支援と整合。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-rs-000454",
+        "compared_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+        "current_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+        "judgment": "substantive_duplicate_requires_redesign",
+        "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000497",
+          "reviewed_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+          "judgment": "revise",
+          "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。",
+          "issues": [
+            "既存の具体的な言語解釈/場面/採点核が近い。Cの当該項目を別目的へ全面置換し独立再読する。"
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000454",
+            "compared_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+            "current_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。"
+          },
+          "proposed_field_fixes": [
+            {
+              "field": "record_and_authoring",
+              "proposed": "別の発話/場面だけでなく別の推論目的へ全面再設計。旧全文とhashを履歴保持。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000497",
+          "reviewed_hash": "0951366fa16937307aa7689572dfa254a7380cec6226bc29daa80ef4c2f3fb48",
+          "judgment": "accept",
+          "basis": "全面置換後全入力・四候補・配点理由・全現在metaを独立全文再読。サイト訂正とメールの静的本文コピーの所在を分ける別目的。Bが更新範囲を保ち他候補は自動同期/原本未修正/受信者行動を創作。.25妥当。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000454",
+            "compared_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+            "current_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000497",
+          "reviewed_hash": "25bc9ecf75b91ecbd81627f6229f29576db9cbc9df67fe62286282a3b9113244",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは別媒体の旧文の訂正を述べ1。Dは絶対語を除いても受け手が気づく推測で訂正不要とする中心不足.25。A/C媒体更新の誤った連動も.25。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000454",
+            "compared_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+            "current_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000497",
+          "reviewed_hash": "f4e179d00b6992d966423a6b4bcb6c9f1677a1438f332a481007b4aa290ed06c",
+          "judgment": "accept",
+          "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。B静的コピーへの訂正を提案1、A送信本文連動/Cサイト未訂正/D参加者閲覧の保証は各中心の誤り.25。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-rs-000454",
+            "compared_hash": "9313cb93f12f7462c50f7386858df14a329eb40f9575644b40dfaab23650a4b8",
+            "current_hash": "8bc97ee28fd5f197202abcdfec697a8a57724b97c04dd072b97e46f66d98fba6",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "相対日を元の発信日に結び付け、転送日に自動更新しない判断はRS454と同核。添え書き編集の条件は付くが正答の主要判断は同じ基準の解決で、日付/題材の置換に近い。両全入力/候補/全metaを比較し再設計を要請。"
+          }
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000498",
+      "reviewed_hash": "0b30851b93079e6600f13dc15514463a18fe9e7a9d1f1cb479c866b99a64eb27",
+      "judgment": "accept",
+      "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。a/cは本人も多い基準と妹の更なる程度をともに保持して1。bは基準の性質を消すので.25、dは比較の両者と方向は保持するが具体倍率を捏造して.5。全候補が二者比較の説明で、正答に余分な留保を必須としない。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-mp-000275",
+        "compared_hash": "0d3c441a4dc232ccc1d2e92f7a04922444fea1e43207633842fd07519b19a684",
+        "current_hash": "c95fdef73b9beff4607d7fe0f601993121b139b13e9b5523480312eb278bd3d7",
+        "judgment": "substantive_duplicate_requires_redesign",
+        "basis": "B-MP275も両case/参照/全metaを比較。高級そうな店への気後れとして現代の敷居が高いを受け、段差や不義理の過去を作らない点が既存A/自己点検で明示される。RSは主に過去迷惑の否定へ問いを移すが同じ場面/語義/除外条件が重なり、再設計を推奨。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000498",
+          "reviewed_hash": "c95fdef73b9beff4607d7fe0f601993121b139b13e9b5523480312eb278bd3d7",
+          "judgment": "revise",
+          "basis": "B-MP275も両case/参照/全metaを比較。高級そうな店への気後れとして現代の敷居が高いを受け、段差や不義理の過去を作らない点が既存A/自己点検で明示される。RSは主に過去迷惑の否定へ問いを移すが同じ場面/語義/除外条件が重なり、再設計を推奨。",
+          "issues": [
+            "既存の具体的な言語解釈/場面/採点核が近い。Cの当該項目を別目的へ全面置換し独立再読する。"
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000275",
+            "compared_hash": "0d3c441a4dc232ccc1d2e92f7a04922444fea1e43207633842fd07519b19a684",
+            "current_hash": "c95fdef73b9beff4607d7fe0f601993121b139b13e9b5523480312eb278bd3d7",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "B-MP275も両case/参照/全metaを比較。高級そうな店への気後れとして現代の敷居が高いを受け、段差や不義理の過去を作らない点が既存A/自己点検で明示される。RSは主に過去迷惑の否定へ問いを移すが同じ場面/語義/除外条件が重なり、再設計を推奨。"
+          },
+          "proposed_field_fixes": [
+            {
+              "field": "record_and_authoring",
+              "proposed": "別の発話/場面だけでなく別の推論目的へ全面再設計。旧全文とhashを履歴保持。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000498",
+          "reviewed_hash": "60ff4dfc12e8b3728a2272f8c7d2dc189a987d41e52c382da72989699f8bc34c",
+          "judgment": "accept",
+          "basis": "全面置換後全入力・四候補・配点理由・全現在metaを独立全文再読。基準側も忘れ物が多いことと妹の追加程度をA/Cが保持する。Dは両者の多さと方向を保つが正確な二倍と測定を作り.5の明確な不足、Bは基準側の性質を消す.25。旧敷居用法の核から別課題。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000275",
+            "compared_hash": "0d3c441a4dc232ccc1d2e92f7a04922444fea1e43207633842fd07519b19a684",
+            "current_hash": "c95fdef73b9beff4607d7fe0f601993121b139b13e9b5523480312eb278bd3d7",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "B-MP275も両case/参照/全metaを比較。高級そうな店への気後れとして現代の敷居が高いを受け、段差や不義理の過去を作らない点が既存A/自己点検で明示される。RSは主に過去迷惑の否定へ問いを移すが同じ場面/語義/除外条件が重なり、再設計を推奨。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000498",
+          "reviewed_hash": "3c4eda8319d2747842abc29bacf192aa5b340c7d36273942a0b2abc95b221897",
+          "judgment": "accept",
+          "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。A/C両者多い＋妹さらに多いを保ち1。B妹限定.25、D比較方向を保持し二倍だけ創作するため.5は妥当。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-mp-000275",
+            "compared_hash": "0d3c441a4dc232ccc1d2e92f7a04922444fea1e43207633842fd07519b19a684",
+            "current_hash": "c95fdef73b9beff4607d7fe0f601993121b139b13e9b5523480312eb278bd3d7",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "B-MP275も両case/参照/全metaを比較。高級そうな店への気後れとして現代の敷居が高いを受け、段差や不義理の過去を作らない点が既存A/自己点検で明示される。RSは主に過去迷惑の否定へ問いを移すが同じ場面/語義/除外条件が重なり、再設計を推奨。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000499",
+      "reviewed_hash": "5412cd5020f53a88be912a41a0348908280b2be67cd9c85cd9eb645aa0081737",
+      "judgment": "accept",
+      "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。B公開記号と案内目的を一致させ1、A赤を順路へ取り違え/C順路未決定/D風向兼用創作は.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000499",
+          "reviewed_hash": "19dffa77885a3bd7a950248f7e3ad131da3d61ba5922767a0e1fbcf66ff74eff",
+          "judgment": "accept",
+          "basis": "定義と順路の目的をBが保持。Dは風向定義のみ保つが目的の順路へ保証を作る中心誤りで.25。A逆定義/C定義消去も.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000499",
+          "reviewed_hash": "dc67ac4db357098391a3380e8357105a0e742bd4703d793f04773946e7ce6de0",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは赤風向/青順路の対応を案内目的に合わせて一文で保持。A定義逆転/C赤無効/D起点同一から全経路同一の創作は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000500",
+      "reviewed_hash": "2403bd7607aed72e9b3d127168209e7171644ca6d39cbcb5a3732ed80debac9b",
+      "judgment": "accept",
+      "basis": "修正版の全入力/候補/配点理由/全current metaを独立全文再読。Bは撮影者分類という公開文脈に沿う自然な主読みの採用として1へ適正化。A/Dの任意確認も1、Cの被写体への固定は.25。確認必須という隠れ条件を採点/目的/難度根拠から除いたことを確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000500",
+          "reviewed_hash": "a07037aadd6f347d04789efa34ccf87fad6bc84a9fbcc2782f04ae7e71c4e120",
+          "judgment": "accept",
+          "basis": "撮影者で分類中という主読みをA/Dが認め、別の属格の意味を不当に全排除しない。B/Cは逆方向の唯一解で.25。確認のみを唯一正解にせずAの判断も1。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000500",
+          "reviewed_hash": "47dc582dfe8a95f2dd234b59883a86944f877d8dd9b245cff18ba9a9d297e780",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A文脈主読みと留保/D短い主読み確認は双方1。Dに全分類条件を復唱させる必要はない。B/C文法だけの唯一化は.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000500",
+          "reviewed_hash": "1ff9bbfbe7ae3d2ae63520f1760de61b1295f9a182d11e33d6188ac4a32a7db8",
+          "judgment": "revise",
+          "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。A主読みと留保/D短い確認は1。新Bは明示文脈で主読みを採って分類する妥当な助言とも自然に読め、唯一文法固定とする.25は狭い。Cは被写体に固定し.25。",
+          "issues": [
+            "新Bは撮影者分類という公開文脈の主読みを採る自然な助言として1を許容すべき。確認だけを正答条件とせず、現在のBを1にするか実際に誤った候補へ再設計。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000501",
+      "reviewed_hash": "7c0d9095dcc0c1caeed8ad42160ca43b4b919e3c72b9589991c726724c68a7f6",
+      "judgment": "accept",
+      "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。C/D過剰水量の抑制を保つ同程度の丁寧文で1、A行為全面禁止/B無制限化は.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000501",
+          "reviewed_hash": "d4a9de4d4b39ae5b9550de8b39a03edbca29f13d5033358f8324b670a88cda53",
+          "judgment": "accept",
+          "basis": "C/Dは過量の抑制を保持し口調を変える。A全禁止/B無制限許可は中心の作用域を誤り.25。作物ごとの量を知らず答えられる。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000502",
+      "reviewed_hash": "0552e5c9bea700592e6561aa4557994bfb36adfd8489c062abedb8b88d6bc98b",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。全候補が謝意を向ける同じ会話行為となり、B原稿読書への礼/D読書と感想への礼を双方満点。A読んだ対象を感想へ/C送り手を知人へ変える主対象・方向の誤り.25。単なるありがとうの有無や敬語量で選ぶ型を解消。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000502",
+          "reviewed_hash": "90c8f6039daad6aae908bcf87355a9dab4ff6be89956c4b188f8a8ca761c5b55",
+          "judgment": "accept",
+          "basis": "B/Dは実施済みの読書/感想への礼として自然。A締切違反/C本人の遅延謝罪は未提示の事実と目的変更で.25。丁寧さだけの判定ではない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000502",
+          "reviewed_hash": "2b71677b8edf1e7a9a3462a0c99e771b39a4eee942b3d1561c7bac633a8b5ea0",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは読んだ行為へ直接礼、D感想にも触れる自然な別案でともに1。A締切違反/C本人の遅れの謝罪は.25。時間を割いての語自体を必須にしない。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000503",
+      "reviewed_hash": "80e3b33ee4feecb3eeac0c987f86db3db5bc8dfa0ccf39702dcce986d47617d8",
+      "judgment": "accept",
+      "basis": "全公開入力/四候補/全点数理由/current metaを再読。B/Cにも原文由来の軽口を自然に保持し、笑の有無の正答専用手掛かりを解消。a/dは発見済みの驚き、bは返信停止要求、cは探索中の待機要求なので1/.25の差は意味から支持。新たな事実/意味問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000503",
+          "reviewed_hash": "d8752488303802273965273a8b9c81b9eebd9196d65c98b645e2d59620925727",
+          "judgment": "accept",
+          "basis": "A/Dは発見後の間投的待ってを自然に説明し、待機要求が絶対ないとは言い切らない。B絶対待機/C未発見へ反転は.25。旧冗談への応答是非から談話標識の用法へ異なる目的。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000503",
+          "reviewed_hash": "ae6ebfed568e3df62bcfa76ad57f6ecc3fd7c058e6c167049c061005898d3126",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A/Dは発見への間投的驚きを自然に読む。B継続許可待ち/C未発見待機は後続の財布発見と口語機能を外し.25。Dの言換えも意味を保つ。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000503",
+          "reviewed_hash": "49dd24de968b7990e8eeb99a445bd9366b999df9f07d3c09838c83e91469eb6e",
+          "judgment": "accept",
+          "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。A/Dは発見への驚きの口語的主読み1。B返信待機/C未発見待機は中心発話機能/既発見状態を外して.25。Bに強い絶対語はなくても、質問された返信停止に肯定で答えるため主目的は外れる。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000503",
+          "reviewed_hash": "a2ff2e2bfa4fa3b4bd18c3ba53462966ec0919834cb300bd7a9ca8fb44e8c894",
+          "judgment": "revise",
+          "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。a/dは発見時の驚きという間投的な待ってを自然な全文言換えで保つ。bは返信停止、cは探索中の待機へ主要機能/時点を変えるので.25。ただa/dだけ笑を保持する局所表面手掛かりが残り、bにも原文由来の自然な笑を保持する改稿を提案。",
+          "issues": [
+            {
+              "field": "input.options[id=b].content",
+              "issue": "正答だけ笑を保持する調子の局所手掛かり。原文の笑を誤読側にも自然に保つ。",
+              "proposed_value": "ちょっと返事を待って。財布はずっとバッグに入ってた笑。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000504",
+      "reviewed_hash": "976bae2b41d35cd804dc015298c4bf4d37b2eb51dc73fba90bd6359b9ab7816e",
+      "judgment": "accept",
+      "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは開く前の四つ折りへの復帰という主読みを簡潔に保持。B新成形/C接着/D作業終了は別工程の創作.25。切れ目の情報に対象を自動変更しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000504",
+          "reviewed_hash": "5aa6e814332ece5e50ab1016573f239ab0b54fdab0d6143babea0e9b7b9f0539",
+          "judgment": "accept",
+          "basis": "Aは開く前の折り線を基準に復元し、切れ目の接着や工作終了へ対象を飛ばさない。B/C/Dは作業を別物へ変え.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000505",
+      "reviewed_hash": "5724a173427d2172a1b2d86bf4d006bf39ed30b282e896708883df3177ea7f04",
+      "judgment": "accept",
+      "basis": "第二巡round14全入力/候補/採点理由/全current metaを独立全文再読。D受付と本会状態を分け1、A逆転/B開催済/C既申込取消は.25。全経緯を長く説明する必要はない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000505",
+          "reviewed_hash": "bcd0d45303d71a695d6b7d3b9384a50aa3180669bed4569e2506142b1c606065",
+          "judgment": "accept",
+          "basis": "Dは受付手続の終了/催しの予定を保つ。A/B/Cは終了対象や予約状態を反転し.25。37は直接二文の理解として妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000505",
+          "reviewed_hash": "72ff42788ec0ba8545305e37cdd6b8dac23a018f80b4e5c85869a06ee264c8d1",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。D一文で受付終了と本催しの予定継続を保持。A/B/Cの中止・開催済み・既申込取消はいずれも.25。既申込の復唱不要。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": "Current final_records are authoritative; previous version decisions preserved. Semantic acceptance does not assert the fixed85 surface gate passes.",
+  "source_evidence_hash": "0d895d34fb37110d022284a6511a18ed0ffff33894edad5dd840e889eddf6e29",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

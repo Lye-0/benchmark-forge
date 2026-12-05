@@ -1,0 +1,58 @@
+{
+  "batch_id": "C-mt-b-39",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all histories, all reference answers/evaluation/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001271",
+      "reviewed_hash": "47e4164d64d9f5fae1d01fb10233c7c24f83a300535b4157889f0daffdce525d",
+      "judgment": "accept",
+      "basis": "17発言で番号の確認済みと代理依頼未確認を区別し、最終の電話案を実施済みとせず残条件を満たす方法として返す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001272",
+      "reviewed_hash": "068bc78252060404d6564184ae553bd5dea1baf4ad0f145937f53c5d0aafc583",
+      "judgment": "accept",
+      "basis": "内側の模様が食事途中に現れる発見を受け、完食後だけに限定せず具体の模様を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001273",
+      "reviewed_hash": "003eafef8a36758776d827f5773d14b98ce991366aa91658a95915d0184e81ca",
+      "judgment": "accept",
+      "basis": "修正後7発言・全参考/条件・metadataを再読。固定assistantは欠席を伝達済みという公開事実だけに限定され、理由も先に伝えたという補完が除去された。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001274",
+      "reviewed_hash": "cdb4298e479d1ed42bc59f8ed83e84d6d740be527febf8c8f9dc8ac525b26d08",
+      "judgment": "accept",
+      "basis": "息子の肩書から継承者を回復し、娘の留学を店からの退職へ変えない一文。留学/継承順も最後に確認済み。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001275",
+      "reviewed_hash": "9b2ed95a4a0d613e4fdef89f42e75ebad5dccca0b87d550ada673568da5a9be2",
+      "judgment": "accept",
+      "basis": "題材選びではなく課題条件のメモへ目的を切り替え、一つと出来事だけを一行へ出す。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001273",
+      "reviewed_hash": "d2632a86325fb131e36582bf0ae8e5f1660da3d7a763b7cf9cfe0f020213a23e",
+      "judgment": "revise",
+      "basis": "最終文案は家族用事による欠席を保ち気づかいへ礼を言う範囲で適切。ただ固定assistantの初手に未提示の理由伝達済みを補う。",
+      "issues": [
+        "固定assistant第2発言は理由も先生へ伝えたと断定するが、第1発言は本人がここで理由を説明しているだけ。欠席を伝えた事実だけを受ける形へ。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "37b84db13fae3a7e4cc6f9b9335d5996fc42b610b8379ba7a4d880baac8b1287",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

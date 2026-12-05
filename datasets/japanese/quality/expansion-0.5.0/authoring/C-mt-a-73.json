@@ -1,0 +1,34 @@
+{
+  "batch_id": "C-mt-a-73",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000974",
+      "authored_hash": "958ba8bc9eaa53c430d6293e76f0fd361e804acdf086fd9690f2144b40857f3f",
+      "topic": "鳥を撮れなかったを鳥の不在にしない散歩記録",
+      "purpose": "聞いたことと見たことと記録できたことを分ける",
+      "style": "自分の短い記録",
+      "relationship": "散歩で撮影を試みた人",
+      "structure": "撮れないの誤読→鳴声のみ→位置不明→種類と録音未確認→撮影なし→一文",
+      "difficulty_basis": "感覚ごとの情報は明示済みで、視覚や写真の不在を鳥自体の不在へ強めず一文化する。",
+      "author_self_check": "実際の鳥声同定や撮影画像の分析は求めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000975",
+      "authored_hash": "b82767bc93c17edcdf56992645225da2e26df7c71778c4c211b4856d04d98834",
+      "topic": "前より良いから前は悪いという推論への反論",
+      "purpose": "比較評価と以前の絶対評価を分ける",
+      "style": "短い平易な説明",
+      "relationship": "発表への感想の意味を考える人",
+      "structure": "改善の感想→前の悪さへの不安→絶対評価留保→友人の決めつけ→反論",
+      "difficulty_basis": "比較だけから評価の境界を決められないことは説明済み。実際の前の出来を作らず可能な反例で短く伝える。",
+      "author_self_check": "前もよかったという反例は可能性としてのみ示し、実際の発表評価へしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "3742a38fadbff298ddb1fa93c6aa1b5c03c4a08a7848424a4ea887badc131034",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

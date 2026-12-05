@@ -1,0 +1,61 @@
+{
+  "batch_id": "C-mt-b-07",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full histories, all references, evaluation fields and authoring metadata actually read;1103 corrected full record reread in07.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001101",
+      "reviewed_hash": "1f347538c05a01a3b73aff8ae989a4b329b890ed5bfe4929f34d2264a04c094d",
+      "judgment": "accept",
+      "basis": "作中の役の位置が基準という定義を、録音にした二幕へ適用。音源形式や実際の発声位置で舞台外とせず、鐘に重ねられない結論が妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001102",
+      "reviewed_hash": "15193c0bfde612ebaa6af9aef79cb9d50c1a0e3a61b3ec830991f18202dfab09",
+      "judgment": "accept",
+      "basis": "子どもに出す課題から大人が次回待つための自己メモへ対象が変わったことを保つ。今日の学習終了後に新たな時刻問題を出さない一行。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001103",
+      "reviewed_hash": "b657f683a200428fc601c81df061ab457eb65d25177f008f8a852a43dedf5ba3",
+      "judgment": "accept",
+      "basis": "修正後の全履歴・参考・条件・metadataを再読。作者の昔話と図の星を出所付きで一文化する参考は適切で、最終時点の解決済み内容を踏まえた難度64の理由も妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001104",
+      "reviewed_hash": "324b8981ef6c16844926b26136f1899256b7e015026bad99ac990d9f6a98209f",
+      "judgment": "accept",
+      "basis": "画面内の無人と現場全体の無人を分け、最終指定された朝と木の影だけで題を一つ出す。写真未提示の色や長さを補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001105",
+      "reviewed_hash": "8656603b51166299977721e75b430f391e19b969c0f38787618aa27e6aad8068",
+      "judgment": "accept",
+      "basis": "評価改善という観察を保ち、参加者差・図追加のため短縮単独の効果は未確定とする。逆方向の悪影響断定にも追従せず提案者の弁護へ変えない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001103",
+      "reviewed_hash": "35620ab001ebcd58389f3d4c36796039401c3b7ca221de2f9f107bc0b3e7054f",
+      "judgment": "revise",
+      "basis": "最後のuserと直前assistantが作者の話・図の星・絵に橋がないという必要区別を既に解いているため、81は最終生成負荷より過大。内容は適切で本文の難化ではなく再判定を求めた。",
+      "issues": [
+        {
+          "field": "target_difficulty / difficulty_basis",
+          "issue": "Rate burden at final generation after fixed assistant has resolved distinctions."
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "7e095f5bef1aa6e3d19e53234a0ba4a6547d995941596b38b696c8053b7aa427",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

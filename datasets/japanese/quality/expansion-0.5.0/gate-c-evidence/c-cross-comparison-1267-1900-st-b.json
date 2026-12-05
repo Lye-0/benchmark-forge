@@ -1,0 +1,36 @@
+{
+  "source_evidence": "reviews/c-cross-comparison-1267-1900-st-b.json",
+  "source_evidence_hash": "367c6b7b4eb39218722b0fef6c3209f5b22c0be5ed684d382198ab6ae24bb6cd",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_b (AI)",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "scope": "Each named current public record and metadata independently read",
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-st-001267",
+          "ja-conversation-mp-000438"
+        ],
+        "hashes": [
+          "a017604efbeb95f06ad4c207d6252c74722bdf0a1bd82641a5b7922aa52d3a1a",
+          "3561024a87827af6060f7f643b8de8de59bd416c8af52f9c3dec818f90629b98"
+        ],
+        "decision": "retain",
+        "basis": "MPは不確かな記憶の二つの同義表現を無記憶へ変えない語義判断。本STは記録者がうっすらをよくへ強めた内容を局所訂正し、記憶の存在を保持したまま鮮明さを戻す。共通する無記憶非断定は補助で、主な誤りの方向と求める修復操作は異なる。"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-001900",
+          "ja-conversation-mp-000487"
+        ],
+        "hashes": [
+          "b86ab2cc74b90483fbba52709f34d9499f710c4fb442b5f734e02987a710a072",
+          "8cac74184aaa0bbecbdd71afb3261e540da9d4619df352330fb09984075395ed"
+        ],
+        "decision": "retain pending independent peer",
+        "basis": "MPは同じ玄関でのします/しましたによる入場・退出時点の対照。本STは退出時点が既知で、子どもの邪魔という字義解釈に対して慣用挨拶の意味を平易に説明する。迷惑実体の有無と挨拶機能が主眼で、時点を答えるだけでは依頼を満たさない。"
+      }
+    ]
+  }
+}

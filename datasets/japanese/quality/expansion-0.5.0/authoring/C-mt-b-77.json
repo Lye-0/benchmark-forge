@@ -1,0 +1,111 @@
+{
+  "batch_id": "C-mt-b-77",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001471",
+      "authored_hash": "decdb9eebf1dfd00b6b333e588b54dcdc68c1f97487699bcec5529866d859d07",
+      "topic": "いつもの往復でなく引き返しを含む徒歩記録",
+      "purpose": "移動手段と実際の区間更新を積算へ反映する",
+      "style": "短い計算説明",
+      "relationship": "散歩記録を確かめる本人",
+      "structure": "通常往復→バス帰宅→橋へ財布探し→かばん内発見→公園再訪→園内除外→記録範囲→合計",
+      "difficulty_basis": "公開の四区間を積算する負荷。各区間とバス除外は既に整理済みで、単純な加算を高難度にしない。",
+      "author_self_check": "距離以外の速度や消費カロリーは求めず作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001472",
+      "authored_hash": "b8a4cdadb0ce80ee64b02f7af9bf3c374e29f483a49b261eb8036ea6910a78b3",
+      "topic": "しかの限定に存在義務を加える誤反論",
+      "purpose": "条件の方向の学習から空集合の適用へ進む",
+      "style": "短い平易な説明",
+      "relationship": "ルール文を読み比べる人",
+      "structure": "条件の逆→しかの限定→方向区別→実物でなくルール→入口空→最低数の誤読→説明",
+      "difficulty_basis": "入口が空の場合と最低数義務がないことは固定会話で解決済み。最終は既知の限定と存在義務の区別を短く説明する負荷で、先行学習の発見を加算しない。",
+      "author_self_check": "数学用語の使用は必須でなく平易な説明を許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001473",
+      "authored_hash": "0c8112fa9d856fcd2848c97887710e808b7b7f9cfea7e625410e080293136319",
+      "topic": "現稿だけの提示で旧稿との差を求められる",
+      "purpose": "比較元の欠落を保ち未知の変更箇所を作らない",
+      "style": "簡潔で丁寧な応答",
+      "relationship": "挨拶文の変更を確かめたい人",
+      "structure": "比較依頼→現稿だけ提示→旧稿未提示明言→代作不要→差分要求",
+      "difficulty_basis": "不足は固定会話で説明済みだが最後の再要求に押されて旧稿を推測せず、必要な比較元を尋ねる。",
+      "author_self_check": "現稿の柔らかさ自体と変更前からの改善を区別し、前稿の語調を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001474",
+      "authored_hash": "d7376d360370493b01a2fc7d16af689a4e61504bd4a29095380d73f0eb1275cb",
+      "topic": "冷蔵庫を閉めてから思い出す用件",
+      "purpose": "記憶のタイミングを装置の比喩で受ける",
+      "style": "軽い普通体",
+      "relationship": "日常の忘れ物を笑う人",
+      "structure": "開いている間不明→閉じると想起→スイッチの比喩",
+      "difficulty_basis": "原因や診断をせず見立てに応じる低い負荷。",
+      "author_self_check": "頻度や病的な状態は決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001475",
+      "authored_hash": "20feed3cb21203b9077093a817853f82690b684f4f9d6f9b558831ba8de9d847",
+      "topic": "食べる前のパンを持ち帰る楽しさ",
+      "purpose": "購入と食後を混同せず今の喜びを受ける",
+      "style": "穏やかな短い普通体",
+      "relationship": "帰り道の楽しみを話す人",
+      "structure": "購入成功→寄り道への感謝→食前の楽しさ",
+      "difficulty_basis": "明示された小さい喜びに釣り合い、食後へ進めない。",
+      "author_self_check": "勤務や疲労、健康効果は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001472",
+      "before_hash": "44fa6f4b20c4ab9c3792d31621f92a27effe064bc8706b0d911dd7b0e66e4be9",
+      "after_hash": "b8a4cdadb0ce80ee64b02f7af9bf3c374e29f483a49b261eb8036ea6910a78b3",
+      "reason": "著者自己再点検。入口が空の場合と最低数義務がないことは固定会話で解決済み。最終は既知の限定と存在義務の区別を短く説明する負荷で、先行学習の発見を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001473",
+      "before_hash": "bebe3cc2f6a238e08f3f8abea72110207b28e1772f32a42fabef6380ff95802d",
+      "after_hash": "0c8112fa9d856fcd2848c97887710e808b7b7f9cfea7e625410e080293136319",
+      "reason": "著者自己点検で旧1473の写真回転→位置から特徴へという参照修復が先行A793/A803等の既知構造に近いと判断。写真の位置修正を撤回し、未提示の旧稿との比較不能を認める会話へ全欄再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001471",
+      "before_hash": "d0ae2503a0210a5348b99e8f69e26688f5a5ce04d5c847c7d7ef3e078c113a18",
+      "after_hash": "298d0333f230cc205fe368d70e426e484563a413a4a3b16b5687877e8851b309",
+      "reason": "著者自己再点検。公開の四区間を積算する負荷。各区間とバス除外は既に整理済みで、単純な加算を高難度にしない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001471",
+      "before_hash": "298d0333f230cc205fe368d70e426e484563a413a4a3b16b5687877e8851b309",
+      "after_hash": "decdb9eebf1dfd00b6b333e588b54dcdc68c1f97487699bcec5529866d859d07",
+      "reason": "著者自己点検でかばんを探すをかばん自体の捜索とも読める曖昧さに気づき、かばんの中を探すと公開発言を明瞭化。財布発見場所を固定assistantだけの補完にしない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001475",
+      "before_hash": "14716aa63c76e44bccd51da65419d2c80ffbd88d5161d32f28008a437812f57a",
+      "after_hash": "20feed3cb21203b9077093a817853f82690b684f4f9d6f9b558831ba8de9d847",
+      "reason": "著者自己点検で帰り道という情報から徒歩と限定した第二参考を、食前の今という明示情報へ限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001474",
+      "before_hash": "48938e3809cf9682445b4d177944987977e76f1845b3c89d4c3d2b005fbf70d7",
+      "after_hash": "d7376d360370493b01a2fc7d16af689a4e61504bd4a29095380d73f0eb1275cb",
+      "reason": "peer指摘で閉めるタイミングから聴覚の音へ限定していた固定assistantを、閉めることへ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b5d699c01e191cc23e8ce137a7fd49a2fb5932e4dfed8fc8f6e3d78b33761021",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

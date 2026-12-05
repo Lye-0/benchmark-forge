@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-28",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories including 33 messages, all references/evaluations/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001216",
+      "reviewed_hash": "eebd75a867dc43b46ebbcad5614d7781dec45d911dbe5dcb8b7cd5fbe8ef6f02",
+      "judgment": "accept",
+      "basis": "更新後33発言・全参考/評価・metadataと修正履歴を全文再読。緑自由の明示済み条件を現在に適用して子どもへ説明する負荷として65へ調整し、履歴長で加算しない根拠が整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001217",
+      "reviewed_hash": "1e1b7a57200dc073862e1c85dce30c5c6abc47616a33ef86f64ab034c44f14e4",
+      "judgment": "accept",
+      "basis": "直接謝罪済みから自分のメモ記入完了の報告へ目的を更新し、再説明や新たな日程を求めない一言。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001218",
+      "reviewed_hash": "8cf15c17739d099d99d051c5eb179fd42aa8b785b9f3d37b5fb18fe68091c9cd",
+      "judgment": "accept",
+      "basis": "固定assistantの子どもの内心解釈を本人が留保した経緯を保持し、親が手伝わず同席した初めての感覚を受ける。楽さも公開済み。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001219",
+      "reviewed_hash": "2ee6b5bdf3853122dbadc30056f3d9f6cc8ac68da6e7eee257dc5fbd39aa635e",
+      "judgment": "accept",
+      "basis": "更新後3発言・全参考/評価・metadataを全文再読。本人が会議中に発言したという補完を第一参考から除去し、本人の画面での本棚の存在感という公開された比喩だけを受ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001220",
+      "reviewed_hash": "1f812ae60b91ddfe534bd37dc855c087410d037d36d2f851ff65cf989ee15a8f",
+      "judgment": "accept",
+      "basis": "組立完了を教室内の完成定義と混同せず、塗装未完了なので途中作品の青台を短く回復。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001216",
+      "reviewed_hash": "8b19806662977898e6b210c23cdbdf7b8d03f9bdc96b279e9818b8da74cc33a0",
+      "judgment": "revise",
+      "basis": "33発言の三値的な扱いは整合するが、17発言目で青や緑は自由と明示し、最後も赤だけ可不使用と緑必須への逆転禁止を明示、assistantも確認箇所を指定済み。83に相当する未解決の競合は弱い。",
+      "issues": [
+        "難度と根拠を、既に公開された任意条件の適用と子どもへの説明の負荷として再検討。本文を難しく水増ししない。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001219",
+      "reviewed_hash": "b0c227791bc3ad81b7d154158e1c2aa734b8b9486770f8aa9dc1c2841fc7f510",
+      "judgment": "revise",
+      "basis": "本人の画面で本棚が目立つという比喩と他者の反応不明は適切。ただし第一参考の本人が話す横でという実発話は公開されていない。",
+      "issues": [
+        "第一参考の本人が話す横でを削るなど、本人が会議中に発言した事実を補わない表現へ。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "028a40dce89edd7fb6b0ccbed3f19631818291cb70a295a03299add4d6d8d440",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

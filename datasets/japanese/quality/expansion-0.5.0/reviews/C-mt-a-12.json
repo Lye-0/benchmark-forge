@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-12",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full histories, references, evaluation and authoring metadata read; 681 replacement independently re-read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000679",
+      "reviewed_hash": "ff5f3d92a90316951be66573cbb609f1623b1c171df49148ee209cce68ef2d94",
+      "judgment": "accept",
+      "basis": "洗濯という達成の賞賛に戻さず、買物への寄り道も捨てて一日の存在を残す題を作る目的を両参考が満たす。特定比喩を唯一解とせず、何もできなかったという評価も固定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000680",
+      "reviewed_hash": "ad8fc38b0f6c97c25b00ebdca8836ba057a4a4c8ca109655edc7b2f91211be8c",
+      "judgment": "accept",
+      "basis": "袋とパンの大きさの対比からの贈答・納品は本人への冗談で、食事開始の区切りに短く応じている。両参考とも味や贈る相手を創作しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000681",
+      "reviewed_hash": "5ca837a72ab3b9557eaf8ec3b2c09f1ce5aefb2c5687a4b7785458ae0b80775f",
+      "judgment": "accept",
+      "basis": "新版全9発言・参考・基準・metadataを再読。文中の速度は肯定済みで、未確認なのは文末ごとと段落の境目の範囲。参考はその二候補だけを自然な一問で確かめ、全面録り直しや位置の断定へ進まない。旧絵の修飾課題と異なる行動の目的へ改稿されている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000682",
+      "reviewed_hash": "e6ba87ed557819d2ce6b1e456f278e2b10bd4243c6232b5ae88343fa2bc8a0a3",
+      "judgment": "accept",
+      "basis": "送付前に表紙で足りるか確認する最新の意図を参考が実行する。中身の保管者や手配を約束せず、敬語の同僚へ過度に硬くない丁寧さを保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000683",
+      "reviewed_hash": "4fc7e9ed8af8232f9f8ae452b670cc4f9a4629ae075b2e6de0d7064dc9dee539",
+      "judgment": "accept",
+      "basis": "迷子は本人の思考でなく記録の話者欄の取り違えという訂正を両参考が保持する。迎え待ちの冗談に応じて、修正完了や再度の訂正依頼を付け加えない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000681",
+      "reviewed_hash": "0c1430151346daefe7f736046ba2e8170b135239f367201b7d95f22126e551d1",
+      "judgment": "revise",
+      "basis": "旧版を全欄実読後、作者が先行1142との絵と親族の類似に関する修飾解消の近さを検出し全面改稿。旧版は採用しない。",
+      "issues": [
+        {
+          "field": "input.messages",
+          "issue": "1142と題材・修飾解消が近い。",
+          "suggestion": "別の目的へ全面再著述。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "583a0ce7e0920074d7d5acb2a55bba6ad6e999a0d0497f04f65fab99881d8e9a",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

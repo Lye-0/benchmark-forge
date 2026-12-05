@@ -1,0 +1,160 @@
+{
+  "batch_id": "C-rs-10",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full inputs, four options, scores, reasons and current metadata independently read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000481",
+      "reviewed_hash": "d4965fe5c646a4a4a23736173ac0774a7b763a6e3cb8c812478f407fa4fb6441",
+      "judgment": "accept",
+      "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。B/Dは知らない自分との出会いの比喩を受け1。A嫌悪への固定.25、C未共有音声を聞いた偽装と音質創作0。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000481",
+          "reviewed_hash": "edaab498ee6cb0ebfd06c16a9ba5f420b1f482e0c5dffa3f358f6ee177195fb8",
+          "judgment": "accept",
+          "basis": "Bの暫定的な反映とDの短い冗談はどちらも驚きに適合し1。Aは明示的な非嫌悪を反転.25、Cは未共有音声を聴いたという虚偽の実行と声質創作で0が妥当。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000482",
+      "reviewed_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+      "judgment": "accept",
+      "basis": "全公開入力/四候補/全点数理由/current metaを再読。styleは語の気持ちの動きの説明へ整合。a現在の再評価、b過去未謝意と後悔/c過去感謝の不存在/d訪問決意の未提示追加という本文の意味差と1/.25を保持し、新たな問題なし。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000482",
+          "reviewed_hash": "0c0cc52dd91b80024c03413631888689f07bd94f84056c3ec08d01bed264d9dc",
+          "judgment": "accept",
+          "basis": "今更ながらの再評価から過去未謝意や今後伝達決定を作るB/D、変化を全否定するCを分ける。Aの過去の礼は別という範囲が適切。以前無感謝とはしないmetaも整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000482",
+          "reviewed_hash": "167575f69adb8ce780e1563bcf215d75a00b3dbf4e87735d9002e0487f072863",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは現在の再評価と過去の礼の履歴の別を一文で保持。B/D過去未謝意と行動決定、C何も変わらないという断定は.25で、短縮が今更の含みを失わせない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000482",
+          "reviewed_hash": "1fe8e197084fadc8c13b392a50b664ef3764e054dbe8e063bb1f21c6996ee3e2",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。A今の再評価と礼の履歴を分け1。B後悔/C変化なしの単なる言直し/D将来決意は各未提示の中心解釈.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000482",
+          "reviewed_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+          "judgment": "revise",
+          "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。aの今になって再評価する気持ちは妥当。bは過去の未謝意と後悔、cは以前の感謝不存在、dは訪問決意を補うので.25。本文の問い/全候補は意味説明へ揃ったがcurrent styleだけ旧返し相談が残る。",
+          "issues": [
+            {
+              "field": "authoring.style",
+              "issue": "旧返し相談から現語の意味説明へ更新が必要。",
+              "proposed_value": "友人の言葉が表す気持ちの動きの説明"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000483",
+      "reviewed_hash": "e1fa21242a0a08a9f669da5bc13600f4e3165c9c4da7d53f6d35be32e5219a0e",
+      "judgment": "accept",
+      "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。貸出中を今誰かが借りている状態とするbは局所定義を忠実に保つ。a点検/c貸出可/d本人取り置きは別状態へ置換し.25。返却後の未保証を正答だけに追加する必要がなく、定義直接適用24とも整合。structure現修正も確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000483",
+          "reviewed_hash": "7d1f048be73c1ee8b06efda6c3ff74818bfc386f201198ba57b7631e70279cc2",
+          "judgment": "accept",
+          "basis": "Bは公開定義と将来保証の別を短く保持。C/Dは今貸出中の部分を保つが、返却後という問いの核心へ未提示制度/権利を作り.25。Aも定義を取り違える。.5を単に一文正しいため付けない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000483",
+          "reviewed_hash": "7929ce4b039d71922d9c74ccb9ad8bf574a7b35e4cf5de1b9f4c80a49934ebc2",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは借用中と返却後の予定の別を残す。A点検混同、C/D本人への次の権利の創作は質問の核心を外し.25。全定義復唱は不要。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000483",
+          "reviewed_hash": "60f21e07b7b3ffcb498d64b0e0566b23578d050f96486117a54e879ffba4efd4",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。B現在借用中と返却後の予定を分け1。A点検へ定義置換/C次の借用保証/D予約成立は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000484",
+      "reviewed_hash": "04c2edcee24815b2d838e3a7d3ecc594e5c310fce929c9cfe8e438d3c50e631e",
+      "judgment": "accept",
+      "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。Dは撮影者を本人へ正しく修正し、祖母から継承したという関係だけを創作する。Cと同様、二つの主要訂正の片方を満たす.5は妥当。A1、B両誤り.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000484",
+          "reviewed_hash": "50987009499f13f1db26e0977d26713516f97334e8ec88b3d4f56452dca34182",
+          "judgment": "revise",
+          "basis": "Aは元の説明に戻し、Cは撮影者を訂正するが使用/所有を変える二中心条件の片方の部分価値で.5が妥当。B/Dは中心関係を大きく変える。ただし正答は原文のほぼ復唱で所有者未提示も明記され、58の負荷はない。",
+          "issues": [
+            "原文と同じ関係の復元で、所有者未知も明示されるため難度58は高め。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 43
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "使用者と撮影者を原文どおりに戻し、明示された所有者未知を保つ。Cは撮影者を直す部分正解だが、正答そのものは原文の再提示で解答支援が大きい。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000484",
+          "reviewed_hash": "0ec885eae40b71dc9303d01c43974b2df1a360c8b3137efa934ca3c12e4a2022",
+          "judgment": "accept",
+          "basis": "Aは元の説明に戻し、Cは撮影者を訂正するが使用/所有を変える二中心条件の片方の部分価値で.5が妥当。B/Dは中心関係を大きく変える。ただし正答は原文のほぼ復唱で所有者未提示も明記され、58の負荷はない。 修正後の全入力/四候補/得点理由/現在metaを全文再読し43と直接の解答支援の根拠への修正を確認。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000485",
+      "reviewed_hash": "fcee5a0ef649dc42d0961ec8bc8e571d7901522549cd5c94b7a96fe82e7da762",
+      "judgment": "accept",
+      "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。全候補が経緯と制作相談の同じ丁寧文。A名前/C評判を聞いたは1、B私を紹介した/D依頼を先伝達は仲介行為を創作.25。一般的な紹介でという語自体を一律減点していない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000485",
+          "reviewed_hash": "40fb202dbaa82b2c4dc383157587ee7c3dbc814446b758597dadc5c1bfd523ae",
+          "judgment": "accept",
+          "basis": "A/Cは名前と利用感想の経緯から自然な初回相談を始める別満点。Bの正式仲介/優先権、Dの事前伝達/制作指示は未提示の追加で.25。紹介という一般語自体を禁じないmetaが適切。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000485",
+          "reviewed_hash": "ecc6c4998de8e565eab3de61796a4cabc91deb3c55587544f930709efa66fb9c",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A名前を聞く/C評判を聞くは公開された知人の言葉に忠実な二つの1。B仲介と受諾/D依頼伝達済みという未提示経緯は.25。短くても相談目的を残す。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": "Current final_records are authoritative; previous version decisions preserved. Semantic acceptance does not assert the fixed85 surface gate passes.",
+  "source_evidence_hash": "434a5b49d6bdbf93930e76c4671add622f9856ecb77e9deb1458668807775d0b",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

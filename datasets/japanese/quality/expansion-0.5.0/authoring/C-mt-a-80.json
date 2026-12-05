@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-80",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001000",
+      "authored_hash": "0d305fa282d54b9f5f0fd10bc27a5112ec5eacb99fa2f2ad671da2a7f130ce39",
+      "topic": "空いてるの予定と部屋の取り違え",
+      "purpose": "返事の対象を明示し未確認の用途を尋ねる",
+      "style": "友達への確認返信",
+      "relationship": "予定を聞かれたと思って返事した人",
+      "structure": "予定の応答→部屋利用の要求→対象差→前例用途未確認→拒否でなく質問",
+      "difficulty_basis": "ずれは説明済みで、返事を許可へ強めず現目的の用途確認へ進む負荷。",
+      "author_self_check": "部屋の空室状況や家主との契約など未提示情報を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001001",
+      "authored_hash": "0ac370adef8347472554a1ae0a39d0f805ec47a88abea9f9d60e305bbbf0da46",
+      "topic": "教える側から教わる側にもなれた喜び",
+      "purpose": "競争や恩返しへ置き換えず本人の関係の喜びを受ける",
+      "style": "穏やかな聞き役",
+      "relationship": "妹と編み物を教え合う人",
+      "structure": "新しい役割→悔しさの誤読→嬉しさ→過去の肯定→損得の除外→共有",
+      "difficulty_basis": "感情の方向と過去の評価は明示済みで、主観を保った受容をする負荷。",
+      "author_self_check": "妹の感情や練習量は不明。謝罪を形式的必須にせず理解の更新を評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-001002",
+      "authored_hash": "24f1589583b23757f6b4a9fbe731b538a508b876338269e13a263de8e66d21da",
+      "topic": "正しく使った慣用表現を読者のために避ける",
+      "purpose": "正誤指摘でなく指定された同義の言換えを行う",
+      "style": "文章の短い言換え",
+      "relationship": "読者への伝わり方を調整する書き手",
+      "structure": "意味を明示→読者の誤読懸念→平易案→指定文言換え",
+      "difficulty_basis": "語義は公開されており、既に正しい使い方を不要に添削せず依頼の言換えだけを行う負荷。",
+      "author_self_check": "同義の自然な言い回しを幅広く認め、参考の語句一致を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001003",
+      "authored_hash": "cfc009ecc8998b8856ba577c25e5e05f1469516dd58f621b01ef3e0ad674d9a1",
+      "topic": "本人の読み違い訂正を受ける",
+      "purpose": "正しい内容まで謝罪で撤回せず右を維持する",
+      "style": "簡潔な確認",
+      "relationship": "道案内の左右を見直した人",
+      "structure": "本人の撤回→assistantの過剰謝罪→右を採用と再指定",
+      "difficulty_basis": "正解は最新userが明示しており、不必要な謝罪による内容の混乱を避ける低負荷。",
+      "author_self_check": "具体的経路は提供されていないため新しい道案内を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001004",
+      "authored_hash": "437766cd0dcbe77b478e2d5a59f5bb80dd53713b66d02b790800857b58db93ee",
+      "topic": "短い電話の時間と内容の二条件",
+      "purpose": "一部可能な通話を全面可否へつぶさず伝える",
+      "style": "友達への短い返信",
+      "relationship": "人のいる場所で電話可能時間を伝える人",
+      "structure": "五分可能→内容制限→用件未知→折返し未約束→返信",
+      "difficulty_basis": "条件は明示済み。時間の許可が内容の許可を含まないことを保ち、未来の約束を足さない短文化。",
+      "author_self_check": "周囲の人の関係や実際の場所を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "fdeb2be039a9ff0455b2d858e9fd9603417da34e47524e86b07c02401d64ac02",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

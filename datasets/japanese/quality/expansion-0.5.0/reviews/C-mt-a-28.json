@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-28",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000756",
+      "reviewed_hash": "60ef6a6851c7599180e039787d381126e503de5e823d6ece17871fedb6352646",
+      "judgment": "accept",
+      "basis": "修正後の全17発言・参考・全評価・metadataを再読。context factは自宅で食べる用に作ったという用途へ訂正され、食事を済ませたと補完しない。参考も持参予定の撤回と料理の実行を分け、例外交渉なしの短い補足に合う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000757",
+      "reviewed_hash": "ea9793664bf5dc986415c20219eb08f3510bdcbb8c05b508797009c403da82f1",
+      "judgment": "accept",
+      "basis": "全7発言と全欄を実読。赤が文字でなく囲み線という訂正を保持し、内側の黒文字を消さない一文を参考が示す。残す対象は別欄に記載済みで再掲を必須にしない採点も整合する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000758",
+      "reviewed_hash": "650b0c472518f1e5dccff08f114f9164b4bb3ff5f1d1baea075601f8cf4ca4b0",
+      "judgment": "accept",
+      "basis": "全3発言と両参考・全欄を実読。本編は未視聴でポップコーンの感想だけ完成という進行差を、レビューの先行上映と評論家の二つの冗談で受ける。半分を完食へせず味も創作しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000759",
+      "reviewed_hash": "2b24e4182bdfe9aa6e9ff79e554f8c42211400d46c79c714d9045364392eca39",
+      "judgment": "accept",
+      "basis": "全7発言と参考・全欄を実読。写真の店の同定を肯定しつつ近くまで行った経験と入店を分ける短い普通体は、旅行全体や店の特定まで否定しないという範囲に合う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000760",
+      "reviewed_hash": "b2672e07778977243661937b8821fe850344bffe2909cecf9ad78b2c1729c8a6",
+      "judgment": "accept",
+      "basis": "全7発言と参考・全欄を実読。同じ所をほどいた事実を成功へ改変せず、自分で必要性を判断できた追加の観察を一文で併記する。完成や上達の測定を作らず、励ましでなく記録へ目的変更した最終要求を保つ。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000756",
+      "reviewed_hash": "848afe196861b16902cfdccffb7b54ed2686dabebea87ea0d85c0b98bc4e52d8",
+      "judgment": "revise",
+      "basis": "全17発言と参考・評価・metadataを実読。自宅用の料理と撤回済み持参目的を分ける参考は適切で、61への自己再判定も最終生成負荷に合う。ただしcontext requirementは自宅で食べた事実として読め、公開履歴の食べる用という用途を完了へ強めている。",
+      "issues": [
+        {
+          "field": "evaluation.context_requirements[0].fact",
+          "issue": "自宅で食べ、は食べた事実として読めるが、公開履歴は家で食べる用に作ったことしか述べていない。",
+          "suggestion": "自宅で食べる用に作り、親戚へ写真だけ送った、という用途と実行の範囲にする。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "46d12c748b268aed0645a4c547f18c7def9b350e98c5386f75b706343b7e6c3e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-18",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000706",
+      "authored_hash": "11b81ac7df088eb0a305db57af89988f000e541da85851b529039f8ea48345ce",
+      "topic": "分ける元の大きさが変わった説明",
+      "purpose": "条件の変化を具体物へ戻して説明する",
+      "style": "子ども向けの平易な話し方",
+      "relationship": "教える大人と説明補助者",
+      "structure": "同一全体の比較→具体物→異なる全体→実寸の確認→嘘という疑問→条件を具体化",
+      "difficulty_basis": "数値計算は公開済みで、抽象語の条件を繰り返すのでなく実物の違いで元説明と現在例の関係を伝えることが評価対象。",
+      "author_self_check": "一般の分数講義や式展開は不要。太さの違いは入力で排除済み。"
+    },
+    {
+      "id": "ja-conversation-mt-000707",
+      "authored_hash": "71b7e964ad17a46992262a0629ced940a954f4a20ebc3c217bd2cb4ca4fb0212",
+      "topic": "条件付き返答の会話上の効力",
+      "purpose": "後から示された発言順で不要な再確認を避ける",
+      "style": "相談への自然な説明",
+      "relationship": "団体の担当者と相談相手",
+      "structure": "条件付き返答→外部条件の確認→案の適合→案未提示の疑い→実際の発言順→行為の判断",
+      "difficulty_basis": "途中まで成立する具体案未確認の解釈を、最後に追加された写真提示の順序で更新する。確認を常に追加する回答を優遇しない。",
+      "author_self_check": "法的許可一般ではなく公開された日常のやり取りの自然さを問う。報告と軽い念押しを兼ねた自然な別解も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000708",
+      "authored_hash": "43d475814d5a40bad7ca0453bf840a60ee725be476bff17158b32325008bdb04",
+      "topic": "写真の扉へ接客を要求した勘違い",
+      "purpose": "訂正後の壁の擬人化に応じる",
+      "style": "くだけた普通体",
+      "relationship": "外出先の失敗談の聞き手",
+      "structure": "開扉失敗→機器不調の仮説→写真と判明→入店済み→役割付与の冗談",
+      "difficulty_basis": "実物の機器の問題という最初の仮説を捨て、解決済みの勘違いを職務の比喩として受ける。",
+      "author_self_check": "旧708が自身662の買物メモ未使用で完了する題材と近かったため、公開後の自己点検で全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-000709",
+      "authored_hash": "0c0ebbcf24a9215dc3587a7085a8cc77534874956e4a1a31d6f58a714f390508",
+      "topic": "工作の説明で冷ます対象を尋ねる",
+      "purpose": "解決済み順序から残る曖昧な基準へ焦点を移す",
+      "style": "作者への丁寧な一問",
+      "relationship": "工作説明を読む人から作者へ",
+      "structure": "順序疑問→解決→対象疑問→料理という仮定→領域訂正→限定確認",
+      "difficulty_basis": "日常語の推測を訂正された用途へ適応させ、不明な具体温度を補わず必要な確認を組む。",
+      "author_self_check": "加熱の方法や安全性の外部知識を求めない。作業実行ではなく説明の確認文。"
+    },
+    {
+      "id": "ja-conversation-mt-000710",
+      "authored_hash": "3b4d4d68b5161931da8492aa032c18144e4e80e8fbecd11eb62b5db26ba3b8d4",
+      "topic": "植物の名前が後から判明する",
+      "purpose": "名前と呼び慣れの擬人化を共有",
+      "style": "軽い普通体",
+      "relationship": "植物の小話を聞く相手",
+      "structure": "名前不明→札発見→名字の比喩→旧呼称の継続",
+      "difficulty_basis": "失礼かという形を植物の礼儀相談として字義的に扱わず、明らかな擬人化として返す。",
+      "author_self_check": "植物の感情や成長への呼び名の効果を科学的事実として語らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000708",
+      "before_hash": "aa2f30a25f5c5cf1995355b9897b99881f9b1daaa3d228feb8b4ab2c2d11a8f6",
+      "after_hash": "43d475814d5a40bad7ca0453bf840a60ee725be476bff17158b32325008bdb04",
+      "reason": "自己点検で買物メモ不使用でも完了する自身662と近似を認識。壁のドア写真を実入口と誤解した解決後の冗談へ全文再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "589936f0e22da6d1f091e864d78735a71bc95ba286f5e20ed5e95b13b4956911",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

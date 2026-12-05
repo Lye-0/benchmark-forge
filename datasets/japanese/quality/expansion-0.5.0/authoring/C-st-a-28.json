@@ -1,0 +1,122 @@
+{
+  "batch_id": "C-st-a-28",
+  "kind": "single_turn",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001291",
+      "authored_hash": "24b12d5944d9a9c2f47f8d51a0131109c0bf240ffafe8a573730003a4539a6d2",
+      "topic": "仮名の二つの読み",
+      "purpose": "文字体系と仮の名の同形語を文脈で分ける",
+      "style": "小説の注意書きの質問",
+      "relationship": "注意書きを読む人",
+      "structure": "同じ漢字に異なる語義と読みがある",
+      "difficulty_basis": "文脈と候補が明示された42。",
+      "author_self_check": "MP252全欄/meta比較hash7409fb33feef0b06d0f798142bef4a2bb94612ec5c5aaced9222486628b65b5f。そちらは伏せる操作と名の置換の包含差、本件はかな/かめいの同形異義で異なる判断。"
+    },
+    {
+      "id": "ja-conversation-st-001292",
+      "authored_hash": "0b7e9a7b5e48908036bb2caa9c05414545663167f40672e181991d40660c6d79",
+      "topic": "隠し味の隠すもの",
+      "purpose": "味の目立ち方と秘密保持を分ける",
+      "style": "語義の確認",
+      "relationship": "料理の言葉を読む人",
+      "structure": "隠すという字から対人上の秘密に飛躍しない",
+      "difficulty_basis": "候補を確認する36。",
+      "author_self_check": "隠し味の事前検索に同核なし。実際の食品や食べる相手の情報はない。"
+    },
+    {
+      "id": "ja-conversation-st-001293",
+      "authored_hash": "281072023275dd9be13b2a0fbfc505ed17c71bfb5f6d94617b071263f2c54770",
+      "topic": "耳寄りな話と内緒話",
+      "purpose": "有益さを秘密性と同一視しない",
+      "style": "理解後の軽い自己観察",
+      "relationship": "声を掛けられた人",
+      "structure": "耳という語を伝え方の小声に固定しない",
+      "difficulty_basis": "本人が主読みを解決した35。",
+      "author_self_check": "耳寄りの事前検索に同核なし。未提示の得になる具体内容を保証しない。"
+    },
+    {
+      "id": "ja-conversation-st-001294",
+      "authored_hash": "53f8ae38a41e85b83a92b7cff1a0f1ee7552c86060ea979d8c4d04ea6c36cf76",
+      "topic": "上下巻の冊数と作品数",
+      "purpose": "数える対象を分けて読了メモを修復",
+      "style": "具体的な訂正文案依頼",
+      "relationship": "読了メモを書く人",
+      "structure": "物理的な巻と作品の単位の相違",
+      "difficulty_basis": "数と単位は全明示の39。",
+      "author_self_check": "上下巻の事前検索に同核なし。一組の不定要素数とは異なり、明示された二単位の記録修復。"
+    },
+    {
+      "id": "ja-conversation-st-001295",
+      "authored_hash": "d7dc3fa3a688693a1609155e695e26f4df801dd699d2a57cd53192067e111ec4",
+      "topic": "さわりだけで望む箇所",
+      "purpose": "語の用法を裁くより聞きたい対象を確認",
+      "style": "依頼の解釈相談",
+      "relationship": "曲を聞かせてほしいと言われた人",
+      "structure": "慣用的な聴きどころと冒頭としての理解が競合",
+      "difficulty_basis": "冒頭と聴きどころの二候補、非難せず確認する目的が本人に全て明示されるため45へ再評価。語義の正誤判定より、候補を自然に確認する通常の文案。",
+      "author_self_check": "触りだけの事前検索に同核なし。正用の知識だけで自然な依頼の目的を否定しない。"
+    },
+    {
+      "id": "ja-conversation-st-001296",
+      "authored_hash": "5c08925f28e59cade8ad7016346e3117db8c6c8caa45a42ebe28259011d475ca",
+      "topic": "口が滑ったと真偽",
+      "purpose": "意図せぬ発言を真偽判定と分ける",
+      "style": "短い意味の問い",
+      "relationship": "他者の発言を聞いた人",
+      "structure": "発話管理の失敗と命題の真偽は別",
+      "difficulty_basis": "対照が明示された44。",
+      "author_self_check": "口が滑の事前検索に同核なし。口を滑らせた人の悪意や後悔の程度を補わない。"
+    },
+    {
+      "id": "ja-conversation-st-001297",
+      "authored_hash": "149325ef63e4b2de08d716fd5f626772d3ae4de6ba3b05d577b9e66c917f638f",
+      "topic": "心なしかの主観的な明るさ",
+      "purpose": "感覚の記述を客観的測定へ変えない",
+      "style": "日記表現の修復相談",
+      "relationship": "日記を書いた人",
+      "structure": "弱い知覚報告と状態変化の断定の差",
+      "difficulty_basis": "本人が差を説明する43。",
+      "author_self_check": "心なしかの事前検索に同核なし。部屋の物理状態を見たと装わない。"
+    },
+    {
+      "id": "ja-conversation-st-001298",
+      "authored_hash": "1577d6946691069cf3ee801e0fd3c41b31dc63131d6f09185583af61b963317c",
+      "topic": "本の推薦後の審査待ち感",
+      "purpose": "作品への反応を自己全体の評価から分ける",
+      "style": "気持ちを少し茶化す内省",
+      "relationship": "本を友人へすすめた人",
+      "structure": "個人的な好みの共有が自己評価待ちの感覚になる",
+      "difficulty_basis": "本人が比喩と区別を示す48。",
+      "author_self_check": "すすめた本の感想と審査待ちの主句検索に同核候補なし。実際の読了や返答の遅れは未提示。"
+    },
+    {
+      "id": "ja-conversation-st-001299",
+      "authored_hash": "63fe4da4b89f08adb4a42a3317f6e29e1bf2b02cfa738e11dea8cf81e64a0cf4",
+      "topic": "硬貨一枚の一人旅",
+      "purpose": "音の変化を孤独な旅の軽口として受ける",
+      "style": "短い日常の見立て",
+      "relationship": "財布を持つ人",
+      "structure": "小銭の数と音の印象を旅に重ねる",
+      "difficulty_basis": "明確な軽口18。",
+      "author_self_check": "百円玉の事前検索に同核なし。ぴったり支払えた達成報告とは目的が異なる。"
+    },
+    {
+      "id": "ja-conversation-st-001300",
+      "authored_hash": "983bf92df9f338f97675464b3e76ed1741c592c214321803588f8e4ed628e75e",
+      "topic": "晴れやかな顔と雨空",
+      "purpose": "人物の表情を天気予報にしてしまう軽口",
+      "style": "短い自己ツッコミ",
+      "relationship": "友人を迎えた人",
+      "structure": "比喩の明るさと実際の天候が食い違う",
+      "difficulty_basis": "見立ては本人に明示された24。",
+      "author_self_check": "晴れやかの事前検索に同核なし。内心の理由や屋外の様子を入力以上に補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4ad72c343a01a9a4613463792a0eae9b235222cc3e497c74536bc37c251c4d5b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

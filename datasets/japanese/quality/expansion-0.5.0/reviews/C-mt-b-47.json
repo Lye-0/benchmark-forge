@@ -1,0 +1,58 @@
+{
+  "batch_id": "C-mt-b-47",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories including17-message clock story, all references/evaluation/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001321",
+      "reviewed_hash": "3287ea5627577adf636d24b169ee089b8b4d5dd5bda211939d2c9878f450270a",
+      "judgment": "accept",
+      "basis": "修正後17発言・全参考/条件・metadataを再読。同時故障の可否不明を冒頭で明示し、表示差を実際の故障日時の違いの証拠としない参考へ整った。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001322",
+      "reviewed_hash": "01c0577a1d9d5ca59a26d235ded346359366ae1dc602c30eddc3d62a2a7e8c62",
+      "judgment": "accept",
+      "basis": "手土産は合意済みの前件として再開せず、これから道案内を送る導入だけを出す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001323",
+      "reviewed_hash": "c07a57a3bf8f159c246f89a4a6075aa1b3fa74b9303e92d69fae1f635cf7d2a6",
+      "judgment": "accept",
+      "basis": "昨日の資料読了と直前差し替え案未確認を二文程度で分け、責任追及や確認期限を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001324",
+      "reviewed_hash": "f2369d491c2573f798aee602aac9308e099e973abd2aabd22c77124f73b756a2",
+      "judgment": "accept",
+      "basis": "取り込み後の腕の感覚が外に残る比喩を受け、痛み否定を無視した診断や実物の取り残しへ変えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001325",
+      "reviewed_hash": "4cd4e4d25ca015705a2cbafb425f738c57fc54c6f2137ae5b6ee07bd61611e3e",
+      "judgment": "accept",
+      "basis": "章を変えず三章例題一の解説の再聴という当日末尾の行為を記し、解き直しや例題二へ進むことにしない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001321",
+      "reviewed_hash": "f9ebc0e4e9f14bb7c403b7b97d55a02c8e3f687aad6349cb7632866c0e91ffc7",
+      "judgment": "revise",
+      "basis": "17発言の表示時刻と故障の日時を分ける設計は適切。ただ唯一参考のいえ＋表示も違うが同時故障そのものを否定する読みになり得る。",
+      "issues": [
+        "参考の冒頭「いえ、止まっている時刻もそれぞれ違う」は、表示の違いを同時故障ではない証拠として読める。後の留保はあるが、主題の区別を守るため「同じ時に壊れたかどうかは分からない」「表示時刻は違う」を明示的に分離する文へ。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "135307e7a9521540855150832cf45428ed0eea4bc3d64e52ae08ae222ce77dd1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

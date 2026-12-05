@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-32",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000776",
+      "reviewed_hash": "f2c89fb9eada7d24435d66a302393112ea8073c234b5265c0c02f604a47b2f6d",
+      "judgment": "accept",
+      "basis": "全9発言と全欄を実読。影の公開定義は太陽に限定せず、本人の懐中電灯による反論は定義に整合する。参考は固定assistantの誤りを自分の説明として撤回し、本人が話題を変えたとの非難へしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000777",
+      "reviewed_hash": "5c7e439b92cc5f1059c7f507472e90d73e76a01aaff219c0405bdc8c27a46caf",
+      "judgment": "accept",
+      "basis": "全9発言と全欄を実読。手土産の選び直しでなく用意済みクラッカーの持参可否だけを尋ねる最終目的に参考が合う。家族の好みや共同飲食を勝手に決めず、本人の甘味嫌いの確認も繰り返さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000778",
+      "reviewed_hash": "e8c11b602dd0037604ae6f8a1ce324bea1f1c589559cce014e5e1d3e46009087",
+      "judgment": "accept",
+      "basis": "全7発言と全欄を実読。後ろの人名は録音担当であり話者でも会場管理者でもないという二つの訂正を、参考が担当行為まで明示して保つ。場名や録音人数の説明へ広げない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000779",
+      "reviewed_hash": "5764029ba6f95c97b9493c7b789ec8d1195327291e784a1390fcffaf92c4c64d",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全欄を実読。軽い接触で砂が流れ直した現象を時間の居眠りとして受ける両参考が適切。ひと声待ちは比喩の展開であり物理的な音声操作の事実主張にしていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000780",
+      "reviewed_hash": "2a93c38b77d78be7841b69e7f3dfa3459c0c8a2919f3b27b912f1835a4dd4477",
+      "judgment": "accept",
+      "basis": "修正後の全9発言・現参考・全評価・metadataを再読。訪問の約束を足す第二参考が除去され、土曜十時という受領確認だけの第一参考へ限定された。承諾の文脈を保ちつつ最後の出力範囲も満たす。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000780",
+      "reviewed_hash": "d0a2bd6fad8f5b70263d22f02615062fdb4442aae7dfdab7a71f83ee92f5fe17",
+      "judgment": "revise",
+      "basis": "全9発言・両参考・全欄を実読。後続の具体依頼で土曜の承諾が解決済みという採点は正しい。第一参考は受け取ったことだけの要求に合うが、第二参考の伺いますは訪問の約束を加えるため、受領確認のみという最後の範囲に厳密には合わない。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1]",
+          "issue": "最後は土曜十時と受け取ったことだけを希望するが、伺いますは訪問を約束する一歩を加えている。",
+          "suggestion": "第一参考だけにするか、日時の了解・受領確認に限る別案へ修正。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "0077d3ceae94f8dab4d516e3b8d2e9ca3beb910867f110786335905f9581883d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

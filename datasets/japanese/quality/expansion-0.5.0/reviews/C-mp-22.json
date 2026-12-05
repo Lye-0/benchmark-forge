@@ -1,0 +1,179 @@
+{
+  "batch_id": "C-mp-22",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 current complete cases, every reference and contrast and current metadata read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000576",
+      "reviewed_hash": "bb674a8d641de296a42ccc34b4716d88a8696da4058bcebafb3f0f3b8c89f497",
+      "judgment": "accept",
+      "basis": "やっとの待望ともうの既実現というニュアンス差を支持。両方への短いおかえりも適切で、応答に必ず副詞の言い換えを要求していない点を確認。疲労や予想外の早さを固定しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000577",
+      "reviewed_hash": "39689639f264f2ffa0551dd432c5630554b8770804b4b61346d5ab06c0034d1b",
+      "judgment": "accept",
+      "basis": "保持属性と調整属性の入替えによる編集方針を両全文で確認。熱意の弱化を推薦否定にせず、本文未提供のため編集したふりもせず38相当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000578",
+      "reviewed_hash": "e5bb53aba7c358b5ef5de513ec1f074199786f2e33091b1bc6f93969a0acb8ba",
+      "judgment": "accept",
+      "basis": "両全文・全参考・contrast/current meta再読。金曜夜の週末読みを採点にも認め、Aの不一致を必須にしない一方、Bの明示日との違いを保持。完成見込みを受取合意にしない判断は両方妥当。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000578",
+          "reviewed_hash": "3d243fe38c8e3876392d1a32bf87a6f1f3712aa7721f9c35f13a47ac96bdeae3",
+          "judgment": "revise",
+          "basis": "完成見込みと受取の合意は異なるという参考は妥当。ただ週末を金曜と絶対に不一致にするdifficulty_basisとAの条件固定は、金曜夜も含む自然な用法を狭める。selfcheckでは認める留保を採点側にも反映する必要がある。",
+          "issues": [
+            "selfcheckの留保と採点文の確定的な不一致が整合しない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[0].expected_intent/reference_answers, authoring.difficulty_basis",
+              "proposal": "週末に金曜夜を含む場合もあるため、Aを必ず日程不一致としない。通常の土日読みでは条件は変わらず、いずれも完成見込みは受取合意でないとする。",
+              "reason": "selfcheckの留保と採点文の確定的な不一致が整合しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000579",
+      "reviewed_hash": "429703083458005dbff3efee935798551beb04de45dfd687c6a7a3bec5aa1bd9",
+      "judgment": "accept",
+      "basis": "両全文と全meta再読。自然な慣用形ありがた迷惑になり、共通の反復申し出という場面は両評価に適合。受諾や実行済みを補わず、好意と困惑の差が保たれる。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000579",
+          "reviewed_hash": "c172446de495f97e158220c8ed47816aa21dc8746e3ad1a57bb4922cb94dc73e",
+          "judgment": "revise",
+          "basis": "親切に困る複合評価と好意的評価の差は成立するが、ありがたい迷惑は慣用形として不自然でありがた迷惑が普通。既実行の反復代返を申し出と呼ぶBも共通場面との接続が弱い。両側を同じ反復申し出にして対照を自然化したい。",
+          "issues": [
+            "慣用形の不自然さとBの申し出未提示。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input/evaluation/contrast",
+              "proposal": "Aは「ありがた迷惑」へ、共通場面は「代わりに返事をしようかと何度も言ってくれる知人」等、申し出が実際にある設定に自然化。",
+              "reason": "慣用形の不自然さとBの申し出未提示。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000580",
+      "reviewed_hash": "1980878604b29e13d3f48e10271514460e514d8eb56041256db2174fdcaab62e",
+      "judgment": "accept",
+      "basis": "皆の前での明示禁止範囲と二人のときも含める追加を両全文で確認。Aから私的積極許可も禁止も作らず、Bの指定範囲を保持する設計は妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000581",
+      "reviewed_hash": "82c1e99b898fff88bf9d7ec4fc03f3dae0fbb27c7c9db0eefba8836e5fc1059f",
+      "judgment": "accept",
+      "basis": "両全文と全参考/meta再読。Aを発言から決定確認できないとし、本人の現実の未決定を作らない。42の根拠も仮定/決定の明示に即している。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000581",
+          "reviewed_hash": "c4652fc29ba7d921278fb7158f997ea836f346b045abbe8d5555162892c15d5e",
+          "judgment": "revise",
+          "basis": "仮定の参加条件と決定報告という対照自体は妥当。A参考の決めたとは言っていないは正確だがexpectedの参加自体は未確定は本人の現実の決定状態まで断定するため修正が必要。55も直接的な決定表現から少し高め。",
+          "issues": [
+            "発言上の非確定を本人の決定状態へ強めない。",
+            "行くことにしたという決定が直接示される。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[0].expected_intent",
+              "proposal": "参加自体は未確定→この発言だけでは参加を決めたとは確認できない",
+              "reason": "発言上の非確定を本人の決定状態へ強めない。"
+            },
+            {
+              "field": "target_difficulty",
+              "proposal": 42,
+              "reason": "行くことにしたという決定が直接示される。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000582",
+      "reviewed_hash": "14f890edacba8c6d988de49b4b8600f3edf11127c7fe345ca6b92cbb4f5d6a7e",
+      "judgment": "accept",
+      "basis": "夜の今日はもうという文脈で両方疲労の比喩が自然。Aの文字どおりの電池切れも全排除せず、それでも故障とは別という評価でsameが成立。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000583",
+      "reviewed_hash": "0e465ade9dd11b081e54ae5cc66a3724417a8167cc505d49756f8743cede8bbb",
+      "judgment": "accept",
+      "basis": "新しくないから古めという日常的な含みを許容しつつ極端な年代を足さず、古くないのBから古いという逆転を区別する参考は公平。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000584",
+      "reviewed_hash": "f142c321c11a9239bd4de07694a867dfb1483dcc98108b0a7f6dcba62477b725",
+      "judgment": "accept",
+      "basis": "両全文・全参考/meta再読。時間条件とassistantの支援を明記する45へ整合。数的比較の意味と品質未知は正確に保たれる。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000584",
+          "reviewed_hash": "7c7382098e14823b5dc787b53db4fc460b253d9ed154255a2161a6db528d75af",
+          "judgment": "revise",
+          "basis": "15枚/同時間と15枚/倍時間の比較を全条件とともに確認。速度の方向を単純な生産量と混同せず、品質を作らない。assistantが時間を直接促しているため57より45程度が適切。",
+          "issues": [
+            "条件が直接明示されassistantも比較の時間基準を教えている。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 45,
+              "reason": "条件が直接明示されassistantも比較の時間基準を教えている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000585",
+      "reviewed_hash": "7b828a4e14b5507be57c062429fa407c89945bedb10c1bcf042958d29b45b6b9",
+      "judgment": "accept",
+      "basis": "全面置換後の両公開入力・全参考・対照・現metadataを全文再読。白羽の矢が立つは選ぶ側の選定、候補に挙がるは候補段階で、この段階差をdifferentとして保持しながらどちらも本人承諾とは別とする。本人の返事を創作しない自然な慣用句理解として受入れ。旧比較先ST1535の全文比較をこの再読で実施したとは主張しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mp-000585",
+      "reviewed_hash": "ca0d89c3d29c8ccae4bdfc1cbfc245a3c1cc8b0c01a7c093d3f0bac5923b30c5",
+      "judgment": "accept",
+      "basis": "二の足はためらい、一歩は着手という異なる主報告。両方応募完了が未知というだけでsameにせず、断念も応募完了も過剰に補わない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "aa75b66e027fd1931956f118f5c9bd53232f1be114b6d19a30bab4624f459671",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

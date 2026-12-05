@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-49",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001331",
+      "authored_hash": "9ec4a3ab40a27347236c7ecadd474ef0d6fd77c19a30c25d5d0eede4780210f3",
+      "topic": "作業終了後も残る姉との訪問目的",
+      "purpose": "用事の一部終了を約束全体の取消しにしない",
+      "style": "姉への短い普通体",
+      "relationship": "引越しを手伝う予定だった妹または弟",
+      "structure": "作業終了→お茶の旧約束→気遣いの解釈→本人の目的→訪問意向",
+      "difficulty_basis": "作業と面会の二つの目的を分離し、間接表現の理由を補わず本人の意思を伝える。",
+      "author_self_check": "性別、移動手段、姉の本心は設定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001332",
+      "authored_hash": "fe5e363c506c7abcd83bc38a70e1042bfcef843f0ad03351b8cabeaa192c84c7",
+      "topic": "似た橋の印象から同じ場所へ飛躍した訂正",
+      "purpose": "観察の印象を残し事実判断だけ撤回する",
+      "style": "友人への二文程度の普通体",
+      "relationship": "写真展を一緒に見た人",
+      "structure": "場所の誤認→似た形→印象維持→訂正先→二文",
+      "difficulty_basis": "新情報で場所の断定を訂正しつつ、印象の同一性まで逆転させない。",
+      "author_self_check": "作品意図や実在する町は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001333",
+      "authored_hash": "e655f57d48e712d3293cef187df60d4e3459c5c5021a746223a7e16afda2a7cd",
+      "topic": "先に出しておくの省略された道具",
+      "purpose": "準備の対象と調理工程を分けて記録",
+      "style": "自分用の短いメモ",
+      "relationship": "友人宅でパンを焼く人",
+      "structure": "対象不明→材料と道具→後続のボウル→計量の時点→担当予定だけ",
+      "difficulty_basis": "直前の材料に引きずられず、後続で省略目的語を回復し未完了の予定を保つ。",
+      "author_self_check": "ボウルの材質やパンの種類は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001334",
+      "authored_hash": "eeeab3fd0d43390e1b364ca5866ed72098d829fc68125311d204c0b3371b603b",
+      "topic": "切手の姿勢で得意になる手紙",
+      "purpose": "小さな整いへの満足を軽い比喩で返す",
+      "style": "気軽な普通体",
+      "relationship": "投函前の小話の相手",
+      "structure": "切手の成功→小さな得意→文章と姿勢の対比",
+      "difficulty_basis": "得意の対象を文章内容や送付成功へずらさず、小さな作業の喜びを受ける。",
+      "author_self_check": "郵便の実行を代行しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001335",
+      "authored_hash": "ca74c5ca26957a4033d9806e9e894e0e916e53aafa906ede70b7ef350208feb6",
+      "topic": "同僚への置き場所だけの案内",
+      "purpose": "未経験を操作能力全体の不足へ広げない",
+      "style": "社内チャットの短い敬体",
+      "relationship": "新しい同僚に場所を案内する人",
+      "structure": "曖昧な場所→階層提示→操作説明不要→文体→リンクなし",
+      "difficulty_basis": "相手の不足情報の範囲に合わせ、丁寧さを不要な操作説明や謝罪の量に置き換えない。",
+      "author_self_check": "実ファイル探索やリンク作成を求める課題ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001335",
+      "before_hash": "27f9542405de62a00a156b0715963cd44d87d383cd8d2463a8de1ca527de620e",
+      "after_hash": "ca74c5ca26957a4033d9806e9e894e0e916e53aafa906ede70b7ef350208feb6",
+      "reason": "著者自己点検で明示された社内の短い敬体に対応するregister軸を追加。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "7484860d658b4545c88d04dfd6a46f4bd9c5d18b4f803a6b706314f0e2ffa664",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

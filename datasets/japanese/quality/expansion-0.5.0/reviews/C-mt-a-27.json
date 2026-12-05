@@ -1,0 +1,79 @@
+{
+  "batch_id": "C-mt-a-27",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000751",
+      "reviewed_hash": "8d0d5d409d8c6027291aa2862c849e905b8efb45dbb546c7091a323747492a9f",
+      "judgment": "accept",
+      "basis": "修正後の全9発言・両参考・全評価・metadataを再読。完成先出しから作業開始へ戻る範囲を保つ両参考は適切で、難度53とbasisは解決済みの方針を一文にする最終負荷へ修正されている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000752",
+      "reviewed_hash": "1376dca4b86fe5deff0cc3c1ef760d77d7023cdc2f79fa2e3fcf289b3d1f62a8",
+      "judgment": "accept",
+      "basis": "その場では平気だったが帰宅後に本人が話の大事さへ気づいた時間差を両参考が受ける。相手の無視や非難へ強めず、第二参考の戸惑いは断定でなく穏やかな確認としている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000753",
+      "reviewed_hash": "80575c7741762328b2fea111ff72610dac1bb4623fcabeec387967ef7a1096ef",
+      "judgment": "accept",
+      "basis": "だけにの限定対象は佐藤さんという受取人と文法的に解決済みで、残るのは紙かメールか。参考はその方法だけの丁寧な一問で、解決済み対象の再確認をしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000754",
+      "reviewed_hash": "a7e537f280ae4f97a5fcd086727446bb533fd3307f388cb783c4bf1e33f05e60",
+      "judgment": "accept",
+      "basis": "修正後の全3発言・両参考・全評価・metadataを再読。第二参考の風呂場とmetadataの入浴後が除去され、公開情報にない場所や時点を補わず形状の丸さを性格へ重ねた冗談に応じている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000755",
+      "reviewed_hash": "57dcf90d76bf6ec0d9913f80ba0ccd66a565ecc647577ae47dd68d54d817352b",
+      "judgment": "accept",
+      "basis": "教師の指示は聞いた人の名前だけで、聞いたのは本人。参考は実名を求めず情報の種類として本人の名前と答え、子どもの名や感想文を作らない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000751",
+      "reviewed_hash": "87176d4afd8a8c4d4e2c8a0d1ad321038da0424509e027e33abc85da923540a7",
+      "judgment": "revise",
+      "basis": "完成映像の先出しと実際の制作時系列を分け、作業部分は逆順でないことを両参考が保持する。内容は整合するが、最後のuserがさかのぼる転換句を明示し固定履歴も順序を解決済みなので72は最終生成の負荷に比べ高い。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "完成先出しから制作開始へ戻る方針は解決済みで最終userにも明示。72は一文の転換句作成の最終負荷として高い。",
+          "suggestion": "本文を難しくせず、既知の方針を自然な転換句へする負荷へ再判定。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000754",
+      "reviewed_hash": "b88d45d54df0b08e709c0429bf25f6999ca2002834dcdfbb13caae88350b90bf",
+      "judgment": "revise",
+      "basis": "石けんの角が丸くなる形状変化を性格の丸さへ重ねた擬人化に参考の方向は適切。ただし第二参考のお風呂場は公開履歴にない場所を限定しており、洗面所などの可能性を排除している。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[1] / authoring.relationship",
+          "issue": "石けんを使う場所や入浴後という時点は公開履歴にない。",
+          "suggestion": "お風呂場を削除し、metadataも場所や入浴を公開事実として扱わない。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "a728c9241c7881035e3888d2c97370dce066e9782d2a8b2a3e747343669abad9",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,79 @@
+{
+  "source_evidence": "reviews/C-rs-fixed85-sensitivity7-author.json",
+  "source_evidence_hash": "a1b2af0f652b0a6224e68550de68acd1e1b82b275abc3710bd635d8df00e9fd8",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "author": "audit_rs",
+    "model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "pilot_fullread": "C-rs-third-01 all5 current full public/evaluation/authoring fields read; no edits or canonical claim",
+    "scope": "fixed85 only; previous snapshots preserved",
+    "records": [
+      {
+        "id": "ja-conversation-rs-000477",
+        "before_hash": "6c388355d553607661f6ff8b71055554983cb8b1e2b77eecbb71ba2b4b35e7c3",
+        "current_hash": "70555f48d4e0b4f86b139dc2c6910b25ec136ebe4a802d71d21b14ba4d31d760",
+        "judgment": "revised_pending_peer",
+        "basis": "誤帰属への否定回答を要求する問いから、感想で捉えた変化を直接要約する依頼へ。四候補とも共同作業の場面・変化の主体・変化内容を持ち、正答だけに反論や留保を追加しない。",
+        "difficulty_before": 55,
+        "difficulty_after": 43
+      },
+      {
+        "id": "ja-conversation-rs-000482",
+        "before_hash": "1fe8e197084fadc8c13b392a50b664ef3764e054dbe8e063bb1f21c6996ee3e2",
+        "current_hash": "0b4a7ec0a76ecb936e64949f75fbcad3fd8182132592328b3559b0662bd4d48a",
+        "judgment": "revised_pending_peer",
+        "basis": "未謝意の仮説を否定して履歴の留保を付ける形式をやめ、語が表す気持ちの動きを直接説明。候補すべてが現在から過去/未来への関係を一文で表す。",
+        "difficulty_before": 54,
+        "difficulty_after": 42
+      },
+      {
+        "id": "ja-conversation-rs-000483",
+        "before_hash": "60f21e07b7b3ffcb498d64b0e0566b23578d050f96486117a54e879ffba4efd4",
+        "current_hash": "e1fa21242a0a08a9f669da5bc13600f4e3165c9c4da7d53f6d35be32e5219a0e",
+        "judgment": "revised_pending_peer",
+        "basis": "返却後にすぐ借りられるかという誤仮説を取り除き、現在の表示を直接説明する課題へ。正答だけ現在＋未来非保証の二命題を必要とする構成を解消。難度は直接抽出の24へ。",
+        "difficulty_before": 38,
+        "difficulty_after": 24,
+        "initial_saved_hash": "bc69e89ca8287b06690f4d3cb8b230c23194de354f04228b8380e6feb933bece",
+        "author_followup": "公開の借用中を実際の使用中へ強めないため、初稿の使っているを借りている状態へ修正。before履歴保存。"
+      },
+      {
+        "id": "ja-conversation-rs-000490",
+        "before_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+        "current_hash": "2750fe411769aface66ac29855cf37ae915116671a247059bafa84883d1385f0",
+        "judgment": "revised_pending_peer",
+        "basis": "誤答Cだけ作業を進める別行為だった点を除き、四候補すべてを確認状況の報告＋再送依頼に統一。本文の確認済みは不必要なfillerでなく対照する対象情報。直接指定が増えるので38へ。",
+        "difficulty_before": 46,
+        "difficulty_after": 38
+      },
+      {
+        "id": "ja-conversation-rs-000491",
+        "before_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+        "current_hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14",
+        "judgment": "revised_pending_peer",
+        "basis": "本人の大好き宣言かという問いに正答だけ否定を足す構成から、語義と対象を直接説明する依頼へ。四候補に対象と評価の内容を持たせ、個人的好みと適合者の予想を比較。",
+        "difficulty_before": 37,
+        "difficulty_after": 30
+      },
+      {
+        "id": "ja-conversation-rs-000498",
+        "before_hash": "3c4eda8319d2747842abc29bacf192aa5b340c7d36273942a0b2abc95b221897",
+        "current_hash": "0b30851b93079e6600f13dc15514463a18fe9e7a9d1f1cb479c866b99a64eb27",
+        "judgment": "revised_pending_peer",
+        "basis": "二人の性質と比較方向を全候補が述べる説明依頼へ。正答だけ余分な回数不明の留保を付けず、Dの部分点も意味に基づいて維持。",
+        "difficulty_before": 36,
+        "difficulty_after": 30
+      },
+      {
+        "id": "ja-conversation-rs-000503",
+        "before_hash": "49dd24de968b7990e8eeb99a445bd9366b999df9f07d3c09838c83e91469eb6e",
+        "current_hash": "a2ff2e2bfa4fa3b4bd18c3ba53462966ec0919834cb300bd7a9ca8fb44e8c894",
+        "judgment": "revised_pending_peer",
+        "basis": "返信停止かという仮説への長い否定説明をやめ、四候補とも原チャットの言換えにする。自然な驚きと本当の待機依頼を同じ発話行為の候補として比較。",
+        "difficulty_before": 39,
+        "difficulty_after": 33
+      }
+    ]
+  }
+}

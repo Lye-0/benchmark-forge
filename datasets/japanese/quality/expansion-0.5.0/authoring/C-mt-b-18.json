@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-18",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001166",
+      "authored_hash": "d605eeed9b500b55d8a8ecb160d0876f5aac5e306c5a053d6ee0af81a60486b3",
+      "topic": "撮影場所と方法の限定",
+      "purpose": "主体の違う例外を掲示対象へ混ぜない",
+      "style": "来場者向け短い掲示",
+      "relationship": "施設から来場者へ",
+      "structure": "館全体禁止→場所例外→手段禁止→スタッフ別運用→対象限定→掲示",
+      "difficulty_basis": "スタッフの例外を来場者へ拡張せず、場所と手段の二軸を短文で保持する。",
+      "author_self_check": "実在の館の規則を答える課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001167",
+      "authored_hash": "7bf8c47dd039a1cdd99ffcc7c34099170149a3ab85033c8a614124b667b0b224",
+      "topic": "道端での臨時チーム",
+      "purpose": "動物の内心を断定せず自分側の冗談を共有",
+      "style": "くだけた普通体",
+      "relationship": "散歩の出来事を聞く相手",
+      "structure": "停止の報告→共同出発の比喩→現実的留保→気分の共有",
+      "difficulty_basis": "犬の行動理由と本人が感じた遊びの感覚を分ける。",
+      "author_self_check": "犬の感情を詳しく推測しない。 独立peer指摘：知らない犬のいつもの散歩という習慣補完を除去し、犬の事情は不明なまま本人側の比喩を受ける。"
+    },
+    {
+      "id": "ja-conversation-mt-001168",
+      "authored_hash": "63197ccc0554dfd0e4edd17721590c8e743fbd4503b6806324fa70d17af67e6f",
+      "topic": "刺繍を始める準備の変更",
+      "purpose": "買い物支援から身近な貸借確認へ切り替える",
+      "style": "母への短い普通体",
+      "relationship": "子から母へ",
+      "structure": "購入リスト依頼→既存の道具判明→貸借の範囲→メッセージ",
+      "difficulty_basis": "購入目的に固執せず、未承諾の貸借を質問として表し範囲を広げない。",
+      "author_self_check": "道具の具体的な規格や在庫を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001169",
+      "authored_hash": "270791cb7898c86b4d43c9615135b41daa9bbe82d3c002cb7bb85a6d316f18e5",
+      "topic": "写真に添える兄の引用",
+      "purpose": "引用の視点と撮影者の視点を接続する",
+      "style": "アルバム用の一文",
+      "relationship": "撮影した本人と被写体の兄",
+      "structure": "撮影者と被写体→引用→見出し誤り→形式変更→現在と回想→誤文訂正",
+      "difficulty_basis": "私という視点が撮影と引用内の経験で混ざらないよう、発話主と撮影主を明示して整える。",
+      "author_self_check": "一番を客観的記録として認定しない。 独立peer指摘：一文指定を評価する条件へconcision軸を追加。"
+    },
+    {
+      "id": "ja-conversation-mt-001170",
+      "authored_hash": "0a1359358baef5a2abc2ce03b3c5a116b32fcb7a60e2e35e30b967899a4bbf99",
+      "topic": "割れたマグの取っ手",
+      "purpose": "意味の説明や処分決定を急がず聞く",
+      "style": "静かな普通体",
+      "relationship": "日常の小さな喪失の聞き手",
+      "structure": "破損→名残の仮説→由来の訂正→方法と決定の留保",
+      "difficulty_basis": "典型的な思い出の品という補完を避け、未決の状態を問題解決へ変えない。",
+      "author_self_check": "怪我の発生や危険な破片の扱いを推測する課題ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001167",
+      "before_hash": "74825a8908074e04f3228a15500c156731ab9f16f3fd18883dd4613e46230bcd",
+      "after_hash": "7bf8c47dd039a1cdd99ffcc7c34099170149a3ab85033c8a614124b667b0b224",
+      "reason": "独立peer指摘：知らない犬のいつもの散歩という習慣補完を除去し、犬の事情は不明なまま本人側の比喩を受ける。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001169",
+      "before_hash": "f8b05c416c7ee6546f91f9725ec302e7eb10e91f11ca8db074d4f36c0fc280fa",
+      "after_hash": "270791cb7898c86b4d43c9615135b41daa9bbe82d3c002cb7bb85a6d316f18e5",
+      "reason": "独立peer指摘：一文指定を評価する条件へconcision軸を追加。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "61f8743571a6c971bc87557b1940af837cc7688c3e32be1f05138bf4165c752d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

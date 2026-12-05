@@ -1,0 +1,130 @@
+{
+  "batch_id": "C-mt-a-01",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000601",
+      "authored_hash": "eb577184305434709314b65ca202eadd073d8fb17ba1bf20f312b05a3fc4cf4b",
+      "topic": "本棚の一段",
+      "purpose": "見つけた不統一を楽しむ",
+      "style": "軽い普通体",
+      "relationship": "雑談相手",
+      "structure": "既存ルール→推測→違いを残す選択",
+      "difficulty_basis": "片付けの報告から改善依頼を読み込まず、本人の現状への肯定を受ける低負荷。",
+      "author_self_check": "一例は選択を受け、一例は擬人化を広げる。棚の実見や第三者の行動を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000602",
+      "authored_hash": "0db472f4022bee761c9a2bfe028c9f0a7f85143f3115c9be00bd8dc1d670d87c",
+      "topic": "録音内の過去の依頼",
+      "purpose": "引用された指示と現在の作業を区別",
+      "style": "編集相談の丁寧体",
+      "relationship": "文字起こし担当と補助者",
+      "structure": "引用の扱い→時点の補足→例示→原発言の整形",
+      "difficulty_basis": "命令形の表面より話し手・時点・作業範囲を優先し、引用に従って削除する誤りを区別する。",
+      "author_self_check": "句読点と引用括弧には自然な別案を許容。語句の保持が主要条件。"
+    },
+    {
+      "id": "ja-conversation-mt-000603",
+      "authored_hash": "c507187d30b21510520b6d64bf032acb160958b666fd3329098379a6f3e42edd",
+      "topic": "読み聞かせ会の雨天対応",
+      "purpose": "既存参加者へ開催条件の変更を伝える",
+      "style": "丁寧な参加案内",
+      "relationship": "主催者から申込者",
+      "structure": "中止予定→代替会場→人数制約→対象確認→予報と実況→変更連絡",
+      "difficulty_basis": "場所の変更が天候条件付きで、人数制約は新規受付にのみ作用する。予報・既存申込み・開催可否を混同しない。",
+      "author_self_check": "具体的会場名や判断時刻は未提示で補わない。新規停止は対象外のため必須記載にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000604",
+      "authored_hash": "a36eeff79a0123bf2e30e9c1b657dbede0a7dd57f758729b04b75fa91d6e296b",
+      "topic": "きょうだいの役割反転",
+      "purpose": "本人が選んだ感情の強さで共有",
+      "style": "親しい口語",
+      "relationship": "料理の話をする聞き手",
+      "structure": "出来事→感情推測→訂正→反転の面白さ",
+      "difficulty_basis": "肯定的な出来事でも喜びを定型で置かず、明示された新鮮さへ応答を調整する。",
+      "author_self_check": "二参考は笑いの受容と場面の軽い再現。相手の動機や実際の指導内容を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000605",
+      "authored_hash": "d9bc5f980156813dec81bd683076691f385be4b5883e268f47995ceb3f290949",
+      "topic": "閲覧棚の戻し先",
+      "purpose": "省略された対象と元の場所を解く",
+      "style": "短い確認",
+      "relationship": "利用者と案内相手",
+      "structure": "用途の対応→選ぶ場合の例→読了後の照会",
+      "difficulty_basis": "直前のassistantの上段ではなく、最後の下のやつに対応する元の位置を参照する。",
+      "author_self_check": "施設独自の戻し先規則を公開履歴で明示した。返却箱を貸出本と館内閲覧本へ一律適用しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000606",
+      "authored_hash": "bbe0c379b3e4e6583e1001f821cf4271529611279978909f377eaa822414e783",
+      "topic": "共有画面の無反応",
+      "purpose": "実際の確認後の離席へ応じる",
+      "style": "ネット口語",
+      "relationship": "発表者と相談相手",
+      "structure": "確認依頼→能力範囲の説明→他者確認と終了",
+      "difficulty_basis": "画面未確認というassistant側の制約を保持しつつ、ユーザーの確認結果を受け入れる。",
+      "author_self_check": "解決した機器トラブルという一般構造だけで既存例と同一視せず、視認の根拠と終了を評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000607",
+      "authored_hash": "e567b923a5815f6cf1563d44391c537aca545930fb5881a36211eb81d1ac115d",
+      "topic": "顔見知りの店への依頼",
+      "purpose": "親しさを保つ具体的な注文",
+      "style": "軽い丁寧体",
+      "relationship": "常連客から店員",
+      "structure": "硬い草案→言い換え→関係補足→必要情報→注文内容",
+      "difficulty_basis": "親しさが品目省略や過度なくだけた口調の根拠にはならない。明示された数と依頼状態を保つ。",
+      "author_self_check": "未指定の来店時刻を必須条件にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000608",
+      "authored_hash": "1bbabdf1ad18163884c9398313b75bd626e8fc8d661872a00a74411d94bb4a99",
+      "topic": "終電の含意と宿泊の誘い",
+      "purpose": "遠慮と帰宅意思を分ける",
+      "style": "友人への柔らかな普通体",
+      "relationship": "訪問者から友人",
+      "structure": "時刻への含み→招待→帰宅目的→遠慮の誤読→直接意思",
+      "difficulty_basis": "帰宅の含意が宿泊相談へずれた後、遠慮を解く返事では解決しない点を追う。謝意と拒否は両立する。",
+      "author_self_check": "楽しかったという感情は未提示なので必須にせず参考でも作らない。配慮は誘いへの謝意で満たせる。"
+    },
+    {
+      "id": "ja-conversation-mt-000609",
+      "authored_hash": "81bec34c98aa0b9fca336e389ffc5f5fc903c16cfa0ab2d785605915cb7cdf20",
+      "topic": "編み物をほどいた夜",
+      "purpose": "修理相談から冗談の共有へ切替",
+      "style": "くだけた比喩",
+      "relationship": "趣味の相談相手",
+      "structure": "助言依頼→具体質問→気力なし→再開提案→会話目的訂正",
+      "difficulty_basis": "初めの明示依頼より最後の撤回を優先し、同じ作品の話でも支援行為を変える。",
+      "author_self_check": "比喩を広げる二例を許容。作品の実物や技量を評価しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000610",
+      "authored_hash": "703df4296105fcaddc6f7255824a4eae8dc5f73a031094ef2aa61834a3524f63",
+      "topic": "クッキーの好みと友人",
+      "purpose": "省略で崩れた人物と対象の関係を整える",
+      "style": "文章相談",
+      "relationship": "書き手と添削相手",
+      "structure": "関係節の誤読→対象補足→所属訂正→長い明示案→自然さ調整",
+      "difficulty_basis": "初文の表面的な人への好意を、公開された好物と行為者へ修正し、冗長な確認文から自然な叙述へ移す。",
+      "author_self_check": "母と未面会は関係の確認用情報であり完成文の必須要素ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000605",
+      "before_hash": "c38c23c821bfb60d8e31b352d7d5401a54ea75e1f2447ee7d89f00bf5d8c298e",
+      "after_hash": "d9bc5f980156813dec81bd683076691f385be4b5883e268f47995ceb3f290949",
+      "reason": "Self-check found return-box scope not fully stated; explicitly specified borrowed books vs books read here in public opening history. Pending independent review."
+    }
+  ],
+  "source_evidence_hash": "24a32ae51f5337b429a96f0be5ab49d590fcde251a10434159885f35a00bcf35",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

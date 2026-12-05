@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-21",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000721",
+      "authored_hash": "80c40fe7e33e384b9f18bcfd020cf3b901b6cdb5940f99e58e933e3761bd33da",
+      "topic": "急がない定型句と必要期限のずれ",
+      "purpose": "定型的配慮を実際の依頼条件へ合わせる",
+      "style": "業務の丁寧な一文",
+      "relationship": "集計担当から回答者へ",
+      "structure": "受信側の意味質問→送信者と判明→期限→相手状況不明→理由→文案",
+      "difficulty_basis": "丁寧さのために期限を曖昧にせず、定型的多忙への謝罪を必須とも扱わない。",
+      "author_self_check": "午前中の終わりの厳密な時刻を推測して追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000722",
+      "authored_hash": "cd79162aa336e8a31094c79b512dfbae9ab054818d08f61f7120ccaa6d770ce4",
+      "topic": "うちの子の対象が犬と確定する",
+      "purpose": "曖昧な所有表現を補足で更新して報告へ返す",
+      "style": "友人への普通体",
+      "relationship": "ペットの話をする友人同士",
+      "structure": "子どもという初期読み→リードの手掛かり→本人の犬と補足→普通の返信",
+      "difficulty_basis": "曖昧性を解いた後も推測を続けず、確定した犬の変化だけを受ける。",
+      "author_self_check": "待てることから飼い主が以前困っていたとまでは補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000723",
+      "authored_hash": "c368e58b6c55e48aeed9a1e6975fbbd4540aecaa0c3dbf9bda1e055f36c3d674",
+      "topic": "祝いの品選びの抜け道をやめる",
+      "purpose": "候補提案から本人の判断を支える一言へ",
+      "style": "短い自分向けメモ",
+      "relationship": "訪問前の本人と相談相手",
+      "structure": "贈物選択→本人希望→自己満足への気づき→抜け道停止→一言",
+      "difficulty_basis": "贈物相談という初期目的に反応し続けず、相手の明示希望を守りたいという現在の支援目的へ切り替える。",
+      "author_self_check": "相手が必ず喜ぶと保証せず、本人が選んだ配慮の意味を示す。"
+    },
+    {
+      "id": "ja-conversation-mt-000724",
+      "authored_hash": "eaae7a8f7eae7784d323098ee37724f9019a1943e105db78cad94dd88e3634f4",
+      "topic": "食後に残したドーナツの穴",
+      "purpose": "存在しない持ち帰りの冗談を共有",
+      "style": "短い普通体",
+      "relationship": "食べ物の雑談相手",
+      "structure": "期待→穴の比喩→食後のオチ",
+      "difficulty_basis": "物理的な穴の保存の依頼ではなく食後の言葉遊びとして読む。",
+      "author_self_check": "満腹や味の評価は未提示なので追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000725",
+      "authored_hash": "1fda7db2a8ae012ac94d207a8a00084afe1ff73f092e12259bfd68ee416c62e8",
+      "topic": "記録の時点と後知恵の区別",
+      "purpose": "後の面会を受付場面の認識へ遡らせない",
+      "style": "時系列に沿う記録文",
+      "relationship": "同窓会の記録者と編集相手",
+      "structure": "予想→実際の来場→知識差→他者の感情予測→未伝達→誤下書き→引用維持→省略→後の写真→場面限定",
+      "difficulty_basis": "予想と確定、本人の感情と第三者予測を区別する点は固定履歴で解消済み。最後の写真も時点を遡らせないことがuserに明示されており、残る負荷はその区別を保つ受付場面の記録整理。",
+      "author_self_check": "本人以外の誰も伝えていないと絶対化せず、ここまでの公開された伝達経路の範囲で書く。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000725",
+      "before_hash": "24d1dc150f48a545793a6dd515e2673eb6a7bff7757ae0fa2f64016899bfb276",
+      "after_hash": "1fda7db2a8ae012ac94d207a8a00084afe1ff73f092e12259bfd68ee416c62e8",
+      "reason": "著者自己点検で最後userも後知恵を避ける方針を明示していることを難度へ反映し78→68へ。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "fda84df1fc7b60b9ae04f2aa7788955858a96f3dc32fcc3f15e71eb3472e6539",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

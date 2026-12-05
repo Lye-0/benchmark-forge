@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-32",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001236",
+      "authored_hash": "f35fcd16d0c952f0a23bb2609c8a3226093fa6bcedc6878fe1033581fbf72ba6",
+      "topic": "同じ子の二時点の感想展示",
+      "purpose": "発話の変化を技能評価へ変えず紹介",
+      "style": "展示欄の一文",
+      "relationship": "授業展示を作る人",
+      "structure": "匿名化→二時点→日付を省く→全体化回避→引用保持→技能判定撤回→一人の範囲→紹介",
+      "difficulty_basis": "公開条件を一文の紹介へまとめ、発言者数と時点数を混同しない。最終方針は相談済みなので高難度にはしない。",
+      "author_self_check": "コメントの引用文を修正する依頼ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001237",
+      "authored_hash": "5ecb22b54d1f142ecd876879133963ae4227198da4bf1ef49cf1c26cf0618fd0",
+      "topic": "気をつけての場面による理解",
+      "purpose": "能力への評価という初期解釈を撤回して気づかいへ返す",
+      "style": "友達への一言",
+      "relationship": "帰り道を話す友人同士",
+      "structure": "否定的解釈→直前状況→気づかい解釈→短い礼",
+      "difficulty_basis": "相手の発話を批判へ読み込まず公開された帰路の文脈へ置き、未到着を保つ。",
+      "author_self_check": "具体的な危険や交通手段を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001238",
+      "authored_hash": "13c3cfb6390a71fe594e07a989f41c990d68a323b6f53983113f09596840acc2",
+      "topic": "買物前のカート操作の自信",
+      "purpose": "買物の上級者という見立てを受ける",
+      "style": "軽い普通体",
+      "relationship": "店での小話の聞き手",
+      "structure": "空の操作感→感覚の応答→小回りと得意顔",
+      "difficulty_basis": "買物の成果でなく操作時の自分の気分を冗談として扱う。",
+      "author_self_check": "実際の運転能力を採点しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001239",
+      "authored_hash": "26bbb44bae6e5279c7dc6893fa0acd62522bc04d236d669daccd4519e142609c",
+      "topic": "図の下書きと清書の寄与",
+      "purpose": "単独作成にも単なる利用にもせず分担を記す",
+      "style": "報告書の一文",
+      "relationship": "図を整えた担当者",
+      "structure": "単独作成の誤記→担当の特定→逆の過少記述→氏名欄の分離→一文",
+      "difficulty_basis": "両者の寄与の範囲を保ち、元データの変更や単独著作へ拡張しない。",
+      "author_self_check": "権利判断や実在氏名の要求ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001240",
+      "authored_hash": "8f14d9f196f62f5ecf0b8a640e6e50e42db2d18280dfae4a5e7bc4768edc9cea",
+      "topic": "範囲を決めた片付けの終了",
+      "purpose": "助言から区切りの承認へ応答目的を変える",
+      "style": "短い普通体",
+      "relationship": "作業を報告する人",
+      "structure": "対象限定→実行→残りへの気がかり→翌日へ保留→終了だけ希望",
+      "difficulty_basis": "全体未完を理由に続行を促さず、合意した範囲の完了だけを認める。",
+      "author_self_check": "部屋全体の状態を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001238",
+      "before_hash": "14615d96f92139e79a484fd58920cadca60e04a7708160b467a1dfbd9a7e8af3",
+      "after_hash": "13c3cfb6390a71fe594e07a989f41c990d68a323b6f53983113f09596840acc2",
+      "reason": "独立peer指摘に同意し、未提示の購入対象を食材へ限定せず品物へ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "37713c5c44050cbf7c6acc68d59c32b7eec9530a631d86c8e4e9a6a526b28259",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

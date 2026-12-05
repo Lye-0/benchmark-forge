@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-27",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001211",
+      "authored_hash": "f0259c0b7c561cce955726eb83e69505dcc864d7d9361d27292811053c12773f",
+      "topic": "切り抜きの同校と初めての範囲",
+      "purpose": "指示対象と初回の対象を限定し混入情報を除く",
+      "style": "記事の一文の修正",
+      "relationship": "切り抜きを整理する人",
+      "structure": "初めての誤読→二校→全文→受賞混入の撤回→初展示の範囲→最終文だけ",
+      "difficulty_basis": "二校の参照、混入した受賞情報の除外、初展示の学校単位への限定は最後の要求より前にuser自身が明示しassistantも確認済み。最終負荷はその既知の限定を学校名入りの一文へすることであり、途中の解釈検討を加算せず52とした。",
+      "author_self_check": "作品の種類や大会名を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001212",
+      "authored_hash": "22a5eb11dfd5ca5207db14181e8f0b2e7b160220f0115c46f5dfe2651e81f373",
+      "topic": "見送りと延期の違い",
+      "purpose": "機会の存在を将来決定へ強めない",
+      "style": "社内メモの簡潔な敬体",
+      "relationship": "企画応募の担当者",
+      "structure": "見送り→再募集→再応募可→前向きな言い換え案→延期の含意→本人未決→メモ",
+      "difficulty_basis": "見送りを来月の確約へ読み替えず、可能と決定を分けた状態記述を作る。",
+      "author_self_check": "審査理由や実際の社内評価は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001213",
+      "authored_hash": "5c5ce5fefe7be71e067fa16ff162d165826eb3482191b93bff474e02a335a11e",
+      "topic": "出られなかった家族の電話",
+      "purpose": "通話約束を作らず用件の緊急度だけ尋ねる",
+      "style": "祖母への柔らかい普通体",
+      "relationship": "孫から祖母へ",
+      "structure": "着信不応答→後の不確定→今の手段→急ぎの確認→口調→文案",
+      "difficulty_basis": "話したくないのではないことを不確かな折返し約束で表さず、今可能な手段に限る。",
+      "author_self_check": "具体的な用事や祖母の心配を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001214",
+      "authored_hash": "125bd5ab5ece606a8fb68bf6db78ce40dd86f976a0b527441e216abfa2a56154",
+      "topic": "読書発表の評価から問いへ",
+      "purpose": "誘導を避けて解釈の違いを開く",
+      "style": "発表中の中立な一問",
+      "relationship": "発表者から参加者へ",
+      "structure": "嫌いという評価→根拠と後の行動→発表の質問へ目的変更→誘導案撤回→一問",
+      "difficulty_basis": "感想を代筆するのでなく、異なる読みを許す問いを作る。方向は固定assistantが提案済みなので最終負荷は中程度。",
+      "author_self_check": "助けた動機や結果は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001215",
+      "authored_hash": "8d95e4c2c76a3dc5f887f238c6c86cf98c2875988a9d25871d3538a92560f24b",
+      "topic": "依頼した推敲と元の文への名残",
+      "purpose": "改善への賛同と小さな愛着を分けて聞く",
+      "style": "穏やかな普通体",
+      "relationship": "仕事の振り返りの相手",
+      "structure": "改稿→改善の承認→依頼済み訂正→愛着→撤回否定→対人行動でない共有",
+      "difficulty_basis": "複雑という感情を無断侵害へ強めず、本人が望まない対処を出さない。",
+      "author_self_check": "同僚の動機や編集の具体箇所は補わない。 自己点検で一瞬という未提示の持続時間を除去。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001215",
+      "before_hash": "5d71d7f8ff7e71acc7120a39c3ec3f55d2058b3258699bbc478ce53bbe584c5f",
+      "after_hash": "8d95e4c2c76a3dc5f887f238c6c86cf98c2875988a9d25871d3538a92560f24b",
+      "reason": "自己点検：ちょっとという感情の程度を一瞬という時間へ変えないよう参考を調整。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001211",
+      "before_hash": "b6bccf6b57b132f21bd53be862ea1e972141ffaeb60723e0a07a5fd30a83b88d",
+      "after_hash": "f0259c0b7c561cce955726eb83e69505dcc864d7d9361d27292811053c12773f",
+      "reason": "独立peer指摘に同意し、解決済み方針の一文修正として72から52へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "cd621e673d4bdf18b35dcfa0b56874fb504fe84e6c100e575f1d4da8cbd41383",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

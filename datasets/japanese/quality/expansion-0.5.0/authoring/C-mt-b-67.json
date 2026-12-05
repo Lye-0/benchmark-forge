@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-67",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001421",
+      "authored_hash": "4f2ce82a7c7db654184cd49054e1817d6d943482dfc4069a13e4c85302e61cd0",
+      "topic": "門前の帰還を和解の完了にしない読書メモ",
+      "purpose": "補った結末を別の断定に置換せず描写へ戻す",
+      "style": "読み合わせの二文メモ",
+      "relationship": "作品を読み直す読書会参加者",
+      "structure": "帰宅の誤要約→門の音→和解の飛躍→前章→拒絶も不明→残せる事実→メモ目的→解釈は後→二文",
+      "difficulty_basis": "物語の描写と結末の解釈を区別する方向は固定会話で解けている。最終は三種の未確定を消さず事実だけ二文へまとめる負荷。",
+      "author_self_check": "門の音を誰かの意図の証拠にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001422",
+      "authored_hash": "bbe63078a010d1e00e6ce5b1fce3df5044f8ee3a5e8c8ffffcf44dab534ebcf8",
+      "topic": "伝達元と実際の連絡主体と決定者",
+      "purpose": "からを情報源として保ち伝達役を明記する",
+      "style": "自分の作業メモの一文",
+      "relationship": "連絡を仲介する担当者",
+      "structure": "二人への直接指示の誤読→情報源/伝達者/受取先→決定者未知→日付別→メモ",
+      "difficulty_basis": "三役の関係を保持し、知らせた人を決めた人へ強めず一文にする。ただ役割の対応自体は固定会話で解決済み。",
+      "author_self_check": "連絡済みとはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001423",
+      "authored_hash": "ea71a7c887f6607c9345709226ea1a411b5648f6e6d671282c6bc2c8135441ef",
+      "topic": "作者と読者と人物の知識の層",
+      "purpose": "画面外の未提示を知り得ないという絶対否定にも変えない",
+      "style": "創作相談の明確な説明",
+      "relationship": "視点を切り替える作者",
+      "structure": "作者設定→非明示動作→人物の問い→沈黙→読者への開示→人物の退場→知識の根拠→可能案→三層整理",
+      "difficulty_basis": "各知識層の区別は途中で説明済みだが、最後に未採用の将来案と現本文の根拠を分離し、無根拠な知識断定と絶対無知の両極を避ける。",
+      "author_self_check": "実在人物の秘密や心理を推測する課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001424",
+      "authored_hash": "b7377a3a85a0cbd1de33ad9a8b2aa5d2eaff7feea7133bd0fdcdf6c6043ecad9",
+      "topic": "荷解き後に大きくなる緩衝材の存在感",
+      "purpose": "中身の出荷や破損を作らず片付け途中の対比を受ける",
+      "style": "軽い普通体",
+      "relationship": "荷解きの小話の相手",
+      "structure": "中身の取出し→緩衝材のかさ→裏方の大所帯",
+      "difficulty_basis": "物理量の厳密な増加でなくかさの見え方と比喩を保ち、後片付けの完了へ進めない。",
+      "author_self_check": "材質や廃棄方法を特定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001425",
+      "authored_hash": "f1940ef52622cd240e32b0f1031a1d5d5026ea9fabb10a6c12e6db12df916c0c",
+      "topic": "写真の受取人ではなく書き手の私と母",
+      "purpose": "渡す相手に合わせて不必要に視点を切り替えない",
+      "style": "写真裏の短い二行",
+      "relationship": "祖母へ二枚を渡す孫",
+      "structure": "指示語→人物関係→受取人視点→書き手視点の選択→二行",
+      "difficulty_basis": "人物対応は固定会話で明示済み。書き手の視点を保ち二枚を混ぜず年を補わない低めの生成負荷。",
+      "author_self_check": "母の若い頃を本人の幼少期と同時期だとは決めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "bc827e75f91ad04888b63053e131d3955e64260f1c29fd93168e3bde7e977aac",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,145 @@
+{
+  "batch_id": "C-mp-17",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000536",
+      "authored_hash": "d9ccea219d873f615c4b893420f7e34c848cab61e81cecabca4f3415a5b19ff1",
+      "topic": "料理の量の基準を尋ねた後の解釈",
+      "purpose": "同じ割合の指示を明示された基準で適用する",
+      "style": "家族との調理相談",
+      "relationship": "料理するきょうだい",
+      "structure": "途中の量変更と基準の明示",
+      "difficulty_basis": "一段階の量関係を保持する必要があるが、基準が直接回答されているため高難度ではない。",
+      "author_self_check": "鍋の容量や人数などの実用条件は付け加えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000537",
+      "authored_hash": "c2fbfaeb609f3919e22da7c03562fef26e64a133249fee49ba2a929af46a235c",
+      "topic": "電話でのそちらの受け取り先",
+      "purpose": "敬語の距離より直前の配送案で場所を補う",
+      "style": "制作物の受領相談",
+      "relationship": "依頼者と工房",
+      "structure": "同じ聞き手側でも具体的な参照場所が異なる",
+      "difficulty_basis": "来訪要求でないという共通点だけで同意図にせず、確認される受け取り先が変わる。単純な名詞置換の量産には用いない。",
+      "author_self_check": "受け取り済みや配送日を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000538",
+      "authored_hash": "a2a8b70ec43c99a080fdf15e3ce41be90a7a8cc328e4d2db1c5f0dc40a71f397",
+      "topic": "不参加理由の否定と否定的理由",
+      "purpose": "原因の否定を出来事の否定へ移さない",
+      "style": "友人の説明の確認",
+      "relationship": "不参加の友人と聞き手",
+      "structure": "否定の位置による因果関係と命題の違い",
+      "difficulty_basis": "同じ否定語でも、Aは理由候補の除外、Bは非雨を根拠にした説明。Bの具体事情が未知でも文の意味は回答可能。",
+      "author_self_check": "晴れを唯一の非雨天候とせず、雨天限定行事を実際の背景にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000539",
+      "authored_hash": "618c4a8026e4ee583e5659d4648551a7ac98db460b4d264a76bc51d0624cda51",
+      "topic": "庭仕事に手を焼くという発言",
+      "purpose": "異なる後続の根拠でも同じ慣用的な苦労を読む",
+      "style": "祖父の言葉の確認",
+      "relationship": "庭仕事をする祖父と家族",
+      "structure": "慣用句の具体化と字義読みの否定",
+      "difficulty_basis": "Aは苦労の内容、Bは物理的読みの除外という別の補足だが、主たる意味は困難への対処で共通。",
+      "author_self_check": "Bで雑草を焼いて処理したと補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000540",
+      "authored_hash": "c1446f4737f9e1068287fd4ce28540b4ad28fdc634a757042e0cdcb8fd74b1fa",
+      "topic": "外出の誘いへの在宅希望",
+      "purpose": "本人の希望と相手への行為希望を区別する",
+      "style": "友人との誘いのやり取り",
+      "relationship": "散歩に誘う友人同士",
+      "structure": "たい/てほしいによる希望する行為主体の変化",
+      "difficulty_basis": "両方勝手な訪問は決めないが、誰が家にいる希望かで主たる返答と確認事項が異なる。",
+      "author_self_check": "一人になりたい、病気だから等の事情を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000541",
+      "authored_hash": "c14ea884276a285e73fedc63f30dbce5848b9959e7b4dd2390ae9bba790e1f95",
+      "topic": "連絡を戻すことと未変更の貼り紙",
+      "purpose": "通知の状態と物理的な反映状況を分ける",
+      "style": "掲示担当の更新相談",
+      "relationship": "案内担当と貼り紙を書く人",
+      "structure": "未反映の変更が撤回/維持された場合の必要操作",
+      "difficulty_basis": "単純に最新連絡が来たから書き直すとせず、貼り紙が未変更だった履歴を保持する。指示は明示的なので高帯にはしない。",
+      "author_self_check": "どちらの入口が実際に開いているかという現地事実を別に作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000542",
+      "authored_hash": "64b9254568decde90ba030c5282c56554dc83602053823dae4066078acb3ccfa",
+      "topic": "ゲームへの沼と泥沼という感想",
+      "purpose": "魅力への没頭と悪化する状況の主読みを分ける",
+      "style": "友人のチャットの確認",
+      "relationship": "ゲームを話す友人",
+      "structure": "同系統の比喩でも異なる評価方向",
+      "difficulty_basis": "沼にも抜けにくさはあるが魅力の口語として自然。泥沼の否定的な主読みとの差を残し、具体的トラブルは限定しない。",
+      "author_self_check": "遊ぶ時間や課金額を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000543",
+      "authored_hash": "09dd1279b185326190c70bda6fb687d44d5f36fefff27656bdb1d6d76bb3d7a6",
+      "topic": "道具の説明の包含と限定",
+      "purpose": "物語内の道具の包含/限定をやさしく説明する",
+      "style": "童話の表現を子どもへ説明する相談",
+      "relationship": "説明する大人と子ども",
+      "structure": "包含を示すでもと排他的なしか否定",
+      "difficulty_basis": "童話の道具という共通の公開場面で限定条件も自然に扱える。初心者もと初心者だけの直接的な差を説明し、仕組みの創作は不要。",
+      "author_self_check": "Bの珍しさを誤記と決めず、童話の設定として意味を説明する。",
+      "author_revisions": [
+        {
+          "reason": "Peer: discovery -ta reading; natural shared fictional setting",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000543",
+            "original_record_hash": "05af90d4fe14dc6a0ef4fcfd1e589a31dc4a3d6e3755524ee44223d0553d1043",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "05af90d4fe14dc6a0ef4fcfd1e589a31dc4a3d6e3755524ee44223d0553d1043",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000543",
+            "authored_hash": "05af90d4fe14dc6a0ef4fcfd1e589a31dc4a3d6e3755524ee44223d0553d1043",
+            "topic": "道具の説明の包含と限定",
+            "purpose": "不自然に見える条件も勝手に一般的な宣伝文へ直さない",
+            "style": "子ども向けの説明相談",
+            "relationship": "説明する大人と子ども",
+            "structure": "包含を示すでもと排他的なしか否定",
+            "difficulty_basis": "Bの意味を現実らしさだけでAへ読み替えず、珍しさの留保と意味説明を両立する。",
+            "author_self_check": "特定ゲームや道具の仕組みを作って成立理由を補わない。"
+          },
+          "after_hash": "09dd1279b185326190c70bda6fb687d44d5f36fefff27656bdb1d6d76bb3d7a6"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000544",
+      "authored_hash": "e857cafebe189d60e0f96e78074c13b99e456ce6e8219c231991a96d37e6ef58",
+      "topic": "先生の共同形の提案",
+      "purpose": "みようかを本人の引受けと一律にしない",
+      "style": "授業中の発話の確認",
+      "relationship": "生徒と先生",
+      "structure": "共同形を用いた異なる学習行為の促し",
+      "difficulty_basis": "先生が主語だから先生の実行約束と読む誤りを避ける。読む主体は未特定に保ち、行為自体は変更に応じて分ける。",
+      "author_self_check": "具体的な作文の欠点や採点結果は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000545",
+      "authored_hash": "05abb7f69fa3fd73e59d17e7ce481d9f682761e10fcf314540f4107e4a05ef7d",
+      "topic": "質問を促す配慮表現",
+      "purpose": "質問のしやすさへの配慮を質問義務にしない",
+      "style": "友人への言い方の確認",
+      "relationship": "質問を受ける人と友人",
+      "structure": "許容的な働きかけの二つの言い換え",
+      "difficulty_basis": "命令形を含んでも条件付きの勧めであり、二表現とも質問の作成を求めない。",
+      "author_self_check": "質問がいつでも無制限に可能という約束へ広げない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e5cf2ab03364bd15b1ac036303f701713749dda510c8d1d2548276b16677982e",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

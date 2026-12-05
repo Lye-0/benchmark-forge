@@ -1,0 +1,88 @@
+{
+  "batch_id": "C-rs-21",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full inputs, four candidates, scores/reasons and current authoring metadata independently read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000556",
+      "reviewed_hash": "bade97fc4920b4b9f61ed1d423239bac02ae73e2b65c7dfdd2b1388615a0689e",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/D休業による開始の妨げを自然に説明1。B鼻のけが/C食後不満へ変えるのは.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000556",
+          "reviewed_hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+          "judgment": "accept",
+          "basis": "A/Dは入口で休業を知った計画開始の妨げを慣用句の主読みとし、B身体事故/C入店食事済みの創作は.25。直接場面に支えられる40が妥当。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000557",
+      "reviewed_hash": "23050d82a5cf208527fe275f9de2c39819ce12e4db244a43eacf71855c35047b",
+      "judgment": "accept",
+      "basis": "B/Dは休息の優先と飲物注文条件を保つ。A席なしを反転.25、C正しい店選択という主要価値は保つが条件を消すので.5の部分点を支持。公開規則のprovided_knowledgeも整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000558",
+      "reviewed_hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+      "judgment": "accept",
+      "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは満充電対象をケースに限定し左右独立を保持、全数値の復唱不要で1。Bも1、A全体伝播/C左への付替え.25。provided規則とmeta整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000558",
+          "reviewed_hash": "bcbb8862bd094301380e47018e5b2055815bd716f6f34c9b56caf11cb4160b54",
+          "judgment": "accept",
+          "basis": "旧版編集を全廃し三対象のラベルと残量の対応へ再設計。B全値/D核心のみはともに1で、全値復唱を隠れ必須にしない。A最大値の全伝播/C左への誤帰属は.25、局所表示仕様も公開されている。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000559",
+      "reviewed_hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+      "judgment": "accept",
+      "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは帰席時刻未知と伝言受領を丁寧に示し1、全不在経緯や謝罪不要。Cも1、A時刻確約/B休暇と翌日約束の創作.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000559",
+          "reviewed_hash": "70f8acfcfc426ce5c27c1ced727bc73534840f5f619beddbf6e151cfce9ca9b3",
+          "judgment": "accept",
+          "basis": "C/Dは未確認の帰席時刻を埋めず伝言受領を丁寧に申し出る。A時刻創作と伝言拒否/B欠勤と折返保証は.25。Dは不在の復唱がなくても中心依頼を満たす。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000560",
+      "reviewed_hash": "6472b68240e8e35749c22f1887230d470cd75e8b4007c16d3ffe603cb27e8867",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/C区切りの実感を受け1。B引越後悔/D感情整理済は未特定の違和感を過剰固定.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000560",
+          "reviewed_hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+          "judgment": "accept",
+          "basis": "Aは気持ちの時間差を可能性として自然に反映、C短い区切りの実感も満点。B後悔と新居嫌悪/D感情消失の断定は中心の誤読.25。特定感情を唯一にしない採点が妥当。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 5,
+    "accept": 5,
+    "revise": 0
+  },
+  "source_evidence_hash": "226fa9f36f97f08f2509df62074c5c05687fd23e10ed13cabdfa53df2fd0d515",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

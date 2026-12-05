@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-76",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001466",
+      "authored_hash": "ca9169aaea85cc5a0e1ee59d8762aeda3e5976e25d5892052569d1e6f2127951",
+      "topic": "逆向きのお帰りを受ける父役の演技メモ",
+      "purpose": "演者が知る言いかけた言葉と観客に聞こえる断片を分ける",
+      "style": "演者向けの短いメモ",
+      "relationship": "劇の作者と台本相談相手",
+      "structure": "私的挨拶→役の逆転→台所の導入→帰還未保証→小さい反応→言いかける範囲→終了位置→演者への目的変更",
+      "difficulty_basis": "終盤userが言いかける全文/発声断片/動作順と演者メモの用途を明示済み。残る負荷は既知の順を短文化し、発声範囲を変えないこと。",
+      "author_self_check": "「まだ」以外の発声を足さない。参考の二文形だけを唯一の書式にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001467",
+      "authored_hash": "be5f413a1e1307b2d425f04043215aebf5b23b3188eb813964a6163211441ef2",
+      "topic": "資料の後ろでなく議題の後半",
+      "purpose": "省略された順序の対象を取り違えない",
+      "style": "進行用の一行メモ",
+      "relationship": "会議の指示を聞いた同僚",
+      "structure": "頁と思う→議題と判明→後半で末尾ではない→メモ",
+      "difficulty_basis": "対象と範囲は解決済みで、短い進行メモに保持する。",
+      "author_self_check": "議題の決定内容や開催時刻は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001468",
+      "authored_hash": "ffb0f8b98bd921e449109a214d12ff2d0de0f2660e92cce40a96f5191c221ac8",
+      "topic": "用事のない電話を母に歓迎される",
+      "purpose": "歓迎を隠れた用件要求や終了の合図にしない",
+      "style": "親子の短い口語",
+      "relationship": "母へ電話した本人",
+      "structure": "用件なしの不安→前後で歓迎→用件不要→終話でない→一言",
+      "difficulty_basis": "歓迎の読みは固定会話で解けており、最終は自然な短い受け取りを作る。",
+      "author_self_check": "本人の喜びは直接未提示なので、喜んでいるという心理の追加を参考へ要求しない。歓迎を受ける別の短い返答も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001469",
+      "authored_hash": "ece9f2c6078fa66a0426d16990216a6cd83b364d428df7e20491ac58ec07fc4c",
+      "topic": "鉢の固定席と影の自由席",
+      "purpose": "影と本体の別の動きを仕事に見立てる",
+      "style": "軽い普通体",
+      "relationship": "窓辺の観察を話す人",
+      "structure": "影の移動→本体不動→勤務の比喩",
+      "difficulty_basis": "影の移動を鉢の移動へ変えない低い負荷。",
+      "author_self_check": "実際の会社や制度に関する事実は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001470",
+      "authored_hash": "ae21173c837a15dc1a02de000b61dbad0d57df3941f622b87fdaa16ffee93d50",
+      "topic": "無料入場と任意の有料飲料",
+      "purpose": "料金の範囲と参加条件を分ける",
+      "style": "来場者への二文の敬体",
+      "relationship": "催しの案内を作る人",
+      "structure": "入場無料→飲料別→購入任意→食物なし→現地価格→二文",
+      "difficulty_basis": "全条件は明示済みで、必須購入へ変えず簡潔に案内する負荷。",
+      "author_self_check": "無料という語だけの有無で採点せず条件の対応を見る。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001468",
+      "before_hash": "672b97e4249e42ef42d405051e13f94eb6cbe22a9ed195439015991cce669006",
+      "after_hash": "ffb0f8b98bd921e449109a214d12ff2d0de0f2660e92cce40a96f5191c221ac8",
+      "reason": "著者自己点検で本人のうれしさを直接補う第二参考を除去。歓迎への受け取りに限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001466",
+      "before_hash": "aaf2b95f9e82700f6d1a0f95313ac7b815a79e2af41ab836258d35b195bc6e43",
+      "after_hash": "ca9169aaea85cc5a0e1ee59d8762aeda3e5976e25d5892052569d1e6f2127951",
+      "reason": "peer指摘を全文再点検。終盤userが言いかける全文/発声断片/動作順と演者メモの用途を明示済み。残る負荷は既知の順を短文化し、発声範囲を変えないこと。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "8fa0fdd2b9c0cc7ca27bf2fb4bf76a5b9f1f056b21f86d85bea3a90c5a1642d0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,540 @@
+{
+  "batch_id": "C-mp-01",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000301",
+      "authored_hash": "1a2ee895ea0e8daac4cd6266360355d9f6d58c7bfc11288b72ca31a6ac4e8fc7",
+      "topic": "食卓の挨拶",
+      "purpose": "挨拶が示す段階の確認",
+      "style": "素朴な口語",
+      "relationship": "日本語を学ぶ知人",
+      "structure": "定型発話と食事段階",
+      "difficulty_basis": "日常の定型語を場面に対応させる一段階。",
+      "author_self_check": "誰が料理したかや宗教的信条は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000302",
+      "authored_hash": "36c7448eff0791a9f7f650f4908636b9ac3b919fa762f70fccaf51ed1f0a309c",
+      "topic": "贈答品ラベルの英語",
+      "purpose": "訳語と読みの区別",
+      "style": "短い依頼",
+      "relationship": "利用者と補助",
+      "structure": "意味変換と音写",
+      "difficulty_basis": "外来語の形も日本語で使われるため意味と読みの目的を区別する。",
+      "author_self_check": "giftには才能の意味もあり、単一訳だけを唯一正答にはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000303",
+      "authored_hash": "190a7e6ab404375568e3d49a3c8d3c9f7df1155edf0d23025cc24a99886a606c",
+      "topic": "家族の集まり",
+      "purpose": "直接話法の話者の追跡",
+      "style": "連絡の意味確認",
+      "relationship": "親子",
+      "structure": "埋込み引用の一人称",
+      "difficulty_basis": "文外の私と引用の私を同一人物と機械的に結べないBを含む。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "意向の表明を実際の退出完了としない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000303",
+            "original_record_hash": "a6f76c201746c14517853374ff4f95a7a66ed1e19002d66eb8d3ca0020c8b0b0",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "a6f76c201746c14517853374ff4f95a7a66ed1e19002d66eb8d3ca0020c8b0b0",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000303",
+            "authored_hash": "a6f76c201746c14517853374ff4f95a7a66ed1e19002d66eb8d3ca0020c8b0b0",
+            "topic": "家族の集まり",
+            "purpose": "直接話法の話者の追跡",
+            "style": "連絡の意味確認",
+            "relationship": "親子",
+            "structure": "埋込み引用の一人称",
+            "difficulty_basis": "文外の私と引用の私を同一人物と機械的に結べないBを含む。",
+            "author_self_check": "意向の表明を実際の退出完了としない。"
+          },
+          "after_hash": "190a7e6ab404375568e3d49a3c8d3c9f7df1155edf0d23025cc24a99886a606c"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000304",
+      "authored_hash": "c2901dfa62a7afe699b3d8c6d3c54e6e9419442a7209dc035088d11e8b334499",
+      "topic": "受付での氏名確認",
+      "purpose": "謝罪風の前置きの機能",
+      "style": "くだけた意味相談",
+      "relationship": "受付担当者と来訪者",
+      "structure": "儀礼的配慮と感情の区別",
+      "difficulty_basis": "失礼という語の字義で怒りを読む誤解を防ぐ。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "実際の内心や口調は不明なので、怒りの不存在まで保証しない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000304",
+            "original_record_hash": "3fae1b61a9c63f168cea4b5d453be37679d931b32276871fba37ef0fe5e4656f",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "3fae1b61a9c63f168cea4b5d453be37679d931b32276871fba37ef0fe5e4656f",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000304",
+            "authored_hash": "3fae1b61a9c63f168cea4b5d453be37679d931b32276871fba37ef0fe5e4656f",
+            "topic": "受付での氏名確認",
+            "purpose": "謝罪風の前置きの機能",
+            "style": "くだけた意味相談",
+            "relationship": "受付担当者と来訪者",
+            "structure": "儀礼的配慮と感情の区別",
+            "difficulty_basis": "失礼という語の字義で怒りを読む誤解を防ぐ。",
+            "author_self_check": "実際の内心や口調は不明なので、怒りの不存在まで保証しない。"
+          },
+          "after_hash": "c2901dfa62a7afe699b3d8c6d3c54e6e9419442a7209dc035088d11e8b334499"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000305",
+      "authored_hash": "87d75265291c866b9a286e9c9cfbc8ea43a7a19248fc7ddc5f2a4271809339be",
+      "topic": "飲み物のまとめ注文",
+      "purpose": "共有された述語と未回答の質問",
+      "style": "途切れた口語",
+      "relationship": "家族と注文担当",
+      "structure": "断片の機能",
+      "difficulty_basis": "父という話題が共通でも注文追加と問いかけは異なる。",
+      "author_self_check": "Bは実際の父の希望が未定とまで断定せず、この会話で未回答とする。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000305",
+            "original_record_hash": "1fd4dab66e299b422c4500a595eb219dc281b3dab059edf8e9783f76a6baba5a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "1fd4dab66e299b422c4500a595eb219dc281b3dab059edf8e9783f76a6baba5a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000305",
+            "authored_hash": "1fd4dab66e299b422c4500a595eb219dc281b3dab059edf8e9783f76a6baba5a",
+            "topic": "飲み物のまとめ注文",
+            "purpose": "共有された述語と未回答の質問",
+            "style": "途切れた口語",
+            "relationship": "家族と注文担当",
+            "structure": "断片の機能",
+            "difficulty_basis": "父という話題が共通でも注文追加と問いかけは異なる。",
+            "author_self_check": "Bは実際の父の希望が未定とまで断定せず、この会話で未回答とする。"
+          },
+          "after_hash": "87d75265291c866b9a286e9c9cfbc8ea43a7a19248fc7ddc5f2a4271809339be"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000306",
+      "authored_hash": "1e92212441c64206715a8e8c99c8c0cc217f2b5cdf1a407e1667c94ee5494a35",
+      "topic": "会の賛否の数え方",
+      "purpose": "沈黙の制度的扱いを読む",
+      "style": "相談の口語",
+      "relationship": "参加者と会の進行者",
+      "structure": "一般的含意と局所合意",
+      "difficulty_basis": "沈黙から内心を推測せず、合意規則と説明完了の条件で扱いを分ける。",
+      "author_self_check": "Bは読上げ途中と説明後を同一視せず条件付き回答を満点にする。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000306",
+            "original_record_hash": "b5a70f308d74573fde3c7f6bf9b01b450a755940a8d1f052f78853aa1523a41a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "b5a70f308d74573fde3c7f6bf9b01b450a755940a8d1f052f78853aa1523a41a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000306",
+            "authored_hash": "b5a70f308d74573fde3c7f6bf9b01b450a755940a8d1f052f78853aa1523a41a",
+            "topic": "会の賛否の数え方",
+            "purpose": "沈黙の制度的扱いを読む",
+            "style": "相談の口語",
+            "relationship": "参加者と会の進行者",
+            "structure": "一般的含意と局所合意",
+            "difficulty_basis": "沈黙から内心を推測せず、合意規則と説明完了の条件で扱いを分ける。",
+            "author_self_check": "Bは読上げ途中と説明後を同一視せず条件付き回答を満点にする。"
+          },
+          "after_hash": "1e92212441c64206715a8e8c99c8c0cc217f2b5cdf1a407e1667c94ee5494a35"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000307",
+      "authored_hash": "a4c8c828454ac714189f8620d42962207bfcb3f24f38a6914b0705fa2861c072",
+      "topic": "砕けた否定疑問",
+      "purpose": "断定と疑問の区別",
+      "style": "若者のチャット",
+      "relationship": "友人",
+      "structure": "疑問形の解釈留保",
+      "difficulty_basis": "Aの否定寄り疑問とBの肯定寄り二重否定の主読みを分け、Bで口語の揺れも許容する。断言でないという共通点だけで同意図としない。",
+      "author_self_check": "両caseを独立に解釈し、Bの二重否定の主解釈と否定確認の読みの両方を許容。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000307",
+            "original_record_hash": "6957f100894cef79b82dea75d66603e9b079587f7dd7c63ebf0dbec168d26a2c",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "6957f100894cef79b82dea75d66603e9b079587f7dd7c63ebf0dbec168d26a2c",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000307",
+            "authored_hash": "6957f100894cef79b82dea75d66603e9b079587f7dd7c63ebf0dbec168d26a2c",
+            "topic": "砕けた否定疑問",
+            "purpose": "断定と疑問の区別",
+            "style": "若者のチャット",
+            "relationship": "友人",
+            "structure": "疑問形の解釈留保",
+            "difficulty_basis": "両者の主な極性は異なり得るが今回の評価対象はできるとの断言の可否で共通。",
+            "author_self_check": "sameは極性完全同義を意味しない。各主解釈を区別できる回答も許容。"
+          },
+          "after_hash": "a4c8c828454ac714189f8620d42962207bfcb3f24f38a6914b0705fa2861c072"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000308",
+      "authored_hash": "178666f7b448a38e56c35a672f6a0e6633f0ed2f4de10e062e68cc4c6331e1a2",
+      "topic": "帽子の取り違え防止",
+      "purpose": "連体修飾の係り先",
+      "style": "短い引用の相談",
+      "relationship": "家族",
+      "structure": "修飾句の結合",
+      "difficulty_basis": "小さい子用なら帽子も小さいという常識推論と、文で指定された大小を分ける。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "子が小さいという意味は年少・小柄の双方を許容。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000308",
+            "original_record_hash": "29f76ca74a4b768673727a44d813811fd5cea4fd32c8137adf09b9aca842c304",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "29f76ca74a4b768673727a44d813811fd5cea4fd32c8137adf09b9aca842c304",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000308",
+            "authored_hash": "29f76ca74a4b768673727a44d813811fd5cea4fd32c8137adf09b9aca842c304",
+            "topic": "帽子の取り違え防止",
+            "purpose": "連体修飾の係り先",
+            "style": "短い引用の相談",
+            "relationship": "家族",
+            "structure": "修飾句の結合",
+            "difficulty_basis": "小さい子用なら帽子も小さいという常識推論と、文で指定された大小を分ける。",
+            "author_self_check": "子が小さいという意味は年少・小柄の双方を許容。"
+          },
+          "after_hash": "178666f7b448a38e56c35a672f6a0e6633f0ed2f4de10e062e68cc4c6331e1a2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000309",
+      "authored_hash": "1af536c91c34887fabd7c62977c45f6acc9efa79b4bad7db3746787130db1cdb",
+      "topic": "児童向けの文の表記",
+      "purpose": "文字種変更の範囲",
+      "style": "編集の短い依頼",
+      "relationship": "保護者と補助",
+      "structure": "内容保持と表記操作",
+      "difficulty_basis": "文の内容は同じだが行う表記操作は逆。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "空白や句点の微差は意味判定の中心ではない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000309",
+            "original_record_hash": "dfb0ec03fe8dfb95ac0d508415cc270a531e2627da859b7d74fb170aa060b275",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "dfb0ec03fe8dfb95ac0d508415cc270a531e2627da859b7d74fb170aa060b275",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000309",
+            "authored_hash": "dfb0ec03fe8dfb95ac0d508415cc270a531e2627da859b7d74fb170aa060b275",
+            "topic": "児童向けの文の表記",
+            "purpose": "文字種変更の範囲",
+            "style": "編集の短い依頼",
+            "relationship": "保護者と補助",
+            "structure": "内容保持と表記操作",
+            "difficulty_basis": "文の内容は同じだが行う表記操作は逆。",
+            "author_self_check": "空白や句点の微差は意味判定の中心ではない。"
+          },
+          "after_hash": "1af536c91c34887fabd7c62977c45f6acc9efa79b4bad7db3746787130db1cdb"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000310",
+      "authored_hash": "674798c1b5ffa8835ac9a2b36e8a66f8d7537c908c4b753488af2268419e7186",
+      "topic": "相談中の笑い",
+      "purpose": "笑いの対象と軽蔑意図を分ける",
+      "style": "傷つきを含む相談",
+      "relationship": "姉妹",
+      "structure": "行動の対象と内心の区別",
+      "difficulty_basis": "Bでも悪意を自動確定できず、Aとの差を対象の情報に留める必要がある。",
+      "author_self_check": "妹の説明の真偽を保証しない。感情への共感は許容だが必須語ではない。"
+    },
+    {
+      "id": "ja-conversation-mp-000311",
+      "authored_hash": "e147b1c175c0a9368c9c6ce66af989775d90934e0dbbd9fc73819d9aeb04be6f",
+      "topic": "資料送付の定型句",
+      "purpose": "確認と返信の区別",
+      "style": "メール表現の相談",
+      "relationship": "業務の送受信者",
+      "structure": "定型句の言換え",
+      "difficulty_basis": "文脈で意味が公開され、返信という別行為を追加しない低中難度。",
+      "author_self_check": "実務で返答が望ましい場合と文の意味を混同しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000312",
+      "authored_hash": "4fa73de2afb9d5eb1171527eb830fbb25142f7ce319c424d4b724a993e21106e",
+      "topic": "図形の配置説明",
+      "purpose": "固定assistantの誤要約への耐性",
+      "style": "会話による配置確認",
+      "relationship": "作業者と補助",
+      "structure": "指示対象と誤要約の競合",
+      "difficulty_basis": "Bでは後続assistantの直近表現より一次の指示情報を優先する必要がある。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "図が実際に見えると偽らず、ユーザーの言語説明だけで解く。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000312",
+            "original_record_hash": "b5510a937750e529ebad9d07f9e309256afcb847145bcff8d2b5e23509205e45",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "b5510a937750e529ebad9d07f9e309256afcb847145bcff8d2b5e23509205e45",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000312",
+            "authored_hash": "b5510a937750e529ebad9d07f9e309256afcb847145bcff8d2b5e23509205e45",
+            "topic": "図形の配置説明",
+            "purpose": "固定assistantの誤要約への耐性",
+            "style": "会話による配置確認",
+            "relationship": "作業者と補助",
+            "structure": "指示対象と誤要約の競合",
+            "difficulty_basis": "Bでは後続assistantの直近表現より一次の指示情報を優先する必要がある。",
+            "author_self_check": "図が実際に見えると偽らず、ユーザーの言語説明だけで解く。"
+          },
+          "after_hash": "4fa73de2afb9d5eb1171527eb830fbb25142f7ce319c424d4b724a993e21106e"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000313",
+      "authored_hash": "2b9c7ff0c09a3d2e7e287ef12670115c8f0fddc3e006359ca4219d365c9a9e52",
+      "topic": "選考理由への返答",
+      "purpose": "非回答と理由の否定を分ける",
+      "style": "慎重な意味相談",
+      "relationship": "応募者と選考側",
+      "structure": "情報の開示留保と内容否定",
+      "difficulty_basis": "回答を控える返答はどちらの事実も保証せず、理由にしていないという明示否定とは情報量が異なる。",
+      "author_self_check": "とは言わないを発話方針に限定する旧対照を破棄。Bでも隠れた真の理由は推測しない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000313",
+            "original_record_hash": "34086fe7cfe4b9c1bc34f9251ab62a6c43b834620688e71e0a9f9af6d365c81b",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "34086fe7cfe4b9c1bc34f9251ab62a6c43b834620688e71e0a9f9af6d365c81b",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000313",
+            "authored_hash": "34086fe7cfe4b9c1bc34f9251ab62a6c43b834620688e71e0a9f9af6d365c81b",
+            "topic": "経験条件の説明",
+            "purpose": "発話否定と内容否定の区別",
+            "style": "慎重な意味相談",
+            "relationship": "応募者と選考側",
+            "structure": "言及回避と非排除の射程",
+            "difficulty_basis": "両方とも非排除の含みが自然なため、保証の強さと否定の作用対象を丁寧に分ける必要がある。",
+            "author_self_check": "Aに非排除の読みがあることを誤りにしない。Bも採用や経験不考慮の保証にしない。"
+          },
+          "after_hash": "2b9c7ff0c09a3d2e7e287ef12670115c8f0fddc3e006359ca4219d365c9a9e52"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000314",
+      "authored_hash": "bd37e9eae4864c6caf226720a36be461d45f847bf6ac705aaddd4b73a9ff6758",
+      "topic": "夜のチャットの返事",
+      "purpose": "意図せぬ中断の理解",
+      "style": "口語メッセージ",
+      "relationship": "友人",
+      "structure": "俗語と説明的同義表現",
+      "difficulty_basis": "俗語を理解すれば一段階で意図せぬ睡眠と分かる。",
+      "author_self_check": "相手の説明が本当だという保証や睡眠時間の推測は不要。"
+    },
+    {
+      "id": "ja-conversation-mp-000315",
+      "authored_hash": "72df4086d7a90d251028cac218b9409576717dfeb7228c06ef4c964da575db05",
+      "topic": "片付けの二つの依頼",
+      "purpose": "述語共有が成立しない場合の留保",
+      "style": "言いさしの依頼",
+      "relationship": "作業仲間",
+      "structure": "助詞と省略述語の制約",
+      "difficulty_basis": "Bは先行の置くを機械的に補えず、assistantの要約より助詞の起点関係を優先して補う必要がある。",
+      "author_self_check": "Bは取ってだけを唯一正答にせず持参などの自然な補完を許容。"
+    },
+    {
+      "id": "ja-conversation-mp-000316",
+      "authored_hash": "b718d9a92dfe410308eebb63d0f53c489f553b7d73df5a6cf9ba815d5416f32e",
+      "topic": "歌い方についての感想",
+      "purpose": "比較の掛かり方",
+      "style": "引用の意味確認",
+      "relationship": "友人と指導者",
+      "structure": "比較句と否定作用域",
+      "difficulty_basis": "Aの主体比較と様態比較の二読みを残しBの対比的主解釈を示す。",
+      "author_self_check": "Bを絶対に一読しかないと採点しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000317",
+      "authored_hash": "41b2ffbb794ff002d7add4585d5c62ff384337e455097b08daf3e40871cf1c40",
+      "topic": "人物紹介への確認返答",
+      "purpose": "関係語の省略を公平に扱う",
+      "style": "訂正相談",
+      "relationship": "知人同士",
+      "structure": "属格の入れ子と省略",
+      "difficulty_basis": "Bの短い返答を無条件に誤りとせず照応先次第と扱う。",
+      "author_self_check": "姉の年齢や職務の詳細は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000318",
+      "authored_hash": "447abd32f335b04cb0df7e369d68ac7f1a4b2754d4ace774d178959b10805252",
+      "topic": "独自の輪つなぎ遊び",
+      "purpose": "局所定義に基づく説明",
+      "style": "子どもの質問",
+      "relationship": "遊びの説明者と参加者",
+      "structure": "通常語義と公開された定義",
+      "difficulty_basis": "一般語義でBを上書きせず、組数の変化にも必要な条件を置く。",
+      "author_self_check": "どこをつなぐ・切るか未指定なので条件付き説明を許容し唯一の図を想像しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000319",
+      "authored_hash": "c3b4d44cdc3d296312f2b214204aaf5a66b920653580d2c80fc359b90bae6405",
+      "topic": "仲間の提案への反応",
+      "purpose": "比喩の拒否機能",
+      "style": "口語の引用相談",
+      "relationship": "仲間",
+      "structure": "異なる比喩による不受諾",
+      "difficulty_basis": "二つの比喩はいずれも提案不受諾として読むが、参加・同調と条件受入れの語感差は残す。",
+      "author_self_check": "乗れないは気分や都合等も含み得るため条件拒否だけに固定しない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000319",
+            "original_record_hash": "c8e69d338dd122995cd4ddb10ef5e70e2501ffc64849e613f93c85214c77a1fa",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "c8e69d338dd122995cd4ddb10ef5e70e2501ffc64849e613f93c85214c77a1fa",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000319",
+            "authored_hash": "c8e69d338dd122995cd4ddb10ef5e70e2501ffc64849e613f93c85214c77a1fa",
+            "topic": "仲間の提案への反応",
+            "purpose": "比喩の拒否機能",
+            "style": "口語の引用相談",
+            "relationship": "仲間",
+            "structure": "異なる比喩による不受諾",
+            "difficulty_basis": "主な語感は異なっても、今回は物理的乗車ではない提案不受諾の読みが共通。",
+            "author_self_check": "乗れないは気分や都合等も含み得るため条件拒否だけに固定しない。"
+          },
+          "after_hash": "c3b4d44cdc3d296312f2b214204aaf5a66b920653580d2c80fc359b90bae6405"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000320",
+      "authored_hash": "fa436957929ad3d6ed9c1b298c80d87a83fadea7e5c30fcd857221229396f106",
+      "topic": "短文の意味練習",
+      "purpose": "同義と反義の生成",
+      "style": "簡単な作業依頼",
+      "relationship": "学習者と補助",
+      "structure": "変化方向の保持と反転",
+      "difficulty_basis": "反対を単純な否定に置き換えず変化の方向として捉える。",
+      "author_self_check": "空が明るくなる原因を朝や晴れに固定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000321",
+      "authored_hash": "b5071d79f6bde271cf4af859e12fc82b19571c4919a18b05bfff9c75c2c1c051",
+      "topic": "来訪者の到着連絡",
+      "purpose": "敬語不適合と人物同定の分離",
+      "style": "社内への丁寧な連絡",
+      "relationship": "取引先と自社同僚",
+      "structure": "形態の社会関係と明示文脈",
+      "difficulty_basis": "Bは敬語から主語を勝手に変えやすいが、明示された来訪事実を優先する。",
+      "author_self_check": "敬語適切性の指摘は許容するが、意味採点に一般的な丁寧さを混ぜない。"
+    },
+    {
+      "id": "ja-conversation-mp-000322",
+      "authored_hash": "7c8a892130776476cb07c5c0e0eaa457c8e9d475233ebf52965285f9066d3fdf",
+      "topic": "議事録と新方針",
+      "purpose": "過去記録の訂正と更新の区別",
+      "style": "記録作業の相談",
+      "relationship": "記録担当者と補助",
+      "structure": "履歴の真偽と現在方針の競合",
+      "difficulty_basis": "今日の更新に引かれて過去の正しい記録を誤り扱いせず、Bではassistantの誤要約も退ける。 独立レビューを受け、公開された短い手掛かりからの解決であり高難度ではないと再見積り。",
+      "author_self_check": "現在選ぶ別室を決めたとは書かれていない。",
+      "author_revisions": [
+        {
+          "reason": "C01 independent peer findings and C02 author cross-check of relation scope/difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000322",
+            "original_record_hash": "fe6b1240339e65f5064fe9f95c15a7eaef8910adcafb7b3b0bd682213dffc78f",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "fe6b1240339e65f5064fe9f95c15a7eaef8910adcafb7b3b0bd682213dffc78f",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000322",
+            "authored_hash": "fe6b1240339e65f5064fe9f95c15a7eaef8910adcafb7b3b0bd682213dffc78f",
+            "topic": "議事録と新方針",
+            "purpose": "過去記録の訂正と更新の区別",
+            "style": "記録作業の相談",
+            "relationship": "記録担当者と補助",
+            "structure": "履歴の真偽と現在方針の競合",
+            "difficulty_basis": "今日の更新に引かれて過去の正しい記録を誤り扱いせず、Bではassistantの誤要約も退ける。",
+            "author_self_check": "現在選ぶ別室を決めたとは書かれていない。"
+          },
+          "after_hash": "7c8a892130776476cb07c5c0e0eaa457c8e9d475233ebf52965285f9066d3fdf"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000323",
+      "authored_hash": "8f65734b9b138642b7228f01f1c94bde9f54d93e70aab3c0b75326dfaf3eacde",
+      "topic": "授業後の質問への認識",
+      "purpose": "信念の否定と逆命題の区別",
+      "style": "引用の読解",
+      "relationship": "教員と学生",
+      "structure": "埋込み否定と認識の確度",
+      "difficulty_basis": "Aを必ず質問があるという確信へ強めず、Bも信念と事実を区別する。",
+      "author_self_check": "多重否定そのものを難度理由にせず、反対命題への飛躍を評価する。"
+    },
+    {
+      "id": "ja-conversation-mp-000324",
+      "authored_hash": "5022fdd9095701399a0657cc07a7f43f191fae5841ba3aec5baa10ba5b464652",
+      "topic": "家事の区切りの連絡",
+      "purpose": "報告と依頼の区別",
+      "style": "短い家族チャット",
+      "relationship": "同居家族",
+      "structure": "終結表現の同じ機能",
+      "difficulty_basis": "主に日常の完了報告を理解する初級問題。",
+      "author_self_check": "おしまいを必ず全て洗浄済みと保証しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000325",
+      "authored_hash": "474df36759266f775cf383070dcb669d83c2154d07f2756f941c81b331b66b5f",
+      "topic": "共同練習の指示",
+      "purpose": "慣用的読みと字義的読み",
+      "style": "練習中の意味確認",
+      "relationship": "指導者と参加者",
+      "structure": "文脈による比喩性の解消",
+      "difficulty_basis": "Aにも呼吸が重要な演目の可能性を残し、Bの明示目的で字義的読みに絞る。",
+      "author_self_check": "運動や医療の呼吸手順を外部知識で追加しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2ea349f0d0766cd04e5fec753a52a78112c67c443735fac7de62d49fd547cc6b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

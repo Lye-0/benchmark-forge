@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-60",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000916",
+      "authored_hash": "a7d5a4ca4d1a6b5b248cbe48b3290a2671b59e2b597835170b4384aa4d0bdf46",
+      "topic": "同じ教室への継続と友人に会う希望を分ける",
+      "purpose": "先行の参加範囲を最新の二案へ適用して返事を選ぶ",
+      "style": "親しい友人への自然な普通体",
+      "relationship": "体験後の次の誘いへ返す本人",
+      "structure": "継続約束の不安→楽しさの対象→距離の負担→相手非難不要→社交辞令ではない→別案→外だけ→公園土曜→不可時間→受取は郵送→友人継続支持→未発言の不安→決断→具体案→新しい二択→返事",
+      "difficulty_basis": "最新の二択へ先行相談の参加方針と時間/場所を適用する。ただし教室不参加と土曜散歩への希望はすでに本人が明示しており、新しい選好推論ではない。最後に全文答えがないだけで高難度にせず、離れた希望を保持する返事の作成として評価する。",
+      "author_self_check": "参考は許容される二つの返し方で、謝意や理由の長い説明を必須にしない。友人の継続を応援する気持ちも、そのまま繰り返す必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000917",
+      "authored_hash": "211789d65e3f597cf7721c9f37a5ea0b0734ff4ffe25ab50475db7899b2f1418",
+      "topic": "掲示位置と音声案内の指示先",
+      "purpose": "視覚のこちらを場所の名称へ変える",
+      "style": "聞くだけで分かる丁寧な一文",
+      "relationship": "図書室の使い方案内を録音する人",
+      "structure": "指示語の問題→掲示位置→返却先→遠隔音声→範囲限定→一文",
+      "difficulty_basis": "掲示の所在を指示対象と混ぜず、音声で共有できる名称へ置き換える。",
+      "author_self_check": "窓の方角や箱の色など未提示の手がかりを作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000918",
+      "authored_hash": "677316f1f378385a71e32c00dfa4ec38d56f0e31e26ced67babeec7fb7e624f0",
+      "topic": "強い見出しの意味を断定強化へ固定しない",
+      "purpose": "見た目の修正後に残る内容の焦点を確認する",
+      "style": "編集者への丁寧な一問",
+      "relationship": "見出しを修正している書き手",
+      "structure": "強いの誤解→読者関心→断定は未指示→検証中→焦点確認→一問",
+      "difficulty_basis": "強いの視覚的意味を捨てた後も、内容の確実性を強くするという別の飛躍を避け、未確定の焦点を聞く。",
+      "author_self_check": "実際の記事本文や事実を作らず、語用的な要求範囲を確認する。"
+    },
+    {
+      "id": "ja-conversation-mt-000919",
+      "authored_hash": "9dd0862cd87e1c4dc329ff9b867be6d48563b1c0149e1cd25e079a65a51b0503",
+      "topic": "省エネモードを故障でなく選択とする",
+      "purpose": "低活動を欠陥として直さず本人の軽口に合わせる",
+      "style": "短い軽口",
+      "relationship": "用事の量を選ぶ本人と聞き手",
+      "structure": "必要だけ→範囲の理解→故障ではない設定",
+      "difficulty_basis": "機械の比喩を診断や実際の設定操作へ変えず、本人の選択として受ける。",
+      "author_self_check": "疲労の原因、病名、未実施の具体用事を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000920",
+      "authored_hash": "6e3aaf33dae04860a52ee4bbe2ebb05c7e81331f4b4083821d6d09c7d217078b",
+      "topic": "人物別の確認状況と共有の添え書き",
+      "purpose": "未確認を拒否へ強めず送れる一枚へ限定する",
+      "style": "親戚への短い自然な返事",
+      "relationship": "家族写真を共有する本人",
+      "structure": "一括共有案→兄の確認条件→三枚の人物→A了承→未確認と拒否→添え書き",
+      "difficulty_basis": "画像ごとの人物と確認状況を保持し、現在選んだAの共有を短く伝える。B/Cの事情を必須に復唱させない。",
+      "author_self_check": "兄の気持ちや共有可否の将来結論は作らない。参考の片方は保留説明を省く自然な別解。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000916",
+      "before_hash": "1718e0329493c7257ef8a2913e33fca9038b582d83402d17902117f7b4833c50",
+      "after_hash": "a7d5a4ca4d1a6b5b248cbe48b3290a2671b59e2b597835170b4384aa4d0bdf46",
+      "reason": "著者自己点検：最新の二択へ先行相談の参加方針と時間/場所を適用する。ただし教室不参加と土曜散歩への希望はすでに本人が明示しており、新しい選好推論ではない。最後に全文答えがないだけで高難度にせず、離れた希望を保持する返事の作成として評価する。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "daa6937b5512bcf06a009afc1768d6e9fbc6078ccfa8662ecbcaf3839aa9bb37",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

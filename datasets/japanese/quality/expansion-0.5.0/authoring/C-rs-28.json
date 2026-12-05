@@ -1,0 +1,140 @@
+{
+  "batch_id": "C-rs-28",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000596",
+      "authored_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+      "topic": "雨が降る出来事と雨に降られる本人の視点",
+      "purpose": "出来事を受ける側からの表現の違いを説明する",
+      "style": "友人の言い方の比較説明",
+      "relationship": "外出から戻った友人について話す人",
+      "structure": "天候の出来事とその影響を受ける本人側の視点",
+      "difficulty_basis": "受け身表現の視点の違いを説明する43。雨に遭った主旨は明瞭だが、どれほど困ったかや中止行動まで補わない。",
+      "author_self_check": "全候補同じ言い方の説明。衣服が濡れた程度や被害の具体物を創作せず、迷惑の強さを必須にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000597",
+      "authored_hash": "52002f550cdcfa3dd6c737f357d3a6ee9dd71a94d3ec9a6cfbfd38c1965ef774",
+      "topic": "感謝の手紙に泣かせるねと返す先輩",
+      "purpose": "感情を動かされた表現を非難や嘲笑に変えず読む",
+      "style": "場面に沿った発言の説明",
+      "relationship": "卒業する先輩と後輩のやり取りを見た人",
+      "structure": "涙と笑いが両立する感動の文脈",
+      "difficulty_basis": "手紙の種類と表情が主読みを支える40。泣かせるという語だけで悪意や被害の訴えへ固定しない。",
+      "author_self_check": "感動が自然な主読みであることと本人の全内心を確定することを分ける。全候補同じ場面解釈の文体。"
+    },
+    {
+      "id": "ja-conversation-rs-000598",
+      "authored_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0",
+      "topic": "手が込む料理と手がかかる料理の説明",
+      "purpose": "重なり得る表現の焦点の違いを説明する",
+      "style": "料理紹介の言葉の使い分け相談",
+      "relationship": "紹介文を書く人",
+      "structure": "作り込みの特徴と必要な作業量の区別",
+      "difficulty_basis": "二語は近いが、現誤答は人数・材料価格/食べる時間・完成時点という基本語義から離れた尺度であり、近接した工夫と手間の競合候補ではない。基本の焦点を選ぶ負荷として36。",
+      "author_self_check": "手がかかるを必ず低評価、手が込むを必ず高価と決めない。全候補同じ二語対照の説明。",
+      "author_revisions": [
+        {
+          "reason": "Independent full review: current public support and candidate separation support lower uncalibrated estimate",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000598",
+            "original_record_hash": "980fa5f34170c574a9e0823c2d3e3dedca2372ccec85939f9c9c1764b3667431",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000598",
+            "authored_hash": "980fa5f34170c574a9e0823c2d3e3dedca2372ccec85939f9c9c1764b3667431",
+            "topic": "手が込む料理と手がかかる料理の説明",
+            "purpose": "重なり得る表現の焦点の違いを説明する",
+            "style": "料理紹介の言葉の使い分け相談",
+            "relationship": "紹介文を書く人",
+            "structure": "作り込みの特徴と必要な作業量の区別",
+            "difficulty_basis": "近い表現を単純な反対語にせず焦点差を説明する48。正答は同じ料理に両方当てはまり得る範囲を保つ。",
+            "author_self_check": "手がかかるを必ず低評価、手が込むを必ず高価と決めない。全候補同じ二語対照の説明。"
+          },
+          "before_hash": "980fa5f34170c574a9e0823c2d3e3dedca2372ccec85939f9c9c1764b3667431",
+          "after_hash": "a57ba643ac205550605c76012dec2f5cfb6d0e2abb0667d6563b7640cb27a4f0"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000599",
+      "authored_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3",
+      "topic": "待ち時間を聞いた後のさすがにという言いさし",
+      "purpose": "省略されたためらいと未報告の実行行動を分ける",
+      "style": "友人の発言の受け止め",
+      "relationship": "友人の話を聞く人",
+      "structure": "受け入れられる範囲との対比と未完の評価",
+      "difficulty_basis": "三十分なら待てるという条件、二時間への言いさし、結末未聴取がすべて直接示される。ためらいの主読みを選び、未提示の行動創作を避ける負荷として36。",
+      "author_self_check": "判断材料がないという全面的な回答回避を正答にしない。実際に店を出たとは創作しない。",
+      "author_revisions": [
+        {
+          "reason": "Independent full review: current public support and candidate separation support lower uncalibrated estimate",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000599",
+            "original_record_hash": "db1e15abbb63d22b1281a8a882b8756c5de5c4c240290aed4c6760fd75a67539",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000599",
+            "authored_hash": "db1e15abbb63d22b1281a8a882b8756c5de5c4c240290aed4c6760fd75a67539",
+            "topic": "待ち時間を聞いた後のさすがにという言いさし",
+            "purpose": "省略されたためらいと未報告の実行行動を分ける",
+            "style": "友人の発言の受け止め",
+            "relationship": "友人の話を聞く人",
+            "structure": "受け入れられる範囲との対比と未完の評価",
+            "difficulty_basis": "三十分なら待てるという先行条件と二時間への言いさしを組み合わせる47。結末の実行が未知でもためらいの主読みは得られる。",
+            "author_self_check": "判断材料がないという全面的な回答回避を正答にしない。実際に店を出たとは創作しない。"
+          },
+          "before_hash": "db1e15abbb63d22b1281a8a882b8756c5de5c4c240290aed4c6760fd75a67539",
+          "after_hash": "1d80c8a7014c7755573f0ff9f76ae23dd286f96e848216f1d891ec31cf9070f3"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000600",
+      "authored_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+      "topic": "横書きラベルを上下二行に配置する",
+      "purpose": "文字の書字方向とラベル同士の配置を区別する",
+      "style": "指定されたラベルだけの出力",
+      "relationship": "レイアウトを依頼する人",
+      "structure": "横書きという文字方向と上下という配置方向の両立",
+      "difficulty_basis": "横書き・二行・順不同が明示された形式課題24。文字量ではなく改行位置と語の配置を評価する。",
+      "author_self_check": "実文字の改行を保持する。元の語の順を暗黙の必須条件にせずA/D満点。MT911の絵の入替履歴・最終位置の復元とは、書字方向と配置方向の違いを実際の文字で示す目的が異なる。",
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-mt-000911",
+          "compared_hash": "fb52855e7ffd22453225bc452e7936eb1ed969ffecee8ebb2576be8262e9d8cc",
+          "current_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+          "judgment": "retain_distinct_purpose",
+          "basis": "両公開入力/評価全欄/current metaを実読。MT911は位置入替後の上の絵という相対参照を絵名で最終配置へ戻す。RS600は文字そのものを横書きに保ち、ラベルを上下に置くという二つの方向の作用範囲を実際の文字出力で両立させる。順番は問わずA/D両満点のため、旧配置の更新・参照復元を再出題していない。"
+        }
+      ],
+      "author_revisions": [
+        {
+          "reason": "Full-field cross-format comparison of apparent vertical-layout candidate",
+          "before_authoring": {
+            "id": "ja-conversation-rs-000600",
+            "authored_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+            "topic": "横書きラベルを上下二行に配置する",
+            "purpose": "文字の書字方向とラベル同士の配置を区別する",
+            "style": "指定されたラベルだけの出力",
+            "relationship": "レイアウトを依頼する人",
+            "structure": "横書きという文字方向と上下という配置方向の両立",
+            "difficulty_basis": "横書き・二行・順不同が明示された形式課題24。文字量ではなく改行位置と語の配置を評価する。",
+            "author_self_check": "実文字の改行を保持する。元の語の順を暗黙の必須条件にせずA/D満点。MT911の絵の入替履歴・最終位置の復元とは、書字方向と配置方向の違いを実際の文字で示す目的が異なる。"
+          },
+          "before_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6",
+          "after_hash": "a19f606966487be261d5cf55fd5ef324d716301f2d8007d704280d873d0f79d6"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "3056dfe8f242ad1b42e8f33afe022b28acba102c5a1999035b9fb14024edc89a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

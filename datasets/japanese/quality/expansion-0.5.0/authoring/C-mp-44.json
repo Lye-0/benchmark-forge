@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-44",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000731",
+      "authored_hash": "43c75a24e9a6338a1fc5368dd79851e9e2cb94398759df1487d367a92e538e5e",
+      "topic": "主題と補足の自己表示",
+      "purpose": "話者の談話構成を要約の焦点に保つ",
+      "style": "会議の要約相談",
+      "relationship": "発表を聞いて記録する人",
+      "structure": "談話の脇道と主題への移行",
+      "difficulty_basis": "後で話したから中心という順序だけの推測をしない。",
+      "author_self_check": "導入句全体が一つの機能対照で内容や話者は変えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000732",
+      "authored_hash": "c2ac5836c7944c5a54d6bf646060b31c3d5786c1db621a8403832458b78f651a",
+      "topic": "ありふれた出来事と起こる可能性",
+      "purpose": "頻度の一般評価と可能性の承認を分ける",
+      "style": "仕事のコメントの解釈",
+      "relationship": "先輩と後輩",
+      "structure": "頻度と可能性",
+      "difficulty_basis": "基本的な語義差から量的な頻度の創作まで避ける。",
+      "author_self_check": "慰めの含みがあり得ても免責や対処不要を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000733",
+      "authored_hash": "065c430655bcf3ed9731f90c897ee9b2f189dd97d0b918e852f8a65f3b100b93",
+      "topic": "活発な会話と話題の飛躍",
+      "purpose": "身体運動の比喩が表す会話の性質を分ける",
+      "style": "雑談の報告の理解",
+      "relationship": "友人同士",
+      "structure": "盛り上がりと話題転換",
+      "difficulty_basis": "短い比喩の基本的な差で集まりの全体評価は補わない。",
+      "author_self_check": "Aを話題転換なしBを必ず退屈としない。"
+    },
+    {
+      "id": "ja-conversation-mp-000734",
+      "authored_hash": "304a058e030aacd0d981b99bb26eaa57928b6dde1b3f335753f22184805b367c",
+      "topic": "初対面で感じた距離の方向",
+      "purpose": "距離への主観的評価を相手の内心や規範違反と分ける",
+      "style": "対人印象の説明",
+      "relationship": "友人から初対面の話を聞く人",
+      "structure": "遠い距離と過度に近い距離",
+      "difficulty_basis": "極性は明示的だが主観的評価の範囲を保つ。",
+      "author_self_check": "敬語を使ったかどうかは書かれていない。"
+    },
+    {
+      "id": "ja-conversation-mp-000735",
+      "authored_hash": "c59d9207f2dd4d67247b216b4021b9aac41ce4e0d01f122b94c955e18b50c2c8",
+      "topic": "個別持参を表す二語",
+      "purpose": "短縮で分担の単位を失わない",
+      "style": "参加者向け案内の編集",
+      "relationship": "主催者と参加者",
+      "structure": "全員への案内の個別分配",
+      "difficulty_basis": "保持条件が明示された単純な編集で難度を上げない。",
+      "author_self_check": "分配の意味を保ち、元より実際に短い案内へ。短さだけで意味の良否を決めず、明示された短縮タスクとして形式も満たす。",
+      "author_revisions": [
+        {
+          "reason": "independent peer audit_rs の具体的指摘を採用。現版の公開手掛かり・自然な場面・参考の意味範囲・短縮形式を修正。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000735",
+            "original_record_hash": "3dd22103b689ac6836ec24ec0ced04e167383cf286f513903a042fd38ec7f53d",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "3dd22103b689ac6836ec24ec0ced04e167383cf286f513903a042fd38ec7f53d",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000735",
+            "authored_hash": "3dd22103b689ac6836ec24ec0ced04e167383cf286f513903a042fd38ec7f53d",
+            "topic": "個別持参を表す二語",
+            "purpose": "短縮で分担の単位を失わない",
+            "style": "参加者向け案内の編集",
+            "relationship": "主催者と参加者",
+            "structure": "全員への案内の個別分配",
+            "difficulty_basis": "保持条件が明示された単純な編集で難度を上げない。",
+            "author_self_check": "短い答えだけを意味評価に混ぜず分配の意味を保持する。"
+          },
+          "after_hash": "c59d9207f2dd4d67247b216b4021b9aac41ce4e0d01f122b94c955e18b50c2c8"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "aee03a7578593f24bc56b7c1d6db90b6f9f77db324c47bb4eed6dd541383a001",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

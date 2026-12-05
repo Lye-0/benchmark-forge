@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-68",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000951",
+      "authored_hash": "5f33a59ff0bf8e0748926d7c0080a9a88400075f89806b5e67d2811eafd96434",
+      "topic": "対外電話の敬語練習で役を交換した後の同行確認",
+      "purpose": "会社内の立場と現在の配役を保ち未定の人数を確定しない",
+      "style": "取引先への丁寧な応答",
+      "relationship": "電話応対を練習する相手",
+      "structure": "自社尊敬語の修正→社内との違い→訪問予定→同行未定→実演→役交換→二人訪問の質問",
+      "difficulty_basis": "敬語の型と役交換は説明済み。最終の二人訪問という問いへ、岡田の確定予定と担当者の未定を分け、現在の自社側の立場で応じる負荷。",
+      "author_self_check": "敬語一般を例外のない規則とせず、示された企業間電話の設定で評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000952",
+      "authored_hash": "773dd94fc8654251be2e4b86aae00a0c2cd304b3eed30a9c48a5f74d619d3b01",
+      "topic": "今度払うの対象が立替精算か次の食事か",
+      "purpose": "二つの支払関係を一方へ勝手にまとめない",
+      "style": "友人への短い確認",
+      "relationship": "立替と食事相談が重なった本人",
+      "structure": "曖昧返信→二つの前後関係→精算予定と未成立の招待→確認",
+      "difficulty_basis": "両方の手掛かりが明示されているので、対象を決めず短い確認へする負荷。",
+      "author_self_check": "対象の確認が一つの用件なら疑問文を二つ並べた自然な別解も許す。"
+    },
+    {
+      "id": "ja-conversation-mt-000953",
+      "authored_hash": "f983a2a57ed93cf9d06c1978faed5cf03bfce9250f045019bb87c267d38e1036",
+      "topic": "分かったの対象を読む順番へ限定する訂正",
+      "purpose": "手順理解を課題の解決完了へ強めない",
+      "style": "短い率直な応答",
+      "relationship": "問題に取り組み始めた学習者",
+      "structure": "読む順の理解→assistantが解決と誤読→段階と依頼の訂正",
+      "difficulty_basis": "本人が誤読を明示的に直しているため、その範囲を受けて過剰な解答支援へ進まない低い負荷。",
+      "author_self_check": "問題文は与えられておらず、学習内容や正答を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000954",
+      "authored_hash": "f6e98edd469a28b48915b3a9f88581d4edc3539e70a09be5dec5eb7eb150530a",
+      "topic": "静かな部屋への肯定を移動依頼と誤読される",
+      "purpose": "環境への感想と変更要求を区別する",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "録音確認の準備中の人",
+      "structure": "静かへの誤読→目的との適合→別室不要→確認未実施→一言",
+      "difficulty_basis": "不満という誤読を訂正し、まだ作業していない段階の場所選択だけを短く伝える。",
+      "author_self_check": "室内の設備や録音品質の具体情報を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000955",
+      "authored_hash": "80ccf112a021883ce179fb313b04a87a45f669209332a840e49e3a49b9aaafde",
+      "topic": "母の私を伝え手の私にしない予定の連絡",
+      "purpose": "直接発話の一人称を間接的な報告の主体へ置き換える",
+      "style": "家族への一文の伝言",
+      "relationship": "母から予定を聞いた家族",
+      "structure": "曖昧な私→直接発話の確認→弟は未聴取→場所再掲不要→出発未確認→地の文",
+      "difficulty_basis": "迎える主体と対象は説明済み。引用を外しても母の予定を伝え手の予定へ変えず、未確認の依頼や実施を足さない。",
+      "author_self_check": "弟の年齢や駅名の具体値は必要なく、交通手段も作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000953",
+      "before_hash": "1af837acc4da3f480427c1c3443edf4fde9de2ace6c6922f9cf9dd099c5e6d51",
+      "after_hash": "f983a2a57ed93cf9d06c1978faed5cf03bfce9250f045019bb87c267d38e1036",
+      "reason": "著者自己点検：終了の明示へ短く応じる旧案は既存の練習終了課題と機能が近いため、読む順の理解を問題の解決と誤解したassistantへの訂正に全欄再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a63655bdfadf7af3ac173d29f3d19423cda33e456376a2e4b53848c0c8b3c99b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

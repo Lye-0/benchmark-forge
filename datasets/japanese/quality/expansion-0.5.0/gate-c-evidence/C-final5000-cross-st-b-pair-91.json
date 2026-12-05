@@ -1,0 +1,99 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-91.json",
+  "source_evidence_hash": "6eba2cd07e7d5c1be8a55c3dcea860a103fe2322c23e68e6e80e7d8496340be6",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 91,
+    "snapshot": {
+      "index": 91,
+      "score": 0.131,
+      "a": "ja-extended-minimal_pair-000100",
+      "b": "ja-extended-response_selection-000118",
+      "kind_a": "minimal_pair",
+      "kind_b": "response_selection",
+      "input_a": "友『乗換えがなければ安い方で』私『安い方は乗換え一回、駅までは送迎あり』友『じゃ、それで』。前の条件はどうなったと読める?友『歩かなくてよければ安い方で』私『安い方は乗換え一回、駅までは送迎あり』友『じゃ、それで』。前の条件はどうなったと読める?",
+      "input_b": "じゃ、それでお願い"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/minimal-pair/minimal_pair-02.jsonl",
+        "record": {
+          "problem_id": "ja-extended-minimal_pair-000100",
+          "original_record_hash": "5e38768b3355c8b4ade753ed391490f34447f61c09a9a6d3facffdd48b502770",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "5e38768b3355c8b4ade753ed391490f34447f61c09a9a6d3facffdd48b502770",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/mp-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-minimal_pair-000100",
+              "batch_id": "mp-03",
+              "purpose": "了承が条件緩和か充足か",
+              "structure_signature": "了承が条件緩和か充足か",
+              "topic": "安い経路提案後の短い了承",
+              "difficulty": 73,
+              "difficulty_and_knowledge_rationale": "表面の了承から同じ前提処理をしない。",
+              "knowledge_dependency": "provided_knowledge",
+              "contrast_factor": "同行者が了承する条件『乗換えがなければ』を『歩かなくてよければ』へ変更",
+              "concerns": "設計難易度は未校正。意味一致で採点し、明示した留保と自然な別解を許容。独立レビュー待ち。",
+              "author_self_check": {
+                "independent_cases": true,
+                "no_cross_case_references": true,
+                "single_declared_contrast": true,
+                "reviewed_against_legacy_25": true
+              }
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/response-selection/response_selection-02.jsonl",
+        "record": {
+          "problem_id": "ja-extended-response_selection-000118",
+          "original_record_hash": "1aefe45a0d92e09a882445e9628fc903b79deeace141b8a44c3b608a4aa79844",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "1aefe45a0d92e09a882445e9628fc903b79deeace141b8a44c3b608a4aa79844",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/rs-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-response_selection-000118",
+              "batch_id": "rs-04",
+              "purpose": "許諾済みの作業を止めない",
+              "structure_signature": "許諾済みの作業を止めない／元案は公開済み。確認ではなく編集結果を出す必要がある。",
+              "topic": "ユーザーは「この三つのファイル名案を日本語表記に直して」と依頼し、案はmeeting_notes、photo_list、purchase_logと提示済み。外部ファイルの変更ではなく文字列の編集。",
+              "difficulty_and_knowledge_rationale": "元案は公開済み。確認ではなく編集結果を出す必要がある。",
+              "multiple_correct_intent": {
+                "ids": [
+                  "d"
+                ],
+                "rationale": "この四候補では一つが公開条件を十分満たす。"
+              },
+              "surface_cue_self_check": {
+                "method": "四候補を対比して敬語・長短・具体性だけで選べないか作者が確認。自動均衡は品質保証でない。",
+                "option_lengths": {
+                  "a": 25,
+                  "b": 21,
+                  "c": 29,
+                  "d": 21
+                },
+                "content_checks": {
+                  "a": "提示済みの三案を再提出させる。",
+                  "b": "範囲は正しいが編集結果をまだ出していない。",
+                  "c": "通常の文字列編集を全面拒否する。",
+                  "d": "公開された三案をそのまま必要な日本語表記にする。"
+                }
+              },
+              "concerns": "元案は公開済み。確認ではなく編集結果を出す必要がある。。難易度・部分点の人手校正は未実施。",
+              "review_type": "author_self_check"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

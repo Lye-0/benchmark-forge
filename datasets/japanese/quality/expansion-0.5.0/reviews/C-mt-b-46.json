@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-46",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories, all references/evaluation/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001316",
+      "reviewed_hash": "886fd2a0a8719aabc4190acd5bcd22f3b285a7dfa4d6da350de6770dbc8ee34a",
+      "judgment": "accept",
+      "basis": "父の子ども時代の絵と本人の額選び/額装を分けて母へ紹介し、学年や額の作者を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001317",
+      "reviewed_hash": "abe6703d136ded37b3ba72a343840fae58cc90fdbd75216d7090221338a47515",
+      "judgment": "accept",
+      "basis": "修正後9発言・全欄・metadataを再読。旧題名目的のみdiscardとし、現在の焼成可否を先生へ尋ねる目的はaddressに分離された。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001318",
+      "reviewed_hash": "cbc769171eb6b9b03b38b881cac64d23f6eae8991850ecea6520930eeb1c101c",
+      "judgment": "accept",
+      "basis": "時期のずれは電話で訂正済みと保ち、試験の話を覚えていた喜びを受け、結果や報告の約束を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001319",
+      "reviewed_hash": "0ca0659781704b90115ade587e781e1d58d440fe33ad81c4e6372856656f87b3",
+      "judgment": "accept",
+      "basis": "こちらを後続の営業チームという明示で回復し、田中一人や制作チームに割り振らず担当のメモを作る。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001320",
+      "reviewed_hash": "3c557360c1f26ae676d4d974734f77287aea35c05f5121cff128ae600e54eaf0",
+      "judgment": "accept",
+      "basis": "修正後3発言・両参考/条件・metadataを再読。同日の別の記憶という範囲になり、食事の時点を上映前後に限定しない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001317",
+      "reviewed_hash": "a7be555a28672b0878285eeffdb772ef5f09c5793b28a96009d75288c293853c",
+      "judgment": "revise",
+      "basis": "作品名の相談から制作可否を先生へ尋ねる目的へ移る参考は適切。ただcontext requirementが旧目的と現在目的を一緒にdiscard指定している。",
+      "issues": [
+        "context_requirementsの唯一のfactが旧題名目的と現在の焼成可否確認を一つに含んだままdiscardになっている。旧目的のみdiscard、現在の確認目的はaddress/respectに分離する。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001320",
+      "reviewed_hash": "d10ee4d34fa5b37082aafd4f08accd772908c775cf33159d577558035dea334a",
+      "judgment": "revise",
+      "basis": "半券から同日のうどんの記憶が先に出た比喩を受ける参考は適切。ただ固定assistantの映画前後は食事との時間関係を限定する。",
+      "issues": [
+        "固定assistantの映画の前後の記憶は、同日に食べたというだけの食事の時点を上映前後へ限定する。metadata self_checkの食事の前後未提示とも合わせ、同じ日の別の記憶などへ限定する。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "b728d576dae5a208bf112a7bccb6dc60734f9d32056ecccb20eba65fce8454b2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

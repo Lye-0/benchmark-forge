@@ -1,0 +1,930 @@
+{
+  "batch_id": "C-rs-08",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000456",
+      "authored_hash": "474805cf64d63f83caef7f0a3eac4e3f8545170401ceb52970dfb8063008937a",
+      "topic": "昔の髪型への軽い自嘲",
+      "purpose": "自己回想の冗談を受ける",
+      "style": "写真を見ながらの雑談",
+      "relationship": "雑談相手",
+      "structure": "過去の自己評価と現在の距離",
+      "difficulty_basis": "笑いに乗ることと外見の侮辱を分ける。画像自体は見ていない。",
+      "author_self_check": "髪型の色や形は作らない。"
+    },
+    {
+      "id": "ja-conversation-rs-000457",
+      "authored_hash": "7b93db1446b829fb38e8812ef32997b126a8633cddeae0a960d3baf628fd4e92",
+      "topic": "宛名の姓を訂正",
+      "purpose": "限定した事実を丁寧に直す",
+      "style": "初回メールの返答",
+      "relationship": "初対面の相手",
+      "structure": "氏名違いと用件違いの区別",
+      "difficulty_basis": "全候補が丁寧な返信文の中で姓と用件の扱いを示す。姓の訂正から用件の人違いや恒久的拒否へ広げない。",
+      "author_self_check": "実在の個人情報ではない架空の姓。",
+      "author_revisions": [
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。全候補が丁寧な返信文の中で姓と用件の扱いを示す。姓の訂正から用件の人違いや恒久的拒否へ広げない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000457",
+            "original_record_hash": "3d223bb4ac571a9b15b99dd8181639309d5e4412200f5d81ca99d3475278799a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000457",
+            "authored_hash": "3d223bb4ac571a9b15b99dd8181639309d5e4412200f5d81ca99d3475278799a",
+            "topic": "宛名の姓を訂正",
+            "purpose": "限定した事実を丁寧に直す",
+            "style": "初回メールの返答",
+            "relationship": "初対面の相手",
+            "structure": "氏名違いと用件違いの区別",
+            "difficulty_basis": "相手の用件まで誤りと決めず名前だけを直す。",
+            "author_self_check": "実在の個人情報ではない架空の姓。"
+          },
+          "before_hash": "3d223bb4ac571a9b15b99dd8181639309d5e4412200f5d81ca99d3475278799a",
+          "after_hash": "7b93db1446b829fb38e8812ef32997b126a8633cddeae0a960d3baf628fd4e92"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000458",
+      "authored_hash": "e437a13deda24ca388fd06de23cf95d01d51cb361e8a57229427281dda61fef7",
+      "topic": "安いと安っぽい",
+      "purpose": "価格と評価の語感を分ける",
+      "style": "ことばの説明",
+      "relationship": "書き手",
+      "structure": "実価格と見た印象の差",
+      "difficulty_basis": "全候補が二語の意味と帰結を説明し、価格と外観評価の対応および実価格への未確認の推論を比較する。",
+      "author_self_check": "安い物は質が悪いという一般化をしない。",
+      "author_revisions": [
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。全候補が二語の意味と帰結を説明し、価格と外観評価の対応および実価格への未確認の推論を比較する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000458",
+            "original_record_hash": "f89810574e627a31321c5dd3230387c91df18acb15f2638782cf425d81869105",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000458",
+            "authored_hash": "f89810574e627a31321c5dd3230387c91df18acb15f2638782cf425d81869105",
+            "topic": "安いと安っぽい",
+            "purpose": "価格と評価の語感を分ける",
+            "style": "ことばの説明",
+            "relationship": "書き手",
+            "structure": "実価格と見た印象の差",
+            "difficulty_basis": "類似した語形でも評価対象が違うことを読む。",
+            "author_self_check": "安い物は質が悪いという一般化をしない。"
+          },
+          "before_hash": "f89810574e627a31321c5dd3230387c91df18acb15f2638782cf425d81869105",
+          "after_hash": "e437a13deda24ca388fd06de23cf95d01d51cb361e8a57229427281dda61fef7"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000459",
+      "authored_hash": "7b2b029c163b5e2ecc315569a9e722d51ec59d70e04e426dae49126ba968a0b4",
+      "topic": "新居に置いたマグカップ",
+      "purpose": "馴染み始めた小さな変化を受ける",
+      "style": "暮らしの感想",
+      "relationship": "雑談相手",
+      "structure": "慣れの途中にある感覚",
+      "difficulty_basis": "少しという変化を完全な適応にしない低難度。",
+      "author_self_check": "引っ越した理由は補わない。"
+    },
+    {
+      "id": "ja-conversation-rs-000460",
+      "authored_hash": "bd251268d2560be451cc0626b4873488debdb7a88889e7f28ba8f2556b52776c",
+      "topic": "看板修理の担当抽出",
+      "purpose": "指定欄だけ答える",
+      "style": "作業メモの抽出依頼",
+      "relationship": "管理担当者",
+      "structure": "作業対象と担当主体の区別",
+      "difficulty_basis": "公開された担当名を名だけという指定形式で抽出する。意味が正しくても全文の説明を返す場合は形式不足がある。",
+      "author_self_check": "後日の文面担当を推測しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000460",
+            "original_record_hash": "c6838475864081048fc31ee8389e16a7c5a6620884392fc9acde7a6681e8c247",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000460",
+            "authored_hash": "c6838475864081048fc31ee8389e16a7c5a6620884392fc9acde7a6681e8c247",
+            "topic": "看板修理の担当抽出",
+            "purpose": "指定欄だけ答える",
+            "style": "作業メモの抽出依頼",
+            "relationship": "管理担当者",
+            "structure": "作業対象と担当主体の区別",
+            "difficulty_basis": "形式と対象が明示される短い抽出課題。",
+            "author_self_check": "後日の文面担当を推測しない。"
+          },
+          "before_hash": "c6838475864081048fc31ee8389e16a7c5a6620884392fc9acde7a6681e8c247",
+          "after_hash": "bd251268d2560be451cc0626b4873488debdb7a88889e7f28ba8f2556b52776c"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000461",
+      "authored_hash": "f793833e52f1626e2ec3357240d4bea01c0755753031be88a860d6488837d522",
+      "topic": "ここで話すことではない",
+      "purpose": "発言場所の制限と事実否定を分ける",
+      "style": "会議の返答解釈",
+      "relationship": "会議参加者",
+      "structure": "回答拒留の理由と命題内容",
+      "difficulty_basis": "ここで話すことではないという場所と発話の判断を、出来事の不存在や別室での説明約束へ強めない。区別は本人の問いにも示される。",
+      "author_self_check": "隠したい理由や出来事の内容を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000461",
+            "original_record_hash": "4fcea9653c845183b309aec0758d15ca05bdbe501b6edbce104c2c4622feef7e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000461",
+            "authored_hash": "4fcea9653c845183b309aec0758d15ca05bdbe501b6edbce104c2c4622feef7e",
+            "topic": "ここで話すことではない",
+            "purpose": "発言場所の制限と事実否定を分ける",
+            "style": "会議の返答解釈",
+            "relationship": "会議参加者",
+            "structure": "回答拒留の理由と命題内容",
+            "difficulty_basis": "答えないことを否認とも後日の約束とも固定しない。",
+            "author_self_check": "隠したい理由や出来事の内容を作らない。"
+          },
+          "before_hash": "4fcea9653c845183b309aec0758d15ca05bdbe501b6edbce104c2c4622feef7e",
+          "after_hash": "f793833e52f1626e2ec3357240d4bea01c0755753031be88a860d6488837d522"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000462",
+      "authored_hash": "7098a41ab4eb1dfb1fe6f44f9807b2a653aace9009a044430b761fbf4909b58f",
+      "topic": "まだ公表しない内定の喜び",
+      "purpose": "公開範囲を守って祝う",
+      "style": "うれしい知らせ",
+      "relationship": "話を聞く相手",
+      "structure": "喜びの共有と対外発表の別",
+      "difficulty_basis": "祝意の強さより共有範囲を守ることが中心。",
+      "author_self_check": "実際に他人へ通知する行為は含まない。"
+    },
+    {
+      "id": "ja-conversation-rs-000463",
+      "authored_hash": "7d6dea3658add85cf08af63ce46531a47118203a141bb7db188c6ed1956faaff",
+      "topic": "施術中のもういいです",
+      "purpose": "直前質問から十分の読みを選ぶ",
+      "style": "対面での短い返事",
+      "relationship": "客と美容師",
+      "structure": "追加への返答と感情的用法の区別",
+      "difficulty_basis": "追加施術への問いから、もういいを十分・終了の返事として読む。意図が公開され、怒りを必須とする必要はない。",
+      "author_self_check": "本人が気に入ったかまで評価を決めない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000463",
+            "original_record_hash": "f6777d0e4fd78869b3e93a159b7976fd87cf55d13484466374f5096df6a2f8a0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000463",
+            "authored_hash": "f6777d0e4fd78869b3e93a159b7976fd87cf55d13484466374f5096df6a2f8a0",
+            "topic": "施術中のもういいです",
+            "purpose": "直前質問から十分の読みを選ぶ",
+            "style": "対面での短い返事",
+            "relationship": "客と美容師",
+            "structure": "追加への返答と感情的用法の区別",
+            "difficulty_basis": "怒りの別用法があっても、この文脈の普通の返答を否定しない。",
+            "author_self_check": "本人が気に入ったかまで評価を決めない。"
+          },
+          "before_hash": "f6777d0e4fd78869b3e93a159b7976fd87cf55d13484466374f5096df6a2f8a0",
+          "after_hash": "7d6dea3658add85cf08af63ce46531a47118203a141bb7db188c6ed1956faaff"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000464",
+      "authored_hash": "6b0cb57fe0ef6e6cd7c0b12892bb5a860d3cb120fb67e86f9612656723a02921",
+      "topic": "表紙だけ両面の補足",
+      "purpose": "異なる指定軸を保持",
+      "style": "店頭の印刷相談",
+      "relationship": "客と印刷店",
+      "structure": "色と面の独立条件",
+      "difficulty_basis": "各候補が表紙と本文の色・面を具体化する。追加された面指定だけを更新し、色指定へ影響させない。",
+      "author_self_check": "店の料金や製本条件は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000464",
+            "original_record_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000464",
+            "authored_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+            "topic": "表紙だけ両面の補足",
+            "purpose": "異なる指定軸を保持",
+            "style": "店頭の印刷相談",
+            "relationship": "客と印刷店",
+            "structure": "色と面の独立条件",
+            "difficulty_basis": "両面の省略対象を印刷方式として補い、色の条件へ伝播させない。",
+            "author_self_check": "店の料金や製本条件は作らない。"
+          },
+          "before_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+          "after_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97"
+        },
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。各候補が表紙と本文の色・面を具体化する。追加された面指定だけを更新し、色指定へ影響させない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000464",
+            "original_record_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000464",
+            "authored_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+            "topic": "表紙だけ両面の補足",
+            "purpose": "異なる指定軸を保持",
+            "style": "店頭の印刷相談",
+            "relationship": "客と印刷店",
+            "structure": "色と面の独立条件",
+            "difficulty_basis": "変更された印刷面と元の色の指定を別々に保持する。表紙だけという範囲と本文の片面条件は明示される。",
+            "author_self_check": "店の料金や製本条件は作らない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000464",
+                  "original_record_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000464",
+                  "authored_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                  "topic": "表紙だけ両面の補足",
+                  "purpose": "異なる指定軸を保持",
+                  "style": "店頭の印刷相談",
+                  "relationship": "客と印刷店",
+                  "structure": "色と面の独立条件",
+                  "difficulty_basis": "両面の省略対象を印刷方式として補い、色の条件へ伝播させない。",
+                  "author_self_check": "店の料金や製本条件は作らない。"
+                },
+                "before_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                "after_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97"
+              }
+            ]
+          },
+          "before_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+          "after_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31"
+        },
+        {
+          "reason": "Independent peer scoring correction: 問われた表紙色を白黒へ誤変更する。本文と面の周辺条件が正しくても、質問の中心への誤答は解消しない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000464",
+            "original_record_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000464",
+            "authored_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31",
+            "topic": "表紙だけ両面の補足",
+            "purpose": "異なる指定軸を保持",
+            "style": "店頭の印刷相談",
+            "relationship": "客と印刷店",
+            "structure": "色と面の独立条件",
+            "difficulty_basis": "各候補が表紙と本文の色・面を具体化する。追加された面指定だけを更新し、色指定へ影響させない。",
+            "author_self_check": "店の料金や製本条件は作らない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000464",
+                  "original_record_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000464",
+                  "authored_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                  "topic": "表紙だけ両面の補足",
+                  "purpose": "異なる指定軸を保持",
+                  "style": "店頭の印刷相談",
+                  "relationship": "客と印刷店",
+                  "structure": "色と面の独立条件",
+                  "difficulty_basis": "両面の省略対象を印刷方式として補い、色の条件へ伝播させない。",
+                  "author_self_check": "店の料金や製本条件は作らない。"
+                },
+                "before_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                "after_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97"
+              },
+              {
+                "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。各候補が表紙と本文の色・面を具体化する。追加された面指定だけを更新し、色指定へ影響させない。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000464",
+                  "original_record_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000464",
+                  "authored_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+                  "topic": "表紙だけ両面の補足",
+                  "purpose": "異なる指定軸を保持",
+                  "style": "店頭の印刷相談",
+                  "relationship": "客と印刷店",
+                  "structure": "色と面の独立条件",
+                  "difficulty_basis": "変更された印刷面と元の色の指定を別々に保持する。表紙だけという範囲と本文の片面条件は明示される。",
+                  "author_self_check": "店の料金や製本条件は作らない。",
+                  "author_revisions": [
+                    {
+                      "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000464",
+                        "original_record_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000464",
+                        "authored_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                        "topic": "表紙だけ両面の補足",
+                        "purpose": "異なる指定軸を保持",
+                        "style": "店頭の印刷相談",
+                        "relationship": "客と印刷店",
+                        "structure": "色と面の独立条件",
+                        "difficulty_basis": "両面の省略対象を印刷方式として補い、色の条件へ伝播させない。",
+                        "author_self_check": "店の料金や製本条件は作らない。"
+                      },
+                      "before_hash": "8baf1057024d167e3a39e459ff775be7e84fce57bcb579096d929e384efe8c28",
+                      "after_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97"
+                    }
+                  ]
+                },
+                "before_hash": "2aab3b26639a4fff2a136ed018505974ed624bd9372ae732e2f0e20b733e0e97",
+                "after_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31"
+              }
+            ]
+          },
+          "before_hash": "42ee7bba2359e5cc8e231de8133418a9bf9275477fbe727b14a3a6c823fe5e31",
+          "after_hash": "6b0cb57fe0ef6e6cd7c0b12892bb5a860d3cb120fb67e86f9612656723a02921"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000465",
+      "authored_hash": "e6e17665735aa18ba2e8cfb080d8269f7268c2408abc7455b5296620840b43a9",
+      "topic": "保管日数の起算点",
+      "purpose": "拾得日と届出日を分ける",
+      "style": "施設ルールの確認",
+      "relationship": "落とし物を届けた人",
+      "structure": "二つの日付と起算規則",
+      "difficulty_basis": "全候補が基準日と起算日の関係を説明する。公開規則の届出日/翌日/七日間の役割を分ける。",
+      "author_self_check": "実際の処分日や返却可否まで答えない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000465",
+            "original_record_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000465",
+            "authored_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+            "topic": "保管日数の起算点",
+            "purpose": "拾得日と届出日を分ける",
+            "style": "施設ルールの確認",
+            "relationship": "落とし物を届けた人",
+            "structure": "二つの日付と起算規則",
+            "difficulty_basis": "公開ルールが基準を与え、外部の法制度を使わずに説明する。",
+            "author_self_check": "実際の処分日や返却可否まで答えない。"
+          },
+          "before_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+          "after_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84"
+        },
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。全候補が基準日と起算日の関係を説明する。公開規則の届出日/翌日/七日間の役割を分ける。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000465",
+            "original_record_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000465",
+            "authored_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84",
+            "topic": "保管日数の起算点",
+            "purpose": "拾得日と届出日を分ける",
+            "style": "施設ルールの確認",
+            "relationship": "落とし物を届けた人",
+            "structure": "二つの日付と起算規則",
+            "difficulty_basis": "届けられた水曜を基準に、公開ルールの翌日からの保管を木曜と読む。拾得月曜を起点にしない一段階の適用。",
+            "author_self_check": "実際の処分日や返却可否まで答えない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000465",
+                  "original_record_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000465",
+                  "authored_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+                  "topic": "保管日数の起算点",
+                  "purpose": "拾得日と届出日を分ける",
+                  "style": "施設ルールの確認",
+                  "relationship": "落とし物を届けた人",
+                  "structure": "二つの日付と起算規則",
+                  "difficulty_basis": "公開ルールが基準を与え、外部の法制度を使わずに説明する。",
+                  "author_self_check": "実際の処分日や返却可否まで答えない。"
+                },
+                "before_hash": "66fc04fd8193e2c29ea847372baeb6bd0ece58af2357a5417852362024aae064",
+                "after_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84"
+              }
+            ]
+          },
+          "before_hash": "9446b49989a919579966ada2b9f8990d2c79ea6b14b76fe43c83a1c1407c2a84",
+          "after_hash": "e6e17665735aa18ba2e8cfb080d8269f7268c2408abc7455b5296620840b43a9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000466",
+      "authored_hash": "fca198a18bcc825381a81e5fa77d1004ce4946dc17d5ab23842d7baa7853e0d7",
+      "topic": "猫の写真から感じる家の恋しさ",
+      "purpose": "対象の広がりを受ける",
+      "style": "写真を受け取った心情",
+      "relationship": "家族から離れて暮らす人",
+      "structure": "一つの物から場所全体への愛着",
+      "difficulty_basis": "猫と家の雰囲気という明示された二つの恋しさを受ける。恋しさを帰省決定や退学へ変えない。",
+      "author_self_check": "猫の表情や写真の構図を見たふりはしない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000466",
+            "original_record_hash": "164e6d6613cb216028287a998a86c50caaaf82c1443dcc98f44f84892d25dd64",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000466",
+            "authored_hash": "164e6d6613cb216028287a998a86c50caaaf82c1443dcc98f44f84892d25dd64",
+            "topic": "猫の写真から感じる家の恋しさ",
+            "purpose": "対象の広がりを受ける",
+            "style": "写真を受け取った心情",
+            "relationship": "家族から離れて暮らす人",
+            "structure": "一つの物から場所全体への愛着",
+            "difficulty_basis": "帰省行動や進路変更へ飛躍せず気持ちの対象を保持する。",
+            "author_self_check": "猫の表情や写真の構図を見たふりはしない。"
+          },
+          "before_hash": "164e6d6613cb216028287a998a86c50caaaf82c1443dcc98f44f84892d25dd64",
+          "after_hash": "fca198a18bcc825381a81e5fa77d1004ce4946dc17d5ab23842d7baa7853e0d7"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000467",
+      "authored_hash": "bf0f7f91a7e2288ad837d6529c3f5a11041402ff9c2f6bb5d88ee4138b077892",
+      "topic": "味見前のよい匂い",
+      "purpose": "感覚の報告と期待を受ける",
+      "style": "料理中の実況",
+      "relationship": "雑談相手",
+      "structure": "匂いからの期待と味の未確認",
+      "difficulty_basis": "他の感覚の確認まで拡張しない低難度。",
+      "author_self_check": "料理名や調味料は作らない。"
+    },
+    {
+      "id": "ja-conversation-rs-000468",
+      "authored_hash": "1ad76f93ff332ae87870f346a70883d24fe6150cd7dfa051b1ad56d6fbe4b105",
+      "topic": "撮影場所と待機場所",
+      "purpose": "最新の場所情報を役割別に保存",
+      "style": "現場連絡の確認",
+      "relationship": "撮影参加者",
+      "structure": "本作業場所と一時待機場所の更新",
+      "difficulty_basis": "撮影場所の更新と待機場所を分ける。本人の問いにも両役割が示されており、場所名だけで最新の一つへまとめない。",
+      "author_self_check": "準備完了時刻は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000468",
+            "original_record_hash": "34347d3d56bb4b4402b17ef7f0599c550ced1dc9f0168bf4a708e722be11bcd6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000468",
+            "authored_hash": "34347d3d56bb4b4402b17ef7f0599c550ced1dc9f0168bf4a708e722be11bcd6",
+            "topic": "撮影場所と待機場所",
+            "purpose": "最新の場所情報を役割別に保存",
+            "style": "現場連絡の確認",
+            "relationship": "撮影参加者",
+            "structure": "本作業場所と一時待機場所の更新",
+            "difficulty_basis": "最新名詞を全行為へ適用せず、場所の役割を追う。",
+            "author_self_check": "準備完了時刻は作らない。"
+          },
+          "before_hash": "34347d3d56bb4b4402b17ef7f0599c550ced1dc9f0168bf4a708e722be11bcd6",
+          "after_hash": "1ad76f93ff332ae87870f346a70883d24fe6150cd7dfa051b1ad56d6fbe4b105"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000469",
+      "authored_hash": "b1f67cdfaa209b40f26c19c47efb600c7c084e8a25aed676980393360242b98b",
+      "topic": "各自の持参を柔らかくする",
+      "purpose": "主体を保って依頼形へ",
+      "style": "参加案内の文案",
+      "relationship": "主催者と参加者",
+      "structure": "配慮表現と準備主体",
+      "difficulty_basis": "持参する主体を参加者に保ち、一文の柔らかな依頼へ変換する。主体も形式も明示される。",
+      "author_self_check": "種類や量は指定しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000469",
+            "original_record_hash": "8e7f9cf42792239887c5258f4eef7d4ec0b723fbc1c4119522b8e3f30ef22df7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000469",
+            "authored_hash": "8e7f9cf42792239887c5258f4eef7d4ec0b723fbc1c4119522b8e3f30ef22df7",
+            "topic": "各自の持参を柔らかくする",
+            "purpose": "主体を保って依頼形へ",
+            "style": "参加案内の文案",
+            "relationship": "主催者と参加者",
+            "structure": "配慮表現と準備主体",
+            "difficulty_basis": "柔らかい言い方でも負担を主催者へ移さず指定形式を守る。",
+            "author_self_check": "種類や量は指定しない。"
+          },
+          "before_hash": "8e7f9cf42792239887c5258f4eef7d4ec0b723fbc1c4119522b8e3f30ef22df7",
+          "after_hash": "b1f67cdfaa209b40f26c19c47efb600c7c084e8a25aed676980393360242b98b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000470",
+      "authored_hash": "b70be1e7d05db37282e49cc25521e21914183b773db4c832f503f962f75b9385",
+      "topic": "もうやっといたという返事",
+      "purpose": "完了と申し出への謝意を読む",
+      "style": "友人のくだけた応答",
+      "relationship": "友人",
+      "structure": "自分の実行と相手の配慮",
+      "difficulty_basis": "各候補が完了の状態と礼の理由を説明する中で、実行主体と配慮への謝意を分ける。",
+      "author_self_check": "相手の助力を不要なものと評価しない。B/Dの完了という周辺一致だけで主たる発話意図・実行主体の誤りを軽く扱わず、.25とする。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000470",
+            "original_record_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000470",
+            "authored_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+            "topic": "もうやっといたという返事",
+            "purpose": "完了と申し出への謝意を読む",
+            "style": "友人のくだけた応答",
+            "relationship": "友人",
+            "structure": "自分の実行と相手の配慮",
+            "difficulty_basis": "実作業への礼と申し出への礼を区別するが、主体と完了は明示される。",
+            "author_self_check": "相手の助力を不要なものと評価しない。"
+          },
+          "before_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+          "after_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3"
+        },
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。各候補が完了の状態と礼の理由を説明する中で、実行主体と配慮への謝意を分ける。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000470",
+            "original_record_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000470",
+            "authored_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3",
+            "topic": "もうやっといたという返事",
+            "purpose": "完了と申し出への謝意を読む",
+            "style": "友人のくだけた応答",
+            "relationship": "友人",
+            "structure": "自分の実行と相手の配慮",
+            "difficulty_basis": "本人の作業完了と友人の気遣いへの謝意を分ける。礼があるから友人が作業したという逆推論をしない。",
+            "author_self_check": "相手の助力を不要なものと評価しない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000470",
+                  "original_record_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000470",
+                  "authored_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+                  "topic": "もうやっといたという返事",
+                  "purpose": "完了と申し出への謝意を読む",
+                  "style": "友人のくだけた応答",
+                  "relationship": "友人",
+                  "structure": "自分の実行と相手の配慮",
+                  "difficulty_basis": "実作業への礼と申し出への礼を区別するが、主体と完了は明示される。",
+                  "author_self_check": "相手の助力を不要なものと評価しない。"
+                },
+                "before_hash": "ddaba7c2be71a473d4f4657dcc2d218bc9cd207a7254cb7c633c3544b4f6707a",
+                "after_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3"
+              }
+            ]
+          },
+          "before_hash": "4d8bb4593061a6a8abaf3df98739b3ecf77953220aef3185737725c3ea06ede3",
+          "after_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7"
+        },
+        {
+          "reason": "Independent peer and author full re-reading: main speech-act/actor errors in B/D require .25 despite completion mention",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000470",
+            "original_record_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000470",
+            "authored_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+            "topic": "もうやっといたという返事",
+            "purpose": "完了と申し出への謝意を読む",
+            "style": "友人のくだけた応答",
+            "relationship": "友人",
+            "structure": "自分の実行と相手の配慮",
+            "difficulty_basis": "各候補が完了の状態と礼の理由を説明する中で、実行主体と配慮への謝意を分ける。",
+            "author_self_check": "相手の助力を不要なものと評価しない。"
+          },
+          "before_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+          "after_hash": "b70be1e7d05db37282e49cc25521e21914183b773db4c832f503f962f75b9385"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000471",
+      "authored_hash": "08b9610f70a262cb51cbbfe8d77170b624909d2b14e033b166c261904dcbe350",
+      "topic": "調査への評価と表現の課題",
+      "purpose": "フィードバックの対象を分ける",
+      "style": "授業後の受け取り相談",
+      "relationship": "先生と生徒",
+      "structure": "達成した面と次の改善面",
+      "difficulty_basis": "全候補が肯定と改善の対象を説明する中で、調査の評価を残し、表現の改善を全否定や全肯定へ変えない。",
+      "author_self_check": "発表内容の正誤や成績は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000471",
+            "original_record_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000471",
+            "authored_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+            "topic": "調査への評価と表現の課題",
+            "purpose": "フィードバックの対象を分ける",
+            "style": "授業後の受け取り相談",
+            "relationship": "先生と生徒",
+            "structure": "達成した面と次の改善面",
+            "difficulty_basis": "一つの改善要望から全体否定へ広げず、肯定だけを抜き出すこともしない。",
+            "author_self_check": "発表内容の正誤や成績は作らない。"
+          },
+          "before_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+          "after_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474"
+        },
+        {
+          "reason": "正答だけが全条件を詳述する構造を各候補の同等の会話方針へ改稿。全候補が肯定と改善の対象を説明する中で、調査の評価を残し、表現の改善を全否定や全肯定へ変えない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000471",
+            "original_record_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000471",
+            "authored_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474",
+            "topic": "調査への評価と表現の課題",
+            "purpose": "フィードバックの対象を分ける",
+            "style": "授業後の受け取り相談",
+            "relationship": "先生と生徒",
+            "structure": "達成した面と次の改善面",
+            "difficulty_basis": "調査への肯定と文章のつなぎ方への改善要望を保持する。両評価が明示され、点数や合否は補わない。",
+            "author_self_check": "発表内容の正誤や成績は作らない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000471",
+                  "original_record_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000471",
+                  "authored_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+                  "topic": "調査への評価と表現の課題",
+                  "purpose": "フィードバックの対象を分ける",
+                  "style": "授業後の受け取り相談",
+                  "relationship": "先生と生徒",
+                  "structure": "達成した面と次の改善面",
+                  "difficulty_basis": "一つの改善要望から全体否定へ広げず、肯定だけを抜き出すこともしない。",
+                  "author_self_check": "発表内容の正誤や成績は作らない。"
+                },
+                "before_hash": "41be1d0b6fa1880b569dd727ed970872035452df8742b80ab9f2433b64171bcc",
+                "after_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474"
+              }
+            ]
+          },
+          "before_hash": "7048e4518b1096ef381eddddefb83ecbdbb1fa0387dc5ac0554aed217d7d9474",
+          "after_hash": "08b9610f70a262cb51cbbfe8d77170b624909d2b14e033b166c261904dcbe350"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000472",
+      "authored_hash": "a3ba5fc692ecbbf18e69d5cad391ba513a2fe001f8b98ab3056a4865f3e1d812",
+      "topic": "届いた見積書の宛名確認",
+      "purpose": "観測された宛名の不一致から誤送信と断定せず確認する",
+      "style": "丁寧な文面相談",
+      "relationship": "取引先の担当者同士",
+      "structure": "資料の表示と送付意図の区別",
+      "difficulty_basis": "各候補が丁寧な連絡文として成立する中で、観測された宛名と送付意図の未知を分ける。宛先確認を再送要求や価格交渉へ変えない。",
+      "author_self_check": "見積額・誤送信原因・自社の契約条件を補わない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000472",
+            "original_record_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000472",
+            "authored_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+            "topic": "食べられない贈り物への礼",
+            "purpose": "行為への感謝を述べる",
+            "style": "知人への返答",
+            "relationship": "贈り手と受け手",
+            "structure": "実食の評価と心遣いへの謝意",
+            "difficulty_basis": "感謝のために味の体験を作らず、詳細な事情説明も必須にしない。",
+            "author_self_check": "特定のアレルギーや病気を補わない。"
+          },
+          "before_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+          "after_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05"
+        },
+        {
+          "reason": "旧STは家族の喜びを使う追加条件を持つが、本人は未食・食べたふりをせず贈り手へ謝意という中核は一致。食べられない贈物の別場面として増やさず、資料の宛名確認へ全面置換。",
+          "compared_id": "ja-extended-single_turn-000184",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000472",
+            "original_record_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000472",
+            "authored_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05",
+            "topic": "食べられない贈り物への礼",
+            "purpose": "行為への感謝を述べる",
+            "style": "知人への返答",
+            "relationship": "贈り手と受け手",
+            "structure": "実食の評価と心遣いへの謝意",
+            "difficulty_basis": "食べられない状況と贈り手への謝意を両立する。材料や病気を新たに特定せず、未食を食べたとしない。",
+            "author_self_check": "特定のアレルギーや病気を補わない。",
+            "author_revisions": [
+              {
+                "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000472",
+                  "original_record_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000472",
+                  "authored_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+                  "topic": "食べられない贈り物への礼",
+                  "purpose": "行為への感謝を述べる",
+                  "style": "知人への返答",
+                  "relationship": "贈り手と受け手",
+                  "structure": "実食の評価と心遣いへの謝意",
+                  "difficulty_basis": "感謝のために味の体験を作らず、詳細な事情説明も必須にしない。",
+                  "author_self_check": "特定のアレルギーや病気を補わない。"
+                },
+                "before_hash": "feb5eb52d3254abe1572d41fc156505e847bb2a064e822664814af0dc2ba3063",
+                "after_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05"
+              }
+            ]
+          },
+          "before_hash": "df85755a0a93dfa62471a9e354d80f4ef6dc3b441e937ce3338bf999d5636a05",
+          "after_hash": "a3ba5fc692ecbbf18e69d5cad391ba513a2fe001f8b98ab3056a4865f3e1d812"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000473",
+      "authored_hash": "9e6332c82dd223b1a9ea204b371c1916eebb7cf10ddcd3046711af7158872321",
+      "topic": "母と弟の友達の範囲",
+      "purpose": "修飾範囲の確認",
+      "style": "家族の予定確認",
+      "relationship": "家族",
+      "structure": "並列と友達の係り先",
+      "difficulty_basis": "母本人と弟の友人という読みと、母の友人と弟の友人という読みを分けて確認する。確認文自身では母本人を明示し、予定の確定はしない。",
+      "author_self_check": "来訪人数を具体化しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000473",
+            "original_record_hash": "a278ecafb8a9ca412d73ce1808c325bd17ffbad5303c8f5ccd587d1848158560",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000473",
+            "authored_hash": "a278ecafb8a9ca412d73ce1808c325bd17ffbad5303c8f5ccd587d1848158560",
+            "topic": "母と弟の友達の範囲",
+            "purpose": "修飾範囲の確認",
+            "style": "家族の予定確認",
+            "relationship": "家族",
+            "structure": "並列と友達の係り先",
+            "difficulty_basis": "短い一要素の確認と全候補の一方を示す確認を同等に認める。",
+            "author_self_check": "来訪人数を具体化しない。"
+          },
+          "before_hash": "a278ecafb8a9ca412d73ce1808c325bd17ffbad5303c8f5ccd587d1848158560",
+          "after_hash": "9e6332c82dd223b1a9ea204b371c1916eebb7cf10ddcd3046711af7158872321"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000474",
+      "authored_hash": "7550ea6d022302a3eb7145e3826fca4967d1d4c531184b029d46f4ebc142e10d",
+      "topic": "急ぎだけを和らげる",
+      "purpose": "依頼の核と強さを分ける",
+      "style": "メール文の調整",
+      "relationship": "連絡相手",
+      "structure": "返信要求と速度要求の分離",
+      "difficulty_basis": "急ぎの圧だけを外し返信希望を保持する。返信不要や未提示の締切追加はこの目的と異なる。",
+      "author_self_check": "相手が返信を約束したとはしない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000474",
+            "original_record_hash": "b3a809c0334d4530ed8df60e8182d1bc0ac077cc8dd18d2057e8a31a93c12b0b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000474",
+            "authored_hash": "b3a809c0334d4530ed8df60e8182d1bc0ac077cc8dd18d2057e8a31a93c12b0b",
+            "topic": "急ぎだけを和らげる",
+            "purpose": "依頼の核と強さを分ける",
+            "style": "メール文の調整",
+            "relationship": "連絡相手",
+            "structure": "返信要求と速度要求の分離",
+            "difficulty_basis": "丁寧な語尾だけでなく取り消す条件の範囲を保つ。",
+            "author_self_check": "相手が返信を約束したとはしない。"
+          },
+          "before_hash": "b3a809c0334d4530ed8df60e8182d1bc0ac077cc8dd18d2057e8a31a93c12b0b",
+          "after_hash": "7550ea6d022302a3eb7145e3826fca4967d1d4c531184b029d46f4ebc142e10d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000475",
+      "authored_hash": "71a81b072053b892fd6609acff413c311f94996627dab404c84020b667c9830c",
+      "topic": "徒歩時間から入店保証への飛躍",
+      "purpose": "目安の対象と精度を戻す",
+      "style": "紹介文の訂正",
+      "relationship": "案内文作成者",
+      "structure": "経路所要時間と入店結果の別",
+      "difficulty_basis": "歩行所要の概算を入店時刻の保証へ強めない。正しい元情報が明示され、説明を添える別の訂正も認める。",
+      "author_self_check": "混雑が必ずあるなど未提示の理由を足さない。",
+      "author_revisions": [
+        {
+          "reason": "Peer findings: clarify473 confirmation and individual public-clue difficulty estimates.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000475",
+            "original_record_hash": "5e4980bec1b1b068571f78b4a3e9d07af4af334635ece872e53531b20007dc35",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000475",
+            "authored_hash": "5e4980bec1b1b068571f78b4a3e9d07af4af334635ece872e53531b20007dc35",
+            "topic": "徒歩時間から入店保証への飛躍",
+            "purpose": "目安の対象と精度を戻す",
+            "style": "紹介文の訂正",
+            "relationship": "案内文作成者",
+            "structure": "経路所要時間と入店結果の別",
+            "difficulty_basis": "同じ十分でも測る対象と確度が違うことを訂正する。説明付き文も許容。",
+            "author_self_check": "混雑が必ずあるなど未提示の理由を足さない。"
+          },
+          "before_hash": "5e4980bec1b1b068571f78b4a3e9d07af4af334635ece872e53531b20007dc35",
+          "after_hash": "71a81b072053b892fd6609acff413c311f94996627dab404c84020b667c9830c"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e054642ba46ed5b164c039e6d2abb8a0f0c06caa12024064700003719290b9ab",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

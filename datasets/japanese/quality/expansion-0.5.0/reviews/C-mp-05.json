@@ -1,0 +1,301 @@
+{
+  "batch_id": "C-mp-05",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全25件両caseの全公開history・全参考/意図・contrast・全authoring/分類/タグ/知識/難度を独立全文読了。人手・実測なし。",
+  "summary": {
+    "accept": 25,
+    "revise": 0,
+    "full_records_read": 25,
+    "corrected_records_reread": 6
+  },
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000401",
+      "reviewed_hash": "136cf53fd00eb8d83a79f75889d05f9a15edd7890542d9ba227e1b706e88aa59",
+      "judgment": "accept",
+      "basis": "完了と試行・意図を分け、ようとしたから必ず失敗としない。濡れたかも追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000402",
+      "reviewed_hash": "04300d5e0b6ea096e7fc9c5f1b9ef07de0c226c688b4505e1d4e265fa646d787",
+      "judgment": "accept",
+      "basis": "尋ねる伺うと自分から述べる申し上げるを区別し、敬語らしさだけで受付目的への適合を判定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000403",
+      "reviewed_hash": "0726e6295fc83553bde3e01dc003c288190175f1589ce5afaab719d466a46722",
+      "judgment": "accept",
+      "basis": "全文再読。処分に統一し紙の文字消去の別読みを除去。媒体の局所定義と廃棄許可の別を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000403",
+          "reviewed_hash": "b9938850b939e7b6f148f346034aa692fe92bcf24eced73ead6560bc471d21da",
+          "judgment": "revise",
+          "basis": "局所定義を優先する狙いはよいが、紙の控えを消すは紙の文字消去とも読め、紙廃棄への同一化が不自然。",
+          "issues": [
+            "共通の動詞を処分にすれば紙でもデータでも対象廃棄の意味を保てる。全intent/ref/metaも消すの語の曖昧さを除く。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[*].messages[-1].content",
+              "proposed": "「控えを処分しても原本は残る」という説明は紙を捨ててよいということ？",
+              "reason": "共通の動詞を処分にすれば紙でもデータでも対象廃棄の意味を保てる。全intent/ref/metaも消すの語の曖昧さを除く。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000404",
+      "reviewed_hash": "763c1838e8ac93d0cc61c3d5cad02121f3dd11f5aa78281d5a42b30799642e2f",
+      "judgment": "accept",
+      "basis": "ワンチャンとひょっとしたらを可能性として同等に扱い、成功率や一回限定を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000405",
+      "reviewed_hash": "4aa552b04593d7fb7b3b05568073862c8fdbf485a54d9846c39796dad84de36a",
+      "judgment": "accept",
+      "basis": "全文再読。後続返却から袋の主読みを両側で許すsame_intentへ修正。中間行為の未記述を不存在とせず、別対象への留保も認める。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000405",
+          "reviewed_hash": "685daf49cb150e99c624b1899d520c3de0924c72e44411c07120293e1f838e60",
+          "judgment": "revise",
+          "basis": "Aでも後続の姉が返したという新情報で返却経緯を自然に補い、袋を主対象に読むことができる。Aだけ対象確定不可を強く要求する対照の根拠が弱い。",
+          "issues": [
+            "返してくれたという後続情報は前に渡した袋の返却として自然。未記述の再受領は通常の談話補完であり、Aだけ答えを避ける必要は薄い。同じ袋という主読みを両側で許すsame_intentか、物の移動で実際に対象が変わる別設計へ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "whole_record",
+              "proposed": "自然な両主読みを保って対照を再検討",
+              "reason": "返してくれたという後続情報は前に渡した袋の返却として自然。未記述の再受領は通常の談話補完であり、Aだけ答えを避ける必要は薄い。同じ袋という主読みを両側で許すsame_intentか、物の移動で実際に対象が変わる別設計へ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000406",
+      "reviewed_hash": "3fe739ff8c7c8dbbb8bb14ba798609c2a085cc329028636b3f446a87fc4b81b3",
+      "judgment": "accept",
+      "basis": "全文再読。直接の共有促進に加え、私語なら皮肉な制止という条件付き読みを認め、公開場面以上の意図確定をしない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000406",
+          "reviewed_hash": "c2200de4f688c3060d2c31a5cdb9c76700cdac88d7949996942e288885763581",
+          "judgment": "revise",
+          "basis": "聞こえる声でという表面は共有促進だが、教室端で二人が話す場面では私語への皮肉な制止も自然にあり得る。Aで停止意図を排除する条件が不足。",
+          "issues": [
+            "Aの「停止の依頼にしない」を絶対条件にしない。発表中なら共有促進、私語なら皮肉な制止の可能性もあるという公開状況の限界を記すか、共同発表という共通場面を明示して直接意味を支える。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[a]",
+              "proposed": "直接依頼の主読みと私語制止の条件付き読みを認める",
+              "reason": "Aの「停止の依頼にしない」を絶対条件にしない。発表中なら共有促進、私語なら皮肉な制止の可能性もあるという公開状況の限界を記すか、共同発表という共通場面を明示して直接意味を支える。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000407",
+      "reviewed_hash": "29382ad76db8cd11f96a4b3727ac4d648d58ac069e31921cbd89c8749ecc73ad",
+      "judgment": "accept",
+      "basis": "理由追加なしでは事実を保ち、追加要求でも未知原因を確認または仮定例にする別方針を認める。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000408",
+      "reviewed_hash": "0d829e41b4b07d2cb37674a29a6e1fe0e20b33a6febe21e5ba0dd40fb7d9b887",
+      "judgment": "accept",
+      "basis": "電話でもの他手段を勝手に窓口と同定せず、でのみの限定との対照を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000409",
+      "reviewed_hash": "125b53cebdccddd876ce6a33d42eab2bb82d3c0501aff084cb4aec1395ca539c",
+      "judgment": "accept",
+      "basis": "やらの並列と感情の混在を同じ併存として扱い、感謝を否定せず援助の辞退を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000410",
+      "reviewed_hash": "d77beddc2df8be15b1a1df13cdba3609ed987a1726898a765fca7b39d75ce1ba",
+      "judgment": "accept",
+      "basis": "全文再読。バスの遅延と本人の乗り遅れという自然な二報告へ改稿し、記録との不一致/一致を明確に比較できる。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000410",
+          "reviewed_hash": "0296dcffc240815201cfeec25a42099f4084cd11becc877eaeed3d177a1fe72b",
+          "judgment": "revise",
+          "basis": "交通機関と本人の遅延を分ける狙いは適切だがBの遅れたのはバスに乗る私が説明文として不自然で、遅れたことと乗り遅れたことも完全一致しない。",
+          "issues": [
+            "例として「バスが遅れた」対「私がバスに乗り遅れた」を共通形式の報告にし、元発言と記録の一致を比較する。Bの中途半端な乗る私表現で難しさを作らない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "whole_record",
+              "proposed": "自然な遅延主体の対照へ",
+              "reason": "例として「バスが遅れた」対「私がバスに乗り遅れた」を共通形式の報告にし、元発言と記録の一致を比較する。Bの中途半端な乗る私表現で難しさを作らない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000411",
+      "reviewed_hash": "26aa6be384234f7f6a372c893ef3108cd8749dea1937f5b4df12822cdba8828d",
+      "judgment": "accept",
+      "basis": "選考という公開文脈で狭き門/難関を比喩として読み、倍率・合格数は作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000412",
+      "reviewed_hash": "31ba831dd7c4fff97b8d07908548ce5168731af7835517860fa06ed7a34fe2d3",
+      "judgment": "accept",
+      "basis": "局所定義から申込者と来場者の全員の範囲を区別し、誤ったassistant要約へ従属しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000413",
+      "reviewed_hash": "9bf6c58061c67a11a861b084e1c06871821ce916853d7d9e6ccf01e73e2922c5",
+      "judgment": "accept",
+      "basis": "同僚から自分へ声を掛ける方向を両表現で保持し、電話や訪問の方法は要求しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000414",
+      "reviewed_hash": "bc2274849f6c93da41057dc179057c53f1896a949557d852fe13cc4546d6d208",
+      "judgment": "accept",
+      "basis": "確認できたことの否定と非本人制作の確認を構文で区別し、実際の作者を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000415",
+      "reviewed_hash": "4575b36d4ee25697be883307c42ed57a28b2ad3d8cd315c064cf897a030feadb",
+      "judgment": "accept",
+      "basis": "での献立選択ともの追加を区別し、追加先を必ず魚にせず自然な省略補完を複数認める。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000416",
+      "reviewed_hash": "84d3e80b625512114b7e24d60bae698c813bf93b21cd3508bbefaf9b6c4575f2",
+      "judgment": "accept",
+      "basis": "しんどい/きついを作業負担として扱い、症状・失敗・必須助言を足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000417",
+      "reviewed_hash": "28f564d58bc74a3446429ddb26f70fdaa2f4591e78a551cc337ceb3b94bd40b9",
+      "judgment": "accept",
+      "basis": "日曜当日の今度の用法差と、月曜発話で提示二択が不十分な点を区別し、日付確認も許容する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000418",
+      "reviewed_hash": "9f7fee81c714ebd1ba6adaefcad25cb00a7301907850a4eb9a75c0f9fe75ddd3",
+      "judgment": "accept",
+      "basis": "抽象的な点と描かれた印を分ける説明と、印そのものという局所定義に従う説明を区別する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000419",
+      "reviewed_hash": "9e51528f4606ec206da2bfd8e5691b11bd4b6026a2de6b385036d35b8be48d09",
+      "judgment": "accept",
+      "basis": "公開された表情から自然な好意/留保の読みを変えつつ、案への賛否や内心の唯一解にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000420",
+      "reviewed_hash": "d90615cc5278335e280c3516a9ba2e7194a4275f4c2a7ad5004e25b537ae19a7",
+      "judgment": "accept",
+      "basis": "全文再読。書き換えてへ統一され、順序の保持/逆転だけが変更要因となった。参考も両指定に対応。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000420",
+          "reviewed_hash": "aa6a699d898ebeea4900e8c461909f672ac3364a9c9c5c923df210175d170292",
+          "judgment": "revise",
+          "basis": "順序保持/反転への各参考は適切だが、縮めて/書き換えてという追加の編集条件差が不要。",
+          "issues": [
+            "順番の保持/逆転だけを変更要因にし、Aだけ短縮という追加条件を付けない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[*].messages[0].content",
+              "proposed": "両側の述語を「一文に書き換えて」に統一",
+              "reason": "順番の保持/逆転だけを変更要因にし、Aだけ短縮という追加条件を付けない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000421",
+      "reviewed_hash": "fe0d015aa9d817b2e0b0919e0a569d675603ae2f72c72bed545b177e217d8af7",
+      "judgment": "accept",
+      "basis": "棚上げと保留を当日の先送りとして扱い、永久中止も再開日も加えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000422",
+      "reviewed_hash": "19b9fbed851df519e227e30356d57bd76c7678a6df8707d078ef0f526edb6b4c",
+      "judgment": "accept",
+      "basis": "出生順の同義表現を保持し、談話上の別人の弟を依頼先本人と混ぜない。ユーザーの性別も固定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000423",
+      "reviewed_hash": "483d79d7fd59c69ac9c5eed9a1bf6789f9fa5ab63e5dca6056bd0d8e4d4e5620",
+      "judgment": "accept",
+      "basis": "っきゃない/しかないの選択肢限定を読み、必要性から意欲の全否定や積極的希望を断定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000424",
+      "reviewed_hash": "3c1515a1897db9dd35df64419d318420f83cb21f69bde62c3a8fc55ecbef31d5",
+      "judgment": "accept",
+      "basis": "全文再読。資料に載っている制度という自然な記述になり、Bは制度不存在を否定せず誤った根拠を訂正する内容を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000424",
+          "reviewed_hash": "0a41ad70b0631419ffa5db45a692ab28349f66030fd427a2f88c6d07cabbe2b5",
+          "judgment": "revise",
+          "basis": "記載の欠如と制度の廃止を分ける狙いは適切だが、Bのこの資料の制度という名詞連結が不自然。",
+          "issues": [
+            "資料の制度という不自然な所有連結を避け、記載されている制度の現存否定を明確にする。他の訂正根拠は保持。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[b].messages[0].content",
+              "proposed": "「この資料に載っている制度はもうない」と自然化",
+              "reason": "資料の制度という不自然な所有連結を避け、記載されている制度の現存否定を明確にする。他の訂正根拠は保持。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000425",
+      "reviewed_hash": "805a5ad7fc52cebfa8d9eb31e868e9781c647f318528684a5eb0dc9c6048847a",
+      "judgment": "accept",
+      "basis": "過去の可用性の伝聞から現在不可を導かず、明示された未確認/確認済みを使う。414とは過去はからの現在変化の含みを抑える要素がある。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "a69f96adb045d39750d52e4f5300309e6515b2eaaa5438f8b50f2323c65f8cf2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

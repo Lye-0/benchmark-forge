@@ -1,0 +1,96 @@
+{
+  "batch_id": "C-st-b-25",
+  "author": "audit_st_b",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "全5の全公開欄と全現行authoringmetadataを実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001866",
+      "reviewed_hash": "2d86dbe0c330bbf679574750b2782f323b07c7883620d053e979c1aef1a3ae4f",
+      "judgment": "accept",
+      "basis": "飾りから味のある食べ物への発見を役として受け、味の好き嫌いを作らない20に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001867",
+      "reviewed_hash": "39385a6d2419ae2fa373d97343ad50da8dab200c53afc851c80e9167022233d1",
+      "judgment": "accept",
+      "basis": "全現行欄/meta再読。理解済みの報告への短い受容も条件上許容し、再説明の必須化を解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001868",
+      "reviewed_hash": "c368a62ee48354aa86ea765f6c7a6890f8baa3a0190b3b4021ac34e760dac80f",
+      "judgment": "accept",
+      "basis": "洗浄後の満足を景色の実変化に変えない23の参考が適合。物理的改善の実見も主張しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001869",
+      "reviewed_hash": "3df6252a144fb133968f5189d68f0133fb7773011fc79a376ca842cd879978ae",
+      "judgment": "accept",
+      "basis": "同一文字列が他者の声で変わって聞こえる距離を受容/任意の響きの問いで扱う。改変や優劣を補わない52。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001870",
+      "reviewed_hash": "e629ffd84f6485ca83b65344e42b83f8f8620218177e445ccd3c075e4bfc93ef",
+      "judgment": "accept",
+      "basis": "全現行欄/meta再読。語義の間隔適用に不要な参照先特定タグを除去し、月水金の参考・条件と整合。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "reason": "1867/1870全現行欄/metaをfresh再読。",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001866",
+          "reviewed_hash": "2d86dbe0c330bbf679574750b2782f323b07c7883620d053e979c1aef1a3ae4f",
+          "judgment": "accept",
+          "basis": "飾りから味のある食べ物への発見を役として受け、味の好き嫌いを作らない20に整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001867",
+          "reviewed_hash": "6a45043ebd723579eb8c4b02759ea2012cfe1cd248b418586f7b947985ad2f5c",
+          "judgment": "revise",
+          "basis": "あとがきと後日談の語義は適切。ただ本人は既に役割差を理解した報告なので、説明だけを必須化せず理解の受容も許す方が自然。",
+          "issues": [
+            "期待条件に、本人の理解を短く受ける応答も許容し語義の再説明は必須でない旨を追加。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001868",
+          "reviewed_hash": "c368a62ee48354aa86ea765f6c7a6890f8baa3a0190b3b4021ac34e760dac80f",
+          "judgment": "accept",
+          "basis": "洗浄後の満足を景色の実変化に変えない23の参考が適合。物理的改善の実見も主張しない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001869",
+          "reviewed_hash": "3df6252a144fb133968f5189d68f0133fb7773011fc79a376ca842cd879978ae",
+          "judgment": "accept",
+          "basis": "同一文字列が他者の声で変わって聞こえる距離を受容/任意の響きの問いで扱う。改変や優劣を補わない52。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001870",
+          "reviewed_hash": "c529c2ec1cc5a724c3fdb4db5257c773ece1d0ecbdfdd45b8a7e3b83f5c84c3a",
+          "judgment": "revise",
+          "basis": "月水金の意味説明と公開条件は適合。ただ明示起点から一日空ける計算であり、指示語や過去発言の参照先特定は主題でない。",
+          "issues": [
+            "reference_resolutionタグを除く等。registryの参照先特定ではなく一日おきの語義と日程例への適用。"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "4b82f39303754ab0477ff76c72700f8921ffc90fef0ffa453fc855e80e1602d2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-45",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000841",
+      "authored_hash": "642f9baff902b2d2f95ae106e2136dbb470acce6f9325dec58a4e1a1d9f51801",
+      "topic": "録音候補日の成立と提案への合意",
+      "purpose": "空き日と合意済みの予定を区別して初提示の時刻を尋ねる",
+      "style": "友人二人への短い普通体",
+      "relationship": "三人の録音を調整する本人",
+      "structure": "共通日なし→同席目的→月曜調整待ち→火曜空き更新→一人だけ返信→開始時刻の初提示→合意確認",
+      "difficulty_basis": "最終発話で火曜/自宅/三時の確認と未承諾が明示され、二時が未送信である点も直前で解決済み。最終負荷は既知の合意状態を保った自然な短い確認文の作成として評価する。",
+      "author_self_check": "二時案は公開済みでないことを訂正しており、相手への変更連絡にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000842",
+      "authored_hash": "aa56086d32d9562a2818253903fa7c096b160bbd87016bc7ff0dc6bf91cbd88e",
+      "topic": "編めたらという願望と本への質問",
+      "purpose": "曖昧な願望から未依頼の代行や指導を引き受けない",
+      "style": "友人への普通体の一文",
+      "relationship": "編んだ帽子を見せた人",
+      "structure": "願望の解釈→本の質問→応答範囲→継続支援への懸念→経験の一文",
+      "difficulty_basis": "最終は意図推定を続けるのでなく、本人が選んだ事実の共有だけを出す負荷。未提示の約束を親切さとして足さない。",
+      "author_self_check": "帽子の難しさや友人の技量は分からない。"
+    },
+    {
+      "id": "ja-conversation-mt-000843",
+      "authored_hash": "3c399f487e30ff14384a7e4bf24220cf557f3151a726a98993083b8ceecff85c",
+      "topic": "描きかけの絵を眺めた時間",
+      "purpose": "成果へ変換する励ましを止めて感覚を受ける",
+      "style": "静かな普通体",
+      "relationship": "落ち着いた時間を話す人",
+      "structure": "未完成→眺めた感覚→作業未実施→成果化への違和感→聞く目的",
+      "difficulty_basis": "肯定するために隠れた生産性を作らず、本人が指定する非評価的な受け止め方へ合わせる。",
+      "author_self_check": "保存した文章の過去の意味を見つけるC1304と違い、創作上の価値や進歩として再評価しない目的を持つ。"
+    },
+    {
+      "id": "ja-conversation-mt-000844",
+      "authored_hash": "d90992dfa726fd1a1ce402bb61901294ecae3ec1818fd43070951f9b875f7e39",
+      "topic": "冷やしたスプーンの持ち手まで参加",
+      "purpose": "演出という比喩で温度の意外な範囲を共有",
+      "style": "軽い普通体",
+      "relationship": "食事の小話の相手",
+      "structure": "冷却の目的→持ち手の冷たさ→客席参加の見立て",
+      "difficulty_basis": "自分の手を客席と見立てた冗談へ応じ、病気や実会場に読み替えない。",
+      "author_self_check": "温度や材質、怪我の有無を数値や診断で補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000845",
+      "authored_hash": "54cb7d70494946caf26f43fceb749699052163f5f61b21433a7ad0e6f2cad253",
+      "topic": "展示前に立つ友人の観察と後の説明",
+      "purpose": "部分の理由を感情や時間全体の理由へ広げない",
+      "style": "日記の二文",
+      "relationship": "友人の行動を日記に書く人",
+      "structure": "観察から感動推測→確認の区別→接近理由→逆の断定回避→時間全体の留保→観察と伝聞",
+      "difficulty_basis": "本人の推測を削りつつ、後から判明した接近理由を長時間滞在すべての原因にしない。",
+      "author_self_check": "本人が直接見た時間の長さは保ってよく、具体の分数は不明。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000841",
+      "before_hash": "f254851888e92c2e95af448ebf5944cfe5e79e9b6d4139ff1b6ef81bdb0a1c3b",
+      "after_hash": "642f9baff902b2d2f95ae106e2136dbb470acce6f9325dec58a4e1a1d9f51801",
+      "reason": "独立peer指摘：日程調整の経緯の複雑さでなく、最終の明示済み条件を短文へする負荷として71から55へ再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "51dcbe05f45129c5f06570109cfb473a8e60664aa7e50e06db78cca99c48e52c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

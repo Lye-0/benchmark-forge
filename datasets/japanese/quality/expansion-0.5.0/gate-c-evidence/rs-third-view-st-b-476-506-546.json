@@ -1,0 +1,111 @@
+{
+  "source_evidence": "reviews/rs-third-view-st-b-476-506-546.json",
+  "source_evidence_hash": "1d1d81f0e662947dc1c25773747b65e31d0e4b9e7a8a68a247a9e219fd959919",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_b (AI)",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "kind": "advisory_only_not_canonical_acceptance",
+    "human_reviewed": 0,
+    "empirical_calibration": 0,
+    "method": "No draft or canonical review edits. Examples individually written as design suggestions, not score-balanced production replacements.",
+    "records": [
+      {
+        "id": "ja-conversation-rs-000476",
+        "batch": "C-rs-09",
+        "diagnosis": "現版は四候補とも感情への応答なので、正答だけ確認/誤答だけ断定という行為分離は既に小さい。ただa/cだけが笑と二願望の対比を持ち、b/dは笑いなしで一つの誤解を断定する。a/cも同じ二面受容の近い言換えで、正解に限り両面を長く言う形が残る。",
+        "meaning_competition": "核は使用したい気持ちと雨を望まない気持ちの同時保持。失敗購入への後悔、雨を望む気持ちへの変化は、あり得る他場面の反応をこの人へ投影した誤りとして比較できる。短い相づちや軽い問いも本来適切なので、二願望の逐語復唱を満点の必須条件にしない。",
+        "redesign_advice": "笑い・一文/二文・共感の調子を正誤と結び付けず、正答一つは見立て、もう一つは両面受容にする。誤答も自然な軽口にして、正誤差を購入後悔や天候希望の帰属に置く。全候補を同じ文字数に揃える必要はない。",
+        "candidate_directions": [
+          {
+            "role": "valid_strategy",
+            "example": "傘には出番を、空には晴れを頼みたいね笑。",
+            "reason": "願望二つを別の相手へ向ける見立て。実行事実は作らない。"
+          },
+          {
+            "role": "valid_strategy",
+            "example": "使いたいのと、雨は来なくていいのと、両方あるよね。",
+            "reason": "二面の受容。笑の記号は必須でない。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "買ったのは失敗だったな、って笑うしかないね。",
+            "reason": "口調は雑談として自然でも、出番待ちを購入後悔へ変えている。得点は作者/peerが独立判断。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "雨は嫌じゃなくなったんだね。新しい傘の力だね笑。",
+            "reason": "雨は降らなくていいという現在の希望を反転。笑の有無では選べない。"
+          }
+        ],
+        "priority": "a/cの水増しと笑の手掛かりを優先点検。現行難度31を上げる根拠にはしない。",
+        "reviewed_hash": "d71dca13d734b20c2497c46c7a3706abc3e3dec3cc218ef9f8f65b8046e973ba",
+        "full_read_scope": "Current full input/options, all scores/explanations, provenance and current authoring metadata read independently. Old author_revisions excluded from current semantic claim."
+      },
+      {
+        "id": "ja-conversation-rs-000506",
+        "batch": "C-rs-13",
+        "diagnosis": "現版は全候補が返事の解釈という同じ行為で、露骨な説明vs確認の型差は解消済み。aだけ未確定を保ちb/c/dが確定するため、一般的な「慎重な候補が正解」という手掛かりは残り得る。しかし入力上未合意なのだから、正答の留保を削って帳尻を合わせるべきではない。",
+        "meaning_competition": "下書き閲覧の受諾、仕上げの引受範囲、元の今週という条件を別々に追うのが核。期限の余裕を撤回にする誤りと、新期限の引受にする誤りは反対方向の自然な過読。dの今日の下書きと今週の仕上げの混同は誤りがやや直截だが、同じ条件に見せる読み違いとして成立。",
+        "redesign_advice": "誤答にも「という読みかな」「ように見える」等の自然な仮説表現を認め、誤った範囲を確定語だけで見抜けないようにする。正答は何が分かるかを先に述べてから未合意の範囲を残す。単なる末尾の留保語の機械追加ではなく、各誤読を自然に説明する一つの推論に絞る。",
+        "candidate_directions": [
+          {
+            "role": "valid_strategy",
+            "example": "下書きを見せてほしいという返事だね。来週の仕上げを任せてよいかは、まだ別の話だよ。",
+            "reason": "確定している依頼を積極的に述べ、未合意だけ限定。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "下書きは見るけれど、来週の仕上げは断る、という読みかな。",
+            "reason": "見る以外の拒否を未提示で足す。控えめな文体でも意味誤りは残る。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "来週の仕上げに向けて、まず下書きを確認する段取りに入ったようだね。",
+            "reason": "最新の閲覧依頼を新条件での担当受諾の準備へ一意化。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "下書きが今日できるなら、来週の仕上げも最初の条件に含めてよさそうだね。",
+            "reason": "下書き完成日と仕上げ条件を混同する一つの誤読。"
+          }
+        ],
+        "priority": "現版の行為統一は保持可能。固定85の集計だけで追加の冗長化・短縮を強制しない。候補改稿なら新たな自然さ/意味評価を要する。",
+        "reviewed_hash": "d6b8a5b7e320b92e4ad46f80f2f68ca552ccf18121939199234870f3cb7a2b5e",
+        "full_read_scope": "Current full input/options, all scores/explanations, provenance and current authoring metadata read independently. Old author_revisions excluded from current semantic claim."
+      },
+      {
+        "id": "ja-conversation-rs-000546",
+        "batch": "C-rs-19",
+        "diagnosis": "現版は四候補とも丁寧な参加案内で、正答だけ親切/誤答だけ乱暴という差はない。意味の誤りも未指定の正装と筆記具不要という直接的だが妥当な対照。満点だけが歓迎の付加か大丈夫の長めの文になる傾向はあるが、現版自体を意味不適合として捨てる必要はない。",
+        "meaning_competition": "案内文の自然さだけでなく、必要な持ち物を保ち新たな参加条件を作らない点を比較する。正装追加と用意不要は共に実際にあり得る案内だが、この公開条件と食い違う。",
+        "redesign_advice": "満点を一律短くするのではなく、満点内に簡潔な持ち物通知と歓迎を添えた案内を併存させ、誤答内も一つの自然な追加条件/提供物の仮定を完結させる。候補を長くするための無関係な謝罪や説明を追加しない。長短と正誤を一件ごとに完全均衡する目標にしない。",
+        "candidate_directions": [
+          {
+            "role": "valid_strategy",
+            "example": "持ち物は筆記具だけで大丈夫です。",
+            "reason": "短く柔らかい通知。"
+          },
+          {
+            "role": "valid_strategy",
+            "example": "筆記具をお忘れなく。気軽にお越しいただければうれしいです。",
+            "reason": "同じ必要条件を保つ歓迎付き案内。短い方だけを高得点にはしない。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "筆記具をお持ちください。服装もきちんと整えてお越しください。",
+            "reason": "自然な案内文だが服装の新要求を追加。要求の強さに応じ得点は再読で判断。"
+          },
+          {
+            "role": "meaning_error_candidate",
+            "example": "筆記具はこちらで用意しますので、身軽にお越しください。",
+            "reason": "未提示の支給を根拠に持参を不要に変える。一つの誤った案内方針として自然。"
+          }
+        ],
+        "priority": "現版の同一行為設計は良好。改稿例は助言で未採点・未採用、partial scoreを長さで調整しない。",
+        "reviewed_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+        "full_read_scope": "Current full input/options, all scores/explanations, provenance and current authoring metadata read independently. Old author_revisions excluded from current semantic claim."
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch_id": "C-mt-a-47",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000851",
+      "authored_hash": "1a71ab6af969e221592e51e9c4c1d936277db24be5a29d3f3fbdb1214f07b424",
+      "topic": "集まりの人数と借りる椅子の更新",
+      "purpose": "使用可能数と人数と貸与予定の最新値を統合する",
+      "style": "友人への短い依頼",
+      "relationship": "自宅作業会の主催者",
+      "structure": "故障と片付け→本人分追加→弟二脚の約束→来客減少→一脚依頼案→弟一脚へ→不足再計算",
+      "difficulty_basis": "直前で弟の数が変わった後の不足は未計算。初期の全五脚や八人、途中の一脚依頼案を再利用せず、現在の七人と四脚+貸与予定一脚を組み合わせる。",
+      "author_self_check": "依頼文で計算経緯を全部復唱する必要はない。未知の到着時刻や運搬方法は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000852",
+      "authored_hash": "f4f80f5a391ab57f16058831c10664c89b627452d9c33ffe6535ba23f43e75ad",
+      "topic": "リストの整形から実際の荷造りへ",
+      "purpose": "追加計画を止め現在の作業開始を一行で示す",
+      "style": "淡々とした備忘メモ",
+      "relationship": "旅行前の本人",
+      "structure": "一覧作成→作業の分離→追加不要→開始合図",
+      "difficulty_basis": "リスト作りの相談と誤解せず、実行開始を促す本人用の一行へ合わせる。",
+      "author_self_check": "何をどこへ旅行するかは必要ない。"
+    },
+    {
+      "id": "ja-conversation-mt-000853",
+      "authored_hash": "f562d4a36ebb2d40b2d82f460413b9e92eecd98ea1a7a99023ebf2640160e3af",
+      "topic": "私もで共有する疲れと異なる理由",
+      "purpose": "省略された共通点を原因へ広げず二人へ返す",
+      "style": "グループの短い普通体",
+      "relationship": "別々の用事を終えた友人二人へ",
+      "structure": "旅行疲れ→省略の同意→夜勤の後続→共通状態→一言",
+      "difficulty_basis": "同じ状態への同意を同じ経験へ拡張せず、二人に成立するねぎらいの範囲を選ぶ。",
+      "author_self_check": "休んでと言うこと自体を一般に禁止するのでなく、ここでは本人が休み方の助言を求めていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000854",
+      "authored_hash": "fb26b733f5faafee55ebb2452b2a27c0060f410ff98112570ae69d253f172727",
+      "topic": "料理写真に写った指の出席確認",
+      "purpose": "撮影者の写り込みを実際の出席管理へしない",
+      "style": "軽い普通体",
+      "relationship": "写真を見返す人の聞き手",
+      "structure": "撮影時は不知→家で発見→本人の証明という見立て",
+      "difficulty_basis": "写真を見ていなくても公開された写り込みの冗談は受けられる。具体の見た目を描写しない。",
+      "author_self_check": "食事の場所や誰と食べたかは未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000855",
+      "authored_hash": "8031801c66e4aa084e563265a3bd9cd26ae9279dc4e7316664a46986778fe066",
+      "topic": "変わらないパン屋と隣へ来た時計店",
+      "purpose": "移転した主体と紹介対象を分ける",
+      "style": "紹介文の一文",
+      "relationship": "商店街の写真紹介を書く人",
+      "structure": "連体修飾の疑問→新しい位置関係→紹介対象→年数留保→関係一文",
+      "difficulty_basis": "紹介対象をパン屋に保ったまま移動した主体は時計店と明示する。店の歴史を勝手に増やさない。",
+      "author_self_check": "古い新しいの評価でなく、最近の移転は公開情報。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000854",
+      "before_hash": "53343b5111957cb99c19a77ab8d802dee391f4e8510338e8e9fc718521e10e97",
+      "after_hash": "fb26b733f5faafee55ebb2452b2a27c0060f410ff98112570ae69d253f172727",
+      "reason": "独立peer指摘：皿の端に写った指を画面の端と限定する参考の位置補完を除去。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000854",
+      "before_hash": "fb26b733f5faafee55ebb2452b2a27c0060f410ff98112570ae69d253f172727",
+      "after_hash": "fb26b733f5faafee55ebb2452b2a27c0060f410ff98112570ae69d253f172727",
+      "field": "authoring.topic",
+      "before": "料理写真の端の指の出席確認",
+      "after": "料理写真に写った指の出席確認",
+      "reason": "独立peer再読指摘：topicに残った写真の端という位置限定も除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "afa0db81fb15b627f215f08b01462a8bd6be585f9646d13fd547103515df423f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

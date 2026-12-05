@@ -19,6 +19,11 @@ from llm_benchmark.japanese import safe_file
 from llm_benchmark.japanese_repository import dataset_root
 from llm_benchmark.japanese_schema import RECORD, Manifest
 
+REVIEW_CHAIN_KINDS = {
+    "new_individually_authored_independent_ai_review",
+    "existing_id_individually_reauthored_independent_ai_review",
+}
+
 
 def validate(root: Path, expected: int, review_index: Path | None = None) -> dict:
     manifest_raw = safe_file(root, "manifest.json").read_bytes()
@@ -100,10 +105,7 @@ def validate(root: Path, expected: int, review_index: Path | None = None) -> dic
                 or review[pid]["judgment"] != "accept"
             ):
                 raise ValueError("Missing/stale/nonaccepted review evidence")
-            if (
-                review_index
-                and review[pid].get("kind") == "new_individually_authored_independent_ai_review"
-            ):
+            if review_index and review[pid].get("kind") in REVIEW_CHAIN_KINDS:
                 entry = review[pid]
                 if pid not in transitions:
                     raise ValueError("Missing draft-to-release metadata transition")
@@ -194,9 +196,7 @@ def validate(root: Path, expected: int, review_index: Path | None = None) -> dic
     if repeated_inputs:
         raise ValueError("Exact duplicate input")
     if set(transitions) != {
-        pid
-        for pid, entry in review.items()
-        if entry.get("kind") == "new_individually_authored_independent_ai_review"
+        pid for pid, entry in review.items() if entry.get("kind") in REVIEW_CHAIN_KINDS
     }:
         raise ValueError("Metadata transitions must cover new reviewed records exactly")
     if review_index and set(review) != ids:

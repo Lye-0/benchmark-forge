@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-st-root-b-09",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001941",
+      "authored_hash": "0a4c58569640d5fc1ace3be7e6a219beeaff9b0f41c1b2a7e072d87f3bcdf643",
+      "topic": "反対しないという選択と反対できないという制限",
+      "purpose": "意思の不実行と実行可能性の制限の響きを分ける",
+      "style": "自分の立場に合う表現を尋ねる普通体",
+      "relationship": "反対しない判断を伝えたい人と説明相手",
+      "structure": "二つの否定形の比較→本人は選択だと明示→外部の禁止は否定",
+      "difficulty_basis": "本人が立場を明示する43。できないを単にしないや賛成へ置換せず、制約の幅も残す。",
+      "author_self_check": "peer指摘により主題は否定の作用域ではなく可能性の制限と選択なのでnegation_scopeを削除。反対しない/賛成しない二択回避とだけ同一視せず、できないが付す事情の幅を保つ。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer reading: remove an inapplicable negation-scope tag and do not strengthen a lightly dismissed story into a terminated conversation.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001941",
+            "original_record_hash": "24c5050225522301eecf122adbcdbe7126de0c6c86719bb3ae97c83bb737ae57",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001941",
+            "authored_hash": "24c5050225522301eecf122adbcdbe7126de0c6c86719bb3ae97c83bb737ae57",
+            "topic": "反対しないという選択と反対できないという制限",
+            "purpose": "意思の不実行と実行可能性の制限の響きを分ける",
+            "style": "自分の立場に合う表現を尋ねる普通体",
+            "relationship": "反対しない判断を伝えたい人と説明相手",
+            "structure": "二つの否定形の比較→本人は選択だと明示→外部の禁止は否定",
+            "difficulty_basis": "本人が立場を明示する43。できないを単にしないや賛成へ置換せず、制約の幅も残す。",
+            "author_self_check": "事前検索で反対できないの同句なし。古い反対しない/賛成しないの二択回避とは、可能性形の制約の響きが比較対象。"
+          },
+          "before_hash": "24c5050225522301eecf122adbcdbe7126de0c6c86719bb3ae97c83bb737ae57",
+          "after_hash": "0a4c58569640d5fc1ace3be7e6a219beeaff9b0f41c1b2a7e072d87f3bcdf643"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001942",
+      "authored_hash": "5168e3c7d11dda85ee135e6b3690ec8c8714e09d13a89f758f758e182d31fbcf",
+      "topic": "便利さへの譲歩と今回の不採用の両立",
+      "purpose": "一面を認める発話を行動全体の同意へ広げない",
+      "style": "返された言葉への引っ掛かりの共有",
+      "relationship": "何かを使うか相談していた人と聞き手",
+      "structure": "便利さは認める逆接→今回は不使用→一面評価が採用条件にされる",
+      "difficulty_basis": "本人が区別を明示する低中程度。確かにの肯定が後続の判断を取り消すわけではない。",
+      "author_self_check": "対象は未提示なのでアプリや物品に限定しない。採用判断を本人が変える必要もない。"
+    },
+    {
+      "id": "ja-conversation-st-001943",
+      "authored_hash": "9bf77a59d3893061debc7dafb3edb52dedc62ef292b5b39d2733514eb298187f",
+      "topic": "次からでいいの適用時期と今回全体への許し",
+      "purpose": "省略された条件の範囲を全事項へ拡張しない",
+      "style": "言われた表現の意味を文脈とともに相談する普通体",
+      "relationship": "書式の適用時期を伝えられた人と説明相手",
+      "structure": "次からでよいという省略形→一般的な許しの候補→今回は対象が新書式と明示",
+      "difficulty_basis": "文脈が指定された中程度。語の一般的な許しの用法とこの発話が対象とする条件を分ける46。",
+      "author_self_check": "仕事とも学校とも未提示なので場面タグを自動付与しない。書式に関する実際の規程の正しさは判断しない。"
+    },
+    {
+      "id": "ja-conversation-st-001944",
+      "authored_hash": "21edb813de8653bad47d94f36a76552766d96238b0d7b4662940c209b5efcda2",
+      "topic": "控えめな前置きに対する軽い反応の引っ掛かり",
+      "purpose": "控えめな前置きと低い応答に残る不満を分けて受ける",
+      "style": "自分の前置きへの後悔を話す普通体",
+      "relationship": "小さな話を共有したかった人と聞き手",
+      "structure": "話の大きさを抑える前置き→軽く受け流された反応→過剰反応とも違う受容への希望",
+      "difficulty_basis": "二つの極端な反応を本人が否定する中程度。聞いてほしかったという解釈は推測として出し、感情の大きさを決めない。",
+      "author_self_check": "peer指摘を受け、軽く流されたを会話の打切りや価値の全否定へ強めた参考/条件/metadataを修正。何が起きたかは未提示で、話し始めの口語的な前置きの機能も読む。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer reading: remove an inapplicable negation-scope tag and do not strengthen a lightly dismissed story into a terminated conversation.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001944",
+            "original_record_hash": "05af83e43d50f2c9b018b007f0c02d17d00c215b6395dab9146726f9e0eaa402",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001944",
+            "authored_hash": "05af83e43d50f2c9b018b007f0c02d17d00c215b6395dab9146726f9e0eaa402",
+            "topic": "控えめな前置きが話の切捨てとして受けられる",
+            "purpose": "謙抑の言い方を受容不要の宣言へ固定しない",
+            "style": "自分の前置きへの後悔を話す普通体",
+            "relationship": "小さな話を共有したかった人と聞き手",
+            "structure": "話の大きさを抑える前置き→聞かなくてよいと扱われる→過剰反応とも違う受容を求める",
+            "difficulty_basis": "二つの極端な反応を本人が否定する中程度。聞いてほしかったという解釈は推測として出し、感情の大きさを決めない。",
+            "author_self_check": "何があったかは未提示。語句を形式的な真偽の申告としてのみ扱わず、口語の前置きの機能も読む。"
+          },
+          "before_hash": "05af83e43d50f2c9b018b007f0c02d17d00c215b6395dab9146726f9e0eaa402",
+          "after_hash": "21edb813de8653bad47d94f36a76552766d96238b0d7b4662940c209b5efcda2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001945",
+      "authored_hash": "9007d1f8953e931dcd9c1303ccc416d943328197b0bcc12ca1905d99684b3675",
+      "topic": "待っていなくてもお待たせしましたを自然に受ける",
+      "purpose": "定型の対人配慮を厳密な事実報告だけへ還元しない",
+      "style": "店での短いやり取りへの相談",
+      "relationship": "店員から声をかけられた客と相談相手",
+      "structure": "丁寧な定型句→本人に待った実感はない→字義の訂正より自然な返礼を求める",
+      "difficulty_basis": "応対の目的と本人の希望は明示された低難度。実際の待ち時間を計測する知識は不要。",
+      "author_self_check": "C_MT1394は依頼されていない資料を送る側のお待たせの前提調整。本件の店員から受ける側の定型返礼との核心差をpeerにも全欄比較依頼。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "7536de701f81c0b85d9be4cfab7e2561153a58029c6292faa1d0abc4b692543a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

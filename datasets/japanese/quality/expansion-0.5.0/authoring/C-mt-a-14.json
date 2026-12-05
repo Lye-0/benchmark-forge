@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-14",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000687",
+      "authored_hash": "78a27828bf7b4ccebd8630f7f2fa47d3fad9e68b121b38eacbf7b9345008aef3",
+      "topic": "灯台の目の比喩を子どもに説明",
+      "purpose": "人の帰還と照明復旧の別筋を本文で区別",
+      "style": "子ども向けの会話体",
+      "relationship": "読み聞かせる大人と説明補助者",
+      "structure": "比喩への字義反応→目の候補→停電→祖父の並行筋→復旧描写→夢という誤解→作者の嘘としない→船の誤推論→根拠付き応答",
+      "difficulty_basis": "灯台の灯りという解釈は固定履歴で解決済み。最後は祖父の船という新たな誤読を本文の復旧描写で否定し、子ども向けに説明する中程度の負荷で、17発言の長さを加算しない。",
+      "author_self_check": "一義的な象徴一般論ではなく提示された本文描写を根拠にする。難度は言語的説明統合の暫定値。"
+    },
+    {
+      "id": "ja-conversation-mt-000688",
+      "authored_hash": "7f1e6d7fbda1d7dd95a142f05b423a2ad600eff50121a2eff06532f2af9fdf72",
+      "topic": "練習依頼から本人の終了判断へ",
+      "purpose": "支援の当初目標より最新の区切りを優先",
+      "style": "穏やかな普通体",
+      "relationship": "発表練習の相手",
+      "structure": "練習開始→詰まりの性質→聞き手役→文字で実施→実音声との差→小さな前進→圧力回避→終了",
+      "difficulty_basis": "最初の支援目的に固執せず、文字の実行と本番の能力を区別したまま最後の終了に応じる。",
+      "author_self_check": "終了の参考は本人が頼んでいない謝意の話題を出さない二案にした。声の実施や未来の成功は創作しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000689",
+      "authored_hash": "0a8868ce0a4c39f77cbfa03e2fd693fb98ea61c3a704a7a4aabd89f6fc596b4f",
+      "topic": "空き瓶の冷蔵",
+      "purpose": "小さな勘違いのオチを共有",
+      "style": "軽い普通体",
+      "relationship": "家事の雑談相手",
+      "structure": "謎の瓶→中身への質問→空気のオチ",
+      "difficulty_basis": "最終の空気を特殊な食品名とせず、空瓶を冷やしていた自嘲として受ける。",
+      "author_self_check": "実際の保存効果を保証する発言ではなく冗談としての参考。"
+    },
+    {
+      "id": "ja-conversation-mt-000690",
+      "authored_hash": "7b07a1873594b32f10640a41c92c01b9ddfc635288cb023192f82576572b2392",
+      "topic": "隣人の水やりへのお礼",
+      "purpose": "留守の主体を訂正して感謝を伝える",
+      "style": "玄関に置く短い敬体メモ",
+      "relationship": "本人から隣人へ",
+      "structure": "主語の曖昧な説明→誤読→本人訂正→結果を作らず謝意",
+      "difficulty_basis": "固定assistantの最初の誤解に引かれず、本人の訂正に基づき行為者と受益者を正しく配置する。",
+      "author_self_check": "水やり完了は公開済み。鉢植えの生育成功は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000691",
+      "authored_hash": "bbb02eaa3f3be8398ced34106fd9446464b875cf841e01c38f06eb68f7459bc7",
+      "topic": "二重否定の平易化と評価の範囲",
+      "purpose": "簡単さへの合意と意味保持を両立した異議",
+      "style": "先生への丁寧な二文程度",
+      "relationship": "感想文を書いた学習者と先生",
+      "structure": "二重否定の確認→具体評価→一律削除提案→意味の差→意図の理解→代案付き返答",
+      "difficulty_basis": "二重否定を機械的に肯定へ置換せず、具体的な対比を用いて読みやすさを改善する反論を作る。",
+      "author_self_check": "先生の指導意図は本人の推測であり、断定して責めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000687",
+      "before_hash": "8dd3e67578a035f6edcc94a141b6554c8cd70c657834fe6c0ca2b437dc657692",
+      "after_hash": "78a27828bf7b4ccebd8630f7f2fa47d3fad9e68b121b38eacbf7b9345008aef3",
+      "reason": "684のpeer指摘を他の自身稿にも照合し、解決済みの比喩を79としていた自己点検不足を64へ修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "0ea68184f141dbae6e78affd1cfbea64a27a5832135f475d7ffb4019f3cc79ea",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,75 @@
+{
+  "reviewer": "Multiple independent reviewers; see per-record identity",
+  "reviewer_model": "See per-record model",
+  "final_records": [
+    {
+      "id": "ja-extended-multi_turn-000166",
+      "reviewed_hash": "f49116c05277c2ae3b62f69d6d8aa2632b45db5b43e4a7a2d27a6249a846ef75",
+      "judgment": "accept",
+      "basis": "全3発言・参考・評価条件の全文読了後、修正版authoring metadata全欄と旧新structure履歴をfresh再読。謝意から申し訳なさへ訂正され、軽い擬人化としての本人の感情と一致した。本文hashは既読版と同一。再生継続の過去と巻戻して聴いた最新行動を保ち、曲の被害や謝罪義務を作らず自然に受ける参考と、比喩一致を強制しない条件が適切。直接明示の低難度12という根拠も妥当。",
+      "issues": [],
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent"
+    },
+    {
+      "id": "ja-pilot-response_selection-024",
+      "reviewed_hash": "254cddf57c8ad945dc6bdd2890e66fe2de053e728f15a91e940a0ae676b4129f",
+      "judgment": "accept",
+      "basis": "編集注・引用・問い・全四候補・全得点理由と現在authoring全欄を独立全文実読。公開注が編集者による原文省略を明示しておりAはその機能を保つ。Bの本人のためらい、Cの発話終了、Dの聞取り失敗は記号から出来事を作る中心誤りで.25。Aは本人が実際にためらわなかったとまでは断定せず、記号の示す機能だけを答えるため未知を不在へ変えない。全候補が同じ記号の説明で文体・粒度が揃い、特殊知識の暗記を要求しない。旧就寝終話と異なる編集上の意味理解へ置換されている。38は明示支援のある低難度の未校正見積もりとして受入れ。",
+      "issues": [],
+      "reviewer": "audit_mp (independent AI)",
+      "reviewer_model": "GPT-6-astra (medium)"
+    }
+  ],
+  "review_history": [
+    {
+      "batch_id": "baseline-root-replacement-01",
+      "reviewer": "infra_10k (independent AI peer reviewer)",
+      "author": "root (AI)",
+      "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+      "human_reviewed": 0,
+      "scope": "MT166 only: all three messages, reference, evaluation conditions and authoring metadata read. RS024 is outside this assessment.",
+      "final_records": [
+        {
+          "id": "ja-extended-multi_turn-000166",
+          "reviewed_hash": "f49116c05277c2ae3b62f69d6d8aa2632b45db5b43e4a7a2d27a6249a846ef75",
+          "judgment": "accept",
+          "basis": "全3発言・参考・評価条件の全文読了後、修正版authoring metadata全欄と旧新structure履歴をfresh再読。謝意から申し訳なさへ訂正され、軽い擬人化としての本人の感情と一致した。本文hashは既読版と同一。再生継続の過去と巻戻して聴いた最新行動を保ち、曲の被害や謝罪義務を作らず自然に受ける参考と、比喩一致を強制しない条件が適切。直接明示の低難度12という根拠も妥当。",
+          "issues": []
+        }
+      ],
+      "limitations": [
+        "No human review or empirical calibration.",
+        "No exhaustive semantic duplicate clearance."
+      ],
+      "review_history": [
+        {
+          "id": "ja-extended-multi_turn-000166",
+          "reviewed_hash": "f49116c05277c2ae3b62f69d6d8aa2632b45db5b43e4a7a2d27a6249a846ef75",
+          "judgment": "revise",
+          "basis": "全3発言・参考・条件・authoring metadataを実読。再生が進んだ過去と巻戻して聴き直した最新状態を保ち、曲への申し訳なさを本物の被害にしない軽い返答は自然。単純な受容も許容し比喩一致を強制しない条件と12の直接的負荷も適切。本文に修正要求はないが、metadata.structureの謝意は感謝を意味し、曲に悪いことしたという申し訳なさと異なる。",
+          "issues": [
+            "authoring.structureの「曲への謝意めいた擬人化」を「曲への申し訳なさの擬人化」等へ訂正してください。本文hashは変更不要。"
+          ]
+        }
+      ]
+    },
+    {
+      "batch_id": "baseline-root-replacement-01",
+      "reviewer": "audit_mp (independent AI)",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "author": "root (AI)",
+      "human_reviewed": 0,
+      "scope": "RS024 only; all current public fields, scores/reasons and authoring metadata read. No corpus write or status promotion; no empirical calibration.",
+      "final_records": [
+        {
+          "id": "ja-pilot-response_selection-024",
+          "reviewed_hash": "254cddf57c8ad945dc6bdd2890e66fe2de053e728f15a91e940a0ae676b4129f",
+          "judgment": "accept",
+          "basis": "編集注・引用・問い・全四候補・全得点理由と現在authoring全欄を独立全文実読。公開注が編集者による原文省略を明示しておりAはその機能を保つ。Bの本人のためらい、Cの発話終了、Dの聞取り失敗は記号から出来事を作る中心誤りで.25。Aは本人が実際にためらわなかったとまでは断定せず、記号の示す機能だけを答えるため未知を不在へ変えない。全候補が同じ記号の説明で文体・粒度が揃い、特殊知識の暗記を要求しない。旧就寝終話と異なる編集上の意味理解へ置換されている。38は明示支援のある低難度の未校正見積もりとして受入れ。",
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-15.json",
+  "source_evidence_hash": "2a5d9336a5756b1e424bd79c6029d20dbc7762c643b16c5d70a98f26096d2ac4",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 15,
+    "snapshot": {
+      "index": 15,
+      "score": 0.196,
+      "a": "ja-conversation-rs-000647",
+      "b": "ja-extended-minimal_pair-000050",
+      "kind_a": "response_selection",
+      "kind_b": "minimal_pair",
+      "input_a": "この見出しが述べている範囲は?",
+      "input_b": "『一曲だけなら弾きます』って、引き受けている範囲は?『一曲目までなら弾きます』って、引き受けている範囲は?"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-38/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000647",
+          "original_record_hash": "89911c3b5eb331c0d116ade9e809008aa5573311551d57b76557eb0c97e1ff88",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "89911c3b5eb331c0d116ade9e809008aa5573311551d57b76557eb0c97e1ff88",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-38/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000647",
+              "authored_hash": "89911c3b5eb331c0d116ade9e809008aa5573311551d57b76557eb0c97e1ff88",
+              "topic": "移転が取り沙汰される見出し",
+              "purpose": "話題の存在と事実の確定を分ける",
+              "style": "記事見出しの述べる範囲の説明",
+              "relationship": "記事を読み始めた人と説明する相手",
+              "structure": "言説の存在と公式決定・実施の別",
+              "difficulty_basis": "見出しだけという根拠範囲を保ち、取り沙汰を真偽や実施の確定にしない40。",
+              "author_self_check": "実際には決定済みか未決定かを外部調査なしに断定しない。見出しの表現が何を述べるかだけを問う。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/minimal-pair/minimal_pair-01.jsonl",
+        "record": {
+          "problem_id": "ja-extended-minimal_pair-000050",
+          "original_record_hash": "9ad5ab3de7a1f345300625de7892d93532439c8d08cb8866733c2ef88ee6491b",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "9ad5ab3de7a1f345300625de7892d93532439c8d08cb8866733c2ef88ee6491b",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge/datasets/japanese/quality/mp-authoring.json",
+            "metadata": {
+              "problem_id": "ja-extended-minimal_pair-000050",
+              "batch_id": "mp-01",
+              "purpose": "数量制限と順序境界",
+              "structure_signature": "数量制限と順序境界",
+              "topic": "合奏で一曲引き受ける返事",
+              "difficulty": 39,
+              "difficulty_and_knowledge_rationale": "共通の上限拒否だけでなく対象指定の差を読む。",
+              "knowledge_dependency": "language_only",
+              "contrast_factor": "条件的譲歩『だけなら』を『までなら』へ変更",
+              "concerns": "設計難易度は未校正。意味一致で採点し、明示した留保と自然な別解を許容。独立レビュー待ち。",
+              "author_self_check": {
+                "independent_cases": true,
+                "no_cross_case_references": true,
+                "single_declared_contrast": true,
+                "reviewed_against_legacy_25": true
+              }
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

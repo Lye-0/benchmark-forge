@@ -1,0 +1,356 @@
+{
+  "batch_id": "C-mp-06",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000426",
+      "authored_hash": "9e3534b610e9489766d7440072ebeacc898a2cceef705d534fc6c39f091a5975",
+      "topic": "買物と立寄りの関係",
+      "purpose": "主行為と付随行為",
+      "style": "友人の予定確認",
+      "relationship": "友人",
+      "structure": "行為同士の従属関係",
+      "difficulty_basis": "ついでから本人への軽視を推測しない。",
+      "author_self_check": "Bで特別な献身や唯一の目的を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000427",
+      "authored_hash": "520c972361dc058bce3e5113a53028b46aad52777cd22ddc6ccffe83214ed48b",
+      "topic": "来訪の予想外",
+      "purpose": "否定下の量化と予想",
+      "style": "発言の意味確認",
+      "relationship": "催しの担当者",
+      "structure": "誰もないと誰かあるの否定",
+      "difficulty_basis": "期待の不在と逆命題の確信を区別する。",
+      "author_self_check": "自分の予定を示すつもりを他者の来訪予測に使わず、思っていたと表現する。実際の来訪人数は未提示。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-06 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000427",
+            "original_record_hash": "2c7aa1ff6beb6b13a38b7a2c2c7e5aaf46a02f966592f1532703c741b58b3303",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "2c7aa1ff6beb6b13a38b7a2c2c7e5aaf46a02f966592f1532703c741b58b3303",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000427",
+            "authored_hash": "2c7aa1ff6beb6b13a38b7a2c2c7e5aaf46a02f966592f1532703c741b58b3303",
+            "topic": "来訪の予想外",
+            "purpose": "否定下の量化と予想",
+            "style": "発言の意味確認",
+            "relationship": "催しの担当者",
+            "structure": "誰もないと誰かあるの否定",
+            "difficulty_basis": "期待の不在と逆命題の確信を区別する。",
+            "author_self_check": "実際の来訪人数は示されていない。"
+          },
+          "after_hash": "520c972361dc058bce3e5113a53028b46aad52777cd22ddc6ccffe83214ed48b"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000428",
+      "authored_hash": "b5ff1609e1538a4a0767e4522afde927d7581dbb08ac4f36bb27f605a5ea1019",
+      "topic": "すみませんの対人機能",
+      "purpose": "場面に基づく発話機能",
+      "style": "日常の対人発話",
+      "relationship": "その場の相手",
+      "structure": "感謝と割込みの前置き",
+      "difficulty_basis": "謝罪という辞書語義だけに固定しない。",
+      "author_self_check": "相手が怒ったなどの反応は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000429",
+      "authored_hash": "9719db6348eb828e4e0158204a26519e63f24e339f03d0ff96c8fe46666d902d",
+      "topic": "店の知らせの文末",
+      "purpose": "内容と態度の書分け",
+      "style": "短い表現編集",
+      "relationship": "書き手と補助者",
+      "structure": "終助詞や文末による態度",
+      "difficulty_basis": "具体的な店種や評判を足さない。疑いの自然な別表現も許す。",
+      "author_self_check": "例文どおりの記号だけを必須化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000430",
+      "authored_hash": "74f4648a5a96f2ea95f90cd10c6cb5075f025804809c7ee70849dff2c2b960e5",
+      "topic": "落選をどう受け止めたか",
+      "purpose": "一般的な期待と本人の評価",
+      "style": "結果報告",
+      "relationship": "抽選に参加した本人",
+      "structure": "評価副詞の極性",
+      "difficulty_basis": "落選は常に悲しいという一般論を押し付けない。",
+      "author_self_check": "皮肉の手掛かりがないのに逆読みを必須化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000431",
+      "authored_hash": "56c2eb4196100932b623722510cf96d86b073c50c10438d63f8bebff10191e78",
+      "topic": "引用された宛名と返信呼称",
+      "purpose": "履歴の編集制約を保持",
+      "style": "手紙への返事",
+      "relationship": "手紙の受取人と執筆補助",
+      "structure": "引用情報と利用指定",
+      "difficulty_basis": "直近に名前があることと使う許可を区別する。",
+      "author_self_check": "本人の実在情報ではない架空の手紙。敬称の自然な別形は許容。"
+    },
+    {
+      "id": "ja-conversation-mp-000432",
+      "authored_hash": "ea96d48f1650cebb33fa756758e329c2e81c1f359b65e416936a2aec8eb389a7",
+      "topic": "食事準備の残りを任せる",
+      "purpose": "完了情報から省略対象を復元",
+      "style": "家族への言いさし",
+      "relationship": "家族",
+      "structure": "残作業を指すあと",
+      "difficulty_basis": "単に直前名詞でなく未完了の作業を追う。",
+      "author_self_check": "その後の片付け等を必須の依頼へ加えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000433",
+      "authored_hash": "891a48bfedaee5f8c62fce908ad58e60e38d1b615681944b393a516f1d73aa76",
+      "topic": "不知と知らないふり",
+      "purpose": "知識状態と演技",
+      "style": "同僚の発言確認",
+      "relationship": "同僚",
+      "structure": "状態の申告と模倣行為",
+      "difficulty_basis": "本当は知っていたはずという憶測をAへ追加しない。",
+      "author_self_check": "Bの意図を悪意に固定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000434",
+      "authored_hash": "5097a91264fa8b672c94ae225de292fe74e6517cffaafd618b72122ddeac3d59",
+      "topic": "そこまでの空間と程度",
+      "purpose": "空間的表現の比喩",
+      "style": "会話の振り返り",
+      "relationship": "友人",
+      "structure": "指示対象と行くの意味",
+      "difficulty_basis": "同じ行くでも場所の移動と対処の進展を文脈で分ける。",
+      "author_self_check": "討論から唐突に訴える場面ではなく、既存のトラブルへの対処案として自然化。法的な可否は答えの対象にしない。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-06 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000434",
+            "original_record_hash": "03ccd9aec9ebf18a522aec95fb87311d1a60241313e98119d518248cb230abc2",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "03ccd9aec9ebf18a522aec95fb87311d1a60241313e98119d518248cb230abc2",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000434",
+            "authored_hash": "03ccd9aec9ebf18a522aec95fb87311d1a60241313e98119d518248cb230abc2",
+            "topic": "そこまでの空間と程度",
+            "purpose": "空間的表現の比喩",
+            "style": "会話の振り返り",
+            "relationship": "友人",
+            "structure": "指示対象と行くの意味",
+            "difficulty_basis": "同じ行くでも場所の移動と対処の進展を文脈で分ける。",
+            "author_self_check": "訴えの法的可否は答えの対象にしない。"
+          },
+          "after_hash": "5097a91264fa8b672c94ae225de292fe74e6517cffaafd618b72122ddeac3d59"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000435",
+      "authored_hash": "cf78b3a806171aaacb72a4785cbb4e93aac4a6d6094496866642bacf3cbb002f",
+      "topic": "食卓のまだともう",
+      "purpose": "開始と継続の前提",
+      "style": "日常の問い返し",
+      "relationship": "食卓の相手",
+      "structure": "副詞と省略された段階",
+      "difficulty_basis": "Bが必ず一口食べた後だと断定しない。",
+      "author_self_check": "否定疑問を非難と唯一に固定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000436",
+      "authored_hash": "d56b4ba2412610e7dca12132d3db134b9256f1022b28ec36ba06314280e86fb5",
+      "topic": "おかげさまの感謝",
+      "purpose": "丁寧さと意味の共通性",
+      "style": "援助者への報告",
+      "relationship": "援助を受けた人と援助者",
+      "structure": "同じ因果感謝の敬意差",
+      "difficulty_basis": "通常の好意的結果で皮肉を必須にしない。",
+      "author_self_check": "感謝の強度を数値化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000437",
+      "authored_hash": "f5aafaa8c7fcfdd62ce81023c9cbcd4980045a3273006f5f1cb23e515d2dc2e9",
+      "topic": "音読者と作文の一人称",
+      "purpose": "引用の視点を保持",
+      "style": "読上げの意味確認",
+      "relationship": "父と子",
+      "structure": "発声者と書かれた語り手",
+      "difficulty_basis": "発声者に一人称を自動的に移さない。",
+      "author_self_check": "勝負の種類や現実の勝敗は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000438",
+      "authored_hash": "3561024a87827af6060f7f643b8de8de59bd416c8af52f9c3dec818f90629b98",
+      "topic": "道順のうろ覚え",
+      "purpose": "記憶の不確かさ",
+      "style": "友人の口語",
+      "relationship": "友人",
+      "structure": "不完全な記憶の言い換え",
+      "difficulty_basis": "曖昧な記憶とゼロの知識を区別する。",
+      "author_self_check": "正しい道順は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000439",
+      "authored_hash": "83c9db61aa852006d60b0a670274e293ec17aed56d138b78135fb60cb719d22a",
+      "topic": "寒さの話題への応答方針",
+      "purpose": "会話の継続と終結",
+      "style": "短い応答作成",
+      "relationship": "その場の知人",
+      "structure": "話題への応答と会話管理",
+      "difficulty_basis": "方針は明示されるため難度を高くしない。",
+      "author_self_check": "未提示の強風を前提とする質問を除き、寒さから自然な関連話題へつなぐ。具体的な気温・風・外出用事は作らない。",
+      "author_revisions": [
+        {
+          "reason": "Independent C-mp-06 review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000439",
+            "original_record_hash": "c9989a41949f7e558ef0e29f3ced9518962f026db71105a9c0197180e73c32aa",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "c9989a41949f7e558ef0e29f3ced9518962f026db71105a9c0197180e73c32aa",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000439",
+            "authored_hash": "c9989a41949f7e558ef0e29f3ced9518962f026db71105a9c0197180e73c32aa",
+            "topic": "寒さの話題への応答方針",
+            "purpose": "会話の継続と終結",
+            "style": "短い応答作成",
+            "relationship": "その場の知人",
+            "structure": "話題への応答と会話管理",
+            "difficulty_basis": "方針は明示されるため難度を高くしない。",
+            "author_self_check": "具体的な気温や外出用事は不要。"
+          },
+          "after_hash": "83c9db61aa852006d60b0a670274e293ec17aed56d138b78135fb60cb719d22a"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000440",
+      "authored_hash": "bb915183cc4e11a280ea60c3c0b5b934380bcca51d80d51046ecdb1ea76e1198",
+      "topic": "二番目の順位方向",
+      "purpose": "比較の起点を説明",
+      "style": "数の言葉の質問",
+      "relationship": "学習者と説明者",
+      "structure": "昇順と降順",
+      "difficulty_basis": "数字自体でなく多い少ないの語による向きの違い。",
+      "author_self_check": "同順位や省略された別の数は想定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000441",
+      "authored_hash": "068e81831b61e24747e32ee78893875b178945311ca31c080e9a87197c69bcc4",
+      "topic": "依頼文の使用と例示",
+      "purpose": "引用の機能を識別",
+      "style": "会議発言の確認",
+      "relationship": "司会と参加者",
+      "structure": "発話行為と文の言及",
+      "difficulty_basis": "疑問形の字面だけで依頼実行と扱わない。",
+      "author_self_check": "例文の内容を実際の指示へ格上げしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000442",
+      "authored_hash": "a0b97f77c5778673262444fe703f7d0bf4ebe8736823dda01ee780949509c30c",
+      "topic": "決まっているの確信と決定",
+      "purpose": "主観的確信と既決の報告",
+      "style": "発言の意味確認",
+      "relationship": "同僚",
+      "structure": "接続助詞と発話の根拠",
+      "difficulty_basis": "両方会議の詳細は不明でも、主要な意味を同じにしない。",
+      "author_self_check": "Bの判断主体や決定日を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000443",
+      "authored_hash": "727637e8dc72f93388ce12bca73343ae686fc2fb2559da235fdeb706354ce847",
+      "topic": "足が出るの二用法",
+      "purpose": "身体と予算超過の比喩",
+      "style": "作業中の発言",
+      "relationship": "準備をする人",
+      "structure": "直前の対象による語義",
+      "difficulty_basis": "両方自然な用法として文脈を使う。",
+      "author_self_check": "不足額や衣装の寸法は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000444",
+      "authored_hash": "3510d34fea2a6b4fc990489b7b37815c85f45ad57e9ff7085b99d7b706e7a145",
+      "topic": "もうちょい待って",
+      "purpose": "口語的な時間量",
+      "style": "短い依頼",
+      "relationship": "友人",
+      "structure": "量のくだけた言い換え",
+      "difficulty_basis": "待つ時間を秒数に固定しない。",
+      "author_self_check": "なぜ待つかは補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000445",
+      "authored_hash": "389ad1e9087eb68d3a8c3a6d5bfdd6263b5e65d847b3005e18e9e81ac82240f4",
+      "topic": "対比を原因にする要約",
+      "purpose": "接続関係の忠実性",
+      "style": "要約の照合",
+      "relationship": "文書作成者",
+      "structure": "併存対比と因果",
+      "difficulty_basis": "属性の実在的関係ではなく書かれた論理関係を読む。",
+      "author_self_check": "素材や構造など原因の詳述は不要。"
+    },
+    {
+      "id": "ja-conversation-mp-000446",
+      "authored_hash": "93f50f155cc2fc23ca9de7bd1b89b0efb79a671dcce12a935b98e17611101476",
+      "topic": "返信速度の丁寧な依頼",
+      "purpose": "敬意と時間条件の保存",
+      "style": "文体の変換",
+      "relationship": "年上の知人",
+      "structure": "丁寧さで希望の方向を失わない",
+      "difficulty_basis": "遠慮した表現でも急いでほしい意味を消さない。",
+      "author_self_check": "今日中など新しい締切を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000447",
+      "authored_hash": "2d5c89194b55f470a92422f2b6b8c3d8a29c24824a7201e977c3539f5a6d5874",
+      "topic": "とまれるの省略対象",
+      "purpose": "ひらがなと状況による補完",
+      "style": "旅行中の短文",
+      "relationship": "友人",
+      "structure": "停止と宿泊の語義",
+      "difficulty_basis": "主読みを示すが場面から別読みを文法的に禁止しない。",
+      "author_self_check": "実際の空室や駐車可否は答えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000448",
+      "authored_hash": "b34e6068c39d34c593058fac28eacff08f5f71ba2d27b4c75d8b517a281da4eb",
+      "topic": "使う限りと使わない限り",
+      "purpose": "条件の範囲と逆推論",
+      "style": "機能説明の確認",
+      "relationship": "管理者と利用者",
+      "structure": "否定条件と肯定条件",
+      "difficulty_basis": "両側の必ず問題ありではないという結論だけで同意図にしない。",
+      "author_self_check": "機能の実際の安全性や仕様は補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000449",
+      "authored_hash": "f43be130ca77b5d9601ed1798c135f459e2b29b1b54f2e305b5e8f9b79eb402b",
+      "topic": "全然大丈夫の肯定",
+      "purpose": "現代口語の自然な強調",
+      "style": "友人の応答",
+      "relationship": "友人",
+      "structure": "強調と肯定の組合せ",
+      "difficulty_basis": "全然は否定としか使えないという規範で逆に読まない。",
+      "author_self_check": "実際の作業完了まで保証しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000450",
+      "authored_hash": "2b1c329083d568f1f4646845be34cc7115b312731885d456a8bb775effdb86b2",
+      "topic": "読者の知識と登場人物の知識",
+      "purpose": "発話経路と認識更新",
+      "style": "物語の読み確認",
+      "relationship": "主人公と友人",
+      "structure": "心内描写と他者への告知",
+      "difficulty_basis": "読者に見えている引用を登場人物も聞いたと混同しない。",
+      "author_self_check": "友人の別経路の知識を全否定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d7164b4399e81068313f88572c5ac541593b27940b8991f5ed37aae6499ab6d0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

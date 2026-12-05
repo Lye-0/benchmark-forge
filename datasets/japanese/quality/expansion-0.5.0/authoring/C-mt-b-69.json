@@ -1,0 +1,82 @@
+{
+  "batch_id": "C-mt-b-69",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001431",
+      "authored_hash": "8f94de169746b4ce7c46881a909c603351330043bb959b8f72411fdc949ab712",
+      "topic": "駅で働いたから駅長という職名補完を避ける作文",
+      "purpose": "場所と雇用主と仕事の内容を分ける",
+      "style": "作文の簡潔な敬体",
+      "relationship": "祖父の経験を書く人",
+      "structure": "場所の抽象記述→具体行為→帽子からの推測→写真不要→役職未知→製造否定→頻度未知→一文",
+      "difficulty_basis": "確かな職務内容は固定会話で明示済み。最終は伝聞として一文へ整え、似合う職名や時間帯で具体化したつもりにならない負荷。",
+      "author_self_check": "実在の駅や勤務記録の検索は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001432",
+      "authored_hash": "77744339026dc300f56c87b690fd79157e24995a6380fd52528f94b7b743ecc0",
+      "topic": "三人ほどの見込みと三人の定員を分ける",
+      "purpose": "備品数を決める前に人数の確定を尋ねる",
+      "style": "担当者への丁寧な一問",
+      "relationship": "見学準備をする人",
+      "structure": "概数→備品数→確認優先→定員ではない→一問",
+      "difficulty_basis": "概数を上限や確定値へ変えず、未知の参加人数の確定状況だけを確認する。",
+      "author_self_check": "実際の来訪日や部屋の定員は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001433",
+      "authored_hash": "ad56644b7c6ab59b6f91d6fb0d3f6c011b6bd50e29b1cde6c48e04ae8e81c7af",
+      "topic": "空欄の当番表に残る役割と未定の人",
+      "purpose": "担当の欠落を役割廃止や対応保証へしない",
+      "style": "表の簡潔な注記",
+      "relationship": "当番表を更新する担当者",
+      "structure": "予備の語義→待機場所→本人都合→空欄→役割維持→一文",
+      "difficulty_basis": "役割と割当者を分ける方針は明示済みで、最終は今回の担当未定だけを短く記す負荷。",
+      "author_self_check": "空欄から未定を推測するのではなく、本人が後任未定を明示している。"
+    },
+    {
+      "id": "ja-conversation-mt-001434",
+      "authored_hash": "f6b32dd8627596a3475f87c520f35e395e1231c42d5cbb4192949c148d7872b0",
+      "topic": "ドアノブのバッグと最後の本人参加",
+      "purpose": "忘却の未遂を実際の忘れ物へ変えない",
+      "style": "軽い普通体",
+      "relationship": "出発時の小話の相手",
+      "structure": "忘却防止の配置→通過しかけ→持った→本人参加の冗談",
+      "difficulty_basis": "防止策の小さな可笑しさに応じつつ、持ったという結末を失敗に変えない。",
+      "author_self_check": "購入や買い物の内容は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001435",
+      "authored_hash": "974e505ae79df2971a0a6f61b446f698d66261b108468a0d02315e1abda1f84e",
+      "topic": "この町で二回目の数える対象",
+      "purpose": "場所への回数と当日の鑑賞本数を分ける",
+      "style": "自分の旅行記録の短文",
+      "relationship": "映画を見た旅先の人",
+      "structure": "曖昧メモ→初訪問→二館二作品→再鑑賞否定→題名別→一文",
+      "difficulty_basis": "何を数えているかは固定会話で解決済み。短い文で町の再訪や同作再鑑賞へ戻さない。",
+      "author_self_check": "旅行の全日数や映画館の距離を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001431",
+      "before_hash": "8f94de169746b4ce7c46881a909c603351330043bb959b8f72411fdc949ab712",
+      "after_hash": "8f94de169746b4ce7c46881a909c603351330043bb959b8f72411fdc949ab712",
+      "before_metadata": {
+        "structure": "場所の抽象記述→具体行為→制服の推測→写真不要→役職未知→製造否定→頻度未知→一文"
+      },
+      "after_metadata": {
+        "structure": "場所の抽象記述→具体行為→帽子からの推測→写真不要→役職未知→製造否定→頻度未知→一文"
+      },
+      "reason": "独立peer指摘に従い帽子から制服全体への未提示補完をmetadataから除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b5bd77441516b7a01d2cae9eb290d7204cb0f394907eb6de35613541c773f0a8",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

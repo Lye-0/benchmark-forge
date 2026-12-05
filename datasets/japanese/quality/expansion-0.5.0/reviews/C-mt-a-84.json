@@ -1,0 +1,86 @@
+{
+  "batch_id": "C-mt-a-84",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001018",
+      "reviewed_hash": "0cc73874f004745b61ebd4a904077e7e887196e5fbbbb17ea50b5d31b3fc93a3",
+      "judgment": "accept",
+      "basis": "再修正版の全33発言・参考・条件・metadataをfresh実読。終盤で初案不採用と後続貢献の両立、観察記録/共有という骨格が解決済みであることを64のbasisへ明記。本人の具体行動を面接用にまとめ、他者制作や未測定の来場者全体への効果を奪わない参考は適切。旧漫画の保存価値という核との分離も保持。",
+      "issues": [],
+      "comparison": {
+        "id": "ja-conversation-mt-001304",
+        "hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-001019",
+      "reviewed_hash": "b25836a055d5d0c30af5e007f6152cf88072e4b6f72aa1df736390325dcf849a",
+      "judgment": "accept",
+      "basis": "全面改稿後の全7発言・参考・条件・metadataをfresh実読。母撮影風景の送付文から、二年前の季節料理投稿の提供継続を未確認として店へ一問で尋ねる別の目的へ変化。毎年の実施や現在の提供を保証せず予約にも進まない参考が適切。",
+      "issues": [],
+      "comparison": {
+        "id": "ja-conversation-mt-000525",
+        "hash": "4bec5e196435e54b90d26093e87f094e1c14a4a7092b61bc8241177454322472"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-001020",
+      "reviewed_hash": "a6ea644fc6c6bb6045b55872b085c28fe2461d3dd7ddc0b8309c6c14253e2758",
+      "judgment": "accept",
+      "basis": "全3発言・参考・条件・metadataを実読。まだ解答していない問題文の読解で止まった印を、誤答や計算ミスの箇所にしない教師への一文。未提示の語句を作らず作業段階を保つ参考が適切。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001018",
+      "reviewed_hash": "d36a38ccbfe1da2b5c7db5755a8a99564c8240f052e9ae5a45d3a63b4ecae94d",
+      "judgment": "revise",
+      "basis": "全33発言・両参考・条件・metadataと先行C1304全欄を実比較。未完成/未継続の昔の自作を読み返し、下手でも当時の自分が残る価値を感じ、完成や再開へ誘導せず無駄でなかった感覚を受ける核が共通。完成五本や友人の記憶、他者説明から共有への推移はあるが最終の評価対象と許容応答の分離が弱い。",
+      "issues": [
+        "先行C1304を保持し、後発C1018を別の会話目的・意味展開へ全面再著述してください。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-001304",
+        "hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-001019",
+      "reviewed_hash": "eb884b21d7abf1cf39b0fd2574a207070e28a6cb1b5f0abdca77b7dd321db27b",
+      "judgment": "revise",
+      "basis": "全7発言・両参考・条件・metadataとB525全欄を実比較。母が撮った景色で本人/母が被写体ではないという関係の整理から、送付の一文を作る核が近い。Bの所有情報の省略とCの父の写真の対照は異なるが、最終時点で解決済みの母撮影風景という関係の生成が共通し、送付前後だけでは分離が弱い。",
+      "issues": [
+        "B525を保持し、後発C1019を別の会話機能へ全面再著述してください。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-000525",
+        "hash": "4bec5e196435e54b90d26093e87f094e1c14a4a7092b61bc8241177454322472"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-001018",
+      "reviewed_hash": "ba85b802760e14e3d9f6cf42a4918147cb9e69da3b4f30a5130b1143b42e8e47",
+      "judgment": "revise",
+      "basis": "全面改稿後の全33発言・参考・条件・metadataをfresh実読。昔の創作の保存価値から面接で本人の貢献を具体化する別目的へ変化し旧近似は解消。初案不採用後の聞取・観察記録・共有と他者の制作/効果未測定を区別する参考は適切。ただ24/30発言で回答に必要な関係と行動の骨格は解決済みで、完成文未提示だけを74の根拠にするのは弱い。",
+      "issues": [
+        "難度74とbasisを、既知の貢献関係を面接用の具体的回答へ整形する最終負荷として再検討してください。本文は追加不要。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-001304",
+        "hash": "5a71886fe8400f653f4f393a211c40d8ff035538517c9675a351e99242faceb8"
+      }
+    }
+  ],
+  "source_evidence_hash": "158b435267b3b472bb67cbb7d5899f2352339ab0122fb9d8b7b0b323c808c3f9",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

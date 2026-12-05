@@ -1,0 +1,98 @@
+{
+  "source_evidence": "knowledge-triage-infra.json",
+  "source_evidence_hash": "b80758053092faddaa16abcfe6553982a34c6a76b681d493c6e27e4f4c89bf83",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "infra_10k",
+    "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+    "human_reviewed": 0,
+    "scope": "Nine assigned current MT candidates: all histories, references, evaluation and authoring metadata individually reread. Six are author self-review, three independent peer.",
+    "records": [
+      {
+        "id": "ja-conversation-mt-000509",
+        "batch": "B-mt-b-08",
+        "reviewed_hash": "827f791222c126142bdbf99c119433f7d6d4ec7890f862bcd117583e38b38ec5",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "段落のまとまりを遠足の例で子どもへ説明適応する課題。ルールは場面ごとの絶対改行という過剰一般化を否定する語であり、独自規則の定義から新例を計算する課題ではない。"
+      },
+      {
+        "id": "ja-conversation-mt-001215",
+        "batch": "C-mt-b-27",
+        "reviewed_hash": "8d95e4c2c76a3dc5f887f238c6c86cf98c2875988a9d25871d3538a92560f24b",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "説明書は感情共有の対象物にすぎず、その内容や規約の知識を適用しない。依頼した修正への感謝と旧文への愛着を両立して受ける会話の理解。"
+      },
+      {
+        "id": "ja-conversation-mt-000956",
+        "batch": "C-mt-a-69",
+        "reviewed_hash": "98306755d5a738ef38d96389b68641d26a75ed1fe81303efd12e90c9b4335679",
+        "review_role": "independent_peer",
+        "judgment": "keep_language_only",
+        "basis": "手ぶらという気遣いと既存貸与の返却お願いを分ける語用と文章化。規則文や入室条件は明示的に否定され、独自施設規約の適用ではない。"
+      },
+      {
+        "id": "ja-conversation-mt-000544",
+        "batch": "B-mt-b-14",
+        "reviewed_hash": "dac14e0c5c77b39e8768763a832412aa12a0dd6d1ee197cb54708a8602095693",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "話の腰を折るという慣用句を、理解を促す確認と関係ない話題による中断の対比で説明する言語適応。聞き返し禁止の規則を作らないという制限があり、固有の制度規則には依存しない。"
+      },
+      {
+        "id": "ja-conversation-mt-001261",
+        "batch": "C-mt-b-37",
+        "reviewed_hash": "f545dd37c1eba7af17f712fe07a2e6697b3ad1bbd5f0ea6c8a282b69ef47666f",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "閉店後の入店事情は背景の会話事実で、最終要求はのにの逆接を予想と実際のずれとして説明すること。家族の特別許可という未提示規則を補わず、営業規約を適用する可否判断は求めない。"
+      },
+      {
+        "id": "ja-conversation-mt-000902",
+        "batch": "C-mt-a-57",
+        "reviewed_hash": "7a65fecb1a5d5cf64e045dabf4f74d68809bf033335380152874d4bbad3899c1",
+        "review_role": "independent_peer",
+        "judgment": "keep_language_only",
+        "basis": "チームの番号規則という語はあるが、今は五枚に一〜五の通し番号を整えるという具体的作業指示が直接提示されている。後では山田の確認だけという省略/時点の限定を読み、別の対象へ一般規則を適用して解く課題ではない。"
+      },
+      {
+        "id": "ja-conversation-mt-001282",
+        "batch": "C-mt-b-40",
+        "reviewed_hash": "5939d5e74a01361766ed076cc325f0297b5bfbae44ba5679ce5e2c19e2854acb",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "保存後の削除という本人の意図を、一文の注意書きへ言い換える編集課題。未知のソフト仕様や独自の削除可否規則を適用せず、赤色を全面禁止と読む誤解を直す言語操作。"
+      },
+      {
+        "id": "ja-conversation-mt-000487",
+        "batch": "B-mt-b-05",
+        "reviewed_hash": "1836cacff21358291f108785aac2094eb7d2e49435fdea482465a14ed74ea8f3",
+        "review_role": "author_self_review",
+        "judgment": "keep_language_only",
+        "basis": "運営条件はあるが最終要求は、合意済み見出しと明示された三点を入口カードへ整形すること。掲載可否の新ケースを規約に照らして判断するのでなく、会話目的と媒体に応じた情報選択なのでlanguage_onlyを保持。",
+        "later_author_revision": {
+          "current_hash": "01f61d31f3d2bf4147f64a916f834482a1a6df80c9fc956ac2045969d6830c4e",
+          "changed_fields": [
+            "target_difficulty",
+            "authoring.difficulty_basis"
+          ],
+          "knowledge_decision": "unchanged language_only; author self-review only",
+          "independent_peer": "reviews/B-mt-b-05.json updated after fresh full read by audit_mt"
+        }
+      },
+      {
+        "id": "ja-conversation-mt-000964",
+        "batch": "C-mt-a-70",
+        "reviewed_hash": "647e7994c23c1df2e4b2c0f0a72b25688fb2c8f7abdb64de2d5921d82cefba62",
+        "review_role": "independent_peer",
+        "judgment": "keep_language_only",
+        "basis": "ルールという語は全荷物への一般化を否定する文。今回だけ一階の受付をする佐藤へ封筒を直接渡す具体指示を一文化する参照解決で、固有規則の新例適用ではない。"
+      }
+    ],
+    "limitations": [
+      "Keyword extraction is not exhaustive; nine keep decisions do not clear all other game or facility tasks.",
+      "No human or empirical calibration."
+    ]
+  }
+}

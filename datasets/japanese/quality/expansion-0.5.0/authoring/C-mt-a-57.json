@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-57",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000901",
+      "authored_hash": "6a337decc1ce44ff039896c162c0ecd311eba1f3901d350b3f6e1670dae3fd31",
+      "topic": "靴の購入練習で役割を交換した後の客の応答",
+      "purpose": "途中の役替えと最新の辞退意向を保ち実際の会話を続ける",
+      "style": "店員へ話す客の自然な敬体",
+      "relationship": "客と店員を交代する練習相手",
+      "structure": "黒の性能→保証の範囲→試着→サイズより形→茶色の性能未設定→左右の違い→購入保留→練習休止→役交換→慣れの保証回避→別幅提案→客の時間条件→応答",
+      "difficulty_basis": "店員役として返した前半の流れを捨て、役交換後の客役に切り替える。最後の辞退方針は明示済みなので、長さを高難度へ加算せず役と条件を維持する負荷に置く。",
+      "author_self_check": "靴の実性能や医学的判断は要求せず、設定内の試着感覚と購入意向だけを使う。参考は購入義務を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000902",
+      "authored_hash": "7a65fecb1a5d5cf64e045dabf4f74d68809bf033335380152874d4bbad3899c1",
+      "topic": "後での対象と今する番号整理",
+      "purpose": "後回しの範囲を一つの確認工程に限定する",
+      "style": "現在の作業だけの短答",
+      "relationship": "作業指示を読み分ける人",
+      "structure": "後での疑問→先行作業→番号の意味→チーム規則→現作業だけ",
+      "difficulty_basis": "後という時点を全工程へ広げず、そろえるの意味も公開の通し番号規則で決める。",
+      "author_self_check": "資料の本文や山田の職位、具体的確認時刻は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000903",
+      "authored_hash": "46e68fb70aa5b16e2a6a3de7ec54ed036083b7290c8e270f32659ac49748fe2c",
+      "topic": "情報量という断片の後続による理解",
+      "purpose": "短い反応を拒絶と固定せず会話の順を戻す",
+      "style": "友人への軽い一言",
+      "relationship": "多く話題を出した本人",
+      "structure": "短い反応→嫌悪仮説→後続の興味→順番調整→導入だけ",
+      "difficulty_basis": "名詞だけの反応を後続の明示された興味で解き、話の内容を未提示に生成しない。",
+      "author_self_check": "一個目の具体内容や友人の機嫌は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000904",
+      "authored_hash": "2cf2dbe51ee20beb3a248ba442ed2a1592b6019a0ef70adda84addaceec2f48a",
+      "topic": "空のコップを持つ腕の通常営業",
+      "purpose": "身体動作と予想のずれを本人の軽口で受ける",
+      "style": "短い冗談",
+      "relationship": "日常のうっかりの聞き手",
+      "structure": "水のつもり→空で軽い→腕の見立て",
+      "difficulty_basis": "比喩の営業を実際の仕事や体調問題へ広げない低負荷の雑談。",
+      "author_self_check": "飲水の実行や空になった理由は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000905",
+      "authored_hash": "4b39095c5e93f79700196ac47be8772b8725cf1d922c2d9215981664a2b9182f",
+      "topic": "不掲載を挟む元画像番号の注記",
+      "purpose": "意図的な欠番をミスとせず対応を保つ",
+      "style": "アルバムの短い注記",
+      "relationship": "写真を選んでまとめる本人",
+      "structure": "番号定義→一枚不掲載→振直し選択→欠番選択→友人の疑問→理由の範囲→一文",
+      "difficulty_basis": "選択肢として出た振り直しを採用済みと混ぜず、本人が選んだ元番号の保持と欠番の理由を説明する。",
+      "author_self_check": "写真の場所や枚数以外の作品内容は作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000901",
+      "before_hash": "e7256794b0627a69a523f4196bb418b16b96be533c2656eae367ea45c692ddf9",
+      "after_hash": "6a337decc1ce44ff039896c162c0ecd311eba1f3901d350b3f6e1670dae3fd31",
+      "reason": "著者自己点検：役交換は履歴に依存するが終盤で客の辞退も明示済みなので、73ではなく現在の役を保つ短い応答として64へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "b577a9df3d62a872472c8b8d0251b5b40779118128136f95ad9b6a7bceb31bd7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

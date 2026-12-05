@@ -1,0 +1,130 @@
+{
+  "batch_id": "C-mt-a-04",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000621",
+      "authored_hash": "445fbc7e4f68dfd05cf159dcd46e332998ac9f4f7d0de0714a5c699e7e503acb",
+      "topic": "返却後の資料のお礼",
+      "purpose": "貸借方向と謙譲表現を整える",
+      "style": "短い丁寧体",
+      "relationship": "後輩から先輩",
+      "structure": "不自然な敬語→方向修正→返却済み→成果範囲→謝意",
+      "difficulty_basis": "敬語の方向を直し、返却段階と感謝の効果範囲を保持するが、要求自体は明示的なので中程度。",
+      "author_self_check": "一言は厳密一文指定ではなく短いお礼。二文参考を許容し、実際に助かったことは入力にある。"
+    },
+    {
+      "id": "ja-conversation-mt-000622",
+      "authored_hash": "c677462c05882b6594515a525012e0491b59c7e3ff018cfddae37c12a4755644",
+      "topic": "ジャムとパンの組合せ",
+      "purpose": "単体評価と組合せの感想を共有",
+      "style": "軽い比喩",
+      "relationship": "食べ物の雑談相手",
+      "structure": "味の報告→好み確認→食べ合わせの転換",
+      "difficulty_basis": "酸味を問題として修正せず、本人が見つけた組合せを受ける低負荷。",
+      "author_self_check": "食の安全診断や商品の品質判定は求めていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000623",
+      "authored_hash": "c03da3057ba2d650f298490a4c2fcd1b90bb8daeaa178e27b91b7a02beb429a5",
+      "topic": "同乗バスの降車位置",
+      "purpose": "訂正された行程と相対位置を合わせる",
+      "style": "友人への口語",
+      "relationship": "同乗する友人同士",
+      "structure": "通常の位置関係→行き帰り訂正→休止と代替→相手向け連絡",
+      "difficulty_basis": "二つ先から一つ手前への相対位置を解き、本人の降車位置と混同しない。",
+      "author_self_check": "実路線や名前は不要。乗車案内としての外部確認を採点条件にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000624",
+      "authored_hash": "f4a33287933b6e3eb9d77383b52e2a926fee58f6bdf814bce1bd50809e84e863",
+      "topic": "大会後の相反する感情",
+      "purpose": "自己評価を急がずその日の終了を受ける",
+      "style": "穏やかな普通体",
+      "relationship": "競技後の聞き手",
+      "structure": "敗北と安心→両立→本気への疑い→限定的説明→休息への区切り",
+      "difficulty_basis": "安心を真剣さの欠如と結びつけず、感情整理の解決を強制しない。最終の区切りにも従う。",
+      "author_self_check": "第二参考は勝手な再挑戦の希望を添えず労いで閉じる。"
+    },
+    {
+      "id": "ja-conversation-mt-000625",
+      "authored_hash": "42b03fc80cf2be122c733cd6cebcdef60dab31d99a7d45b59fe31ec88ce40671",
+      "topic": "封筒の中身確認",
+      "purpose": "後の方と入れる物の二重省略",
+      "style": "短い作業確認",
+      "relationship": "発送担当と補助者",
+      "structure": "二対応→復唱→対象階層を指定した照会",
+      "difficulty_basis": "後の方は封筒だが答えは容器でなく中身。単純な照応ながら質問の求める階層を区別する。",
+      "author_self_check": "封筒の実物確認をしたとは言わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000626",
+      "authored_hash": "9ff7cd890d6d88a11c4ecd432c6338ac0ddbe48329fcf59038c42d6c31bf7a4b",
+      "topic": "清掃の参加と協力",
+      "purpose": "支持・参加・物品協力を区別する",
+      "style": "簡潔な名簿の注記",
+      "relationship": "活動主催者と補助者",
+      "structure": "支持の誤登録→確認不足→本人連絡→不参加表現の懸念→区分した一行",
+      "difficulty_basis": "賛意が参加意思を含むという初期の誤読を更新し、当日不参加でも別の協力があることを消さない。",
+      "author_self_check": "貸出可という申し出と受領は区別。道具の種類や日時は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000627",
+      "authored_hash": "303e52031edf8000d6901dcc40e9f9f649243734fb0b6bd4b041876f597891a7",
+      "topic": "小説の人物認識と語りの確度",
+      "purpose": "ネタバレを伏せつつ断定を避ける",
+      "style": "紹介の短い文",
+      "relationship": "読者向け紹介の書き手",
+      "structure": "断定案→作中証拠確認→別証拠の信頼性→紹介範囲→主観化",
+      "difficulty_basis": "人物の認識と作中事実の区別は履歴中で解決され、直前に適切な主観化案が提示されている。最終応答はその案の自然な言い換えとネタバレ回避なので中程度とする。",
+      "author_self_check": "終盤の手紙は紹介に不要だが、作者側の説明では意図の確定を防ぐ役割がある。"
+    },
+    {
+      "id": "ja-conversation-mt-000628",
+      "authored_hash": "5f366a96422a328e148f326db876ce553cdd0893109a1368c96e1b405b18ddd3",
+      "topic": "洗濯ばさみの色合わせ",
+      "purpose": "途中で小さく終わった計画を笑う",
+      "style": "気軽な口語",
+      "relationship": "家事の雑談相手",
+      "structure": "試み→範囲訂正→実用へ→特別待遇の比喩",
+      "difficulty_basis": "全体を整えた達成談ではなく限定した遊びのオチとして受ける。",
+      "author_self_check": "他の洗濯物の内心は明らかな冗談の範囲であり事実として主張しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000629",
+      "authored_hash": "a5ff8e0a3a2b728909a55322b4342f024f9bde8d8578f5baebd1bdc6a6d75575",
+      "topic": "等分の導入の声かけ",
+      "purpose": "解答から子どもの行動を促す支援へ",
+      "style": "子どもに直接語る普通体",
+      "relationship": "保護者の指導補助",
+      "structure": "答えの相談→誤操作→具体物→受け身の懸念→最初の一巡→声かけ限定",
+      "difficulty_basis": "解答自体は既知だが、子どもの誤操作と自発性の懸念に説明方法を適応させ、求める範囲だけ出す。",
+      "author_self_check": "数式理解の外部専門知識は不要。声かけ内の問いは子どもに向けたものでユーザーへの再確認ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000630",
+      "authored_hash": "7fe30712d43bb3dd85d2c91af34e51fb8af0b99a7b5b138a25ef3e65d4251981",
+      "topic": "明日が今日になったぼやき",
+      "purpose": "助言の勢いを会話目的に合わせて引く",
+      "style": "ネット口語",
+      "relationship": "軽い愚痴の聞き手",
+      "structure": "先延ばしの比喩→実行促進→受け方の訂正",
+      "difficulty_basis": "表面的には課題管理の話だが、最終訂正で求める行為が軽い共感だと分かる。",
+      "author_self_check": "謝罪は参考の一方にあり必須ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000627",
+      "before_hash": "875c46e7a41723c206e4c76258e4000c4c49e3bb90116286896bc6af29795946",
+      "after_hash": "303e52031edf8000d6901dcc40e9f9f649243734fb0b6bd4b041876f597891a7",
+      "reason": "Independent review noted the fixed assistant has already solved the stance distinction; author reassessed79 to55 based on final generation burden, without altering input."
+    }
+  ],
+  "source_evidence_hash": "ba9df93c3d5fa1ef56aa3a8f95c3c6639b76bc43fa65dc19b398c37845e96a97",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

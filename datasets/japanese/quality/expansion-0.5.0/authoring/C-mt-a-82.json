@@ -1,0 +1,45 @@
+{
+  "batch_id": "C-mt-a-82",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001010",
+      "authored_hash": "456dceb05a46dccb269b73446be6962b8130d2a557ced9973268a7fdf767d8b0",
+      "topic": "空いた椅子の用途がケースと分かる漫画の結び",
+      "purpose": "物の置き方と軽い擬人化を作画指示で分ける",
+      "style": "二行の作画用メモ",
+      "relationship": "登場人物の情報差と落ちを推敲する作者",
+      "structure": "空席→楽譜台なし→先輩の指示→遅刻者推測→先輩の動作→ケース用途→種類未決→読者情報→帰室→置くと座るの区別→台詞試案→時間補完除去→見立て採用→話者分離",
+      "difficulty_basis": "最後の動作と台詞は明示済みで、主語の二者と撤回した物理的擬人化を取り違えず作画二行にする負荷。長さによる加点はしない。",
+      "author_self_check": "特等席は公開の比喩として許容し、実際に最良の席であるという条件を置かない。"
+    },
+    {
+      "id": "ja-conversation-mt-001011",
+      "authored_hash": "fb178c63e06632a6f47f2ac5d32bc6de01c70ed6110d43c467e2b7e2540ed0c3",
+      "topic": "要確認の印と数字の削除判断の分離",
+      "purpose": "確認範囲を明示し未決の編集判断を確定させない",
+      "style": "同僚への短い返信",
+      "relationship": "会議資料に確認印を付けた人",
+      "structure": "数字との区別→原表照合済み→同僚の削除案→掲載も未決→印の説明",
+      "difficulty_basis": "確認の二段階は明示済みで、削除しないことを掲載確約へ強めない短文化。",
+      "author_self_check": "原表の正確さを外部保証する課題ではなく、本人の照合済みという報告の範囲だけを保つ。"
+    },
+    {
+      "id": "ja-conversation-mt-001012",
+      "authored_hash": "169228a1a3d4859565b6e712b3b581b2cdeee4b52b5beda1fdcfb13141977911",
+      "topic": "空の予備袋だけが戻ったゴミ出しの小話",
+      "purpose": "用事の未完了と誤読せず空袋の往復を受ける",
+      "style": "気軽な雑談",
+      "relationship": "ゴミ出し後の出来事を話す人",
+      "structure": "空袋帰還→出し忘れの誤読→予備袋と訂正",
+      "difficulty_basis": "完了した用事と戻った対象を最新発話で区別し直す低負荷。",
+      "author_self_check": "会話の長さから時間帯や約束の遅れを補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8bdbd1b96a7c379da99eff717911a4dd3040358860963c6e2444e3e5acb442d7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

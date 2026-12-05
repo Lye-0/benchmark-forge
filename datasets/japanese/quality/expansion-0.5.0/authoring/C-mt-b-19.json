@@ -1,0 +1,99 @@
+{
+  "batch_id": "C-mt-b-19",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001171",
+      "authored_hash": "eec18ed6a15f009b18b6acb8ebefadde479b86021bbc3b06e7d1e750c9bcc720",
+      "topic": "色が見えない配達者の推論",
+      "purpose": "観測できない属性を個数制約から補う",
+      "style": "架空ルールを追う平易な説明",
+      "relationship": "創作ルールの相談者",
+      "structure": "基本規則→優先→観測制限→二枚の推論→一枚の不確定→時点差→新観測と古い報告",
+      "difficulty_basis": "二枚なら赤があるという論理は途中の固定assistantが解決済み。最後はその既知の関係を昼の観測に適用し、朝の白という旧情報や色が見えない制限に引かれない整理負荷で、80以上の未解決推論としては扱わない。",
+      "author_self_check": "視覚障害の実際の能力一般論ではなく明示された架空設定のみ扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-001172",
+      "authored_hash": "49a658ef26c81a5616d6ae22f9eb77a7c92d869ba8d095bdbdfaff67c55a1c06",
+      "topic": "映画後の長かったの含意",
+      "purpose": "評価と経過時間への驚きを分ける",
+      "style": "友人へ軽い普通体",
+      "relationship": "映画を一緒に見た友人",
+      "structure": "曖昧な評価→誤読→実体験→迎合でない→短い言い直し",
+      "difficulty_basis": "長いという定型的な不満含意を、公開された本人の実感で修正する。",
+      "author_self_check": "映画の内容や具体時間は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001173",
+      "authored_hash": "4c5d5d74f5bd8146f834c166624bfe3ba9503c09dfdb2709dbb74b94ea314a4a",
+      "topic": "横断歩道で返ってきた会釈",
+      "purpose": "短い非言語の交流で変わった気分を共有",
+      "style": "穏やかな普通体",
+      "relationship": "街での出来事を聞く相手",
+      "structure": "会釈と応答→短いやりとり→言葉のない会話という本人の意味づけ",
+      "difficulty_basis": "本人の明示された小さな気分の変化を受け、運転手の内心や交流の継続へ補完しない低い負荷。",
+      "author_self_check": "root指摘に基づきB442と旧1173の全履歴/参考/評価/metadataを実比較。新品ノートの初頁から普段字という場面・展開と改善助言を避ける目的が共通のため、別場面の非言語交流へ全面置換。B不変更。"
+    },
+    {
+      "id": "ja-conversation-mt-001174",
+      "authored_hash": "843d385b43b0d7f42aa864b8186f11363532b11f8a1e4506b86f7f229015ba25",
+      "topic": "叔父から届いた母の写真",
+      "purpose": "人物の訂正を保って過剰な感想なしに謝意を返す",
+      "style": "家族への短い普通体",
+      "relationship": "本人から叔父へ",
+      "structure": "写真の誤認→類似推測拒否→人物判明→感想を留保→文体指定",
+      "difficulty_basis": "写真の人物と感想の確度を保ち、敬語を強くすればよいという礼儀の定型を避ける。",
+      "author_self_check": "未表明の類似・感動・助かったという反応を補わず、写真送付への自然な普通体の謝意を参考とする。 独立peer指摘によりお礼だけという依頼に合わせ、解決済みの人物確認も参考から除去。"
+    },
+    {
+      "id": "ja-conversation-mt-001175",
+      "authored_hash": "a674328daf8c23178410cfe87dd7b942e552efe73f3da1499eee0caa61ad4916",
+      "topic": "看板の両面と文字色",
+      "purpose": "見る位置から面と属性をたどる",
+      "style": "一語程度の確認",
+      "relationship": "看板制作中の相手",
+      "structure": "二面の反転→位置対応→文字だけの照会",
+      "difficulty_basis": "廊下から裏を選び、背景ではなく文字という二つの短い対応をたどる。",
+      "author_self_check": "実際の看板を視認したとはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001171",
+      "before_hash": "6dd54da5f7df1f0b1aa5d0e2c4ecfa2debaa1692094bbbe205fb789ae808e89c",
+      "after_hash": "eec18ed6a15f009b18b6acb8ebefadde479b86021bbc3b06e7d1e750c9bcc720",
+      "reason": "自己点検：二枚なら赤ありの推論は途中で解決済み。現在観測と朝の情報の優先という追加負荷を評価し、81から72へ修正。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001174",
+      "before_hash": "387c0f4a6b66d9910c3d8e0f812143a2be450271a867ed399b3ffb5c5a93e5ce",
+      "after_hash": "1389386ef8e98ae8120626d7eb3fe82d2eae00e29897a4e1ae98bfdfe68b9550",
+      "reason": "自己点検：人物説明への助かったという第二参考を除去し、明示的な写真送付への謝意一案に限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001174",
+      "before_hash": "1389386ef8e98ae8120626d7eb3fe82d2eae00e29897a4e1ae98bfdfe68b9550",
+      "after_hash": "843d385b43b0d7f42aa864b8186f11363532b11f8a1e4506b86f7f229015ba25",
+      "reason": "独立peer指摘：お礼だけの依頼へ参考を厳密に合わせ、母の子ども時代という人物確認の復唱を除去。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001173",
+      "before_hash": "f0a2723982e207c620659239104db4227d12fbbc35b4579cca8fc7291ee8504e",
+      "after_hash": "4c5d5d74f5bd8146f834c166624bfe3ba9503c09dfdb2709dbb74b94ea314a4a",
+      "reason": "root類似指摘を全欄比較で確認。旧Cの未来予定とBの完了の差では独立な課題とならないため、場面と会話目的を全面変更。",
+      "comparison_id": "ja-conversation-mt-000442",
+      "comparison_hash": "bb44aa34b6aa181ab57d30af665df8a40cb0a48d32d9d17ff67ebec8031a1445",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "09286d4009d1d671f164ae4710068cff7dd62a2996f210db7e1e5c58ab1577d7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

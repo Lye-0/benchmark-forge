@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-46",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001316",
+      "authored_hash": "886fd2a0a8719aabc4190acd5bcd22f3b285a7dfa4d6da350de6770dbc8ee34a",
+      "topic": "昔の絵の作者と現在の額装者",
+      "purpose": "母への紹介で制作と額装を分ける",
+      "style": "家族への普通体",
+      "relationship": "父の絵を飾った子",
+      "structure": "絵の来歴→額の誤解→不明な学年→自分の役割→紹介文",
+      "difficulty_basis": "作者・選択者・作業者の帰属を保ち、聞き手の誤解を余計な製造説明なしに避ける。",
+      "author_self_check": "親の学年や額の素材は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001317",
+      "authored_hash": "abe6703d136ded37b3ba72a343840fae58cc90fdbd75216d7090221338a47515",
+      "topic": "作品名より先に制作可否を尋ねる",
+      "purpose": "創作名の提案から現物確認への目的変更",
+      "style": "先生への短い敬体",
+      "relationship": "陶芸を習う人",
+      "structure": "名付け→波の見立て→制作確認へ切替→自己修正不要→一問",
+      "difficulty_basis": "美的な見立てと物理的な可否を混ぜず、新しい相談先への質問に切り替える。",
+      "author_self_check": "実際の焼成知識を答えさせない言語課題。"
+    },
+    {
+      "id": "ja-conversation-mt-001318",
+      "authored_hash": "cbc769171eb6b9b03b38b881cac64d23f6eae8991850ecea6520930eeb1c101c",
+      "topic": "時期の記憶のずれと気遣いへの喜び",
+      "purpose": "事実訂正済みの会話を不満へ変えず受ける",
+      "style": "穏やかな普通体",
+      "relationship": "電話の後の話を聞く相手",
+      "structure": "記憶の喜び→試験時期のずれ→訂正済み→応援→計画でなく喜び",
+      "difficulty_basis": "事実のずれが喜びを取り消さないことを保つ。直近で解消済みのため高い推論難度ではない。",
+      "author_self_check": "試験結果や将来の約束は未知。"
+    },
+    {
+      "id": "ja-conversation-mt-001319",
+      "authored_hash": "0ca0659781704b90115ade587e781e1d58d440fe33ad81c4e6372856656f87b3",
+      "topic": "チームを指すこちらの後続明示",
+      "purpose": "話者個人と所属チームを分けて担当を記録",
+      "style": "簡潔な議事メモ",
+      "relationship": "担当の記録を整理する人",
+      "structure": "指示語不明→話者と相手→後続で範囲確定→別業務→一行",
+      "difficulty_basis": "話者の個人名に安易に置換せず、後で明示された集団と未完了の状態を保つ。",
+      "author_self_check": "会議日や確認期限は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001320",
+      "authored_hash": "3c557360c1f26ae676d4d974734f77287aea35c05f5121cff128ae600e54eaf0",
+      "topic": "半券から先に入場する食事の記憶",
+      "purpose": "思い出の順番を映画の比喩で楽しむ",
+      "style": "軽い普通体",
+      "relationship": "ポケットの発見を聞く相手",
+      "structure": "半券発見→食事の先行想起→入場の比喩",
+      "difficulty_basis": "先に思い出したことを映画の忘却や食事の優劣へ強めない。",
+      "author_self_check": "食事の前後の順序は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001317",
+      "before_hash": "a7be555a28672b0878285eeffdb772ef5f09c5793b28a96009d75288c293853c",
+      "after_hash": "abe6703d136ded37b3ba72a343840fae58cc90fdbd75216d7090221338a47515",
+      "reason": "peer指摘により旧目的のみdiscard、今の確認目的はaddressへ分離。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001320",
+      "before_hash": "d10ee4d34fa5b37082aafd4f08accd772908c775cf33159d577558035dea334a",
+      "after_hash": "3c557360c1f26ae676d4d974734f77287aea35c05f5121cff128ae600e54eaf0",
+      "reason": "peer指摘により同日の食事を上映前後と限定する固定assistantを、同じ日の別の記憶へ訂正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "66103f9c09f0e7047e6b2a13249b85a1e8296b73966fcb758020bd4de4f9691b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

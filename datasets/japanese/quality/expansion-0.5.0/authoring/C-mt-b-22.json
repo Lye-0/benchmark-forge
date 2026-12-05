@@ -1,0 +1,78 @@
+{
+  "batch_id": "C-mt-b-22",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001186",
+      "authored_hash": "8a004efc248bb0ae74f5780dd01ef48b26081d293e53e7f2eb256721cf6aea5f",
+      "topic": "大型図鑑の返却場面",
+      "purpose": "一般手順の例外と無人時条件を現場へ適用",
+      "style": "子どもへやさしい声かけ",
+      "relationship": "図書室の案内者と利用児童",
+      "structure": "旧案撤回→一般返却→サイズ例外→無人条件→具体的場面→声かけ",
+      "difficulty_basis": "図鑑のサイズとカウンターの無人状態を結び付けて例外手順を選び、箱の無人許可を流用しない。",
+      "author_self_check": "職員が今どこにいるかや本を運ぶ能力は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001187",
+      "authored_hash": "f7b8d92e0f3b08910352b84c7c8035958fe7089fc20f806dc5da81381bfb7839",
+      "topic": "展示選考と冊子の同意手続き",
+      "purpose": "当落推測から独立した締切の判断へ進む",
+      "style": "父への分かりやすい普通体",
+      "relationship": "募集を知る子と応募した父",
+      "structure": "対象年齢→優先と保証→冊子の別軸→全員発送→締切と通知→父の推測→新しい待機判断",
+      "difficulty_basis": "同意書から当落を推測できないことは途中で解決済みだが、最後の待ってよいかには冊子希望と今月締切・来月結果の依存を新しく適用する。",
+      "author_self_check": "実際に父の同意書を送ったとはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001188",
+      "authored_hash": "60ea81b11f43e88db9e9bfc6a1d0091e76a54c88d9c603446596ce78c56ac2ef",
+      "topic": "変わった好みと昔の席",
+      "purpose": "感情ラベルより本人の時間的な比喩を受ける",
+      "style": "静かな普通体",
+      "relationship": "家族の食卓の話を聞く相手",
+      "structure": "好みのずれ→嬉しさの仮説→昔の自分→否定評価の留保→席の比喩",
+      "difficulty_basis": "相手の感謝や不満を自動補完せず、本人が言い直した昔の自己との関係に応じる。",
+      "author_self_check": "母の現在の意図や気持ちを断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001189",
+      "authored_hash": "1c782709a5600b6fc224fd01cc57908d40f930eb57757dfad7984d0db526a8b9",
+      "topic": "入ったことのある店がある通い道",
+      "purpose": "建物の変化でなく本人の知る範囲の変化を共有",
+      "style": "穏やかな普通体",
+      "relationship": "日常の発見を聞く相手",
+      "structure": "初入店→道の見え方→新設ではない訂正→知識の変化→本人の言語化",
+      "difficulty_basis": "物理的に店が増えたという初期の仮説を保たず、同じ場所を知るようになった本人側の感覚に応じる。",
+      "author_self_check": "独立peerのC636近似指摘を全欄比較で確認。先起きとアラームの擬人化を捨て、場所への親しみという別の会話機能に全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-001190",
+      "authored_hash": "6c2a2af1a7bb791d9ec38868cd66c629c616a24d8eb8cb11131df4e7036411a4",
+      "topic": "紙芝居の向きの更新",
+      "purpose": "こっちの参照を現在の読む面へ結び付ける",
+      "style": "短い確認",
+      "relationship": "読み聞かせの練習中の相手",
+      "structure": "面の区別→初期状態→反転→現在参照",
+      "difficulty_basis": "初期状態でなく操作後の向きを使い、読み面の属性を回復する。",
+      "author_self_check": "実際の画面や紙を見たとはしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001189",
+      "before_hash": "ac5899491eabe1f825d652faf9ebe7ec4de9c54e0465b08a15de8ad385be83fb",
+      "after_hash": "1c782709a5600b6fc224fd01cc57908d40f930eb57757dfad7984d0db526a8b9",
+      "reason": "C636と目覚まし前の起床→後から鳴る機器→短い擬人化応答の場面と目的が近いことを全文比較で確認し、別場面/別機能へ全面置換。",
+      "comparison_id": "ja-conversation-mt-000636",
+      "comparison_hash": "f89140db6509b9f7f9dd7666ee72c57b63c6ae1baf6dba305bb9b091ce580c5f",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "7212de9187477401b3e6b401a6935c68b48f5d92169e5ada02619d82cebe3dc9",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

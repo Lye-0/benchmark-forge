@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-26",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001206",
+      "authored_hash": "9fc51543e813d24dfc75bb1b4cb8c4d6570e091bad56092b92297f538891e013",
+      "topic": "朗読参加から観覧だけへの変更",
+      "purpose": "登録情報の存在と公の紹介・録音の対象を分ける",
+      "style": "友人への分かりやすい普通体",
+      "relationship": "主催者と申込後に変更した友人",
+      "structure": "参加区分→登録と表示名→対象限定→写真→任意録音→案内の分割→相談相手の誤解→具体申込→録音不同意→参加変更→受理→情報削除留保→誤一般化→返信",
+      "difficulty_basis": "聞くだけへの変更後も申込み履歴はあるという条件を保ち、登録情報の存在から本名紹介や録音が必要とする誤推論を訂正する。運営情報を知らない/消したと安心材料を創作しない。",
+      "author_self_check": "物理的な会場音の完全遮断まで保証せず、企画としての朗読録音に参加しないという範囲で答える。"
+    },
+    {
+      "id": "ja-conversation-mt-001207",
+      "authored_hash": "6dec255c384f2564518257c195d173231ef503aef4999ec4204a2812009964e8",
+      "topic": "姪との五秒の折り紙贈呈式",
+      "purpose": "日常の受領を式に見立てた小話を受ける",
+      "style": "軽い普通体",
+      "relationship": "家族の出来事を聞く相手",
+      "structure": "贈与の丁寧語→受領→食事読みの除外→遊び復帰→贈呈式の比喩",
+      "difficulty_basis": "いただきますの受領用法と贈呈式の比喩を文脈で保ち、食事や正式行事の事実に変えない。",
+      "author_self_check": "旧案の近所の発見は自身1189の知っている場所が増える感覚と近いため自己点検で別場面/別の語用へ全面置換。"
+    },
+    {
+      "id": "ja-conversation-mt-001208",
+      "authored_hash": "99cbf8a7071fa89c7575c532b5d4649670cb337cc5312ed15b2481d71c57d5c8",
+      "topic": "案の見送り理由の訂正",
+      "purpose": "不採用を評価不良や将来確約へ強めない",
+      "style": "同僚への自然な普通体",
+      "relationship": "提案者と気遣う同僚",
+      "structure": "予算見送り→評価の誤推測→気遣い歓迎→未来保証も除外→短い訂正",
+      "difficulty_basis": "慰めの前提だけを正し、気遣いそのものへの反発や将来採用の約束にしない。",
+      "author_self_check": "案自体の質が高かったと客観評価もしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001209",
+      "authored_hash": "976636949884994dd55f037cfe8812de6258d25f7874aedf29b915a04244adaf",
+      "topic": "現在のケーブルと未来の予備箱",
+      "purpose": "未実行の収納予定と現在の場所を分ける",
+      "style": "短い作業確認",
+      "relationship": "机の道具を探す人",
+      "structure": "二袋の収納→別箱の予定→未到着→現物の袋照会",
+      "difficulty_basis": "直近の収納予定を現在の収納済みへ変えず、今取る現物の袋を答える。",
+      "author_self_check": "ケーブルの種類や機器は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001210",
+      "authored_hash": "215998e3edd89f66d28ed6b33d35aa4b192fc5549da833891a76b31c367d86f3",
+      "topic": "今度ご飯の後に続く具体化",
+      "purpose": "定型句だけでなく後続発話から返答を選ぶ",
+      "style": "友人への気軽な普通体",
+      "relationship": "再会を相談する友人",
+      "structure": "曖昧な誘い→後続の月と候補送付→具体化判断→待機の返事",
+      "difficulty_basis": "冒頭の曖昧さだけで社交辞令と決めず、後続の具体情報に合わせた未確定の合意を返す。",
+      "author_self_check": "会う場所や具体日を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001207",
+      "before_hash": "450274e97175ad8033a4a89bb39316a32b40f2c943e61b7e37d97bdc7ffcb576",
+      "after_hash": "6dec255c384f2564518257c195d173231ef503aef4999ec4204a2812009964e8",
+      "reason": "自己点検：近所の発見で知る景色が増える旧案と1189の親しみの変化が近いため、受領のいただきますと短い贈呈式の場面へ全面再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "0cc77b324f382efcaf422c89cea2a359119e3e4eee524fbe191d43dbe30b7bbe",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

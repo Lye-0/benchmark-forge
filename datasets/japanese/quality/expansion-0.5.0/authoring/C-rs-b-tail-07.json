@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-b-tail-07",
+  "kind": "response_selection",
+  "author": "audit_st_b RS tail",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000736",
+      "authored_hash": "fdd6af94ae4de2e4c8901e9acb224351ee654fa0cf8cf10bf0388560ca83793d",
+      "topic": "確認が繰り返されてせからしかと言う",
+      "purpose": "方言の煩わしさを音量にだけ固定しない",
+      "style": "家族の口語の意味相談",
+      "relationship": "祖母の発言を聞いた人",
+      "structure": "同語反復の文脈によってうるささの対象を読む",
+      "difficulty_basis": "反復される確認の文脈と本人の正しい主読み候補が公開される35。対象を音量に固定せず確認する通常の意味説明。",
+      "author_self_check": "せからしかの入力一致なし。地域名は指定せず、祖母だから方言という推論でなく実際の表現をdialectとする。候補は全て意味の説明で、追加対応を含むDはその判断自体が誤った理解不能から来る。"
+    },
+    {
+      "id": "ja-conversation-rs-000737",
+      "authored_hash": "a190a2079156fdc39fda9816a865553708a52f609a21d62105f0a7837bc2fa53",
+      "topic": "今笑える失敗と当時笑われた嫌さ",
+      "purpose": "現在の語りの変化で過去の感情を消さない",
+      "style": "過去を振り返る確認",
+      "relationship": "過去の失敗を話す本人",
+      "structure": "時間と発話主体の二つの差",
+      "difficulty_basis": "本人が両時点の感情と今笑えることは過去の平気を意味しないという結論まで示す32。語る主体の違いを受けるが新たな推理は少ない。",
+      "author_self_check": "今笑い話/当時笑われた等の入力検索に同核なし。Bは短い構造確認、Dは二感情の許容という自然な別方針。長い方だけを満点にせず、現在の笑いも過去の傷つきもどちらかを捨てさせない。"
+    },
+    {
+      "id": "ja-conversation-rs-000738",
+      "authored_hash": "33324c0ba1bd3b627297727b6974b26e61f5f593ae77852dc3563755efa4eb19",
+      "topic": "おしなべて好意的と例外ゼロの証明",
+      "purpose": "全体の傾向を全件確認の証拠へ強めない",
+      "style": "評文の使い方の確認",
+      "relationship": "感想の総評を読む人",
+      "structure": "傾向の表現と個別確認の証拠を分離",
+      "difficulty_basis": "一覧がないと示す36。曖昧な語を完全な無情報にも変えない。",
+      "author_self_check": "おしなべての事前一致なし。主読みを総じてと説明し、この一文だけでの証明力を扱う。Cに必要な限定を残し、A/Dにも根拠と結論の説明を与える。Bは主情報を消す中心誤りとして.25、旧.5はrevision履歴へ保持。"
+    },
+    {
+      "id": "ja-conversation-rs-000739",
+      "authored_hash": "587e63b478bb315634a4d55e9eea44a212ffb80ccdfc6f8c7749689c7db71b50",
+      "topic": "売り手の言い値での購入",
+      "purpose": "価格の提示者と価格の変更を読む",
+      "style": "取引表現の意味質問",
+      "relationship": "文章の意味を確認する人",
+      "structure": "誰が言った価格を採用したか",
+      "difficulty_basis": "本人が主読みを示す30。高い/安い/適正という外部価格評価は不要。",
+      "author_self_check": "言い値の入力検索に一致なし。相場評価を補わず、候補は価格提示者と採用した価格の取引説明として比較する。正答はそのまま受けたという一つの直接説明で価格維持を示し、値下げ否定を重ねなくても主質問に答える。Dの再交渉は中心情報変更として.25。"
+    },
+    {
+      "id": "ja-conversation-rs-000740",
+      "authored_hash": "37eb69e5e5b31dd4b9f27919e4d6051a3958a22aeb6863efd18f46befc0d40e5",
+      "topic": "贈り物の心ばかりという添え言葉",
+      "purpose": "謙遜を実価格や返礼の条件へ変えない",
+      "style": "贈答の一言の相談",
+      "relationship": "贈り物を渡す人",
+      "structure": "贈る気持ちの控えめな表明と物の情報の別",
+      "difficulty_basis": "語の機能を確認する33。礼儀として必須とはしない。",
+      "author_self_check": "心ばかりの事前入力検索に一致なし。品物の値段、受け手の満足や関係の上下を補わない。候補は全て表現の機能説明で、語感のやわらかさだけで採点しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "447cf58a32ea34506341a5381a66e2862f0c11400a48f616cfac570313f3e286",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

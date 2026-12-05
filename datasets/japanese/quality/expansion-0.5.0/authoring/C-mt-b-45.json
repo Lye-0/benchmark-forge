@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-45",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001311",
+      "authored_hash": "463a900ca6d9e2898960e832f89446951820168ee5b7ac13b66b75c84cdcbf8a",
+      "topic": "映画の部分視聴と音楽アルバムの鑑賞",
+      "purpose": "感想の根拠となる媒体と範囲を区別",
+      "style": "友人への短い普通体",
+      "relationship": "映画の感想を聞かれた人",
+      "structure": "未視聴範囲→中断理由→別媒体の全聴→筋への拡張禁止→音楽の感想→返信",
+      "difficulty_basis": "一方の媒体を最後まで経験したことを作品本編の読了へ流用せず、自分の好みは述べられる範囲で保つ。",
+      "author_self_check": "曲名や映画の内容は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001312",
+      "authored_hash": "fc9ca325b744b84bfc1b1561e3c4dd716d443903bddf10d2bbba5f94f1d10e40",
+      "topic": "しばらくの分数を補わず目安を尋ねる",
+      "purpose": "待機場所を蒸し返さず必要な時間情報を確認",
+      "style": "担当者への丁寧な一文",
+      "relationship": "会場前で待つ来訪者",
+      "structure": "曖昧な長さ→待機条件→次の予定→要求と判断の分離→見込み確認",
+      "difficulty_basis": "長さを勝手に数値化せず、急がせる依頼とも退席宣言とも違う確認を作る。",
+      "author_self_check": "次の予定の時刻は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001313",
+      "authored_hash": "6972fa799e89b35c024b2172ba5ea123e24046b2989a755d9864bc2578f019be",
+      "topic": "レシート栞の現実感",
+      "purpose": "読書の目印と出費の記録の二役を笑う",
+      "style": "くだけた短文",
+      "relationship": "読書中の小話の相手",
+      "structure": "レシート再利用→目印→金額の視認→現実的な栞",
+      "difficulty_basis": "金銭管理の相談へ変えず、本人が述べた二役に沿う。",
+      "author_self_check": "個人の購買履歴を収集する課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001314",
+      "authored_hash": "1cd5b80b325f4e8f9127d7057e3b3863a0dc939e4d6d80ac829174d0f9bf4b2d",
+      "topic": "編み物の現在の停止点へ質問を絞る",
+      "purpose": "未知事項全部でなく次へ進むための一点を尋ねる",
+      "style": "先生への丁寧な質問",
+      "relationship": "編み物を教わる人",
+      "structure": "印の多さ→進捗の切分け→解決済み除外→写真別添→質問のみ",
+      "difficulty_basis": "複数の未知のうち今の進行を止める箇所を選び、未提示の技術回答を作らない。",
+      "author_self_check": "実際の編み目や写真は提示されていない。"
+    },
+    {
+      "id": "ja-conversation-mt-001315",
+      "authored_hash": "150c46cd39d745e0f51855b4ae21c79279b1c48291f24c6a57d38d9056a295af",
+      "topic": "写しの事前受領と原本の当日提示",
+      "purpose": "回収と確認を分け対象宛てに案内する",
+      "style": "対象者への短い敬体",
+      "relationship": "書類の確認案内をする担当者",
+      "structure": "確認の誤読→写しと原本→対象者限定→連絡済み→短い案内",
+      "difficulty_basis": "過去の写し受領と将来の原本確認を混ぜず、宛先の条件を不必要に全員へ広げない。",
+      "author_self_check": "書類種別や個人情報の内容は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8912998bce066c0ddfc6e507f4ac6fed6c4e6a0a48f0d90419b9e7613b996f42",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

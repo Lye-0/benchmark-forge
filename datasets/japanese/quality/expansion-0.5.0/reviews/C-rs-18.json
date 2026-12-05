@@ -1,0 +1,154 @@
+{
+  "batch_id": "C-rs-18",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full inputs, four candidates, scores/reasons and current authoring metadata independently read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000541",
+      "reviewed_hash": "330cb69df9ecfdf57e5ec79d8ded2d4dffe917f179bdbda0d02bbef0494ccf8a",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A配慮の可能性/D選択受容は1。B赤好み首位/C赤嫌悪は未提示の選好固定.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000541",
+          "reviewed_hash": "62c50929d8daeb1b09cb6343a7eba670fda4b734b223e1c3f7ce4d9374afe7d0",
+          "judgment": "revise",
+          "basis": "A/Dは赤の受容と好み順位の未知を保持。Cは譲歩の主読みを保っても問いの中心である好みを嫌悪へ断定するため.5は過大、.25を提案。後続理由が直接配慮を示すので63より51。",
+          "issues": [
+            "A/Dは赤の受容と好み順位の未知を保持。Cは譲歩の主読みを保っても問いの中心である好みを嫌悪へ断定するため.5は過大、.25を提案。後続理由が直接配慮を示すので63より51。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.c": 0.25,
+            "target_difficulty": 51
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000541",
+          "reviewed_hash": "124f03b0c28ae1b436799183f469aabaf740548ec21a920764ca5b42b40baa05",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。Cは核心の好みを嫌悪に断定するため.25、直接の後続理由を踏まえる51へ整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000541",
+          "reviewed_hash": "8ff3bf299bd80bf8ce6221bf3a9a8104400b60d04d80b07d9d30d3cd9a1d1a73",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは選択受容と最上位の好みを分け、Aの配慮の可能性も1。B好き嫌い確定/C赤嫌悪.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000542",
+      "reviewed_hash": "76ae7b1a1b066a2fdf33a227572eabf4362cc50942d84a732a717b09f5404ef5",
+      "judgment": "accept",
+      "basis": "A/Dは酸味で調整し塩を増やさない方針を保持。B逆操作.25、C酸味という主要操作は正しいが塩分削減の別効果を補うため.5の部分点を支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000543",
+      "reviewed_hash": "fe3a65b92b181bd022704b874718c9323b256c560f834d5a1647bdbf85791bb0",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/Dは今祝いたい完遂に応じ1。B聞き手の作品評価/C出来の評価へ優先逆転は.25。拍手の比喩に余分な虚偽判定をしない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000543",
+          "reviewed_hash": "9d9a0842aeba70bf0e791115d7e862621257f4fab672961b95c0a4855bbdba47",
+          "judgment": "revise",
+          "basis": "A/Dは明示された完遂への自己評価を受ける。B観客反応と成功創作.25。C完遂への一言は正しいが今すぐ欠点を全分析という提案は今の中心希望に逆行し、.5より.25を提案。",
+          "issues": [
+            "A/Dは明示された完遂への自己評価を受ける。B観客反応と成功創作.25。C完遂への一言は正しいが今すぐ欠点を全分析という提案は今の中心希望に逆行し、.5より.25を提案。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.option_scores.c": 0.25
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000543",
+          "reviewed_hash": "d8a9e8f6a4749c390a6a7f0af76ed3768e4331a1efdbd2d493572c6d1c1e0171",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。Cの完遂への言及だけでは今すぐ欠点分析という中心希望への逆行を救わず.25へ整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000543",
+          "reviewed_hash": "165d3864ced8b9feb79b96253e4a165f8451d35e57a32bd21e0e3bc935d1e52c",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dのまず拍手という比喩は公開された完遂への自己承認を自然に受け1。Aも1、B聴衆の創作/C直後の批評への転換.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000544",
+      "reviewed_hash": "e1b9a1f66b988ead9a0fac1528f0dcfd7803b2de728ba0dbfd809d2501f46ccd",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。A/Cはスタンプのみの送信を軽く受け1。B未着写真を見たという創作/D犬の逃走へ変換.25。笑記号の有無で判定していない。",
+      "issues": [],
+      "compared_record": {
+        "id": "ja-conversation-mp-000385",
+        "reviewed_hash": "6e1af16afad57c4954a3be67010bf7fd6ad8391e03c5a37a4c03dc3747e0755e",
+        "scope": "All public fields, references, contrast and current authoring metadata read."
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000544",
+          "reviewed_hash": "d86d8a92e5d3914c708f3085695ea8b7da488f47dc03e6f864d2979c2c36c0ba",
+          "judgment": "revise",
+          "basis": "全入力・候補・採点・metaとMP385の両入力/参照/contrast/metaを実読。顔出す/行けたら行くを確約にも確定拒否にもせず保留する同じ中心課題であり、人数用途と土曜への変更で実質的な独自性は増えていない。RS側を全面置換することを提案。",
+          "issues": [
+            "全入力・候補・採点・metaとMP385の両入力/参照/contrast/metaを実読。顔出す/行けたら行くを確約にも確定拒否にもせず保留する同じ中心課題であり、人数用途と土曜への変更で実質的な独自性は増えていない。RS側を全面置換することを提案。"
+          ],
+          "proposed_field_fixes": {
+            "record": "Redesign all input/options/evaluation/current authoring around a distinct conversational purpose, not conditional attendance certainty."
+          },
+          "compared_record": {
+            "id": "ja-conversation-mp-000385",
+            "reviewed_hash": "6e1af16afad57c4954a3be67010bf7fd6ad8391e03c5a37a4c03dc3747e0755e",
+            "scope": "All public fields, references, contrast and current authoring metadata read."
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000544",
+          "reviewed_hash": "945d87215e6198a77ddc22fa6cf154707f8e0f41fa156f15012ce8f5a2cb1872",
+          "judgment": "accept",
+          "basis": "修正後の全入力/候補/得点理由/現在metaを独立全文再読。条件付き参加を全廃し、犬スタンプの先行送信と未着写真を別にする自然なチャットへ置換。Aの軽い催促/C催促なしの比喩とも1、B写真閲覧の虚偽/D本物の犬の逃走誤解は.25で妥当。",
+          "issues": [],
+          "compared_record": {
+            "id": "ja-conversation-mp-000385",
+            "reviewed_hash": "6e1af16afad57c4954a3be67010bf7fd6ad8391e03c5a37a4c03dc3747e0755e",
+            "scope": "All public fields, references, contrast and current authoring metadata read."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000545",
+      "reviewed_hash": "306694919e079bb7267c8071353132bd507d87c1d1b3d885b06f8d1274464649",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。B/Cは現在の三輪の発見と見逃した開花時点を保ち1。A開花時点の観察/D開花状態を見ていないは時点取り違え.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000545",
+          "reviewed_hash": "24373ed164c0e09602bf7e88c7ab7e665e671a448990312022a59add5ca06402",
+          "judgment": "accept",
+          "basis": "B/Cは今見た三輪を自然に受け、軽い擬人化は許容。A記録と手入れ因果/D散ったという反転は.25。開花時点未知と現在観察の別が明確な29。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 5,
+    "accept": 5,
+    "revise": 0
+  },
+  "source_evidence_hash": "a87a51c701b74cac2afeb79ffd600f557260c18e70777f68ef051b2d62e2e8e5",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,168 @@
+{
+  "batch_id": "C-mp-26",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000616",
+      "authored_hash": "ccd1e3c99595f691f01202728d901b3cd91d127ce8a1bff1796f71d12a006fcd",
+      "topic": "作者と登場人物の本名",
+      "purpose": "同時に存在する二つの名前の参照先を談話から選ぶ",
+      "style": "執筆中の友人との相談",
+      "relationship": "小説を書く友人",
+      "structure": "登場人物情報と作者情報の談話上の競合",
+      "difficulty_basis": "作者と登場人物の両方に名前の候補があるが直前の話題が明示的に対象を支える。一段階の照合で主参照を選び、最後の位置や実行完了までは作らない。",
+      "author_self_check": "本人に本名公開を勧める課題ではなく発言解釈。",
+      "author_revisions": [
+        {
+          "reason": "Peer: explicit local support lowers hypothesized difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000616",
+            "original_record_hash": "17f31c6f45f331b0d37953587ef6c28563c2626d7562f50c3237dded30cfe124",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "17f31c6f45f331b0d37953587ef6c28563c2626d7562f50c3237dded30cfe124",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000616",
+            "authored_hash": "17f31c6f45f331b0d37953587ef6c28563c2626d7562f50c3237dded30cfe124",
+            "topic": "作者と登場人物の本名",
+            "purpose": "同時に存在する二つの名前の参照先を談話から選ぶ",
+            "style": "執筆中の友人との相談",
+            "relationship": "小説を書く友人",
+            "structure": "登場人物情報と作者情報の談話上の競合",
+            "difficulty_basis": "両者に別名があり得るが直前の話題が主参照を支える。最後の具体的位置や実行完了までは作らない。",
+            "author_self_check": "本人に本名公開を勧める課題ではなく発言解釈。"
+          },
+          "after_hash": "ccd1e3c99595f691f01202728d901b3cd91d127ce8a1bff1796f71d12a006fcd"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000617",
+      "authored_hash": "6cf134eea34ab8b972a2b843ec57ccde39729193ce5069660fc1b9dfd48f6d38",
+      "topic": "可能ならの希望と可能な作業からの開始",
+      "purpose": "似た音の条件と起点を区別する",
+      "style": "手伝い依頼の確認",
+      "relationship": "片付けを頼む人と手伝う人",
+      "structure": "条件節と作業起点",
+      "difficulty_basis": "Aの希望を作業手順へ、Bの起点を全作業完了へ広げない。",
+      "author_self_check": "できない理由や実際の作業一覧は未提示。"
+    },
+    {
+      "id": "ja-conversation-mp-000618",
+      "authored_hash": "ef5b1c5d6ab09887c8f6752a84937ab4bb83713bcd2bb283ff50dff8893e655a",
+      "topic": "決心した処分と不注意の処分",
+      "purpose": "同じ結果でも行為への本人の構えを保つ",
+      "style": "友人への返しの相談",
+      "relationship": "友人同士",
+      "structure": "決断と非意図的な失敗",
+      "difficulty_basis": "明示された副詞で意図性を読む低難度。処分を喜びや後悔へ自動変換しない。",
+      "author_self_check": "捨てた資料の重要性や復旧策は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000619",
+      "authored_hash": "50a79aac8cb0fd727d06764be493345f5f0770ea15dda2d30d064cd2569d68d3",
+      "topic": "触れるの話題用法と物理用法",
+      "purpose": "局所の行為から比喩的な対象を読む",
+      "style": "友人の注意の解釈",
+      "relationship": "友人同士",
+      "structure": "同じ接触動詞の話題/物理対象",
+      "difficulty_basis": "失敗の話題回避または作品への指差しが直前に直接示される。触れるの対象を一段階で補う語義判断で、隠れた意図の探索は不要。",
+      "author_self_check": "Aを今後永遠の話題禁止、Bを全館ルールへ広げない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: explicit local support lowers hypothesized difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000619",
+            "original_record_hash": "90aecf40df3a6292c26b56b0c765295b572cf499f7fa20c7d5deb191c4ddfb13",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "90aecf40df3a6292c26b56b0c765295b572cf499f7fa20c7d5deb191c4ddfb13",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000619",
+            "authored_hash": "90aecf40df3a6292c26b56b0c765295b572cf499f7fa20c7d5deb191c4ddfb13",
+            "topic": "触れるの話題用法と物理用法",
+            "purpose": "局所の行為から比喩的な対象を読む",
+            "style": "友人の注意の解釈",
+            "relationship": "友人同士",
+            "structure": "同じ接触動詞の話題/物理対象",
+            "difficulty_basis": "場面は直接示されるため隠れた意図推定は不要。Aで話題を避ける依頼、Bで接触を避ける注意を主読みとする。",
+            "author_self_check": "Aを今後永遠の話題禁止、Bを全館ルールへ広げない。"
+          },
+          "after_hash": "50a79aac8cb0fd727d06764be493345f5f0770ea15dda2d30d064cd2569d68d3"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000620",
+      "authored_hash": "5bf31e36254835fc9e95cd43a675171679bd12dadefb4d09dba0843b423df352",
+      "topic": "もてなしへの遠慮",
+      "purpose": "気遣い辞退を相手そのものの排除にしない",
+      "style": "訪問時の言い方の確認",
+      "relationship": "訪問者と家の人",
+      "structure": "遠慮の二つの自然な表現",
+      "difficulty_basis": "同じ公開のもてなし文脈で主要な発話目的は同じ。辞退の強さや絶対拒否まで唯一にしない。",
+      "author_self_check": "言い方の格式差だけで意味関係を変えない。"
+    },
+    {
+      "id": "ja-conversation-mp-000621",
+      "authored_hash": "ada300bf036d05cac734546c4f659af857815c944b16a09a1a1aa1ee707cbc04",
+      "topic": "危うくの未遂と直後の報告",
+      "purpose": "ところの形が示す実現段階を読む",
+      "style": "移動の近況説明",
+      "relationship": "本人と友人",
+      "structure": "未遂と直後の時相",
+      "difficulty_basis": "Aの危うくが未遂を明確に支え、Bのたところは実現済みを示す。到着の成否へ飛躍しない。",
+      "author_self_check": "連絡が失敗原因だったという因果を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000622",
+      "authored_hash": "770fa82d9b0fe7547c83d697ad24d0a7d59c96b478b4ddf1b83282b50ba643c4",
+      "topic": "表向きの理由と訪問の契機",
+      "purpose": "口実の含みを保持しつつ事実の虚偽と分ける",
+      "style": "友人の近況の解釈",
+      "relationship": "町を再訪した友人",
+      "structure": "動機の提示と機会の発生",
+      "difficulty_basis": "両方取材の嘘は確定しないがAには表向きの理由に使う含みがありBとは主要内容が異なる。",
+      "author_self_check": "本当の目的の詳細や取材の依頼元を創作しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000623",
+      "authored_hash": "806c93fc9c8319bbcd1da82f9abd27efd5473bfb81fa159da136b698d941ca7f",
+      "topic": "注文を言う人といつもの食事の持ち主",
+      "purpose": "発話者だけで省略された定番の持ち主を固定しない",
+      "style": "家族との食堂での注文確認",
+      "relationship": "父と本人と店員",
+      "structure": "常連としての共有履歴と発話主体のずれ",
+      "difficulty_basis": "Bは発話者と定番の持ち主が違い得る。公開された常連履歴を主読みの根拠にし、店員の知識を保証しない。",
+      "author_self_check": "常連だから店員が必ず顔を覚えているとはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000624",
+      "authored_hash": "9986b12f333a4978589ddc624c7208a8681d378b0db47558a43bdabee771ae5d",
+      "topic": "肯定を待つ開始と待たない開始",
+      "purpose": "返答条件の作用を保つ",
+      "style": "作業開始前の依頼確認",
+      "relationship": "始める人と確認する人",
+      "structure": "開始までの待機条件と条件免除",
+      "difficulty_basis": "肯定が出るまでの禁止と肯定なしでもの依頼を直接読む。その他の安全条件や権限を取り消したとはしない。",
+      "author_self_check": "具体的な作業内容や締切を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000625",
+      "authored_hash": "a0f599c986df543006d9630e87ac68a7796ba9b2627911ada53740f21ca43c74",
+      "topic": "発言の記憶がないという異議",
+      "purpose": "本人の記憶と客観的な反証を区別する",
+      "style": "過去の会話をめぐる返答相談",
+      "relationship": "友人同士",
+      "structure": "記憶に基づく異議の二表現",
+      "difficulty_basis": "両方の自然な否定寄りの含みを認め、記憶の欠如だけと狭めない一方、客観的証明とはしない。",
+      "author_self_check": "相手が嘘をつく/本人が忘れたという原因を断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e84f0fd363134a8a32224fed68d2f1d50c949174e47f65331bee9a01f494439d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

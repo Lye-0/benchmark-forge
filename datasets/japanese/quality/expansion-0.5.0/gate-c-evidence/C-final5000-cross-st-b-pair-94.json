@@ -1,0 +1,57 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-94.json",
+  "source_evidence_hash": "ca116894af7897c4728733fd3aa33de2970a00f04d20272f662bf6395844be68",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 94,
+    "snapshot": {
+      "index": 94,
+      "score": 0.13,
+      "a": "ja-conversation-st-001953",
+      "b": "ja-pilot-minimal_pair-024",
+      "kind_a": "single_turn",
+      "kind_b": "minimal_pair",
+      "input_a": "この二つ、空行を入れた二段落にしたい。「雨がやんだ。」「まだ傘は濡れている。」語句はそのままで、間だけ整えて。",
+      "input_b": "「雨がやんだから、散歩に行こうかな」と言いました。雨はもうやんだという話ですか。「雨がやんだら、散歩に行こうかな」と言いました。雨はもうやんだという話ですか。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-tail-01/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001953",
+          "original_record_hash": "ded307cf095d473f888386e6c47487e9e5aed2999e7f57565c74246e349816e8",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "ded307cf095d473f888386e6c47487e9e5aed2999e7f57565c74246e349816e8",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-tail-01/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001953",
+              "authored_hash": "ded307cf095d473f888386e6c47487e9e5aed2999e7f57565c74246e349816e8",
+              "topic": "二文間の空行指定",
+              "purpose": "内容を書き直さず段落配置だけ変える",
+              "style": "具体文字列の整形依頼",
+              "relationship": "文章を書いた人",
+              "structure": "文の内容と段落配置を分離する",
+              "difficulty_basis": "指定範囲が明示された32。",
+              "author_self_check": "段落と空行の事前検索に同核候補なし。雨や傘の現状への助言を求める文ではない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge/datasets/japanese/minimal-pair/minimal_pair-03.jsonl",
+        "record": {
+          "problem_id": "ja-pilot-minimal_pair-024",
+          "original_record_hash": "2384f096f991ea7f99237cb2c45b498bb57f6c0af1ac5db45dd115c593d76492",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "2384f096f991ea7f99237cb2c45b498bb57f6c0af1ac5db45dd115c593d76492",
+        "authoring": [],
+        "metadata_available": false
+      }
+    ]
+  }
+}

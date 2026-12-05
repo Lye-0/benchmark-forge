@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-37",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000801",
+      "authored_hash": "c23b885b21100c93ed3dcd47e2c32a91523e0a398ee81751e7795c6dddc436e8",
+      "topic": "自作漫画の描写範囲を守った読み上げ台本",
+      "purpose": "視覚情報の説明を補いながら元台詞と描かれない動作を区別する",
+      "style": "動作説明と話者付き台詞",
+      "relationship": "漫画作者と音声化の補助者",
+      "structure": "用途→人物→傘→天候補完訂正→返却の意味→手渡し未描写→発話形式→時計省略→退場訂正→説明二文→元台詞訂正→役の表示→台本",
+      "difficulty_basis": "確定した原稿と説明対象を回復し、返すという台詞から手渡し完了を増やさず、退場の旧誤解も戻さない整理負荷。",
+      "author_self_check": "固定assistantの誤推測を本人が訂正する展開。引用符の有無など同等な表示は許すが三台詞の内容は保持する。"
+    },
+    {
+      "id": "ja-conversation-mt-000802",
+      "authored_hash": "99bfa4fd6f433ecb5bb88ddd46e7d4adde06ecdb3125e1e1a7387e27de93f343",
+      "topic": "持っていく手紙で荷造りが止まる",
+      "purpose": "取捨選択の迷いでなく読む時間の小話を受ける",
+      "style": "穏やかな普通体",
+      "relationship": "荷造り中の報告の聞き手",
+      "structure": "作業停止→手放す仮説→持参決定→読む作用→寄り道の比喩",
+      "difficulty_basis": "箱へ入れられないを処分への抵抗と決めず、本人が明示した読み返しの時間に応じる。",
+      "author_self_check": "手紙の内容や友人の現在の状況は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000803",
+      "authored_hash": "1fee87a6e8e893dcfccfad909a52a81f98809ec5ae5ced57f9b8691f87d662f9",
+      "topic": "並びが変わる写真を写った目印で説明する",
+      "purpose": "位置の参照を画像内の公開特徴へ変更する",
+      "style": "写真に添える一文",
+      "relationship": "修理記録を送る人",
+      "structure": "左右と時点→順序の不安→画像内特徴の確認→特定→一文",
+      "difficulty_basis": "テープの存在を時点の識別にだけ用い、修理方法へ強めない。",
+      "author_self_check": "画像自体は見ておらず、本人の説明だけに基づく。"
+    },
+    {
+      "id": "ja-conversation-mt-000804",
+      "authored_hash": "3cf549165221df90977bac7e73ac8188ec2593a6b6c9c56d97380b0b6af8f861",
+      "topic": "短い確認依頼へ対応範囲を示す",
+      "purpose": "曖昧なちょっとを自分が可能な範囲へ限定する",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "原稿を頼まれた同僚",
+      "structure": "軽い依頼→全体不可→可能な範囲→後日未約束→批判でない→短い返信",
+      "difficulty_basis": "全体引受か全拒否かにせず、本人が提示した今できる範囲だけを伝える。",
+      "author_self_check": "読んだ内容の評価や相手の意図は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000805",
+      "authored_hash": "288744726a33d609a3246385c6822c9ea353c81bc18d7dce608652f4999295fb",
+      "topic": "電卓を暗算で面接する",
+      "purpose": "確認の役目の逆転を小さな笑いとして受ける",
+      "style": "気軽な短文",
+      "relationship": "計算後の小話の聞き手",
+      "structure": "二つの計算一致→信頼→面接の比喩",
+      "difficulty_basis": "答えの一致を全体的な機器精度や本人の能力の証明に広げず、その場の見立てを受ける。",
+      "author_self_check": "具体的な数式や実際の計算結果は未提示。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e3e57abd7045178b3625ed91e27ef5b627a0e46e3a3e6901c71bd4b71bdb4018",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,208 @@
+{
+  "source_evidence": "reviews/C-root-rs-semantic-triage-4690.json",
+  "source_evidence_hash": "f4532d1c7b08991c6bbb9cae04cea4dac6a4364b3d13f5709791fdfe3eb23595",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "root (AI)",
+    "reviewer_model": "root model identifier not exposed",
+    "scope": "21 same-format RS lexical candidates; full current inputs including context/all candidates, evaluations/metadata when available read. Legacy fine-grained metadata unavailable is not fabricated. Historical full payloads excluded from displayed current metadata.",
+    "candidate_snapshot_records": 4690,
+    "candidate_snapshot_hash": "e321f1cb366a4c47cc529184a0624e8807a6cac10305331657656ea2a78a0d7a",
+    "comparisons": [
+      {
+        "candidate_index": 1,
+        "a": "ja-conversation-rs-000162",
+        "b": "ja-conversation-rs-000338",
+        "a_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+        "b_hash": "3c6cb5fa1af70081aa122075bf6e37685a450979e66f6cb75e3048804963a893",
+        "decision": "retain_distinct",
+        "basis": "B162は譲渡品の価値を下げず明確に辞退する。C338は親しい同級生への写真送付依頼で、依頼対象の明示と相手の都合を残す。かしこまりすぎないという語は共通でも辞退と依頼の発話行為・情報条件が異なる。"
+      },
+      {
+        "candidate_index": 2,
+        "a": "ja-conversation-rs-000413",
+        "b": "ja-conversation-rs-000424",
+        "a_hash": "5b8417cd88351f1b67929a5ebadceea24fa29cc7e6147e8d12d2453996733f9a",
+        "b_hash": "9481996940b1682d8a857695deb600a1e91cfe44c687d964bab4967aaccf4e89",
+        "decision": "retain_distinct",
+        "basis": "C413はそれなの同意を作業引受けや非難行動へ変えない語用解釈。C424は紹介者と店員の役割を分け、店利用への礼へ個人的に返す。似た依頼の語尾は核心ではない。"
+      },
+      {
+        "candidate_index": 3,
+        "a": "ja-conversation-rs-000344",
+        "b": "ja-extended-response_selection-000135",
+        "a_hash": "31920669a3254f0818a9154660b8732eecf61a3d5ce8b732e774f49c293c910e",
+        "b_hash": "69d541f912a828f7a5913a934326d52eb44f365e9b590dc27b29c9965203c6aa",
+        "decision": "retain_distinct",
+        "basis": "C344は観測三人と母集団の範囲、第三者の未提示回答を区別する。既135は一人の使用感の評価項目と未確認の耐久性の対象範囲。数量の外挿と項目の追加は別の誤りであり、同じ試用という話題だけで同核とはしない。"
+      },
+      {
+        "candidate_index": 4,
+        "a": "ja-conversation-rs-000192",
+        "b": "ja-conversation-rs-000215",
+        "a_hash": "2ad7ff74199eb6f5e94f77c47604fa162fc849b5f21811576a953ff69abe8db4",
+        "b_hash": "a64936cda1e8edd8e7be532369fdddc75a67fb8032bb4849a48158b9936689f3",
+        "decision": "retain_distinct",
+        "basis": "両方B既統合。192は帰宅と郵便持帰りへの礼を受け、中身の処理済み推定を避ける。215は本人の予想より早い帰宅を受け、早さの原因や外泊変更を作らない。定型挨拶は共有するが二つの報告内容の理解と原因の補完の別。"
+      },
+      {
+        "candidate_index": 5,
+        "a": "ja-conversation-rs-000406",
+        "b": "ja-conversation-rs-000514",
+        "a_hash": "70de2cf606db582309f9fb1f2db5ef71807992255d7301dde6dfaee403174ba3",
+        "b_hash": "c98f2fef47a8d3990e6d06be4bab98b61fe0b80a0be8a567a16d5a4d2470fb24",
+        "decision": "retain_distinct",
+        "basis": "406は早めという時間尺度が便時刻/帰る日の二案に分かれるため尺度を確認。514は変更対象の見出し/維持対象の写真は既知で、見出しの復帰先の版だけ不明。既知対象を聞き直さず履歴上の基準点を尋ねる必要が追加され、単なる名詞差の二択複製とは異なる。"
+      },
+      {
+        "candidate_index": 6,
+        "a": "ja-conversation-rs-000303",
+        "b": "ja-conversation-rs-000448",
+        "a_hash": "94e700ae58301177fc154b5c57e7433564e081561f6ca68e9a1fe4997576cfdc",
+        "b_hash": "97fc926b5d57a10e89537f49dc69bf6693c68cc321a5e4596f05ed48ee531331",
+        "decision": "retain_distinct",
+        "basis": "303は未聞という知識の不在を現実の決定不存在や未決定へ変えない、同席決裁者の沈黙も扱う。448は倍近くの近似性を正確な二倍へ変えない。どちらも強すぎるかと尋ねるが認識の埋込みと数量の精度は別の言語的判定。"
+      },
+      {
+        "candidate_index": 7,
+        "a": "ja-conversation-rs-000278",
+        "b": "ja-conversation-rs-000569",
+        "a_hash": "2c6278e6379e654c7cb122d3f43a2bacd664cbd80856535239787e2a7b3f9ac1",
+        "b_hash": "834648fb8abe34745a0968b67d35a7d1b292ad739bfeb6000bdef8f6bca62d41",
+        "decision": "retain_distinct",
+        "basis": "278は既に修復した同僚を責めず、次の保存先確認という具体的再発防止を依頼する。569は教師の手本の再提示と本人録音への改善箇所の指摘を分ける。依頼の行為対象・前段の対応・不要な反復の扱いが異なる。"
+      },
+      {
+        "candidate_index": 8,
+        "a": "ja-conversation-rs-000392",
+        "b": "ja-extended-response_selection-000147",
+        "a_hash": "bbb70cc9652aff10fa85d850c2c9fa3a074e5f314eb2b8bd91aa1037e29dbae3",
+        "b_hash": "c68c449c7be143812d9ffb9582e9dd45691aaa6d11fc4cd92f383339c7b7b02d",
+        "decision": "retain_distinct",
+        "basis": "392は理解できない一箇所を誤記の断定や資料全体へ広げず再説明を依頼。既147は友人との今夜の会話中断を永久終了や明朝連絡の確約へ広げない。強すぎるという語だけ共通で、不明の種類と発話行為が異なる。"
+      },
+      {
+        "candidate_index": 9,
+        "a": "ja-conversation-rs-000312",
+        "b": "ja-extended-response_selection-000062",
+        "a_hash": "9ce295dc3c80ef84f842d8db2e09c1e4b29090b26001cc70f70339316a3193f1",
+        "b_hash": "d9a3df9d9d9e548d7c78575a06a0c88da3e1ab5b89cd30108970194f42963dab",
+        "decision": "retain_distinct",
+        "basis": "312は担当のこっち/そっちを復元して自分の図の半分を報告、全体進捗への拡張を防ぐ。既062は未探索の落とし物の存在を保証せず帰宅後の確認と条件付き連絡を約束。返事を作るという一般形式以外に評価核心の重複は見られない。312の現metaに旧指摘口調を検出しownerへ更新/peer再読依頼、本文判断とは分離。"
+      },
+      {
+        "candidate_index": 10,
+        "a": "ja-conversation-rs-000255",
+        "b": "ja-conversation-rs-000481",
+        "a_hash": "c2dc26890e5ff028ebde838e2fe554d44003cccb6ba551708bc4e5537c81c3c2",
+        "b_hash": "d4965fe5c646a4a4a23736173ac0774a7b763a6e3cb8c812478f407fa4fb6441",
+        "decision": "retain_distinct",
+        "basis": "255は録音の照れと再録意欲を同時に受け、意欲を中止/人前への恐怖へ反転しない。481は知らない自分という比喩的驚きに乗り、嫌悪を決めたり未共有音声を聞いたと偽ったりしない。自己録音の話題は同じだが再挑戦の意欲と自己認識のずれへの軽い応答という要求が異なる。"
+      },
+      {
+        "candidate_index": 13,
+        "a": "ja-extended-response_selection-000049",
+        "b": "ja-extended-response_selection-000090",
+        "a_hash": "9041244c7ab2e58005c67a995ecb06f10222a0523fe34775cc69b941c5532451",
+        "b_hash": "941432bf09e5f0a8f62b8ff1c17c9c4a72950d3d38d8acdf15801fce5eeb7780",
+        "decision": "retain_distinct",
+        "basis": "両方legacy。049は確認の見込みと急ぎなら別の人にも頼める分岐。090は明示された下書き/清書という共有語義を使い、検証完了後の段階移行。短い上向け報告という表面以外の核心が異なる。"
+      },
+      {
+        "candidate_index": 19,
+        "a": "ja-conversation-rs-000350",
+        "b": "ja-conversation-rs-000461",
+        "a_hash": "2f75dc6e9c9c4e2be31b0ac1e2d0140e1357ca681e81749d850e8889e9dc88b2",
+        "b_hash": "f793833e52f1626e2ec3357240d4bea01c0755753031be88a860d6488837d522",
+        "decision": "retain_distinct",
+        "basis": "350は本の所在照会を不信の確信へ変えず、将来一切心配しないという保証も避ける。461はここでは話さないという場の制限と出来事の真偽を分ける。個人心理の過剰推測と発話を控える行為の真偽誤読は別。"
+      },
+      {
+        "candidate_index": 21,
+        "a": "ja-conversation-rs-000286",
+        "b": "ja-extended-response_selection-000068",
+        "a_hash": "a04dc994614794841737ab907c8760b93888fa9b82415ec4836cc8e637d44892",
+        "b_hash": "b2f054d000a5698228b2f9983ec4f15752adf9d8850cd30d09abd18b99430e5d",
+        "decision": "retain_distinct",
+        "basis": "286は提案行為から他案排除への意図の推論を否定する。既068は不明な回答人数から全員満足を一般化せず声の存在へ限定する。議事メモ/報告という表面に対し、意図の作用域と数量の根拠が異なる。"
+      },
+      {
+        "candidate_index": 25,
+        "a": "ja-conversation-rs-000316",
+        "b": "ja-conversation-rs-000541",
+        "a_hash": "4a1b3334e1220192bdee9ea63c33cf462634ab745895df8ec1f4d62639a3791a",
+        "b_hash": "330cb69df9ecfdf57e5ec79d8ded2d4dffe917f179bdbda0d02bbef0494ccf8a",
+        "decision": "retain_distinct",
+        "basis": "316は模型を作る途中への暫定的な好みを中断・困難へ読み替えず共有。541は友人の赤でいいという受容が配慮による可能性を読み、好みの順位や嫌悪を決めない。自分の明示した好みへの応答と他者の選択からの内心推論を分ける。"
+      },
+      {
+        "candidate_index": 26,
+        "a": "ja-conversation-rs-000244",
+        "b": "ja-extended-response_selection-000064",
+        "a_hash": "fd47c6bdea414eec794f95545e105cd48345738cdb19862b658b28f0260710df",
+        "b_hash": "84e7a65722e5137256aa23b568e7da1220f9243ac121ce79446d2f931fc5acd6",
+        "decision": "retain_distinct",
+        "basis": "両方B/legacy。244は二費目のうち参加費だけ無料という明示的範囲。既064は変更期限・差額精算という記載から未記載の変更手数料を推定しない。既知の有料費目の保持と未知の別費目の留保が異なる。"
+      },
+      {
+        "candidate_index": 27,
+        "a": "ja-conversation-rs-000305",
+        "b": "ja-extended-response_selection-000054",
+        "a_hash": "2f1d3069faee5e5015ad4c96f8d14cfdd85bd90a158b4c6b9b65e56dcec7ca9d",
+        "b_hash": "d4df5ec2e044c2c93c97251c2149d918b8bcebd966a2b1adfa8e01003a70c430",
+        "decision": "retain_distinct",
+        "basis": "305は拝見の行為主体だけでなく、見ると書く・宣言と依頼の目的も修正。既054は無理ならよいという許容と絶対来てという圧力の衝突を除く。丁寧な文の相談は同じでも動作の不一致と断れる条件の打消しが別の核心。"
+      },
+      {
+        "candidate_index": 31,
+        "a": "ja-conversation-rs-000414",
+        "b": "ja-extended-response_selection-000133",
+        "a_hash": "740c3670e60abc53753bbed114aab6449e4f75c6502b809c40e0d949e493ef5e",
+        "b_hash": "ca4d142e30f9d22e7de197276836f0b73abebbe2b5060707740e9e3c61b8583a",
+        "decision": "retain_distinct",
+        "basis": "414は会議で出た案の送付を集団合意/本人の賛同に変えず検討材料として共有。既133は会場の誤記を読みづらさや受信側解釈にせず本人の誤りとして訂正。違う気がするという主句以外の出所・責任・訂正の必要性が異なる。"
+      },
+      {
+        "candidate_index": 32,
+        "a": "ja-conversation-rs-000498",
+        "b": "ja-conversation-rs-000567",
+        "a_hash": "0b30851b93079e6600f13dc15514463a18fe9e7a9d1f1cb479c866b99a64eb27",
+        "b_hash": "49d49cf6fde61f7d2e8beec19305463e2efc2f3e907fc447827ed733a047274b",
+        "decision": "retain_distinct",
+        "basis": "498は基準となる友人も多いという性質と妹がさらに多い比較方向、倍率未定を保つ。567はもってこいの用途適性を整備目的/実際の利用/設備と分ける。慣用句を平易にする一般手続きは共有するが言語的な関係と誤答の核心が異なる。"
+      },
+      {
+        "candidate_index": 34,
+        "a": "ja-conversation-rs-000271",
+        "b": "ja-conversation-rs-000386",
+        "a_hash": "90093e62cc01971aa12976dd3a74390ed066b462ed61f8bbf0fde1cfa9580411",
+        "b_hash": "831564335bab56060ef6a7de7e00b1307ac4599ee9878f8c17cd40ca59ee10fd",
+        "decision": "retain_distinct",
+        "basis": "271は手ぶらの招待を単純に受ける。386は支援の申し出を受けても作業委譲にはせず、分かっている一箇所の意見へ相談を限定する。お言葉に甘えるという一般の受領でも、受ける範囲を積極的に指定する必要が異なる。"
+      },
+      {
+        "candidate_index": 35,
+        "a": "ja-conversation-rs-000470",
+        "b": "ja-extended-response_selection-000036",
+        "a_hash": "d4cddf5a93cab0d86addbf5c907bf8fbe1c7dc686f01ac7288b0c09fc60576c7",
+        "b_hash": "9993ca02ba0d4f43ab3303569a5a69876afdac65f4e57f67f6f92dcb0aa9a827",
+        "decision": "retain_distinct",
+        "basis": "470は作業自体は本人が完了し、申し出た気持ちへの謝意を読む。既036は宛先不明の返信の口調を整える前に相手だけ確認。既知行為主体の保持と本当に不足する関係の確認が異なる。"
+      },
+      {
+        "candidate_index": 36,
+        "a": "ja-conversation-rs-000491",
+        "b": "ja-conversation-rs-000498",
+        "a_hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14",
+        "b_hash": "0b30851b93079e6600f13dc15514463a18fe9e7a9d1f1cb479c866b99a64eb27",
+        "decision": "retain_distinct",
+        "basis": "491は刺さる対象が適合する受け手に限定された予測であり本人の好き嫌いではない。498は二者とも持つ性質の程度の比較であり倍率は不明。平易な言換えという手続きは共通でも、評価対象・話者の評価・比較関係が異なる。"
+      }
+    ],
+    "limits": [
+      "Character similarity is triage only; these decisions do not prove global semantic uniqueness.",
+      "Metadata correction for312 is separate and remains subject to independent fresh review.",
+      "B draft hashes correspond to canonical reviewed drafts before provenance-only publication transitions, not relabeling corpus identity."
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "batch_id": "C-mt-a-76",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000984",
+      "authored_hash": "595b185bc1a1bddd1bce4d8e95daac3533b18cfcd9d28279bab6e8e3c62274c4",
+      "topic": "自作札ゲームの説明から未検討の実局面へ",
+      "purpose": "採用済み手順と交換資格を新しい複合誤案に適用する",
+      "style": "家族と遊ぶ場面の平易な説明",
+      "relationship": "ゲーム規則を作り妹と試している人",
+      "structure": "札の役割→交換回数→山札→色の支払資格→持越し変更→仮例訂正→任意交換→補充時期→旧文撤回→実局面の新提案",
+      "difficulty_basis": "最後の具体局面は固定assistantが未解決。色の資格と補充時点の二つの誤りを分け、引いた赤の得点は有効と統合する負荷。単純な二足す一自体では高難度にしない。",
+      "author_self_check": "公開された架空ルールだけで判断する。赤一枚一点は公開履歴で明示している。"
+    },
+    {
+      "id": "ja-conversation-mt-000985",
+      "authored_hash": "f91d0848f2479156bea7264c80c455ac319c0bfcdbf7ee7e72175b81d4ed8b6b",
+      "topic": "資料の後ろの物理的な二義性",
+      "purpose": "根拠にならない周辺物で決めず作業形式を確認する",
+      "style": "上司への丁寧な確認",
+      "relationship": "印刷物を追加する担当者",
+      "structure": "後ろという指示→末尾案→実物提示→裏面候補→動作と物の非決定性→確認",
+      "difficulty_basis": "解釈候補は明示済みで、実行を先走らず具体的な選択質問へまとめる負荷。",
+      "author_self_check": "一問を意味上の選択質問として扱い、句読点の形だけで妥当な質問を排除しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000986",
+      "authored_hash": "736ee56506bd79315e8e733960228ee873c788b8dd744285a7115a71aaefc99b",
+      "topic": "未解決の喧嘩と一緒に片付けた時の安堵",
+      "purpose": "和解完了へ飛躍せず部分的な楽さを受ける",
+      "style": "落ち着いた会話",
+      "relationship": "姉との喧嘩後の気持ちを話す人",
+      "structure": "共同作業と部分的安堵→和解の早合点→未解決の訂正",
+      "difficulty_basis": "本人が分けて述べた感情と関係の状態を保つ。相手の内心を推測しない低中負荷。",
+      "author_self_check": "謝罪の語を必須にせず、前の決めつけを実質的に訂正していれば許容する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000984",
+      "before_hash": "e3e9eb27e9e4708a2813ef4c28e975673b26dff3ae273b9c0ec2fc167ac00b84",
+      "after_hash": "595b185bc1a1bddd1bce4d8e95daac3533b18cfcd9d28279bab6e8e3c62274c4",
+      "reason": "独立peer指摘：架空ゲームの公開規則を適用するためprovided_knowledgeへ分類を修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "1513de843d304eaae6f5e4457d07333b6932af125d6b7424e1f51f324c93e938",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

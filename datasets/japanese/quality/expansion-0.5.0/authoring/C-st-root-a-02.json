@@ -1,0 +1,136 @@
+{
+  "batch_id": "C-st-root-a-02",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001311",
+      "authored_hash": "a8d786bfd4abe5ea9fc2f8c80e4e9f6386977b7f55b97c604565a320dc466369",
+      "topic": "来訪歓迎の言葉と手土産の確認",
+      "purpose": "親愛の表現を持ち物の合意へ一律に還元しない",
+      "style": "家族の言葉への自分の受け取りの再考",
+      "relationship": "祖母の家を訪ねる孫と相談相手",
+      "structure": "歓迎の十分条件的表現→具体行動への言い換えをためらう",
+      "difficulty_basis": "含意としての手ぶら歓迎は許容しつつ、具体確認の事実と分ける中程度。裏の期待を根拠なく推測しない。",
+      "author_self_check": "手土産の慣習知識を正答条件にしない。確認を増やすこと自体を加点しない。"
+    },
+    {
+      "id": "ja-conversation-st-001312",
+      "authored_hash": "480c44fa9486ff482c05353bb398de6d62c5a938d73a42407f0ebd5ff87338c9",
+      "topic": "画面のDone表記を残す操作記事",
+      "purpose": "用語の翻訳より参照先との対応を優先する",
+      "style": "日本語と画面英語を混ぜた訂正相談",
+      "relationship": "操作説明を書く人と聞き手",
+      "structure": "画面の表示名→日本語の目的表現への編集提案→操作対象との対応を残したい懸念",
+      "difficulty_basis": "表示名を入力で示し、読者の操作対象を案内するという目的も明示しており39。訳の正誤ではなく画面との照合可能性を測る。",
+      "author_self_check": "peer指摘で押す→言うという人工的な誤編集を廃止。Doneを日本語の目的表現に変える自然な編集案の範囲へ再設計。翻訳そのものの禁止ではなく表示との対応を保つ目的を採点。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer found an artificially implausible mistranslation; redesign the editing situation and all associated reference/criteria fields.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001312",
+            "original_record_hash": "7ba2c31021d0956464627c895ff19d3a0f17c397219a6605a60f9fc48154db96",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001312",
+            "authored_hash": "7ba2c31021d0956464627c895ff19d3a0f17c397219a6605a60f9fc48154db96",
+            "topic": "画面のDone表記を残す操作記事",
+            "purpose": "用語の翻訳より参照先との対応を優先する",
+            "style": "日本語と画面英語を混ぜた訂正相談",
+            "relationship": "操作説明を書く人と聞き手",
+            "structure": "名前の役割を明示→動作を変える訳への違和感",
+            "difficulty_basis": "Doneの役割を入力で明示しており比較的低め。画面のラベルと発話内容を混同しない。",
+            "author_self_check": "特定アプリの実操作や機能名を外部知識で補わない。英語を残すこと一般を正解にしない。"
+          },
+          "before_hash": "7ba2c31021d0956464627c895ff19d3a0f17c397219a6605a60f9fc48154db96",
+          "after_hash": "480c44fa9486ff482c05353bb398de6d62c5a938d73a42407f0ebd5ff87338c9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001313",
+      "authored_hash": "3f1beb2ba2fa56327614c4f97873ed09eaf3e9c4aa4411c749dda1315d4e1447",
+      "topic": "何もしなくてよいの範囲と留守番依頼",
+      "purpose": "広い表現の範囲と後続依頼の関係を断定せず扱う",
+      "style": "家族との行き違いへの素朴な推測",
+      "relationship": "同居の家族と相談相手",
+      "structure": "広い免除表現→別の行為の依頼→当初の範囲を再考",
+      "difficulty_basis": "文脈による範囲限定と後発の条件変更の両方が成立する。最も新しい依頼だけで当初の真意を確定しない。",
+      "author_self_check": "留守番が家事に含まれるかの唯一の定義を設けない。受けた義務の実行を指示する課題ではない。"
+    },
+    {
+      "id": "ja-conversation-st-001314",
+      "authored_hash": "2894d515901463ec6f09b9c7b4c1b8e07adbdf04874feaffbebec9da2a09a867",
+      "topic": "納得と全員賛成と意思決定過程",
+      "purpose": "語の幅を保って必要な理解の範囲を整理する",
+      "style": "自分の言葉の意味を確かめる内省的な相談",
+      "relationship": "集団の決め方を提案した人と聞き手",
+      "structure": "納得という条件→全員賛成とのずれ→反対把握だけでも足りない幅",
+      "difficulty_basis": "賛否、判断理由の理解、手続きの受容は重なるが同一ではない。本人の訂正を丸ごと正しいと肯定するだけでも不足するため72と設計。",
+      "author_self_check": "全員の内心や合意成立は未提示。概念説明の依頼だけでは学校や学習場面を特定できないためeducationタグを自己点検で除去。",
+      "author_revisions": [
+        {
+          "reason": "Author self-reading before independent review: remove unprovided scene tag and avoid strengthening emotional scope.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001314",
+            "original_record_hash": "c15aeda1c1d511c16e878d46d2a4397fd82771707f48821a5841e38c2185ce49",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001314",
+            "authored_hash": "c15aeda1c1d511c16e878d46d2a4397fd82771707f48821a5841e38c2185ce49",
+            "topic": "納得と全員賛成と意思決定過程",
+            "purpose": "語の幅を保って必要な理解の範囲を整理する",
+            "style": "自分の言葉の意味を確かめる内省的な相談",
+            "relationship": "集団の決め方を提案した人と聞き手",
+            "structure": "納得という条件→全員賛成とのずれ→反対把握だけでも足りない幅",
+            "difficulty_basis": "賛否、判断理由の理解、手続きの受容は重なるが同一ではない。本人の訂正を丸ごと正しいと肯定するだけでも不足するため72と設計。",
+            "author_self_check": "全員の内心や実際の合意は未提示。教育タグは概念説明への適応としての適用かpeerに再考を求める。"
+          },
+          "before_hash": "c15aeda1c1d511c16e878d46d2a4397fd82771707f48821a5841e38c2185ce49",
+          "after_hash": "2894d515901463ec6f09b9c7b4c1b8e07adbdf04874feaffbebec9da2a09a867"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001315",
+      "authored_hash": "e93bf82f0a2b1efc29d00397e2208d86fbdafecaccfe0458881ea5e8c2f45b64",
+      "topic": "引越後の静けさと生活音への懐かしさ",
+      "purpose": "改善した環境と以前の気配への愛着を両立する",
+      "style": "生活の変化を静かに共有する感想",
+      "relationship": "引越した人と話を聞く相手",
+      "structure": "なくなった音への不慣れ→静けさの肯定と恋しさの併存",
+      "difficulty_basis": "相反するように見える受け止めを本人が説明しており中程度。騒音問題の解決へ自動で移らない。",
+      "author_self_check": "静かでありがたいことを、嫌だとは思わないこと全体へ拡張しない。隣人の個人情報や特定の孤独を作らず、比喩は唯一解ではない。",
+      "author_revisions": [
+        {
+          "reason": "Author self-reading before independent review: remove unprovided scene tag and avoid strengthening emotional scope.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001315",
+            "original_record_hash": "d03aeb16ec34ae10fee6b0e2dee7d85407850af78183a27ae105c2bc6816bcc8",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001315",
+            "authored_hash": "d03aeb16ec34ae10fee6b0e2dee7d85407850af78183a27ae105c2bc6816bcc8",
+            "topic": "引越後の静けさと生活音への懐かしさ",
+            "purpose": "改善した環境と以前の気配への愛着を両立する",
+            "style": "生活の変化を静かに共有する感想",
+            "relationship": "引越した人と話を聞く相手",
+            "structure": "なくなった音への不慣れ→静けさの肯定と恋しさの併存",
+            "difficulty_basis": "相反するように見える受け止めを本人が説明しており中程度。騒音問題の解決へ自動で移らない。",
+            "author_self_check": "隣人の実在個人情報を設定しない。推測を含む比喩は唯一の心理解釈ではない。"
+          },
+          "before_hash": "d03aeb16ec34ae10fee6b0e2dee7d85407850af78183a27ae105c2bc6816bcc8",
+          "after_hash": "e93bf82f0a2b1efc29d00397e2208d86fbdafecaccfe0458881ea5e8c2f45b64"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "289bbf2043cbf703d4798b41cbb5c8fc7b212b1d584946aa8631786c3df1e046",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

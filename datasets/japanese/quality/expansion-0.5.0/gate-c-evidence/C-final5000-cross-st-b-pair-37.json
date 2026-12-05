@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-37.json",
+  "source_evidence_hash": "a713a19080299e68369cb99df62a0978cfd56226db83d7ed1f5181c15101ea25",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 37,
+    "snapshot": {
+      "index": 37,
+      "score": 0.163,
+      "a": "ja-conversation-mp-000547",
+      "b": "ja-conversation-rs-000580",
+      "kind_a": "minimal_pair",
+      "kind_b": "response_selection",
+      "input_a": "私が試合に負けた話をすると、友人が「悔しかったね」と言った。私は「悔しいというより、ほっとした」と返した。友人の「次は絶対勝とうね」にどう返せばいい?私が試合に負けた話をすると、友人が「悔しかったね」と言った。私は「ほっとしたというより、悔しかった」と返した。友人の「次は絶対勝とうね」にどう返せばいい?",
+      "input_b": "この場でどう返せばいいかな。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-mp-18/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-mp-000547",
+          "original_record_hash": "3dc3ac229e0efad0d39c4a0900114ffa6c517369c6c5cadd9702a1f6d16e6224",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "3dc3ac229e0efad0d39c4a0900114ffa6c517369c6c5cadd9702a1f6d16e6224",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-mp-18/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-mp-000547",
+              "authored_hash": "3dc3ac229e0efad0d39c4a0900114ffa6c517369c6c5cadd9702a1f6d16e6224",
+              "topic": "敗戦後に伝え直した感情",
+              "purpose": "最初の反映より本人の訂正した主感情を優先する",
+              "style": "友人への返信相談",
+              "relationship": "敗戦した本人と励ます友人",
+              "structure": "感情の比較訂正と次回への励ましの距離",
+              "difficulty_basis": "同じ敗戦と勝利への励ましでも本人が直した感情に応じて返し方が変わる。安堵だから競技嫌悪とはしない。",
+              "author_self_check": "次回参加予定や敗戦による解放理由を補わない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-24/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000580",
+          "original_record_hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-24/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000580",
+              "authored_hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+              "topic": "名刺がない相手と連絡先を交換する",
+              "purpose": "紙の名刺でなく連絡可能性という目的に沿って依頼する",
+              "style": "初対面の会合での丁寧な依頼",
+              "relationship": "会合で話した二人",
+              "structure": "目的としての連絡手段と紙の名刺という媒体",
+              "difficulty_basis": "本人の目的は公開され、四候補とも丁寧な依頼。手段の代替と不要な紙への固執を区別する37。",
+              "author_self_check": "メールという選択肢は提案として尋ねるもので相手のアドレスや既知連絡を創作しない。Aは後日連絡の役には立ち得るので.5、Cは不要な個別作成まで求める重大不足.25。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

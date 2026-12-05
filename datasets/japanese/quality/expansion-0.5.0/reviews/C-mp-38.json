@@ -1,0 +1,89 @@
+{
+  "batch_id": "C-mp-38",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000701",
+      "reviewed_hash": "3bd90a22701e3743a584d416e1fc2239f4768409e0597f7263a418238fb01d5e",
+      "judgment": "accept",
+      "basis": "後日談の内容と後日聞いた取得時点を分け、Bの基準日を旅行後へ固定しない。時間語の統語位置という一因子に整合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000702",
+      "reviewed_hash": "a6ddc99b235031ab6f918c9d039c400bf9d9873ba505321d18fc618aed3859f4",
+      "judgment": "accept",
+      "basis": "書きかけの未完了と書きっぱなしの後処理不実施を区別し、後者から未完了も完成も決めない。具体的進捗や放棄意図を補わない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000703",
+      "reviewed_hash": "b86c0b84f413bc26b428838ad78e6822d3ded65a225ac06d3de7d2da0e3e6b57",
+      "judgment": "accept",
+      "basis": "最新版両case/全参考/対照/current metaを全文再読。直前一発話を補う明示支援に即した40と根拠へ整備され、肯定評価/批判の機能差を保持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000703",
+          "reviewed_hash": "7b27b78cae08d0d9d90763c45335f0a40a9d5d8b291708c496b4c20bef057315",
+          "judgment": "revise",
+          "basis": "君もが直前の肯定評価/批判を引き継ぐ構造は適切。ただし両側とも直前一発話に対象が明示され、最終問いも褒めるかに絞るため52は高めで40を提案。",
+          "issues": [
+            "君もが直前の肯定評価/批判を引き継ぐ構造は適切。ただし両側とも直前一発話に対象が明示され、最終問いも褒めるかに絞るため52は高めで40を提案。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "value": 40
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "value": "直前一発話の評価をもで本人へ返す直接的な省略補完。肯定/批判は先行文に明示され、隠れた感情を読む必要はない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000704",
+      "reviewed_hash": "7013139f4b65ec92869f7eec56a10d87a5971c315cf7eaf1dee19016d01f92d2",
+      "judgment": "accept",
+      "basis": "集合への包含と人数計数を構文差から説明。Bの説明案も対象が広い点を補足し、全面正解と単純化しない参考が適切。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000705",
+      "reviewed_hash": "f7486509f7d76dd7f2bc5477e697f767a7757fb4fa8db1a0e5b1d351f2d89183",
+      "judgment": "accept",
+      "basis": "最新版両case/全参考/対照/current metaを全文再読。A参考の追加句点が除かれ原文引用と完全一致。Bは平易な言換えという異なる目的を保つ。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000705",
+          "reviewed_hash": "b158262aa4f920ad60e4f1a30ab33883688ae36c3875d75a3e41eefda3cac619",
+          "judgment": "revise",
+          "basis": "先行依頼の引用/言換え差は妥当。ただしA原文の引用内は雨音だけが、留守番をしていたで句点なし、現在参考だけ末尾句点を追加しており原文どおりと不一致。",
+          "issues": [
+            "先行依頼の引用/言換え差は妥当。ただしA原文の引用内は雨音だけが、留守番をしていたで句点なし、現在参考だけ末尾句点を追加しており原文どおりと不一致。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[0].reference_answers[0]",
+              "value": "雨音だけが、留守番をしていた"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "0d72dfb069b635f0b6bc5f33aa1337cb309a3472bbbdca35f8898d9e08a21471",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

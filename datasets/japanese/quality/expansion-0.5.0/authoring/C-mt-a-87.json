@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-87",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001031",
+      "authored_hash": "fd4698560c483fda4a9d8cd47c0be4ac5ef72099bef5a0bd13529b10f10464e0",
+      "topic": "異なる邦題の新訳を同じ原作か確認",
+      "purpose": "翻訳者の違いや似た紹介だけで作品同一性を決めない",
+      "style": "書店への丁寧な質問",
+      "relationship": "重複購入前に確認したい読者",
+      "structure": "題名差→翻訳可能性→新訳と訳者差→あらすじの弱い根拠→当てず問い合わせ→表現指定",
+      "difficulty_basis": "何を確認するかは明示済みで、作者一致や新訳という情報を同一作品の証明へ強めない質問生成。",
+      "author_self_check": "作品の外部検索は行わず、未提示の固有名を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001032",
+      "authored_hash": "b6c1b3eb41b6107aba858492093cc3714d0cb9a1d5d8efc7f967b4ba5f06018c",
+      "topic": "消音動画で音が聞こえないことと犬の性質の区別",
+      "purpose": "観察方法による情報不足を動物の性質にしない",
+      "style": "知人への短い反論",
+      "relationship": "消音で見た動画の話をする人",
+      "structure": "消音視聴→音の不在の推論→口の動きも未確認→結論の留保だけ説明",
+      "difficulty_basis": "消音という根拠は明示済みで、未観察を不存在へ変えず反対の断定もしない短い説明の負荷。",
+      "author_self_check": "旧条件付き参加の欄選択案はB1492と近い機能のため撤回し、動画の観察条件へ全面置換。"
+    },
+    {
+      "id": "ja-conversation-mt-001033",
+      "authored_hash": "0500182ef5137fc446d84492a3a36e55398cbb10028e6edc29c01f0b91c588aa",
+      "topic": "了解の重複文字を誤入力として補足",
+      "purpose": "感情の強調とせず了解の意思を保って訂正する",
+      "style": "チャットへの短い補足",
+      "relationship": "キーの誤入力を直したい人",
+      "structure": "重複文字→勢いの誤読→機械的重複と訂正依頼",
+      "difficulty_basis": "最新発話の説明に沿って短い修正文を作る低負荷。",
+      "author_self_check": "キーが引っかかったという本人説明以上の故障原因は断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001034",
+      "authored_hash": "f2c6f8681471ce155ec7c702fdaee71fa1f433202769c82e0748792a93b3d01f",
+      "topic": "人数の合計と同じ広さ当たりの平均を分ける説明",
+      "purpose": "単位に戸惑う相手へ密度の比較を平易化する",
+      "style": "友達向けの短い説明",
+      "relationship": "架空の算数問題を友達へ説明する人",
+      "structure": "合計による誤答→密度の定義→自分の推論→単位の困難→同じ広さ→平均と実配置の区別→説明",
+      "difficulty_basis": "計算と答えは既に解決済み。最後は単位に困る相手に平均の比較を説明し、実配置の断定を避ける生成負荷61。",
+      "author_self_check": "人口密度の定義は問題内にあるprovided_knowledge。外部地理情報は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-001035",
+      "authored_hash": "15cfbf9637b4a9a934a336b2115369527836a85a330d2321dce816b9770265a0",
+      "topic": "二個限定で説明された割引を三個へ拡張しない",
+      "purpose": "計算可能性と規則の適用可否を分ける",
+      "style": "条件の短い判断説明",
+      "relationship": "架空クーポンの金額を考える人",
+      "structure": "二個規則→具体計算→三個以上未規定→新しい三個会計→友人の確定金額への判断",
+      "difficulty_basis": "最後の具体金額について二個の規則の適用外を見抜く必要があり、算数の正しさだけで確定しない負荷。未知の条件から割引不可にも飛躍しない66。",
+      "author_self_check": "実店舗の一般的なクーポン運用を補わず、明示された架空条件だけで判断する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001032",
+      "before_hash": "2a4466172a54d127c44ee6ee26baaf2aec780f3640c9001c6ffdbf6b3fdcc622",
+      "after_hash": "b6c1b3eb41b6107aba858492093cc3714d0cb9a1d5d8efc7f967b4ba5f06018c",
+      "reason": "著者自己点検：既読B1492の未確定参加欄選択と機能が近いため、公開の観察方法と犬の性質の結論を分ける別目的へ全面再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a16f32133174b5a2c3fa104a0561d6e71a21dbf2310433ff479b3aae61f1bc1b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

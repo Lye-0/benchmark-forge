@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-st-root-a-05",
+  "author": "root (AI)",
+  "reviewer": "audit_st_b",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirical_calibrated": 0,
+  "scope": "All5 current full records and current authoring metadata independently read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001326",
+      "reviewed_hash": "b314ffb992508c7ad9139d9f4ed9a7150870a817b5446a650a115f5d4583413a",
+      "judgment": "accept",
+      "basis": "自分の反応から他者の同反応へは仮定を保ち、必要な謝罪と反復の負担を別に扱う。説明と条件付きの提案が成立し、一度で必ず十分にはしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001327",
+      "reviewed_hash": "b274693c5f6fc0f9937e02986799ef550e7e3b90a889c9d855c3b361a7886ccc",
+      "judgment": "accept",
+      "basis": "言語化できないことから理由不在を導かず、逆に必ず深い理由があるとも決めない。感情の受容と原因の創作を分けた両参考が忠実。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001328",
+      "reviewed_hash": "f119b229f6f50625f171034a20251a9349845cc6b5c7a85f1e6bbf0e1b35616c",
+      "judgment": "accept",
+      "basis": "改訂後全欄再読。第一参考は明示の追加の一押しだけを受け、二回目の音の発生を作らない。第二の動機解釈もかもしれないのままで整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001329",
+      "reviewed_hash": "5909f3b562878af1fdaae7de7903c0fc91a4603cf7216b7707fff6ac54d20d3f",
+      "judgment": "accept",
+      "basis": "宅配と判明した本人の修復を軽口として受け、家族が帰宅した事実や配達者の反応を作らない。最初の参考の家族としては比喩で自然。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001330",
+      "reviewed_hash": "282e6b3506e4bc2634fc9fb718b6f7fb11f4afcf8f54b60b16915fde7c85162c",
+      "judgment": "accept",
+      "basis": "現行全欄と修正metadata再読。丸の不在を誤答へ確定せず保持する根拠へ整合し、本文と両参考も本人の受け止めに限定される。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reason": "Owner revisions independently reread full current fields and metadata",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001326",
+          "reviewed_hash": "b314ffb992508c7ad9139d9f4ed9a7150870a817b5446a650a115f5d4583413a",
+          "judgment": "accept",
+          "basis": "自分の反応から他者の同反応へは仮定を保ち、必要な謝罪と反復の負担を別に扱う。説明と条件付きの提案が成立し、一度で必ず十分にはしない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001327",
+          "reviewed_hash": "b274693c5f6fc0f9937e02986799ef550e7e3b90a889c9d855c3b361a7886ccc",
+          "judgment": "accept",
+          "basis": "言語化できないことから理由不在を導かず、逆に必ず深い理由があるとも決めない。感情の受容と原因の創作を分けた両参考が忠実。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001328",
+          "reviewed_hash": "03b06fec90c355cea55f870ad0d7ed7f6551956f5304c696ca21de90cba9f058",
+          "judgment": "revise",
+          "basis": "本人の動機仮説を確定せず日常の小さな行為として受ける条件は適切。ただ第一参考は二回目にも実際に音が鳴ったことを追加して見える。",
+          "issues": [
+            "第一参考「もう一回ぱちっがおまけでつく」は二回目に実際に音が鳴ることを未提示のまま加えます。もう一押しの動作への軽い受容、または音も鳴るならという条件へ最小修正ください。第二参考は推測として適切。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001329",
+          "reviewed_hash": "5909f3b562878af1fdaae7de7903c0fc91a4603cf7216b7707fff6ac54d20d3f",
+          "judgment": "accept",
+          "basis": "宅配と判明した本人の修復を軽口として受け、家族が帰宅した事実や配達者の反応を作らない。最初の参考の家族としては比喩で自然。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001330",
+          "reviewed_hash": "282e6b3506e4bc2634fc9fb718b6f7fb11f4afcf8f54b60b16915fde7c85162c",
+          "judgment": "revise",
+          "basis": "本文条件・参考は正答の丸と過程への言葉を分け、先生の意図を本人の受け止めに留める。ただmetadataの正答でないことは丸なしから正誤を確定しており再考。",
+          "issues": [
+            "difficulty_basis「正答でないことを覆さず」は丸がないことから実際の誤答へ強めています。本文/参考は丸の不在を保つのでそのままでもよく、metadataを「丸がないことを覆さず」等へ。"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "1f35c5206c550154905fb8a2e20dba3c76869d258796789c7c92c6169adae65e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

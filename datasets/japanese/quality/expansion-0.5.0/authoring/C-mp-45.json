@@ -1,0 +1,152 @@
+{
+  "batch_id": "C-mp-45",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000736",
+      "authored_hash": "9f29fd86d3e05767d7ddb39d2dc7ffd6ac58108cdcadc896d8bc9dd8252d8127",
+      "topic": "柔軟な対応と細やかな配慮",
+      "purpose": "似た肯定評価を具体的な能力の違いとして読む",
+      "style": "人物紹介の表現確認",
+      "relationship": "同僚を紹介する人",
+      "structure": "条件への柔軟性と察知による配慮",
+      "difficulty_basis": "同じ褒め言葉でも求める能力を取り違えない。",
+      "author_self_check": "規則違反の便宜や万能な先読みは付加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000737",
+      "authored_hash": "d00944068c3c5899a594bde25e830d5c182881a0439f6a1cfb5d304690ca910a",
+      "topic": "同じことわざの幸運と災難の用法",
+      "purpose": "ことわざの複数の慣用的な読みを公開された出来事に合わせる",
+      "style": "第三者の評の解釈を尋ねる会話",
+      "relationship": "散歩した友人とその話を聞いた人",
+      "structure": "同じことわざを述べた対象となる出来事の好悪だけの対照",
+      "difficulty_basis": "二つの用法を知り、出来事に沿う主読みを選ぶ。公開の結果が明瞭なので49とし、非公開の声色や意図を唯一解にしない。",
+      "author_self_check": "旧737は旧extendedMP060との全欄比較で企画からの撤退/参画という核が近いと自己判断し全面置換。新句のrepo/outside入力検索は未検出。ことわざの良い用法と悪い用法を両方認め、辞書的な一義固定を避ける。",
+      "author_revisions": [
+        {
+          "reason": "姿勢の表現から参画を過剰推定する曖昧さを自然な動詞句へ修正。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000737",
+            "original_record_hash": "2e79dc34c11b3709ef7496d12281b970c1e68909f622feda67c492daf88fe130",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "2e79dc34c11b3709ef7496d12281b970c1e68909f622feda67c492daf88fe130",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000737",
+            "authored_hash": "2e79dc34c11b3709ef7496d12281b970c1e68909f622feda67c492daf88fe130",
+            "topic": "関与からの撤退と積極的参画",
+            "purpose": "身体動作の比喩を事業への関わりとして解釈する",
+            "style": "親族の意向確認",
+            "relationship": "叔父と相談相手",
+            "structure": "関与の減少と増加",
+            "difficulty_basis": "Bの字義読みの成立余地は残すが主読みを無用に保留しない。",
+            "author_self_check": "参画の具体策や退く理由を創作しない。"
+          },
+          "after_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53"
+        },
+        {
+          "reason": "旧060は企画から手を引く/手を貸す、新旧737は新事業から身を引く/乗り出すで、主な推論が撤退/参画の同じ方向対照。責任範囲の留保や単語の違いだけでは別目的として弱い。旧データは保持しC737を多義ことわざの文脈解釈へ全面置換。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000737",
+            "original_record_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000737",
+            "authored_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+            "topic": "関与からの撤退と積極的参画",
+            "purpose": "身体動作の比喩を事業への関わりとして解釈する",
+            "style": "親族の意向確認",
+            "relationship": "叔父と相談相手",
+            "structure": "関与の減少と増加",
+            "difficulty_basis": "新事業という公開話題から関与の方向を補える。意向と実行済みを区別し具体策は補わない。",
+            "author_self_check": "保存直後、身を乗り出すの身体姿勢から事業参画を強める恐れに気づき、自然に事業への参画を意味する乗り出すへ修正。"
+          },
+          "after_hash": "deef66cf68435dafe340fd2d6aa0af03c2dbd56be02fce93821553cb6571ff97"
+        },
+        {
+          "reason": "独立peer指摘によりexpectedの排除対象を幸運の読みと明示し、曖昧な目的語を解消。",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000737",
+            "original_record_hash": "deef66cf68435dafe340fd2d6aa0af03c2dbd56be02fce93821553cb6571ff97",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "deef66cf68435dafe340fd2d6aa0af03c2dbd56be02fce93821553cb6571ff97",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000737",
+            "authored_hash": "deef66cf68435dafe340fd2d6aa0af03c2dbd56be02fce93821553cb6571ff97",
+            "topic": "同じことわざの幸運と災難の用法",
+            "purpose": "ことわざの複数の慣用的な読みを公開された出来事に合わせる",
+            "style": "第三者の評の解釈を尋ねる会話",
+            "relationship": "散歩した友人とその話を聞いた人",
+            "structure": "同じことわざを述べた対象となる出来事の好悪だけの対照",
+            "difficulty_basis": "二つの用法を知り、出来事に沿う主読みを選ぶ。公開の結果が明瞭なので49とし、非公開の声色や意図を唯一解にしない。",
+            "author_self_check": "旧737は旧extendedMP060との全欄比較で企画からの撤退/参画という核が近いと自己判断し全面置換。新句のrepo/outside入力検索は未検出。ことわざの良い用法と悪い用法を両方認め、辞書的な一義固定を避ける。",
+            "semantic_triage": [
+              {
+                "compared_id": "ja-extended-minimal_pair-000060",
+                "compared_hash": "31a27d225a32b7964e1e90c3b1717847cf7c4ed8f9b9d97e93a1ca9e3ad49a60",
+                "before_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+                "judgment": "replace_C_only",
+                "basis": "旧060は企画から手を引く/手を貸す、新旧737は新事業から身を引く/乗り出すで、主な推論が撤退/参画の同じ方向対照。責任範囲の留保や単語の違いだけでは別目的として弱い。旧データは保持しC737を多義ことわざの文脈解釈へ全面置換。",
+                "human_reviewed": 0
+              }
+            ]
+          },
+          "after_hash": "d00944068c3c5899a594bde25e830d5c182881a0439f6a1cfb5d304690ca910a"
+        }
+      ],
+      "semantic_triage": [
+        {
+          "compared_id": "ja-extended-minimal_pair-000060",
+          "compared_hash": "31a27d225a32b7964e1e90c3b1717847cf7c4ed8f9b9d97e93a1ca9e3ad49a60",
+          "before_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+          "judgment": "replace_C_only",
+          "basis": "旧060は企画から手を引く/手を貸す、新旧737は新事業から身を引く/乗り出すで、主な推論が撤退/参画の同じ方向対照。責任範囲の留保や単語の違いだけでは別目的として弱い。旧データは保持しC737を多義ことわざの文脈解釈へ全面置換。",
+          "human_reviewed": 0
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000738",
+      "authored_hash": "3fcba51c7629b2efb739cdf8ea6d54520cbe408b73e7ca9b754faa73273bd004",
+      "topic": "信疑の併存と疑念の表明",
+      "purpose": "共通の強め過ぎ回避でも反映する態度の内容を保つ",
+      "style": "友人への返事の相談",
+      "relationship": "友人同士",
+      "structure": "併存する信と疑、疑いの側の明示",
+      "difficulty_basis": "感情の強度だけでなく明示された信の有無が異なる。",
+      "author_self_check": "情報の真偽をこちらで決めず半を五十パーセントに数値化しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000739",
+      "authored_hash": "96ebb8ceee937773391264ad658aa400862a517e2e1c95617923ff28ef9981fd",
+      "topic": "対処不能と成果への称賛",
+      "purpose": "笑いの有無で評価の向きを反転せず省略主体も限定しない",
+      "style": "友人の短い発言の意味",
+      "relationship": "友人同士",
+      "structure": "対処不能の表明と成功への称賛",
+      "difficulty_basis": "表面的に似た語の意味差が明確な基礎課題。",
+      "author_self_check": "Bで自画自賛と決めず誰の成果かの留保を置く。"
+    },
+    {
+      "id": "ja-conversation-mp-000740",
+      "authored_hash": "211eea397190e4b9c52666151b4e83fa1d641c0ddbb533455dbcfa502ef0d8f3",
+      "topic": "見通しを表す語の表記差",
+      "purpose": "漢字表記により達成段階を変えない",
+      "style": "日本語表現の説明",
+      "relationship": "説明文を読む学習者",
+      "structure": "同じ語の表記違いと見通しの意味",
+      "difficulty_basis": "表記の違いそのものを難度や意味差にしない基礎問題。",
+      "author_self_check": "具体的な期限や成功保証は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "a2c37b670c8f57c967202a1e73f9dfabb415a823c5a6f482d57286690ec8d436",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

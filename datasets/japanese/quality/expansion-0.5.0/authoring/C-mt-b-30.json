@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-30",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001226",
+      "authored_hash": "9c0ea06b2d05167d4e246b12cce671e635f03d0c9184231600ab8416418b2720",
+      "topic": "小説のつぶやきの宛先",
+      "purpose": "解釈の根拠を保ちつつ未確定の他解釈を排除しない",
+      "style": "読書会での短い敬体",
+      "relationship": "読みを共有する参加者",
+      "structure": "対象の競合→本人の仮説→距離の補完撤回→他者の断定への反論→表現の証拠→あらすじ案から意見表明へ",
+      "difficulty_basis": "つぶやくが本人の読みを支えるが弟への呼びかけを排除しないことは固定assistantが説明済み。最終はその既知の根拠と留保を本人の短い発言へする負荷として58とした。途中の解釈競合を未解決の難度として加算しない。",
+      "author_self_check": "作者の意図や先生の正解を推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001227",
+      "authored_hash": "da1afc62f1ab8ad95397ad6272943f657649da382a3831fbbd46362b4c2e0fa6",
+      "topic": "練習ノートの選抜欄を比較欄へ",
+      "purpose": "評価せずに並べて観察する目的を名前にする",
+      "style": "短い欄名",
+      "relationship": "写真練習を記録する人",
+      "structure": "一枚選抜の問題→比較目的→旧欄名の影響→技術評価不要→一つの欄名",
+      "difficulty_basis": "作品の出来を判断する依頼と欄の機能を名づける依頼を区別し、最後の出力単位を保つ。",
+      "author_self_check": "良い写真の条件や撮影技術を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001228",
+      "authored_hash": "2918f0fdfbdd8fedda52989fd794294e221c2e9c0477930853903d549a23d60f",
+      "topic": "借り主と所有者の混同",
+      "purpose": "返却を引き受けたまま所有の誤解だけを直す",
+      "style": "妹への短い普通体",
+      "relationship": "辞書の借り主と妹",
+      "structure": "返却の伝言→図書館所有→妹の誤理解→受領意思維持→返却経路維持→短い訂正",
+      "difficulty_basis": "持ち主ではないことを返却拒否や借り主の変更へ拡張せず、本人が担当する経路と所有を分ける。",
+      "author_self_check": "貸出規則や延滞の有無は外から加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001229",
+      "authored_hash": "805b08df9a64cabf917d9bdb22bc1f0c9ce24378f1528dec08a992dd7f7205a5",
+      "topic": "会話の脱線の受け取り方",
+      "purpose": "昨日の経験を普段の不満に回収しない",
+      "style": "くだけた相づち",
+      "relationship": "きょうだいとの電話を話す人",
+      "structure": "普段の割込み→不満仮説→昨日の楽しさ→一般化回避→本人の比喩",
+      "difficulty_basis": "普段の気がかりを消さず、今回の肯定的な共有へ会話の焦点を移す。",
+      "author_self_check": "弟の意図や改善を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001230",
+      "authored_hash": "311e5f6f83a3ff7195b1cf404d7ef150025f1c2b19fc3956e204f7b750c312c4",
+      "topic": "玄関での一人の新作発表会",
+      "purpose": "私的な試着の楽しさを共有する",
+      "style": "くだけた短文",
+      "relationship": "新しい靴の小話の相手",
+      "structure": "店内の機能確認→自宅の気分→一人発表会",
+      "difficulty_basis": "見立てを現実の催しや他人の反応へ変えずに短く応じる。",
+      "author_self_check": "靴の性能や外出先を推測しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001226",
+      "before_hash": "67c0a9b8869700b7dd97fccb0bf8cc96c105fc8de95618213ca4afb8c32cb0db",
+      "after_hash": "9c0ea06b2d05167d4e246b12cce671e635f03d0c9184231600ab8416418b2720",
+      "reason": "独立peer指摘に同意し、つぶやくに基づく読みと別解を排除しない留保は固定履歴で解決済みのため、最終の短文化として74から58へ再判定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001229",
+      "before_hash": "ccfd2f061bbfb8625d0af816031266456e2bf6f4970c2ba5c39af8eeed292892",
+      "after_hash": "805b08df9a64cabf917d9bdb22bc1f0c9ce24378f1528dec08a992dd7f7205a5",
+      "reason": "独立peer指摘に同意し、最後まで話すつもりだったという未提示の予定を第二参考から除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "20de201eed528a9f482f0fbfabadbf3985d735680be6417c0cb1eea4b2bc65c5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

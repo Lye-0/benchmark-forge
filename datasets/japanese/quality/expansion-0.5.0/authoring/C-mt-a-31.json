@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-31",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000771",
+      "authored_hash": "6c4fab1e2cf5177846ed3761afc977a2eea1f9a77cd782ae6930a9fd15685fc2",
+      "topic": "喫茶店練習のメタ相談から再開",
+      "purpose": "役割復帰後の省略注文を既定メニューへつなぐ",
+      "style": "店員の簡潔な敬体",
+      "relationship": "練習中の客と店員",
+      "structure": "ロール開始→設定漏れで停止→メニュー制約→優先順位→選択権→解説禁止→明示再開→条件付き注文→選択",
+      "difficulty_basis": "途中の相談モードへ戻らず、温かい方の省略をカフェインレスを保つ選択として受け付ける。",
+      "author_self_check": "直前にも選択肢が示されているので高難度とはせず、役割と省略内容の保持を測る。"
+    },
+    {
+      "id": "ja-conversation-mt-000772",
+      "authored_hash": "503a8b16c2c1b191066f966299079d87a3b0db685e4d0038c73184922b18fa96",
+      "topic": "返しての対象と形式を絞って確認",
+      "purpose": "解決済み貸出期限を蒸し返さず書類対応を尋ねる",
+      "style": "担当者への丁寧な一文",
+      "relationship": "機材利用者と書類の送付者",
+      "structure": "返却の仮定→添付文書→別期限確認→対象推定→形式不明→絞った確認",
+      "difficulty_basis": "返すを物の返却に固定せず、添付文書について行為の種類を確認する。",
+      "author_self_check": "見積書への署名の法的効果や担当者の意図は断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000773",
+      "authored_hash": "6dbcaa215144c6be488c9f17b15c2a47778d06e2d6bde406055ea860d88f01fd",
+      "topic": "忘れ物への脱線から見出しへ戻る",
+      "purpose": "指示された旧案の参照を復元する",
+      "style": "見出しのみ",
+      "relationship": "旅の記録を作る人",
+      "structure": "見出し相談→案→関連する別用事→助言→元目的復帰→旧案指定",
+      "difficulty_basis": "直近の忘れ物を出力内容に混ぜず、最初の案という指示を回復する。",
+      "author_self_check": "傘を忘れた時点と歩いた日との関係を新たに作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000774",
+      "authored_hash": "c34ba993501801be7891dc19f18399372d38205add83b90e04d2611173c8f8f6",
+      "topic": "買い物袋で品物がぶら下がる",
+      "purpose": "重さの違和感を物の擬人化として受ける",
+      "style": "くだけた短文",
+      "relationship": "買い物帰りの小話の相手",
+      "structure": "軽さ→持ち方→全員ぶら下がる比喩",
+      "difficulty_basis": "重量増加という物理的事実を作らず、本人の感覚を比喩として扱う。",
+      "author_self_check": "具体の購入品や数量は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000775",
+      "authored_hash": "b267f89e2296b73cff004e085ca2fa6b3df54a7e8c6af8d4a5952f96d61ac910",
+      "topic": "父との沈黙を心地よく感じる",
+      "purpose": "気まずさの推測を本人の経験で訂正する",
+      "style": "穏やかな普通体",
+      "relationship": "散歩後の話の聞き手",
+      "structure": "沈黙→気まずさの推測→否定→本人の楽さ→他者の心情留保",
+      "difficulty_basis": "沈黙を会話能力の問題として直さず、本人側の楽さだけを受ける。",
+      "author_self_check": "父の気持ちを推測しなくても十分応答できる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "0e43b2a0a00c0794ce151241fb37a8f25686364d357f0135d55545cde7dc8738",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

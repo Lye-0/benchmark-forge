@@ -1,0 +1,87 @@
+{
+  "batch_id": "C-mt-a-38",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000806",
+      "authored_hash": "5750ea642640efca83b9e8d0694f84a5a24befc6d659c75e07c05e3438d3ca81",
+      "topic": "煮詰まるの語義から実際の進捗確認へ",
+      "purpose": "揺れる用法を訂正する目的にせず必要な状態を聞く",
+      "style": "同僚への一文の敬体",
+      "relationship": "会議に不参加の準備担当者",
+      "structure": "語義→逆方向の文脈→誤用指摘案→進捗目的→確定留保→準備の理由→確認範囲→文案",
+      "difficulty_basis": "先行文脈を一つの意味の確証にせず、最終の業務目的に沿って状態を尋ねる。聞き方の方向は相談済みなので最終文案負荷を評価。",
+      "author_self_check": "一般的語義の学習があるが、相手の実用法を一方的に規範で排除しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000807",
+      "authored_hash": "36b5602f7aa7bd460049a09e7d0338953686f764c0c0b1d7b51ca4d29eda2187",
+      "topic": "むり泣くを成長の喜びとして受ける",
+      "purpose": "強い口語表現を後続の感情で解釈する",
+      "style": "友人への軽い普通体",
+      "relationship": "姪の成長を喜ぶ友人へ",
+      "structure": "悲しみ仮説→後続確認→喜びの明示→写真非提示→返事",
+      "difficulty_basis": "否定形の口語を悲しみと固定せず、本人が補った喜びの文脈へ合わせる。",
+      "author_self_check": "見ていない写真をかわいい表情などと描写しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000808",
+      "authored_hash": "a697f1ff2f00e992b44c311a9a9434fc5f85abc622668ca31e80e43a1f438631",
+      "topic": "読み切れなかった本の読んだ範囲への好意",
+      "purpose": "読了の達成度と部分の感想を分けて受ける",
+      "style": "穏やかな普通体",
+      "relationship": "本を返した人の聞き手",
+      "structure": "途中返却→忙しさ→部分の好意→再借用不要→評価範囲→気持ち保持",
+      "difficulty_basis": "未完了を失敗とする解決相談に変えず、読んだ範囲という限定を保った好意に応じる。",
+      "author_self_check": "未読部分の内容や全作品の品質は知らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000809",
+      "authored_hash": "e80d39a5eef7736fe91c872d8b275d7bbda847336b72a994e11ef5d44e758667",
+      "topic": "謝罪対象を指すそれの範囲",
+      "purpose": "参加の可否と返答義務を分けて指示内容を明示する",
+      "style": "対象だけの短い名詞句",
+      "relationship": "誘いへの返答を遅らせた人",
+      "structure": "参加不可の許容→未返答と期限→不参加への罪悪感は分離→認める対象→それの明示",
+      "difficulty_basis": "それを参加できないことへ戻さず、相手が求めた返答の未実行に限定する。",
+      "author_self_check": "旧配置変更案は793/803と同じ解決手順へ寄りすぎたと自己検出し、対人応答の指示対象へ全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-000810",
+      "authored_hash": "9197dfc73ea38b8075415fb5a079f39e434e7595f752120c688f2d1d423ba485",
+      "topic": "花のお裾分けの少量希望",
+      "purpose": "少量の希望を贈与そのものの拒否にしない",
+      "style": "近所の人への丁寧な返事",
+      "relationship": "花を分けると申し出た近隣の人へ",
+      "structure": "喜びと容量→受領意向→少量で可→細かな指定不要→返事",
+      "difficulty_basis": "受け取りたい意向と量の制限を両立し、本人が求めない選別条件を付けない。",
+      "author_self_check": "花の種類や花瓶の寸法は未知のままでよい。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000809",
+      "before_hash": "e8522b613ffa24f281478784bf041c675771293e90ec6ddee695aee27538d4e2",
+      "after_hash": "e80d39a5eef7736fe91c872d8b275d7bbda847336b72a994e11ef5d44e758667",
+      "reason": "自己点検：位置指定を捨て役割/特徴へ移す旧案が793/803の解決手順に近いため、参加可否と未返答の謝罪対象を区別する指示語へ全欄再著述。",
+      "comparison_ids": [
+        "ja-conversation-mt-000793",
+        "ja-conversation-mt-000803"
+      ],
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000808",
+      "before_hash": "c679dd9e4826f034975367788ac49958c0d38d1afa4577779363cbf875c205e7",
+      "after_hash": "a697f1ff2f00e992b44c311a9a9434fc5f85abc622668ca31e80e43a1f438631",
+      "reason": "独立レビュー：固定assistantの全体評価への条件文が曖昧なため、読んだ範囲の感想として話す許容を明示。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "00e6be206010cf60bc8b5eb14203d27e2674a397b5bb6c4fd05172ea928f2654",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

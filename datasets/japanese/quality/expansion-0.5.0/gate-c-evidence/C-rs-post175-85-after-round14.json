@@ -1,0 +1,908 @@
+{
+  "source_evidence": "reviews/C-rs-post175-85-after-round14.json",
+  "source_evidence_hash": "d5b22bce5f59f2e34201428f827540797b0d0969d42e4e77d09bbe90027b63ad",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "scope": "Fixed85 IDs476–560 after full first pass and second-pass rounds10–14 on32 unique records; repair remains incomplete",
+    "timestamp_utc": "2026-12-04T20:44:20.228371+00:00",
+    "notice": "Length heuristic diagnostic only, ties uniformly averaged; not empirical model scores or calibration. Human reviews 0. Old fixed175 snapshots unchanged.",
+    "before_file": "C-rs-post175-85-surface-before.json",
+    "before_diagnostics": {
+      "longest": {
+        "strict": 0.7588235294117647,
+        "partial": 0.8220588235294117
+      },
+      "shortest": {
+        "strict": 0.38235294117647056,
+        "partial": 0.5338235294117647
+      },
+      "random": {
+        "strict": 0.4323529411764706,
+        "partial": 0.5786764705882353
+      }
+    },
+    "after_diagnostics": {
+      "longest": {
+        "strict": 0.7058823529411761,
+        "partial": 0.7911764705882346
+      },
+      "shortest": {
+        "strict": 0.543137254901961,
+        "partial": 0.654411764705882
+      },
+      "random": {
+        "strict": 0.43235294117647,
+        "partial": 0.5794117647058814
+      }
+    },
+    "first_pass_coverage": 85,
+    "second_pass_coverage": 32,
+    "second_pass_remaining": 53,
+    "changed": 46,
+    "retained": 39,
+    "schema_valid": 85,
+    "authored_hash_matches": 85,
+    "pending_peer_ids": [
+      "ja-conversation-rs-000496",
+      "ja-conversation-rs-000497",
+      "ja-conversation-rs-000498",
+      "ja-conversation-rs-000499",
+      "ja-conversation-rs-000500",
+      "ja-conversation-rs-000501",
+      "ja-conversation-rs-000503",
+      "ja-conversation-rs-000505"
+    ],
+    "records": [
+      {
+        "id": "ja-conversation-rs-000476",
+        "hash": "d71dca13d734b20c2497c46c7a3706abc3e3dec3cc218ef9f8f65b8046e973ba",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000476",
+          "original_record_hash": "d71dca13d734b20c2497c46c7a3706abc3e3dec3cc218ef9f8f65b8046e973ba",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000477",
+        "hash": "6c388355d553607661f6ff8b71055554983cb8b1e2b77eecbb71ba2b4b35e7c3",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000477",
+          "original_record_hash": "6c388355d553607661f6ff8b71055554983cb8b1e2b77eecbb71ba2b4b35e7c3",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000478",
+        "hash": "e3a81c9f49a384416cb54edab2627fa64a342e18f095c0ad7109d3f823373b3b",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000478",
+          "original_record_hash": "e3a81c9f49a384416cb54edab2627fa64a342e18f095c0ad7109d3f823373b3b",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000479",
+        "hash": "341b709f3ccb8717ac9e60f83c6274c380b1d770846f9a6bb6a3c142ca0cf95f",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000479",
+          "original_record_hash": "341b709f3ccb8717ac9e60f83c6274c380b1d770846f9a6bb6a3c142ca0cf95f",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000480",
+        "hash": "9086ae05a7f1d3743e786de506f5ed3418c1e1067e34946bdd5acab6f721453c",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000480",
+          "original_record_hash": "9086ae05a7f1d3743e786de506f5ed3418c1e1067e34946bdd5acab6f721453c",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000481",
+        "hash": "d4965fe5c646a4a4a23736173ac0774a7b763a6e3cb8c812478f407fa4fb6441",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000481",
+          "original_record_hash": "d4965fe5c646a4a4a23736173ac0774a7b763a6e3cb8c812478f407fa4fb6441",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000482",
+        "hash": "1fe8e197084fadc8c13b392a50b664ef3764e054dbe8e063bb1f21c6996ee3e2",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000482",
+          "original_record_hash": "1fe8e197084fadc8c13b392a50b664ef3764e054dbe8e063bb1f21c6996ee3e2",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000483",
+        "hash": "60f21e07b7b3ffcb498d64b0e0566b23578d050f96486117a54e879ffba4efd4",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000483",
+          "original_record_hash": "60f21e07b7b3ffcb498d64b0e0566b23578d050f96486117a54e879ffba4efd4",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000484",
+        "hash": "04c2edcee24815b2d838e3a7d3ecc594e5c310fce929c9cfe8e438d3c50e631e",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000484",
+          "original_record_hash": "04c2edcee24815b2d838e3a7d3ecc594e5c310fce929c9cfe8e438d3c50e631e",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000485",
+        "hash": "fcee5a0ef649dc42d0961ec8bc8e571d7901522549cd5c94b7a96fe82e7da762",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000485",
+          "original_record_hash": "fcee5a0ef649dc42d0961ec8bc8e571d7901522549cd5c94b7a96fe82e7da762",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000486",
+        "hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000486",
+          "original_record_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000487",
+        "hash": "942cac3bf6c5d219d86089733da53150b2a98fb0b771d93c459b8bffb00c2fbb",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000487",
+          "original_record_hash": "942cac3bf6c5d219d86089733da53150b2a98fb0b771d93c459b8bffb00c2fbb",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000488",
+        "hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000488",
+          "original_record_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000489",
+        "hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000489",
+          "original_record_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000490",
+        "hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000490",
+          "original_record_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000491",
+        "hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000491",
+          "original_record_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000492",
+        "hash": "c9198de516ba57cbf4643cd9feed79e69b1b7d0f0f3a9130fc0e8ce584ef80a7",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000492",
+          "original_record_hash": "c9198de516ba57cbf4643cd9feed79e69b1b7d0f0f3a9130fc0e8ce584ef80a7",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000493",
+        "hash": "004f3c79b86859d1f4fa075a66a469f89b374a6cbcbcf90f35f56d384b4a8a20",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000493",
+          "original_record_hash": "004f3c79b86859d1f4fa075a66a469f89b374a6cbcbcf90f35f56d384b4a8a20",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000494",
+        "hash": "a38b587bb3268318fcf59d65160ba774a70299e49fb4ac792772566999164312",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000494",
+          "original_record_hash": "a38b587bb3268318fcf59d65160ba774a70299e49fb4ac792772566999164312",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000495",
+        "hash": "ad913c20f5c9e9ffd9ad55c9ce8e9c88f43e723ce76e32e292bd04d1e8f42058",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000495",
+          "original_record_hash": "ad913c20f5c9e9ffd9ad55c9ce8e9c88f43e723ce76e32e292bd04d1e8f42058",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000496",
+        "hash": "39e4217ba651f1bc00ca86e22a91b015ee5ba7d844f0fd6774f92e90b2d33aa7",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000496",
+          "original_record_hash": "39e4217ba651f1bc00ca86e22a91b015ee5ba7d844f0fd6774f92e90b2d33aa7",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000497",
+        "hash": "f4e179d00b6992d966423a6b4bcb6c9f1677a1438f332a481007b4aa290ed06c",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000497",
+          "original_record_hash": "f4e179d00b6992d966423a6b4bcb6c9f1677a1438f332a481007b4aa290ed06c",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000498",
+        "hash": "3c4eda8319d2747842abc29bacf192aa5b340c7d36273942a0b2abc95b221897",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000498",
+          "original_record_hash": "3c4eda8319d2747842abc29bacf192aa5b340c7d36273942a0b2abc95b221897",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000499",
+        "hash": "5412cd5020f53a88be912a41a0348908280b2be67cd9c85cd9eb645aa0081737",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000499",
+          "original_record_hash": "5412cd5020f53a88be912a41a0348908280b2be67cd9c85cd9eb645aa0081737",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000500",
+        "hash": "1ff9bbfbe7ae3d2ae63520f1760de61b1295f9a182d11e33d6188ac4a32a7db8",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000500",
+          "original_record_hash": "1ff9bbfbe7ae3d2ae63520f1760de61b1295f9a182d11e33d6188ac4a32a7db8",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000501",
+        "hash": "7c0d9095dcc0c1caeed8ad42160ca43b4b919e3c72b9589991c726724c68a7f6",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000501",
+          "original_record_hash": "7c0d9095dcc0c1caeed8ad42160ca43b4b919e3c72b9589991c726724c68a7f6",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000502",
+        "hash": "2b71677b8edf1e7a9a3462a0c99e771b39a4eee942b3d1561c7bac633a8b5ea0",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000502",
+          "original_record_hash": "2b71677b8edf1e7a9a3462a0c99e771b39a4eee942b3d1561c7bac633a8b5ea0",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000503",
+        "hash": "49dd24de968b7990e8eeb99a445bd9366b999df9f07d3c09838c83e91469eb6e",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000503",
+          "original_record_hash": "49dd24de968b7990e8eeb99a445bd9366b999df9f07d3c09838c83e91469eb6e",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000504",
+        "hash": "976bae2b41d35cd804dc015298c4bf4d37b2eb51dc73fba90bd6359b9ab7816e",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000504",
+          "original_record_hash": "976bae2b41d35cd804dc015298c4bf4d37b2eb51dc73fba90bd6359b9ab7816e",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000505",
+        "hash": "5724a173427d2172a1b2d86bf4d006bf39ed30b282e896708883df3177ea7f04",
+        "current_peer_accept": false,
+        "record": {
+          "problem_id": "ja-conversation-rs-000505",
+          "original_record_hash": "5724a173427d2172a1b2d86bf4d006bf39ed30b282e896708883df3177ea7f04",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000506",
+        "hash": "d6b8a5b7e320b92e4ad46f80f2f68ca552ccf18121939199234870f3cb7a2b5e",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000506",
+          "original_record_hash": "d6b8a5b7e320b92e4ad46f80f2f68ca552ccf18121939199234870f3cb7a2b5e",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000507",
+        "hash": "ab603e8db0fcba11ccbc91be938312e6dfc7a2be40b7ca0c5669acb9fe3e8407",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000507",
+          "original_record_hash": "ab603e8db0fcba11ccbc91be938312e6dfc7a2be40b7ca0c5669acb9fe3e8407",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000508",
+        "hash": "883655fdb8f3cb3af3dc183ce82439eb4741cbbe72034731b148646ec9b74ad6",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000508",
+          "original_record_hash": "883655fdb8f3cb3af3dc183ce82439eb4741cbbe72034731b148646ec9b74ad6",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000509",
+        "hash": "c299400ffb2cfefb9dc285613bceceefa94e25d6712a76acc415f4aa54a86f34",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000509",
+          "original_record_hash": "c299400ffb2cfefb9dc285613bceceefa94e25d6712a76acc415f4aa54a86f34",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000510",
+        "hash": "ba90dd26d56ece66216fe07b3e2ca1abbdc9b3aa79a392fecfba286e6e14aeb9",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000510",
+          "original_record_hash": "ba90dd26d56ece66216fe07b3e2ca1abbdc9b3aa79a392fecfba286e6e14aeb9",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000511",
+        "hash": "7f28fba1833089498a34c987b2fa7c05a6a7da21ef77518f3b86927ffaea6b5a",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000511",
+          "original_record_hash": "7f28fba1833089498a34c987b2fa7c05a6a7da21ef77518f3b86927ffaea6b5a",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000512",
+        "hash": "13abc56ce72f87d3712185b34a2aa1d938cba3f23461db3f463e205e2a5054c9",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000512",
+          "original_record_hash": "13abc56ce72f87d3712185b34a2aa1d938cba3f23461db3f463e205e2a5054c9",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000513",
+        "hash": "82f122d37ae8c41d23b37ead21d7e1d07d454de128b0325b7a20e047fd2dcb57",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000513",
+          "original_record_hash": "82f122d37ae8c41d23b37ead21d7e1d07d454de128b0325b7a20e047fd2dcb57",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000514",
+        "hash": "c98f2fef47a8d3990e6d06be4bab98b61fe0b80a0be8a567a16d5a4d2470fb24",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000514",
+          "original_record_hash": "c98f2fef47a8d3990e6d06be4bab98b61fe0b80a0be8a567a16d5a4d2470fb24",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000515",
+        "hash": "87c432238524738fadc30f2356a35d9e7e556f0f79e6865af53f0c1056913f99",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000515",
+          "original_record_hash": "87c432238524738fadc30f2356a35d9e7e556f0f79e6865af53f0c1056913f99",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000516",
+        "hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000516",
+          "original_record_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000517",
+        "hash": "fb4ad91bbb1c2b9ea6285ac24af796b78fd06dc38c09ce51028e324cd7663c1a",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000517",
+          "original_record_hash": "fb4ad91bbb1c2b9ea6285ac24af796b78fd06dc38c09ce51028e324cd7663c1a",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000518",
+        "hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000518",
+          "original_record_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000519",
+        "hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000519",
+          "original_record_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000520",
+        "hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000520",
+          "original_record_hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000521",
+        "hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000521",
+          "original_record_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000522",
+        "hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000522",
+          "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000523",
+        "hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000523",
+          "original_record_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000524",
+        "hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000524",
+          "original_record_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000525",
+        "hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000525",
+          "original_record_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000526",
+        "hash": "57a30c5b19a4e98dc6755271d61a6092e6f4a100a8512f09d6bae6f36cfa4dd7",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000526",
+          "original_record_hash": "57a30c5b19a4e98dc6755271d61a6092e6f4a100a8512f09d6bae6f36cfa4dd7",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000527",
+        "hash": "8121867c0d9f47f2ae2bd43286931530115ff9f841f83fb4d3806b5d3b7a30ae",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000527",
+          "original_record_hash": "8121867c0d9f47f2ae2bd43286931530115ff9f841f83fb4d3806b5d3b7a30ae",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000528",
+        "hash": "93731c306c78b05da9849be58ed1b9ae611e629a07d2a919d10e44f71ad28fbb",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000528",
+          "original_record_hash": "93731c306c78b05da9849be58ed1b9ae611e629a07d2a919d10e44f71ad28fbb",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000529",
+        "hash": "36a68f3703139b2aa64d5561ec25d30d4d70ae4ee03b01de639111fb5e77764b",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000529",
+          "original_record_hash": "36a68f3703139b2aa64d5561ec25d30d4d70ae4ee03b01de639111fb5e77764b",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000530",
+        "hash": "f7264cf4d43904f90ac5716fbb5d1dbff9a3721e89dc1b180ab1e36e35dc5b08",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000530",
+          "original_record_hash": "f7264cf4d43904f90ac5716fbb5d1dbff9a3721e89dc1b180ab1e36e35dc5b08",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000531",
+        "hash": "8b65b3b9ddc30572d752a4146040bb5e20f8d974afe0ee52bf76a003fa61a457",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000531",
+          "original_record_hash": "8b65b3b9ddc30572d752a4146040bb5e20f8d974afe0ee52bf76a003fa61a457",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000532",
+        "hash": "6e2575ba493dd9b2bbbaaf0802205d99acdc8432458847b02426a9a19ce396c4",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000532",
+          "original_record_hash": "6e2575ba493dd9b2bbbaaf0802205d99acdc8432458847b02426a9a19ce396c4",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000533",
+        "hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000533",
+          "original_record_hash": "5eb9d31a69fc35a7870b3c02b481d99fc80cfb3c75070f0e321aef019ed8f856",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000534",
+        "hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000534",
+          "original_record_hash": "c76c2792a4dfaf83f6d10ac5c509b76f255a1de04b77e9baafad3737ca554aa8",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000535",
+        "hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000535",
+          "original_record_hash": "6665a87107961253d8e8a2fd5db6f4c3a5bb3691754fae0755f8837f196dffdc",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000536",
+        "hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000536",
+          "original_record_hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000537",
+        "hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000537",
+          "original_record_hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000538",
+        "hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000538",
+          "original_record_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000539",
+        "hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000539",
+          "original_record_hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000540",
+        "hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000540",
+          "original_record_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000541",
+        "hash": "8ff3bf299bd80bf8ce6221bf3a9a8104400b60d04d80b07d9d30d3cd9a1d1a73",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000541",
+          "original_record_hash": "8ff3bf299bd80bf8ce6221bf3a9a8104400b60d04d80b07d9d30d3cd9a1d1a73",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000542",
+        "hash": "76ae7b1a1b066a2fdf33a227572eabf4362cc50942d84a732a717b09f5404ef5",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000542",
+          "original_record_hash": "76ae7b1a1b066a2fdf33a227572eabf4362cc50942d84a732a717b09f5404ef5",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000543",
+        "hash": "165d3864ced8b9feb79b96253e4a165f8451d35e57a32bd21e0e3bc935d1e52c",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000543",
+          "original_record_hash": "165d3864ced8b9feb79b96253e4a165f8451d35e57a32bd21e0e3bc935d1e52c",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000544",
+        "hash": "945d87215e6198a77ddc22fa6cf154707f8e0f41fa156f15012ce8f5a2cb1872",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000544",
+          "original_record_hash": "945d87215e6198a77ddc22fa6cf154707f8e0f41fa156f15012ce8f5a2cb1872",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000545",
+        "hash": "24373ed164c0e09602bf7e88c7ab7e665e671a448990312022a59add5ca06402",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000545",
+          "original_record_hash": "24373ed164c0e09602bf7e88c7ab7e665e671a448990312022a59add5ca06402",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000546",
+        "hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000546",
+          "original_record_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000547",
+        "hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000547",
+          "original_record_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000548",
+        "hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000548",
+          "original_record_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000549",
+        "hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000549",
+          "original_record_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000550",
+        "hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000550",
+          "original_record_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000551",
+        "hash": "c7196e78c04cb1389034af5eb3c82bcc57e950b857e72f23da6970a8d20f4b3c",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000551",
+          "original_record_hash": "c7196e78c04cb1389034af5eb3c82bcc57e950b857e72f23da6970a8d20f4b3c",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000552",
+        "hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000552",
+          "original_record_hash": "48cf797cac806a25db646b42151224d422ee96c76012e3e3f4f531c06ff66513",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000553",
+        "hash": "c87ad069a17a33bdcc41f8b19a4ac6dece9598e64a0d16fd5cd7a7d0c3823cd3",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000553",
+          "original_record_hash": "c87ad069a17a33bdcc41f8b19a4ac6dece9598e64a0d16fd5cd7a7d0c3823cd3",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000554",
+        "hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000554",
+          "original_record_hash": "c7429633cf5553ea44a80f7d1630529ec367cdf099218392b086d5723d6906bc",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000555",
+        "hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000555",
+          "original_record_hash": "4a1c12802d0dc8175361c81cac4f4879e1b63bb6f01fed73b73f1a80ea7fba69",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000556",
+        "hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000556",
+          "original_record_hash": "1eb6734aea03332c7d1bdf807370d85c308c82a7e1368f83c8e169cf3121556a",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000557",
+        "hash": "23050d82a5cf208527fe275f9de2c39819ce12e4db244a43eacf71855c35047b",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000557",
+          "original_record_hash": "23050d82a5cf208527fe275f9de2c39819ce12e4db244a43eacf71855c35047b",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000558",
+        "hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000558",
+          "original_record_hash": "e423ec95a02f345d376205f5ec6b17ad6782c38f9f80fce69c744c8e0351bbc1",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000559",
+        "hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000559",
+          "original_record_hash": "0576b6040be1484d849978c2b7a9bc1a07e1ac8585ba5889d3f9352e7a6a027b",
+          "historical_payload_omitted": true
+        }
+      },
+      {
+        "id": "ja-conversation-rs-000560",
+        "hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+        "current_peer_accept": true,
+        "record": {
+          "problem_id": "ja-conversation-rs-000560",
+          "original_record_hash": "b49db3ec5e3d237b4669d6784f7a6e912f53ebf6f599277da1dc8200b2fdd74f",
+          "historical_payload_omitted": true
+        }
+      }
+    ]
+  }
+}

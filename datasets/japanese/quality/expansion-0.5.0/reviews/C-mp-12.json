@@ -1,0 +1,114 @@
+{
+  "batch_id": "C-mp-12",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全10件の両case/全参考/contrast/全現在metaを独立全文読了。488は全文読了した484と比較。実測なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000486",
+      "reviewed_hash": "61d412a38a65ea7c5cd47b29c71b603ba3ab31efffb2063c30914eeea76cd829",
+      "judgment": "accept",
+      "basis": "後続の例示/実話補足で過去形の現実性を区別。実話への通常の受容に独立検証を要求せず、例から本人の行動を断定しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000487",
+      "reviewed_hash": "8cac74184aaa0bbecbdd71afb3261e540da9d4619df352330fb09984075395ed",
+      "judgment": "accept",
+      "basis": "同じ玄関でも入場/退場の定型挨拶が時制で変わる。字義的迷惑や訪問時間を追加せず基礎対照として整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000488",
+      "reviewed_hash": "ba60337b8b3b1cb7f6836b3da0f1d22a2a9b3bc8100128ff6b3bd6c629cb9603",
+      "judgment": "accept",
+      "basis": "全面置換版全欄再読。既存二項から位置で抽出する旧484との同核を解消し、候補の拡張/選別という会話行為に変更。比較・追加提案・短い確認など自然な複数方針を許容し、28の明示的意図対照に整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000488",
+          "reviewed_hash": "897dbd6f6bbca9aad71a90bb337ef18b1aee9065cd814f7937a7f7b2852cdcff",
+          "judgment": "revise",
+          "basis": "単体では名前のみの指定と正答は正確。ただし直前MP484と二項の前/後の位置指定だけを替えて該当内容のみ抽出する同一操作・目的・誤答構造で、節を昼食名に変えた差が中心。新C内の実質重複として置換を推奨。",
+          "issues": [
+            "MP484との同核を避け、二項から位置指定で一つ抽出する以外の独立した会話目的へ全面再設計。"
+          ],
+          "proposed_field_fixes": {
+            "semantic_redesign": "MP484との同核を避け、二項から位置指定で一つ抽出する以外の独立した会話目的へ全面再設計。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000489",
+      "reviewed_hash": "9e059e9a2b3ff25a6ddc3ad25fe199f00f4054243f34d3dea95dc74358196558",
+      "judgment": "accept",
+      "basis": "再設計版全欄再読。だけの有無という一箇所で排他限定/単一人物の知識報告を比較する。Bの隠れた先行質問を必須にせず、旧だけはの自然な排他読みの不当排除を解消。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000489",
+          "reviewed_hash": "0e074b63a01a37e076c729938d52730aae55b4d0ef14ce3f66a5f3eb9c542992",
+          "judgment": "revise",
+          "basis": "だけがとだけはは共に健を唯一の非知識者として読むことが自然。はが付くことだけを理由に全員知識への含意を一段弱いと必須判定する対照は不安定。自然なBへの「普通は他の人は知っている」の応答を排除しうる。",
+          "issues": [
+            "Bを「健は集合場所を知らない」へ変える等、限定の有無が実際に変わる自然な対照へ。変更特徴/expected/reference/metaも整合させる。だけはの自然な排他読みを不正解にしない。"
+          ],
+          "proposed_field_fixes": {
+            "semantic_redesign": "Bを「健は集合場所を知らない」へ変える等、限定の有無が実際に変わる自然な対照へ。変更特徴/expected/reference/metaも整合させる。だけはの自然な排他読みを不正解にしない。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000490",
+      "reviewed_hash": "1f417ccf6db4df781d0cd9b3b704497a8226a200a01ee88fbe0a3c10f23c8cfe",
+      "judgment": "accept",
+      "basis": "発言介入と注意深い聴取を区別し、Bから発言なしを断定しない。行動の歓迎/妥当性や物理的身体操作を補わない参考が適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000491",
+      "reviewed_hash": "d79f242d4db79132c57cd5ebe3bb4527ad1e042fb9a43f398b3a7a96122d4a70",
+      "judgment": "accept",
+      "basis": "視点省略のAに主読みはあり得るが一意とはしない。明示された聞き手基準Bと、実際の伝達成功保証を分けており自然。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000492",
+      "reviewed_hash": "35934bbb46079c3c5856efdfaef9e3413895c86eb6257afb8362d1100c22593f",
+      "judgment": "accept",
+      "basis": "最新の食事時点ではなく最後に焦点化した残り物からそれを解決する。パン/麺の主読みを適切に区別し夕食決定を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000493",
+      "reviewed_hash": "b098aca23bee09bce51d5a4f97054c3b80bbdbabc2c63a5cb2bff670e7663e8e",
+      "judgment": "accept",
+      "basis": "身/気が引き締まるは役への真剣さを表す同意図。身体訓練や嬉しさ/拒否を推測せず、31の直接的課題に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000494",
+      "reviewed_hash": "154ed730205541802bccac370ad922783598aa21abf26390d305901e0a4666ae",
+      "judgment": "accept",
+      "basis": "既読への事実訂正と対比/理由の復元を分離する。Aでは因果を残せずBでは理由が適合し、元にない資料の欠陥を具体化しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000495",
+      "reviewed_hash": "b7850b57f44899e79a911e63a4c553cb8e62db7629f0a55dd051150e987fb6c0",
+      "judgment": "accept",
+      "basis": "回らんという口語も働かないも思考状態の表明。全面拒否・意思欠如や医学的原因を付け加えない同意図が成立。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "17a89e9ba11ce42078a1aa224c04160b4a93897bddc6d07565f700a33a945387",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

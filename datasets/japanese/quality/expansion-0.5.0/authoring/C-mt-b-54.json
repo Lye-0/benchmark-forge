@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-54",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001356",
+      "authored_hash": "f83d29b0fe62d81491b463f33d1be1212a5b902afcf97e491a28cba90665ee99",
+      "topic": "作者設定と鑑賞者の読みの受容",
+      "purpose": "受け入れた解釈を元の制作意図へ逆輸入しない",
+      "style": "私用記録の二文程度",
+      "relationship": "展示の会話を記録した人",
+      "structure": "三者役割→題名時点→聞き手の夜解釈→記録の混同→作者の受容→時刻未指定→要約目的→非評価→記録",
+      "difficulty_basis": "作者の時刻未指定、春の夜の読み、作者の受容は終盤で既に整理済み。最終はこの区別を非評価的な二文にまとめる負荷であり、人物数や履歴の長さを難度へ加算しない。",
+      "author_self_check": "夜と読む鑑賞を一般に誤答扱いしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001357",
+      "authored_hash": "1822a5c26c051566cada58b41ec718af6a17bc8e7966cbf9404ebc2ffc18cc85",
+      "topic": "せんでええの範囲を後続で受ける",
+      "purpose": "方言の強さを怒りと決めず依頼範囲へ合わせる",
+      "style": "友人への短い普通体",
+      "relationship": "手伝いを申し出た人",
+      "structure": "方言の不安→後続の歓迎→普段の言い方→限定受諾→一言",
+      "difficulty_basis": "方言そのものを失礼と評価せず、後続が示す必要範囲だけを引き受ける。",
+      "author_self_check": "相手の出身地や感情を断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001358",
+      "authored_hash": "6b44601c7d6a6ba81fd9436c4a8d8dfd828c2b8f514b9fab11af91e398904ca9",
+      "topic": "服の袖から出る次の片付け",
+      "purpose": "入れ子の作業を小さな驚きとして受ける",
+      "style": "気軽な普通体",
+      "relationship": "着替え後の小話の相手",
+      "structure": "一着の片付け→内側の袖→追加作業の発見",
+      "difficulty_basis": "物理的に入っていた衣服を別人の物や洗濯済みの状態へ変えない。",
+      "author_self_check": "実際の服の材質やサイズは不明。"
+    },
+    {
+      "id": "ja-conversation-mt-001359",
+      "authored_hash": "50a7cc831b285a144e1b1ea7a54944e8cd25a9d970b65562c4781fae2f7df258",
+      "topic": "乗り遅れたの理由を乗り場違いへ訂正",
+      "purpose": "乗れなかった結果から遅刻原因を補わない",
+      "style": "友人への短い普通体",
+      "relationship": "移動中の連絡を直す人",
+      "structure": "初期表現→場所の誤り→運行伝聞→到着未知→責任論なし→訂正文",
+      "difficulty_basis": "結果と原因、本人観察と伝聞、今後の到着を分け、修正範囲だけを短く伝える。",
+      "author_self_check": "実在の時刻表や運行情報は参照しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001360",
+      "authored_hash": "aa0b891a965ffe95d3c1960f2d24c10a4a2216085a1bba4ce87688555d858f12",
+      "topic": "遅くまで大丈夫への返事と自分の帰宅理由",
+      "purpose": "相手の含意を断定せず自分の判断として帰る",
+      "style": "友人への短い普通体",
+      "relationship": "外で話していた人",
+      "structure": "帰れの仮説→交通文脈→外の場所→自分の都合→謝意と帰宅",
+      "difficulty_basis": "質問の含意を一つに決めるのでなく、本人が選んだ返事の目的へ限定する。",
+      "author_self_check": "友人の心配は内心断定でなく本人が希望する礼の表現として扱う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001356",
+      "before_hash": "3a27a8404d9a7091be610ca4ede311d2ef19cb15b21ebdde71f20c861be17fb1",
+      "after_hash": "f83d29b0fe62d81491b463f33d1be1212a5b902afcf97e491a28cba90665ee99",
+      "reason": "peer指摘により解決済みの作者設定と鑑賞者の読みの二文化という最終負荷へ71から60に修正。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a96b1609ae2697a0d9325baeba7b21af0aefb632786ccd8e6921986bd685cf30",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

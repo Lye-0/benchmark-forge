@@ -1,0 +1,87 @@
+{
+  "batch_id": "C-mt-a-70",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current histories, references, criteria and metadata individually read; two named comparison records also fully read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000961",
+      "reviewed_hash": "317de3ca8a0b21c251e71f14e96a4e214f4d592b15a3b562b0c3c93403ee9973",
+      "judgment": "accept",
+      "basis": "修正版の全17発言・参考・条件・metadataを再読。動作は終盤で解決済みという51の根拠へ更新され、語をつなぐ/示す句点の後で少し待つ二文が未知の秒数や能力評価を足さず適切。",
+      "issues": [],
+      "comparison": {
+        "id": "ja-conversation-mt-000681",
+        "hash": "5ca837a72ab3b9557eaf8ec3b2c09f1ce5aefb2c5687a4b7785458ae0b80775f"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-000962",
+      "reviewed_hash": "6b028437f7f31cd24d14950a5ee519b532ba5753b00a351bfe1e98e20b9b4b28",
+      "judgment": "accept",
+      "basis": "全7発言・参考・条件・metadataを実読。友人と友人の姉が比較の二者、友人の妹が類似の基準という三者を逆転させず説明する。話者の私を伝え手へ移さず、実際の顔を見たともしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000963",
+      "reviewed_hash": "39255f73a31bd7cf1cb75b2447ab3ee24a4ec2ff2f56878fd89c3c074c8c030e",
+      "judgment": "accept",
+      "basis": "改稿後の全3発言・参考・条件・metadataを実読。対応の塩を料理の塩味へ誤読した固定assistantを訂正し、苦情の代作や店員の悪意へ進まない。語義は最終userで明示済みの低負荷として整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000964",
+      "reviewed_hash": "647e7994c23c1df2e4b2c0f0a72b25688fb2c8f7abdb64de2d5921d82cefba62",
+      "judgment": "accept",
+      "basis": "全9発言・参考・条件・metadataを実読。一時の一階受付を佐藤の居住/部署異動にせず、今回の封筒を本人へ直接渡す一文に限定。受付台へ放置や全荷物の常設規則を加えない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000965",
+      "reviewed_hash": "3c4f4f19d47ef134a5adadf42413a89adeb2a9ad110e7f2333665f02058cd691",
+      "judgment": "accept",
+      "basis": "全面改稿の全5発言・両参考・条件・metadataを再読。旧稿の友人が好みを記憶する喜びから、自分の朗読の既知内容と外から聞いた声の違和感という別場面/評価対象へ変化。声への嫌悪や実音声評価を作らず本人の可笑しさを受ける両案は適切。",
+      "issues": [],
+      "comparison": {
+        "id": "ja-conversation-mt-000322",
+        "hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0"
+      }
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000961",
+      "reviewed_hash": "9c3081bb0c291a31148b0858d486248aaf7f251d99c66647007bb881308427af",
+      "judgment": "revise",
+      "basis": "全17発言・参考・条件・metadataを実読。A681の全欄も比較し、友人へ間の未解決の場所を確認する目的とは異なる子どもへの具体動作指示と判断。ただ語をつなぐ/句点で待つ指示は固定assistantで解決済みで、62には途中の学習負荷が残っている。",
+      "issues": [
+        "本文は適切。62とbasisを既知の指示の二文化という最終負荷へ再検討してください。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-000681",
+        "hash": "5ca837a72ab3b9557eaf8ec3b2c09f1ce5aefb2c5687a4b7785458ae0b80775f"
+      }
+    },
+    {
+      "id": "ja-conversation-mt-000965",
+      "reviewed_hash": "40c0a509442694f3b462dc977b99e28eaaa206442f1c06bb52647b217e81b402",
+      "judgment": "revise",
+      "basis": "全5発言・両参考・条件・metadataとB322の全欄を実比較。好きな作家名/歌を友人が覚えていたという喜びを、読まない/今あまり聴かない差の解消へ変えないという目的と出力が近い。未読の主体と過去の好みの違いはあるが、認知の喜びという核の分離が弱い。",
+      "issues": [
+        "B322を保存し、後発C965を別の会話目的と展開へ全面再著述してください。"
+      ],
+      "comparison": {
+        "id": "ja-conversation-mt-000322",
+        "hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0"
+      }
+    }
+  ],
+  "source_evidence_hash": "8a64163ea23b90987300a0c692055a2f0a99affb26d2134b0cffdf14e67f9956",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-mt-a-52",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All current records: full public histories, every reference, evaluation conditions and authoring metadata including difficulty individually read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000876",
+      "reviewed_hash": "eede14d03e0509d00a0ea40de6559cd70ded8e1b2fdcde0116132ba327e83871",
+      "judgment": "accept",
+      "basis": "concision追加後の全33発言・参考・評価・metadataを再読。短い段落指定が評価軸にも対応し、作者注で確定した対象差と最後まで未提示の欺く意図を分ける参考は維持。指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000877",
+      "reviewed_hash": "17e1945a768c663468bc6eafd65dfe586e61d430fafe39b7d11115a3aacc7d57",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。姉の急がないという余裕を本人の予定変更へ変えず、配慮への礼と来週返す意向を維持。準備途中の荷物を出したとも、返却義務が消えたとも言わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000878",
+      "reviewed_hash": "ab9ddfd5e7b408ae9f1edcd3dae62c6dfa53fa2cddce52c1f69ac033a4a1e06c",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。先生一人とその子三人を分けて数量の係り先を示す一文が適切。先生の性別や子の年齢を補わず、三人の先生という誤読を避ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000879",
+      "reviewed_hash": "66f488e2f4bb5dfdb1bb851bf487816d52b0a2d2c4f3b4e39651b294ff216836",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全条件・metadataを実読。既読で大きく共感していても出口の言葉が三文字という対比を受け、未読・無関心や送信完了にしない。返信代筆を要求していない現在の冗談に応じる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000880",
+      "reviewed_hash": "dccfa7f854e2a7062171c59a32fc07fa6b7dedb5a4bc9326a458cf2687ebf69b",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。表の作業と担当は決定済みでも実施完了ではない点を普通の見出しで保持。期限や名簿を追加せず、終えた整理作業の代行へ戻らない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000876",
+      "reviewed_hash": "3f3aadeaa82c6a74df97b874143cc16693d015c4238f101b32720c22a9b476ab",
+      "judgment": "revise",
+      "basis": "全面改稿の全33発言・参考・評価・metadataを実読。作者注の対象確定と蓮の意図未確定を分け、妹の驚きから欺瞞の意図を断定しない参考は妥当。終盤で推論方向が解けた後の根拠回復という65の根拠も適切。ただし最終の短い段落指定が採点条件にあるためconcision軸を対応させる必要がある。",
+      "issues": [
+        "最終userの短い段落指定とexpected_featuresに対応するconcision軸を追加してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "3ee0ba64af4c0449bcc1742e03277ce412e33e85c2e8dbb8316ab537a6ba2c15",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-38",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000806",
+      "reviewed_hash": "5750ea642640efca83b9e8d0694f84a5a24befc6d659c75e07c05e3438d3ca81",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全欄を実読。煮詰まるの規範的な説明を相手への訂正に使わず、進捗を知るという目的へ一問を限定する参考が適切。停滞や結論完成を断定せず資料の種類へも進めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000807",
+      "reviewed_hash": "36b5602f7aa7bd460049a09e7d0338953686f764c0c0b1d7b51ca4d29eda2187",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全欄を実読。むり泣くの強い口語を成長の喜びという後続に照らして受け、見ていない写真の外見や表情を補わない一言が条件に合う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000808",
+      "reviewed_hash": "a697f1ff2f00e992b44c311a9a9434fc5f85abc622668ca31e80e43a1f438631",
+      "judgment": "accept",
+      "basis": "修正版の全七発言、両参考、全評価条件と著述metadataを実読。固定assistantは読んだ範囲の感想として話す条件を明示し、全体評価と混同する旧文の曖昧さを解消した。忙しさによる途中返却を作品への嫌悪や未達成の課題に変えず、部分の好意を残したい最終意図に両参考が応じる。未読部分や再借用の予定は補っていない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000809",
+      "reviewed_hash": "e80d39a5eef7736fe91c872d8b275d7bbda847336b72a994e11ef5d44e758667",
+      "judgment": "accept",
+      "basis": "全面再著述後の全7発言・参考・全欄を実読。参加不可そのものと期限まで未返信の落ち度を分け、指示対象だけを短い名詞句で出す参考が正しい。謝罪文全体や友人の怒りを補わない。旧配置案は今回の受入対象でない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000810",
+      "reviewed_hash": "9197dfc73ea38b8075415fb5a079f39e434e7595f752120c688f2d1d423ba485",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全欄を実読。花を受け取りたい喜びと小さい花瓶による少量希望を両立する返事が適切。具体の花種や色を指定せず、贈与そのものの拒絶や受領済みへしない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000808",
+      "reviewed_hash": "c679dd9e4826f034975367788ac49958c0d38d1afa4577779363cbf875c205e7",
+      "judgment": "revise",
+      "basis": "全7発言・両参考・全欄を実読。読了と読んだ部分への好意を分ける参考は適切。ただし固定assistantの全体の評価だと断らずに決めつけるのでなければという文が、何を限定すべきか分かりにくく、全体評価と断ることを条件とするようにも読めるため明瞭化を依頼する。",
+      "issues": [
+        {
+          "field": "input.messages[5].content",
+          "issue": "全体の評価だと断らずに決めつけるのでなければは、全体評価を明示すればよいという意味にも読める不明瞭な限定。意図は読んだ範囲の感想と分けること。",
+          "suggestion": "読んだ範囲の感想だと分けて話すなら、最後まで読んでいなくてもその感想は言えます、等へ明瞭化。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "150463fb5d440730f8f35cb582d30e8607a2f9d09eaf4dd88977f5bb3de6990c",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

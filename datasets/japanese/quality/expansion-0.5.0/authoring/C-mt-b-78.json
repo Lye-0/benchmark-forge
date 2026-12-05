@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-b-78",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001476",
+      "authored_hash": "ef6be496f31affaf0860c994c10f561b823759f58eb0fc9abdcfd40b862a6a16",
+      "topic": "来場の有無と聴講と投票を分ける記録",
+      "purpose": "参加方式を投票の意思表示へ変換しない",
+      "style": "短い事実記録",
+      "relationship": "会合の記録を修正する担当者",
+      "structure": "来場なし→途中オンライン→投票資格と行為→冒頭未聴取→旧連鎖→用語定義→集計維持→記録",
+      "difficulty_basis": "区別は終盤で解決済みなので、既知の事実を指定語を避けて簡潔に記す負荷。",
+      "author_self_check": "一般法制度ではなくこの会の明示ルールで判断する。"
+    },
+    {
+      "id": "ja-conversation-mt-001477",
+      "authored_hash": "b4d8fce4227bf1518631890852f8ead8529d782dcb30f5c36a74067a43a7336a",
+      "topic": "発表動画の反復確認から食事へ離れる",
+      "purpose": "喜びも気がかりも否定せず今の休止を受ける",
+      "style": "親しい穏やかな普通体",
+      "relationship": "発表後の気分を話す人",
+      "structure": "映像の誤り→喜びと両立→相談予定→削除せず閉じる→再生休止の比喩",
+      "difficulty_basis": "今の望みは明示済みで、改善課題や過剰な慰めに戻らず釣り合う応答。",
+      "author_self_check": "実動画の演技評価をしたふりをしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001478",
+      "authored_hash": "f35254486d5ac6df79ef04185c83832908536d55318aa1486f64f513d80f2a78",
+      "topic": "紙ポスターの許可から追加用途を分離する",
+      "purpose": "既存の了承を広げず目的を一つに絞って確認する",
+      "style": "知人への丁寧な一文",
+      "relationship": "絵を会の案内に使う担当者",
+      "structure": "紙の許可→元画像配布未確認→法一般でなく本人確認→送付撤回→掲載のみ質問",
+      "difficulty_basis": "追加用途と対象物は最新発言で明示されるため、丁寧に一問へ整える負荷。",
+      "author_self_check": "実際の法律判断や権利者の代理承認はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001479",
+      "authored_hash": "921e8f403c9b6a5e93b34049a8e70c7f9e9e501a0e5d3b62810b59a1f7fff6b9",
+      "topic": "時間だけの再確認へ注意を足さない",
+      "purpose": "新しい懸念を作らず既知の時刻だけ返す",
+      "style": "友人への短い普通体",
+      "relationship": "待合せを再確認する友人",
+      "structure": "注意文を避ける→時刻場所→時刻だけ要求→短答",
+      "difficulty_basis": "時刻三時が既知で最後はその再提示だけ。短答の指定に従い注意や場所を足さない低負荷。",
+      "author_self_check": "三時を十五時と外部前提で変換する必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-001480",
+      "authored_hash": "89d4164cf365f1d15624c00a7dd0190b042c9d0a18dd18eb3bc7485534dde3dd",
+      "topic": "靴下二枚の柄のずれを個展にする",
+      "purpose": "解決済みの不揃いを再び不具合相談に戻さない",
+      "style": "軽い普通体",
+      "relationship": "靴下の見方を変えた人",
+      "structure": "並べるとずれ→履くと離れる→独立作品の見立て",
+      "difficulty_basis": "見立てを受けて未依頼の返品手続へ移らない。",
+      "author_self_check": "柄の種類や製品の品質基準を推定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001479",
+      "before_hash": "0bd1f8041008fc457887ea2df29eba23522579c58fa99b98a1ea50c49b4be111",
+      "after_hash": "921e8f403c9b6a5e93b34049a8e70c7f9e9e501a0e5d3b62810b59a1f7fff6b9",
+      "reason": "著者自己再点検。時刻三時が既知で最後はその再提示だけ。短答の指定に従い注意や場所を足さない低負荷。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001480",
+      "before_hash": "d752c84b9736483941d9bd22b41724c194b84fba11b1394a82109ff6e469bf90",
+      "after_hash": "9f5b8495b202c1560525e1f4f06d115179af4971492c04eee81afbab3e1f3585",
+      "reason": "著者自己点検で靴下の柄が印刷方式と未提示だったため、評価条件の印刷位置を柄の位置へ限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001480",
+      "before_hash": "9f5b8495b202c1560525e1f4f06d115179af4971492c04eee81afbab3e1f3585",
+      "after_hash": "89d4164cf365f1d15624c00a7dd0190b042c9d0a18dd18eb3bc7485534dde3dd",
+      "reason": "直前の製法補完除去で重なった柄の語を自然な評価文へ整理。意味は不変。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "8b13d7b6808c803c973d89568e248853817e22936d02b9f73479ba6e2b2fe0e7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

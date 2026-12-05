@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-47",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000851",
+      "reviewed_hash": "1a71ab6af969e221592e51e9c4c1d936277db24be5a29d3f3fbdb1214f07b424",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全条件・metadataを実読。来客六人と本人で七人、使用可能四脚と弟の最新一脚予定で五脚、不足二脚という最終更新後の計算を追算。短い依頼に現在の不足を反映し、故障椅子や届いた事実は補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000852",
+      "reviewed_hash": "f4f80f5a391ab57f16058831c10664c89b627452d9c33ffe6535ba23f43e75ad",
+      "judgment": "accept",
+      "basis": "全5発言・参考・全条件・metadataを実読。既存リストの項目追加ではなく実際の荷造り開始を促す一行という目的へ合わせ、行先や持ち物を作らない。淡々とした文体も指定どおり。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000853",
+      "reviewed_hash": "f562d4a36ebb2d40b2d82f460413b9e92eecd98ea1a7a99023ebf2640160e3af",
+      "judgment": "accept",
+      "basis": "全7発言・参考・全条件・metadataを実読。私もの共有範囲を疲れという状態に限定し、旅行と夜勤の別原因を混ぜず二人へ同じねぎらいを返す。休み方の助言や新予定は足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000854",
+      "reviewed_hash": "fb26b733f5faafee55ebb2452b2a27c0060f410ff98112570ae69d253f172727",
+      "judgment": "accept",
+      "basis": "参考修正とtopic修正後の全三発言・両参考・全評価・metadataを再読。皿の端を画面端へ置換していた補完は両方から除去され、撮影者の指の写り込みの見立てだけへ限定された。実見や他人の反応も作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000855",
+      "reviewed_hash": "8031801c66e4aa084e563265a3bd9cd26ae9279dc4e7316664a46986778fe066",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全条件・metadataを実読。パン屋の隣へ最近移転してきた時計店という関係を一文にし、パン屋の移転や老舗の年数を補わない。紹介の中心と移動主体を取り違えず店名なしの指定を守る。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000854",
+      "reviewed_hash": "53343b5111957cb99c19a77ab8d802dee391f4e8510338e8e9fc718521e10e97",
+      "judgment": "revise",
+      "basis": "全3発言・両参考・全条件・metadataを実読。本人の写り込みの出席確認という冗談自体は適切だが、第一参考の画面の端は皿の端という公開情報からは決まらない。画面内の位置は未提示。",
+      "issues": [
+        {
+          "field": "evaluation.reference_answers[0]",
+          "issue": "皿の端に指が写ることは示されているが、画面の端の位置とは限らない。",
+          "suggestion": "画面の端にを写真に等へ限定する。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "56a4ac5f08ccf87c9f2c3e688328808ddff402e0a7467c7b5e77eee6395a78b1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

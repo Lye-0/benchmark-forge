@@ -1,0 +1,205 @@
+{
+  "status": "authoring_authorized_after_actual_gate_c_accepted",
+  "phase": "D",
+  "actual_prior_rows": 5000,
+  "new_type_targets": {
+    "single_turn": 2000,
+    "multi_turn": 1500,
+    "minimal_pair": 750,
+    "response_selection": 750
+  },
+  "category_aims": {
+    "single_turn": {
+      "daily_conversation": 341,
+      "intent_understanding": 287,
+      "context_understanding": 108,
+      "emotional_understanding": 256,
+      "politeness": 174,
+      "colloquial_language": 224,
+      "ambiguity": 123,
+      "ellipsis": 141,
+      "pragmatic_understanding": 84,
+      "correction_and_disagreement": 110,
+      "explanation": 15,
+      "idioms_and_figurative_language": 137
+    },
+    "multi_turn": {
+      "daily_conversation": 170,
+      "intent_understanding": 176,
+      "context_understanding": 444,
+      "emotional_understanding": 121,
+      "politeness": 107,
+      "colloquial_language": 85,
+      "ambiguity": 96,
+      "ellipsis": 149,
+      "pragmatic_understanding": 59,
+      "correction_and_disagreement": 83,
+      "explanation": 1,
+      "idioms_and_figurative_language": 9
+    },
+    "minimal_pair": {
+      "daily_conversation": 37,
+      "intent_understanding": 91,
+      "context_understanding": 80,
+      "emotional_understanding": 16,
+      "politeness": 81,
+      "colloquial_language": 68,
+      "ambiguity": 82,
+      "ellipsis": 88,
+      "pragmatic_understanding": 86,
+      "correction_and_disagreement": 51,
+      "explanation": 21,
+      "idioms_and_figurative_language": 49
+    },
+    "response_selection": {
+      "daily_conversation": 117,
+      "intent_understanding": 85,
+      "context_understanding": 41,
+      "emotional_understanding": 70,
+      "politeness": 113,
+      "colloquial_language": 75,
+      "ambiguity": 50,
+      "ellipsis": 47,
+      "pragmatic_understanding": 75,
+      "correction_and_disagreement": 52,
+      "explanation": 14,
+      "idioms_and_figurative_language": 11
+    }
+  },
+  "difficulty_aims_overall": {
+    "0": 712,
+    "1": 633,
+    "2": 681,
+    "3": 1587,
+    "4": 1387
+  },
+  "actual_prior_difficulty": {
+    "0": 288,
+    "1": 1367,
+    "2": 2319,
+    "4": 113,
+    "3": 913
+  },
+  "mt_history_aims": {
+    "3": 302,
+    "5-7": 519,
+    "9-15": 448,
+    "17-31": 148,
+    "33+": 83
+  },
+  "actual_prior_mt_history": {
+    "17-31": 152,
+    "9-15": 452,
+    "3": 298,
+    "33+": 67,
+    "5-7": 531
+  },
+  "actual_prior_mp": {
+    "different_intent": 559,
+    "role_history": 206,
+    "same_intent": 191
+  },
+  "mp_relation_aims": {
+    "different_intent": 521,
+    "same_intent": 229
+  },
+  "mp_role_history_aim": 244,
+  "limits": [
+    "All numerical aims are secondary to naturalness and correct meaning; no difficulty inflation, relation relabeling or padded histories.",
+    "Do not begin this phase until preceding data and software quality gate is accepted."
+  ],
+  "prior_gate_manifest_hash": "354debf1f44f57bb7fd2bcdb6631a84e62ba3f9e25996d527fa96b0f052cab36",
+  "assignments": [
+    {
+      "author": "audit_st_a",
+      "kind": "single_turn",
+      "range": [
+        2001,
+        3000
+      ],
+      "count": 1000,
+      "reviewer": "audit_st_b"
+    },
+    {
+      "author": "audit_st_b",
+      "kind": "single_turn",
+      "range": [
+        3001,
+        4000
+      ],
+      "count": 1000,
+      "reviewer": "audit_st_a"
+    },
+    {
+      "author": "audit_mt",
+      "kind": "multi_turn",
+      "range": [
+        1501,
+        2250
+      ],
+      "count": 750,
+      "reviewer": "infra_10k",
+      "history_aims": {
+        "3": 151,
+        "5-7": 260,
+        "9-15": 224,
+        "17-31": 74,
+        "33+": 41
+      }
+    },
+    {
+      "author": "infra_10k",
+      "kind": "multi_turn",
+      "range": [
+        2251,
+        3000
+      ],
+      "count": 750,
+      "reviewer": "audit_mt",
+      "history_aims": {
+        "3": 151,
+        "5-7": 259,
+        "9-15": 224,
+        "17-31": 74,
+        "33+": 42
+      }
+    },
+    {
+      "author": "audit_mp",
+      "kind": "minimal_pair",
+      "range": [
+        751,
+        1500
+      ],
+      "count": 750,
+      "reviewer": "audit_rs"
+    },
+    {
+      "author": "audit_rs",
+      "kind": "response_selection",
+      "range": [
+        751,
+        1500
+      ],
+      "count": 750,
+      "reviewer": "audit_mp"
+    }
+  ],
+  "initial_authoring_gate": "After source C software gate, each actor authors five genuinely varied prototypes, independently full-read by assigned peer; root examines remaining difficulty/design load before larger batches. No D text generated at plan time.",
+  "quality_priorities": [
+    "Actual meaningful interpretation interactions to address high-difficulty shortage; do not raise scores to satisfy counts. A final-turn or fixed-assistant solution reduces final difficulty.",
+    "Vary purposes/styles/relationships; stop reusing repeated acknowledgments, brief rewriting, dictionary confirmation or event-finalization as different topics.",
+    "RS same conversational act and granularity across candidates; retain every genuinely valid alternative and necessary qualifier. Surface length/position/extreme words/politeness diagnostics trigger reading, not filler or unfair scoring.",
+    "MP exactly one supplied change; fair main and plausible alternatives with public evidence. Relation labels never allocated against actual meanings.",
+    "Current source imports automatically through ordinary shared benchmark UI/CLI; no new tabs/manual import/real-target execution/weights/DB commits."
+  ],
+  "prior_gate_evidence": "datasets/japanese/quality/expansion-0.5.0/gate-c-decision.json",
+  "prototype_gate_status": "All30 full public records/current authoring fields read by root after independent peer acceptance; all6 actors authorized for remaining own target with small batch current-peer gates and100-case reporting.",
+  "root_prototype_reports": [
+    "reviews/D-st-initial10-root-design-gate.json",
+    "reviews/D-mt-a-initial5-root-design-gate.json",
+    "reviews/D-mt-b-initial5-root-design-gate.json",
+    "reviews/D-mp-initial5-root-design-gate.json",
+    "reviews/D-rs-initial5-root-design-gate.json"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-7.json",
+  "source_evidence_hash": "e736fea4c6c29718d3038f31a6e9325f34c9f705103b8d3d4365c6cb3fc5234f",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 7,
+    "snapshot": {
+      "index": 7,
+      "score": 0.224,
+      "a": "ja-conversation-rs-000586",
+      "b": "ja-conversation-st-001440",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "この返事、どう受け取ればいいかな。",
+      "input_b": "この飾りどう?って聞いたら「そういうのがお好きなら」って。いいとも悪いとも言わないの、どう受け取ればいいんだろ。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-26/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000586",
+          "original_record_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-26/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000586",
+              "authored_hash": "7e4b9886f9a5e1b6da0d43c58e155eaa299aa45d9af470106402fda73553b4bd",
+              "topic": "費用面には一理あるという返事",
+              "purpose": "理由の一部の承認を全面賛成や全面拒否に変えない",
+              "style": "同僚の返事の受け止め相談",
+              "relationship": "案を相談する同僚同士",
+              "structure": "費用面の理由と案全体の決定の範囲差",
+              "difficulty_basis": "費用面という範囲と未聴取の事項が明示され、一理あるの承認の強さを読む42。長い留保のAだけでなくDの主読みも満点。",
+              "author_self_check": "同僚が実際に案全体に賛成していないと内心を確定せず、発言から言える範囲を採点する。四候補とも返事の意味の説明。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-02/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001440",
+          "original_record_hash": "485d770b3d6d9e14370c8c44df6a6db59fa462a8867e255c38891f5c27cd5145",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "485d770b3d6d9e14370c8c44df6a6db59fa462a8867e255c38891f5c27cd5145",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-02/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001440",
+              "authored_hash": "485d770b3d6d9e14370c8c44df6a6db59fa462a8867e255c38891f5c27cd5145",
+              "topic": "装飾への条件付き返答",
+              "purpose": "評価を委ねる含みの読み取り",
+              "style": "引用口語",
+              "relationship": "感想を尋ねた相手",
+              "structure": "好みを条件とする承認と自己評価の留保",
+              "difficulty_basis": "形式上の許容を積極的称賛とも拒絶とも決めず、発話の距離の出方を読む。",
+              "author_self_check": "言い方の説明と任意の再確認という二方針。冷淡さを人格へ拡張せず、ユーザーがその飾りを気に入っているとも補わない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

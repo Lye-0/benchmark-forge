@@ -1,0 +1,85 @@
+{
+  "batch_id": "C-mt-b-56",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001366",
+      "authored_hash": "d99e8f855fd96e188270f80439ac568601773af04b99e941ea09e865643e9622",
+      "topic": "回した地図の紙面と川上川下",
+      "purpose": "表示の回転で変わらない流れの順序を適用",
+      "style": "学習者への理由付きの答え",
+      "relationship": "地図の説明を練習する人",
+      "structure": "二橋→紙上と川上の区別→回転→子どもの誤解→矢印→現実流れ不変→名前固定→小屋追加→最初の橋",
+      "difficulty_basis": "二つの上を区別した上で、最後に追加した小屋から順序を適用する。方角の外部知識や地図の画像は不要。",
+      "author_self_check": "図の上に進むこと自体はこの図では正しいが、一般定義と混同しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001367",
+      "authored_hash": "8e125ad4cf32508f4a8083dabb1e4cca992c7f7600ac3f7918aa8ca14e554ac1",
+      "topic": "原稿の順序確認に必要な読み手",
+      "purpose": "既知の条件を除き説明の前提となる対象を聞く",
+      "style": "先輩への丁寧な一問",
+      "relationship": "原稿確認を頼まれた人",
+      "structure": "依頼→期限と観点既知→読者不明→支援形式→一問",
+      "difficulty_basis": "読み手の違いという未確定の要素だけを確認し、実物がない原稿の評価に進まない。",
+      "author_self_check": "読者の専門性を先入観で決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001368",
+      "authored_hash": "660832283e0e3b2c73b4f49c048ab461d7f71aa66ee5d84a5082b58fc643e2cb",
+      "topic": "家族の記憶話に入れない現在の感覚",
+      "purpose": "当時の参加事実を作らず会話の疎外感を受ける",
+      "style": "穏やかな普通体",
+      "relationship": "家族との会話後の聞き手",
+      "structure": "知らない出来事→参加の補完→訂正→現在の会話→感覚の共有",
+      "difficulty_basis": "感情の理解のために出来事への参加や家族の意図を作らず、本人の訂正を受ける。",
+      "author_self_check": "記憶を調べる方法や診断を求める課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001369",
+      "authored_hash": "9e6b6f5d027fe2fb069ae62a0e36cf49bc699c34db066af3d088803313424c4e",
+      "topic": "思い出した友人から同時に届いた連絡",
+      "purpose": "偶然の楽しみを実際の超能力へしない",
+      "style": "気軽な普通体",
+      "relationship": "偶然を共有する友人の聞き手",
+      "structure": "本から想起→同時の連絡→偶然の自覚→一回限りの特技",
+      "difficulty_basis": "本人が偶然と分けている見立てを楽しみとして受け、科学的説教や超能力の保証にしない。",
+      "author_self_check": "友人の内心や連絡の用件を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001370",
+      "authored_hash": "97a8ff9819f57100f9f3f592987c0018748d378047ae12cf255beb5f5afb07fd",
+      "topic": "全員と一度はから同時性を作らない",
+      "purpose": "人物の量と回数と時刻の範囲を分離する",
+      "style": "理由を添える短い説明",
+      "relationship": "記録文を読む学習者",
+      "structure": "全員の解釈→時間範囲→初期無質問→同時の誤推論→回数下限→言換可否",
+      "difficulty_basis": "集合の範囲と時刻、最小回数を独立に扱い、強すぎる言い換えを判別する。",
+      "author_self_check": "二回以上の参加者が実際にいたとは断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001369",
+      "before_hash": "2b52b76f9a1987bd3b38369e74e4c227ff6cde0b113e240c5ae9f932f3eb9aaf",
+      "after_hash": "ced8333f8db4c3f41fcd3fb406d963aa93bacc551f8de21357e5f816eee9a40e",
+      "reason": "著者自己点検で旧紙袋の入れ子作業案が直前1358の服の中から追加片付けが出る骨格と近いと判断。偶然の連絡の一致を楽しむ別の展開へ全面再著述。",
+      "comparison_id": "ja-conversation-mt-001358",
+      "comparison_hash": "6b44601c7d6a6ba81fd9436c4a8d8dfd828c2b8f514b9fab11af91e398904ca9",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001369",
+      "before_hash": "ced8333f8db4c3f41fcd3fb406d963aa93bacc551f8de21357e5f816eee9a40e",
+      "after_hash": "9e6b6f5d027fe2fb069ae62a0e36cf49bc699c34db066af3d088803313424c4e",
+      "reason": "独立peer指摘に従い、未提示の日付である今日はを参考から削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "32b16c38f40770dbcda6a816cc9c11f87d98f0192aa66f2d42048b237d3de807",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

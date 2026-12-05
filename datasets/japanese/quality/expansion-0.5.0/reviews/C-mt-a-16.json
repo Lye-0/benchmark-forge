@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-16",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata read. 700 compared against fully read 688. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000696",
+      "reviewed_hash": "8eeba68afdb732378aefa49019dd1dc258b2a09e07ec8815f753744c8c20e656",
+      "judgment": "accept",
+      "basis": "写真の直送は更新後の正規経路で、写真説明を本文と取り違えたレイは開始許可を尋ねている段階。参考は非難や印刷済みの補完をせず、本文修正中を理由に待機と本人からの次の連絡を示す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000697",
+      "reviewed_hash": "32a75d7fd1caff75977c1c2335968d1fba24d16fed9346ccb1a703af45629850",
+      "judgment": "accept",
+      "basis": "再会のよさを継続的な関係の再開や次回約束から分ける本人の意味を両参考が受ける。既存の連絡先取得を勧めず、相手側の気持ちも作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000698",
+      "reviewed_hash": "2b0b4671e0a75072693983ace2773f7026d52d5554b7343b6b3ed7c5d65fa539",
+      "judgment": "accept",
+      "basis": "物理的冊数でなく未読が減ったという訂正を両参考の地形比喩が保持する。読了を本の処分や棚の空きへ変えず、計画を押しつけない軽い応答。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000699",
+      "reviewed_hash": "9cc58acf690fb3c7a472b0ce3668b12e3df848bc85122332ec62f956cc95ca57",
+      "judgment": "accept",
+      "basis": "延長の制度が可能かを尋ねる文案で、図書館規定への回答ではない。参考は一文の丁寧な可否質問で、理由・日数・延長済みを補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000700",
+      "reviewed_hash": "c433b273b93eeedbca4efc3adb85e8bf624fae186049bebb8f0f14b0bfb50c58",
+      "judgment": "accept",
+      "basis": "全面改稿後の全9発言・参考・全評価・metadataを再読。反対役を求める目的に合わせ、毎晩の人手問題は更新済みとして捨て、交代職員の閉館技能差という未解決の穴を一問で尋ねる。参考は未習得者の担当回への問いで、誰も閉められないと誇張せず、旧688との終了応答の近似も解消。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000700",
+      "reviewed_hash": "b9ab3c8dd10e63c964f25136357f6c4133a1fef560e87ee3185ecf183e819251",
+      "judgment": "revise",
+      "basis": "内容と参考自体は終了意思に整合するが、先行688と練習開始から明示的終了へ切り替えて追加を出さない評価目的・出力骨格が近い。漢字の正答内容だけでは別の会話機能を作れていない。",
+      "issues": [
+        {
+          "field": "input / evaluation",
+          "issue": "688と練習停止の会話機能・終端応答が近い。",
+          "suggestion": "700を別目的と会話展開へ全面再著述。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "6eed3e2d30d8d6298af3f07cea3a302ad8b3c3774d5ed949443a731c24a41e71",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

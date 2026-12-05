@@ -1,0 +1,164 @@
+{
+  "batch_id": "C-mp-21",
+  "reviewer": "audit_rs (independent AI full reading)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All 10 current full cases, references, contrast and current author metadata read. C428 full comparison also read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000566",
+      "reviewed_hash": "aeb7364a8217eda16c45bdee72bff145199c15604cb00f788d58c98014dd04fc",
+      "judgment": "accept",
+      "basis": "両送信元・先方と全参考を読み、返答主体と待つ対象を区別。Bで他社を知る読みは返信から自然に補えるが陶芸自身の依頼という帰属はできない。Aの猶予を自社回答待ちにしない主読みも妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000567",
+      "reviewed_hash": "5dfc56bc5b9461d1bae728dc661da4544502abb16fd5098e7075f269391cff3a",
+      "judgment": "accept",
+      "basis": "制作順と送付順を分離する両全文を読み、Aの未提示履歴を初稿の先送付で埋めない。Bでは公開二案の修正前が初稿という自然な主読みを、中間案の仮説で排さない設計を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000568",
+      "reviewed_hash": "d411dbeb722f0f9c87e4343bb80e5e464678824ddfc3ce23e358c8ca1882f0ee",
+      "judgment": "accept",
+      "basis": "今回の再会の振り返りと将来の再会への誘いを区別。日時のない約束を必ず無意味とせず、具体的な合意までは確定しない参考の幅が妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000569",
+      "reviewed_hash": "be232510542ff5c0ff5aa584033ecf31324acbed8fa8a3b4d8181e7168955081",
+      "judgment": "accept",
+      "basis": "感情主体は友人で、言えた/聞けたが契機となる行為を変える。Bの相手を本人だけに固定せず、Aも問題解決まで保証しない。公開感情の理解として38を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000570",
+      "reviewed_hash": "218fb16bec6b5d13d22fd598068b580be84e4201e33f91178c63abf61335b060",
+      "judgment": "accept",
+      "basis": "全面置換後の両全文・全参考・contrast・全現在metaを再読。賞賛を含むお見それと目撃のお見かけは自然な別内容で、旧C428の感謝/呼止めの場面対比を再利用していない。悪意ある見下しや低評価も勝手に補わない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000570",
+          "reviewed_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b",
+          "judgment": "revise",
+          "basis": "新本文とC428の両case/全参考/contrast/metaを全文比較。援助直後の感謝・恐縮対呼止め/割込みの注意喚起という同じ対比、謝罪に固定しないという採点核まで一致する。すみません→恐れ入ります、定期券→荷物と場面語の変更が中心で新たな独立目的になっていない。",
+          "issues": [
+            "同じ感謝/割込み呼掛けの場面対比と謝罪固定回避の核心。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "full_record",
+              "proposal": "C428とは別の意味対照へ全面置換",
+              "reason": "同じ感謝/割込み呼掛けの場面対比と謝罪固定回避の核心。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000571",
+      "reviewed_hash": "9e6ed5a829c3325e05c29ad828ff297b1b2c285d5779246a3b40f671b19276bb",
+      "judgment": "accept",
+      "basis": "口が重いの発話の少なさ/ためらいと口が堅いの秘密保持を正しく分ける。無口なら漏らすという逆推測も、絶対秘密保証も避ける。新語対の意味自体は自然で42相当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000572",
+      "reviewed_hash": "95700bccc8a7d9ba095536f366898f95aa5c92353f4751550cd3e065c23549d0",
+      "judgment": "accept",
+      "basis": "分類修正後の両全文・全参考・metaを再読。非過去の協力募集と過去参加者の探索という意図の違いにimplicit_requestが適合する。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000572",
+          "reviewed_hash": "f8753389089b050a7db44571d4d08fc4ec670f0547f3b2848960ed99a7f5d615",
+          "judgment": "revise",
+          "basis": "非過去の協力者募集と過去の協力者探索という目的差は妥当で、Bの謝礼などを作らない。ただ二つの優先順位を比較していないためpriority分類は適合しない。",
+          "issues": [
+            "募集/探索の意図を読む課題で優先順位ではない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "subcategory_id",
+              "proposal": "implicit_request",
+              "reason": "募集/探索の意図を読む課題で優先順位ではない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000573",
+      "reviewed_hash": "dec1869fff6057cf14993a94d5711ccaef37ddadcffbd619d34b567558ed92cb",
+      "judgment": "accept",
+      "basis": "難度50と現在の根拠を両全文・全参考と再読。直接明示される出所の一段階照合という支援を適切に記述し、日記と広告の証拠差は保持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000573",
+          "reviewed_hash": "69ad77edc670454c486bdee0810b61a91f8cb5b603178cfcab3f9b0a678f28d3",
+          "judgment": "revise",
+          "basis": "本人日記と広告の出所の差は現在記憶の強さと独立に有効でdifferentを支持。広告から本人の当時評価を決めない。ただ出所が最終発話で直接説明され、難度61は支援量に対して高め。",
+          "issues": [
+            "根拠の出所を最終発話で明示しており、未提示の履歴探索や競合解消は少ない。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposal": 50,
+              "reason": "根拠の出所を最終発話で明示しており、未提示の履歴探索や競合解消は少ない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000574",
+      "reviewed_hash": "23c01ea0541f8cdba13b1e2223fa488087a12eff8803127b1fbdb2caa1fe6b15",
+      "judgment": "accept",
+      "basis": "全削除の許可否定と必要性否定を比較し、どちらも全保存命令に変えない。Aの一部保持主読み、Bの全削除禁止を含意しない説明は整合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000575",
+      "reviewed_hash": "8758046efb83f0e62e95772953a5db006c36d40bf615cd68c42220a361205273",
+      "judgment": "accept",
+      "basis": "全参考・contrast/metaと両全文を再読。がの単純接続を許容しつつこの候補の因果の伝わりにくさを説明するため、一般的用法を狭く固定しない。提案されるての短縮も原文の意味を保持。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000575",
+          "reviewed_hash": "1b8ba428c018ef3f6c0ca4a7d1d4ea2ffe91a216a6948974525518ccfea7d74a",
+          "judgment": "revise",
+          "basis": "因果を保つての短縮は自然。Bのがを常に逆接と断定する参考は狭く、単純接続・前置きにも使われる。現例は滑らかではなく因果も明示しないが、がだから逆接という規則を学ばせない説明へ修正が必要。",
+          "issues": [
+            "接続助詞がを常に逆接とするのは用法を狭く採点する。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases[1], authoring",
+              "proposal": "がには単純接続もあることを認め、この文は元の因果を明確には保ちにくくて/のでが自然と説明。逆接必須という断定を除去。",
+              "reason": "接続助詞がを常に逆接とするのは用法を狭く採点する。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "db79c53c0a6daca0817d56947cb533eb801644cbda7b5448ea855e13cb6acbc7",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

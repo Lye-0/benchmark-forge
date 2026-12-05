@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-mt-a-63",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All five records: full histories, all references, evaluation and authoring metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000931",
+      "reviewed_hash": "211690ecc11cc7fd9b0de5ec0a4cb537bf3489783df5435727d773920f84bb75",
+      "judgment": "accept",
+      "basis": "全9発言・両参考・評価・metadataを実読。余白へのコメントの意図を後続の肯定で解き、地図の追記をやめて余白を維持する返事へ更新。謝罪や地図全般の嫌悪を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000932",
+      "reviewed_hash": "537ec0036df67de17129395ff8d73b2a1c27656b2d979601e59e20b971b27abc",
+      "judgment": "accept",
+      "basis": "修正版の全11発言・参考・評価・metadataを再読。近接過去のさっきから前にお伝えしたへ限定を外し、未提示時点の補完が解消。開始/終了の境界と途中の掛け声保持を二文で伝える参考の内容は適切なまま。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000933",
+      "reviewed_hash": "9d10a9c1a52564b256cefbed4f3edc5800d9142be03265b6663efc093b70d327",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・評価・metadataを実読。食品在庫の重複と買い忘れの心配の仕入れを重ねる冗談を受け、期限切れ/廃棄やいつもの失敗へ拡張しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000934",
+      "reviewed_hash": "73c3f3c2aa57cdbf4f37a1d00accfec66972b223bf36d41d92b2b52ed219c4ae",
+      "judgment": "accept",
+      "basis": "全9発言・両参考・評価・metadataを実読。母の希望を尋ねることと母から店の評判を聞くことの二候補を妹へ確認し、どちらも未実施を維持。二つの疑問形を一組の確認として許容するmetadataも自然。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000935",
+      "reviewed_hash": "e28f041d8468de33fc4ab77d7edd0171fe9bb28bc04e9f826607ce1a2cd91434",
+      "judgment": "accept",
+      "basis": "全17発言・両参考・評価・metadataを実読。父が教える側になったことと得意げな声の可笑しさを中心に受ける。本人の指導自慢、寂しさ、返信作成、次の支援日程へ戻らず、最後の感情共有に対応。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000932",
+      "reviewed_hash": "7240fdb9422cbd8ec2c2efb8c0ac7d136c5969824ec2064a9ecb3219d25967a3",
+      "judgment": "revise",
+      "basis": "全11発言・参考・評価・metadataを実読。声の種類や話者で一律に切らず、入りの先生の声から歌終わりまでと途中の掛け声を保持する範囲は適切。ただ参考冒頭さっきのは、公開の一度送ってしまったという過去の指示を近接過去へ限定する。",
+      "issues": [
+        "参考冒頭のさっきのを、前にお伝えした等へ変更し未提示の近接過去を確定しないでください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "4f14e517cef6f30cf26c55d113601d5bd55c3b456c553c1bedcfc56502241ef9",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

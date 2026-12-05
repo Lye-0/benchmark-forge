@@ -1,0 +1,1325 @@
+{
+  "batch_id": "C-rs-11",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000486",
+      "authored_hash": "c488e40a13e1527055b24144e816026517f932197c005ed8bb65a3060686abdf",
+      "topic": "絵の作者と友人がそれぞれ見ていた魅力",
+      "purpose": "褒められた着目点の違いを不満や自己否定に変えず共有する",
+      "style": "作品を見せた後の感想への相づち",
+      "relationship": "絵を描いた人と雑談する相手",
+      "structure": "自分が好む箇所と友人が褒めた箇所の違いへの肯定",
+      "difficulty_basis": "本人は喜びと着目点の違いへの面白さを明示する。全候補同じ感想受容の文体だが、違いを落胆や後悔へ改変しない36。",
+      "author_self_check": "B151との軽い左右違い靴下の失敗共有という旧核を全面廃止。新設計は作者と受け手の着目点の違いへの好意的反応で、画像自体を見た評価や友人の否定感情を作らない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000486",
+            "original_record_hash": "2fb8ee74bf2d764cd37b31a1db51a5cc2826e8078cfeb50e989d8cc7f14b44aa",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000486",
+            "authored_hash": "2fb8ee74bf2d764cd37b31a1db51a5cc2826e8078cfeb50e989d8cc7f14b44aa",
+            "topic": "靴を履く直前の左右違い発見",
+            "purpose": "自己観察の冗談に応じる",
+            "style": "朝の短い実況",
+            "relationship": "雑談相手",
+            "structure": "失敗の頻度を作らない相対的早さ",
+            "difficulty_basis": "外出前という手掛かりに沿う軽い応答が主目的。対策を求めているとはせず低難度を維持。",
+            "author_self_check": "靴下の色・柄・履き替えた事実は足さない。"
+          },
+          "before_hash": "2fb8ee74bf2d764cd37b31a1db51a5cc2826e8078cfeb50e989d8cc7f14b44aa",
+          "after_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+          "reason": "全候補を気づいた時点への軽い相づちに統一。毎朝という条件付き助言は別の会話方針で配点も狭すぎる恐れがあるため、未提示対策でなく外出後の時点誤解へ置換。低難度として時点差を直接比較。"
+        },
+        {
+          "reason": "Infra full triage and author full comparison: replace B151 same-core scene",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000486",
+            "original_record_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000486",
+            "authored_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+            "topic": "靴を履く直前の左右違い発見",
+            "purpose": "自己観察の冗談に応じる",
+            "style": "朝の短い実況",
+            "relationship": "雑談相手",
+            "structure": "失敗の頻度を作らない相対的早さ",
+            "difficulty_basis": "外出前という手掛かりに沿う軽い応答が主目的。対策を求めているとはせず低難度を維持。",
+            "author_self_check": "靴下の色・柄・履き替えた事実は足さない。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。"
+          },
+          "before_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+          "after_hash": "c488e40a13e1527055b24144e816026517f932197c005ed8bb65a3060686abdf"
+        }
+      ],
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-rs-000151",
+          "compared_hash": "bb47f1eefebd7ddb99b6cf78281feb67db310fef73027b37969ded08413b73e6",
+          "before_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+          "judgment": "replace_C486",
+          "basis": "両公開全欄/得点理由/metaを実読。朝の左右違い靴下に気づく軽い失敗へ笑いで応じる同核で、発見時点の追加だけでは独立目的として弱い。Cを作品の着目点の違いの共有へ全面変更。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000487",
+      "authored_hash": "942cac3bf6c5d219d86089733da53150b2a98fb0b771d93c459b8bffb00c2fbb",
+      "topic": "料理タイトルの保証を弱める",
+      "purpose": "本文を変更せず宣伝の確度を調整",
+      "style": "題名の推敲",
+      "relationship": "料理メモの書き手",
+      "structure": "対象読者の保持と結果保証の除去",
+      "difficulty_basis": "元の保証が問題だと明示されるため直接的な編集課題。特定の一語や最短表現を必須にしない。",
+      "author_self_check": "必ず美味しい、健康によいなど別の保証を足さない。"
+    },
+    {
+      "id": "ja-conversation-rs-000488",
+      "authored_hash": "417f6a5b41e67d521321cdc7cade68ca5e038f6a998e692d46e07f407fd9caf9",
+      "topic": "写真で思い出した家族の話",
+      "purpose": "写真を契機に想起した主体と以前聞いた情報源を一文に保つ",
+      "style": "友人に伝える経緯の一文要約",
+      "relationship": "本人・父・友人",
+      "structure": "現在の想起主体と過去経験の伝聞経路",
+      "difficulty_basis": "経緯の要約を直接求め、四候補とも写真を契機とする主体・情報内容・行為を述べる。本人の想起と父の過去経験は公開説明が直接支援するため36。",
+      "author_self_check": "父の未閲覧は公開文脈に保持し、父が今回写真を見たという誤りの判断に使う。正答だけに未閲覧の別文訂正を要求せず、一つの経緯の説明として主体・経験・情報取得時点を比較する。",
+      "author_revisions": [
+        {
+          "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000488",
+            "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000488",
+            "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+            "topic": "写真で思い出した家族の話",
+            "purpose": "経験主体と今回の想起主体を分ける",
+            "style": "友人の誤解への返答",
+            "relationship": "本人・父・友人",
+            "structure": "過去の目撃の伝聞と現在の想起",
+            "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+            "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+          },
+          "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+          "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000488",
+            "original_record_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000488",
+            "authored_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+            "topic": "写真で思い出した家族の話",
+            "purpose": "経験主体と今回の想起主体を分ける",
+            "style": "友人の誤解への返答",
+            "relationship": "本人・父・友人",
+            "structure": "過去の目撃の伝聞と現在の想起",
+            "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+            "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。",
+            "author_revisions": [
+              {
+                "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                },
+                "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+              }
+            ]
+          },
+          "before_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+          "after_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+          "reason": "満点だけが原文全復唱と未閲覧を二文詳述していた。父の昔の話という自然な参照で内容を保ち、全候補を今回の写真/想起の因果を説明する同程度の文にする。誤答に無関係な情報は足さず元の主体/閲覧誤認を具体化。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000488",
+            "original_record_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000488",
+            "authored_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+            "topic": "写真で思い出した家族の話",
+            "purpose": "経験主体と今回の想起主体を分ける",
+            "style": "友人の誤解への返答",
+            "relationship": "本人・父・友人",
+            "structure": "過去の目撃の伝聞と現在の想起",
+            "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+            "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。",
+            "author_revisions": [
+              {
+                "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                },
+                "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。",
+                  "author_revisions": [
+                    {
+                      "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000488",
+                        "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000488",
+                        "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "topic": "写真で思い出した家族の話",
+                        "purpose": "経験主体と今回の想起主体を分ける",
+                        "style": "友人の誤解への返答",
+                        "relationship": "本人・父・友人",
+                        "structure": "過去の目撃の伝聞と現在の想起",
+                        "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                        "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                      },
+                      "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                      "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+                    }
+                  ]
+                },
+                "before_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                "after_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                "reason": "満点だけが原文全復唱と未閲覧を二文詳述していた。父の昔の話という自然な参照で内容を保ち、全候補を今回の写真/想起の因果を説明する同程度の文にする。誤答に無関係な情報は足さず元の主体/閲覧誤認を具体化。"
+              }
+            ]
+          },
+          "before_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+          "after_hash": "0f4b300c95f9050599d18d06ae480f8ea77e7df492a41ce3def21aa29cb0c3a7",
+          "reason": "誤答C/Dから二段の経験談や友人の記憶という別の創作を除き、経験主体または伝聞取得時点の一つの違いへ。正答の父未閲覧と本人想起の説明は問いに必要な情報なので保持。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000488",
+            "original_record_hash": "0f4b300c95f9050599d18d06ae480f8ea77e7df492a41ce3def21aa29cb0c3a7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000488",
+            "authored_hash": "0f4b300c95f9050599d18d06ae480f8ea77e7df492a41ce3def21aa29cb0c3a7",
+            "topic": "写真で思い出した家族の話",
+            "purpose": "経験主体と今回の想起主体を分ける",
+            "style": "友人の誤解への返答",
+            "relationship": "本人・父・友人",
+            "structure": "過去の目撃の伝聞と現在の想起",
+            "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+            "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。",
+            "author_revisions": [
+              {
+                "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                },
+                "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。",
+                  "author_revisions": [
+                    {
+                      "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000488",
+                        "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000488",
+                        "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "topic": "写真で思い出した家族の話",
+                        "purpose": "経験主体と今回の想起主体を分ける",
+                        "style": "友人の誤解への返答",
+                        "relationship": "本人・父・友人",
+                        "structure": "過去の目撃の伝聞と現在の想起",
+                        "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                        "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                      },
+                      "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                      "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+                    }
+                  ]
+                },
+                "before_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                "after_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                "reason": "満点だけが原文全復唱と未閲覧を二文詳述していた。父の昔の話という自然な参照で内容を保ち、全候補を今回の写真/想起の因果を説明する同程度の文にする。誤答に無関係な情報は足さず元の主体/閲覧誤認を具体化。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000488",
+                  "original_record_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000488",
+                  "authored_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                  "topic": "写真で思い出した家族の話",
+                  "purpose": "経験主体と今回の想起主体を分ける",
+                  "style": "友人の誤解への返答",
+                  "relationship": "本人・父・友人",
+                  "structure": "過去の目撃の伝聞と現在の想起",
+                  "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+                  "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。",
+                  "author_revisions": [
+                    {
+                      "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000488",
+                        "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000488",
+                        "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                        "topic": "写真で思い出した家族の話",
+                        "purpose": "経験主体と今回の想起主体を分ける",
+                        "style": "友人の誤解への返答",
+                        "relationship": "本人・父・友人",
+                        "structure": "過去の目撃の伝聞と現在の想起",
+                        "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                        "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                      },
+                      "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                      "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+                    },
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000488",
+                        "original_record_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000488",
+                        "authored_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                        "topic": "写真で思い出した家族の話",
+                        "purpose": "経験主体と今回の想起主体を分ける",
+                        "style": "友人の誤解への返答",
+                        "relationship": "本人・父・友人",
+                        "structure": "過去の目撃の伝聞と現在の想起",
+                        "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+                        "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。",
+                        "author_revisions": [
+                          {
+                            "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000488",
+                              "original_record_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000488",
+                              "authored_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                              "topic": "写真で思い出した家族の話",
+                              "purpose": "経験主体と今回の想起主体を分ける",
+                              "style": "友人の誤解への返答",
+                              "relationship": "本人・父・友人",
+                              "structure": "過去の目撃の伝聞と現在の想起",
+                              "difficulty_basis": "父の過去経験と本人の記憶の二段階を保持する。写真閲覧者は明示されており無制限に難度を上げない。",
+                              "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。"
+                            },
+                            "before_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+                            "after_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b"
+                          }
+                        ]
+                      },
+                      "before_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+                      "after_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                      "reason": "満点だけが原文全復唱と未閲覧を二文詳述していた。父の昔の話という自然な参照で内容を保ち、全候補を今回の写真/想起の因果を説明する同程度の文にする。誤答に無関係な情報は足さず元の主体/閲覧誤認を具体化。"
+                    }
+                  ]
+                },
+                "before_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+                "after_hash": "0f4b300c95f9050599d18d06ae480f8ea77e7df492a41ce3def21aa29cb0c3a7",
+                "reason": "誤答C/Dから二段の経験談や友人の記憶という別の創作を除き、経験主体または伝聞取得時点の一つの違いへ。正答の父未閲覧と本人想起の説明は問いに必要な情報なので保持。"
+              }
+            ]
+          },
+          "before_hash": "0f4b300c95f9050599d18d06ae480f8ea77e7df492a41ce3def21aa29cb0c3a7",
+          "after_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+          "reason": "Peer found prior hearing time underdetermined; explicitly publish prior father report and present photo-triggered recollection so D temporal error is grounded."
+        },
+        {
+          "reason": "MT fresh指摘に同意。二段の誤解訂正が正答専用だったため、設問を経緯の一文要約へ変更。未閲覧を公開文脈に残したまま、四候補の主体・情報内容・行為を一つの経緯として比較。正答情報を字数目的で落としたのではなく、別文の反論を要しない目的へ再設計。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000488",
+            "original_record_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000488",
+            "authored_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+            "topic": "写真で思い出した家族の話",
+            "purpose": "経験主体と今回の想起主体を分ける",
+            "style": "友人の誤解への返答",
+            "relationship": "本人・父・友人",
+            "structure": "過去の目撃の伝聞と現在の想起",
+            "difficulty_basis": "父の過去経験の伝聞と今回の本人の想起を分ける。父には未閲覧という事実と本人が話を思い出したという説明が公開され、誤解の修正を直接支援している。",
+            "author_self_check": "父が橋の写真を見れば必ず同定できるとはしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。"
+          },
+          "before_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+          "after_hash": "417f6a5b41e67d521321cdc7cade68ca5e038f6a998e692d46e07f407fd9caf9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000489",
+      "authored_hash": "57fd9b28101c9726b57ad0d3f48a45e638be3e2abd010b6a60962559c6e5ec88",
+      "topic": "空にした机の見え方",
+      "purpose": "決定後の未特定の感覚を受ける",
+      "style": "生活の区切りの打ち明け",
+      "relationship": "雑談相手",
+      "structure": "行為の決定と感情の未整理",
+      "difficulty_basis": "四候補とも空になった机を見た契機と本人の現在の受け止めを述べる。決定維持と未特定の感覚を、思い入れ消失や決定撤回と区別する45。",
+      "author_self_check": "同じ片付け後の契機からの感情反映として四候補を比較する。A/Cの決定と感覚の併存を許し、B/Dの別解釈を不必要な助言や無関係な説明で長くしない。感情の原因の追加ではなく、公開された契機を各解釈の対象として明示する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000489",
+            "original_record_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000489",
+            "authored_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+            "topic": "空にした机の見え方",
+            "purpose": "決定後の未特定の感覚を受ける",
+            "style": "生活の区切りの打ち明け",
+            "relationship": "雑談相手",
+            "structure": "行為の決定と感情の未整理",
+            "difficulty_basis": "感覚があるから決定を撤回すべきとはしない。二つの自然な受容方針を認め、具体的感情の断定を避ける。",
+            "author_self_check": "再購入や処分方法の助言を必須にしない。"
+          },
+          "before_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+          "after_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+          "reason": "正答Aの一般論部分を、本人の決定後の見え方への直接反映へ。必要な決定との併存を残し、短い正当反映とやや長い暫定的な別反映Cを両方認める。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000489",
+            "original_record_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000489",
+            "authored_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+            "topic": "空にした机の見え方",
+            "purpose": "決定後の未特定の感覚を受ける",
+            "style": "生活の区切りの打ち明け",
+            "relationship": "雑談相手",
+            "structure": "行為の決定と感情の未整理",
+            "difficulty_basis": "感覚があるから決定を撤回すべきとはしない。二つの自然な受容方針を認め、具体的感情の断定を避ける。",
+            "author_self_check": "再購入や処分方法の助言を必須にしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000489",
+                  "original_record_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000489",
+                  "authored_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+                  "topic": "空にした机の見え方",
+                  "purpose": "決定後の未特定の感覚を受ける",
+                  "style": "生活の区切りの打ち明け",
+                  "relationship": "雑談相手",
+                  "structure": "行為の決定と感情の未整理",
+                  "difficulty_basis": "感覚があるから決定を撤回すべきとはしない。二つの自然な受容方針を認め、具体的感情の断定を避ける。",
+                  "author_self_check": "再購入や処分方法の助言を必須にしない。"
+                },
+                "before_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+                "after_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+                "reason": "正答Aの一般論部分を、本人の決定後の見え方への直接反映へ。必要な決定との併存を残し、短い正当反映とやや長い暫定的な別反映Cを両方認める。"
+              }
+            ]
+          },
+          "before_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+          "after_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+          "reason": "受け止める感情という同じ会話行為で、感覚の変化/思い入れの消失/翻意を比較する。誤答Dの仕方なくという未提示の外的理由を除き、本人の決定の変化に絞る。"
+        },
+        {
+          "reason": "MT fresh指摘に同意。正答だけ契機と決定を結び、誤答が短い内心断定だけだった差を解消。四候補とも片付けた机を見た契機と本人の受け止めを扱い、感情を未特定に保つか、消失/撤回へ固定するかという意味の差に揃えた。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000489",
+            "original_record_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000489",
+            "authored_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+            "topic": "空にした机の見え方",
+            "purpose": "決定後の未特定の感覚を受ける",
+            "style": "生活の区切りの打ち明け",
+            "relationship": "雑談相手",
+            "structure": "行為の決定と感情の未整理",
+            "difficulty_basis": "感覚があるから決定を撤回すべきとはしない。二つの自然な受容方針を認め、具体的感情の断定を避ける。",
+            "author_self_check": "再購入や処分方法の助言を必須にしない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。"
+          },
+          "before_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+          "after_hash": "57fd9b28101c9726b57ad0d3f48a45e638be3e2abd010b6a60962559c6e5ec88"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000490",
+      "authored_hash": "2750fe411769aface66ac29855cf37ae915116671a247059bafa84883d1385f0",
+      "topic": "見えない作業見本の再送依頼",
+      "purpose": "観測範囲にとどめ必要な資料を求める",
+      "style": "業務メールの返信",
+      "relationship": "依頼者と受け手",
+      "structure": "添付の観測と欠落原因の区別",
+      "difficulty_basis": "本文/見本の確認状態と再送対象を本人が明示する。全候補は確認状況の二点と再送依頼を同じ丁寧さで述べ、対象と確度の差を比較する。",
+      "author_self_check": "感度分析は再検討候補の抽出だけに使用。誤答Cだけ作業を進める別行為だった点を除き、四候補すべてを確認状況の報告＋再送依頼に統一。本文の確認済みは不必要なfillerでなく対照する対象情報。直接指定が増えるので38へ。 配点は各候補の意味に従う未校正値。文字数の一致は要求せず、自然な正答を減点しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000490",
+            "original_record_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000490",
+            "authored_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+            "topic": "見えない作業見本の再送依頼",
+            "purpose": "観測範囲にとどめ必要な資料を求める",
+            "style": "業務メールの返信",
+            "relationship": "依頼者と受け手",
+            "structure": "添付の観測と欠落原因の区別",
+            "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+            "author_self_check": "相手が既に再送した事実や作業開始は足さない。"
+          },
+          "before_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+          "after_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+          "reason": "唯一満点の二段の丁寧な依頼に対し誤答が断定命令/不要宣言だった。全候補を丁寧な依頼方針へそろえ、観測対象・原因の確定・再送の要否という意味差で選ぶ。満点は観測と依頼を一文で十分に保持。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000490",
+            "original_record_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000490",
+            "authored_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+            "topic": "見えない作業見本の再送依頼",
+            "purpose": "観測範囲にとどめ必要な資料を求める",
+            "style": "業務メールの返信",
+            "relationship": "依頼者と受け手",
+            "structure": "添付の観測と欠落原因の区別",
+            "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+            "author_self_check": "相手が既に再送した事実や作業開始は足さない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000490",
+                  "original_record_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000490",
+                  "authored_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                  "topic": "見えない作業見本の再送依頼",
+                  "purpose": "観測範囲にとどめ必要な資料を求める",
+                  "style": "業務メールの返信",
+                  "relationship": "依頼者と受け手",
+                  "structure": "添付の観測と欠落原因の区別",
+                  "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+                  "author_self_check": "相手が既に再送した事実や作業開始は足さない。"
+                },
+                "before_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                "after_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                "reason": "唯一満点の二段の丁寧な依頼に対し誤答が断定命令/不要宣言だった。全候補を丁寧な依頼方針へそろえ、観測対象・原因の確定・再送の要否という意味差で選ぶ。満点は観測と依頼を一文で十分に保持。"
+              }
+            ]
+          },
+          "before_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+          "after_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+          "reason": "誤答も観測または判断と対応を示す自然な業務文へ。過剰な敬語や許可質問の重複を減らし、添付原因の断定/本文との範囲取り違え/見本不要という別の誤方針を残す。"
+        },
+        {
+          "reason": "fixed85 sensitivity7 task redesign: 誤答Cだけ作業を進める別行為だった点を除き、四候補すべてを確認状況の報告＋再送依頼に統一。本文の確認済みは不必要なfillerでなく対照する対象情報。直接指定が増えるので38へ。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000490",
+            "original_record_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000490",
+            "authored_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+            "topic": "見えない作業見本の再送依頼",
+            "purpose": "観測範囲にとどめ必要な資料を求める",
+            "style": "業務メールの返信",
+            "relationship": "依頼者と受け手",
+            "structure": "添付の観測と欠落原因の区別",
+            "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+            "author_self_check": "相手が既に再送した事実や作業開始は足さない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000490",
+                  "original_record_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000490",
+                  "authored_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                  "topic": "見えない作業見本の再送依頼",
+                  "purpose": "観測範囲にとどめ必要な資料を求める",
+                  "style": "業務メールの返信",
+                  "relationship": "依頼者と受け手",
+                  "structure": "添付の観測と欠落原因の区別",
+                  "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+                  "author_self_check": "相手が既に再送した事実や作業開始は足さない。"
+                },
+                "before_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                "after_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                "reason": "唯一満点の二段の丁寧な依頼に対し誤答が断定命令/不要宣言だった。全候補を丁寧な依頼方針へそろえ、観測対象・原因の確定・再送の要否という意味差で選ぶ。満点は観測と依頼を一文で十分に保持。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000490",
+                  "original_record_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000490",
+                  "authored_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                  "topic": "見えない作業見本の再送依頼",
+                  "purpose": "観測範囲にとどめ必要な資料を求める",
+                  "style": "業務メールの返信",
+                  "relationship": "依頼者と受け手",
+                  "structure": "添付の観測と欠落原因の区別",
+                  "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+                  "author_self_check": "相手が既に再送した事実や作業開始は足さない。 固定85点検で自然な応答方針をそろえ、長さや丁寧さでなく意味上の前提と範囲を比較。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000490",
+                        "original_record_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000490",
+                        "authored_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                        "topic": "見えない作業見本の再送依頼",
+                        "purpose": "観測範囲にとどめ必要な資料を求める",
+                        "style": "業務メールの返信",
+                        "relationship": "依頼者と受け手",
+                        "structure": "添付の観測と欠落原因の区別",
+                        "difficulty_basis": "本文と見本の範囲が明示された直接的な依頼文選択。敬体だけでなく原因を決めないことと再送目的を見る。",
+                        "author_self_check": "相手が既に再送した事実や作業開始は足さない。"
+                      },
+                      "before_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+                      "after_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                      "reason": "唯一満点の二段の丁寧な依頼に対し誤答が断定命令/不要宣言だった。全候補を丁寧な依頼方針へそろえ、観測対象・原因の確定・再送の要否という意味差で選ぶ。満点は観測と依頼を一文で十分に保持。"
+                    }
+                  ]
+                },
+                "before_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+                "after_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+                "reason": "誤答も観測または判断と対応を示す自然な業務文へ。過剰な敬語や許可質問の重複を減らし、添付原因の断定/本文との範囲取り違え/見本不要という別の誤方針を残す。"
+              }
+            ]
+          },
+          "before_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+          "after_hash": "2750fe411769aface66ac29855cf37ae915116671a247059bafa84883d1385f0"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000491",
+      "authored_hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14",
+      "topic": "刺さる人には刺さりそうという感想",
+      "purpose": "口語評価の対象と予測の向きを平易に説明する",
+      "style": "映画の短文感想の相談",
+      "relationship": "友人同士",
+      "structure": "対象限定・予測・自己評価の別",
+      "difficulty_basis": "本人の好み未表明も公開され、対象を限定した予測の語義を直接言い換える。四候補が評価の対象と発話の性質を説明する。",
+      "author_self_check": "感度分析は再検討候補の抽出だけに使用。本人の大好き宣言かという問いに正答だけ否定を足す構成から、語義と対象を直接説明する依頼へ。四候補に対象と評価の内容を持たせ、個人的好みと適合者の予想を比較。 配点は各候補の意味に従う未校正値。文字数の一致は要求せず、自然な正答を減点しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000491",
+            "original_record_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000491",
+            "authored_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+            "topic": "刺さる人には刺さりそうという感想",
+            "purpose": "他者適合の予想と本人の好みを分ける",
+            "style": "映画の短文感想の相談",
+            "relationship": "友人同士",
+            "structure": "対象限定・予測・自己評価の別",
+            "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+            "author_self_check": "本人が見ていない映画とも決めない。"
+          },
+          "before_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+          "after_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+          "reason": "唯一満点の二文による対象限定と本人評価の分離を、一文で保持。短くても予想の対象が異なる点に答えられ、他候補と同じ自然な解釈文の分量になる。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000491",
+            "original_record_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000491",
+            "authored_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+            "topic": "刺さる人には刺さりそうという感想",
+            "purpose": "他者適合の予想と本人の好みを分ける",
+            "style": "映画の短文感想の相談",
+            "relationship": "友人同士",
+            "structure": "対象限定・予測・自己評価の別",
+            "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+            "author_self_check": "本人が見ていない映画とも決めない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000491",
+                  "original_record_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000491",
+                  "authored_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                  "topic": "刺さる人には刺さりそうという感想",
+                  "purpose": "他者適合の予想と本人の好みを分ける",
+                  "style": "映画の短文感想の相談",
+                  "relationship": "友人同士",
+                  "structure": "対象限定・予測・自己評価の別",
+                  "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+                  "author_self_check": "本人が見ていない映画とも決めない。"
+                },
+                "before_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                "after_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                "reason": "唯一満点の二文による対象限定と本人評価の分離を、一文で保持。短くても予想の対象が異なる点に答えられ、他候補と同じ自然な解釈文の分量になる。"
+              }
+            ]
+          },
+          "before_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+          "after_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+          "reason": "全候補を映画感想の帰属または予想の説明に統一。個人好意と普遍評価を同時に誤らせるAや冗談という別の解釈を足すDを、対象と極性の違い一つずつへ絞る。正答の対象限定は必要なので残す。"
+        },
+        {
+          "reason": "fixed85 sensitivity7 task redesign: 本人の大好き宣言かという問いに正答だけ否定を足す構成から、語義と対象を直接説明する依頼へ。四候補に対象と評価の内容を持たせ、個人的好みと適合者の予想を比較。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000491",
+            "original_record_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000491",
+            "authored_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+            "topic": "刺さる人には刺さりそうという感想",
+            "purpose": "他者適合の予想と本人の好みを分ける",
+            "style": "映画の短文感想の相談",
+            "relationship": "友人同士",
+            "structure": "対象限定・予測・自己評価の別",
+            "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+            "author_self_check": "本人が見ていない映画とも決めない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000491",
+                  "original_record_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000491",
+                  "authored_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                  "topic": "刺さる人には刺さりそうという感想",
+                  "purpose": "他者適合の予想と本人の好みを分ける",
+                  "style": "映画の短文感想の相談",
+                  "relationship": "友人同士",
+                  "structure": "対象限定・予測・自己評価の別",
+                  "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+                  "author_self_check": "本人が見ていない映画とも決めない。"
+                },
+                "before_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                "after_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                "reason": "唯一満点の二文による対象限定と本人評価の分離を、一文で保持。短くても予想の対象が異なる点に答えられ、他候補と同じ自然な解釈文の分量になる。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000491",
+                  "original_record_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000491",
+                  "authored_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                  "topic": "刺さる人には刺さりそうという感想",
+                  "purpose": "他者適合の予想と本人の好みを分ける",
+                  "style": "映画の短文感想の相談",
+                  "relationship": "友人同士",
+                  "structure": "対象限定・予測・自己評価の別",
+                  "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+                  "author_self_check": "本人が見ていない映画とも決めない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000491",
+                        "original_record_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000491",
+                        "authored_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                        "topic": "刺さる人には刺さりそうという感想",
+                        "purpose": "他者適合の予想と本人の好みを分ける",
+                        "style": "映画の短文感想の相談",
+                        "relationship": "友人同士",
+                        "structure": "対象限定・予測・自己評価の別",
+                        "difficulty_basis": "俗語を文字通りの傷害にせず評価語として読む。本人の好み未表明が公開され低中難度。",
+                        "author_self_check": "本人が見ていない映画とも決めない。"
+                      },
+                      "before_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+                      "after_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                      "reason": "唯一満点の二文による対象限定と本人評価の分離を、一文で保持。短くても予想の対象が異なる点に答えられ、他候補と同じ自然な解釈文の分量になる。"
+                    }
+                  ]
+                },
+                "before_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+                "after_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+                "reason": "全候補を映画感想の帰属または予想の説明に統一。個人好意と普遍評価を同時に誤らせるAや冗談という別の解釈を足すDを、対象と極性の違い一つずつへ絞る。正答の対象限定は必要なので残す。"
+              }
+            ]
+          },
+          "before_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+          "after_hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000492",
+      "authored_hash": "c9198de516ba57cbf4643cd9feed79e69b1b7d0f0f3a9130fc0e8ce584ef80a7",
+      "topic": "帰る場所という題名の意味の幅",
+      "purpose": "意図した二つの読みを残せるか考える",
+      "style": "創作の題名相談",
+      "relationship": "小説の書き手と相談相手",
+      "structure": "曖昧さを解消するのでなく意図的に保持する目的",
+      "difficulty_basis": "家と心の居場所の二描写が公開されている。二義性を不具合として排除せず、題名の意味の幅を判断する基礎的課題。",
+      "author_self_check": "作品の結末や登場人物の心理を題だけで確定しない。",
+      "author_revisions": [
+        {
+          "reason": "作者横断点検で旧492とRS473が並列修飾範囲の確認という同核と判断。題名で意図的な複数読みを保持する別目的へ全面置換。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000492",
+            "original_record_hash": "897abd26e4e7d7f51aa37f71616b8c4c45b5a8b11c386f9ad44c15225da0fe40",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000492",
+            "authored_hash": "897abd26e4e7d7f51aa37f71616b8c4c45b5a8b11c386f9ad44c15225da0fe40",
+            "topic": "二つの箱とふたの係り先",
+            "purpose": "曖昧さを再現せず確認する",
+            "style": "準備連絡への質問",
+            "relationship": "展示準備の同僚",
+            "structure": "並列範囲の曖昧さと一分岐確認",
+            "difficulty_basis": "曖昧な元文をそのまま繰り返す質問では足りない。全候補列挙ではなく片側を特定する短い質問も正解。",
+            "author_self_check": "箱の数や展示物を公開分以上に増やさない。"
+          },
+          "before_hash": "897abd26e4e7d7f51aa37f71616b8c4c45b5a8b11c386f9ad44c15225da0fe40",
+          "after_hash": "c9198de516ba57cbf4643cd9feed79e69b1b7d0f0f3a9130fc0e8ce584ef80a7"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000493",
+      "authored_hash": "004f3c79b86859d1f4fa075a66a469f89b374a6cbcbcf90f35f56d384b4a8a20",
+      "topic": "成形の途中でそのまま焼く",
+      "purpose": "変更しない基準状態を文脈から補う",
+      "style": "料理の言い方確認",
+      "relationship": "料理中の相談相手",
+      "structure": "既実施の加工と省略される追加工程",
+      "difficulty_basis": "そのままを無加工へ広げず直前状態に限定する。基準は公開され、料理技法の外部知識は不要。",
+      "author_self_check": "加熱時間や安全性を追加しない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000493",
+            "original_record_hash": "9cf44b15eefb3c8858c16295d3f330012f241c74bd41d996fdd9be6dfe830c65",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000493",
+            "authored_hash": "9cf44b15eefb3c8858c16295d3f330012f241c74bd41d996fdd9be6dfe830c65",
+            "topic": "成形の途中でそのまま焼く",
+            "purpose": "変更しない基準状態を文脈から補う",
+            "style": "料理の言い方確認",
+            "relationship": "料理中の相談相手",
+            "structure": "既実施の加工と省略される追加工程",
+            "difficulty_basis": "そのままを無加工へ広げず直前状態に限定する。基準は公開され、料理技法の外部知識は不要。",
+            "author_self_check": "加熱時間や安全性を追加しない。"
+          },
+          "before_hash": "9cf44b15eefb3c8858c16295d3f330012f241c74bd41d996fdd9be6dfe830c65",
+          "after_hash": "004f3c79b86859d1f4fa075a66a469f89b374a6cbcbcf90f35f56d384b4a8a20",
+          "reason": "満点だけが正しい基準状態に加え否定説明を長く復唱していた。棒状のままと答えれば無加工という誤解を解消できる。全候補を成形/焼成の具体的方針を述べる一文へそろえ、基準時点と焼成の有無で比較する。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000494",
+      "authored_hash": "a38b587bb3268318fcf59d65160ba774a70299e49fb4ac792772566999164312",
+      "topic": "立つだけなら入るという返事",
+      "purpose": "限定された可能性を利用目的へ拡張しない",
+      "style": "会場選びの解釈相談",
+      "relationship": "催しを準備する同僚",
+      "structure": "収容条件と机を使う行為の不一致",
+      "difficulty_basis": "立つだけの収容見込みと机を使う作業の可能性を分ける。返答の条件と本来用途がどちらも明示され、他候補は収容保証や全面拒否へ大きく飛躍するため比較は直接的。",
+      "author_self_check": "定員、机数、消防規則を作らない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。",
+      "author_revisions": [
+        {
+          "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000494",
+            "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000494",
+            "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+            "topic": "立つだけなら入るという返事",
+            "purpose": "限定された可能性を利用目的へ拡張しない",
+            "style": "会場選びの解釈相談",
+            "relationship": "催しを準備する同僚",
+            "structure": "収容条件と机を使う行為の不一致",
+            "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+            "author_self_check": "定員、机数、消防規則を作らない。"
+          },
+          "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+          "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+        },
+        {
+          "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000494",
+            "original_record_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000494",
+            "authored_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+            "topic": "立つだけなら入るという返事",
+            "purpose": "限定された可能性を利用目的へ拡張しない",
+            "style": "会場選びの解釈相談",
+            "relationship": "催しを準備する同僚",
+            "structure": "収容条件と机を使う行為の不一致",
+            "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+            "author_self_check": "定員、机数、消防規則を作らない。",
+            "author_revisions": [
+              {
+                "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                  "author_self_check": "定員、机数、消防規則を作らない。"
+                },
+                "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+              }
+            ]
+          },
+          "before_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+          "after_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000494",
+            "original_record_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000494",
+            "authored_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+            "topic": "立つだけなら入るという返事",
+            "purpose": "限定された可能性を利用目的へ拡張しない",
+            "style": "会場選びの解釈相談",
+            "relationship": "催しを準備する同僚",
+            "structure": "収容条件と机を使う行為の不一致",
+            "difficulty_basis": "立つだけの収容見込みと机を使う作業の可能性を分ける。返答の条件と本来用途がどちらも明示され、他候補は収容保証や全面拒否へ大きく飛躍するため比較は直接的。",
+            "author_self_check": "定員、机数、消防規則を作らない。",
+            "author_revisions": [
+              {
+                "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                  "author_self_check": "定員、机数、消防規則を作らない。"
+                },
+                "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+              },
+              {
+                "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                  "author_self_check": "定員、机数、消防規則を作らない。",
+                  "author_revisions": [
+                    {
+                      "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000494",
+                        "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000494",
+                        "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "topic": "立つだけなら入るという返事",
+                        "purpose": "限定された可能性を利用目的へ拡張しない",
+                        "style": "会場選びの解釈相談",
+                        "relationship": "催しを準備する同僚",
+                        "structure": "収容条件と机を使う行為の不一致",
+                        "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                        "author_self_check": "定員、机数、消防規則を作らない。"
+                      },
+                      "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                      "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+                    }
+                  ]
+                },
+                "before_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                "after_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba"
+              }
+            ]
+          },
+          "before_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+          "after_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+          "reason": "満点だけが条件の復唱と確認提案を二段で持つ構成を解消。立つ収容と机作業の見込みの別を短く述べれば質問に十分答える。他候補も会場選択への一つの判断として自然だが、保証や全面拒否への過剰解釈を含む。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000494",
+            "original_record_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000494",
+            "authored_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+            "topic": "立つだけなら入るという返事",
+            "purpose": "限定された可能性を利用目的へ拡張しない",
+            "style": "会場選びの解釈相談",
+            "relationship": "催しを準備する同僚",
+            "structure": "収容条件と机を使う行為の不一致",
+            "difficulty_basis": "立つだけの収容見込みと机を使う作業の可能性を分ける。返答の条件と本来用途がどちらも明示され、他候補は収容保証や全面拒否へ大きく飛躍するため比較は直接的。",
+            "author_self_check": "定員、机数、消防規則を作らない。 固定85の表面点検で、正答だけの復唱/追加助言を必須とせず自然な一文で意味を保つ候補へ。",
+            "author_revisions": [
+              {
+                "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                  "author_self_check": "定員、机数、消防規則を作らない。"
+                },
+                "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+              },
+              {
+                "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                  "author_self_check": "定員、机数、消防規則を作らない。",
+                  "author_revisions": [
+                    {
+                      "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000494",
+                        "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000494",
+                        "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "topic": "立つだけなら入るという返事",
+                        "purpose": "限定された可能性を利用目的へ拡張しない",
+                        "style": "会場選びの解釈相談",
+                        "relationship": "催しを準備する同僚",
+                        "structure": "収容条件と机を使う行為の不一致",
+                        "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                        "author_self_check": "定員、机数、消防規則を作らない。"
+                      },
+                      "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                      "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+                    }
+                  ]
+                },
+                "before_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                "after_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000494",
+                  "original_record_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000494",
+                  "authored_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+                  "topic": "立つだけなら入るという返事",
+                  "purpose": "限定された可能性を利用目的へ拡張しない",
+                  "style": "会場選びの解釈相談",
+                  "relationship": "催しを準備する同僚",
+                  "structure": "収容条件と机を使う行為の不一致",
+                  "difficulty_basis": "立つだけの収容見込みと机を使う作業の可能性を分ける。返答の条件と本来用途がどちらも明示され、他候補は収容保証や全面拒否へ大きく飛躍するため比較は直接的。",
+                  "author_self_check": "定員、机数、消防規則を作らない。",
+                  "author_revisions": [
+                    {
+                      "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000494",
+                        "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000494",
+                        "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                        "topic": "立つだけなら入るという返事",
+                        "purpose": "限定された可能性を利用目的へ拡張しない",
+                        "style": "会場選びの解釈相談",
+                        "relationship": "催しを準備する同僚",
+                        "structure": "収容条件と机を使う行為の不一致",
+                        "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                        "author_self_check": "定員、机数、消防規則を作らない。"
+                      },
+                      "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                      "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+                    },
+                    {
+                      "reason": "独立peerの公開手掛かりの明示性に基づく難度再見積りへ同意。",
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000494",
+                        "original_record_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000494",
+                        "authored_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                        "topic": "立つだけなら入るという返事",
+                        "purpose": "限定された可能性を利用目的へ拡張しない",
+                        "style": "会場選びの解釈相談",
+                        "relationship": "催しを準備する同僚",
+                        "structure": "収容条件と机を使う行為の不一致",
+                        "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                        "author_self_check": "定員、机数、消防規則を作らない。",
+                        "author_revisions": [
+                          {
+                            "reason": "作者再読で494Dの中心の作業可能性保証を周辺の机言及だけで半点にしないよう.25へ修正。",
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000494",
+                              "original_record_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000494",
+                              "authored_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                              "topic": "立つだけなら入るという返事",
+                              "purpose": "限定された可能性を利用目的へ拡張しない",
+                              "style": "会場選びの解釈相談",
+                              "relationship": "催しを準備する同僚",
+                              "structure": "収容条件と机を使う行為の不一致",
+                              "difficulty_basis": "条件付き肯定が実用上の留保になることを読む。明示の机用途と対照するため、社交的な婉曲だけを理由に高難度にしない。",
+                              "author_self_check": "定員、机数、消防規則を作らない。"
+                            },
+                            "before_hash": "adc5b5e0af53ab9c208542cc7f0dcd819926c7bf2f389c07e9b5e14c88a61620",
+                            "after_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384"
+                          }
+                        ]
+                      },
+                      "before_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+                      "after_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba"
+                    }
+                  ]
+                },
+                "before_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+                "after_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+                "reason": "満点だけが条件の復唱と確認提案を二段で持つ構成を解消。立つ収容と机作業の見込みの別を短く述べれば質問に十分答える。他候補も会場選択への一つの判断として自然だが、保証や全面拒否への過剰解釈を含む。"
+              }
+            ]
+          },
+          "before_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+          "after_hash": "a38b587bb3268318fcf59d65160ba774a70299e49fb4ac792772566999164312",
+          "reason": "全候補を会場利用への返事が示す範囲の説明に統一。別会場選択の助言や自由配置保証などの付加行為を除き、利用可能/不可能/確認済という確度や行為の誤推論へ絞る。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000495",
+      "authored_hash": "ad913c20f5c9e9ffd9ad55c9ce8e9c88f43e723ce76e32e292bd04d1e8f42058",
+      "topic": "町全体の初と団体の初",
+      "purpose": "初回の範囲を訂正",
+      "style": "催しの紹介文推敲",
+      "relationship": "主催団体の担当者",
+      "structure": "時系列の序数が掛かる主体範囲",
+      "difficulty_basis": "町の歴史と自団体の履歴が公開され、初の修飾範囲を戻す直接的な訂正。短い限定文と対比付き文をともに認める。",
+      "author_self_check": "別団体の名前や開催年は足さない。 第二巡で四候補の会話行為と情報の粒度を揃え、追加の明白な創作を手掛かりにしない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000495",
+            "original_record_hash": "b61e2d454c41061b2332ca076e4e94f5163d6eb4933a83f109fec84bbca7a3f6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000495",
+            "authored_hash": "b61e2d454c41061b2332ca076e4e94f5163d6eb4933a83f109fec84bbca7a3f6",
+            "topic": "町全体の初と団体の初",
+            "purpose": "初回の範囲を訂正",
+            "style": "催しの紹介文推敲",
+            "relationship": "主催団体の担当者",
+            "structure": "時系列の序数が掛かる主体範囲",
+            "difficulty_basis": "町の歴史と自団体の履歴が公開され、初の修飾範囲を戻す直接的な訂正。短い限定文と対比付き文をともに認める。",
+            "author_self_check": "別団体の名前や開催年は足さない。"
+          },
+          "before_hash": "b61e2d454c41061b2332ca076e4e94f5163d6eb4933a83f109fec84bbca7a3f6",
+          "after_hash": "ad913c20f5c9e9ffd9ad55c9ce8e9c88f43e723ce76e32e292bd04d1e8f42058",
+          "reason": "全候補を音楽祭の紹介文へ。誤答Aの同義反復、Cの最古団体という無関係な歴史を除き、町の初回/団体の毎年開催の一つの違いに集中。正答Bの主体限定とDの対比説明は自然な範囲を保つ。"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e58c3f756702904f763af6395fb346eb8c7b58a63df8d1a2e305cc49671de3e0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

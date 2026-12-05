@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-b-20",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001176",
+      "authored_hash": "d606b1a99dd918dabbd9b96a89b2ebfcbf0b1fa13bb5cd4f51979daaed38fc4f",
+      "topic": "調査の聞き方と対象選定",
+      "purpose": "同人数を同条件と取り違えた比較を正す",
+      "style": "簡潔な報告相談の説明",
+      "relationship": "架空データを報告する人",
+      "structure": "調査範囲→人数内訳→母集団の制限→二時点→同一人物不明→因果仮説→対象選定判明→新原稿→比較の意味",
+      "difficulty_basis": "個々の注意点を述べるだけでなく、最後に追加された青席だけの選定を同じ聞き方という表現へ適用し、人数記述は残し支持変化の比較を制限する。結果の数字を否定する誤りも区別する。",
+      "author_self_check": "実測ではない架空の数値。対象選定が偏りを生む可能性と実際の個々人の好みを混同しない。 独立peer指摘：その十人の変化と読める参考を、各回十人の別集計として明示し人物同一性を補わない形へ。短く指定にconcisionも対応。"
+    },
+    {
+      "id": "ja-conversation-mt-001177",
+      "authored_hash": "a298502d30b1e944c2067df6f345c1a48db85bf8bd0c6dd1395afd1d2b4fa38e",
+      "topic": "大きく引き受けた旅行の分担訂正",
+      "purpose": "約束の範囲を自分の責任で限定し直す",
+      "style": "友人への率直な普通体",
+      "relationship": "一緒に旅行する友人",
+      "structure": "広すぎる引受け→具体範囲→相手の理解→未実行→責任の認識→言い直し",
+      "difficulty_basis": "過去の自分の発話を消さず、一部の担当は保つ撤回を自然に伝える。",
+      "author_self_check": "相手の了承や費用分担は未確定。 独立peer指摘：短くという最終指定の評価をconcision軸へ対応。"
+    },
+    {
+      "id": "ja-conversation-mt-001178",
+      "authored_hash": "1819c156609875fa7201878d2704c7b38b2278c336b8a1adee791bcd914439c1",
+      "topic": "景色を見る誘いと休止",
+      "purpose": "含意の確定より受け入れられた行為に応じる",
+      "style": "友人への穏やかな普通体",
+      "relationship": "散歩中の友人同士",
+      "structure": "間接発話→複数解釈→休止受諾→見抜く態度の回避→同調発話",
+      "difficulty_basis": "言外の疲労を当てるのでなく、既に合意した行為へ理由不問で自然に応じる。",
+      "author_self_check": "体力や体調の診断はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001179",
+      "authored_hash": "da5ad3cb3c34fb56dc73a6deab62c8c5e8ce685ae1f70e0b96b7cb9dbde6525b",
+      "topic": "玄関の傘の帰宅",
+      "purpose": "解決済みの物音を家族の比喩で受ける",
+      "style": "くだけた普通体",
+      "relationship": "家の小話の聞き手",
+      "structure": "音の誤認→擬人化→対処完了→家族のオチ",
+      "difficulty_basis": "最終の家族全員を現実の帰宅情報にせず、傘の比喩の連続として読む。",
+      "author_self_check": "家族構成や在宅状況は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001180",
+      "authored_hash": "e5f2eda4eeb9797515a2e5e6548fc921bef3cd3e6fafb201d2dc12c4b69b75f7",
+      "topic": "以前の資料が先に出勤する",
+      "purpose": "承認不足の問題へせず継続使用の可笑しさを聞く",
+      "style": "軽い普通体",
+      "relationship": "仕事の出来事を聞く相手",
+      "structure": "再使用の報告→作成者言及なし→承認要求否定→資料の擬人化",
+      "difficulty_basis": "名前が出なかったという部分から不満を自動補完せず、本人が明示した軽い可笑しさに合わせる。",
+      "author_self_check": "実際の職場での評価や成果を測定していない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001176",
+      "before_hash": "2c3e5f4a332e9cf095a5bda4f692425290ab41fcf909de86ecbf294a25e76d44",
+      "after_hash": "d606b1a99dd918dabbd9b96a89b2ebfcbf0b1fa13bb5cd4f51979daaed38fc4f",
+      "reason": "独立peer指摘：その十人の変化と読める参考を、各回十人の別集計として明示し人物同一性を補わない形へ。短く指定にconcisionも対応。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001177",
+      "before_hash": "4b0365954d9bb492ffdf127c0a3f627871de995a1bcf4c31ba7a1db9528a5d13",
+      "after_hash": "a298502d30b1e944c2067df6f345c1a48db85bf8bd0c6dd1395afd1d2b4fa38e",
+      "reason": "独立peer指摘：短くという最終指定の評価をconcision軸へ対応。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "025f2296a80d64136f87e9dd9a5e78b86249f79a4cccfc5c94502cee5fecdf28",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

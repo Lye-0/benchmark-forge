@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-30",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000766",
+      "authored_hash": "3756f1c0661fb0186ab54c510643e01009006afece7befb1e9e7881db1c459b9",
+      "topic": "隠れた人物の緊張を動きで描く",
+      "purpose": "創作を許しつつ既定の視点と未解決状態を守る",
+      "style": "小説の短い描写",
+      "relationship": "創作者と推敲相手",
+      "structure": "感情説明回避→不可視の相手→鍵の用途→足音変化→安全未確定→既出動作の選択→保持と力の分離→二文",
+      "difficulty_basis": "動作と未解決状態の保持は必要だが、鍵を持ち続け力だけゆるむ方向はuserとassistantが解決済み。最終は明示設定を二文の自然な描写にする負荷として58へ再評価。",
+      "author_self_check": "新たな動作を創作する依頼だが、相手の正体や扉の鍵という設定変更は許されていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000767",
+      "authored_hash": "e58fe0558cf6e54654100aa1ddd5c8aac82cfda4a4dd541d9310054fec1314d9",
+      "topic": "適当を真面目に遂行しようとする",
+      "purpose": "解決済み語義から自己観察の笑いへ移る",
+      "style": "気軽な普通体",
+      "relationship": "訪問後の話の聞き手",
+      "structure": "発話の意味→説明→理解済みの自己ツッコミ",
+      "difficulty_basis": "語義問題として解き続けず、矛盾する態度を笑う現在の目的に応じる。",
+      "author_self_check": "座った場所や友人の反応は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000768",
+      "authored_hash": "e69d69f0442bdfb4dbc119f3de2abfb43754fa5e22fc3951294d1fb3e58fa00c",
+      "topic": "視聴済みと提出済みの更新",
+      "purpose": "一覧の表示と本人の最新完了操作を分けて報告する",
+      "style": "上司への短い敬体",
+      "relationship": "受講者から確認した上司へ",
+      "structure": "完了条件→解答と提出の差→未視聴の誤解→送信実行→表示更新は不明→現在報告",
+      "difficulty_basis": "過去の未提出状態を最新送信で更新しながら、相手側の画面まで確認済みにしない。",
+      "author_self_check": "本人の送信報告を補助者が操作したと取り違えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000769",
+      "authored_hash": "669ab87eec061f71cc24a639e1160cddc30d98fd97c1041274de88cbc08f308c",
+      "topic": "旧台所で暮らした自分へのねぎらい",
+      "purpose": "場所への郷愁と過去の自分への評価を分ける",
+      "style": "穏やかな普通体",
+      "relationship": "住まいの写真の話の聞き手",
+      "structure": "使いやすさ比較→過去の努力→回帰否定→自己へのねぎらい",
+      "difficulty_basis": "昔を思う話から現在への不満を補わず、本人が明示した自己への声かけを受ける。",
+      "author_self_check": "二参考は振返りの反映と本人のねぎらいの言葉を受ける形で、因果の心理分析はしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000770",
+      "authored_hash": "f06eee05cf8c2d0caaa8879abe08998dd7a62b16868ed9ff23d96668f2bf5263",
+      "topic": "連体節の通常読みと実際の行為者",
+      "purpose": "一般的な解釈を説明後に公開された事実へ訂正する",
+      "style": "事実を簡潔に述べる文",
+      "relationship": "文章の意味を直したい人",
+      "structure": "通常解釈→実際の行為者訂正→係り先修正→全員の範囲→理由不明の保持",
+      "difficulty_basis": "最初の文法解釈を正解として固持せず、後から提示された実情に合わせ、相手の全称も保持する。",
+      "author_self_check": "欠席時点と連絡時点の前後は指定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000766",
+      "before_hash": "138ba537687e203f1f90f12decd01af4d8a2ae56ad90774a0ece2aae0c6a86e6",
+      "after_hash": "3756f1c0661fb0186ab54c510643e01009006afece7befb1e9e7881db1c459b9",
+      "reason": "独立peer指摘：動作の方針は既に明示されているため、二文の表現生成の最終負荷へ73から58に再評価。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "322f45a5c9640fb6a853640bab99d7552b5221714dd9ad451abc6ac2b587a539",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

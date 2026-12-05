@@ -1,0 +1,100 @@
+{
+  "batch_id": "C-mt-b-53",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001349",
+      "authored_hash": "463dac0234988e7987db2920733b5f6c56466a7c48ee8aa3cf41a7ab6bcfb4d0",
+      "topic": "雨天中止から限定対象の室内実施へ",
+      "purpose": "例外の範囲と宛先の確認済み状態を保つ",
+      "style": "参加者への短い敬体",
+      "relationship": "会を案内する人",
+      "structure": "雨天中止→室内確保→定員→確認済み宛先→晴天維持→案内",
+      "difficulty_basis": "今回だけの変更を恒常ルールにせず、宛先の前提を再度全体募集へ広げない。",
+      "author_self_check": "実際の予約や定員計算を行う課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001350",
+      "authored_hash": "299b1d37b9955ffb12c1f1e8905fa5bcc56e38e7134670cc8e71273a19252fa3",
+      "topic": "離れた所からの初めての呼びかけ",
+      "purpose": "出来事の喜びを発達の大きな結論へしない",
+      "style": "穏やかな普通体",
+      "relationship": "甥に呼ばれた人の聞き手",
+      "structure": "誤名→自発性→訂正済み→距離補完の修正→一回の喜び",
+      "difficulty_basis": "意図に合わせるだけでなく固定assistantの事実補完も最新訂正に従って捨てる。",
+      "author_self_check": "甥の年齢や診断を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001351",
+      "authored_hash": "4f4dec086f1a3af3722f4a1bceb2f778f9cdebcd5d3aaa0a774b443b37893371",
+      "topic": "二つの用事に返るそれの未確定範囲",
+      "purpose": "後続理由でも確定しない担当範囲を質問する",
+      "style": "母への自然な確認",
+      "relationship": "家の用事を分担する子",
+      "structure": "省略の不明→二用事→帰宅後という理由→特定不能→電話は除外→範囲確認",
+      "difficulty_basis": "もっともらしい後続理由が両候補に当てはまるため、一方への推測を確定させず両方の可能性も残した確認が必要。",
+      "author_self_check": "一回の確認であれば二文も可。完了した電話は新しい候補に含めない。"
+    },
+    {
+      "id": "ja-conversation-mt-001352",
+      "authored_hash": "49f8d46c12c931d02fa6e60ce0654690dd785b73e705f934685093a44af21a9b",
+      "topic": "対戦相手のいない最後の一個の勝利",
+      "purpose": "小さな満足を実競争へ変えず共有",
+      "style": "くだけた短文",
+      "relationship": "帰り道の小話の相手",
+      "structure": "最後の一個→競争否定→勝ち顔の比喩",
+      "difficulty_basis": "競争のない状況での誇張を字義的な勝利へしない。",
+      "author_self_check": "他客の行為を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001353",
+      "authored_hash": "32b01482b2360eb7315e4a194a7fb92d1efe8c04a74d9bf5b84064af2637e457",
+      "topic": "読了と理解と実施のチェック欄",
+      "purpose": "短縮依頼の対象を表示名へ限定する",
+      "style": "短い欄名",
+      "relationship": "学習用シートを作る人",
+      "structure": "短縮依頼→欄名へ訂正→理解との差→実施欄別→名称のみ",
+      "difficulty_basis": "何を短くするかの目的変更を採用し、読んだことを技能達成へ強めない。",
+      "author_self_check": "参考以外の読了を表す自然な名称も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001354",
+      "authored_hash": "9dc8089f7728e6b5d745115b24e7d0061dc9c61092084f2c6e9cf0dc0a426160",
+      "topic": "返却済みの誤報と変わらない謝意",
+      "purpose": "事実訂正を感謝の撤回にしない",
+      "style": "友人への短い普通体",
+      "relationship": "傘を借りた人",
+      "structure": "返却誤認→手元発見→謝意維持→日時未定→謝罪の量→文案",
+      "difficulty_basis": "誤った完了報告だけを撤回し、実行予定を親切さとして補わない。",
+      "author_self_check": "実送信や返却操作を行ったとは言わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001355",
+      "authored_hash": "4901a1b886094591c776663d5c3a8dcbc2e6e41f5c2dd79e2c6603c8f204ee67",
+      "topic": "消しゴムの控え選手の発見",
+      "purpose": "発見を交代実施へ進めず擬人化を受ける",
+      "style": "気軽な普通体",
+      "relationship": "引き出しの小話の相手",
+      "structure": "新品発見→使用中の小ささ→選手の対比",
+      "difficulty_basis": "発見という現在地点を保ち、交換や廃棄を実行済みにしない。",
+      "author_self_check": "使用年数や使い手の性格を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001351",
+      "before_hash": "a24e26a90495eefabb6137f046f2a703520f0fec0ccbbbc9809ac9e2da575284",
+      "after_hash": "4f4dec086f1a3af3722f4a1bceb2f778f9cdebcd5d3aaa0a774b443b37893371",
+      "reason": "peer指摘後A757全文比較で赤囲みのみ削除と中身/別注記保持の編集指示が同じ骨格と認め、未確定の担当範囲を確認する別機能へ全面再著述。",
+      "comparison_id": "ja-conversation-mt-000757",
+      "comparison_hash": "ea9793664bf5dc986415c20219eb08f3510bdcbb8c05b508797009c403da82f1",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "60001436b360d44a427678259b33fab0e98380c5e0b28085579094376bc37de0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

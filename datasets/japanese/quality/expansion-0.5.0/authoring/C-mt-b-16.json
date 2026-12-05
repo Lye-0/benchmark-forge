@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-16",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001156",
+      "authored_hash": "fef59adfc47f94184df759aa8518d74a84eb7e77f47d9674f10ee7803ec927a4",
+      "topic": "常連の笑いを写真から読み返す会話劇",
+      "purpose": "新しい証拠で台詞の解釈を更新し心情断定を避ける",
+      "style": "余韻のある独り言",
+      "relationship": "劇中の新人店員と元店員の客",
+      "structure": "設定の分岐→非難回避→言い直し→笑いの留保→注文→勤務歴の開示時期→曖昧な先輩→写真→裏書き→舞台上の提示→感情保持→最後の読み替え",
+      "difficulty_basis": "固定assistantは各情報の役割を助言するが最後の先輩の台詞と裏書きを結んだ心情解釈は提示していない。誰が頼る側だったかを更新し、同時に笑いの理由を断定しない台詞を生成する。",
+      "author_self_check": "常連の内心を一意の正解にせず、自己回想の可能性を根拠付きで出す別の自然な台詞も許す。"
+    },
+    {
+      "id": "ja-conversation-mt-001157",
+      "authored_hash": "c561a084fa8ffff7718dd1ee7f1e1308ad78283017e42092827e762d50ed0f59",
+      "topic": "借りた服を返す満足",
+      "purpose": "所有を増やすこと以外の納得を受ける",
+      "style": "落ち着いた普通体",
+      "relationship": "返却後の気持ちを聞く相手",
+      "structure": "贈与提案辞退→損という他者評価→感謝との分離→経験の完了",
+      "difficulty_basis": "服や友人への否定と所有希望のなさを混同せず、最終の完了感へ合わせる。",
+      "author_self_check": "感謝メール作成の依頼へ変えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001158",
+      "authored_hash": "04e960972c2590d113c9c690437d6a7782f7cf78a00a0acaa702da5b6e829f0c",
+      "topic": "修正版メールの再送依頼",
+      "purpose": "未確認と未送信を区別して頼む",
+      "style": "普段の取引相手への敬体",
+      "relationship": "毎週連絡する担当者同士",
+      "structure": "再送希望→文案→不着断定回避→確認経緯省略→関係に合う簡潔化",
+      "difficulty_basis": "自分の確認状態を原因断定へ強めず、既知の方針を自然な短い依頼へ整える。",
+      "author_self_check": "送付時刻や添付名は補わない。 独立peer指摘を受け、普段の相手に合う敬体の評価をregister軸へ対応。"
+    },
+    {
+      "id": "ja-conversation-mt-001159",
+      "authored_hash": "fd8bf6fdd754817f42a8e3615ad4314addcb639462ace807212acd17dca75a5b",
+      "topic": "配布先ごとの追加物",
+      "purpose": "追加される内容から対象の封筒を指す",
+      "style": "一語回答",
+      "relationship": "配布準備をする人",
+      "structure": "色と対象→中身の変更→不変の対象→追加物からの逆参照",
+      "difficulty_basis": "直近の茶色ではなく役割表を追加した側を参照する。知識はすべて明示されている。",
+      "author_self_check": "中身が同じという旧状態を更新する。"
+    },
+    {
+      "id": "ja-conversation-mt-001160",
+      "authored_hash": "25606db99e55a8132f5b27d843e604e74b545f10f5b47bfc57402729c3bb9cc2",
+      "topic": "あらすじ紹介と本人の園芸への寄り道",
+      "purpose": "話題復帰後に結果を伏せた紹介へ戻す",
+      "style": "短い紹介文",
+      "relationship": "読書紹介を書く人",
+      "structure": "あらすじ範囲→主人公の目的→私生活へ脱線→元の文へ復帰",
+      "difficulty_basis": "元の本と本人の園芸を混ぜず、目的だけから結末を保証しない興味づけの文を作る。",
+      "author_self_check": "問いの形以外でも目的と未確定の先を保つ紹介文なら許す。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001158",
+      "before_hash": "db631738f93c676afb428e192a53a7a9e00a1e0d3edebd9fc4216ee0001c6c74",
+      "after_hash": "04e960972c2590d113c9c690437d6a7782f7cf78a00a0acaa702da5b6e829f0c",
+      "reason": "毎週連絡する相手への敬体の調整は明示した採点目的のためregister軸を追加。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "8aeb01fd144a22d4cf51360bc2ecfbdc3165e2d3974730ca5f04bd8c1d028787",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

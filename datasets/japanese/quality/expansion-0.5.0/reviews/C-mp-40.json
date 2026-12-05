@@ -1,0 +1,72 @@
+{
+  "batch_id": "C-mp-40",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000711",
+      "reviewed_hash": "7cb125c74b3989a6e9f4f877666e18e035ba7e48704d8a013fd21380eded792f",
+      "judgment": "accept",
+      "basis": "神/塩の評価極性を区別し、具体サービスや店員悪意は補わない。誇張を文字どおり宗教/塩分にせず36の基本語義に整合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000712",
+      "reviewed_hash": "65527ac1ed03bef8e252f9fd08a58f45f27c9ddc2012d1678968ac23817674ca",
+      "judgment": "accept",
+      "basis": "両case全文再読。会議出席必須と抜けない指輪が直前に明示される直接照合として32の根拠が整合し、予定と物理除去を区別する参考も原因や実施を補わない。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000712",
+          "reviewed_hash": "c12b7c4d4e59cc39e076803be3f1cb7ab3f47a16696bfeba3028267198914166",
+          "judgment": "revise",
+          "basis": "両側に出席必要/指から抜けないと正解相当の具体内容が明示される。意味は妥当だが49より低め32の直接照応が適切。",
+          "issues": [
+            "両側に出席必要/指から抜けないと正解相当の具体内容が明示される。意味は妥当だが49より低め32の直接照応が適切。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "value": 32
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "value": "直前の話題に出席が必要/指から抜けないという主読みの内容が直接書かれており、その対象を外せないへ補う一段階の確認。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000713",
+      "reviewed_hash": "6b995c27bbd3942d150fc248305be39833033d5574c344a5c247d712a1d4ca51",
+      "judgment": "accept",
+      "basis": "をの欠勤とでの休息場所を区別し、Bの通常勤務やAの病気を補わない。会社で休むのやや特殊な状況も文の意味として自然に解釈可能。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000714",
+      "reviewed_hash": "d6f418a5929d8c8416436fd68224ddd13c533a5dcb88357450dcad524db3195d",
+      "judgment": "accept",
+      "basis": "控えめな肯定の主行為を共通にし、まんざらの照れや満足の最大化を必須にしないsameが妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000715",
+      "reviewed_hash": "2446c50387d7ac64005f689005738169425742657a1747e3d0056aaf900af284",
+      "judgment": "accept",
+      "basis": "反抗と評価された返答/返答一般を区別。Aの語義と相手の実際の捉え方の可能性を分け、永久禁止や服従判断を補わない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "c5786779e432769dca25585d95e8f1affcc051f4cc056e05086803474b3b88ab",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

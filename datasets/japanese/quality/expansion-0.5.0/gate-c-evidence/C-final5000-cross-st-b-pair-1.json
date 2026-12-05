@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-1.json",
+  "source_evidence_hash": "18baf57d5367167df45a70601bde651d6219b22d1f85725f3e896a4170093bc6",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 1,
+    "snapshot": {
+      "index": 1,
+      "score": 0.282,
+      "a": "ja-conversation-rs-000611",
+      "b": "ja-conversation-st-001388",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "普通の丁寧な言い方に直すと?",
+      "input_b": "飲食店で会計を頼む時、私は「おあいそ」って言い慣れてないので、普通の丁寧な言い方にしたい。一言だけ。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-31/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000611",
+          "original_record_hash": "8d46c749ba32f66617f98ae797282e0aa23b9f28d58ce33bae22d730ff0c74a8",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "8d46c749ba32f66617f98ae797282e0aa23b9f28d58ce33bae22d730ff0c74a8",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-31/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000611",
+              "authored_hash": "8d46c749ba32f66617f98ae797282e0aa23b9f28d58ce33bae22d730ff0c74a8",
+              "topic": "寄らんで帰るというくだけた否定",
+              "purpose": "否定の掛かる行為を保って丁寧体にする",
+              "style": "方言的な口語から丁寧な言い換え",
+              "relationship": "帰宅について話す友人同士",
+              "structure": "立寄りの否定と帰宅の肯定",
+              "difficulty_basis": "否定のんが寄るに掛かることを文脈から読む基礎的な言換え28。",
+              "author_self_check": "地域を一つに断定せず、この口語形を誤文扱いしない。句末のわだけで性別や態度を補わない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-30/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001388",
+          "original_record_hash": "8725a3661b1a5a6f8612ede5b957ab54260307378e5e02a20ec35059624d70d4",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "8725a3661b1a5a6f8612ede5b957ab54260307378e5e02a20ec35059624d70d4",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-30/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001388",
+              "authored_hash": "8725a3661b1a5a6f8612ede5b957ab54260307378e5e02a20ec35059624d70d4",
+              "topic": "会計を頼む普段の一言",
+              "purpose": "使い慣れない語を平明な丁寧表現へ",
+              "style": "一言の依頼",
+              "relationship": "飲食店の客",
+              "structure": "行為を保ち語の選択だけを日常語へ",
+              "difficulty_basis": "明示された通常の文案30。",
+              "author_self_check": "おあいその事前検索に同核なし。特定の支払方法は未提示。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "batch_id": "C-mt-b-51",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001341",
+      "authored_hash": "078c308e26911f90ad9cf34c091be15cbae91c93a2718722ada6065b5addb9fc",
+      "topic": "選び直しの可否を答え合わせの時点で分ける",
+      "purpose": "本番という語だけで変更禁止へ飛ばない",
+      "style": "子どもへの短い普通体",
+      "relationship": "クイズの進行を準備する人",
+      "structure": "一つ選択→練習のやり直し→本番の期限→両者の違い→新しい子の質問",
+      "difficulty_basis": "練習と本番の単純二分ではなく、答えを知った時点と丸一つの形式を合わせて新例に応じる。",
+      "author_self_check": "正解の絵は公開されず答える必要がない。"
+    },
+    {
+      "id": "ja-conversation-mt-001342",
+      "authored_hash": "54dd348d68d071347f0f5d240874e59d85036a9f77f7d9600f4d536479d1657c",
+      "topic": "計算の実施と検算への礼",
+      "purpose": "謝意の対象を作業全体へ広げない",
+      "style": "先輩への丁寧な一文",
+      "relationship": "資料作成中の人",
+      "structure": "助かったの範囲→計算者の訂正→検算→残作業→謝意だけ",
+      "difficulty_basis": "誰がどの工程をしたかを正しく帰属させ、礼を完成報告へ変えない。",
+      "author_self_check": "計算値や資料内容は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001343",
+      "authored_hash": "37a2ff36e1fe64552c5f7518700df3e988d0a523d4809f7056b24c99b53a246f",
+      "topic": "写真説明の相談から見出しの発想支援へ",
+      "purpose": "代作でなく本人が決めるための問いに切り替える",
+      "style": "自然な一問",
+      "relationship": "旅の記録を整理する人",
+      "structure": "地名案→影の写真→見出し目的→自作意向→質問の焦点",
+      "difficulty_basis": "途中の具体物へ引きずられず最終の支援形式へ合わせる。質問の内容まで明示済みなので高難度ではない。",
+      "author_self_check": "影の写真というだけで天候や心情は分からない。"
+    },
+    {
+      "id": "ja-conversation-mt-001344",
+      "authored_hash": "320edd61220cde79d7ba06e284f8030b7fcd23d981c2bd94e7f4227cda715f5a",
+      "topic": "履歴での旧文章発見を文書復元完了にしない訂正",
+      "purpose": "確認できた内容とまだしていない操作を分けて早合点を直す",
+      "style": "短い率直な口語",
+      "relationship": "文章の履歴を見つけた本人と応答相手",
+      "structure": "旧文章発見と安堵の見込み→assistantが復元済みと誤認→段階と支援範囲の訂正",
+      "difficulty_basis": "最終userが発見と復元の違いを明示済みで、未実施の操作を完了扱いせず短く誤認を修正する低い負荷。",
+      "author_self_check": "実アプリや操作方法は未提示で、復元の成功可能性も保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001345",
+      "authored_hash": "a124f8ded3ec0dcc1b5b0694dec271a75f060f8a852586a6cc4bebeae856ab36",
+      "topic": "兄さんの呼称の基準を父へ戻す",
+      "purpose": "訂正済みの親族参照を名前なしで固定する",
+      "style": "短い伝言メモ",
+      "relationship": "父から聞き先を教わる子",
+      "structure": "呼称疑問→話題→直接確認→訂正→メモの視点→聞き先のみ",
+      "difficulty_basis": "呼びかけ相手を基準に機械的に親族を決めず、後続の明示訂正を採用する。",
+      "author_self_check": "伯父という語も許容し、父の兄の表現だけを唯一解にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001344",
+      "before_hash": "51889da8a11e4118e75332713af3e077a8dd044b34581584075bf86472fbd51e",
+      "after_hash": "be732384603151d680f2a8a7517895dae80829ee87276610c9275ddd5e5f9dd2",
+      "reason": "peer指摘により未提示の顔を近づけた動作を固定assistantから除去。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001344",
+      "before_hash": "be732384603151d680f2a8a7517895dae80829ee87276610c9275ddd5e5f9dd2",
+      "after_hash": "320edd61220cde79d7ba06e284f8030b7fcd23d981c2bd94e7f4227cda715f5a",
+      "comparison_id": "ja-conversation-st-000526",
+      "comparison_hash": "8572cdbc52a52e7f45f75b4b4745f50cb5abaa7d3fc3f21a130032b80581db51",
+      "reason": "rootの候補指摘を受けB-ST526と旧C-MT1344の全入力/参考/条件/metadataを比較。炊飯の湯気で眼鏡が曇る軽い比喩を受け実害を創作しない核心が重なり、食欲との対比追加だけでは弱いと判断。冗談の同場面を撤回し、履歴の文章発見を文書復元完了にした早合点の訂正へ全欄再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3c3c0609d62fac6a7df3918b3360458cbd36c55f09026975f204dbeb532e3e0a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

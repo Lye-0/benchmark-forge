@@ -1,0 +1,122 @@
+{
+  "batch_id": "C-rs-24",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000576",
+      "authored_hash": "f27f126fdbe244ea893a64dcb5bf16b26894c3c759796e663dd52ecaeb20c2e0",
+      "topic": "駅からの濡れない経路を残す紹介見出し",
+      "purpose": "本文移動案を撤回して見出しの情報範囲を保った短縮へ戻る",
+      "style": "短い施設紹介見出し",
+      "relationship": "紹介文を書く人と編集を手伝う相手",
+      "structure": "目的の修正と経路の起点・範囲の保持",
+      "difficulty_basis": "assistantの本文移動案が直近で退けられ、Bの利点を見出しとして残す。起点は明示されているため過度に高くせず43。",
+      "author_self_check": "四候補とも見出しだけで、正答だけ長い説明や留保を付けない。駅前という未確認の位置を採用済み事実にはしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000577",
+      "authored_hash": "b1a1e009f77b597688403a06a283fba78b45954d1a5557de6470c212a5c085f6",
+      "topic": "目次のある冊子に索引を追加する作業",
+      "purpose": "索引の役割を具体的な編集作業として説明する",
+      "style": "作業メモの一文",
+      "relationship": "冊子を編集する人",
+      "structure": "用語からの検索と章順・内容要約・出典確認の別",
+      "difficulty_basis": "索引という語の機能を知れば、公開された目次との違いを直接選べる34。候補はどれも情報を対応させる一覧作業で、口調や補足量による優劣ではない。",
+      "author_self_check": "四候補とも同じ作業記述の粒度。一意の用語や五十音順を隠れた採点条件にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000578",
+      "authored_hash": "4925bd94ef6b80941075a83b20ce0bff194a0e10961aab2487e21cab5579bd1f",
+      "topic": "おすすめ棚で選ぶ一冊の単位",
+      "purpose": "選ぶ本の数の範囲を確認する",
+      "style": "グループ連絡への聞き返し",
+      "relationship": "読書グループの参加者同士",
+      "structure": "各人一冊と全体一冊、選択と紹介の実行者",
+      "difficulty_basis": "本人が確認したい各自一冊/グループ一冊の二通りを既に示しており、Dのようにそのまま質問化できる。候補の時期や紹介者へのずれは直接見分けられるため暫定28。",
+      "author_self_check": "短いDを説明不足で減点しない。みんなのおすすめという棚名だけで全員合意の一冊と決めない。",
+      "author_revisions": [
+        {
+          "reason": "Independent full review: direct supplied alternatives support lower uncalibrated difficulty",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000578",
+            "original_record_hash": "5a2f7f64eb3d37c75e25c0353fefade127d5cd3962527cd49f1faf4815f6de4f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000578",
+            "authored_hash": "5a2f7f64eb3d37c75e25c0353fefade127d5cd3962527cd49f1faf4815f6de4f",
+            "topic": "おすすめ棚で選ぶ一冊の単位",
+            "purpose": "選ぶ本の数の範囲を確認する",
+            "style": "グループ連絡への聞き返し",
+            "relationship": "読書グループの参加者同士",
+            "structure": "各人一冊と全体一冊、選択と紹介の実行者",
+            "difficulty_basis": "本人が確認したい二通りを明示しており、複雑な曖昧性解消として値を上げない40。全候補が同じ確認質問だが、時期や紹介者へのずれを区別する。",
+            "author_self_check": "短いDを説明不足で減点しない。みんなのおすすめという棚名だけで全員合意の一冊と決めない。"
+          },
+          "before_hash": "5a2f7f64eb3d37c75e25c0353fefade127d5cd3962527cd49f1faf4815f6de4f",
+          "after_hash": "4925bd94ef6b80941075a83b20ce0bff194a0e10961aab2487e21cab5579bd1f"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000579",
+      "authored_hash": "f5e7ea29067164057b817c6febfa11cd75c895fd2f30f025e6f007d3be751a9d",
+      "topic": "事情説明ではなく軽い二択で気を紛らわせたい友人",
+      "purpose": "本人が選んだ気分転換の方法に沿って返す",
+      "style": "友人へ送る軽い二択の問い",
+      "relationship": "友人同士",
+      "structure": "二択という形式の中で気分転換と事情説明を区別",
+      "difficulty_basis": "事情説明を望まず軽い二択を求める本人の目的が明示され、どの候補も二択の問いという同じ形式。質問の中身が気分転換か事情への掘下げかを区別する29。",
+      "author_self_check": "543との旧同核を全面廃止し、出来と完遂の評価ではなく、友人が求める気分転換への返信へ変更。全候補同じ二択質問で、正答だけ共感前置きや笑を付ける手掛かりを使わない。事情を聞かないことを将来も話せないという制限にはしない。",
+      "semantic_triage": [
+        {
+          "compared_id": "ja-conversation-rs-000543",
+          "compared_hash": "fe3a65b92b181bd022704b874718c9323b256c560f834d5a1647bdbf85791bb0",
+          "before_hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+          "judgment": "replace_new579",
+          "basis": "両入力/全候補得点理由/metaを全文比較。旧579は昔の短編、543は初朗読だが、作品の出来と完遂の価値を分けて本人に拍手を送る主核が同じ。新579は気分転換の二択と事情説明の選択を区別する別目的に全面置換。"
+        }
+      ],
+      "author_revisions": [
+        {
+          "reason": "Independent full review and author full comparison: replace repeated quality-versus-completion core shared with543",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000579",
+            "original_record_hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000579",
+            "authored_hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+            "topic": "昔の短編を書き切った自分への評価",
+            "purpose": "技術的な拙さと完成させたことの価値を分けて受け止める",
+            "style": "作品を読み返した感想への共感",
+            "relationship": "雑談する相手",
+            "structure": "今から見た過去作品の拙さと当時の完遂への肯定",
+            "difficulty_basis": "本人が二つの評価を明示するので高難度にしない。過去作品の評価と現在の能力・今後の改稿決定を分ける38。",
+            "author_self_check": "ねぎらいだけでなく比喩的な拍手の共有も満点。作品の質を根拠なく高いと言い直したり、今は上達したと励ますことを必須にしない。"
+          },
+          "before_hash": "a9798e0b1b5eaacdfd3fdd572d203107510e4d73c9516f0ee489d424d17a86e5",
+          "after_hash": "f5e7ea29067164057b817c6febfa11cd75c895fd2f30f025e6f007d3be751a9d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000580",
+      "authored_hash": "0a59dc1d36d4481860e13ebf7f29683014e12824ac826dba382e2aa190ec1209",
+      "topic": "名刺がない相手と連絡先を交換する",
+      "purpose": "紙の名刺でなく連絡可能性という目的に沿って依頼する",
+      "style": "初対面の会合での丁寧な依頼",
+      "relationship": "会合で話した二人",
+      "structure": "目的としての連絡手段と紙の名刺という媒体",
+      "difficulty_basis": "本人の目的は公開され、四候補とも丁寧な依頼。手段の代替と不要な紙への固執を区別する37。",
+      "author_self_check": "メールという選択肢は提案として尋ねるもので相手のアドレスや既知連絡を創作しない。Aは後日連絡の役には立ち得るので.5、Cは不要な個別作成まで求める重大不足.25。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9ea4d307b1196de438c11a4c8e84a4a0e48cfa5be1c29617f74f749345cc1763",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

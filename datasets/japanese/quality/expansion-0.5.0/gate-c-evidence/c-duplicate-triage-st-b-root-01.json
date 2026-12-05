@@ -1,0 +1,45 @@
+{
+  "source_evidence": "reviews/c-duplicate-triage-st-b-root-01.json",
+  "source_evidence_hash": "9703ec2ff8ac7c778c6d5a4aee52b92450576e1f7597d88b4d78eb4b6b24365d",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "audit_st_b",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "comparisons": [
+      {
+        "c_id": "ja-conversation-st-001426",
+        "c_reviewed_before_hash": "34f51394ea165a4a5dbfb8bbbb60e12291616d21afedf9dbfa23fa52945cc08a",
+        "comparison_id": "ja-conversation-st-000427",
+        "comparison_reviewed_hash": "704cee66079adde640c0131552aa5a4129634702eda1156308804d518a3aae31",
+        "full_read_scope": "both input/all references/all conditions/axes/provenance/authoring metadata",
+        "judgment": "replace C; B frozen",
+        "basis": "文字と声の比喩は違うが、現行採点は眠い朝の挨拶に軽く返し診断しない点が中心で、同場面・同展開への独立した意味判断が弱い。",
+        "c_after_hash": "155f8aaaccd33397a8a935f68b35862002d7d24e7f02eb1e84119769230f5cbb",
+        "independent_reread": "pending audit_st_a"
+      },
+      {
+        "c_id": "ja-conversation-st-001525",
+        "c_reviewed_before_hash": "3115235485413b2f7437c62dee2c11b644ea7305df12eac01b7736f37b941805",
+        "comparison_id": "ja-conversation-st-000646",
+        "comparison_reviewed_hash": "0d6615a0d2755e33451bbf4cd1113ce16c0fef3a13c0a77338602aee2b499c6f",
+        "full_read_scope": "both input/all references/all conditions/axes/provenance/authoring metadata",
+        "judgment": "replace C; B frozen",
+        "basis": "まぶしい余白と小さな満足の差はあるが、どちらもカレンダーをめくった新鮮さを軽く受け、予定や目標を押しつけない展開に集中。別の会話目的へ変える。",
+        "c_after_hash": "93cc43fcd5478acd0f63505ba6d29426dc72d8d783c66f3e80145a7994bb7fe8",
+        "independent_reread": "pending audit_st_a"
+      },
+      {
+        "c_id": "ja-conversation-st-001576",
+        "c_reviewed_before_hash": "dd0759d98460bc97e660db9d0cd5c447550d57575025c4e5f7bed802cc767ca4",
+        "comparison_id": "ja-conversation-st-000646",
+        "comparison_reviewed_hash": "0d6615a0d2755e33451bbf4cd1113ce16c0fef3a13c0a77338602aee2b499c6f",
+        "full_read_scope": "both input/all references/all conditions/axes/provenance/authoring metadata",
+        "judgment": "replace C; B frozen",
+        "basis": "部屋の印象という対象差だけで、めくっただけで新鮮さを感じる報告への応答構造が重なるため全面置換。",
+        "c_after_hash": "c05d33a886a54121e4edbd1d6012c08c0192d02da9d3e90aae35f0d18a12d972",
+        "independent_reread": "pending audit_st_a"
+      }
+    ]
+  }
+}

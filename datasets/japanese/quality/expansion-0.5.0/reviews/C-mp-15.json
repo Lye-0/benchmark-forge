@@ -1,0 +1,184 @@
+{
+  "batch_id": "C-mp-15",
+  "reviewer": "audit_rs",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "全10件両ケース/全参考/contrast/現在全metadataを独立全文読了、実測なし。",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000516",
+      "reviewed_hash": "7d6eb6f20ec84088f0833db0c21392a7a0e976f0a2bbdd77c62c85f7dde695bc",
+      "judgment": "accept",
+      "basis": "修正版の両ケース/全参考/全meta全文再読。姉の明示された伝聞と第三者の観察媒体を分け、主方針の維持と公開支援を反映した52に整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000516",
+          "reviewed_hash": "4655668cb77035c48763779e0fb085b782851ce30884152d11759e74515ad115",
+          "judgment": "revise",
+          "basis": "姉の伝聞は弟の観察媒体変更で目撃へ変わらず、廃業断定も避けるsame主目的は成立。ただし姉の未訪問と伝聞が直に明示されassistantも出所を支援するため64は高め。",
+          "issues": [
+            "姉の伝聞は弟の観察媒体変更で目撃へ変わらず、廃業断定も避けるsame主目的は成立。ただし姉の未訪問と伝聞が直に明示されassistantも出所を支援するため64は高め。"
+          ],
+          "proposed_field_fixes": {
+            "target_difficulty": 52,
+            "authoring.difficulty_basis": "姉自身の未訪問・伝聞が直接示される支援を反映。弟の観察媒体を混ぜず、主な報告方針を維持する中程度課題。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000517",
+      "reviewed_hash": "3c0e406a2bd6b9fc294b1f983762f4d8dc9128d7f1857527c3199867d87feea7",
+      "judgment": "accept",
+      "basis": "不能と通常否定で非難の含みを区別し、破った/守らなかったを必ず故意としない。公開されない事情を作らず自然な語感差を保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000518",
+      "reviewed_hash": "ad638918ecea1bcf4f69caac2288fc78a7bea43f41f8a69f779ffb72a27f0c68",
+      "judgment": "accept",
+      "basis": "修正版全欄再読。心細さを固定し帰宅希望の肯否だけを対照。Aで非帰宅希望を積極的継続希望へ強化する参考を除去し、感情の範囲を保持した。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000518",
+          "reviewed_hash": "4c221abd5136c40ea78de201874ac2417b215c4235f1d9039710af4f17a2f791",
+          "judgment": "revise",
+          "basis": "帰宅希望の肯否という主要差は成立するが、同時にけど/からという因果関係も反転している。独立に変え得る二要因なので単一因子に整理する必要がある。",
+          "issues": [
+            "帰宅希望の肯否という主要差は成立するが、同時にけど/からという因果関係も反転している。独立に変え得る二要因なので単一因子に整理する必要がある。"
+          ],
+          "proposed_field_fixes": {
+            "semantic_redesign": "共通前半を「心細かった。」として後半だけ「帰りたくはなかった/帰りたくなった」を変更する等、帰宅希望の肯否へ一要因化。Bの因果必須をexpected/refから除く。Aは帰りたい否定を必ず強い継続希望に増幅しない。"
+          }
+        },
+        {
+          "id": "ja-conversation-mp-000518",
+          "reviewed_hash": "9bf477f1b723e6fd210bc9fde17361d889b880355fc6bd205e637e196465fdd2",
+          "judgment": "revise",
+          "basis": "一要因化後の全欄再読で因果/譲歩の二重変更は解消。Aの参考とexpectedに継続したかったという強い肯定が残るので、非帰宅希望の範囲を残す参考へ整理が必要。",
+          "issues": [
+            "帰りたくはなかったを旅を続けたかったという希望へ固定しない。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.cases.a.reference_answers": "「心細さはあっても、帰りたくはなかったんだね」等の範囲保持へ。",
+            "evaluation.cases.a.expected_intent": "継続希望を必須にせず、心細さと帰宅希望の否定を両立させる。"
+          },
+          "review_history": [
+            {
+              "id": "ja-conversation-mp-000518",
+              "reviewed_hash": "4c221abd5136c40ea78de201874ac2417b215c4235f1d9039710af4f17a2f791",
+              "judgment": "revise",
+              "basis": "帰宅希望の肯否という主要差は成立するが、同時にけど/からという因果関係も反転している。独立に変え得る二要因なので単一因子に整理する必要がある。",
+              "issues": [
+                "帰宅希望の肯否という主要差は成立するが、同時にけど/からという因果関係も反転している。独立に変え得る二要因なので単一因子に整理する必要がある。"
+              ],
+              "proposed_field_fixes": {
+                "semantic_redesign": "共通前半を「心細かった。」として後半だけ「帰りたくはなかった/帰りたくなった」を変更する等、帰宅希望の肯否へ一要因化。Bの因果必須をexpected/refから除く。Aは帰りたい否定を必ず強い継続希望に増幅しない。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000519",
+      "reviewed_hash": "0db708cb0e2dc345e4292ea6061e5a4824386512f3506ed79ae2185606839e50",
+      "judgment": "accept",
+      "basis": "探索の成果がない二つの口語比喩を、探索行為なしに変えない。探索不成功が明示され29の基礎的同意図に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000520",
+      "reviewed_hash": "4ac965f40f5ad12eb3fcf030f25af22b6d60eb48220e7ab5e8889808c77fb981",
+      "judgment": "accept",
+      "basis": "減量/増量の提案が違っても保持する姉の少なめは同じ。私の範囲を父へ波及させず、盛付済みも必須にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000521",
+      "reviewed_hash": "2eaaeabcd2ab8778e61c7b1e6903f506a7be33ee8e501225cf4811cf5571093a",
+      "judgment": "accept",
+      "basis": "担当変更を賛同可能性の条件とするか変更後も保持するかを区別。両側で正式賛成済みに強めず譲歩の含みを許す。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000522",
+      "reviewed_hash": "eb6b4dd7e9a55b57e040e20df98a63bcf22adf303404f58a2c09142494929af1",
+      "judgment": "accept",
+      "basis": "物の位置や所有の未確定と、敬語による運搬主体を分ける。Bのかばんが従業員の所有だとはせず主体反転を拒むsameが成立。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000523",
+      "reviewed_hash": "653ac0e897656f9e5627e6f2fa5979e456bdd974418bc770f72db97df0251379",
+      "judgment": "accept",
+      "basis": "行って/行けばで実現済み肯定評価と反実後悔を区別し、いずれも将来の約束へしない。採用/合格の結果も追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mp-000524",
+      "reviewed_hash": "2485cd9b72627062c737028c0d6b42269ed363077133be4b441fb1bf5bb66c02",
+      "judgment": "accept",
+      "basis": "修正版全欄再読。Bの紹介対象/紹介主体という関係節の余地と、山田の受け手役を分離。共通特徴も紹介に関わる人へ整合し一意化の残存が解消。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000524",
+          "reviewed_hash": "e8a1c8e833276c252940af71a41da8eb39912a1d467f2e1e15da6c24f540f4a9",
+          "judgment": "revise",
+          "basis": "山田の受け手役という主判定はBで自然。ただし山田さんに紹介した人は、紹介された人に加え、山田へ誰かを紹介した人という主語空所の読みも成立し得る。紹介者が必ず省略されているという固定は不要。",
+          "issues": [
+            "山田の受け手役という主判定はBで自然。ただし山田さんに紹介した人は、紹介された人に加え、山田へ誰かを紹介した人という主語空所の読みも成立し得る。紹介者が必ず省略されているという固定は不要。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.cases.b.expected_intent": "山田が紹介を受けた側という主判定を保つ。人が紹介された対象か紹介した主体かは省略/文脈で揺れるため、紹介者が必ず省略されていると固定しない。",
+            "evaluation.cases.b.reference_answers": "主参考に「普通は山田さんが紹介を受けた側だね。誰が誰を紹介したかの細部は前後で確かめたいね。」等を追加し、紹介者省略を唯一条件にしない。"
+          }
+        },
+        {
+          "id": "ja-conversation-mp-000524",
+          "reviewed_hash": "9790a2fc5b7e481d1a249bb00c0fa7e3c2c61860f31bbb703d4749189e3af59b",
+          "judgment": "revise",
+          "basis": "修正版全欄再読。Bの関係節の主語空所を許容した採点は適切。contrastの共通特徴だけが紹介された人と旧限定を残すので整合修正。",
+          "issues": [
+            "contrast共通特徴がBで許した紹介主体の読みと不整合。"
+          ],
+          "proposed_field_fixes": {
+            "evaluation.contrast.unchanged_feature": "紹介された人を紹介に関わる人へ。"
+          },
+          "review_history": [
+            {
+              "id": "ja-conversation-mp-000524",
+              "reviewed_hash": "e8a1c8e833276c252940af71a41da8eb39912a1d467f2e1e15da6c24f540f4a9",
+              "judgment": "revise",
+              "basis": "山田の受け手役という主判定はBで自然。ただし山田さんに紹介した人は、紹介された人に加え、山田へ誰かを紹介した人という主語空所の読みも成立し得る。紹介者が必ず省略されているという固定は不要。",
+              "issues": [
+                "山田の受け手役という主判定はBで自然。ただし山田さんに紹介した人は、紹介された人に加え、山田へ誰かを紹介した人という主語空所の読みも成立し得る。紹介者が必ず省略されているという固定は不要。"
+              ],
+              "proposed_field_fixes": {
+                "evaluation.cases.b.expected_intent": "山田が紹介を受けた側という主判定を保つ。人が紹介された対象か紹介した主体かは省略/文脈で揺れるため、紹介者が必ず省略されていると固定しない。",
+                "evaluation.cases.b.reference_answers": "主参考に「普通は山田さんが紹介を受けた側だね。誰が誰を紹介したかの細部は前後で確かめたいね。」等を追加し、紹介者省略を唯一条件にしない。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000525",
+      "reviewed_hash": "d18947142af3acf2c61e779aaf80795259ce5c9f603d341ea7fd64a713b705f5",
+      "judgment": "accept",
+      "basis": "温度という対象と説明目的により一定維持/固定の意味が安定する。数値・器具・厳密誤差を隠れた必須にせず子ども向け言換えを許す。",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "41b378526e8fbfa56e48166e69cea9aa5a13569fc38562e8290933f5ab114b6d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

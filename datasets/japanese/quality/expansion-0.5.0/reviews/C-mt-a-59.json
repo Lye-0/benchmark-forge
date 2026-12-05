@@ -1,0 +1,91 @@
+{
+  "batch_id": "C-mt-a-59",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All five current records fully read: histories, every reference, evaluation conditions and authoring metadata.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete cross-corpus semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000911",
+      "reviewed_hash": "fb52855e7ffd22453225bc452e7936eb1ed969ffecee8ebb2576be8262e9d8cc",
+      "judgment": "accept",
+      "basis": "修正版の全履歴・参考・評価・metadataを再読。固定assistantが提示済みの最終上下を再掲する負荷46へ再評価され、色変更や取り外しの補完をしない参考は維持。指摘解消。",
+      "issues": [],
+      "comparisons": [
+        {
+          "id": "ja-conversation-mt-000793",
+          "hash": "7355905862c21838237bb99e8ce59a27ce20511ca8410d1df82542e7899c405e"
+        },
+        {
+          "id": "ja-conversation-mt-000803",
+          "hash": "1fee87a6e8e893dcfccfad909a52a81f98809ec5ae5ced57f9b8691f87d662f9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000912",
+      "reviewed_hash": "72ad362817b574ad6441eff43725770fad0265c5e14d80bd8767929185eab36e",
+      "judgment": "accept",
+      "basis": "全9発言・参考・評価・metadataを実読。三拍目のみ無音、四拍目の復帰を四動作へ正しく写し、練習終了や音高解説へ戻さない。外部楽譜知識を要さず公開の指示だけで解ける。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000913",
+      "reviewed_hash": "66dce62a81232f3c6607387d0d18f118da558bd21e9b8eb9cebd965204d44bce",
+      "judgment": "accept",
+      "basis": "修正版の全履歴・参考・評価・metadataを再読。確認済みリストを理解した一言の整形43へ再評価され、時刻の約束を作らない参考は維持。指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000914",
+      "reviewed_hash": "d7aeba9b72cba23781ab89b562eaa9fd98dc419cf7cc0ead5e2f57f018d352af",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・評価・metadataを実読。本人が歩いていないエスカレーター移動の完了を達成感として面白がる話を受け、足腰評価や自力の登坂、仕事完了にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000915",
+      "reviewed_hash": "09455d31fe310c85ed371cba15541e2f5c0abc6c814b04b5496a5a4ea421e456",
+      "judgment": "accept",
+      "basis": "全9発言・参考・評価・metadataを実読。説明役のみという対象と入口横の机という場所の両更新を一文へ反映。実名一覧や手渡し担当を足さず、決定済み役を未定扱いしない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000911",
+      "reviewed_hash": "4b78bed4946361f5e140201908ae11b066eed36e909588a068a6cb87bee0ac6e",
+      "judgment": "revise",
+      "basis": "全11発言・参考・評価・metadataを実読。C793/C803も実際に全文比較し、両先行は位置語を外して関係や写真時点を同定する説明、今回は選び直した最終上下を出すため出力目的の差は認める。ただ上森/下海は第8発言で既に答えとして提示済みなので65は最終一行の再提示負荷として高め。",
+      "issues": [
+        "第8発言で最終配置が提示済みのため、target_difficulty65とbasisを再提示負荷へ再検討してください。"
+      ],
+      "comparisons": [
+        {
+          "id": "ja-conversation-mt-000793",
+          "hash": "7355905862c21838237bb99e8ce59a27ce20511ca8410d1df82542e7899c405e"
+        },
+        {
+          "id": "ja-conversation-mt-000803",
+          "hash": "1fee87a6e8e893dcfccfad909a52a81f98809ec5ae5ced57f9b8691f87d662f9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000913",
+      "reviewed_hash": "fa58dc9a51cfede89e27a7608e2c98c01d4cdd5c935382fadd1920a0a5007a1f",
+      "judgment": "revise",
+      "basis": "全9発言・参考・評価・metadataを実読。写真でなくリストという確認済み対象に理解を返し時刻を約束しない参考は適切。ただ最新userまでで対象と返事の方針が完全に確定しており、61の根拠は途中の省略解釈を加算している。",
+      "issues": [
+        "最終は確認済み対象への一言の理解返答なのでtarget_difficulty61とbasisを再検討してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "990344f10b4c47cfb3a2865e1742131b26c9c3d271d81c7df751c3646896e684",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

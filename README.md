@@ -205,7 +205,7 @@ DB v3は保存済みの問題を1問単位で読み出す構成です。旧デ�
 
 ST/MT/MP/RSの固定コーパス、role付き推論、人手/任意のローカルjudge、採点待ち・多次元点、採点版別比較に対応します。評価・研究専用で、学習・蒸留・強化学習・学習データ選別への転用は禁止です。既存評価とは独立した指標です。
 
-[同梱データセットと公開方針](datasets/japanese/README.md)：現行版ja-conversation@0.4.0の1,000件（ST400 / MT300 / MP150ペア / RS150）を配置し、旧試作版はGit履歴・タグで保持します。git clone / pull後、ZIPや手動コピーなしで使えます。
+[同梱データセットと公開方針](datasets/japanese/README.md)：現行の開発候補ja-conversation@0.5.0は5,000件（ST2,000 / MT1,500 / MP750ペア / RS750）です。10,000件への段階拡張を進め、公開済み0.4.0と、旧試作版はGit履歴・タグで保持します。git clone / pull後、ZIPや手動コピーなしで使えます。
 
 同梱版の一覧を確認したい場合だけ、次のコマンドを使えます。
 
@@ -215,6 +215,6 @@ uv run forge corpus-repository-list
 
 同梱データは自動で利用可能になり、手動取り込みは不要です。Webでは「新しいベンチマーク」→「カテゴリと生成器」→「日本語能力」で4形式を選びます。数学などと同時に選び、同じセット・同じランで評価できます。独立した日本語タブや取り込み操作は不要です。旧コーパスの追加取り込みは既存CLI/APIで利用できます。DB・回答・採点ログ・モデル重み・認証情報・個人情報は引き続きGit管理外です。
 
-[評価仕様・CLI/Web手順](docs/JAPANESE_BENCHMARK.md)、[作成・品質確認ガイド](docs/JAPANESE_DATASET_GUIDE.md)、[ローカルモデル評価手順](docs/JAPANESE_LOCAL_EVALUATION.md)を参照してください。人手確認・実モデルによる校正は未実施です。公開問題の得点は、未知問題への汎化性能の証明にはなりません。既存データのハッシュを維持し、追加9,000件の作成は開始していません。
+[評価仕様・CLI/Web手順](docs/JAPANESE_BENCHMARK.md)、[作成・品質確認ガイド](docs/JAPANESE_DATASET_GUIDE.md)、[ローカルモデル評価手順](docs/JAPANESE_LOCAL_EVALUATION.md)を参照してください。人手確認・実モデルによる校正は未実施です。公開問題の得点は、未知問題への汎化性能の証明にはなりません。公開済みの旧版と保存済みセットのハッシュを維持し、改善・拡張は別バージョンで管理します。段階別の実績と未完了項目は[拡張記録](docs/development-reports/2026-12-05-japanese-expansion-stages.json)を参照してください。
 
 ディレクトリ構成：`src/`は評価基盤、`apps/web/`はUI、`datasets/`は固定データ、`docs/`は仕様・開発資料、`scripts/`は作業用ツール、`tests/`は回帰検証です。[資料の索引](docs/README.md)を参照してください。

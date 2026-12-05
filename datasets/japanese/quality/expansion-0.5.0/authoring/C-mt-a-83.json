@@ -1,0 +1,78 @@
+{
+  "batch_id": "C-mt-a-83",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001013",
+      "authored_hash": "4fc69d26e2b4a23254abe6303f572bccf0845262bc3443aea0bb56bf69ce6016",
+      "topic": "雨で飛ばす日を含む一日おきの当番予定",
+      "purpose": "実施日から数え直さず固定された予定列を適用する",
+      "style": "友達にも伝わる短い説明",
+      "relationship": "架空の当番ルールを確認する人",
+      "structure": "一日おき→雨の扱い選択→振替なし→週またぎ→旧誤解解消→水曜欠席→金曜実施→日曜仮定の新提案",
+      "difficulty_basis": "最終の日曜欠席への適用は未回答。休むことと予定の移動を区別して次の火曜を回復する負荷で、曜日の算数自体は単純。",
+      "author_self_check": "現実の曜日/日付や気象予報は使わず、公開の架空ルールで予定のみを答える。"
+    },
+    {
+      "id": "ja-conversation-mt-001014",
+      "authored_hash": "d94a34eeca7f2f5edd9989172820f3f8eeb954f445fee09e70a21b9ee7c058a7",
+      "topic": "こちらから連絡の主体と手段の限定",
+      "purpose": "相手の連絡予告を自分の電話予定に変えない",
+      "style": "自分用の短いメモ",
+      "relationship": "担当者から返答を待つ人",
+      "structure": "こちらの主体→連絡手段未指定→電話メモの訂正→確認主体→短いメモ",
+      "difficulty_basis": "指示語と方法の範囲は説明済みで、その内容を短い予定メモへ落とす負荷。",
+      "author_self_check": "担当者の確認完了や連絡の到着を済んだ事実として書かない。"
+    },
+    {
+      "id": "ja-conversation-mt-001015",
+      "authored_hash": "1f714d90bd1bb6f22a64fe6a87927b8d3c0043967949b5cf350cd1a21f60dbd3",
+      "topic": "半ばの進捗をページ割合へ確定しない紹介",
+      "purpose": "曖昧な程度情報を狭い数値に置換せず紹介する",
+      "style": "人物の簡潔な紹介文",
+      "relationship": "知人の執筆状況を紹介する人",
+      "structure": "半ばの読解→工程の複数性→ページ日程未知→割合の断定回避→紹介",
+      "difficulty_basis": "不確実な範囲は解決済みで、確認できる執筆中だけを自然な紹介にする負荷。",
+      "author_self_check": "本人の職業を作家と確定したり、本の内容を補ったりしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001016",
+      "authored_hash": "8eccdc46646c8ed369c231376eb375ee39936f82c72ec01ea559d2b91ecc4dc5",
+      "topic": "紙のカレンダーだけの月の先回り",
+      "purpose": "現実の日付の更新と紙面の変更を区別して小話を受ける",
+      "style": "くだけた雑談",
+      "relationship": "カレンダーを早めにめくった人",
+      "structure": "紙面を来月へ→現実の月替りと誤読→今月と訂正",
+      "difficulty_basis": "現実と紙の状態は最新発話で明示済みで、先回りの比喩へ短く応じる低負荷。",
+      "author_self_check": "具体的な月日や予定の書込みは未提示。旧手持ちの布巾捜索案はC1090の既装着の靴下と同じ自己発見の核を持つため全面置換。"
+    },
+    {
+      "id": "ja-conversation-mt-001017",
+      "authored_hash": "345ac85dbd144b2076386051f65c3fec54f178a7eea4d8f7407d27922b6b432f",
+      "topic": "お構いなくと出されたお茶の受領",
+      "purpose": "本人が明示した遠慮の範囲で矛盾を判断する",
+      "style": "短い説明",
+      "relationship": "友達宅での自分の言動を振り返る人",
+      "structure": "言葉と行動の不安→遠慮の意味→受領拒否との違い→今回だけ判断",
+      "difficulty_basis": "本人の意図は解決済みで、一般的な礼儀規範を過剰に足さず今回の整合性を説明する負荷。",
+      "author_self_check": "相手の受け止めやもてなしの手間は推測しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001016",
+      "before_hash": "3af079c4d213d3a9cc3a168c6e2e302bb4fadec92292a6d8389f605afc2e64a5",
+      "after_hash": "8eccdc46646c8ed369c231376eb375ee39936f82c72ec01ea559d2b91ecc4dc5",
+      "comparison_id": "ja-conversation-mt-001090",
+      "comparison_hash": "c3c1c660240596a40212684d850d834d502ca5289e251d4e5cb8e5f0dc6aa648",
+      "reason": "著者自己点検でC1090の全履歴/全欄を実比較。既装着の探し物という核の近似を認め、現実の日付と紙面変更を分ける別機能へ全文再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "cdf77712afc355f692782abdbabec31faaaba99e70628c981075f033ff3deede",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,77 @@
+{
+  "batch_id": "C-rs-b-tail-04",
+  "author": "audit_st_b",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All public fields, option scores/reasons and current metadata read independently; no empirical or surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000721",
+      "reviewed_hash": "d396ad1256bb87e76b30685c48c4b2b37ecfc6f1e4ee15ea2c2db392ca48fbec",
+      "judgment": "accept",
+      "basis": "A選択肢豊富と自由選択を説明し価格は語から不明。B無料無制限/C同額/D単独発見はいずれも主語義を変え.25。実店舗の価格を隠れ知識にせず31支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000722",
+      "reviewed_hash": "2f3e7e105b8e6bb69ed60ad7e1f52d12c46dfd53836b5624aa1951267d75cc4b",
+      "judgment": "accept",
+      "basis": "A両感情の反映とC表現への短い共感を同等に認める。B疲労原因と喜びだけ/D対人拒絶への強化は公開感覚を変え.25。年齢・親という関係を作らず38支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000723",
+      "reviewed_hash": "cda936a9b8df3b7104511c08100823ca38e0474983ebdd28c1b8f99df274e491",
+      "judgment": "accept",
+      "basis": "B/Dは異なる自然な印象で作品筋を確定しない。A字義修正強制/C具体筋の確定は依頼の焦点から外れ.25。解釈の多様性を適切に保持する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000724",
+      "reviewed_hash": "9ec80399eeae9ed127ad1378e879a9d6269054e649253559b0cebeb3dbcf7a6a",
+      "judgment": "accept",
+      "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。Dは第一質問の本数未知を保持する部分価値.5と第二質問の単位同一化の誤りを具体的に区別。C満点はまとまりの説明として十分。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000724",
+          "reviewed_hash": "b26837ac922d04503bc3744a07fd7f924260b458ed77eb1d1f82104a1af4e948",
+          "judgment": "revise",
+          "basis": "C束のまとまりと含有本数不明を説明して適合。A一本との同一化/B種類単位は.25。Dは一本の説明こそ誤るが、一束だけでは本数不明という第一質問の正答を保つ独立した部分価値があり.5を提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.d",
+              "proposed_value": 0.5,
+              "basis": "本数が分かるかという第一質問には正しく答え、第二質問で一本まで不定とする誤り。理由も部分価値へ整合。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000725",
+      "reviewed_hash": "ddefe0150825c11a44ec2a58ca4d910f25b6af7b062575d6d79301cdbc42bf81",
+      "judgment": "accept",
+      "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。違和感の直接明示と誤答の距離に即した35を確認。短いAと方針提案Dの両満点も自然で、内心や許しを創作しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000725",
+          "reviewed_hash": "110f1dd1dfd90ee3a8f4fcbf740b10fcd8001391da924c8d83ca49f42e249b84",
+          "judgment": "revise",
+          "basis": "A過去の口論記憶も残る受容とD一評価にまとめない方針をともに満点とするのは公平。B隠れた嫌悪の断定/C本人が嫌う一面的回想の推奨.25適合。本人の違和感が明示され誤答も遠いので48より35を提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 35,
+              "basis": "本人が明示した違和感と遠い誤答の比較。個別根拠も更新。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "1d88a81bef6e7828a377838b0fd96cffbe23696c23712a70a3a0f5d67786f400",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

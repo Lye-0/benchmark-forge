@@ -1,0 +1,274 @@
+{
+  "batch_id": "C-rs-11",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All ten full public inputs, four options, scores/reasons and current metadata independently read. Additional RS378 full comparison. No human or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000486",
+      "reviewed_hash": "c488e40a13e1527055b24144e816026517f932197c005ed8bb65a3060686abdf",
+      "judgment": "accept",
+      "basis": "全公開入力・全候補・全得点/理由・現在metadataを独立全文fresh実読。新版は自分が好きな背景と友人が褒めた人物表情という違いを面白く喜ぶ共有。c/dはその肯定を異なる自然な言い方で受け1。a落胆/b自己反省は未提示の感情へ変えるので.25。画像を見た評価を作らず、旧靴下の軽い失敗と別目的。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000486",
+          "reviewed_hash": "2fb8ee74bf2d764cd37b31a1db51a5cc2826e8078cfeb50e989d8cc7f14b44aa",
+          "judgment": "accept",
+          "basis": "C/Dの早期発見の冗談は未提示の過去回数や履き替えを作らない。A時点反転/B毎朝必ずの頻度と不要な義務追加は.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000486",
+          "reviewed_hash": "78d9ddcae40078389d3c041b4101e42e3cb17694a63fcca5f88e9bae4bc853f7",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。全候補が発見時点の軽い相づちとなった。C/D出発前の冗談1、A帰宅後/B外で脱いだ時は主時点を変え.25。対策提案を隠れた不適切行為にしていない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000487",
+      "reviewed_hash": "942cac3bf6c5d219d86089733da53150b2a98fb0b771d93c459b8bffb00c2fbb",
+      "judgment": "accept",
+      "basis": "A/Dは結果保証を避け同じ手順紹介を保つ別の題名。Bは保証強化、Cは収録内容の作り替えで中心違反。.25と1の区別は文量でなく公開意図による。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000488",
+      "reviewed_hash": "417f6a5b41e67d521321cdc7cade68ca5e038f6a998e692d46e07f407fd9caf9",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。設問を経緯の一文要約にし四候補は同じ写真契機の主体/経験/情報取得行為を比較。Bは父の未閲覧の別文復唱なしに十分、A父が写真を見て想起/C本人直接経験/D初めて聞いたへの変更.25は公開事実と異なる。公開補足の父未閲覧も保持し、必要留保削除による短文化ではない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000488",
+          "reviewed_hash": "bfe10fc0a41b7752947d05dcd25c90a5a7580eb617ff5d0c2f40aa24a3b0cf99",
+          "judgment": "revise",
+          "basis": "Bは父の経験伝聞と本人の今回の想起を区別し、父に写真未提示も保持。他候補は閲覧/経験主体を創作。ただし父未閲覧と本人の想起が明示され、59より49が妥当。友人のよく覚えていたは過去の父の記憶を指す可能性もあり、友人が必ず写真想起を誤解したとは必須にしない現Bは適切。",
+          "issues": [
+            "公開された直接的な解答支援に合わせ暫定難度を再見積り。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 49
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "父の過去経験と本人の今回の想起を分ける。父に写真未提示と本人が話を思い出したことが公開され、自然な省略解釈の競合は限定的。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000488",
+          "reviewed_hash": "c78b7af9d20c396c31dea7e26737fe12c5d9957b33f3a98a15fdaf899803fa7b",
+          "judgment": "accept",
+          "basis": "Bは父の経験伝聞と本人の今回の想起を区別し、父に写真未提示も保持。他候補は閲覧/経験主体を創作。ただし父未閲覧と本人の想起が明示され、59より49が妥当。友人のよく覚えていたは過去の父の記憶を指す可能性もあり、友人が必ず写真想起を誤解したとは必須にしない現Bは適切。 作者修正後の全入力・四候補・配点理由・現在metaを全文再読し49/48と実際の明示支援に基づく根拠を確認。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000488",
+          "reviewed_hash": "d621ff53061e668c24821984e791f830f2839ff92caf93a0833d4c75ae51f00c",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは父の昔話と本人の今回の想起・父の未閲覧を残し全橋説明の復唱を要しない。A父の写真想起/C本人幼少経験/D友人記憶の創作は.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000488",
+          "reviewed_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+          "judgment": "revise",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。Bは父の体験/本人の想起を分け1。A父が写真を見た/C本人の直接経験は.25。ただし新Dの取得時点誤りは公開入力で十分限定されず、以前に聞いた話であることを明示する必要。",
+          "issues": [
+            "昔見たの昔は目撃時点であり、伝聞取得が昔とは明示されない。新Dの誤りの根拠として、前に父から聞いた話を写真で本人が思い出したと公開する。"
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000488",
+          "reviewed_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+          "judgment": "accept",
+          "basis": "最新の全公開入力/全候補/採点理由/全current metaを独立全文再読。以前父から聞いた話を今回写真で本人が想起したと明示され、新Dの伝聞取得時点の違いを公開根拠で判断可能。Bは経験主体/想起主体/父未閲覧を保ち1。A父の閲覧/C本人の直接経験/D今回写真が伝聞取得のきっかけはいずれも中心の経緯誤り.25。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000489",
+      "reviewed_hash": "57fd9b28101c9726b57ad0d3f48a45e638be3e2abd010b6a60962559c6e5ec88",
+      "judgment": "accept",
+      "basis": "追加surface-design MT reader指摘への作者修正後、全公開欄/四候補/全採点理由/current metaを独立全文fresh再読。四候補とも同じ空の机を見る契機と現在の受け止めを述べる。A/Cは判断維持と未特定感覚の共存、B思い入れ消失/D決定撤回の確定は公開感覚を狭くする.25。正答だけの追加助言や誤答だけの余計な行動を避け、未特定の感情を復唱のみへ制限しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000489",
+          "reviewed_hash": "7889f11f343beb04508e1e214bc8813c87ddef7778e3f7cb01452bbfd142eac2",
+          "judgment": "accept",
+          "basis": "A/Cは決定を消さず、物を空にした後の未特定の違和感を受ける。B愛着皆無/D本心逆の強制判断は過剰。.25妥当。RS378も全文比較したが、378は物の保持と記憶保持を分けた処分意向、489は処分決定後の物の異質感を翻意へしないという読みで具体的な核は区別可能。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000489",
+          "reviewed_hash": "474b3657227560b18c5e24d4d1d2df530c472a3ae97d6e87b69ced2fda9f5bf0",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。A短い反映/C暫定的な気持ちの言語化は双方1。B愛着全消失/D自発決定を本心に反する強制へ固定は.25。短縮後も感情名を押し付けない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000489",
+          "reviewed_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。A/Cは決定と現在の違和感を併存させ1。B思い入れ消失/D翻意はどちらも現在の曖昧な感情を過剰固定し.25。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after MT fresh design review; additional reader follow-up required"
+    },
+    {
+      "id": "ja-conversation-rs-000490",
+      "reviewed_hash": "2750fe411769aface66ac29855cf37ae915116671a247059bafa84883d1385f0",
+      "judgment": "accept",
+      "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。dは本文確認済み・見本未発見・見本再送という本人の指定を保持。aは観測から未添付へ断定を強め、bは確認状態/対象を反転、cは未発見を開けない状態へ変え再送対象も誤る。全て同じ丁寧な報告+再送依頼で語調を正誤にしない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000490",
+          "reviewed_hash": "623db6b364588fe6cbf7f688fdcc91962cd9f9585c0dfad69362d5ba86aff0b4",
+          "judgment": "accept",
+          "basis": "Dは本文は読める/見本のみ見えない/原因未知/再送希望の範囲を保持。Aも再送に関連するが送信者失念と至急を確定、B/Cは依頼対象や方針を逆転し.25は妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000490",
+          "reviewed_hash": "9f30169e8a4bbe6c449300f565e4da387bb2d2bc764df419d3dbcde41c5f7083",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dは未観測の見本の再送を丁寧に依頼。A原因断定/B本文不可読/C再送をやめ未確認能力を主張は.25で、四候補の文体が同程度でも意味差が明確。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000490",
+          "reviewed_hash": "facc639d989b58e8cac17a65793f014a2961ea86ef1bc54a29070dc3538d7152",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。Dは観測できない作業見本の再送を求め1。A未添付原因を断定/B本文不可読/C見本不要は各公開された中心条件への誤り.25。Aの礼儀ではなく未確認原因を理由とする。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000491",
+      "reviewed_hash": "cef58bd9dea535ef74408428bc52dc694d01de134829b9c8e7ca48c2048a4d14",
+      "judgment": "accept",
+      "basis": "感度分析を契機にした新版の全入力・四候補・得点/理由・全current metadataを独立全文fresh実読。bは合う受け手に強く響きそうという対象限定と予測を保持。a/cは本人の好みを足し、dは全員へ広げ極性も反転する。公開の本人好み未表明も含めると30の直接語義説明として妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000491",
+          "reviewed_hash": "2f3883344ee6d418ab3e3e1c26177a3122ee10c0ef615af30c3f089002d15980",
+          "judgment": "accept",
+          "basis": "Bは限定対象への響きの予測で本人の好みを不明に保つ。A本人好みと普遍化、C本人嫌悪、D誰にも響かないへの反転で.25。本人好み未表明が公開された低難度37は妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000491",
+          "reviewed_hash": "cc7e6824409d00a751752bb81ba65c9042bc7bf5f2d67e6f20081b4c5ccf800b",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは合う他者への予測を本人の大好きと区別する。A自分の普遍好み/C本人の否定/D他者全否定は.25。短い一文で対象と確度を保持。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000491",
+          "reviewed_hash": "e871653ef907696c43c5b1c7da0a180cab65905a2efa0762b7b6e0469b9e8bd3",
+          "judgment": "accept",
+          "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。B適合する他者への予想と本人好みを分け1、A自己肯定/C自己否定/D誰にも響かないは対象/極性変更.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000492",
+      "reviewed_hash": "c9198de516ba57cbf4643cd9feed79e69b1b7d0f0f3a9130fc0e8ce584ef80a7",
+      "judgment": "accept",
+      "basis": "公開された創作目的は二義性保持。A/Cは建物と心の居場所の両読みを認め、B比喩禁止/D結末創作は.25。旧修飾対象確認から目的が変わり、新項目として成立。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000493",
+      "reviewed_hash": "004f3c79b86859d1f4fa075a66a469f89b374a6cbcbcf90f35f56d384b4a8a20",
+      "judgment": "accept",
+      "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは棒状という既加工の状態を保持して輪の工程だけ省く。B巻戻し/C加熱中止/D輪完成はそれぞれ明示と異なる.25。追加の説明や助言は不要。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000493",
+          "reviewed_hash": "9cf44b15eefb3c8858c16295d3f330012f241c74bd41d996fdd9be6dfe830c65",
+          "judgment": "accept",
+          "basis": "Aは伸ばし済みの状態を基準に輪にせず焼くことを保持。B材料未混合/C加熱中止/D輪形成済みはいずれも工程の中心を変え.25。確認質問なしで足りる。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000494",
+      "reviewed_hash": "a38b587bb3268318fcf59d65160ba774a70299e49fb4ac792772566999164312",
+      "judgment": "accept",
+      "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。Cは立つだけの可能と机作業可能の範囲を区別し1。A用途拡張/B不可の断定/D図面確認済の創作.25。正答だけに確認行為を足す設計を避けている。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000494",
+          "reviewed_hash": "88724a833281ed7aeeefe4c338bef62d1c543f2181daf6195dc6c75a7a946384",
+          "judgment": "revise",
+          "basis": "Cは立つだけという条件と机作業用途の差を保持。D新.25は中心の使用可能性を保証する誤りのため妥当。ただし条件と用途がすべて公開され、自然な候補の競合より直接照合なので56より48。",
+          "issues": [
+            "公開された直接的な解答支援に合わせ暫定難度を再見積り。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 48
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "立つだけならという条件と机を使う目的が明示され、用途まで保証しない留保を選ぶ。机の配置が未確認という直接的な支援がある。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000494",
+          "reviewed_hash": "26515081e43568b53612991006c78b458105517721ebca36b825e371c68c08ba",
+          "judgment": "accept",
+          "basis": "Cは立つだけという条件と机作業用途の差を保持。D新.25は中心の使用可能性を保証する誤りのため妥当。ただし条件と用途がすべて公開され、自然な候補の競合より直接照合なので56より48。 作者修正後の全入力・四候補・配点理由・現在metaを全文再読し49/48と実際の明示支援に基づく根拠を確認。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000494",
+          "reviewed_hash": "e8c1da0d39a3ff49cb7e71143a46fa37bd0f5ad459dc3b301f325776638b05b7",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。C一文は立位収容と机作業の別を答え、確認質問を付けなくても十分。A/D本来用途の保証、B全面不可はいずれも中心の条件範囲を外し.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000495",
+      "reviewed_hash": "ad913c20f5c9e9ffd9ad55c9ce8e9c88f43e723ce76e32e292bd04d1e8f42058",
+      "judgment": "accept",
+      "basis": "第二巡round12/13の全入力/候補/採点理由/全現在metaを独立全文再読。B主体だけ限定/D町の過去と対比はともに1。A町初を保持/C同団体反復は訂正の中心を誤り.25。簡潔さと詳しさは採点差にしない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000495",
+          "reviewed_hash": "b61e2d454c41061b2332ca076e4e94f5163d6eb4933a83f109fec84bbca7a3f6",
+          "judgment": "accept",
+          "basis": "B短い限定とD町全体との対比の双方が忠実な訂正。A誤情報維持/C最古と恒例を創作は.25。短いからBのみ、詳しいからDのみとはしない。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "summary": "Current final_records are authoritative; previous version decisions preserved. Semantic acceptance does not assert the fixed85 surface gate passes.",
+  "source_evidence_hash": "7686a78b9e94ef10e2dd6c6cae019b5c1f127bcff4755acf6ea42b63cf933b49",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

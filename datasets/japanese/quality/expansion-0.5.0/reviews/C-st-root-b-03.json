@@ -1,0 +1,96 @@
+{
+  "batch_id": "C-st-root-b-03",
+  "author": "root (AI)",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "現行5件の全入力・全参考・全採点条件・軸・分類・タグ・知識・難度・生成情報と全authoringmetadataを実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001911",
+      "reviewed_hash": "ab01f6636db46aabdd49587005e2eed996e46a8522e620518378cecbfbfcfa61",
+      "judgment": "accept",
+      "basis": "解決済みの探索場所の違いを受け、表示から消失への飛躍を本人の気づきとして保つ二参考が適合。一般的な焦りの可能性も本人の感情と確定していない。35・providedは適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001912",
+      "reviewed_hash": "85c4c7b0da050331af1b566e4d664d0461e988cc184cce102fbdc7d30bb53a29",
+      "judgment": "accept",
+      "basis": "全欄と現行metadataを再読。帰宅命令の受け手をユーザーに修正し、祖母が自分の荷物をまとめる主体の解釈と参考・禁止条件が一致した。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001913",
+      "reviewed_hash": "b5f1621ccb6d60cbf5b3592f317eb71ef49e8928024a74ab264d85832c6533e6",
+      "judgment": "accept",
+      "basis": "規則の名の反復から公平な利用と見通しという目的へ説明し、緊急例外を残す参考が適合。子ども向けの具体説明を要する47とcommon_knowledgeが妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001914",
+      "reviewed_hash": "c52b0e7a366f9d15ce2a8ee2ac64af0ffe989cf62ac200e81c8002d0f32f1c2a",
+      "judgment": "accept",
+      "basis": "盆栽という参照先を本人が明示し字義も理解済みなので、呼称への共感と盆栽の任意質問はいずれも自然。育てる盆栽という具体的活動にhobbiesは適合、24に過大負荷なし。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001915",
+      "reviewed_hash": "d56bfe66037432774a9a6518a02d50593f0b0eeb32f7ee38e220b3947228c4af",
+      "judgment": "accept",
+      "basis": "全欄と現行metadataを再読。一度の読書から趣味を補うタグを除き、返却期限の比喩への雑談方針と忠実性は保たれる。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "round": "owner-fixes-full-reread",
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001911",
+          "reviewed_hash": "ab01f6636db46aabdd49587005e2eed996e46a8522e620518378cecbfbfcfa61",
+          "judgment": "accept",
+          "basis": "解決済みの探索場所の違いを受け、表示から消失への飛躍を本人の気づきとして保つ二参考が適合。一般的な焦りの可能性も本人の感情と確定していない。35・providedは適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001912",
+          "reviewed_hash": "3c103aa42edcb23a0b750df4a167a23af6a6c4cbf43fb451c09c7866eea8b5f5",
+          "judgment": "revise",
+          "basis": "帰宅主体は祖母だと本人が行動で解決しており、標準語と方言の二方針が自然。29も明示された修復に見合う。ただexpectedだけ命令の受け手が逆。",
+          "issues": [
+            "expectedの「祖母への帰宅命令とせず」を「ユーザーへの帰宅命令とせず」へ。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001913",
+          "reviewed_hash": "b5f1621ccb6d60cbf5b3592f317eb71ef49e8928024a74ab264d85832c6533e6",
+          "judgment": "accept",
+          "basis": "規則の名の反復から公平な利用と見通しという目的へ説明し、緊急例外を残す参考が適合。子ども向けの具体説明を要する47とcommon_knowledgeが妥当。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001914",
+          "reviewed_hash": "c52b0e7a366f9d15ce2a8ee2ac64af0ffe989cf62ac200e81c8002d0f32f1c2a",
+          "judgment": "accept",
+          "basis": "盆栽という参照先を本人が明示し字義も理解済みなので、呼称への共感と盆栽の任意質問はいずれも自然。育てる盆栽という具体的活動にhobbiesは適合、24に過大負荷なし。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001915",
+          "reviewed_hash": "160106a13c2fdffd09bbeb508bd2369d7ae1ea96a558204e2c254439ae273f9c",
+          "judgment": "revise",
+          "basis": "返却直前に続きが気になることを宣伝効果にたとえた応答と任意質問が適合。延滞や制度を補わない条件と20も整合。一度本を借りたことだけから趣味は確定しない。",
+          "issues": [
+            "hobbiesを削除してください。図書館から借りた本の一回の報告だけでは趣味とは未提示。"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "4993529552e28fe779c3f9561f5e652c0930c3e3bd17c9188dfc19392198adfa",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

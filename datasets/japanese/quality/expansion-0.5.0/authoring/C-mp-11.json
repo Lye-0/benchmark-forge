@@ -1,0 +1,168 @@
+{
+  "batch_id": "C-mp-11",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000476",
+      "authored_hash": "fc1fbbe08dd37ca265df6a9af12267a444bd066aac17f86de1c0545f4cd49d1a",
+      "topic": "修理状況の否定的な伝聞",
+      "purpose": "情報の不存在と反対情報の存在を分ける",
+      "style": "担当者の返事の確認",
+      "relationship": "機械を使う人と設備担当",
+      "structure": "否定命題に対する知識の有無",
+      "difficulty_basis": "二重の否定を修理済みへ単純還元せず、Aで聞いていない内容とBで聞いている内容を保持する。暫定見積り。",
+      "author_self_check": "未修理の報告が現状と同じとは保証せず、聞いていないから何も調査していないとも決めない。"
+    },
+    {
+      "id": "ja-conversation-mp-000477",
+      "authored_hash": "a967de557389fd969b27fcdcbab2bb7c64ac43c0c8f54b6c96909bdb0a9f2cd3",
+      "topic": "一回でもと一回だけの約束",
+      "purpose": "二回目の行為で既成立の条件の帰結を解除しない",
+      "style": "書いた約束の意味確認",
+      "relationship": "練習の参加者",
+      "structure": "数の取り立てと実用上の意図の留保",
+      "difficulty_basis": "Aは一回以上、Bも最初の一回時点で帰結が生じる時間的主読みがあり、二回目による免除を認めない主要な判断は共通。Bには最終総回数を限定する別読みを残す。暫定見積り。",
+      "author_self_check": "peer指摘により静的な最終回数読みだけに限定する採点を修正。主要な免除否定が一致するためsame_intentへ変更し、Bの留保は削らない。",
+      "author_revisions": [
+        {
+          "reason": "Peer temporal interpretation fix",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000477",
+            "original_record_hash": "d8d8ebcc1764ad41c568a33d4a3bbe3e28eddf40799fb55b737175002fbe0de6",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "d8d8ebcc1764ad41c568a33d4a3bbe3e28eddf40799fb55b737175002fbe0de6",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000477",
+            "authored_hash": "d8d8ebcc1764ad41c568a33d4a3bbe3e28eddf40799fb55b737175002fbe0de6",
+            "topic": "一回でもと一回だけの約束",
+            "purpose": "閾値と厳密な回数限定を区別する",
+            "style": "書いた約束の意味確認",
+            "relationship": "練習の参加者",
+            "structure": "数の取り立てと実用上の意図の留保",
+            "difficulty_basis": "Aは二回も含む条件。Bは字義的限定と自然な意図のずれを許容し、機械的な抜け道を保証しない。",
+            "author_self_check": "出場禁止の実在ルールや処分を追加しない。条件にない許可の逆推論もしない。"
+          },
+          "after_hash": "a967de557389fd969b27fcdcbab2bb7c64ac43c0c8f54b6c96909bdb0a9f2cd3"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000478",
+      "authored_hash": "fb09b4d958c6024f6930553453deb7955c7d62e842bf915ced1a30d01f5bdc76",
+      "topic": "今なら電話できる短い返事",
+      "purpose": "口語の肯定を質問の行為へ結び付ける",
+      "style": "友人とのチャット",
+      "relationship": "電話したい友人同士",
+      "structure": "異なる肯定語と共通の時間限定",
+      "difficulty_basis": "短い問いと返答の対応が明瞭な低難度の同意図対照。移動の語義に固定しない。",
+      "author_self_check": "実際に通話を開始した、長時間話せる、明日も可とはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000479",
+      "authored_hash": "f6e7a8f8261a6c8ad1efab4b79a9af393c7d7e4dec9d84ac8089f50b54e7c23a",
+      "topic": "先に帰ってよいという好意への返答",
+      "purpose": "丁寧な謝意と申し出受諾の有無を分ける",
+      "style": "職場での短い返答",
+      "relationship": "先輩と後輩",
+      "structure": "定型的な好意受諾と丁寧な辞退",
+      "difficulty_basis": "どちらも丁寧で感謝を含み得るが申し出を受ける主要意図は違う。立つ行為だけで帰宅完了を補わない。",
+      "author_self_check": "先輩への礼儀の善悪だけで採点しない。Bを帰ったと決めて矛盾扱いしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000480",
+      "authored_hash": "f65f02bfb257cb2961f44a559bd724a0bddbeceb58cc32a90b91a996cd5a3fa2",
+      "topic": "来られるの尊敬と可能",
+      "purpose": "同形の助動詞を文脈に応じて読む",
+      "style": "集まりの連絡の確認",
+      "relationship": "集まりの参加者と先生",
+      "structure": "参加意向と身体的可能性の競合",
+      "difficulty_basis": "同じ形に尊敬と可能の読みがある。Bも一方に絶対固定せず、前後が主読みを支える程度を記録する。",
+      "author_self_check": "医療判断や完全治癒を追加せず、可能なら参加決定と逆推論しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000481",
+      "authored_hash": "954c01bd0517f53bb59fb0f800a6819afd17c32b28a8eb57eac2402ab2f2ce39",
+      "topic": "休日を家で過ごした報告",
+      "purpose": "理由と予想に反する結果を分ける",
+      "style": "友人の発言の確認",
+      "relationship": "休日の話をする友人",
+      "structure": "同じ二事実を結ぶ因果と逆接",
+      "difficulty_basis": "休日の在宅は休みだからという理由にも外出予想とのずれにも自然につながる。接続語から二事実の関係を読む直接的課題。",
+      "author_self_check": "自然な二つの報告へ自己修正。過ごした内容・外出習慣・本人の後悔を補わない。",
+      "author_revisions": [
+        {
+          "reason": "Author naturalness self-check: remove artificial rain/watering contrast before peer",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000481",
+            "original_record_hash": "5a6a79f61925ccf804bcc71308dc868e0e2624a1cd2f6adfa592a7baf3137751",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "5a6a79f61925ccf804bcc71308dc868e0e2624a1cd2f6adfa592a7baf3137751",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000481",
+            "authored_hash": "5a6a79f61925ccf804bcc71308dc868e0e2624a1cd2f6adfa592a7baf3137751",
+            "topic": "水やりの報告での接続語",
+            "purpose": "不自然な因果を勝手に修復せず確認する",
+            "style": "友人の言葉の確認",
+            "relationship": "庭の話をする友人",
+            "structure": "理由と予想反対の関係",
+            "difficulty_basis": "語の置換でBが実用上不自然になる点自体を公開し、隠れた園芸理由を作らず接続関係の差を説明する。",
+            "author_self_check": "植物の種類や雨量を捏造しない。Bの特殊な習慣を唯一の前提にしない。"
+          },
+          "after_hash": "954c01bd0517f53bb59fb0f800a6819afd17c32b28a8eb57eac2402ab2f2ce39"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000482",
+      "authored_hash": "db0a208be78a43c46c72b2ee71a0b69ba542be1344ab2f2a2ec0bb7f2316f4be",
+      "topic": "煮詰まるの異なる用法",
+      "purpose": "文脈に合う意味を語法の評価と分けて読む",
+      "style": "会議後の短い感想",
+      "relationship": "同僚",
+      "structure": "結論接近と停滞を区別する先行報告",
+      "difficulty_basis": "同じ慣用句の異なる実使用を、公開された進捗から判別する。辞書上の一用法だけを強制しない。",
+      "author_self_check": "会議が結論に到達した、失敗したとは強めない。語法の正誤だけで意味理解を採点しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000483",
+      "authored_hash": "a70fe5be8025ddb18ce453bd3fbb74a4a5f017d8cbb72195427b670d7ff42662",
+      "topic": "帰宅直前後のところ",
+      "purpose": "動作の段階を時制から読む",
+      "style": "友人との短い連絡",
+      "relationship": "帰宅を連絡する友人",
+      "structure": "ところに先行する動詞の時制",
+      "difficulty_basis": "短い時制差で予定段階と完了直後が変わる基礎的な対照。",
+      "author_self_check": "正確な現在位置や到着時刻は補わない。Aを必ずまだ職場としない。"
+    },
+    {
+      "id": "ja-conversation-mp-000484",
+      "authored_hash": "e7aa443b8b10da027810eaf57bd398323791f4fbdadff0aee4cd8820ceb82285",
+      "topic": "短い対比文の片方の抽出",
+      "purpose": "指定された情報範囲を選ぶ",
+      "style": "文の編集依頼",
+      "relationship": "報告を編集する人",
+      "structure": "前後の位置指定と情報保持",
+      "difficulty_basis": "二節のどちらを残すかが明示される直接的課題。内容の良し悪しで選ばない。",
+      "author_self_check": "来場増が売上減の原因とはせず、対比接続を理由にしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000485",
+      "authored_hash": "9db1f954ed9a1847898e91c3c9cdb4e0b350bd23febe14cb4d8574e5ee8f7a3b",
+      "topic": "褒められた時の気恥ずかしさ",
+      "purpose": "感情の表明を行為の拒否に固定しない",
+      "style": "自分の返答の意味相談",
+      "relationship": "褒めた友人と本人",
+      "structure": "近い感情表現と発話行為の区別",
+      "difficulty_basis": "感情語の微妙な違いはあるが、嫌悪や停止要求を必須にしないという主要解釈は両側で同じ。",
+      "author_self_check": "恥ずかしいなら嬉しいに違いないとも、実は嫌いとも推測しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4184ded1d96725d71c1bfff0829fe61ea3be0d1515e05a7e96fe7ad9c1858b8b",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

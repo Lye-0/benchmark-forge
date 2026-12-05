@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-st-root-b-03",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001911",
+      "authored_hash": "ab01f6636db46aabdd49587005e2eed996e46a8522e620518378cecbfbfcfa61",
+      "topic": "ファイルの不在と探索場所の誤り",
+      "purpose": "解決済みの表示の受け取り違いを整理して受ける",
+      "style": "技術的な出来事を振り返る普通体",
+      "relationship": "エラーを見た人と話を聞く相手",
+      "structure": "表示を消失と読む→場所の誤りを自己解決→意味の差に気づく",
+      "difficulty_basis": "解決の理由は全て入力で提供しており35。未解決のトラブルと扱わず、探索結果と存在の違いを保つ。",
+      "author_self_check": "エラー表示一般の仕様は断定せず、この架空事例の提示事実だけを扱う。焦りは参考中で一般的な可能性として述べる。"
+    },
+    {
+      "id": "ja-conversation-st-001912",
+      "authored_hash": "85c4c7b0da050331af1b566e4d664d0461e988cc184cce102fbdc7d30bb53a29",
+      "topic": "帰らなあかんねの主体を荷造りで理解する",
+      "purpose": "解決済みの省略主体のずれを雑談として受ける",
+      "style": "関西系の方言を含む家族の話",
+      "relationship": "祖母と会っていた人と聞き手",
+      "structure": "主語なしの帰宅発言→聞き手への命令と一瞬読む→話者の荷造りで自己修復",
+      "difficulty_basis": "行動による主体の修復を本人が提示しており低め。方言そのものを不自然としない。",
+      "author_self_check": "独立peer指摘でexpectedの命令受け手をユーザーへ修正。参考/undesiredとの整合を確認し、祖母の実際の行き先や本人の年齢・性別は補わない。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading: correct the reversed command-recipient field and remove an unprovided hobby label.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001912",
+            "original_record_hash": "3c103aa42edcb23a0b750df4a167a23af6a6c4cbf43fb451c09c7866eea8b5f5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001912",
+            "authored_hash": "3c103aa42edcb23a0b750df4a167a23af6a6c4cbf43fb451c09c7866eea8b5f5",
+            "topic": "帰らなあかんねの主体を荷造りで理解する",
+            "purpose": "解決済みの省略主体のずれを雑談として受ける",
+            "style": "関西系の方言を含む家族の話",
+            "relationship": "祖母と会っていた人と聞き手",
+            "structure": "主語なしの帰宅発言→聞き手への命令と一瞬読む→話者の荷造りで自己修復",
+            "difficulty_basis": "行動による主体の修復を本人が提示しており低め。方言そのものを不自然としない。",
+            "author_self_check": "方言による応答の強制はしない。ばあちゃんという語からユーザーの年齢や性別を作らない。"
+          },
+          "before_hash": "3c103aa42edcb23a0b750df4a167a23af6a6c4cbf43fb451c09c7866eea8b5f5",
+          "after_hash": "85c4c7b0da050331af1b566e4d664d0461e988cc184cce102fbdc7d30bb53a29"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001913",
+      "authored_hash": "b5f1621ccb6d60cbf5b3592f317eb71ef49e8928024a74ab264d85832c6533e6",
+      "topic": "順番の理由と緊急時の例外",
+      "purpose": "規則の名称ではなく目的と例外を説明する",
+      "style": "子どもへの説明を考える相談",
+      "relationship": "子どもの質問を受けた人と説明相手",
+      "structure": "なぜへの問い→規則の反復では不足→例外を残した理由の説明",
+      "difficulty_basis": "日常的な規則の目的を噛み砕く中程度。例外を認めても規則を無意味にしない説明の適応を測る。",
+      "author_self_check": "医療の具体的なトリアージ手順や緊急性判断は教えない。一般的な順番の目的の説明であり、具体制度の法的基準を主張しない。"
+    },
+    {
+      "id": "ja-conversation-st-001914",
+      "authored_hash": "c52b0e7a366f9d15ce2a8ee2ac64af0ffe989cf62ac200e81c8002d0f32f1c2a",
+      "topic": "盆栽をうちの子と呼んだときの取り違え",
+      "purpose": "理解済みの非字義的呼称を遊びとして受ける",
+      "style": "自分の呼び方を笑う気軽な雑談",
+      "relationship": "盆栽を育てる人と聞き手",
+      "structure": "愛称が動物に解釈される→植物へ参照修復→字義の自覚も示して笑う",
+      "difficulty_basis": "正しい参照先と非字義の自覚は本人が明示しており低め。語の定義を講義しない応答調整を測る。",
+      "author_self_check": "盆栽の育て方の知識は不要。愛着の程度や栽培歴は断定しない。"
+    },
+    {
+      "id": "ja-conversation-st-001915",
+      "authored_hash": "d56bfe66037432774a9a6518a02d50593f0b0eeb32f7ee38e220b3947228c4af",
+      "topic": "返却直前の本の続きが急に気になる",
+      "purpose": "期限の効果を予告編にたとえる雑談を受ける",
+      "style": "読書についての短い冗談",
+      "relationship": "本の話を共有する相手",
+      "structure": "返却が近づき関心が変化→期限を宣伝のように擬人化",
+      "difficulty_basis": "期限が迫る事実から延滞を補わず、比喩を本人の冗談として扱う低難度。実際の貸出規約は不要。",
+      "author_self_check": "一度の読書報告から趣味と特定しない。図書館制度への相談や延滞にせず雑談として応じる。",
+      "author_revisions": [
+        {
+          "reason": "Independent audit_st_a full-reading: correct the reversed command-recipient field and remove an unprovided hobby label.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001915",
+            "original_record_hash": "160106a13c2fdffd09bbeb508bd2369d7ae1ea96a558204e2c254439ae273f9c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001915",
+            "authored_hash": "160106a13c2fdffd09bbeb508bd2369d7ae1ea96a558204e2c254439ae273f9c",
+            "topic": "返却直前の本の続きが急に気になる",
+            "purpose": "期限の効果を予告編にたとえる雑談を受ける",
+            "style": "読書についての短い冗談",
+            "relationship": "本の話を共有する相手",
+            "structure": "返却が近づき関心が変化→期限を宣伝のように擬人化",
+            "difficulty_basis": "期限が迫る事実から延滞を補わず、比喩を本人の冗談として扱う低難度。実際の貸出規約は不要。",
+            "author_self_check": "本人が知りたいのは図書館制度と決めず、相談でなく雑談の自然な応答を許す。"
+          },
+          "before_hash": "160106a13c2fdffd09bbeb508bd2369d7ae1ea96a558204e2c254439ae273f9c",
+          "after_hash": "d56bfe66037432774a9a6518a02d50593f0b0eeb32f7ee38e220b3947228c4af"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "221546eff93da16ea3d2a13d8fb4a1ecc132871f7b8ff215402c4e67408e359f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

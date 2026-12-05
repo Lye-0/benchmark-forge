@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-b-75",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001461",
+      "authored_hash": "7f357d0500bb5110fb04631efbc8c70c01392c72a5c1cd1f0ecfa949db000971",
+      "topic": "配達資格を家族の代理受取へ拡張しない",
+      "purpose": "既存の利用資格と未制定の別規則を分ける",
+      "style": "利用者への説明",
+      "relationship": "架空サービスの説明を点検する人",
+      "structure": "登録/有料→送料→無料の店頭利用→既知例二つ→新しい代理受取→制度の境界",
+      "difficulty_basis": "最後の二往復で別制度と可否留保が明示済み。新適用の発見でなく、配達資格を保持したまま代理受取の未決を説明する負荷へ再評価。",
+      "author_self_check": "未決という事実は公開されており、単なる未提示を未決へ変えていない。"
+    },
+    {
+      "id": "ja-conversation-mt-001462",
+      "authored_hash": "35c73c86b1ae023da0f9bcd304ee5cdb05f622df193bf1011622eaa54086cebd",
+      "topic": "関係の終了でなく今回教わったことへの礼",
+      "purpose": "感謝の範囲を一回の援助に合わせる",
+      "style": "年上の知人への自然な敬体",
+      "relationship": "行事の受付を教わった参加者",
+      "structure": "別れの響きへの懸念→今回の対象→次回役割未知→敬体→一文",
+      "difficulty_basis": "対象と関係は明示済みなので、一文の感謝へ整える負荷。",
+      "author_self_check": "お世話になりました自体を常に別れ専用だと断定しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001463",
+      "authored_hash": "f7075650023d75c01f61558cebc0155824146308bffde8b519f75f98c941ce61",
+      "topic": "題の文字と別紙の読み方を分ける",
+      "purpose": "説明支援から貼付用の題名だけへ切り替える",
+      "style": "題欄の文字のみ",
+      "relationship": "作品の題表記を整える人",
+      "structure": "読みの混入→題は一字→一覧と司会紙分離→文字だけ→依頼",
+      "difficulty_basis": "題字と読みの分離も一字だけの要求も明示解決済み。最後は既知の間を一字再出力する低い負荷。",
+      "author_self_check": "不可視文字や実UI操作を要求していない。"
+    },
+    {
+      "id": "ja-conversation-mt-001464",
+      "authored_hash": "fb95cadf788cb6d75cc82bc6e6c8bf166f9d9308df00c2f5e73a928077595aab",
+      "topic": "買い物に使わずきれいに戻ったメモ",
+      "purpose": "持参と活用と結果確認を分けて軽く受ける",
+      "style": "短い普通体",
+      "relationship": "買い物帰りの小話",
+      "structure": "準備→未使用→保存状態→結果未確認",
+      "difficulty_basis": "持参忘れや買い忘れを自動的に補わない軽い応答。",
+      "author_self_check": "メモの品目や購入結果は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001465",
+      "authored_hash": "162effe9c31720f135dbc9bced03b886535a872c77adf16dc4b07e2c84da0bc1",
+      "topic": "早い帰宅による水やり依頼の終了",
+      "purpose": "依頼の不要化を人への拒絶にしない",
+      "style": "友人への二文程度",
+      "relationship": "旅行中の手伝いを頼んだ人",
+      "structure": "拒絶に見える草案→不満なし→帰宅と次訪問→過去の感謝→鍵は別→状態未確認→返信",
+      "difficulty_basis": "最終の固定assistantが帰宅変更・依頼終了・感謝を全て列挙済み。時制を維持する二文整形の負荷で、途中の確認量を加算しない。",
+      "author_self_check": "友人が既に不快になったとは決めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001461",
+      "before_hash": "40150041fde590799aaa4a47f3ba9f23d4a852a5abd248d6b8410b45d8dc87e8",
+      "after_hash": "7f357d0500bb5110fb04631efbc8c70c01392c72a5c1cd1f0ecfa949db000971",
+      "reason": "保存後の著者自己再点検。最後の二往復で別制度と可否留保が明示済み。新適用の発見でなく、配達資格を保持したまま代理受取の未決を説明する負荷へ再評価。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001465",
+      "before_hash": "b48bdd7cc23d521037682935c04bd1e8215e739c4ca31f53df96cef87135499f",
+      "after_hash": "162effe9c31720f135dbc9bced03b886535a872c77adf16dc4b07e2c84da0bc1",
+      "reason": "保存後の著者自己再点検。最終の固定assistantが帰宅変更・依頼終了・感謝を全て列挙済み。時制を維持する二文整形の負荷で、途中の確認量を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001463",
+      "before_hash": "5833f54190a31e6c8a3090c43b07b7c826d09a74692669b00e5cfeb09206413d",
+      "after_hash": "f7075650023d75c01f61558cebc0155824146308bffde8b519f75f98c941ce61",
+      "reason": "peer指摘を全文再点検。題字と読みの分離も一字だけの要求も明示解決済み。最後は既知の間を一字再出力する低い負荷。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "a99ebde5766dd404546b1f0d2115ec612cae0817ad3aa8229a69dcf8b78c6de2",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

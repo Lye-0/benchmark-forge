@@ -1,0 +1,94 @@
+{
+  "batch_id": "C-mt-a-70",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000961",
+      "authored_hash": "317de3ca8a0b21c251e71f14e96a4e214f4d592b15a3b562b0c3c93403ee9973",
+      "topic": "ゆっくり読むを文字の分断でなく文末の間へ具体化",
+      "purpose": "抽象指示を学習者に分かる動作へ直す",
+      "style": "子どもへの平易な二文",
+      "relationship": "朗読の声かけを直す大人",
+      "structure": "遅さの誤解→意図する間→句点と読点→実物指示→画像未提示→実演は別→秒数不要→責めない言い直し",
+      "difficulty_basis": "言葉をつなぎ句点の後で少し待つという動作は終盤で明示済み。最終は子ども向けの既知指示を二文へ整える負荷で、途中の用語検討を加算しない。",
+      "author_self_check": "句読点一般の唯一の読み方を教える規則でなく、この朗読で伝えたい指示として評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-000962",
+      "authored_hash": "6b028437f7f31cd24d14950a5ee519b532ba5753b00a351bfe1e98e20b9b4b28",
+      "topic": "比較される二人と似ている先の三者",
+      "purpose": "発話者の一人称と比較の基準を分ける",
+      "style": "平易な関係説明",
+      "relationship": "友人の話の人物関係を確認する人",
+      "structure": "自分の妹との誤解→友人へ確認→比較二者と基準→関係だけ説明",
+      "difficulty_basis": "人物関係は本人確認済みなので、三者を入れ替えず述べる負荷。",
+      "author_self_check": "姉妹の実名や年齢、顔の特徴を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000963",
+      "authored_hash": "39255f73a31bd7cf1cb75b2447ab3ee24a4ec2ff2f56878fd89c3c074c8c030e",
+      "topic": "塩という俗語を料理の味へ誤読した訂正",
+      "purpose": "本人の語義訂正を受けて不要な苦情作成をしない",
+      "style": "短い率直な返答",
+      "relationship": "店での対応を話す人",
+      "structure": "俗語→assistantの字義誤読→対象と依頼範囲の訂正",
+      "difficulty_basis": "最後に語義と対象が明示されているので、それを認める低い負荷。",
+      "author_self_check": "短い返答という行動以上に、店員の悪意や性格は決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000964",
+      "authored_hash": "647e7994c23c1df2e4b2c0f0a72b25688fb2c8f7abdb64de2d5921d82cefba62",
+      "topic": "一階の人を所属でなく一時の受渡し場所として読む",
+      "purpose": "一時の場所と普段の部署と対象物を分ける",
+      "style": "自分用の簡潔なメモ",
+      "relationship": "封筒を渡す担当者",
+      "structure": "一階の誤読→普段は二階→今回だけ受付→封筒限定→本人へ直接→メモ",
+      "difficulty_basis": "場所と人物の関係は解決済みで、渡す対象と直接という条件を保持して一文化する。",
+      "author_self_check": "封筒の中身や組織の役職は追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000965",
+      "authored_hash": "3c4f4f19d47ef134a5adadf42413a89adeb2a9ad110e7f2333665f02058cd691",
+      "topic": "自分の朗読の内容と外から聞いた声のずれ",
+      "purpose": "改善の相談にせず本人の面白い違和感を受ける",
+      "style": "穏やかな短い普通体",
+      "relationship": "自分の朗読録音を聞いた人",
+      "structure": "録音の違和感→可笑しさ→嫌悪と改善否定→知っている言葉と知らない声",
+      "difficulty_basis": "主観の対比が明示されており、音声を聞いたふりをせず本人の感覚を受ける低中程度の負荷。",
+      "author_self_check": "音声の科学的な原因の説明や健康上の診断は求められていない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000963",
+      "before_hash": "a46c2931b5d5405321ee9639dbfc73007495c7b504f6090fd54e14f51955ffc9",
+      "after_hash": "39255f73a31bd7cf1cb75b2447ab3ee24a4ec2ff2f56878fd89c3c074c8c030e",
+      "reason": "著者自己点検：既知の題名のみ再掲する旧案は既読1463の目的と近いため、塩という俗語を味と取り違えたassistantの訂正へ全欄再著述。",
+      "comparison_id": "ja-conversation-mt-001463",
+      "comparison_hash": "f7075650023d75c01f61558cebc0155824146308bffde8b519f75f98c941ce61",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000961",
+      "before_hash": "9c3081bb0c291a31148b0858d486248aaf7f251d99c66647007bb881308427af",
+      "after_hash": "317de3ca8a0b21c251e71f14e96a4e214f4d592b15a3b562b0c3c93403ee9973",
+      "reason": "独立peer指摘への著者修正：言葉をつなぎ句点の後で少し待つという動作は終盤で明示済み。最終は子ども向けの既知指示を二文へ整える負荷で、途中の用語検討を加算しない。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000965",
+      "before_hash": "40c0a509442694f3b462dc977b99e28eaaa206442f1c06bb52647b217e81b402",
+      "after_hash": "3c4f4f19d47ef134a5adadf42413a89adeb2a9ad110e7f2333665f02058cd691",
+      "reason": "独立peer指摘後B322を全欄比較し、好きな対象を覚えてもらう喜びの共有が近似と認めた。C965を自分の録音の内容と声のずれの面白さへ全欄再著述。凍結Bは未変更。",
+      "comparison_id": "ja-conversation-mt-000322",
+      "comparison_hash": "6f1f643a308793115c1998eba38b33c85358640baf8fd285eb100a8219b379c0",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "1c593d31ca22bf9bfcbe1ba440d31957c4b32a982c1a9deb7bef13c7d9601772",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

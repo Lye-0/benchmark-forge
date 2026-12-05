@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-24.json",
+  "source_evidence_hash": "862c112a68d89609b90dd7d6343aa4b61df7fc3778e9a1321d153fe3f51e3ac5",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 24,
+    "snapshot": {
+      "index": 24,
+      "score": 0.179,
+      "a": "ja-conversation-rs-000656",
+      "b": "ja-conversation-st-001559",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "何をほめているの?",
+      "input_b": "料理をほめたら「そんなにほめても何も出ないよ」って笑われた。おかわりを断られた話ではないと思うんだけど。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-40/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000656",
+          "original_record_hash": "3d7a73b8d35aee7eb4986c2c496ae9d1b3367133445005d948468c9e03300243",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "3d7a73b8d35aee7eb4986c2c496ae9d1b3367133445005d948468c9e03300243",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-40/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000656",
+              "authored_hash": "3d7a73b8d35aee7eb4986c2c496ae9d1b3367133445005d948468c9e03300243",
+              "topic": "布を惜しまず分ける気前のよさ",
+              "purpose": "寛大な提供への評価を理解する",
+              "style": "知人の提供への評価の説明",
+              "relationship": "手芸材料を分ける知人と受け取る人",
+              "structure": "惜しまず分けることと売買・交換条件の別",
+              "difficulty_basis": "好きなだけという具体的行動が評価を直接支援する34。知人の資産や普段の性格全体まで断定しない。",
+              "author_self_check": "相手が返礼を望んでいないと内心を断定するのでなく、公開された場面に交換条件がないことを保つ。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-07/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001559",
+          "original_record_hash": "cf9af9da673241ffe07b6532147000837c7ba606f75580012b0236eddd889a3c",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "cf9af9da673241ffe07b6532147000837c7ba606f75580012b0236eddd889a3c",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-b-07/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001559",
+              "authored_hash": "cf9af9da673241ffe07b6532147000837c7ba606f75580012b0236eddd889a3c",
+              "topic": "褒めても何も出ない",
+              "purpose": "見返りの字義と照れの冗談",
+              "style": "笑いのある引用",
+              "relationship": "料理を振る舞った相手",
+              "structure": "褒めへの返答を提供拒否へ直結しない",
+              "difficulty_basis": "笑いと褒めの隣接関係、提供拒否ではないという本人の読みが明示される一般的な冗談理解。",
+              "author_self_check": "説明と自然な冗談への返答。ほめた料理の品質をAI自身が見たとは言わない。 再読で褒めた対象を味へ限定していた点を修正。食べた事実や味への評価は未提示。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

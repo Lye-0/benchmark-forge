@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-mt-a-08",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000656",
+      "authored_hash": "a336fd150e22d346b71196000791141b1d04224d90611091922074d525380e5a",
+      "topic": "講座の代替参加手続き",
+      "purpose": "例外の対象を新しい参加者へ正しく適用",
+      "style": "受講者への丁寧な説明",
+      "relationship": "修了案内係と受講者",
+      "structure": "基本条件→視聴と課題→録画障害→代替フォーム→締切例外→途中事例→ライブ参加の新事例",
+      "difficulty_basis": "新事例は録画代替でなくライブ参加の経路だが、最後のuserが代替手続きを全員必須にしないという区別を明示しているため、最終負荷は中程度。第2回の成立を講座全体修了に広げない限定も保持する。",
+      "author_self_check": "参考末尾の他回確認は条件の限定であり全回の追加情報要求を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-000657",
+      "authored_hash": "49963846b3c28405d7bb365ca4d4687a73f87778c0e2cbe4e6a6ec934be755f3",
+      "topic": "家族写真の作者と裏書き",
+      "purpose": "所有者・撮影者・被写体・出所を分離",
+      "style": "展示の短い紹介",
+      "relationship": "家族の展示編集者と補助者",
+      "structure": "一枚目の曖昧な題→本人否定→別写真の役割→三枚目の親族参照→題名→裏書き作者更新→引用撤回→異説と記録方針→対象抽出",
+      "difficulty_basis": "最終生成には三枚のうち対象を選び、母の一人称系の父を祖父へ変換し、カメラ所有と撮影行為を分け、出所付きで不確定性を保持する必要がある。",
+      "author_self_check": "一枚目の後から更新された書き手を三枚目の撮影者の変更に混同しない。暦年の推定は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000658",
+      "authored_hash": "1f7530cb2b97fb0ea2c56e16f548e3a55f99f8be71ddc5c68e30bda96e7985e9",
+      "topic": "お茶だけという贈り物の希望",
+      "purpose": "十分の含意を責めず明示する",
+      "style": "友人への柔らかい返事",
+      "relationship": "祝われる本人から友人",
+      "structure": "婉曲希望→相手の解釈→語調の懸念→購入状態の留保→返事",
+      "difficulty_basis": "本人の希望を明確化しながら、相手の行動や内心を推測で埋めず返す。",
+      "author_self_check": "過去の贈り物への不満を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000659",
+      "authored_hash": "aafe8ee1479689abb563fab26c586b92369d93e4072291cc0ddfc246a8125afc",
+      "topic": "椅子の位置と身体の癖",
+      "purpose": "感情の定型解釈を本人の面白さへ修正",
+      "style": "軽い普通体",
+      "relationship": "生活の雑談相手",
+      "structure": "物の不在→寂しさ推測→身体感覚→配置意思→面白さ",
+      "difficulty_basis": "寂しさという一般的な反応を押し付けず、本人が指定した感覚とユーモアへ合わせる。",
+      "author_self_check": "新しい配置が絶対よいと評価せず本人の戻したくない意思だけ保つ。"
+    },
+    {
+      "id": "ja-conversation-mt-000660",
+      "authored_hash": "206bd9af4383be49a7a07f460281eec239d244762352f22ae5bdbaa3440d638a",
+      "topic": "保存と送信の誤記訂正",
+      "purpose": "終了直前の訂正を保持",
+      "style": "省略の多いチャット",
+      "relationship": "作業終了の相手",
+      "structure": "完了報告→受け→誤字と予定訂正→終了",
+      "difficulty_basis": "誤字という説明を尊重し、直前のassistantの送信完了認識を更新して閉じる。",
+      "author_self_check": "送信予定はユーザー自身の発言で、assistantが予約実行したとは言わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000656",
+      "before_hash": "d6be48d771564f3f142ff5ddadc6c64a9544ab786a8be6421c43d9601ea8d372",
+      "after_hash": "a336fd150e22d346b71196000791141b1d04224d90611091922074d525380e5a",
+      "reason": "Author applied prior peer lesson before review: final request explicitly states the exception scope, so82 was excessive; reassessed64 without modifying history."
+    }
+  ],
+  "source_evidence_hash": "1393f6183c1c70414a8524a7b4e331eefd8b9d64ed1387701a1d2caa8d61f8ff",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

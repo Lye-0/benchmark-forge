@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-24",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001196",
+      "authored_hash": "b3cecad83f3bc0d58dc5218ee67f7e0dc155e81db2090938981bc8ca481f1826",
+      "topic": "取材時の来週と公開後の文章",
+      "purpose": "時点を更新し確認済み事実を絶対日付で残す",
+      "style": "記事の簡潔な叙述文",
+      "relationship": "取材記録の編集者",
+      "structure": "相対日時→基準日→開始日と公開日→実施確認→別相対表現→引用から要約→範囲限定→一文",
+      "difficulty_basis": "絶対日付への変更、実施確認後の過去形、引用でなく要約という方針は固定assistantとuserが解決済み。最終生成はその既知の結論を一文として再出力する負荷で、長い時点検討を難度に加算しない。",
+      "author_self_check": "四月三日の曜日を推測する必要はなく、開始日は独立に明示済み。"
+    },
+    {
+      "id": "ja-conversation-mt-001197",
+      "authored_hash": "d51dad55c09867ec926727fc2a5c3961ac847e53eaca21481ff7ba48a69c46de",
+      "topic": "訪問歓迎と迎えの確約を分ける",
+      "purpose": "不確定な支援を断りの含意にしない",
+      "style": "友人への明るい普通体",
+      "relationship": "自宅へ迎える友人同士",
+      "structure": "歓迎→確約を控える→理由→別の提供可能な情報→連絡",
+      "difficulty_basis": "迎えの不確定を訪問全体の拒否へ広げず、確かな道順提供と分ける。",
+      "author_self_check": "喜びは本人が明示しているので使える。"
+    },
+    {
+      "id": "ja-conversation-mt-001198",
+      "authored_hash": "469a08f11e409a3ea6ae8657ab79c44e7eef7f82789663cda22e57d7b7b2ec56",
+      "topic": "皿選びを手伝った姉への礼",
+      "purpose": "複雑な行為者関係から謝意の対象だけ残す",
+      "style": "姉への短い普通体",
+      "relationship": "きょうだい同士",
+      "structure": "修飾の疑問→実際の役割三分→お礼の目的→省略方針→宛先限定",
+      "difficulty_basis": "元の文の動詞をそのまま姉に結び付けず、実際の援助だけを感謝対象にする。",
+      "author_self_check": "皿の材質や好みは未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001199",
+      "authored_hash": "edaef268a922bc77b3f8b424b4bf11db0a49b634ae6eaad6e320b2a0c40eb17e",
+      "topic": "一周した案の帰宅",
+      "purpose": "元に戻ることと未決着を区別して冗談を受ける",
+      "style": "軽い職場雑談",
+      "relationship": "会議後の話を聞く相手",
+      "structure": "一周の比喩→元案→決着の補足→帰宅届の比喩",
+      "difficulty_basis": "堂々巡りという連想から未決定と補わず、本人の決定済みという補足を保持する。",
+      "author_self_check": "法的な届出や実施完了の事実にはしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001200",
+      "authored_hash": "0145a0fff4fc769d1ff9733407c4a1c4820529947fc061402e233083d3d58bb7",
+      "topic": "箱の壊れた蓋から中身を参照",
+      "purpose": "修理対象と用途継続を区別して回復",
+      "style": "短い作業確認",
+      "relationship": "手芸用品整理中の相手",
+      "structure": "二箱の用途→小蓋の破損→用途不変→割れた方の省略",
+      "difficulty_basis": "物理的に割れた蓋を、その箱の用途へつないで糸を回復する。",
+      "author_self_check": "どの蓋が合うかの判断は求められていない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001196",
+      "before_hash": "0b66da788965617380f2da6f3228c8c2a89fb7ea77e93afd5dd605e5dcf1f005",
+      "after_hash": "b3cecad83f3bc0d58dc5218ee67f7e0dc155e81db2090938981bc8ca481f1826",
+      "reason": "独立peer指摘に同意し、最終時点で解決済みの一文再出力の負荷として73から52へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "3d7b1ec258ef7cc07d3bffd0336c00419896e4e1541a0c99e9459da0bf36f1a1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

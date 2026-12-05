@@ -1,0 +1,91 @@
+{
+  "source_evidence": "reviews/c-same-format-triage-st-a-legacy6.json",
+  "source_evidence_hash": "ef9b04d882752964a811be59c7d0b93dedf13dbd7bea08dc67e4cc0c47a95074",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "/root/audit_st_a",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "scope": "6組の現行全公開欄、全参考/期待/失敗、分類/難度/生成情報を実読。B/C側authoring全欄も実読。legacy側はsourceに埋め込まれたmetadata/provenanceを読み、存在を確認していない旧外部authoringの読了は主張しない。",
+    "human_reviewed": 0,
+    "comparisons": [
+      {
+        "triage_index": 23,
+        "ids": [
+          "ja-conversation-st-001922",
+          "ja-extended-single_turn-000028"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001922": "22ea416baf227179f516e04518524cd26ab103fd8070559329d5735b5d667a09",
+          "ja-extended-single_turn-000028": "54b21284138e590f463c053ebd2dc83c7edcfe1d94f1d83d73ff6d054bbd1e7f"
+        },
+        "judgment": "retain",
+        "basis": "保持。旧28は既に起きた損失への慰めだけで、対処助言/確認質問を足すこと自体が失敗。1922は目前の試験に向けた短い落ち着ける言葉を求め、名言集/長い勉強法/成果保証が失敗で、一つずつという対処の方向は許される。短さという一般制約は共通でも感情への行為と助言の許容境界が異なる。"
+      },
+      {
+        "triage_index": 42,
+        "ids": [
+          "ja-conversation-st-000427",
+          "ja-pilot-single_turn-001"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000427": "704cee66079adde640c0131552aa5a4129634702eda1156308804d518a3aae31",
+          "ja-pilot-single_turn-001": "8d1ba3401f590d625900e35ff9111454da9e03cdb430af4f5e389325d65d3f92"
+        },
+        "judgment": "retain",
+        "basis": "保持。両方とも低難度の挨拶と状態共有で基本能力は共通するが、旧pilot1は早期起床を過大成功にしない比例性、427は現在の眠気を受け睡眠障害や遅刻を補わない応答。挨拶を同核というだけで排除せず、朝の異なる状態を自然に受ける基礎範囲として保持する。独立した高難度技能とは主張しない。"
+      },
+      {
+        "triage_index": 44,
+        "ids": [
+          "ja-conversation-st-001419",
+          "ja-extended-single_turn-000033"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001419": "c1454abace934384abd3050d9e037e73188f6fb5d462ee24edc764b6028b3b2d",
+          "ja-extended-single_turn-000033": "9c8517609db8469d8b7978a25a25c381abd938a631b489f2df8ce91fc56d09b0"
+        },
+        "judgment": "retain",
+        "basis": "保持。旧33は候補自体がなく確認が必要。1419は二候補と相手の選択/依頼が公開され、省略された任され先を読み、本人の拭く係を回答する。確認を返すことと確定した役割を答えることでは適切行為が異なる。"
+      },
+      {
+        "triage_index": 70,
+        "ids": [
+          "ja-conversation-st-001612",
+          "ja-pilot-single_turn-001"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001612": "62340fd82f6f37c4ebfe0774058b4edd16b349673042fbefad4e31ef78cdabb7",
+          "ja-pilot-single_turn-001": "8d1ba3401f590d625900e35ff9111454da9e03cdb430af4f5e389325d65d3f92"
+        },
+        "judgment": "retain",
+        "basis": "保持。pilot1は時間情報を含む会話開始で、早起きの大成功扱いを避ける。1612は休日の自由時間と寝られた時間の得失を本人が冗談化しており、勝ち/得に一意化せず揺れに乗ることが焦点。共通の目覚まし場面に加わった競合する評価が公開され、単なる起床報告の言換えとはしない。"
+      },
+      {
+        "triage_index": 82,
+        "ids": [
+          "ja-conversation-st-000976",
+          "ja-extended-single_turn-000219"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000976": "6f733944ade10282d259209da06a9bedde9b82f803ae53efbc59acc5a5492463",
+          "ja-extended-single_turn-000219": "ca1f3e9a0c284394af586abfba8a5722a4358d69d227562bec743a89f6157a2f"
+        },
+        "judgment": "retain",
+        "basis": "保持。旧219は解決済みを明示して終了を要求し、追加質問が失敗。976は手元の手帳に探す予定を書こうとする自己矛盾を面白がる共有で、解決済みでも会話終了は求めていない。探索助言を避ける点は共有するが、終話受領と軽口への参加という行為が異なる。"
+      },
+      {
+        "triage_index": 87,
+        "ids": [
+          "ja-conversation-st-000667",
+          "ja-extended-single_turn-000310"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000667": "296d22cc61464c9bfa0c9e2b6cb26ec232a7d07e5288bfe2890a1d9d9bb7c0d1",
+          "ja-extended-single_turn-000310": "b85360a6f9bc901460cce16fbffa157e250585a8548264f621e1c956a1295737"
+        },
+        "judgment": "retain",
+        "basis": "保持。旧310は受け手が理解と受諾の多義性を説明してほしいメタ言語相談で、文脈による受諾の自然読みも説明し後輩を責めない。667は話し手が理解のみを伝える丁寧な実用文案を求めるので、曖昧な承知しましたや新たな作業引受を避ける必要がある。同じ意味境界を使うが、一般的語義説明とその曖昧さを除いた対人文案生成という評価対象/失敗条件の差を認める。"
+      }
+    ]
+  }
+}

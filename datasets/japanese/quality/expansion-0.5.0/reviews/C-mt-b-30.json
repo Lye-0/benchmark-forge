@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-30",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories including17 messages, all references/evaluations/provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001226",
+      "reviewed_hash": "9c0ea06b2d05167d4e246b12cce671e635f03d0c9184231600ab8416418b2720",
+      "judgment": "accept",
+      "basis": "修正版17発言・全参考/評価・更新metadataを再読。解決済みの根拠と留保を本人の発言へまとめる最終負荷として58が整合し、途中の競合を未解決扱いにしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001227",
+      "reviewed_hash": "da1afc62f1ab8ad95397ad6272943f657649da382a3831fbbd46362b4c2e0fa6",
+      "judgment": "accept",
+      "basis": "選抜を促すベストショット欄から角度を比較する欄へ機能を更新し、写真を見ずに優劣を判断しない一つの欄名。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001228",
+      "reviewed_hash": "2918f0fdfbdd8fedda52989fd794294e221c2e9c0477930853903d549a23d60f",
+      "judgment": "accept",
+      "basis": "図書館所有/本人借用/友人所持を分けながら本人が受領し返却する責任は維持し、妹へ短く訂正する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001229",
+      "reviewed_hash": "805b08df9a64cabf917d9bdb22bc1f0c9ce24378f1528dec08a992dd7f7205a5",
+      "judgment": "accept",
+      "basis": "修正版5発言・全参考/評価を再読。第二参考から本人が最後まで話す予定だったという補完を除去し、公開された一緒に別の所まで行く見立てに限定された。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001230",
+      "reviewed_hash": "311e5f6f83a3ff7195b1cf404d7ef150025f1c2b19fc3956e204f7b750c312c4",
+      "judgment": "accept",
+      "basis": "家での一人のポーズを発表会/ランウェイの比喩で受け、他者評価やブランドや公開予定を作らない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001226",
+      "reviewed_hash": "67c0a9b8869700b7dd97fccb0bf8cc96c105fc8de95618213ca4afb8c32cb0db",
+      "judgment": "revise",
+      "basis": "自己呼びかけの根拠と弟への呼びかけを排除できない留保は適切。ただし両者の区別は12発言目にassistantが説明済みで、最後は本人の読みをその通り短文化する負荷。",
+      "issues": [
+        "74の難度/basisを最終で未解決の競合が残るか踏まえて再検討。本文は増やさない。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001229",
+      "reviewed_hash": "ccfd2f061bbfb8625d0af816031266456e2bf6f4970c2ba5c39af8eeed292892",
+      "judgment": "revise",
+      "basis": "昨日の楽しい脱線と普段たまに気になる感覚の両立は適切。ただし第二参考の最後まで話すつもりだったは本人の未提示の予定を補う。",
+      "issues": [
+        "第二参考を二人で寄り道したような感じなど、本人が明示した見立てだけへ。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "47a5026d46b9a5f30a20509add9e97f12bb21e0cd9872f6f1380e54115fb6cd3",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

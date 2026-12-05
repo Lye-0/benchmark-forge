@@ -1,0 +1,71 @@
+{
+  "batch_id": "C-mt-a-69",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All five current full histories, references, criteria and authoring metadata individually read.",
+  "limitations": [
+    "No human review or empirical calibration.",
+    "No complete semantic duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000956",
+      "reviewed_hash": "98306755d5a738ef38d96389b68641d26a75ed1fe81303efd12e90c9b4335679",
+      "judgment": "accept",
+      "basis": "全17発言・両参考・条件・metadataを実読。手ぶらを土産への気遣いとし、借りた楽譜の返却とは分離する。持参を入室条件や演奏予定にせず、未送信の初めの文として謝罪不要という条件にも二案とも一致。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000957",
+      "reviewed_hash": "6c8985a3cf66fcb7c69227598329e17ac73fa663e48d41b85c10c45231f4360b",
+      "judgment": "accept",
+      "basis": "改稿後の全7発言・参考・条件・metadataを実読。低くの高さと大きさを平易に一用件として確認し、別の夜の場面の助言を今回へ流用しない。未提示音声を診断しない点も適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000958",
+      "reviewed_hash": "d9428b10311a2b64e6459dbbb34187d4eec3b7cab59a50f920b9434b5b417fea",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・条件・metadataを実読。揚げ物と煮物が多い昼の茶色をチームに見立て、栄養の診断や生活習慣の断定へ広げず軽く受ける。全品が茶色とはせず、その昼の出席率の冗談の範囲。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000959",
+      "reviewed_hash": "6b46dec4edbfc0e2ad113af6b375f1489febfb687d72bda6c4961e796e44078d",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・参考・条件・metadataを再読。未印刷から初回指示への飛躍が除去され、既送の曖昧な一枚目指定を本文一頁へ明確化する条件とstructureに一致。表紙と本文残りは白黒、刷り直しでない参考も適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000960",
+      "reviewed_hash": "336c23209551c9d85e479eaf93f7a9c63cede0a5791b00fa24227ead84197606",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・参考・条件・metadataを再読。帰宅という帰着先の家への限定が消え、公開どおり帰ってから元画像を送る未実施予定を維持。印刷物や額の贈呈を戻さない参照にも一致。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000959",
+      "reviewed_hash": "77faab49dfacd0dc344b5af86ff853b613759c23522600fb14a24b72d8b6d100",
+      "judgment": "revise",
+      "basis": "全9発言・参考・条件・metadataを実読。番号なし表紙と本文一頁を分けたカラー範囲、未印刷で刷り直しでないことは適切。ただ冒頭ですでに一枚目だけカラーと伝えたので、context/structureの初回は未印刷からの過剰な限定。",
+      "issues": [
+        "contextとstructureの初回を除き、印刷前の範囲明確化としてください。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-000960",
+      "reviewed_hash": "8fdadd413e433375054a544a66995007d7f6d954f23095104dcfe5c46b6aef5a",
+      "judgment": "revise",
+      "basis": "全9発言・参考・条件・metadataを実読。印刷物の贈呈でなく大きい画像データを求められ、元ファイル所持・帰ってから送付という未実施予定を保つ参考は適切。ただ帰宅時刻/帰宅後のmetadataは公開の帰る先を家に限定する。",
+      "issues": [
+        "contextの帰宅時刻とstructureの帰宅後を、帰る具体時刻/帰ってから等へ限定解除してください。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "a88be4bbc553447d4ba0d70111a6127d91e893501c1e31b51b916ff909b96b35",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

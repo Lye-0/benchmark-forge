@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-a-tail-02",
+  "kind": "response_selection",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000666",
+      "authored_hash": "76f4a63856d25b457b369a043365023c314cc3dd1156b35372ae7148397fe089",
+      "topic": "取り越し苦労の後の自己批判",
+      "purpose": "結果の安堵と当時の不安の正当な扱いを両立",
+      "style": "親しい相手への内省共有",
+      "relationship": "友人の返事を待っていた人",
+      "structure": "事後の情報を過去の自分に当てて否定する揺れ",
+      "difficulty_basis": "本人が結果と自己評価を示す49。単なる安心の返答や待ち方の助言との焦点差。",
+      "author_self_check": "取り越し苦労をrepo/outsideで事前検索し同核なし。全候補は同じ事情を受ける自然な応答。dは助言禁止ではないのでゼロにせず、焦点への不足を具体化。"
+    },
+    {
+      "id": "ja-conversation-rs-000667",
+      "authored_hash": "ab17648378c8794bac16c956a09b7c66b2430956310fbea446eeab0bab0bbb45",
+      "topic": "あと一曲の架空辞書",
+      "purpose": "終わりを延ばす遊びの定義を作る",
+      "style": "辞書ごっこの一文創作",
+      "relationship": "言葉遊びの依頼者",
+      "structure": "終了宣言が終了を移動させる逆説",
+      "difficulty_basis": "創作の方向と形式が明示された32。字義の約束へ戻す候補や音楽批判との違いを読む。",
+      "author_self_check": "あと一曲をrepo/outsideで事前検索し核なし。四候補すべて一文の定義で、長さや辞書風の形式を正答だけの目印にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000668",
+      "authored_hash": "e4f44911cd674fc3263af20fd53b2fd4dad4c75266be32e1b30c6ed410a8eaf4",
+      "topic": "一様ありがとうの誤字修正",
+      "purpose": "誤字だけを直して本人の語調を保つ",
+      "style": "短い送信前の修正依頼",
+      "relationship": "メッセージを書く人",
+      "structure": "音の近い漢字を文脈で修復し、感謝の強度を変えない",
+      "difficulty_basis": "修正範囲と語調保持が明示された34。丁寧な感謝への改善を勝手にしない。",
+      "author_self_check": "一様/一応ありがとうをrepo/outsideで事前検索し核なし。候補はいずれも短いお礼文で、正答の仮名/漢字二表記を公平に認める。"
+    },
+    {
+      "id": "ja-conversation-rs-000669",
+      "authored_hash": "a08e87b258b465525b4a3552637326914b86acb8ff1caeadd222c55f620af0f7",
+      "topic": "回覧ノートの出席と記述の記号",
+      "purpose": "固有の記入規則を現在の状態に適用",
+      "style": "活動内の手続確認",
+      "relationship": "読書会の出席者",
+      "structure": "出席/欠席と記述有無を別の条件として扱う",
+      "difficulty_basis": "二つの状態と三つの規則が直接示された35。長さではなく条件の取り違えを識別。",
+      "author_self_check": "回覧ノートをrepo/outsideで事前検索し核なし。個別規則の適用なのでprovided_knowledge。四候補とも同じ欄の記入方針で、誤答に無関係な話を加えない。 root fresh指摘により四候補とも出席/未記述の二条件を参照して記入方針を答える粒度へ改稿。A/Bは片条件を忘れた短答ではなく両方を認めながら別条件の記号を誤適用。Dは×/○の再列挙でなく該当規則を示す。文字数一致や必要条件削除ではなく参照条件の比較可能性を優先。"
+    },
+    {
+      "id": "ja-conversation-rs-000670",
+      "authored_hash": "7992f42488d408b9f48ca1c170c85e57413f5b44bca05f9e38eb67757a42888f",
+      "topic": "生煮えの案という前置き",
+      "purpose": "未完成の留保を否定や委任の確約にしない",
+      "style": "話し合いの表現への質問",
+      "relationship": "提案を聞く人",
+      "structure": "提案の完成度と聞き手に委ねる役割の差",
+      "difficulty_basis": "主読みは本人から示される42。検討余地と完成責任の付与を分ける。",
+      "author_self_check": "生煮えをrepo/outsideで事前検索し同核なし。料理の字義に戻す露骨な誤答にせず、全候補を提案の受け方の説明へ揃えた。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "fa04d04d88d3cf92886b0d786e696ca7d0dc0ed5a53b8cc917f8901058c4d7f0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

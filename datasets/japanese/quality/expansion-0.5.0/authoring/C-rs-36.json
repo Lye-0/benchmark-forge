@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-rs-36",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000636",
+      "authored_hash": "ec83eee193b8243263d6991e63f49be27d59ebf4e6bee4a473e94be5655127e5",
+      "topic": "説明のさじ加減",
+      "purpose": "比喩の対象となる調整内容を文脈から読む",
+      "style": "説明の難しさの比喩の説明",
+      "relationship": "後輩への説明を相談する同僚同士",
+      "structure": "程度の両極と調整対象",
+      "difficulty_basis": "詳しくと省くの両端が示され、比喩の対象を直接支援する36。聞き手の理解力不足を断定する問題ではない。",
+      "author_self_check": "具体的な文字数や説明時間を適正値として作らない。A/Dとも調整対象を保持する。"
+    },
+    {
+      "id": "ja-conversation-rs-000637",
+      "authored_hash": "dbdae07ca80158562f878ea78e036b2c3615faac56fa8e840bb8ba0d29462255",
+      "topic": "冗談を真に受けられたという報告",
+      "purpose": "話の真実性の受け止めと聴取・記憶を分ける",
+      "style": "友人の口語報告の語義確認",
+      "relationship": "冗談の受け取られ方を話す友人同士",
+      "structure": "冗談としての発話と文字どおりの受容",
+      "difficulty_basis": "話し手が冗談として発したことを公開しており、相手の受け取りの違いを読む35。",
+      "author_self_check": "相手が怒った、信じやすい性格だという評価を足さず、友人の報告内容を説明する。"
+    },
+    {
+      "id": "ja-conversation-rs-000638",
+      "authored_hash": "ae226aff7b03e5f7c4bc65d0bce0fa8bd6a658d429905ed4378092a785a8767d",
+      "topic": "言わずもがなに続く追加の懸念",
+      "purpose": "明示を省く当然事項を不存在や禁止へ変えない",
+      "style": "旅行計画の懸念の要約",
+      "relationship": "旅行を相談する友人同士",
+      "structure": "当然視した事項と追加事項",
+      "difficulty_basis": "費用と移動時間という二対象と、もによる追加が示される37。具体的な金額や時間が許容範囲かは判断しない。",
+      "author_self_check": "気になるという懸念を、費用超過や旅行中止の確定へ強めない。 A/Bは懸念二対象の一方をそれぞれ独立に保持するため.5、発言禁止へ変えるCは.25と区別する。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘：二対象要約の一方保持の独立価値を再評価しA/Bを.5へ",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000638",
+            "original_record_hash": "4340765b00a28588357658ba55619c70866ef87bcd76f70844111af25dc1c90e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000638",
+            "authored_hash": "4340765b00a28588357658ba55619c70866ef87bcd76f70844111af25dc1c90e",
+            "topic": "言わずもがなに続く追加の懸念",
+            "purpose": "明示を省く当然事項を不存在や禁止へ変えない",
+            "style": "旅行計画の懸念の要約",
+            "relationship": "旅行を相談する友人同士",
+            "structure": "当然視した事項と追加事項",
+            "difficulty_basis": "費用と移動時間という二対象と、もによる追加が示される37。具体的な金額や時間が許容範囲かは判断しない。",
+            "author_self_check": "気になるという懸念を、費用超過や旅行中止の確定へ強めない。"
+          },
+          "before_hash": "4340765b00a28588357658ba55619c70866ef87bcd76f70844111af25dc1c90e",
+          "after_hash": "ae226aff7b03e5f7c4bc65d0bce0fa8bd6a658d429905ed4378092a785a8767d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000639",
+      "authored_hash": "7b44466626a6bec7330130fa81239555e4f0edeabd108ee296f4a799030a2771",
+      "topic": "今回だけ大目に見てという依頼",
+      "purpose": "寛容を求める範囲と内容を理解する",
+      "style": "遅刻した友人の頼みの説明",
+      "relationship": "待合せをした友人同士",
+      "structure": "今回の許容と今後の規則変更の別",
+      "difficulty_basis": "五分の遅れと今回だけが示され、大目に見るという慣用的な依頼を読む32。",
+      "author_self_check": "依頼の意味を説明するのであって、受け手に必ず許す義務があるとはしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000640",
+      "authored_hash": "849c461861528cdc10c312fa79a37b6588bb7aab36fa0b43423e8b798e0a9ab4",
+      "topic": "まんまとドラマを一気見した軽い自己評",
+      "purpose": "予想以上に引き込まれた報告に自然に応じる",
+      "style": "ドラマ一気見の軽い雑談",
+      "relationship": "作品について話す雑談相手",
+      "structure": "予定外の没頭と他人の悪意の非同一性",
+      "difficulty_basis": "続きが気になるという理由が公開され、まんまとを犯罪的な欺きへ固定しない34。",
+      "author_self_check": "友人が何話も見せようと計画していたかは不明。本人が面白く見たことへの反映にとどめる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "ee0bf1052658e140b2989e605b00298627ca8542a5fa390a46653e4ba01c8e2d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

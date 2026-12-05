@@ -1,0 +1,75 @@
+{
+  "batch_id": "C-mt-a-02",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000611",
+      "authored_hash": "2e7db6b711a57fbafef5d856c141675d44830c93fb11f28b15ce7b3a19bb7db4",
+      "topic": "音の収録地点と発生源",
+      "purpose": "確認の粒度を保って展示説明を書く",
+      "style": "展示の丁寧な紹介",
+      "relationship": "採集担当と編集相手",
+      "structure": "形式相談→音種の弱化→正しい訂正→近隣施設の推測→題名の二重誤読→説明欄へ変更",
+      "difficulty_basis": "履歴では収録地・音種・発生源の区別を訂正するが、最終発言が必要な確認範囲を明示しているため、応答時の競合解消は中程度。学校の推測や音種の弱化を戻さず紹介へ整理する。",
+      "author_self_check": "鐘は確定しているが用途や時刻、学校との因果は未確認。紹介で近隣学校を必ず繰り返す必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000612",
+      "authored_hash": "4bbdc28ba131a34d2754f6e26782fc6a6dc070f93f80b1c3e59a1f2b11058479",
+      "topic": "材料と味の報告",
+      "purpose": "誤った因果の指摘を感覚の否定へ広げない",
+      "style": "学習者への説明",
+      "relationship": "作文相談",
+      "structure": "因果の照会→材料追加→結果の維持→他者の反論→直す範囲",
+      "difficulty_basis": "因果主張を弱めても観察まで取り消す必要はない。材料から感覚を必然化する反論にも追従しない。",
+      "author_self_check": "料理科学の知識や蜂蜜量を要さず、入力の事実と推論を区別する。"
+    },
+    {
+      "id": "ja-conversation-mt-000613",
+      "authored_hash": "39a1986653fc78df6e85a38c88da0c9e6aac0943c568d034518da943eafaf9e3",
+      "topic": "寄せ書きのペン横案内",
+      "purpose": "個別メッセージから参加方法へ切替",
+      "style": "くだけた案内",
+      "relationship": "取りまとめ役から参加者",
+      "structure": "自分の順番→内容質問→目的訂正→書式相談→掲示媒体",
+      "difficulty_basis": "何を書くかという最初の読みを訂正し、書き手のための短い手順へ対象を変える。",
+      "author_self_check": "相手の退職・卒業など行事は未提示。文体は自然な軽い丁寧体も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000614",
+      "authored_hash": "8f4f7e38237f005a0b997e31b8bd978d5f0c92fa3d878d55fd9a634ed3839e30",
+      "topic": "旧居の町の店の移転",
+      "purpose": "小さな風景変化の共有",
+      "style": "穏やかな口語",
+      "relationship": "近況を聞く相手",
+      "structure": "不在→喪失の推測→移転訂正→未訪問→注目点の確認→共有だけ",
+      "difficulty_basis": "廃業から移転へ事実を更新し、店の所在が分かっても景色への反応は解決課題ではないと読む。",
+      "author_self_check": "参考1の記憶の結びつきは控えめな推測として示す。閉業や深い悲嘆を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-000615",
+      "authored_hash": "3205580b8412329a064e68fc65d9951d31c3a44f4bd35a68ed19e9fd2e0b07e8",
+      "topic": "原稿ファイルの旧版表示",
+      "purpose": "連続する省略から保存対象を抽出",
+      "style": "作業中の短い質問",
+      "relationship": "編集担当と補助者",
+      "structure": "別ファイルの方針→存在の誤推測→訂正→包含未確認→残す旧版の命名",
+      "difficulty_basis": "直近のそっちは本文新版だが最終の残す古い方は注旧版へ戻る。assistantの注新版存在推測も採用しない。",
+      "author_self_check": "目印の記号や字句は一意でなく、比較用・注・旧版の関係が通じればよい。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revisions": [
+    {
+      "id": "ja-conversation-mt-000611",
+      "before_hash": "cc08bba40fd1650e6a952a176a37dc204b5ec3e41630fdb87cb9bf0b7d02e4af",
+      "after_hash": "2e7db6b711a57fbafef5d856c141675d44830c93fb11f28b15ce7b3a19bb7db4",
+      "reason": "Independent reviewer found final user already resolves distinctions, making81 excessive; author reassessed64 with explicit rationale, no input padding or quota adjustment."
+    }
+  ],
+  "source_evidence_hash": "2c36e7779c74dd2c25bf4dc396587db68fc151ca36404a8a921159ffdac424d4",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

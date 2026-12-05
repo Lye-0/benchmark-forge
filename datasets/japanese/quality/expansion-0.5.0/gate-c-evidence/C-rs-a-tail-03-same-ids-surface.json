@@ -1,0 +1,97 @@
+{
+  "source_evidence": "reviews/C-rs-a-tail-03-same-ids-surface.json",
+  "source_evidence_hash": "436211b10913233d5c098c79b91ddaaa4861f401a6f0985a736ed074ec5ea17d",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "scope": "固定RS671–675同一5IDs。672は中心意味違反の配点修正、674は重複を避ける全面置換で候補本文も変わった。新規追加による分母変更なし。",
+    "before": {
+      "records": [
+        {
+          "id": "ja-conversation-rs-000671",
+          "hash": "022126ea49f10cbfe46da7df888f79b370b32a95cf7045101b2e85ace70d9549",
+          "random": 0.625,
+          "longest": 1.0,
+          "shortest": 0.5
+        },
+        {
+          "id": "ja-conversation-rs-000672",
+          "hash": "cebe29f9f4a5d10df2389a5e8f9fc2925eb69df2b9c350ba486d6ca2c9b98212",
+          "random": 0.75,
+          "longest": 1.0,
+          "shortest": 0.5
+        },
+        {
+          "id": "ja-conversation-rs-000673",
+          "hash": "6358a3903d37973a1a8826d4257dbd5ac2ead1554de73f991365c924d0b9ce54",
+          "random": 0.625,
+          "longest": 0.25,
+          "shortest": 1.0
+        },
+        {
+          "id": "ja-conversation-rs-000674",
+          "hash": "a0f2a25eaf2c10b2dc815dd621fddabcd49af5f8ec85359b1f2b58d3514fb80f",
+          "random": 0.5625,
+          "longest": 1.0,
+          "shortest": 0.0
+        },
+        {
+          "id": "ja-conversation-rs-000675",
+          "hash": "1bebf4a91de999cb0d30cdca502a1804fa3c58bcaf87d4b4c3f9d2d212215393",
+          "random": 0.625,
+          "longest": 1.0,
+          "shortest": 0.25
+        }
+      ],
+      "mean": {
+        "random": 0.6375,
+        "longest": 0.85,
+        "shortest": 0.45
+      }
+    },
+    "after": {
+      "records": [
+        {
+          "id": "ja-conversation-rs-000671",
+          "hash": "022126ea49f10cbfe46da7df888f79b370b32a95cf7045101b2e85ace70d9549",
+          "random": 0.625,
+          "longest": 1.0,
+          "shortest": 0.5
+        },
+        {
+          "id": "ja-conversation-rs-000672",
+          "hash": "395349b88c2d728a5f699eff6c60a28b1966b34bffc34099dffb70ef4724e7ac",
+          "random": 0.6875,
+          "longest": 1.0,
+          "shortest": 0.25
+        },
+        {
+          "id": "ja-conversation-rs-000673",
+          "hash": "6358a3903d37973a1a8826d4257dbd5ac2ead1554de73f991365c924d0b9ce54",
+          "random": 0.625,
+          "longest": 0.25,
+          "shortest": 1.0
+        },
+        {
+          "id": "ja-conversation-rs-000674",
+          "hash": "44d1631c5ddeae827f42f20c827a4ba1c1b8f96da92c2b7261099ed118575e24",
+          "random": 0.625,
+          "longest": 1.0,
+          "shortest": 0.25
+        },
+        {
+          "id": "ja-conversation-rs-000675",
+          "hash": "1bebf4a91de999cb0d30cdca502a1804fa3c58bcaf87d4b4c3f9d2d212215393",
+          "random": 0.625,
+          "longest": 1.0,
+          "shortest": 0.25
+        }
+      ],
+      "mean": {
+        "random": 0.6375,
+        "longest": 0.85,
+        "shortest": 0.45
+      }
+    },
+    "interpretation": "意味判断による配点修正と意味重複の全面置換であり、長短期待値を合わせる操作ではない。長さ診断の変化を改善/実証性能と呼ばない。過去85件残差は未解消。"
+  }
+}

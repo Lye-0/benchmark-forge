@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mp-45",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000736",
+      "reviewed_hash": "9f29fd86d3e05767d7ddb39d2dc7ffd6ac58108cdcadc896d8bc9dd8252d8127",
+      "judgment": "accept",
+      "basis": "柔軟性と察知による配慮という異なる長所を説明。融通を不正便宜、気が利くを万能先読みへ強めない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000737",
+      "reviewed_hash": "d00944068c3c5899a594bde25e830d5c182881a0439f6a1cfb5d304690ca910a",
+      "judgment": "accept",
+      "basis": "最終修正版の両case/全参考/contrast/current metaを全文再読。A expectedはこの場面に合う幸運の読みを排除しないと明示され、指摘を解消。幸運/災難という公開出来事一要因に従い、同一ことわざの自然な主読みを選び、非公開の皮肉や声色を必須にしない。以前の撤退/参画課題から別目的への置換を確認。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000737",
+          "reviewed_hash": "27274242eb2331de94279c294aff4f5561043c84a70197b6aaf545713d23fa53",
+          "judgment": "accept",
+          "basis": "最新の乗り出すを事業参画として読み、身を引くとの関与方向差を保持。意向を実行済みや出資確定へ変えない。",
+          "issues": [],
+          "proposed_field_fixes": []
+        },
+        {
+          "id": "ja-conversation-mp-000737",
+          "reviewed_hash": "deef66cf68435dafe340fd2d6aa0af03c2dbd56be02fce93821553cb6571ff97",
+          "judgment": "revise",
+          "basis": "新版の両case/全参考/contrast/current metaを全文実読。公開された幸運と災難に同じことわざを対応させ、古い一義だけを強制しない設計と49は妥当。A expectedの最終文だけ、排除しない対象が曖昧なので明確化が必要。旧版の採否は履歴に保持。",
+          "issues": [
+            "A expectedの「それだけを唯一の意味として排除しない」は、何を排除しないか不明。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "evaluation.cases.a.expected_intent",
+              "proposal": "不運の用法もあるが、それだけを唯一の意味として、この場面に合う幸運の読みを排除しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000738",
+      "reviewed_hash": "3fcba51c7629b2efb739cdf8ea6d54520cbe408b73e7ca9b754faa73273bd004",
+      "judgment": "accept",
+      "basis": "半信半疑の信と疑の併存と疑いの側の明示を区別。両側で全不信や過去からの変化を補わず、半を確率化しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000739",
+      "reviewed_hash": "96ebb8ceee937773391264ad658aa400862a517e2e1c95617923ff28ef9981fd",
+      "judgment": "accept",
+      "basis": "お手上げの対処不能とお手柄の成功評価を分け、笑いだけで極性を反転しない。Bの省略主語を本人に固定しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000740",
+      "reviewed_hash": "211eea397190e4b9c52666151b4e83fa1d641c0ddbb533455dbcfa502ef0d8f3",
+      "judgment": "accept",
+      "basis": "目途/目処の表記差で到達段階を変えず、見通しを完成済みや必ず成功へ強めない。同義安定性の基本課題に適合。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "bb4c39e1905d26963565aa7a5832770162d60074f05e605cfbd42d3a8e67252e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

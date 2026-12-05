@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-rs-27",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public fields and current metadata read independently; no empirical or surface gate claim. Main-phrase exact search found only this batch, not exhaustive semantic deduplication.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000591",
+      "reviewed_hash": "f5ae3f00537f44f837346d66a0903013aa3b4e3c6bf36222c1a36e1af726218f",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/理由/current meta全文実読。目星をつけるは候補の見当をつける段階でAが適切。B代金支払、C受領後部品確認、D買わない情報削除は別の中心行為で.25。候補の一意確定/在庫を隠れ条件にしない。四候補同じ予定行為の説明。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000592",
+      "reviewed_hash": "a163355b451f3ac82e0503dcb7a3e180a2ffd90d5e00c8fc2bacc0d14ea6f046",
+      "judgment": "accept",
+      "basis": "修正版の全入力/四候補/全配点理由/current metaを全文再読。問い自体の正しい作用範囲と未読情報の直接支援を反映した32と新根拠を支持。無料対象と入場上限を分けるC/D、対象反転/上限拡張A/Bという採点も保持される。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000592",
+          "reviewed_hash": "89dab74cc080c0134d0c9d0e3eecf74999b235391051ee1be23cafa082e03679",
+          "judgment": "revise",
+          "basis": "全公開欄/全候補/理由/current meta全文実読。無料対象の上限を入場人数上限へ広げないC/Dとも適切。三人目の有料入場を保証せず未読条件を保つ。A無料対象の逆転、B同行上限への変更は.25。意味・provided_knowledgeは支持するが、問い自体が正しい作用範囲と誤解を直接対比し、未読条件も明示されるので46はこの版の支援に比べ高め。32への再見積りを提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 32,
+              "basis": "正しい無料/入場の区別が問い自体で提示され、未読情報も明示。対応する現在difficulty_basisへ書き直す。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000593",
+      "reviewed_hash": "da8d1bfad110872a22d90550640c25221be6e37a813b17556bd47059f55a94d5",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/理由/current meta全文実読。絶妙という肯定的語感でも間に合わなかった事実を保つA/Dが妥当。Dの逆向きのタイミングの比喩を字義矛盾で減点しない。B成功、C早着は出来事の反転.25。四候補同じ軽い相づちで語の表面だけを正解にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000594",
+      "reviewed_hash": "aa054196935ed457c54291c56c4ab592d3038427d08a44c2e807bcd670772507",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/理由/current meta全文実読。語を知って気づきやすくなる一般的経験の共有Aと本人の仮説を可能性で受けるDが適切。B以前の遭遇不在、C社会的流行開始は個人の観察から確定できず.25。専門的認知用語を要求せず会話の範囲で答える。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000595",
+      "reviewed_hash": "38212ff45cebb7449e565146f07d5d1c9b192c9c7fba8f63433ff9cbdb38b696",
+      "judgment": "accept",
+      "basis": "全公開欄/全候補/理由/current meta全文実読。俯瞰を全体像と部分関係の把握として説明するBが正確。A局所修正、C実施後の成果判断、D他者への丸投げは視点の意味を別行為に変え.25。高所へ登る等の人工的誤答にせず、四候補が作業説明という同じ行為。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "77505640387cc0c2dc0c349e5b71162bc5596d511317cf5214a015bec81015dd",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

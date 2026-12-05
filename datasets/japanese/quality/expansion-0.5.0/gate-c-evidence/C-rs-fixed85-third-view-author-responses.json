@@ -1,0 +1,81 @@
+{
+  "source_evidence": "reviews/C-rs-fixed85-third-view-author-responses.json",
+  "source_evidence_hash": "091dbee00ee9b54a5d4ad262d33b736859051fa0ef6952823a9ba9a720159b1e",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "author": "audit_rs",
+    "actual_model": "GPT-6-astra (medium)",
+    "human_reviewed": 0,
+    "timestamp_utc": "2026-12-04T23:31:54.178702+00:00",
+    "records": [
+      {
+        "id": "ja-conversation-rs-000488",
+        "before_hash": "d767ac2f2a37f133e62883870e8cb32e08ec91bee85ebe837d4a17199c29a921",
+        "after_hash": "417f6a5b41e67d521321cdc7cade68ca5e038f6a998e692d46e07f407fd9caf9",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。二段の誤解訂正が正答専用だったため、設問を経緯の一文要約へ変更。未閲覧を公開文脈に残したまま、四候補の主体・情報内容・行為を一つの経緯として比較。正答情報を字数目的で落としたのではなく、別文の反論を要しない目的へ再設計。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-11.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      },
+      {
+        "id": "ja-conversation-rs-000489",
+        "before_hash": "1f309f24744b6f12dbeb710972416e3ccbd98a384913254676249d938a09cb9a",
+        "after_hash": "57fd9b28101c9726b57ad0d3f48a45e638be3e2abd010b6a60962559c6e5ec88",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。正答だけ契機と決定を結び、誤答が短い内心断定だけだった差を解消。四候補とも片付けた机を見た契機と本人の受け止めを扱い、感情を未特定に保つか、消失/撤回へ固定するかという意味の差に揃えた。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-11.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      },
+      {
+        "id": "ja-conversation-rs-000497",
+        "before_hash": "f4e179d00b6992d966423a6b4bcb6c9f1677a1438f332a481007b4aa290ed06c",
+        "after_hash": "a1c91a0fcd6c6901fe3a4fe30fd441ab76f5a1bb2de114e126d281725c3beca3",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。元は状態確認に対し正答だけ追加対応を提案していた。問いを二媒体の現在状態へ直接化し、四候補とも各状態の説明に統一。静的コピーの条件は保持し、対応提案や閲覧予測は今回の比較対象から除いた。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-12.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      },
+      {
+        "id": "ja-conversation-rs-000502",
+        "before_hash": "2b71677b8edf1e7a9a3462a0c99e771b39a4eee942b3d1561c7bac633a8b5ea0",
+        "after_hash": "0552e5c9bea700592e6561aa4557994bfb36adfd8489c062abedb8b88d6bc98b",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。期限責め/謝罪という別行為を誤候補にする構成をやめ、四候補とも自然な謝意とした。読んだ対象や送り手が異なる行為に対する礼を比較し、ありがとうの有無では正答を選べない設計へ。短いBは満点維持。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-12.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      },
+      {
+        "id": "ja-conversation-rs-000510",
+        "before_hash": "59f468f54289714c9b67c8b915a931512eae30537f7237cd2dd0e47eaf542d40",
+        "after_hash": "59b13eb4c8ff97845326e45a1d76523b9b29ad5b34a11e44afd2fa9aeb461eab",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。正答だけ軽い見立て、誤答は完了/損失の平叙という別方針を解消。全候補を道具や本人の待機の軽い受け答えとし、出すつもりの物と持った物の逆転、投入済みと入れ忘れの差を比較。笑の記号を機械追加しただけではなく、誤候補の会話方針と判断対象から再設計。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-13.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      },
+      {
+        "id": "ja-conversation-rs-000512",
+        "before_hash": "64c92d415a7651122066ba4d7fda79b92e28628db06e3bf98cd95e461b5a3c32",
+        "after_hash": "dcfe09494008f5e690ee37a78d8f02ba23e28a351dde4fa944ce45c8f7ae03c4",
+        "author_judgment": "revise",
+        "basis": "MT fresh指摘に同意。恒久不能という誤仮説を問いに置く形式から、詰んだが何を表すか直接尋ねる形式へ変更。全候補が発言の内容/機能を説明し、正答だけの帰宅予定への反論を不要にした。既知予定は公開contextに維持し、短い自然な強調説明も満点。",
+        "peer_fresh_status": "accepted_after_full_current_reread",
+        "third_view_fresh_status": "accepted_after_full_current_reread",
+        "peer_evidence": "reviews/C-rs-13.json",
+        "third_view_evidence": "reviews/C-rs-fixed85-fresh-design-audit-mt.json"
+      }
+    ],
+    "unresolved_ids": [],
+    "completed_timestamp_utc": "2026-12-04T23:40:34.537674+00:00"
+  }
+}

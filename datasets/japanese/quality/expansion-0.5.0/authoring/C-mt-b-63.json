@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-63",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001401",
+      "authored_hash": "150f03c5fd655b0a08db07a72f67a7fa7f46799693b655d96508af882eb97a44",
+      "topic": "だけの範囲限定と電話の喜び",
+      "purpose": "語義の不満推定から公開の喜びへ返事を戻す",
+      "style": "祖母への親しい短文",
+      "relationship": "短い電話を終えた孫",
+      "structure": "だけの否定的解釈→数と気持ち→実際の前後→隠れた内心の留保→謝罪反復不要→喜びの返事",
+      "difficulty_basis": "祖母のだけの解釈は固定会話で解決し、本人も声が聞けてうれしかったと最終userが明示済み。残る負荷は日程を作らない短い返信の整形であり、途中の語用推論は加算しない。",
+      "author_self_check": "電話の健康確認目的や次回の約束を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001402",
+      "authored_hash": "2285f896ae139b53087780b0e932cb0a5d15a819d309d1c312cb8bac647bb711",
+      "topic": "確認先と確認担当と発送担当の分離",
+      "purpose": "未知の行為者だけを聞き直す",
+      "style": "上司への丁寧な一問",
+      "relationship": "会議メモを受けた送付担当",
+      "structure": "省略主体→送付担当既知→確認先既知→引受けは未確定→一問",
+      "difficulty_basis": "三つの役割のうち既知のものを再確認せず、不明な確認主体だけを対象にする。",
+      "author_self_check": "相手への直接の問いとして書き、確認担当の不明を現実の未決定へ変えない。"
+    },
+    {
+      "id": "ja-conversation-mt-001403",
+      "authored_hash": "b9945aefeb89a8db38da02081bfaad58fd4a2ef4e5331ea35ed5689e6e3bd6b3",
+      "topic": "淡い色と薄い塗膜を分けた絵の感想",
+      "purpose": "視覚的な感想を技法や制作意図の断定にしない",
+      "style": "友人への平易な普通体",
+      "relationship": "作品を一緒に見る友人",
+      "structure": "専門語回避→具体対象→観察者の感想→薄いの語義→二文",
+      "difficulty_basis": "色の濃淡という意味を保持し、画材の物理や作者意図という別の情報に置き換えない。",
+      "author_self_check": "画像は不要で、公開された描写以上の造形を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001404",
+      "authored_hash": "3a3878a12bf659c538fe3433231bb55940ea5399bd76ce65b810d13664ab533e",
+      "topic": "切符購入の一言による大人の自覚",
+      "purpose": "制度手続きにしない自己認識の小話",
+      "style": "軽い普通体",
+      "relationship": "日常の言い方を面白がる相手",
+      "structure": "普段の無意識→窓口の自己分類→自分で認定の比喩",
+      "difficulty_basis": "大人という分類を実際の認定証や特定年齢に変えず、一瞬の実感に合わせる。",
+      "author_self_check": "乗車実行や券の種類を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001405",
+      "authored_hash": "a5fbbacb4ba397f7c393ef6ffe811533826d624b187eb24f6af92ac8ac9dde1e",
+      "topic": "何もない部屋の誇張と本人の好み",
+      "purpose": "数量の字義訂正で雑談の意図を外さない",
+      "style": "友人への短い普通体",
+      "relationship": "友人の写真に返す人",
+      "structure": "ゼロとの不一致→後続の選択と好み→寂しさ否定→追加提案不要→返事",
+      "difficulty_basis": "誇張と実際の物の有無を分け、本人の評価を反対の感情へ変えず受ける。",
+      "author_self_check": "写真そのものの観察を装わず、公開説明の範囲で返す。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001401",
+      "before_hash": "ba5bd2b2be9657621276db876e7c8c92a2a884e65f0fa078b0fff6fcdd71c978",
+      "after_hash": "150f03c5fd655b0a08db07a72f67a7fa7f46799693b655d96508af882eb97a44",
+      "reason": "独立peer指摘に同意し66から48へ最終負荷を再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "74291c08a7dd50e1eecb15ecc1718015a90ed34255e0d94d8c868cae71d01ac1",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

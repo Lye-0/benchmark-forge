@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mp-18",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000546",
+      "authored_hash": "64d27f4f78b79cfa1d64c8e11a7bae43cd148bb48f36f8f58daee6164d97440c",
+      "topic": "言いかけた約束と発言後の撤回",
+      "purpose": "発話を止めた時点と約束の記録の関係を読む",
+      "style": "友人への経緯説明の相談",
+      "relationship": "本を借りた本人と友人",
+      "structure": "発話の未完了と完了後の撤回",
+      "difficulty_basis": "どちらも現在有効な明日返却の約束を確認できないが、約束を一度述べたという過去の記録が異なる。まだ未来の期限への違反や相手の了承を補わない。",
+      "author_self_check": "旧546はMP506の引用境界の同核と自己判断しpeer前に全面置換。発話が途中で分かる場合を否定せず、明確な約束の記録とは区別する。",
+      "author_revisions": [
+        {
+          "reason": "Peer corrections 516/518/524; author substantive redesign 546 before peer to avoid MP506 quotation-boundary duplication",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000546",
+            "original_record_hash": "e4a12297e1a3eebd4905bf543912dfdcb515eb3137631ecf898aa87c7271b1b2",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "e4a12297e1a3eebd4905bf543912dfdcb515eb3137631ecf898aa87c7271b1b2",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000546",
+            "authored_hash": "e4a12297e1a3eebd4905bf543912dfdcb515eb3137631ecf898aa87c7271b1b2",
+            "topic": "伝聞の中の見通しへの不同意",
+            "purpose": "意見の持ち主と伝聞の確度を両方保持する",
+            "style": "会議用の記録相談",
+            "relationship": "広報担当と部長と記録者",
+            "structure": "入れ子の一人称・条件付き予測・否定の主体",
+            "difficulty_basis": "後半の主体だけで撤回の帰属が変わり、Bでも伝聞を直接事実へ強めず、否定を参加者の確定欠席にしない統合が必要。",
+            "author_self_check": "MP506の賛成/許容と引用主体に近い可能性をpeerへ明示し、実質同核なら置換する。"
+          },
+          "after_hash": "64d27f4f78b79cfa1d64c8e11a7bae43cd148bb48f36f8f58daee6164d97440c"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000547",
+      "authored_hash": "3dc3ac229e0efad0d39c4a0900114ffa6c517369c6c5cadd9702a1f6d16e6224",
+      "topic": "敗戦後に伝え直した感情",
+      "purpose": "最初の反映より本人の訂正した主感情を優先する",
+      "style": "友人への返信相談",
+      "relationship": "敗戦した本人と励ます友人",
+      "structure": "感情の比較訂正と次回への励ましの距離",
+      "difficulty_basis": "同じ敗戦と勝利への励ましでも本人が直した感情に応じて返し方が変わる。安堵だから競技嫌悪とはしない。",
+      "author_self_check": "次回参加予定や敗戦による解放理由を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000548",
+      "authored_hash": "6fd84c533b71b5340004edeb1ff822074dddd0ef20893a8fb9cb80d3dfdee2be",
+      "topic": "人別にまとめられた返却の進捗",
+      "purpose": "人の区分と具体的な物の完了を対応させる",
+      "style": "家族に頼んだ返却の確認",
+      "relationship": "借り手と姉と両親",
+      "structure": "一対一の対応と同一人へ複数対象が集まる場合の集約",
+      "difficulty_basis": "Aは人別の連絡を傘へ結びつけられるが、Bは父に二つ集まり全体未完了と個別未完了を区別する必要がある。",
+      "author_self_check": "Bの母への未提示の用件を創作せず、連絡自体が虚偽とは決めない。"
+    },
+    {
+      "id": "ja-conversation-mp-000549",
+      "authored_hash": "c1f3b339fbccd143f3bdfd27648e6314235be8e5555a566abc517a03e9749026",
+      "topic": "感想の違いと感想への誤り認定",
+      "purpose": "不同意を他者の経験の否定へ一律にしない",
+      "style": "映画の感想への返し方相談",
+      "relationship": "映画を見た友人同士",
+      "structure": "第一人称の立場表明と第二の意見への評価",
+      "difficulty_basis": "相手を傷つけたかではなく発話の主内容の差を評価する。Aにも反論の機能はあるが相手の経験を誤りとまでは言っていない。",
+      "author_self_check": "映画の客観的な評価や友人の怒りは作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000550",
+      "authored_hash": "5755c4b22bd75a27e4e3c194f16b899f01e610e602cd6aad41ab1a9e6ea1682d",
+      "topic": "買い物途中の未発見報告",
+      "purpose": "くだけた未完了報告を断念へ強めない",
+      "style": "友人のチャットの確認",
+      "relationship": "買い物中の友人同士",
+      "structure": "途中経過の同じ意味を持つ二表現",
+      "difficulty_basis": "今んとこの縮約を読めれば明示的な未発見報告。継続を義務や約束にしない。",
+      "author_self_check": "今んとこを特定地域の方言と断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "43a8c417c98a4d938e351551af2eeb3eb4bccaef6afac99a0bde2826c154c5c6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

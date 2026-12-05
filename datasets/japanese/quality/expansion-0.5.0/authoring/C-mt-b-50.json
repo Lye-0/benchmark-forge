@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-50",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001336",
+      "authored_hash": "35c6f8f5882084cc7fdf88889f91ff4802eba0b979cfe3ca66489642355b97d0",
+      "topic": "展示の配置更新と今の駅の意味",
+      "purpose": "役の質問の前提を訂正し新配置で最終対象を示す",
+      "style": "来場者への短い敬体",
+      "relationship": "案内の練習をする展示担当者",
+      "structure": "役割開始→実物/模型→再現年代不明→今の意味の訂正→表現適応→配置更新→質問単位→最終対象",
+      "difficulty_basis": "位置の更新と現在の語義の訂正を合わせ、二択に正解がない質問へ第三の正しい分類で返す。",
+      "author_self_check": "三枚全ての再説明や営業状況の警告を必須にしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001337",
+      "authored_hash": "85f993fea5638f8aef5c639c9cf27c52002a1234b9dc0a33cffd63ea1a27cc68",
+      "topic": "感想を考える入口の質問を変える",
+      "purpose": "本人の考えやすさに合わせて支援形式を適応",
+      "style": "生徒へ自然な一問",
+      "relationship": "宿題の考え方を相談する人",
+      "structure": "要約過多→課題範囲→場面決定→最初の質問→答えづらさ→行動仮定→一問",
+      "difficulty_basis": "課題の答えを代作せず、受け手が指定した考え方の入口へ質問を変える。",
+      "author_self_check": "架空作品の筋や心理を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001338",
+      "authored_hash": "49632b589f40fcf2aa678eff4bf18f33c1a1344954b5bcd09f38af582dda742c",
+      "topic": "返事の技量でなく傾聴への謝意",
+      "purpose": "成功の結果を創作せず届いた行為を受ける",
+      "style": "静かな短い普通体",
+      "relationship": "友達の相談を聞いた人",
+      "structure": "返事への懸念→明示の謝意→助言なし→解決留保→小さな安心",
+      "difficulty_basis": "相手の礼から読み取れる範囲を限定し、共感のために成果を大きくしない。",
+      "author_self_check": "相談の内容や友人の内心を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001339",
+      "authored_hash": "f6eec2b633323910512106a91f28b8a54668bcc4c88ea0fa616b340d5adc57c0",
+      "topic": "窓拭きで空を掃除した気分",
+      "purpose": "作業の小ささと見え方の広がりの比喩",
+      "style": "気軽な普通体",
+      "relationship": "掃除後の雑談相手",
+      "structure": "窓の清掃→見え方→空の清掃の誇張",
+      "difficulty_basis": "現実の作業と本人の見立てを区別して受ける。",
+      "author_self_check": "天候や時刻を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001340",
+      "authored_hash": "bdee6b47d4f7864b6c1ec37a16ba2d087877ce814aca1dc9b5a08a21f3deef17",
+      "topic": "作ったのの省略された料理比較",
+      "purpose": "比較対象を補い人物の順位へ拡大しない",
+      "style": "家族の記録の一文",
+      "relationship": "妹の感想を記録する料理の作り手",
+      "structure": "省略の冗談解釈→餃子の文脈→説教不要→料理全般の除外→記録文",
+      "difficulty_basis": "省略対象を明示し、個別料理の比較を人物や全料理の評価へ広げない。",
+      "author_self_check": "母の実際の反応や料理の出来は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "7220899f8be6b51f877e168d3af40ecb246e53a5acf815c3767054aaffc4fe3d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-st-root-b-07",
+  "kind": "single_turn",
+  "author": "root (AI)",
+  "model": "root model identifier not exposed",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-001931",
+      "authored_hash": "f9bfbfd487897e4ee8e1bc5294a0177879ecc7331c2deb2dc3eebcfb1f15c22e",
+      "topic": "変更らしいの伝聞の範囲と変更案の存在",
+      "purpose": "文末の伝聞の作用域と述べる情報段階を分ける",
+      "style": "書き方の響きと情報の確度を相談する普通体",
+      "relationship": "聞いた情報を伝えたい人と相談相手",
+      "structure": "変更の伝聞文→時期だけ不確かという仮説→元情報は変更案の存在",
+      "difficulty_basis": "本人の作用域の仮説には修正が必要で、同時に伝聞を付ければ元の情報段階を保つわけでもない。二つの区別を説明する64。",
+      "author_self_check": "らしいの全用法を絶対規則にせずこの文の自然な読みを扱う。変更の内容や関係者は未提示。"
+    },
+    {
+      "id": "ja-conversation-st-001932",
+      "authored_hash": "7a4804af14d5d4aacfd1a6e79398b26ee434de39eede91c178cb8976a7af4ab8",
+      "topic": "意図の弁明と出来事への応答のずれへの内省",
+      "purpose": "自分の意図に戻すだけでは相手の話を受けていないことを整理する",
+      "style": "返答前に自分の反応を振り返る独り言",
+      "relationship": "何らかの出来事を相手と話す人と聞き手",
+      "structure": "出そうな意図の弁明→相手の話の対象が出来事だという気づき",
+      "difficulty_basis": "本人が焦点の違いを明示する中程度。具体事情がないまま加害や責任の判定に進まない。",
+      "author_self_check": "C_MT1177全欄/meta比較済みで分担約束の一部撤回とは別目的。故意でないという言い分を実際の事実として認定せず、未提示の意図や責任を判断しない。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer self-inspection: do not treat a possible intent defense as established fact; distinguish plain wording from mere shortening.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001932",
+            "original_record_hash": "85b9fc00ddc54416d0e7ff9094b948c85600896c710d222f21205e9f56f2fe49",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001932",
+            "authored_hash": "85b9fc00ddc54416d0e7ff9094b948c85600896c710d222f21205e9f56f2fe49",
+            "topic": "意図の弁明と出来事への応答のずれへの内省",
+            "purpose": "自分の意図に戻すだけでは相手の話を受けていないことを整理する",
+            "style": "返答前に自分の反応を振り返る独り言",
+            "relationship": "何らかの出来事を相手と話す人と聞き手",
+            "structure": "出そうな意図の弁明→相手の話の対象が出来事だという気づき",
+            "difficulty_basis": "本人が焦点の違いを明示する中程度。具体事情がないまま加害や責任の判定に進まない。",
+            "author_self_check": "事前にC_MT1177全入力/全評価/meta実読。本件は過大な分担約束を一部撤回する文案ではなく、未特定の出来事への応答を意図弁明へ戻す内省。相手の承諾や担当範囲の修復を条件にしない。"
+          },
+          "before_hash": "85b9fc00ddc54416d0e7ff9094b948c85600896c710d222f21205e9f56f2fe49",
+          "after_hash": "7a4804af14d5d4aacfd1a6e79398b26ee434de39eede91c178cb8976a7af4ab8"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-st-001933",
+      "authored_hash": "3ff27693f996ce9716f2b170d2abd9b462bb31c971c3e1ef8f29142de9827ba0",
+      "topic": "友人へ送る犬へのお大事にの対象",
+      "purpose": "受信者と気遣いの対象を混同せず表現する",
+      "style": "気遣いの定型句の伝わり方を相談する普通体",
+      "relationship": "具合の悪い犬の飼主である友人へ連絡する人",
+      "structure": "定型句の送信をためらう→直接の受信者と回復を願う対象の差→参照を明示できる",
+      "difficulty_basis": "犬の具合という対象は明示されており低中程度。医学的知識は不要で参照と対人表現を評価する。",
+      "author_self_check": "C_MT1092/1273の未提示の本人病気への誤解訂正とは、対象を間接的に気遣う定型句の相談という目的が異なるかpeerにも全欄比較を依頼。"
+    },
+    {
+      "id": "ja-conversation-st-001934",
+      "authored_hash": "fc998ba2c033b142a45bc2c3c57b219e702758ae6d709a45b55e7e4ab6483641",
+      "topic": "理由から結論の順に聞きたい予約延期の説明",
+      "purpose": "一般的な結論先出しより本人の理解しやすい順序を守る",
+      "style": "出す情報と順序を指定する直接依頼",
+      "relationship": "説明順序を指定する人と応答相手",
+      "structure": "理解の個人的な好み→理由先の順序→使用する二事実",
+      "difficulty_basis": "情報と順序が明示されている低難度。順序の好みを訂正せず、事実も変えない。",
+      "author_self_check": "C_ST1618の結論先出しに背景を全排除しない意味説明とは、ここで実際に逆順の短い説明を求める目的が異なる。文字数固定は設けない。"
+    },
+    {
+      "id": "ja-conversation-st-001935",
+      "authored_hash": "1692a15d8bdc6324b440f3cd89446bf1b089ebb723d0d7eaca6cd510067cb8c9",
+      "topic": "可及的速やかにを平明にし急ぎと期限未指定を保つ",
+      "purpose": "難しい語を避けても依頼の強さを弱めない",
+      "style": "一文の文案を一つ求める直接依頼",
+      "relationship": "依頼文を書き換えたい人と応答相手",
+      "structure": "避けたい表現→期限は未指定→急ぎは維持→文のみ一案",
+      "difficulty_basis": "語の言換えと意味の保持を求める低めの作業。条件は全て公開されているため27。",
+      "author_self_check": "字数短縮でなく平明化と急ぎの保持が目的なのでintent_understanding/priorityへ自己再分類。短い語であること自体や敬語の強さは正解条件にせず、別の自然な一文も許容。",
+      "author_revisions": [
+        {
+          "reason": "Author pre-peer self-inspection: do not treat a possible intent defense as established fact; distinguish plain wording from mere shortening.",
+          "before_record": {
+            "problem_id": "ja-conversation-st-001935",
+            "original_record_hash": "56d264ac4d0732b7217971a4d3f9a4311c366737953555134ee041d6434ad3cd",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-st-001935",
+            "authored_hash": "56d264ac4d0732b7217971a4d3f9a4311c366737953555134ee041d6434ad3cd",
+            "topic": "可及的速やかにを平明にし急ぎと期限未指定を保つ",
+            "purpose": "難しい語を避けても依頼の強さを弱めない",
+            "style": "一文の文案を一つ求める直接依頼",
+            "relationship": "依頼文を書き換えたい人と応答相手",
+            "structure": "避けたい表現→期限は未指定→急ぎは維持→文のみ一案",
+            "difficulty_basis": "語の言換えと意味の保持を求める低めの作業。条件は全て公開されているため27。",
+            "author_self_check": "敬語を強くすることを正解にせず、自然で平明な別の一文も許容する。定型の言換え候補を大量生成せず一件として個別作成。"
+          },
+          "before_hash": "56d264ac4d0732b7217971a4d3f9a4311c366737953555134ee041d6434ad3cd",
+          "after_hash": "1692a15d8bdc6324b440f3cd89446bf1b089ebb723d0d7eaca6cd510067cb8c9"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "701fca8c4642f51bb9454881bf6447dbaa566535ad9896c1af191bcc0fbbe873",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,446 @@
+{
+  "batch_id": "C-rs-19",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000546",
+      "authored_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+      "topic": "サークル初参加の持ち物案内",
+      "purpose": "丁寧さを追加の参加条件と混同しない",
+      "style": "やわらかい丁寧な案内",
+      "relationship": "運営者と初参加者",
+      "structure": "唯一の持ち物指定と文体調整",
+      "difficulty_basis": "持ち物も文体希望も明示されるため直接的。丁寧な全候補の中で条件の保持を判断する。",
+      "author_self_check": "正装や事前予約など一般的にあり得る条件を足さない。 第二巡で全候補を同じ会話行為にし、条件/対象の意味差で比較する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000546",
+            "original_record_hash": "d06f9d4eb41652c5c19a17f5ead4c2ab5e1f421858b786b165986216db74e986",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000546",
+            "authored_hash": "d06f9d4eb41652c5c19a17f5ead4c2ab5e1f421858b786b165986216db74e986",
+            "topic": "サークル初参加の持ち物案内",
+            "purpose": "丁寧さを追加の参加条件と混同しない",
+            "style": "やわらかい丁寧な案内",
+            "relationship": "運営者と初参加者",
+            "structure": "唯一の持ち物指定と文体調整",
+            "difficulty_basis": "持ち物も文体希望も明示されるため直接的。丁寧な全候補の中で条件の保持を判断する。",
+            "author_self_check": "正装や事前予約など一般的にあり得る条件を足さない。"
+          },
+          "before_hash": "d06f9d4eb41652c5c19a17f5ead4c2ab5e1f421858b786b165986216db74e986",
+          "after_hash": "88765ec9c4baea141ebeaf7c41d856b50644f8d13523c5be7e91512b12a231f5",
+          "reason": "rootの全欄spotreadを踏まえ、誤答だけ条件宣言や全禁止の後続文を重ねる構成を解消。四候補とも初参加者へ持ち物を案内する自然な丁寧文とし、筆記具のみ/筆記具と正装/持ち物なしという中心条件の差を残す。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000547",
+      "authored_hash": "6ea6b224617ddfe778cc25fb09c19842a108ae97b721733cc07fa16cd1e5047d",
+      "topic": "手書きの記憶と残す品の参照",
+      "purpose": "意味的焦点を指示対象に結び付ける",
+      "style": "家族の言葉を確認する口語",
+      "relationship": "祖父の品を整理する家族",
+      "structure": "二つの記録媒体と固有の筆跡",
+      "difficulty_basis": "祖父の文字が残るのは手帳だけと明示され、直前の話題から一段階で主読みを補える。新旧や物理的位置を勝手に判断基準にしない。",
+      "author_self_check": "所持者の距離や母の具体的な指差しを捏造しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000547",
+            "original_record_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000547",
+            "authored_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+            "topic": "手書きの記憶と残す品の参照",
+            "purpose": "意味的焦点を指示対象に結び付ける",
+            "style": "家族の言葉を確認する口語",
+            "relationship": "祖父の品を整理する家族",
+            "structure": "二つの記録媒体と固有の筆跡",
+            "difficulty_basis": "こっち自体の指差し情報はないが、筆跡を残す品が一つという公開情報で主読みを支える。新旧順だけでは決めない。",
+            "author_self_check": "所持者の距離や母の具体的な指差しを捏造しない。"
+          },
+          "before_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+          "after_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        },
+        {
+          "reason": "fixed85 second-pass round21: Aのいつも新しい方という作為的規則を除き、住所複写への焦点を優先する自然な別解釈にする。B/Cは主読みと任意確認、Dの処分完了は正しい主対象に付いた未支持の別命題として.5を保持。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000547",
+            "original_record_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000547",
+            "authored_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+            "topic": "手書きの記憶と残す品の参照",
+            "purpose": "意味的焦点を指示対象に結び付ける",
+            "style": "家族の言葉を確認する口語",
+            "relationship": "祖父の品を整理する家族",
+            "structure": "二つの記録媒体と固有の筆跡",
+            "difficulty_basis": "祖父の文字が残るのは手帳だけと明示され、直前の話題から一段階で主読みを補える。新旧や物理的位置を勝手に判断基準にしない。",
+            "author_self_check": "所持者の距離や母の具体的な指差しを捏造しない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000547",
+                  "original_record_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000547",
+                  "authored_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+                  "topic": "手書きの記憶と残す品の参照",
+                  "purpose": "意味的焦点を指示対象に結び付ける",
+                  "style": "家族の言葉を確認する口語",
+                  "relationship": "祖父の品を整理する家族",
+                  "structure": "二つの記録媒体と固有の筆跡",
+                  "difficulty_basis": "こっち自体の指差し情報はないが、筆跡を残す品が一つという公開情報で主読みを支える。新旧順だけでは決めない。",
+                  "author_self_check": "所持者の距離や母の具体的な指差しを捏造しない。"
+                },
+                "before_hash": "209b872fcf0a6d122d42d9aa9ae3af5a8baa407a8c413c561e154258ee0245d7",
+                "after_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              }
+            ]
+          },
+          "before_hash": "67aff8e0abe59b27d09df1ac25038c4ff2cc099974c5b92a3dca287c75c3ca1d",
+          "after_hash": "6ea6b224617ddfe778cc25fb09c19842a108ae97b721733cc07fa16cd1e5047d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000548",
+      "authored_hash": "ba4e6c09baf0ca06307f33b9e7a4b4927272a7308ddc30234612e040c962a25d",
+      "topic": "昨日のことという話題の未特定",
+      "purpose": "記憶の有無を答える前に質問の対象を確認する",
+      "style": "友人への短い返信",
+      "relationship": "前日に話した友人",
+      "structure": "出来事の照応と記憶状態の回答を分離",
+      "difficulty_basis": "昨日に複数の話題があることが明示され、何の話かだけ聞く目的も直接指定される。確認の詳しさを隠れた優劣にしない。",
+      "author_self_check": "B156の同属性商品識別から、記憶を先に肯定否定せず話題を尋ねる目的へ全面置換。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000548",
+            "original_record_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000548",
+            "authored_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+            "topic": "二種類の家具の小さい方",
+            "purpose": "欠けた情報だけを確認する",
+            "style": "作業中の短い確認",
+            "relationship": "引っ越しを手伝う友人",
+            "structure": "大小は既知で家具種が未知",
+            "difficulty_basis": "二種類の大小が競合し、聞き逃した対象を絞る必要がある。ただ候補は公開されており明示的確認で解消できる。",
+            "author_self_check": "大きさや運ぶ順まで全て聞き直すことを必須にしない。"
+          },
+          "before_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+          "after_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        },
+        {
+          "reason": "fixed85 second-pass round21: 全候補を話題への問いに統一。正答だけ疑問形という手掛かりを除き、質問に含む記憶・実施・対象の前提を読む。Dの簡潔な確認も十分な満点のまま。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000548",
+            "original_record_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000548",
+            "authored_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+            "topic": "昨日のことという話題の未特定",
+            "purpose": "記憶の有無を答える前に質問の対象を確認する",
+            "style": "友人への短い返信",
+            "relationship": "前日に話した友人",
+            "structure": "出来事の照応と記憶状態の回答を分離",
+            "difficulty_basis": "昨日に複数の話題があることが明示され、何の話かだけ聞く目的も直接指定される。確認の詳しさを隠れた優劣にしない。",
+            "author_self_check": "B156の同属性商品識別から、記憶を先に肯定否定せず話題を尋ねる目的へ全面置換。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000548",
+                  "original_record_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000548",
+                  "authored_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+                  "topic": "二種類の家具の小さい方",
+                  "purpose": "欠けた情報だけを確認する",
+                  "style": "作業中の短い確認",
+                  "relationship": "引っ越しを手伝う友人",
+                  "structure": "大小は既知で家具種が未知",
+                  "difficulty_basis": "二種類の大小が競合し、聞き逃した対象を絞る必要がある。ただ候補は公開されており明示的確認で解消できる。",
+                  "author_self_check": "大きさや運ぶ順まで全て聞き直すことを必須にしない。"
+                },
+                "before_hash": "34576e659a08a63fa28e69d1782408d0e30ad44601ca932908042fef573344f6",
+                "after_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              }
+            ]
+          },
+          "before_hash": "333ee23d21fd55360e79dd13ff62d8ad16c727d9742d79eb01681247e33165f5",
+          "after_hash": "ba4e6c09baf0ca06307f33b9e7a4b4927272a7308ddc30234612e040c962a25d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000549",
+      "authored_hash": "d85e0e2d8a1dd47059556f80313733d4b71cca934c3c50368f7d177d4c58f5b5",
+      "topic": "削った色鉛筆から生まれる意欲",
+      "purpose": "創作のきっかけを実績へ強めず受ける",
+      "style": "友人への軽い雑談",
+      "relationship": "近況を送る友人",
+      "structure": "物の感覚とこれからの意欲",
+      "difficulty_basis": "今の創作意欲を自然に受ける低難度。長く使っていない道具から気持ちが戻る感じという弱い共感を、未提示の実績の断定と同じに扱わない。",
+      "author_self_check": "想像上の展示や上達を保証せず、描く対象への任意の続け方も許す。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000549",
+            "original_record_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000549",
+            "authored_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+            "topic": "削った色鉛筆から生まれる意欲",
+            "purpose": "創作のきっかけを実績へ強めず受ける",
+            "style": "友人への軽い雑談",
+            "relationship": "近況を送る友人",
+            "structure": "物の感覚とこれからの意欲",
+            "difficulty_basis": "小さな報告に比例した応答を選ぶ低難度。戻ってきたの弱い過去意欲の含みは現在の核心を覆さないため軽微とする。",
+            "author_self_check": "想像上の展示や上達を保証せず、描く対象への任意の続け方も許す。"
+          },
+          "before_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+          "after_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        },
+        {
+          "reason": "fixed85 second-pass round21: 自然な共感A/C/Dの満点を維持。Bの販売成功保証を除き、意欲を完了と取り違えた近況への反応にする。正答数を均等化するための減点はしない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000549",
+            "original_record_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000549",
+            "authored_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+            "topic": "削った色鉛筆から生まれる意欲",
+            "purpose": "創作のきっかけを実績へ強めず受ける",
+            "style": "友人への軽い雑談",
+            "relationship": "近況を送る友人",
+            "structure": "物の感覚とこれからの意欲",
+            "difficulty_basis": "今の創作意欲を自然に受ける低難度。長く使っていない道具から気持ちが戻る感じという弱い共感を、未提示の実績の断定と同じに扱わない。",
+            "author_self_check": "想像上の展示や上達を保証せず、描く対象への任意の続け方も許す。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000549",
+                  "original_record_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000549",
+                  "authored_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+                  "topic": "削った色鉛筆から生まれる意欲",
+                  "purpose": "創作のきっかけを実績へ強めず受ける",
+                  "style": "友人への軽い雑談",
+                  "relationship": "近況を送る友人",
+                  "structure": "物の感覚とこれからの意欲",
+                  "difficulty_basis": "小さな報告に比例した応答を選ぶ低難度。戻ってきたの弱い過去意欲の含みは現在の核心を覆さないため軽微とする。",
+                  "author_self_check": "想像上の展示や上達を保証せず、描く対象への任意の続け方も許す。"
+                },
+                "before_hash": "7a68e527800b0000c097d517acc03420ad1ee50cf714e1aa7a7ead5ca2b2021e",
+                "after_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              }
+            ]
+          },
+          "before_hash": "c91878232f260c734578dc6548baa0aff8876bd092457e29b4eea70c28cf7332",
+          "after_hash": "d85e0e2d8a1dd47059556f80313733d4b71cca934c3c50368f7d177d4c58f5b5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000550",
+      "authored_hash": "ae1954c8a6a2a65c77fac874d0df604c7ad4f1259160a66808f3e4ec9a613d72",
+      "topic": "家へ迎える際の控えめな言い方",
+      "purpose": "謙遜的な前置きを退去要求と混同しない",
+      "style": "友人のもてなしの解釈",
+      "relationship": "訪問客と家の友人",
+      "structure": "何もないの非字義性と歓迎の後続発話",
+      "difficulty_basis": "ゆっくりしてという明示発話と椅子/お茶が主読みを直接支える。婉曲な拒絶を隠れた唯一意図にしない。",
+      "author_self_check": "C453の品質評価と工程了承の課題を全廃し、控えめな迎えの機能へ置換。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000550",
+            "original_record_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000550",
+            "authored_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+            "topic": "文章の改善評価と掲示可否",
+            "purpose": "関連する好評価を許可として確約化しない",
+            "style": "同僚の返答を確認する会話",
+            "relationship": "案内文作成者と同僚",
+            "structure": "品質評価と可否質問の応答のずれ",
+            "difficulty_basis": "可否質問への好評価は肯定的含みを持ち得るが正式許可とは別。回答不足を悪意ある回避と決めず、自然な範囲で扱う。",
+            "author_self_check": "同僚に決裁権があるともないとも追加しない。"
+          },
+          "before_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+          "after_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+          "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000550",
+            "original_record_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000550",
+            "authored_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+            "topic": "家へ迎える際の控えめな言い方",
+            "purpose": "謙遜的な前置きを退去要求と混同しない",
+            "style": "友人のもてなしの解釈",
+            "relationship": "訪問客と家の友人",
+            "structure": "何もないの非字義性と歓迎の後続発話",
+            "difficulty_basis": "ゆっくりしてという明示発話と椅子/お茶が主読みを直接支える。婉曲な拒絶を隠れた唯一意図にしない。",
+            "author_self_check": "C453の品質評価と工程了承の課題を全廃し、控えめな迎えの機能へ置換。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000550",
+                  "original_record_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000550",
+                  "authored_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                  "topic": "文章の改善評価と掲示可否",
+                  "purpose": "関連する好評価を許可として確約化しない",
+                  "style": "同僚の返答を確認する会話",
+                  "relationship": "案内文作成者と同僚",
+                  "structure": "品質評価と可否質問の応答のずれ",
+                  "difficulty_basis": "可否質問への好評価は肯定的含みを持ち得るが正式許可とは別。回答不足を悪意ある回避と決めず、自然な範囲で扱う。",
+                  "author_self_check": "同僚に決裁権があるともないとも追加しない。"
+                },
+                "before_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                "after_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              }
+            ]
+          },
+          "before_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+          "after_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+          "reason": "正答二つだけが説明を長く重ねる形を、Dでは歓迎という主機能を短く述べる応答へ。謙遜という用語や相手発言の逐語引用は必須でなく、退去要求という誤読を解消する。"
+        },
+        {
+          "reason": "fixed85 second-pass round21: 全候補を迎えの挨拶の解釈に統一。椅子/茶の不存在という不自然な事実否定や退去行動命令を除き、歓迎と遠慮による退出要求という機能差へ絞る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000550",
+            "original_record_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000550",
+            "authored_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+            "topic": "家へ迎える際の控えめな言い方",
+            "purpose": "謙遜的な前置きを退去要求と混同しない",
+            "style": "友人のもてなしの解釈",
+            "relationship": "訪問客と家の友人",
+            "structure": "何もないの非字義性と歓迎の後続発話",
+            "difficulty_basis": "ゆっくりしてという明示発話と椅子/お茶が主読みを直接支える。婉曲な拒絶を隠れた唯一意図にしない。",
+            "author_self_check": "C453の品質評価と工程了承の課題を全廃し、控えめな迎えの機能へ置換。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000550",
+                  "original_record_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000550",
+                  "authored_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                  "topic": "文章の改善評価と掲示可否",
+                  "purpose": "関連する好評価を許可として確約化しない",
+                  "style": "同僚の返答を確認する会話",
+                  "relationship": "案内文作成者と同僚",
+                  "structure": "品質評価と可否質問の応答のずれ",
+                  "difficulty_basis": "可否質問への好評価は肯定的含みを持ち得るが正式許可とは別。回答不足を悪意ある回避と決めず、自然な範囲で扱う。",
+                  "author_self_check": "同僚に決裁権があるともないとも追加しない。"
+                },
+                "before_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                "after_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000550",
+                  "original_record_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000550",
+                  "authored_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                  "topic": "家へ迎える際の控えめな言い方",
+                  "purpose": "謙遜的な前置きを退去要求と混同しない",
+                  "style": "友人のもてなしの解釈",
+                  "relationship": "訪問客と家の友人",
+                  "structure": "何もないの非字義性と歓迎の後続発話",
+                  "difficulty_basis": "ゆっくりしてという明示発話と椅子/お茶が主読みを直接支える。婉曲な拒絶を隠れた唯一意図にしない。",
+                  "author_self_check": "C453の品質評価と工程了承の課題を全廃し、控えめな迎えの機能へ置換。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000550",
+                        "original_record_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000550",
+                        "authored_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                        "topic": "文章の改善評価と掲示可否",
+                        "purpose": "関連する好評価を許可として確約化しない",
+                        "style": "同僚の返答を確認する会話",
+                        "relationship": "案内文作成者と同僚",
+                        "structure": "品質評価と可否質問の応答のずれ",
+                        "difficulty_basis": "可否質問への好評価は肯定的含みを持ち得るが正式許可とは別。回答不足を悪意ある回避と決めず、自然な範囲で扱う。",
+                        "author_self_check": "同僚に決裁権があるともないとも追加しない。"
+                      },
+                      "before_hash": "2de6788bef7adad0e43535216409bed9bc1ea0c7c2a82f73619916404bb5c58e",
+                      "after_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                      "reason": "Independent full peer and author comparison: direct-clue difficulty, fair natural emotional inference, and substantive duplicates 548/B156,550/C453,555/B-ST718 replaced."
+                    }
+                  ]
+                },
+                "before_hash": "e1ab83b2ef983bbfc3afed5c6ae8e525b183928659a387ded43842785e0a087c",
+                "after_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+                "reason": "正答二つだけが説明を長く重ねる形を、Dでは歓迎という主機能を短く述べる応答へ。謙遜という用語や相手発言の逐語引用は必須でなく、退去要求という誤読を解消する。"
+              }
+            ]
+          },
+          "before_hash": "f01dad08bd27c29c33b370358602e3eb1bb50874abfc6be4758050ca0c6858b5",
+          "after_hash": "ae1954c8a6a2a65c77fac874d0df604c7ad4f1259160a66808f3e4ec9a613d72"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "fcb023c56ac42ac582c28c37587e54263c84a00c608ffffa7bb649fe81c45fc7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

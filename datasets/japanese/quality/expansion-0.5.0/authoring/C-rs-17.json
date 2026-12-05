@@ -1,0 +1,358 @@
+{
+  "batch_id": "C-rs-17",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000536",
+      "authored_hash": "102e3e29c99193adf776db2d7e22ed2a6fc81e41d715f9173adc6877363b2a86",
+      "topic": "育てたミントを分ける誘い",
+      "purpose": "物を分ける任意の来訪を軽く提案する",
+      "style": "友人への短い誘い",
+      "relationship": "近所の友人",
+      "structure": "受取来訪と主催イベントの区別",
+      "difficulty_basis": "分けたい物と行動が明示される低難度。具体日時や会の創作をせず、短い直接の誘いで足りる。",
+      "author_self_check": "長いAと短いCの両方を満点にし、日時の具体化を優遇しない。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round20: 全候補を友人への軽い任意の誘いに統一。誤答だけ日時指定/必ず/敬体命令という手掛かりを除き、受取来訪/お茶会/配達申し出という目的・主体差にする。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000536",
+            "original_record_hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000536",
+            "authored_hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+            "topic": "育てたミントを分ける誘い",
+            "purpose": "物を分ける任意の来訪を軽く提案する",
+            "style": "友人への短い誘い",
+            "relationship": "近所の友人",
+            "structure": "受取来訪と主催イベントの区別",
+            "difficulty_basis": "分けたい物と行動が明示される低難度。具体日時や会の創作をせず、短い直接の誘いで足りる。",
+            "author_self_check": "長いAと短いCの両方を満点にし、日時の具体化を優遇しない。"
+          },
+          "before_hash": "04a278dc316b2baec64d290919c85eae3028131681a767f082a69e77964fd0b6",
+          "after_hash": "102e3e29c99193adf776db2d7e22ed2a6fc81e41d715f9173adc6877363b2a86"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000537",
+      "authored_hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+      "topic": "窓口申込みと用紙の郵送取り寄せ",
+      "purpose": "短縮しても行為別の手段を保持する",
+      "style": "簡潔な案内文",
+      "relationship": "窓口案内の書き手と読者",
+      "structure": "同じ用紙に関わる申込みと事前入手",
+      "difficulty_basis": "二つの行為の区別は原文に明示される。短さだけでなく郵送できる行為を保持することが中心。",
+      "author_self_check": "実際の申込制度やオンライン受付を追加しない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000537",
+            "original_record_hash": "4cda015b991c54969f1566b30a6c6431da8c28d927814c30a759da5f7999d1fb",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000537",
+            "authored_hash": "4cda015b991c54969f1566b30a6c6431da8c28d927814c30a759da5f7999d1fb",
+            "topic": "窓口申込みと用紙の郵送取り寄せ",
+            "purpose": "短縮しても行為別の手段を保持する",
+            "style": "簡潔な案内文",
+            "relationship": "窓口案内の書き手と読者",
+            "structure": "同じ用紙に関わる申込みと事前入手",
+            "difficulty_basis": "二つの行為の区別は原文に明示される。短さだけでなく郵送できる行為を保持することが中心。",
+            "author_self_check": "実際の申込制度やオンライン受付を追加しない。"
+          },
+          "before_hash": "4cda015b991c54969f1566b30a6c6431da8c28d927814c30a759da5f7999d1fb",
+          "after_hash": "9145c466f9c785eec7a1ef88cb3aa8a2dee744488a5064b15d2d5f6c41751adb",
+          "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000538",
+      "authored_hash": "6be71a6156e3b8077e99eacc2db59072b4655d76cd2425a9d827e641ed1ca7ac",
+      "topic": "稽古を止める時点のそこで",
+      "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+      "style": "稽古の指示を確認する口語",
+      "relationship": "出演者と演出家",
+      "structure": "空間指示語の談話・時間上の参照",
+      "difficulty_basis": "明かりが落ちたらという条件節に区切りの時点が示され、指差しもない。そこでを場所だけに固定せず進行上の参照として読む。",
+      "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000538",
+            "original_record_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000538",
+            "authored_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+            "topic": "稽古を止める時点のそこで",
+            "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+            "style": "稽古の指示を確認する口語",
+            "relationship": "出演者と演出家",
+            "structure": "空間指示語の談話・時間上の参照",
+            "difficulty_basis": "そこでの典型的場所読みと、条件節で示された進行時点を比較。場面進行と指差しなしが主読みを支えるため回答不能にしない。",
+            "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。"
+          },
+          "before_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+          "after_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+          "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000538",
+            "original_record_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000538",
+            "authored_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+            "topic": "稽古を止める時点のそこで",
+            "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+            "style": "稽古の指示を確認する口語",
+            "relationship": "出演者と演出家",
+            "structure": "空間指示語の談話・時間上の参照",
+            "difficulty_basis": "明かりが落ちたらという条件節に区切りの時点が示され、指差しもない。そこでを場所だけに固定せず進行上の参照として読む。",
+            "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000538",
+                  "original_record_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000538",
+                  "authored_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                  "topic": "稽古を止める時点のそこで",
+                  "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+                  "style": "稽古の指示を確認する口語",
+                  "relationship": "出演者と演出家",
+                  "structure": "空間指示語の談話・時間上の参照",
+                  "difficulty_basis": "そこでの典型的場所読みと、条件節で示された進行時点を比較。場面進行と指差しなしが主読みを支えるため回答不能にしない。",
+                  "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。"
+                },
+                "before_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                "after_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+          "after_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+          "reason": "唯一正答群だけの解釈の提示と場所否定の反復を、一文の対比へまとめる。明かりが落ちる時点という具体参照は保持し、Cの別の詳しい説明も妥当として残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round20: 全候補をそこでの参照解釈に揃え、誤答の移動指示や照明探しを除く。時間の区切りか二つの空間参照かという中心差だけを比較する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000538",
+            "original_record_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000538",
+            "authored_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+            "topic": "稽古を止める時点のそこで",
+            "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+            "style": "稽古の指示を確認する口語",
+            "relationship": "出演者と演出家",
+            "structure": "空間指示語の談話・時間上の参照",
+            "difficulty_basis": "明かりが落ちたらという条件節に区切りの時点が示され、指差しもない。そこでを場所だけに固定せず進行上の参照として読む。",
+            "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000538",
+                  "original_record_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000538",
+                  "authored_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                  "topic": "稽古を止める時点のそこで",
+                  "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+                  "style": "稽古の指示を確認する口語",
+                  "relationship": "出演者と演出家",
+                  "structure": "空間指示語の談話・時間上の参照",
+                  "difficulty_basis": "そこでの典型的場所読みと、条件節で示された進行時点を比較。場面進行と指差しなしが主読みを支えるため回答不能にしない。",
+                  "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。"
+                },
+                "before_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                "after_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000538",
+                  "original_record_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000538",
+                  "authored_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                  "topic": "稽古を止める時点のそこで",
+                  "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+                  "style": "稽古の指示を確認する口語",
+                  "relationship": "出演者と演出家",
+                  "structure": "空間指示語の談話・時間上の参照",
+                  "difficulty_basis": "明かりが落ちたらという条件節に区切りの時点が示され、指差しもない。そこでを場所だけに固定せず進行上の参照として読む。",
+                  "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000538",
+                        "original_record_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000538",
+                        "authored_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                        "topic": "稽古を止める時点のそこで",
+                        "purpose": "場所を尋ねる誤前提を進行上の参照へ戻す",
+                        "style": "稽古の指示を確認する口語",
+                        "relationship": "出演者と演出家",
+                        "structure": "空間指示語の談話・時間上の参照",
+                        "difficulty_basis": "そこでの典型的場所読みと、条件節で示された進行時点を比較。場面進行と指差しなしが主読みを支えるため回答不能にしない。",
+                        "author_self_check": "舞台の実際の配置や演出意図を作らず、公開された進行条件のみ用いる。"
+                      },
+                      "before_hash": "f2c38d66930387c4746778f3b238599f16642c123f0d59e802e4d7d649892162",
+                      "after_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                      "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "57d5e0dae515523d4d45db1e5b69c84d74fe9b40394d85ba10aaf4bdda911d9d",
+                "after_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+                "reason": "唯一正答群だけの解釈の提示と場所否定の反復を、一文の対比へまとめる。明かりが落ちる時点という具体参照は保持し、Cの別の詳しい説明も妥当として残す。"
+              }
+            ]
+          },
+          "before_hash": "1fbb22fc3cdf3e961532d922506871db706f2080faa5c409e24c65419189efd5",
+          "after_hash": "6be71a6156e3b8077e99eacc2db59072b4655d76cd2425a9d827e641ed1ca7ac"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000539",
+      "authored_hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+      "topic": "全作品読了という発言の訂正",
+      "purpose": "実経験を消さず全称主張だけ撤回する",
+      "style": "会話中の簡潔な訂正",
+      "relationship": "読書の話をする相手",
+      "structure": "観測した部分集合と未知の全体集合",
+      "difficulty_basis": "本人が既読三冊と全作品未調査を直接示す。既知の読書経験を保ち、全集合への拡張だけを訂正する。",
+      "author_self_check": "他作品が必ずあるともないとも言わず、根拠のない総数を使わない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000539",
+            "original_record_hash": "7dba05a658ae814fd0c9249a58208eebc29aed14fe9e66365f630c83463d2d8d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000539",
+            "authored_hash": "7dba05a658ae814fd0c9249a58208eebc29aed14fe9e66365f630c83463d2d8d",
+            "topic": "全作品読了という発言の訂正",
+            "purpose": "実経験を消さず全称主張だけ撤回する",
+            "style": "会話中の簡潔な訂正",
+            "relationship": "読書の話をする相手",
+            "structure": "観測した部分集合と未知の全体集合",
+            "difficulty_basis": "三冊読了は確かだが全集合との一致は未確認。誤った全称を消す際に既知の三冊まで否定しない。",
+            "author_self_check": "他作品が必ずあるともないとも言わず、根拠のない総数を使わない。"
+          },
+          "before_hash": "7dba05a658ae814fd0c9249a58208eebc29aed14fe9e66365f630c83463d2d8d",
+          "after_hash": "ebaa6fcd4a3b9ec28d1e02583879e4209644826ebb45a47289d720d4862de157",
+          "reason": "Independent MP peer full-reading: direct-clue difficulty, central score fairness, local-rule knowledge, and 544 duplicate replacement."
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000540",
+      "authored_hash": "ae3db5d24fec80159a19d4d27dca679cb35011748a944d4ef2fd78cca052a995",
+      "topic": "ことわざを使った参加への後押し",
+      "purpose": "行動を促す格言を結果や準備の保証へ強めない",
+      "style": "友人の決意の解釈",
+      "relationship": "講演参加を考える友人",
+      "structure": "事前不安から試行への語用的な後押し",
+      "difficulty_basis": "参加の意向は明示され、ことわざの意味と準備保証の別を読む中程度の問題。専門的な講演知識は不要。",
+      "author_self_check": "講演が実際に簡単だったという未体験の結果を付加しない。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000540",
+            "original_record_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000540",
+            "authored_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+            "topic": "ことわざを使った参加への後押し",
+            "purpose": "行動を促す格言を結果や準備の保証へ強めない",
+            "style": "友人の決意の解釈",
+            "relationship": "講演参加を考える友人",
+            "structure": "事前不安から試行への語用的な後押し",
+            "difficulty_basis": "参加の意向は明示され、ことわざの意味と準備保証の別を読む中程度の問題。専門的な講演知識は不要。",
+            "author_self_check": "講演が実際に簡単だったという未体験の結果を付加しない。"
+          },
+          "before_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+          "after_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+          "reason": "Dの行動への後押しと準備未指定を一文で保ち、説明の二重化を減らす。肯定的な比喩を結果保証に変えず、Aのことわざの詳しい説明も同じ満点の方針として残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round20: 全候補をことわざに伴う行動意向の意味説明に揃える。誤答の全講演/必ず/一切という極端な範囲を除き、今回の準備方針と参加意向の差へ絞る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000540",
+            "original_record_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000540",
+            "authored_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+            "topic": "ことわざを使った参加への後押し",
+            "purpose": "行動を促す格言を結果や準備の保証へ強めない",
+            "style": "友人の決意の解釈",
+            "relationship": "講演参加を考える友人",
+            "structure": "事前不安から試行への語用的な後押し",
+            "difficulty_basis": "参加の意向は明示され、ことわざの意味と準備保証の別を読む中程度の問題。専門的な講演知識は不要。",
+            "author_self_check": "講演が実際に簡単だったという未体験の結果を付加しない。 固定85点検で、簡潔な意味説明や一候補の確認も満点とし、必要な対象の限定は保つ。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000540",
+                  "original_record_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000540",
+                  "authored_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+                  "topic": "ことわざを使った参加への後押し",
+                  "purpose": "行動を促す格言を結果や準備の保証へ強めない",
+                  "style": "友人の決意の解釈",
+                  "relationship": "講演参加を考える友人",
+                  "structure": "事前不安から試行への語用的な後押し",
+                  "difficulty_basis": "参加の意向は明示され、ことわざの意味と準備保証の別を読む中程度の問題。専門的な講演知識は不要。",
+                  "author_self_check": "講演が実際に簡単だったという未体験の結果を付加しない。"
+                },
+                "before_hash": "f316af788fcd191d56ef7c3040c2e20a0eb6cd931946a7c6a6ef2d3f7af58224",
+                "after_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+                "reason": "Dの行動への後押しと準備未指定を一文で保ち、説明の二重化を減らす。肯定的な比喩を結果保証に変えず、Aのことわざの詳しい説明も同じ満点の方針として残す。"
+              }
+            ]
+          },
+          "before_hash": "0747f5bfecb8694868bbfc1089042aa4c8fd308358cc64c522930631540af64b",
+          "after_hash": "ae3db5d24fec80159a19d4d27dca679cb35011748a944d4ef2fd78cca052a995"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4b26c40ee0d629a2384e0ad4e8d03a1ba1c29a32e23a799de3eec3ae5dce85f3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

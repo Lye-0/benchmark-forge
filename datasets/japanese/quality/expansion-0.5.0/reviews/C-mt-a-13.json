@@ -1,0 +1,52 @@
+{
+  "batch_id": "C-mt-a-13",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 3 current records: full histories, references, evaluation and authoring metadata read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000684",
+      "reviewed_hash": "9b181dda7e13e2f7f9774a5082ce6b6bb7a552d1e9e7776f74944a763746d520",
+      "judgment": "accept",
+      "basis": "改訂後の全33発言・参考・条件・metadataを再読。地図の橋学校の一致と市の名称変更資料が説明を進める根拠で、写真の未確認撮影地とは分離する。参考と非公開証言の条件は整合し、難度66と根拠は既知の区別の整理および冒頭根拠の回復という最終負荷へ修正された。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000685",
+      "reviewed_hash": "15734e48cef19291184c2d30336d6f4c6183722c2cda08faa4e5861fd262db01",
+      "judgment": "accept",
+      "basis": "ぼんやりしていても祝福は歓迎という本人の区別に両参考が応じる。喜びの強制や燃え尽きの診断をせず、次の目標を聞かないという希望も保持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000686",
+      "reviewed_hash": "5806fe9b95c1d8ef3dc2f4eb548f3251d7694a42d287209cdca6f8954ab4ce1c",
+      "judgment": "accept",
+      "basis": "手で持つ方を持ち手へ回復すれば縞と一意に定まる。直近の底補強の無地を持ち手へ移さず、参考は明示された柄だけという形式に合う。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000684",
+      "reviewed_hash": "c9feb855d30469f05cc2ea0c0517e216d0e8fe2b1fc234ad7597bb346852e2e4",
+      "judgment": "revise",
+      "basis": "地図の旧称対応は位置と市資料で確認済み、写真の場所だけ未確認という対象範囲を参考が保つ。匿名化した祖母証言も使わず、写真を永久不採用としない点は整合。ただし固定履歴と最後の依頼で区別は解決しており、83という高難度の根拠は弱い。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "最終時点で地図と写真の確度の区別は明示解決済みで、83は未解決推論負荷に比べ高い。",
+          "suggestion": "本文を長くせず、根拠回復と既知の区別の短文化という最終負荷に合わせ再判定。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "9b24b5ca8a49a0c2cdd018ba95ba76831e551ba44a513e1bdc605b24a4a832a1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

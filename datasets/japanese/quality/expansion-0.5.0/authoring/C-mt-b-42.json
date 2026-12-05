@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-b-42",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001291",
+      "authored_hash": "21b3853438d2664747244e793eb29822985f4331211636de10417d0da56f06a4",
+      "topic": "最終集合遅延で成立しない美術館計画",
+      "purpose": "更新された時刻と交通間隔を組み合わせ実行不能を認める",
+      "style": "理由付きの簡潔な提案",
+      "relationship": "友人との外出計画を相談する人",
+      "structure": "時間枠→徒歩とバス→鑑賞下限→バス待ち→お茶と席の留保→目的限定→一度目遅延の計算→お茶短縮→代替交通なし→未予約→鑑賞短縮拒否→延期日未定→締切の意味→二度目遅延→可否判断",
+      "difficulty_basis": "最後の集合変更後の経路は未計算。徒歩到着と鑑賞終了から帰路を再構成し、待ち時間を消したバス案や鑑賞短縮を使わず両立不能を示す必要がある。",
+      "author_self_check": "実在時刻表へアクセスするタスクではない。会話で与えた架空の条件だけを計算する。"
+    },
+    {
+      "id": "ja-conversation-mt-001292",
+      "authored_hash": "cd1feb12e8113590401d8438bffeacdb927ac1a9df4bcfb28a7e63fef98bce68",
+      "topic": "付箋が背景になる",
+      "purpose": "注意の変化を仕事の比喩で受ける",
+      "style": "くだけた短文",
+      "relationship": "部屋の小話をする人",
+      "structure": "目立たせた意図→見慣れ→壁紙への昇進",
+      "difficulty_basis": "物の存在と注意して読む行為を区別して比喩を保つ。",
+      "author_self_check": "メモ内容や未完了の用事は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001293",
+      "authored_hash": "9cb3f983bf196637e2b16539ae714d2034b95467f76324ddbeb8852d02540e54",
+      "topic": "動作可と展示への不採用",
+      "purpose": "使用不能の範囲と理由を限定する",
+      "style": "仕事の短い訂正文",
+      "relationship": "試作品を報告する担当者",
+      "structure": "不使用報告→故障誤読→寸法条件→対応未定→訂正",
+      "difficulty_basis": "機能の不成立と用途条件の不一致を区別し、今回の採否から将来の改作へ進めない。",
+      "author_self_check": "具体寸法や製品種類は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001294",
+      "authored_hash": "773705e2bc2e0b194df1106db9d07c62bd08a2188c2d30929ebaa1f18bdd2c02",
+      "topic": "感想前に既読範囲を示す",
+      "purpose": "内容を生成せず話す範囲だけ明示する",
+      "style": "友人への一文の普通体",
+      "relationship": "同じ本を読む友人同士",
+      "structure": "ネタばれ懸念→既読確認済み→範囲限定→前置きだけ",
+      "difficulty_basis": "本の中身を知らなくても範囲の一文だけで依頼を満たし、過剰な確認をしない。",
+      "author_self_check": "作品名や展開は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001295",
+      "authored_hash": "faa71b06ed94bcf024d974b991f8b404a966a8ccf0bfa6895b1c15e807fc82cc",
+      "topic": "母と一緒にレシピを調べる",
+      "purpose": "暗記の期待が崩れたことを失望へ固定しない",
+      "style": "穏やかな普通体",
+      "relationship": "料理を教わる人の話を聞く相手",
+      "structure": "暗記の想定→検索の観察→親近感→並ぶ比喩",
+      "difficulty_basis": "予想違いの感情を本人の肯定的な受け取りに合わせ、能力評価へしない。",
+      "author_self_check": "料理名や検索結果は作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001295",
+      "before_hash": "de4fe468605347c7e40fd8b41c5235774103fb0e73e318b4042c9d41b418ae8f",
+      "after_hash": "684165c654690a00bfa03df42981ddad6fd73ce8ff4e99cf3a9b65366a945b32",
+      "reason": "著者自己点検で、母のその場の検索をいつもの手順という習慣へ強める第二参考を、今回一緒に調べる出来事だけへ変更。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001291",
+      "before_hash": "d0e7b02eb93e29e24f8479d4af25adf246017fc39de74eac52dcb04f4ee1e9ae",
+      "after_hash": "21b3853438d2664747244e793eb29822985f4331211636de10417d0da56f06a4",
+      "reason": "独立peer指摘の初期案の算術誤りを訂正。115分から徒歩40分と鑑賞45分を引くと30分。最終集合変更後の不可判断は維持。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-001295",
+      "before_hash": "684165c654690a00bfa03df42981ddad6fd73ce8ff4e99cf3a9b65366a945b32",
+      "after_hash": "faa71b06ed94bcf024d974b991f8b404a966a8ccf0bfa6895b1c15e807fc82cc",
+      "reason": "独立peer指摘により固定assistantに残った未提示の料理習慣を除去。今回の質問と検索という観察だけを受ける。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "60f3449e4bb4605790c12f7135d9d264899693e499da2d4eab363c69cda2b1fc",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,102 @@
+{
+  "batch_id": "C-rs-23",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_rs",
+  "human_reviewed": 0,
+  "scope": "5 complete full records and current metadata read. Surface diagnostics not a substitute for semantic review or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000571",
+      "reviewed_hash": "51cb9f60dfe938f2850cb282f0b345f0cba470b9a1a393adc23d7d3a73f5e48c",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全点数理由・current authoringを独立全文実読。cは理解の変化から今後の見え方を控えめに受ける自然な別応答、dは観察を通じた気づきの受容で双方1。aは実物交換、bは水やり主体の本人化という中心の改変で.25。思い込みを責める必要や植物知識を持ち込まない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000572",
+      "reviewed_hash": "7abca02de3a6d41ecf4c5e31c6e7e3a10970ad4d686698962077e5a4c68974a0",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全点数理由・current authoringを独立全文実読。a/dの丁寧な聞き直しは理由の詳細や表現量によらず双方1。bの漢字確認は音の聞き直しと焦点がずれるが名前を再度知る可能性もあるため.5、cは自己名へ対象を変え.25。敬語量だけで正誤を決めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000573",
+      "reviewed_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+      "judgment": "accept",
+      "basis": "全公開欄・全候補・全配点理由・current metaを最終全文再読。Bの短い集合場所の説明は十分で、Dは自然な送迎文だが未提示の移動手段を加える。self_checkの旧それぞれ説明を削除し現在の意味と整合。ST705との独立目的も確認済み。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-000705",
+        "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+        "judgment": "retain_distinct",
+        "basis": "旧は現地集合に加えて送迎ナシ寄りではなくナシという否定の訂正を読み可能性を閉じる。新は集合する場所を目的地に展開して子どもに説明、同行や送迎の不存在までは要求しない。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000573",
+          "reviewed_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全点数理由・current authoringを独立全文実読。集合は目的地で集まる意味でbが正しい。a事前学校集合/c帰り方/d送迎は別の場所・行為指定。ST705の全欄/metaも実読し、送迎ナシの明示否定強度という旧課題と集合語の子ども向け説明の目的差を確認。ただDは水族館が迎え先と移動目的地を兼ね行先不明で自然な競合文になっていないため修正。",
+          "issues": [
+            {
+              "field": "input.options[id=d].content",
+              "issue": "水族館まで迎えに来て一緒に行く、では迎え先と行先が不明瞭で不自然。",
+              "proposed_value": "先生が家まで迎えに来て、水族館へ連れていってくれるということだよ。"
+            }
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-st-000705",
+            "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+            "judgment": "retain_distinct",
+            "basis": "旧は現地集合に加えて送迎ナシ寄りではなくナシという否定の訂正を読み可能性を閉じる。新は集合する場所を目的地に展開して子どもに説明、同行や送迎の不存在までは要求しない。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000573",
+          "reviewed_hash": "3a48f6e128ac295d3f370db30b668dba9da97ffbd4db0559fda97a1e3525bdfe",
+          "judgment": "revise",
+          "basis": "新版全入力・全候補・配点理由・current metaを全文再読。Bの短い目的地集合説明は十分な正答で、Dは家へ迎えに行き水族館へ向かう自然な送迎説明へ改善。本文/配点は支持。current selfcheckに今はないBのそれぞれの説明が残り、その旧一文の削除のみ必要。",
+          "issues": [
+            {
+              "field": "authoring.author_self_check",
+              "issue": "旧候補の「Bのそれぞれは各自の到達を述べ、一人旅の強制ではない。」が現Bと不整合。",
+              "proposed_fix": "この旧説明一文を削除し現Bの集合場所説明に関する記述を保持。"
+            }
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-st-000705",
+            "compared_hash": "467c09a8229574752e93bbcb02047eb138c1f9aa7c8fd48c49fa177b8550faef",
+            "judgment": "retain_distinct",
+            "basis": "旧は現地集合に加えて送迎ナシ寄りではなくナシという否定の訂正を読み可能性を閉じる。新は集合する場所を目的地に展開して子どもに説明、同行や送迎の不存在までは要求しない。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000574",
+      "reviewed_hash": "16354b2fec765ebdd5f83cc5427b618d594364abd71f7739aeac120b3047b4dd",
+      "judgment": "accept",
+      "basis": "全入力・全四候補・全点数/理由・current metaをfresh全文再読。Bは今の写真からの名残惜しさに沿い、休息と現在の優劣を新たに足さない。Dは二時点の自然な受容。A/Cの時間や決定の創作は.25で妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000574",
+          "reviewed_hash": "16354b2fec765ebdd5f83cc5427b618d594364abd71f7739aeac120b3047b4dd",
+          "judgment": "accept",
+          "basis": "全公開入力・四候補・全点数理由・current authoringを独立全文実読。bの今写真を選んで名残惜しいという共感とdの二時点の気持ちの受容をともに1として支持。bは自然な現在の焦点の言語化と読めるので厳密な内心ランキングの証明を隠れ基準にしない。aは帰りたくなかった気持ちを過去へ足し、cは次回旅行の決定を足すため.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000575",
+      "reviewed_hash": "c825ec75d6f326a80ea83f15caa6b62ab9228cda2ef54acda262a7f25d94774d",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全点数理由・current authoringを独立全文実読。一枚上手を今回の腕前・駆け引きの優位としてaが保持。b年数/c使用時間/d勝利回数の増加は技能評価そのものを別の数量に置き換えるので.25。全候補が同じ今回の比較文。短い将棋の腕の表現でも正当に満たせると作者へ任意改善案を送付。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "5991a3ea8f9ba84c07f771672b997320841028f27aa942025fcb517222514294",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

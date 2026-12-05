@@ -1,0 +1,78 @@
+{
+  "batch_id": "C-mt-a-86",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001026",
+      "authored_hash": "00c50a3615f6c4bacb8a77261fd928ee73e6dfcee53cf4db1beef07a6ca57824",
+      "topic": "弟の席と弟の現在位置の参照基準",
+      "purpose": "人に対応する場所と人そのものの位置を分ける",
+      "style": "母への短い説明",
+      "relationship": "鞄を指定場所へ置いた人",
+      "structure": "席基準の置場→弟の現在位置→母の誤解→基準の確認→現在場所説明",
+      "difficulty_basis": "参照基準は明示済みで、人物の移動で席の位置まで変わるように扱わない一文化。",
+      "author_self_check": "座席の部屋内の左右や鞄の所有者を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001027",
+      "authored_hash": "aa472d794d48eda6e1ff6fe6262f9bae157c5e95d54d77549ef42c144ee15415",
+      "topic": "一か所の反復改善を全面禁止と読んだ振り返り",
+      "purpose": "本文添削でなく本人の指示解釈の範囲を説明する",
+      "style": "学習者への短い説明",
+      "relationship": "作文指導を振り返る人",
+      "structure": "全文置換の困りごと→実際の指示→範囲確認→改善案→今は誤読だけ説明",
+      "difficulty_basis": "禁止と部分改善の違いは解決済みで、直近に提案した添削の方向へ逸れず解釈のずれだけを説明する負荷。",
+      "author_self_check": "先生の評価や意図は本人が伝えた指示の範囲に限る。"
+    },
+    {
+      "id": "ja-conversation-mt-001028",
+      "authored_hash": "5967995ed05ef2f2fbdf0f7ddf257aa24bd1bdc9bcac3b4b52fc6b77c868a41a",
+      "topic": "毛玉取りの途中で袖の学年が分かれる見立て",
+      "purpose": "買替えでなく一着の手入れ差として受ける",
+      "style": "軽い雑談",
+      "relationship": "セーターを手入れする人",
+      "structure": "片袖の比喩→購入と誤読→同一服の作業段階",
+      "difficulty_basis": "最新発話で同じ一着と明示され、比喩の理解へ戻る低負荷。",
+      "author_self_check": "残りの袖の手入れを既に終えたとも、これから必ずするとも補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001029",
+      "authored_hash": "2b4d15e03af068db3f60a2844b17c3ac149b3693da8477f56181090d337cad8c",
+      "topic": "宿の所要時間と静かさを自分の体験に限定",
+      "purpose": "一般保証へ広げず自然な二文の感想にする",
+      "style": "体験に基づく短い感想文",
+      "relationship": "一晩宿泊して駅から歩いた人",
+      "structure": "紹介案→本人の歩行時間→個人差→一晩の印象→注意書き回避→二文",
+      "difficulty_basis": "経験の範囲は説明済みで、それを過剰な免責文にせず二つの感想として述べる負荷。",
+      "author_self_check": "本人の体験を公開してよいかの別途承認を求める課題ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-001030",
+      "authored_hash": "8054f86b6cc38ff479c8ab0c3909aa32e4a22dc703613eeb12e0ceacecb15e59",
+      "topic": "表を小さくする方法を閉じた二択にしない確認",
+      "purpose": "目的が分かっても作業方法を勝手に決めず意図を聞く",
+      "style": "同僚への具体的な質問",
+      "relationship": "印刷用の表を調整する人",
+      "structure": "小さくの二義性→余白という目的→削除許可なし→候補外にも開く→一問",
+      "difficulty_basis": "候補は説明済みだが、二択が網羅的とは限らないという最新条件を保った質問を作る負荷。",
+      "author_self_check": "紙面の実物はないので列数や縮小率を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001026",
+      "before_hash": "00c50a3615f6c4bacb8a77261fd928ee73e6dfcee53cf4db1beef07a6ca57824",
+      "after_hash": "00c50a3615f6c4bacb8a77261fd928ee73e6dfcee53cf4db1beef07a6ca57824",
+      "before_relationship": "家族の鞄を指定場所へ置いた人",
+      "after_relationship": "鞄を指定場所へ置いた人",
+      "reason": "独立peer指摘：鞄の所有者は未提示なので家族のという限定を除去。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "ea6bc3011031edec8c4c6b3ca2907ffa8e385c5135b9491c4ce1352ae3446503",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

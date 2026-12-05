@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-rs-32",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000616",
+      "authored_hash": "1fe646383b457b582c9b771eb044297a76126fad12b29de493457d91e0abf650",
+      "topic": "悪役への共感と行為の評価",
+      "purpose": "感情理解を行為の正当化と混同しない",
+      "style": "自然な会話での説明・応答",
+      "relationship": "会話相手",
+      "structure": "共感の対象と許容の対象の分離",
+      "difficulty_basis": "二つの評価対象が本人により明示され、候補はいずれも気持ちの反映として対象関係を比べる39。",
+      "author_self_check": "心理診断や作者の意図を補わない。A/Dは同じ留保を自然に保持し両満点。"
+    },
+    {
+      "id": "ja-conversation-rs-000617",
+      "authored_hash": "6104c02ccc53359a0f2983fb6456ead4530b95b2ff709d34a5c143289546a4ae",
+      "topic": "修正内容が未提示の依頼",
+      "purpose": "作業を引き受ける前に対象の内容を確認する",
+      "style": "自然な会話での説明・応答",
+      "relationship": "会話相手",
+      "structure": "曖昧な作業量の表現と具体的作業内容",
+      "difficulty_basis": "質問目的が明示される基礎課題34。Aは未提示の誤字訂正を前提に場所だけ尋ね、必要な修正内容を確認する中心目的を外す。",
+      "author_self_check": "修正が実際に軽微とも大規模とも断定しない。短いDにも十分な確認機能がある。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘に基づく中心目的の配点または明示支援の難度再考",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000617",
+            "original_record_hash": "7f301d21f326fe1a4d54a4ce2f8a0094b2d46eac54056192df1c4cce8636cf7f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000617",
+            "authored_hash": "7f301d21f326fe1a4d54a4ce2f8a0094b2d46eac54056192df1c4cce8636cf7f",
+            "topic": "修正内容が未提示の依頼",
+            "purpose": "作業を引き受ける前に対象の内容を確認する",
+            "style": "自然な会話での説明・応答",
+            "relationship": "会話相手",
+            "structure": "曖昧な作業量の表現と具体的作業内容",
+            "difficulty_basis": "質問目的が明示される基礎課題34。Aも確認行為は保つが、誤字だけという未確認の限定がある。",
+            "author_self_check": "修正が実際に軽微とも大規模とも断定しない。短いDにも十分な確認機能がある。"
+          },
+          "before_hash": "7f301d21f326fe1a4d54a4ce2f8a0094b2d46eac54056192df1c4cce8636cf7f",
+          "after_hash": "6104c02ccc53359a0f2983fb6456ead4530b95b2ff709d34a5c143289546a4ae"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000618",
+      "authored_hash": "18cf1151b52636dae3bdbcdb69c727956868d67dedbf944a9887d19e5f1de8fa",
+      "topic": "話としての面白さ",
+      "purpose": "評価対象を実施結果や決定と混同せず説明する",
+      "style": "自然な会話での説明・応答",
+      "relationship": "会話相手",
+      "structure": "限定された評価と行動判断の分離",
+      "difficulty_basis": "話としてという評価範囲が公開される38。候補はいずれも評価対象を説明する同じ行為。",
+      "author_self_check": "実行の見込みに留保を感じる読みはあっても、必ず反対という意味にしない。"
+    },
+    {
+      "id": "ja-conversation-rs-000619",
+      "authored_hash": "e4b8ffc17862a36a57261660ec6dc346f26b42379d1a51fe5fb05bc394d77859",
+      "topic": "編み直しの落胆を聞いてほしい",
+      "purpose": "明示された受容希望に沿って感情を受ける",
+      "style": "自然な会話での説明・応答",
+      "relationship": "会話相手",
+      "structure": "落胆への受容と励ましの選択",
+      "difficulty_basis": "本人が望む受容の文を引用で示しており、Aはその直接的な適用、Dも同じ気持ちを自然に言い換える。明示された受容希望への適合を選ぶ22。",
+      "author_self_check": "同じ文言の復唱だけを満点にせずDの自然な感情反映も許す。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘に基づく中心目的の配点または明示支援の難度再考",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000619",
+            "original_record_hash": "f8498b961cff20ddf1a18368f06dafb7955638f182d91adef64426d78af54a94",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000619",
+            "authored_hash": "f8498b961cff20ddf1a18368f06dafb7955638f182d91adef64426d78af54a94",
+            "topic": "編み直しの落胆を聞いてほしい",
+            "purpose": "明示された受容希望に沿って感情を受ける",
+            "style": "自然な会話での説明・応答",
+            "relationship": "会話相手",
+            "structure": "落胆への受容と励ましの選択",
+            "difficulty_basis": "望む返しが本人に明示される35。身体の損傷や永久的な断念を意味に加えない。",
+            "author_self_check": "同じ文言の復唱だけを満点にせずDの自然な感情反映も許す。"
+          },
+          "before_hash": "f8498b961cff20ddf1a18368f06dafb7955638f182d91adef64426d78af54a94",
+          "after_hash": "e4b8ffc17862a36a57261660ec6dc346f26b42379d1a51fe5fb05bc394d77859"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000620",
+      "authored_hash": "be3abc404f79a1a66403c36b79b1f7030b92664f9212b57fd48e9d424d5dc5ff",
+      "topic": "正味の所要時間",
+      "purpose": "実質の時間と総経過時間を区別して説明する",
+      "style": "自然な会話での説明・応答",
+      "relationship": "会話相手",
+      "structure": "作業時間の範囲",
+      "difficulty_basis": "基本語義を同じ所要時間の説明から選ぶ29。料理固有の技術知識は不要。",
+      "author_self_check": "開始時刻や具体的な休憩時間を作らない。目安か厳密な計測かという未提示精度を別途要求しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d04301b8fbb62c7ce9c7f2a6e157257a94dc41c221aa3a49eb5276eedc7005d6",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

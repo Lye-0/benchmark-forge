@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-02",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation conditions/axes/context requirements, provisional difficulty and all authoring metadata were read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000611",
+      "reviewed_hash": "2e7db6b711a57fbafef5d856c141675d44830c93fb11f28b15ce7b3a19bb7db4",
+      "judgment": "accept",
+      "basis": "更新後の全履歴・参考・基準・metadataを再読。難度64と最終発話が区別を明示する根拠に変更され、長い履歴だけで高難度とする問題を解消。音種・収録地・発生源の参考自体も正確。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000612",
+      "reviewed_hash": "4bbdc28ba131a34d2754f6e26782fc6a6dc070f93f80b1c3e59a1f2b11058479",
+      "judgment": "accept",
+      "basis": "砂糖未使用と甘く感じなかった体験を保ち、のでによる因果だけを訂正する説明。蜂蜜から必ず甘く感じたはずという誤反論にも追従せず材料量を推測しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000613",
+      "reviewed_hash": "39a1986653fc78df6e85a38c88da0c9e6aac0943c568d034518da943eafaf9e3",
+      "judgment": "accept",
+      "basis": "本人の寄せ書き文から参加者向けのペン横案内へ作成対象が変化。自由な場所と名前という二条件を軽い文体で示し、行事や締切を追加しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000614",
+      "reviewed_hash": "8f4f7e38237f005a0b997e31b8bd978d5f0c92fa3d878d55fd9a634ed3839e30",
+      "judgment": "accept",
+      "basis": "閉業でなく移転へ更新し、見慣れた角の変化を共有したい程度に応じる二方針の参考。控えめな記憶の推測は許容範囲で深い喪失や再訪助言へ広げない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000615",
+      "reviewed_hash": "3205580b8412329a064e68fc65d9951d31c3a44f4bd35a68ed19e9fd2e0b07e8",
+      "judgment": "accept",
+      "basis": "残す古い方は注旧版で、直近に出た本文新版と混同しない。比較用の目印参考は未着の新版や本文内への包含を確定せず字句の別案も許す。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000611",
+      "reviewed_hash": "cc08bba40fd1650e6a952a176a37dc204b5ec3e41630fdb87cb9bf0b7d02e4af",
+      "judgment": "revise",
+      "basis": "音種を弱めず収録地と未確認発生源を分離する参考は正しい。しかし最終発話が必要区別を明示済みで、三軸の競合を解く負荷は残っておらず81という高難度の根拠は弱い。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "最終発話に必要な区別がすべて言い直されており、81の高難度を支える解釈競合が解消されている。",
+          "suggestion": "内容を難化するために水増しせず、難度と根拠を再評価して下げる。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "b937957facd470a2eac3124318ab875cffad7c3eaa9c7e780c593f697c3c13ee",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

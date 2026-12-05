@@ -1,0 +1,122 @@
+{
+  "batch_id": "C-rs-a-tail-05",
+  "author": "audit_st_a",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public records, all score reasons and current metadata independently read; no empirical calibration or surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000681",
+      "reviewed_hash": "858864fa91b97bc7f07bc05090f5bdd57f06ffb894a05a4abcc3b32037085fe1",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全得点理由・current metadataを独立全文再読。Aは形ばかりの対応と軽視しておろそかにすることの二つの重点を一度ずつ説明し、本人の例を再述しなくても十分。A/Dはなおざりを完全無行動だけに狭めず1、Bは二語逆転で0、Cは前者の独立した正しい説明を保持し後者の返答必須化が誤りで.5を支持。正答だけの追加由来説明などはなく、必要な意味は維持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000681",
+          "reviewed_hash": "642f14717c75e8e2c41a260067be58335aa81dbf05f6c6e2f793ee9428d55398",
+          "judgment": "revise",
+          "basis": "A/Dは形だけ済ますと軽視の重点を分け、無行動必須にしない。B逆転0適合。Cはおざなり側の独立した説明を正しく保ち、二語の比較の半分を満たすので.25より.5を提案。主対比を本人が提示するため43より32へ。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "proposed_value": 0.5,
+              "basis": "二語比較のうちおざなり側の意味を正しく説明しており独立した部分価値。理由整合。"
+            },
+            {
+              "field": "target_difficulty",
+              "proposed_value": 32,
+              "basis": "質問が正しい主対比を提示。根拠も更新。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000681",
+          "reviewed_hash": "8394bd0c8751902e974d6710aeae47e8a0333fd860bb2814680017979ed291d2",
+          "judgment": "accept",
+          "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。二語説明の独立部分としてC.5と直接提示を踏まえる32を確認。A/Dの非二分的説明も妥当。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "Owner revision after root fresh design audit; independent canonical full reread complete, root follow-up tracked separately."
+    },
+    {
+      "id": "ja-conversation-rs-000682",
+      "reviewed_hash": "0b11d1d7862061a6908c52f46af9a6a781aafc365a31797b89c238cd3bee2118",
+      "judgment": "accept",
+      "basis": "B/Cは冒頭だけの自然な一文紹介で終盤未開示。Cのまだ分からないは冒頭時点であり永久未解明の誤読を要求しない。A中身暴露.25/D中身捏造0適合。架空設定provided妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000683",
+      "reviewed_hash": "b42fe00b25b032ab5e29258108a5064b31f709b3b3b64820b8ce578ce177df4b",
+      "judgment": "accept",
+      "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。全面置換後全文初読。索引でページ間の別のつながりを楽しむ報告へA/Dの異なる比喩的受容が自然。B全内容理解と本文不要、C元から理解困難だったという未提示前提は中心の経験を変え.25。旧反響の体験とは別目的、27支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000683",
+          "reviewed_hash": "b3a2015aec316abc59afb2a23dc6ed150550290e4576f582c5b25bef1baf658b",
+          "judgment": "accept",
+          "basis": "C/Dは小音と反響からの空間感覚を受け、D擬人化も自然。A本人の大声化/B長引く症状は未提示かつ主報告を変え.25。助言一般の禁止による判定ではない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000684",
+      "reviewed_hash": "6833cda4605cc13a1d83e752da86ceb4190ee5b8d53a14689b957770803870e3",
+      "judgment": "accept",
+      "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。直接示した二感情への受容と対策偏重の差を保ち、32と現根拠の整合を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000684",
+          "reviewed_hash": "236564276acd756ed56f04f06b404890b0522d740d3a4e8d08305ed1c622c4b7",
+          "judgment": "revise",
+          "basis": "B/Dは手で見つけた面影と本人の感覚の自然な受容。A同じ苦労の確定は過剰.25、C嬉しさを保つが加齢を対策すべき懸念に寄せる部分不足.5支持。気持ちの直接記載があり42より32へ。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 32,
+              "basis": "気持ちが直接提示、原因創作等との比較。根拠更新。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000685",
+      "reviewed_hash": "a51c159eccc2f1763e0f7dabe049a73943b373aa92921b4d6e5acf5b8a1716fb",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全得点理由・current metadataを独立全文再読。A/Cはわざと変な命名という公開文脈から意図的な冗談の読みを述べ、今回問われた辞書での正しさの信念との違いに絞る。犯罪や一般的な辞書規範への寄り道を除いても主解釈と断定を避ける言い方は保たれる。Bは本人が変だと認めた意図を否定し0、Dは十分な文脈で意図不明・矯正必須とするため.25。短縮による正当な別解排除はない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000685",
+          "reviewed_hash": "da61bb5eac95e1a4abf15c71a1a2a9b6faa84fb85ef8b7526da67ea0fa0e2bbe",
+          "judgment": "revise",
+          "basis": "A/Cはわざと・笑から口語用法を自然に説明し、犯罪性も信念も創作しない。B本人のわざとと命名意識を打消す0、D意図理解拒否.25支持。公開の語句にほぼ答えがあり48より35へ。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 35,
+              "basis": "わざと・笑と辞書義との対照が明示。根拠更新。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000685",
+          "reviewed_hash": "9ef5b0b355fca25db0b34727ded099d35bf8bfd49c6c27b5eb1e6c7d11a7ba37",
+          "judgment": "accept",
+          "basis": "現全公開入力/四候補/全採点理由/current metadataを全文再読。わざと/笑から口語意図を読む35と現在根拠の整合を確認。規範を優先し文脈理解を拒まない満点が適切。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "Owner revision after root fresh design audit; independent canonical full reread complete, root follow-up tracked separately."
+    }
+  ],
+  "source_evidence_hash": "8cf79a9d189e1fa0d26e6405d0dff6939be671d3dd0416840db2adbb8121267c",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

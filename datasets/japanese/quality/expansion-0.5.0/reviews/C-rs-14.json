@@ -1,0 +1,318 @@
+{
+  "batch_id": "C-rs-14",
+  "reviewer": "audit_mp",
+  "author": "audit_rs",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All ten full inputs/options/scores/reasons/current metadata independently read; full ST1556/1132 comparison.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000516",
+      "reviewed_hash": "4d1bb696dda1fe0705f431cd445e1f46bfede4a28dc1f5d0fedee5b3fe39ad55",
+      "judgment": "accept",
+      "basis": "第二巡round17の全入力/全候補/得点理由/全current metaを独立全文再読。A既存煮物を温めパンと食べる/D炊飯を任意に残すは1。B炊飯済と新調理への取り違え/C温かい希望を消すは.25。短さを採点条件としない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000516",
+          "reviewed_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+          "judgment": "accept",
+          "basis": "A/Dは温かさと手間を公開された煮物/パンで満たし、主食の文化的好みを条件にしない。B炊飯済み創作/C温かさ反転は.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000516",
+          "reviewed_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aの加熱煮物とパンは低負担と温かさを両立、Dも任意の別案で1。B既調理の創作/C冷たい物への希望反転は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000517",
+      "reviewed_hash": "fb4ad91bbb1c2b9ea6285ac24af796b78fd06dc38c09ce51028e324cd7663c1a",
+      "judgment": "accept",
+      "basis": "Cが一文で二条件保持、Bは忠実な二文で明示形式の明確不足.5。A不要対象の拡張/D不要報告を必須にする中心誤り.25。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000518",
+      "reviewed_hash": "3e49459d681f86a49f61c490f1f9d2843e65a3ccd260c162d60abc0faa33fa78",
+      "judgment": "accept",
+      "basis": "第二巡round17の全入力/全候補/得点理由/全current metaを独立全文再読。A番号順を物理位置と分け1。B離席後位置へ変更/C位置基準/D非離席者限定は公開の保持規則に反し.25。providedの分類も正確。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000518",
+          "reviewed_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+          "judgment": "revise",
+          "basis": "Aは明示の番号順規則を適用し、立ち位置と独立と読める。B/C/Dは無効化/不正/規則取消を創作。.25妥当。ただし離席しても番号で呼ぶと直接説明済みで60は高く43提案。",
+          "issues": [
+            "公開された解答支援に合わせた暫定難度の再見積り。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 43
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "列を離れても整理券で呼ぶという規則が直接示されており、現位置から規則変更を作らない一段階の適用。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000518",
+          "reviewed_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+          "judgment": "accept",
+          "basis": "修正後の全入力/全候補/得点理由/現在metaを独立全文再読。明示規則の直接適用に合わせた43と個別根拠へ更新され整合。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000519",
+      "reviewed_hash": "ff5914e5918b838ede290784467d73a1e1b06b7460f1a45acb1a3c58503dc05c",
+      "judgment": "accept",
+      "basis": "第二巡round17の全入力/全候補/得点理由/全current metaを独立全文再読。B/D相手の喜びと自己使用の好みを分け1。A自分も欲しいことを喜び条件へ追加/C自己使用欲求を作るは中心の感情関係違い.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000519",
+          "reviewed_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+          "judgment": "accept",
+          "basis": "B/Dは相手の好みに合う成功と自分の使用欲求を分ける。A嬉しさの否定/C色嫌悪と相手への不適合は未提示の内心で.25。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000519",
+          "reviewed_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは贈り先の喜びを短く受け、自分の好みと分ける。Dも1。A喜びなし/C強い嫌悪の創作は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000520",
+      "reviewed_hash": "5f7ca1dbae28b37b5e5cfceaf5243ddacdc4e7054d9bf1b9967c7f1dffe38994",
+      "judgment": "accept",
+      "basis": "第二巡round17の全入力/全候補/得点理由/全current metaを独立全文再読。全候補は本人への丁寧質問。C/D読み方を尋ね1、A呼称省略許可/B既知漢字は対象違い.25。長い前置きや失礼ですが自体を必須にしない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000520",
+          "reviewed_hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+          "judgment": "accept",
+          "basis": "C/Dとも本人の読みを短く丁寧に確認。A名前変更要求/B一方命名は中心依頼を違える.25。長い前置きは必須ではない。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000521",
+      "reviewed_hash": "7c96f96872b7148d64143c0ab1237054db0b87f821c48b2676cc6d8a82672512",
+      "judgment": "accept",
+      "basis": "第二巡round18の全入力/候補/理由/current metaを独立全文再読。A/Dは本人の先行入店を受け1。B不参加/C店外待機は主要意向の変更.25。Cの合流予定の正情報だけで過大評価しない。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-001556",
+        "compared_hash": "e0395ed1143aaaa0bca4329f9ac443fa7fff2ada958f0ba606f4d7978b5a4b7e",
+        "current_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+        "judgment": "substantive_duplicate_requires_redesign",
+        "basis": "ST1556/1132の全入力/評価/全metaを実読比較。特にST1556は無理＋肯定評価の後続で否定語を強い好意と読む同核。写真未共有の虚偽候補を加えても主な満点判断は同じ。別目的へ置換推奨。"
+      },
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000521",
+          "reviewed_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+          "judgment": "revise",
+          "basis": "ST1556/1132の全入力/評価/全metaを実読比較。特にST1556は無理＋肯定評価の後続で否定語を強い好意と読む同核。写真未共有の虚偽候補を加えても主な満点判断は同じ。別目的へ置換推奨。",
+          "issues": [
+            "ST1556と否定語無理＋後続の好意による口語誇張という実質同核。"
+          ],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-st-001556",
+            "compared_hash": "e0395ed1143aaaa0bca4329f9ac443fa7fff2ada958f0ba606f4d7978b5a4b7e",
+            "current_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "ST1556/1132の全入力/評価/全metaを実読比較。特にST1556は無理＋肯定評価の後続で否定語を強い好意と読む同核。写真未共有の虚偽候補を加えても主な満点判断は同じ。別目的へ置換推奨。"
+          },
+          "proposed_field_fixes": [
+            {
+              "field": "record_and_authoring",
+              "proposed": "無理＋肯定評価から好意を読む課題以外の意図へ全面置換。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000521",
+          "reviewed_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+          "judgment": "accept",
+          "basis": "修正後の全入力/全候補/得点理由/現在metaを独立全文再読。好意誇張を除去し、次の電車で来る友人と先行入店する聞き手の行動へ全面再設計。A内容確認/D短い受諾案は1、B不参加/C店外待機への反転は.25。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-st-001556",
+            "compared_hash": "e0395ed1143aaaa0bca4329f9ac443fa7fff2ada958f0ba606f4d7978b5a4b7e",
+            "current_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "ST1556/1132の全入力/評価/全metaを実読比較。特にST1556は無理＋肯定評価の後続で否定語を強い好意と読む同核。写真未共有の虚偽候補を加えても主な満点判断は同じ。別目的へ置換推奨。"
+          }
+        },
+        {
+          "id": "ja-conversation-rs-000521",
+          "reviewed_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Dの先に入るという短い受諾で依頼を満たす。遅れた本人の合流の復唱は不要。Aも1、B合流なし/C外待機は.25。",
+          "issues": [],
+          "semantic_triage": {
+            "compared_id": "ja-conversation-st-001556",
+            "compared_hash": "e0395ed1143aaaa0bca4329f9ac443fa7fff2ada958f0ba606f4d7978b5a4b7e",
+            "current_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+            "judgment": "substantive_duplicate_requires_redesign",
+            "basis": "ST1556/1132の全入力/評価/全metaを実読比較。特にST1556は無理＋肯定評価の後続で否定語を強い好意と読む同核。写真未共有の虚偽候補を加えても主な満点判断は同じ。別目的へ置換推奨。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000522",
+      "reviewed_hash": "55fad4eae702e4261ca37c301f93a249dbd409e2d0b6473938859ac24b481d6f",
+      "judgment": "accept",
+      "basis": "第二巡round18の全入力/候補/理由/current metaを独立全文再読。Aは二つの既出話題の両読みを残し1。B助詞だけの排除/C二案の合成/D人選側だけの根拠で確定は.25。500と異なり現在の分類作業が一方を優先する手掛かりはない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000522",
+          "reviewed_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+          "judgment": "revise",
+          "basis": "Aは作成者読みの自然さと公開された人選の別読みを両方保つ。B/D唯一固定/C採用済み飛躍は.25。二つの解釈が文脈の説明で列挙されており55より43の直接照合が妥当。",
+          "issues": [
+            "公開された解答支援に合わせた暫定難度の再見積り。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 43
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "作成者と人選対象の二つの読みが公開文脈で列挙され、両話題があると示されている。主読みを保ちながら唯一にしない直接的な確認判断。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000522",
+          "reviewed_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+          "judgment": "accept",
+          "basis": "修正後の全入力/全候補/得点理由/現在metaを独立全文再読。二つの読みが列挙された解答支援を踏まえる43と現在の根拠が整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000522",
+          "reviewed_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "judgment": "revise",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aは作成者関係と人選対象関係を残して確認し1、B/D唯一化とC採用済の創作は.25。difficulty_basisの修正は適切だがstructureに旧係り先説明が残る。",
+          "issues": [
+            "structureの新しいの係り先という説明を作成者/人選対象というのの関係へ更新。"
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000522",
+          "reviewed_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "judgment": "accept",
+          "basis": "最新の全入力/全候補/採点理由/current metaを独立全文再読。作成者/人選対象という「の」の関係にdifficulty_basisとstructureが統一され、旧係り先説明を解消。Aは両公開読みを保ち1、B/D唯一化とC採用済創作は.25。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000523",
+      "reviewed_hash": "dcc475f4af40ea84a57e468e10bbf00488c1b5935d45f5b9094c129ce6f8ebf2",
+      "judgment": "accept",
+      "basis": "第二巡round18の全入力/候補/理由/current metaを独立全文再読。B回数券の使い残しという主読み1。A単価へ焦点変更/C使い切り前提/D返金可能は各公開条件に反する.25。Dは関連する条件誤りになり0から.25が妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000523",
+          "reviewed_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+          "judgment": "accept",
+          "basis": "Bは使い切らない回数券という損失へ省略対象を補い、最終購入を唯一にしない。A単価のみ/C使切り確定は.25、D無札乗車は中心を全く外して0。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000523",
+          "reviewed_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Bは単価でなく未使用回数券の損失を指す主読みを保持。A価格のみ/C使い切り確定.25、D無札0。公開払い戻し規則を使うprovided_knowledge修正を確認。",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000524",
+      "reviewed_hash": "1ed12c2ec0dd0a69a8dd2908e276a55dc6949e6b591f2cd85aa3f1d6d679072d",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。Cは謝罪的含みを可能性として残し、相手が影響を認めたと確定しない自然な別解1へ修正。A/Dも1、B受取違いの断定.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000524",
+          "reviewed_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+          "judgment": "accept",
+          "basis": "A/Dは意図説明と本人の受けた影響を分け、相手の受容も否定も未確定に保つ。B経験否定確定/C謝罪完了は.25。本人が否定と感じたこと自体は排除しない根拠が適切。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000524",
+          "reviewed_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+          "judgment": "accept",
+          "basis": "固定85表面改稿後の全入力/候補/得点理由/現在metaを独立全文再読。Aの短い意図/影響の区別は十分、Dも1。B感情の事実否定/C完全な謝罪へ転換は.25。悪意の推定は要求しない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000524",
+          "reviewed_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7",
+          "judgment": "revise",
+          "basis": "第二巡round18の全入力/候補/理由/current metaを独立全文再読。A/Dは意図否定と影響評価を分け1、B受取違い確定.25。新Cは謝罪的な応答という自然な機能読みもあり得るためその含み自体を排除する採点は狭い。未確定を保つ自然な別解へ改善を依頼。",
+          "issues": [
+            "Cを謝罪の含みもあり得るが影響への受止めは未確定という自然な別解にし1へ。意図否定が間接謝罪にもなり得ることを排除しない。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000525",
+      "reviewed_hash": "bd8e781b2ca483a592c83e94ed2feb4a375b7ea7a83d88b8d0ad5dfa66029b23",
+      "judgment": "accept",
+      "basis": "524/525修正版および第二巡round20–22の該当全入力/全候補/採点理由/全current metaを独立全文再読。新Cは香料もその他もという全体否定が明確になり、限定修飾の別読みを解消。.25で範囲拡大を評価。A/D香料のみ1、B別物添加の創作.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000525",
+          "reviewed_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+          "judgment": "accept",
+          "basis": "A範囲を戻した短文とD未知の範囲も述べる文は両方1。B逆の全面使用、C天然/全員安全という保証はそれぞれ.25/0で妥当。明示表示を使い専門制度を持ち込まない。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-rs-000525",
+          "reviewed_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72",
+          "judgment": "revise",
+          "basis": "第二巡round18の全入力/候補/理由/current metaを独立全文再読。A/Dは香料のみ未添加を保持1、B代替添加物の使用を創作.25。新Cは香料を成分として含む添加物という限定修飾の別読みも可能なので全体拡張の誤りを明確にする必要。",
+          "issues": [
+            "Cを香料もその他の添加物も加えていません等へ。香料を含む添加物という限定修飾の自然な別読みを除く。"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reviewed": 10,
+    "accept": 10,
+    "revise": 0
+  },
+  "source_evidence_hash": "eaee5014f9859a9e0fc940ad2ec073e7aca1bf62a2ec8fc702fab32ed2f36db5",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

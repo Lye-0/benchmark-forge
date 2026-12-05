@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-93.json",
+  "source_evidence_hash": "b9cbf8af86ec55d0546dc52a7f62d1482309e4b096de5b6a38c9b8240a368733",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 93,
+    "snapshot": {
+      "index": 93,
+      "score": 0.131,
+      "a": "ja-conversation-rs-000162",
+      "b": "ja-conversation-st-000962",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "かしこまりすぎずに断りたい。「古いから」は言わないで",
+      "input_b": "年上の知り合いから「暑いのでご自愛ください」とメールをもらった。こちらも相手の体を気遣って締めたい。かしこまりすぎない一文で。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-01/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000162",
+          "original_record_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/B-rs-01/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000162",
+              "authored_hash": "af891b1ff9dda762d6e5edf00255a41e37cfe6f13c6efec980a327d213179802",
+              "topic": "植木鉢の譲渡",
+              "purpose": "距離を保った辞退",
+              "style": "柔らかい丁寧体",
+              "relationship": "近所の顔見知り",
+              "structure": "申し出の受領と品物の評価の分離",
+              "difficulty_basis": "複数の自然な断り文から理由の忠実性と距離感を同時に選ぶ。",
+              "author_self_check": "譲渡者の善意を保証せず声掛けへの礼に留める。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-07/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-000962",
+          "original_record_hash": "1106352e5e8bea60924ff119573127253884af19b0e88cb1dabc4a8e8f30aae8",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "1106352e5e8bea60924ff119573127253884af19b0e88cb1dabc4a8e8f30aae8",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-07/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-000962",
+              "authored_hash": "1106352e5e8bea60924ff119573127253884af19b0e88cb1dabc4a8e8f30aae8",
+              "topic": "気遣いメールへの結び",
+              "purpose": "対等な配慮を返す",
+              "style": "穏当な敬体",
+              "relationship": "年上の知り合い",
+              "structure": "儀礼的配慮の応答",
+              "difficulty_basis": "一文指定と関係が明示された低中難度。",
+              "author_self_check": "参考は一文。礼の復唱はユーザーの必須要求ではないので求めない。医療状態は追加しない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-b-64",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001406",
+      "authored_hash": "5f1307286552e49c0e0a3b26e5f8cb33b1ccf531f75935387adf07032fa970c9",
+      "topic": "開催を妨げない発言と積極的支持の議事録",
+      "purpose": "撤回済みの反対を戻さず支持の強さだけを訂正する",
+      "style": "会長への短い敬体",
+      "relationship": "自治会の話し合いの参加者",
+      "structure": "時間への反対→時間と料金更新→別予算→担当留保→非妨害の返事→支持の記録→訂正範囲→過去の反対と区別",
+      "difficulty_basis": "非妨害と積極支持の区別、訂正先、開催中止を求めない範囲は固定会話の終盤で全て解決済み。残る負荷は過去の反対を復活させず記録修正の二文へ整えること。長さや途中の更新そのものは加算しない。",
+      "author_self_check": "発言を訂正するのでなく記録の訂正を依頼する。全員の本心や会長の悪意は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001407",
+      "authored_hash": "bd802701660de9415776376644dc4943ac6870307695f0cd064f41f6e1b05fe9",
+      "topic": "同じ声で変わる私の引用主体",
+      "purpose": "文章の話者と朗読者の違いを入口で明示する",
+      "style": "音声案内の簡潔な敬体",
+      "relationship": "祖父の手紙を紹介する孫",
+      "structure": "手紙の私→冒頭の私→声は同じ→境界の案内→本文不変更",
+      "difficulty_basis": "発声者の同一性から一人称の指示対象まで同一にせず、引用の入口だけを作る。",
+      "author_self_check": "祖父の存命や録音日時は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001408",
+      "authored_hash": "89a80a899826b390ccb8bf4e1956647cade093916ff97fe7b4750cce759a6ee4",
+      "topic": "苦手な服を意識しなかった一時の変化",
+      "purpose": "小さな経験を達成義務や恒久的克服にしない",
+      "style": "穏やかな普通体",
+      "relationship": "変化の大きさを控えて話す人",
+      "structure": "苦手→一時忘却→克服ラベルの負担→今回だけの良さ",
+      "difficulty_basis": "本人が拒む大きな達成評価を押さえ、次の行動を条件にせず経験を受ける。",
+      "author_self_check": "服の具体的な種類や他者からの評価を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001409",
+      "authored_hash": "7084790bf8b5b467ae4df17d9a114079e00300575df7b6620ad1ea2ef7c75e5d",
+      "topic": "パズルの最終段階が床の探索になる",
+      "purpose": "未完成のままの小話を成功報告へ進めない",
+      "style": "軽い普通体",
+      "relationship": "遊びの小さな脱線を話す人",
+      "structure": "最後の一片→落下→床探索→現地調査の冗談",
+      "difficulty_basis": "ほぼ完成と完成済みを区別しながら、本人の冗談の範囲で返す。",
+      "author_self_check": "落ちた場所の詳細は推測しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001410",
+      "authored_hash": "2eb2bf2f5beb74ad8b87836d8cfcf7400d8b788f8d33927e57a1189c1737a697",
+      "topic": "全部読んでいないから既読数を決めない",
+      "purpose": "部分否定から残り一つという数の補完を避ける",
+      "style": "平易な説明",
+      "relationship": "範囲表現の問題を読む人",
+      "structure": "全否定の誤解→部分とゼロ→総数→四冊の飛躍→言える範囲",
+      "difficulty_basis": "否定がかかる範囲は会話で解決済みだが、既読数を最大近くへ勝手に限定しない説明を求める。",
+      "author_self_check": "一冊の途中までという状態も排除せず、読んだ量と完読冊数を不用意に同一にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001406",
+      "before_hash": "3c30beb6c531d2907da56d1be1e9294adcb6c74dc3b5e3390bb85afc13b97394",
+      "after_hash": "5f1307286552e49c0e0a3b26e5f8cb33b1ccf531f75935387adf07032fa970c9",
+      "reason": "著者自己点検。1396/1401のpeer指摘を別件にも当てはめて最終負荷を再読し69から60へ再判定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "18a77cd2c058ecd8a2105d2a67eab57453c1b89cff8024efde0481d665f02d17",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

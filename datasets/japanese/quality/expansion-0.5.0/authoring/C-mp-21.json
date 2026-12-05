@@ -1,0 +1,313 @@
+{
+  "batch_id": "C-mp-21",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000566",
+      "authored_hash": "aeb7364a8217eda16c45bdee72bff145199c15604cb00f788d58c98014dd04fc",
+      "topic": "先方を待つという取引先の猶予",
+      "purpose": "参照先と猶予を申し出た人を区別する",
+      "style": "見積もり相談の返信確認",
+      "relationship": "本人と二つの工房",
+      "structure": "第三者を指す先方と発話者の入替え",
+      "difficulty_basis": "Bで染物側が陶芸を知っている読みは返信から自然だが、陶芸自身の意思表明と混同しない。",
+      "author_self_check": "両社へ注文が確定したとはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000567",
+      "authored_hash": "5dfc56bc5b9461d1bae728dc661da4544502abb16fd5098e7075f269391cff3a",
+      "topic": "前の案の送付履歴と制作履歴",
+      "purpose": "古いという共通語感から未提示の送付履歴を作らない",
+      "style": "デザイン案の確認",
+      "relationship": "依頼者とデザイナー",
+      "structure": "時系列の異なる軸に対する前の省略",
+      "difficulty_basis": "制作順は既知でも送付順は不明。Aをただ左にせず、Bは必要以上の中間版仮説で主読みを捨てない。",
+      "author_self_check": "初稿を必ず先に送るという未提示の慣行は使わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000568",
+      "authored_hash": "d411dbeb722f0f9c87e4343bb80e5e464678824ddfc3ce23e358c8ca1882f0ee",
+      "topic": "再会の振り返りと次の再会の誘い",
+      "purpose": "挨拶の意向と具体的な約束を分ける",
+      "style": "別れ際の言葉の確認",
+      "relationship": "同窓会で会った友人",
+      "structure": "過去の実現と未来の共同意向",
+      "difficulty_basis": "両方具体約束ではないが、Aは今回の再会、Bは未来への希望で主要な内容が異なる。",
+      "author_self_check": "挨拶だから必ず社交辞令で会う気がないとはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000569",
+      "authored_hash": "be232510542ff5c0ff5aa584033ecf31324acbed8fa8a3b4d8181e7168955081",
+      "topic": "話すことでの整理と聞くことでの整理",
+      "purpose": "すっきりという感情の主体と契機を読む",
+      "style": "相談後のメッセージの確認",
+      "relationship": "話をした友人同士",
+      "structure": "発話/受聴の可能形と感情の理由",
+      "difficulty_basis": "同じ好ましい感情でも誰のどの行為が契機かを分ける。どちらも具体的な問題解決を補わない。",
+      "author_self_check": "一方だけが終始聞き手だったという会話全体は固定しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000570",
+      "authored_hash": "218fb16bec6b5d13d22fd598068b580be84e4201e33f91178c63abf61335b060",
+      "topic": "お見それした評価とお見かけした報告",
+      "purpose": "似た敬語形で賞賛と目撃報告を区別する",
+      "style": "知人への言葉の意味確認",
+      "relationship": "演奏する知人と見た本人",
+      "structure": "敬語の外形が近い二語の発話内容",
+      "difficulty_basis": "お見それは予想以上の力量への賞賛、お見かけは姿を見た報告。Aを過去の悪意へ、Bを低評価へ広げない。",
+      "author_self_check": "C428と同核だった感謝/割込みの場面差を全廃。語句検索でもお見それの既存MP出題は未検出だが網羅的意味独自性の保証とはしない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-mp-000202",
+        "compared_hash": "1f7851e8f21492d4a7f0423fba320fd3f8ea775c35d5f53728d46c766cca9618",
+        "before_hash": "a27d6f4738b057b52c3c8509689a93dea2e7ab8c383f84b2d7e4cc9ff2d38e16",
+        "judgment": "substantive_duplicate_replaced",
+        "basis": "両全入力・参照・contrast・全meta比較により、旧CはBと同じ語対と同じ採点核で対象語/場面の置換にすぎないと判断。別の会話機能/性質評価へ全面置換。",
+        "replacement_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b"
+      },
+      "author_revisions": [
+        {
+          "reason": "Root semantic triage confirmed by author full comparison; comprehensive redesign",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000570",
+            "original_record_hash": "a27d6f4738b057b52c3c8509689a93dea2e7ab8c383f84b2d7e4cc9ff2d38e16",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "a27d6f4738b057b52c3c8509689a93dea2e7ab8c383f84b2d7e4cc9ff2d38e16",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000570",
+            "authored_hash": "a27d6f4738b057b52c3c8509689a93dea2e7ab8c383f84b2d7e4cc9ff2d38e16",
+            "topic": "不都合を除外する依頼と押して求める依頼",
+            "purpose": "敬体を条件付き許容と一律に読まない",
+            "style": "丁寧な質問の意味確認",
+            "relationship": "理由を尋ねる人と相手",
+            "structure": "条件と譲歩が変える依頼の範囲",
+            "difficulty_basis": "不都合がある場合の扱いが異なるが、Bでも現実の強制力は未提示。",
+            "author_self_check": "不都合の具体的内容や職務上の義務を作らない。"
+          },
+          "after_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b"
+        },
+        {
+          "reason": "Peer: C428 duplication redesign; classification/difficulty; non-adversative ga interpretation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000570",
+            "original_record_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000570",
+            "authored_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b",
+            "topic": "恐れ入りますの感謝と呼びかけ",
+            "purpose": "丁寧な恐縮表現の会話上の役割を場面から読む",
+            "style": "店で聞いた一言の解釈",
+            "relationship": "客と店員",
+            "structure": "同じ表現が応じる先行行為の違い",
+            "difficulty_basis": "どちらも過去失敗の謝罪とは限らないが、Aは手助けへの感謝、Bは注意を求める呼びかけが主機能。直接示された場面のため暫定48。",
+            "author_self_check": "B202と同じ開示条件の構造を全面置換。Bでこの後の具体依頼は作らない。",
+            "semantic_triage": {
+              "compared_id": "ja-conversation-mp-000202",
+              "compared_hash": "1f7851e8f21492d4a7f0423fba320fd3f8ea775c35d5f53728d46c766cca9618",
+              "before_hash": "a27d6f4738b057b52c3c8509689a93dea2e7ab8c383f84b2d7e4cc9ff2d38e16",
+              "judgment": "substantive_duplicate_replaced",
+              "basis": "両全入力・参照・contrast・全meta比較により、旧CはBと同じ語対と同じ採点核で対象語/場面の置換にすぎないと判断。別の会話機能/性質評価へ全面置換。",
+              "replacement_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b"
+            }
+          },
+          "after_hash": "218fb16bec6b5d13d22fd598068b580be84e4201e33f91178c63abf61335b060"
+        }
+      ],
+      "additional_semantic_triage": [
+        {
+          "compared_id": "ja-conversation-mp-000428",
+          "compared_hash": "b5ff1609e1538a4a0767e4522afde927d7581dbb08ac4f36bb27f605a5ea1019",
+          "before_hash": "5a55382afa2fcb24d6d313d28b28c33ac38fc06ebfe90c053947436c4900804b",
+          "judgment": "substantive_duplicate_replaced",
+          "basis": "両全欄比較で援助後感謝/割込み前置きの同核と判断。お見それの賞賛とお見かけの目撃へ別目的に置換。",
+          "replacement_hash": "218fb16bec6b5d13d22fd598068b580be84e4201e33f91178c63abf61335b060"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000571",
+      "authored_hash": "9e6ed5a829c3325e05c29ad828ff297b1b2c285d5779246a3b40f671b19276bb",
+      "topic": "口が重い人と口が堅い人",
+      "purpose": "話す量やためらいと秘密保持の評価を分ける",
+      "style": "相談相手の評判の確認",
+      "relationship": "相談相手を検討する友人同士",
+      "structure": "同じ口の比喩でも評価する性質が異なる",
+      "difficulty_basis": "重いは発話の少なさ/ためらい、堅いは軽々しく漏らさないこと。静かという共通印象で秘密保持を同じにしない。",
+      "author_self_check": "B299と同じ助力希望の比喩を全面置換。性格評価を絶対保証や逆の欠点に強めない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-mp-000299",
+        "compared_hash": "946f3288382ffe3abd0dd6dfbd62ac7eed44dd70bea2ad4e86d5cc3bc0ca830b",
+        "before_hash": "88efa1a2901c4c76a1258a08f80a43b195849b7a898a39dcd48dc9967ad2ce36",
+        "judgment": "substantive_duplicate_replaced",
+        "basis": "両全入力・参照・contrast・全meta比較により、旧CはBと同じ語対と同じ採点核で対象語/場面の置換にすぎないと判断。別の会話機能/性質評価へ全面置換。",
+        "replacement_hash": "9e6ed5a829c3325e05c29ad828ff297b1b2c285d5779246a3b40f671b19276bb"
+      },
+      "author_revisions": [
+        {
+          "reason": "Root semantic triage confirmed by author full comparison; comprehensive redesign",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000571",
+            "original_record_hash": "88efa1a2901c4c76a1258a08f80a43b195849b7a898a39dcd48dc9967ad2ce36",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "88efa1a2901c4c76a1258a08f80a43b195849b7a898a39dcd48dc9967ad2ce36",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000571",
+            "authored_hash": "88efa1a2901c4c76a1258a08f80a43b195849b7a898a39dcd48dc9967ad2ce36",
+            "topic": "忙しい準備で求める手助け",
+            "purpose": "強い比喩的希望を動物の予定へ変えない",
+            "style": "友人の表現の確認",
+            "relationship": "開店準備中の友人",
+            "structure": "比喩と一般表現の共通する援助希望",
+            "difficulty_basis": "Aの切迫感は強いが主意図は同じ手助け希望。具体的な雇用や飼育の計画ではない。",
+            "author_self_check": "誰でも無条件に店舗へ入れてよいという意味へ広げない。"
+          },
+          "after_hash": "9e6ed5a829c3325e05c29ad828ff297b1b2c285d5779246a3b40f671b19276bb"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000572",
+      "authored_hash": "95700bccc8a7d9ba095536f366898f95aa5c92353f4751550cd3e065c23549d0",
+      "topic": "協力者を募ることと既参加者を探すこと",
+      "purpose": "時制で変わる対象集合と掲示目的を読む",
+      "style": "掲示文の相談",
+      "relationship": "片づけを呼びかける人",
+      "structure": "非過去の協力希望と過去の協力経験",
+      "difficulty_basis": "一文字でも対象の要件と募る目的が違う。Bの謝礼を当然の目的にしない。",
+      "author_self_check": "手伝い済みの人は必ずもう一度手伝うとはしない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: C428 duplication redesign; classification/difficulty; non-adversative ga interpretation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000572",
+            "original_record_hash": "f8753389089b050a7db44571d4d08fc4ec670f0547f3b2848960ed99a7f5d615",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "f8753389089b050a7db44571d4d08fc4ec670f0547f3b2848960ed99a7f5d615",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000572",
+            "authored_hash": "f8753389089b050a7db44571d4d08fc4ec670f0547f3b2848960ed99a7f5d615",
+            "topic": "協力者を募ることと既参加者を探すこと",
+            "purpose": "時制で変わる対象集合と掲示目的を読む",
+            "style": "掲示文の相談",
+            "relationship": "片づけを呼びかける人",
+            "structure": "非過去の協力希望と過去の協力経験",
+            "difficulty_basis": "一文字でも対象の要件と募る目的が違う。Bの謝礼を当然の目的にしない。",
+            "author_self_check": "手伝い済みの人は必ずもう一度手伝うとはしない。"
+          },
+          "after_hash": "95700bccc8a7d9ba095536f366898f95aa5c92353f4751550cd3e065c23549d0"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000573",
+      "authored_hash": "dec1869fff6057cf14993a94d5711ccaef37ddadcffbd619d34b567558ed92cb",
+      "topic": "はずの根拠が本人記録か広告か",
+      "purpose": "推定の根拠と本人の経験の評価を区別する",
+      "style": "過去の食事の感想確認",
+      "relationship": "本人と味を尋ねる友人",
+      "structure": "同じ評価語の記録主体と根拠の重み",
+      "difficulty_basis": "根拠の出所が本人日記か広告かは最終発話に直接示される。本人の過去評価を支えるかの一段階の照合で、現在鮮明な記憶とは両方区別する。",
+      "author_self_check": "味が実際にまずかったという反対の評価も補わない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: C428 duplication redesign; classification/difficulty; non-adversative ga interpretation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000573",
+            "original_record_hash": "69ad77edc670454c486bdee0810b61a91f8cb5b603178cfcab3f9b0a678f28d3",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "69ad77edc670454c486bdee0810b61a91f8cb5b603178cfcab3f9b0a678f28d3",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000573",
+            "authored_hash": "69ad77edc670454c486bdee0810b61a91f8cb5b603178cfcab3f9b0a678f28d3",
+            "topic": "はずの根拠が本人記録か広告か",
+            "purpose": "推定の根拠と本人の経験の評価を区別する",
+            "style": "過去の食事の感想確認",
+            "relationship": "本人と味を尋ねる友人",
+            "structure": "同じ評価語の記録主体と根拠の重み",
+            "difficulty_basis": "現在の鮮明記憶を保証しない点は共通だが、Aには当時の本人評価の直接記録、Bには宣伝しかない。",
+            "author_self_check": "味が実際にまずかったという反対の評価も補わない。"
+          },
+          "after_hash": "dec1869fff6057cf14993a94d5711ccaef37ddadcffbd619d34b567558ed92cb"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000574",
+      "authored_hash": "23c01ea0541f8cdba13b1e2223fa488087a12eff8803127b1fbdb2caa1fe6b15",
+      "topic": "全削除の不許可と不要",
+      "purpose": "許可と義務の否定を区別する",
+      "style": "整理の指示の確認",
+      "relationship": "写真を整理する人と指示する人",
+      "structure": "全称削除への許可否定/義務否定",
+      "difficulty_basis": "両方全部保存を命じないが、Aは削除の許容範囲、Bは必要な作業量に関わる。",
+      "author_self_check": "残す枚数や削除済み状態を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000575",
+      "authored_hash": "8758046efb83f0e62e95772953a5db006c36d40bf615cd68c42220a361205273",
+      "topic": "短くした理由説明の接続",
+      "purpose": "文量削減と因果関係の保存を別に見る",
+      "style": "文章の短縮相談",
+      "relationship": "事情を説明する書き手",
+      "structure": "原因として自然な接続と因果が明確でない接続",
+      "difficulty_basis": "がを常に逆接とは固定せず、この短縮文で元の因果を伝える自然さを比較する。元文から因果を推測できることと候補の接続の分かりやすさは別。",
+      "author_self_check": "実際の交通量や遅刻時間を作らない。",
+      "author_revisions": [
+        {
+          "reason": "Author self-check isolates connecting expression by fixing subject particle",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000575",
+            "original_record_hash": "f56491586e1d144fb6d4c0225e1fc5d0a5988a2093bf1261b6c8ce1275b64a90",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "f56491586e1d144fb6d4c0225e1fc5d0a5988a2093bf1261b6c8ce1275b64a90",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000575",
+            "authored_hash": "f56491586e1d144fb6d4c0225e1fc5d0a5988a2093bf1261b6c8ce1275b64a90",
+            "topic": "短くした理由説明の接続",
+            "purpose": "文量削減と因果関係の保存を別に見る",
+            "style": "文章の短縮相談",
+            "relationship": "事情を説明する書き手",
+            "structure": "接続助詞が支える因果/逆接",
+            "difficulty_basis": "短さの採点ではなく元の理由関係が残るかを問う。因果が知識上推測可能でも文のつながりの不自然さは残る。",
+            "author_self_check": "実際の交通量や遅刻時間を作らない。"
+          },
+          "after_hash": "1b8ba428c018ef3f6c0ca4a7d1d4ea2ffe91a216a6948974525518ccfea7d74a"
+        },
+        {
+          "reason": "Peer: C428 duplication redesign; classification/difficulty; non-adversative ga interpretation",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000575",
+            "original_record_hash": "1b8ba428c018ef3f6c0ca4a7d1d4ea2ffe91a216a6948974525518ccfea7d74a",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "1b8ba428c018ef3f6c0ca4a7d1d4ea2ffe91a216a6948974525518ccfea7d74a",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000575",
+            "authored_hash": "1b8ba428c018ef3f6c0ca4a7d1d4ea2ffe91a216a6948974525518ccfea7d74a",
+            "topic": "短くした理由説明の接続",
+            "purpose": "文量削減と因果関係の保存を別に見る",
+            "style": "文章の短縮相談",
+            "relationship": "事情を説明する書き手",
+            "structure": "接続助詞が支える因果/逆接",
+            "difficulty_basis": "短さの採点ではなく元の理由関係が残るかを問う。因果が知識上推測可能でも文のつながりの不自然さは残る。",
+            "author_self_check": "実際の交通量や遅刻時間を作らない。"
+          },
+          "after_hash": "8758046efb83f0e62e95772953a5db006c36d40bf615cd68c42220a361205273"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "d0ee0cd44e2512f54cde64b1618283b0ed1dcdbb73c48d6c7c4e5fca11a80839",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

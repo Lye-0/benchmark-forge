@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-45",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000841",
+      "reviewed_hash": "642f9baff902b2d2f95ae106e2136dbb470acce6f9325dec58a4e1a1d9f51801",
+      "judgment": "accept",
+      "basis": "修正後の全17発言・参考・全条件・metadataを再読。最終userに条件と承諾の扱いが明示済みである点をbasisに限定し55へ再評価。空き日を合意とせず、未送信二時案を変更通知にせず新しい三時提案として短く確認する参考は維持され、指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000842",
+      "reviewed_hash": "aa56086d32d9562a2818253903fa7c096b160bbd87016bc7ff0dc6bf91cbd88e",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全条件・metadataを実読。編めたらという願望だけで制作依頼と断定せず、後続の参照本の質問と本人が選んだ回答範囲へ絞る。題名は別送なので創作せず、代行や継続指導も約束しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000843",
+      "reviewed_hash": "3c399f487e30ff14384a7e4bf24220cf557f3151a726a98993083b8ceecff85c",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全条件・metadataを実読。眺めただけで落ち着いた時間を、隠れた進歩や完成という成果へ置き換えない。励ますための作業実施や技量上昇を作らず、本人の指定した非評価的な受け取りを保つ。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000844",
+      "reviewed_hash": "d90992dfa726fd1a1ce402bb61901294ecae3ec1818fd43070951f9b875f7e39",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全条件・metadataを実読。冷たさが持ち手にも及ぶ驚きを観客参加の比喩で受け、実会場や怪我、温度数値を作らない。食べようとした段階を完食へ進めない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000845",
+      "reviewed_hash": "54cb7d70494946caf26f43fceb749699052163f5f61b21433a7ad0e6f2cad253",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全条件・metadataを実読。長く立った観察と近づいた理由の伝聞を二文に分け、感動の初期推測を捨てる。近づく原因を長時間滞在すべての原因に広げず、無感動への逆の断定もしない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000841",
+      "reviewed_hash": "f254851888e92c2e95af448ebf5944cfe5e79e9b6d4139ff1b6ef81bdb0a1c3b",
+      "judgment": "revise",
+      "basis": "全17発言・参考・全条件・metadataを実読。候補日と全員承諾の区別、旧二時案の未送信は参考で適切に保持。ただ最後のuserが火曜/自宅/三時の確認と未承諾まで明示し、固定assistantも新提案と解決済みなので71の最終負荷は再検討が必要。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "最後のuserが新提案の三要素と合意未確定の扱いを全て明示し、直前assistantも未送信二時を変更扱いしないと解決済み。71の根拠が最終短文生成に比して高め。",
+          "suggestion": "本文を増やさず最終生成負荷として再評価する。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "334ce9082dbc4aa67a64691143cabe190808a4075523770bce137afcf556b5d1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

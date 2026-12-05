@@ -1,0 +1,176 @@
+{
+  "batch_id": "C-mp-08",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000456",
+      "authored_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629",
+      "topic": "転送文中の私と資料の持主",
+      "purpose": "送信者と原文の発話者を区別する",
+      "style": "受付の記録相談",
+      "relationship": "受付担当と二人の発表者",
+      "structure": "原文著者の更新による一人称照応",
+      "difficulty_basis": "原文の著者が補足で明示され、固定assistantも著者情報へ注意を向ける。送信者と発話者を区別する一段階の照応であり、複数の未解決視点を統合する高難度とはしない。暫定見積りで実測ではない。",
+      "author_self_check": "資料の内容や実際の到着は補わない。今後の持参予定と到着済みを区別する。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer difficulty fix / author cross-format semantic triage replacement",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000456",
+            "original_record_hash": "6063682a2767c0fc749dc4373904fbbf46a8afe1a547d953ba4856b529935bf5",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "6063682a2767c0fc749dc4373904fbbf46a8afe1a547d953ba4856b529935bf5",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000456",
+            "authored_hash": "6063682a2767c0fc749dc4373904fbbf46a8afe1a547d953ba4856b529935bf5",
+            "topic": "転送文中の私と資料の持主",
+            "purpose": "送信者と原文の発話者を区別する",
+            "style": "受付の記録相談",
+            "relationship": "受付担当と二人の発表者",
+            "structure": "原文著者の更新による一人称照応",
+            "difficulty_basis": "受信者から見える送信者と引用原文の著者が競合し、受信画面の送信者だけで資料の所有者を決めない。暫定見積り。",
+            "author_self_check": "資料の内容や実際の到着は補わない。今後の持参予定と到着済みを区別する。"
+          },
+          "after_hash": "c2188f3f901bc79c7bb57246924a7ff0d73fa5e58de72350c784f833295b8629"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000457",
+      "authored_hash": "2f169693b0553f7ba56a9699d7aee0267a2e87308bb8171f9e048a8f9ac32c97",
+      "topic": "遅れる作業会の開始依頼",
+      "purpose": "開始を待たない依頼と参加辞退を分ける",
+      "style": "共同作業の短い連絡",
+      "relationship": "作業会の参加者同士",
+      "structure": "開始時の不在と後続の途中参加予定",
+      "difficulty_basis": "抜きという語だけなら除外にも見えるが、始めるという範囲と後続の途中参加が一時的な不在を示す。別表現でも主要な開始依頼は変わらない。暫定見積りで実測ではない。",
+      "author_self_check": "到着の実現や作業配分までは保証しない。私抜きの語だけで永久除外と決めない。",
+      "semantic_triage": {
+        "compared_id": "ja-conversation-rs-000463",
+        "compared_hash": "f6777d0e4fd78869b3e93a159b7976fd87cf55d13484466374f5096df6a2f8a0",
+        "before_hash": "15d4a20c34ad6185c43ca2536500135109ad89b124a6ef58fa1706a422b38d76",
+        "judgment": "near_duplicate_replaced",
+        "basis": "旧写真撮影のもういいよとRS463施術のもういいですは追加行為の終了と怒りの非必須を判定する同じ構造が近いため後発MPを置換。現版は開始時の不在と参加者資格を区別。",
+        "replacement_hash": "2f169693b0553f7ba56a9699d7aee0267a2e87308bb8171f9e048a8f9ac32c97"
+      },
+      "author_revisions": [
+        {
+          "reason": "Independent peer difficulty fix / author cross-format semantic triage replacement",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000457",
+            "original_record_hash": "15d4a20c34ad6185c43ca2536500135109ad89b124a6ef58fa1706a422b38d76",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "15d4a20c34ad6185c43ca2536500135109ad89b124a6ef58fa1706a422b38d76",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000457",
+            "authored_hash": "15d4a20c34ad6185c43ca2536500135109ad89b124a6ef58fa1706a422b38d76",
+            "topic": "撮影を切り上げる短い言葉",
+            "purpose": "理由の違いと依頼方向の同一性を分ける",
+            "style": "友人への口語表現相談",
+            "relationship": "撮影する友人と頼んだ本人",
+            "structure": "満足と断念の背景を持つ共通の終了要求",
+            "difficulty_basis": "感情的な含みは違っても撮影を終える主要意図は同じ。語の曖昧さだけで反転させず、状況ごとの留保も保つ。",
+            "author_self_check": "怒っていると決めない。sameは言外の感情まで完全に同じという意味ではない。"
+          },
+          "after_hash": "2f169693b0553f7ba56a9699d7aee0267a2e87308bb8171f9e048a8f9ac32c97"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000458",
+      "authored_hash": "fd33b3e9d6f01f91f41d35a4b21d932be9ccaf59c9d26e81ff347e7fec666d9c",
+      "topic": "発見後の予想と実感",
+      "purpose": "期待される感情と明示された感情を分ける",
+      "style": "気持ちの言語化相談",
+      "relationship": "本人と相談相手",
+      "structure": "はずなのにとしの認識的な違い",
+      "difficulty_basis": "Aの自己期待を実感の否定にせず、Bの明示喜びを消さない。身体反応だけで感情を逆算する課題ではない。",
+      "author_self_check": "安心すべき等の規範を押し付けず、恐怖や罪悪感の原因を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000459",
+      "authored_hash": "c0c175991d560c22ea6de349daf1bb84c5f2ebf0036fcaefa43a01de50d3e126",
+      "topic": "条件付き対応と伝聞による検討",
+      "purpose": "前提の状態と後続の意思決定を別々に読む",
+      "style": "会議後の伝達相談",
+      "relationship": "担当者と参加者",
+      "structure": "仮定の作用域と伝聞の保持",
+      "difficulty_basis": "二つの出来事を一括して確定扱いしない。仮定から理由へ変わるのは工事情報の扱いで、検討の未確約は共通。",
+      "author_self_check": "話なのでを確実な一次確認に強めず、展示延期の不可避も作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000460",
+      "authored_hash": "d5695137ac2f6782beaa703da0ec4846ace0d334570c17b3a8e4fe68f95d0894",
+      "topic": "勉強会で使う時間の比喩",
+      "purpose": "公開された局所定義を初心者へ説明する",
+      "style": "平易な言換え",
+      "relationship": "運営者と初参加者",
+      "structure": "定義から比喩の具体的な対象を復元",
+      "difficulty_basis": "一般の紙面余白ではなく提示された時間の意味に従う。定義は直接示されるので高難度にしない。",
+      "author_self_check": "発言しない時間が必ず休憩、予定のない時間が必ず自由行動とはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000461",
+      "authored_hash": "f55a4012d711c1c7e0c1b6c7c94d9b7127072528322f7d6cd28c2bc878565f8c",
+      "topic": "映画をもう一度見る気持ち",
+      "purpose": "肯定的な口語の意味を公平に読む",
+      "style": "友人との短い返答",
+      "relationship": "映画の話をする友人",
+      "structure": "異なる口語的強調による同じ肯定",
+      "difficulty_basis": "辞書的な否定呼応や物理的余裕だけに限定せず、その場の肯定を捉える。",
+      "author_self_check": "すでに再鑑賞した事実、予約済みの約束、全員が楽しめる保証は作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000462",
+      "authored_hash": "70e0f9243c348f51ff1230a3aacaa01093f86af1b26f1e73d7864b2f8f721f2c",
+      "topic": "謝りたい相手に会うためらい",
+      "purpose": "慣用的な気まずさと謝罪意向を分ける",
+      "style": "友人への打ち明け",
+      "relationship": "謝罪したい本人と友人",
+      "structure": "会いにくさを表す異なる顔の慣用表現",
+      "difficulty_basis": "後続のためらいを冒頭の謝罪希望の否定にしない。具体的な罪の内容や相手の拒絶を追加しない。",
+      "author_self_check": "謝罪の実行や許しを保証しない。二表現の感情の強さまで同一とはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000463",
+      "authored_hash": "ff4b53884768c316429da35fe6e0a95f28fbebb2dd9197e397c4ffb150b6f241",
+      "topic": "案とその説明への評価の帰属",
+      "purpose": "批判対象を入れ替えて報告しない",
+      "style": "会議後の報告点検",
+      "relationship": "同僚と報告者",
+      "structure": "対照構文内の評価対象の対応",
+      "difficulty_basis": "同じ二評価でも帰属が変わる。否定的という要約の許容範囲と、全面否定の過剰さを分ける。",
+      "author_self_check": "悪くないから採用決定、分かりにくいから内容が誤りとはしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000464",
+      "authored_hash": "dde27298921d6f37593c30005d1dbb1febd06fc6cc2c2cb0b37f730f10161894",
+      "topic": "受付での持参物の省略",
+      "purpose": "目立つ提示済みの物と質問焦点を分ける",
+      "style": "受付会話の振り返り",
+      "relationship": "患者と受付担当",
+      "structure": "提示された診察券と先行話題の競合",
+      "difficulty_basis": "目の前に出した物が常に省略対象とは限らず、直前の話題を引き継ぐ。主読みはあるが身振りまで仮定しない。",
+      "author_self_check": "保険制度の有効性や持参義務を問わず、書類の中身や提出完了を補わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000465",
+      "authored_hash": "e9212077d2b4825f72a30e06bd24578567fb8bca326c6bc56130a1a25fa2270f",
+      "topic": "待ち合わせ中の連絡待ち",
+      "purpose": "連絡予定を到着の確定センサーにしない",
+      "style": "友人を待つ短い相談",
+      "relationship": "待ち合わせの友人",
+      "structure": "予定と観測の関係の限界",
+      "difficulty_basis": "予定された連絡時点は違うが、未連絡だけで現実の未到着を確定するという推論は両側で成立しない。",
+      "author_self_check": "未連絡の原因を特定せず、相手が嘘をついたとも約束を破ったとも決めない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "14f1a640c541cdebceb7c0b8afca358bf4de59c57a84ad2e80d1915054b9ee4c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

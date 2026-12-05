@@ -1,0 +1,83 @@
+{
+  "batch_id": "C-mt-a-58",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000906",
+      "authored_hash": "98d1441fce47394df50db538f37bda157ee1eb933b28bec4f32070ce41fa9064",
+      "topic": "家族用字幕で残す口調と直す表記",
+      "purpose": "全面標準語化せず本人が選んだ範囲だけ調整する",
+      "style": "祖父の口調を残す一行",
+      "relationship": "家族の音声へ字幕を付ける人",
+      "structure": "字幕方針→指示語の表記→前問で意味確定→所有留保→後半保持→一行",
+      "difficulty_basis": "最終userが冒頭をそれはへ変更して後半を残す形をほぼ全文明示済み。残る負荷は引用主体を変えず、その一行だけを出す表記整形として評価する。",
+      "author_self_check": "音声ファイルの実聴取は要求せず、文字で公開された発話を用いる。出身地域は決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000907",
+      "authored_hash": "fd9393f5f20607931f5fb40b88efb82f71a28cb666d87cdaff7d4eb8d3da66c1",
+      "topic": "来られるへの返答で訪問先の視点を移す",
+      "purpose": "相手の家を自分の家へ取り違えず時刻を確認する",
+      "style": "友人への短い普通体",
+      "relationship": "訪問を誘われた本人",
+      "structure": "相手の来る→本人の行く→訪問範囲→時刻未定→不要な送迎除外→返事",
+      "difficulty_basis": "行く/来るの基準点と、訪問可否の確定/時刻の未定を分ける。",
+      "author_self_check": "夕方という範囲は本人が提示済み。移動方法や実際の送信は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000908",
+      "authored_hash": "8cd9053d56651801aff6b96dfc04760a71f9c785650729988343befe66c1afcc",
+      "topic": "写真の存在を本人の記憶の証明にしない",
+      "purpose": "記録の存在と発話者の記憶を分離して反論する",
+      "style": "友人への短い説明",
+      "relationship": "インタビューの読みを相談する人",
+      "structure": "未記憶→出来事不在の誤解→質問の範囲→写真の存在→嘘の推論→写真内容未知→反論",
+      "difficulty_basis": "記憶の対象を質問の範囲に保ち、外部記録の存在から内心の記憶や嘘を断定しない。終盤で区別は説明済み。",
+      "author_self_check": "写真の実見や人物照合を求めない。記憶がある可能性もない可能性も一律には決めない。"
+    },
+    {
+      "id": "ja-conversation-mt-000909",
+      "authored_hash": "da8c5aabd9c18447213ed6d05c98e62a8f27549e408ddc0643821e6587ca96bb",
+      "topic": "二十分の動画が秒だったという体感",
+      "purpose": "誇張した短さを時刻の事実や故障へしない",
+      "style": "軽い普通体",
+      "relationship": "動画の感想を共有する相手",
+      "structure": "実時間と体感→意味確認→時計故障ではない冗談",
+      "difficulty_basis": "秒を字義通りにせず、公開された実時間と体感の区別を保つ。",
+      "author_self_check": "面白さの具体理由やジャンルは追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000910",
+      "authored_hash": "afd91fd60938dc254fc4231893040f4d5136b01d97ca07f69189d83ab6553dd8",
+      "topic": "未貼付ラベルの位置だけを変更する",
+      "purpose": "計画の変更を作業済みの修正へ進めない",
+      "style": "弟への簡潔な普通体",
+      "relationship": "箱を共同で作る本人",
+      "structure": "外側の案→内側へ自己判断→文面確定→未貼付→位置連絡",
+      "difficulty_basis": "ふたの内側への変更と未貼付という段階は直前assistantまでに解決済み。最終は弟への一文へ整える負荷で、変更を発見する推論を加算しない。",
+      "author_self_check": "相手が飾る時の好みは本人の判断理由であり、相手の確定した好みと評価しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000906",
+      "before_hash": "c5e0455df206077c7bc6dbe1e8a818a7c049935c9f1566920bc4ac2b5df79a14",
+      "after_hash": "98d1441fce47394df50db538f37bda157ee1eb933b28bec4f32070ce41fa9064",
+      "reason": "独立peer指摘を確認：最終userが冒頭をそれはへ変更して後半を残す形をほぼ全文明示済み。残る負荷は引用主体を変えず、その一行だけを出す表記整形として評価する。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000910",
+      "before_hash": "e7e7ce31bedc4fa037503c5396a6d8519cda86d5884aa877683c85df76f763d9",
+      "after_hash": "afd91fd60938dc254fc4231893040f4d5136b01d97ca07f69189d83ab6553dd8",
+      "reason": "独立peer指摘を確認：ふたの内側への変更と未貼付という段階は直前assistantまでに解決済み。最終は弟への一文へ整える負荷で、変更を発見する推論を加算しない。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "c6116717bf618b78998e65c52dcd3ab80ef7febe9ac1efc744909cb81366b0f0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,103 @@
+{
+  "batch_id": "C-rs-a-tail-01",
+  "author": "audit_st_a",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current inputs/options/scores/explanations and all current authoring metadata independently read. Not an empirical or surface gate.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000661",
+      "reviewed_hash": "66e729d79a41fd11f9b26a4a24bb21a90d60b5fa5ffeca15656defd199cd85a9",
+      "judgment": "accept",
+      "basis": "全公開欄/全得点理由/current meta全文実読。新劇場のお披露目という語の対象を保持するB/Dが妥当で、劇団の過去活動と両立。Aは旧劇場初出演へ定義を拡大.25、Cは劇団初舞台を必要化し中心の問いに反転回答0。全候補は用語説明で同じ行為。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000662",
+      "reviewed_hash": "3f4a09a21d9eccb14d8c5d1c5f5983326ab1f9e26b53a2542b64f8714c68cef8",
+      "judgment": "accept",
+      "basis": "全公開欄/全得点理由/current meta全文実読。既に本人が語義を理解しているため、人物/理由未知への直接回答Aと不在らしく振舞う意味も添えるCとも満点が妥当。Bは会いたくない特定動機を確定.25、Dは実際不在へ語義を反転0。確認の追加を唯一正解にしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000663",
+      "reviewed_hash": "6506e221b4f070a728c102ea77dca48e9196313c139f60a93c76b7bb399abc5e",
+      "judgment": "accept",
+      "basis": "追加surface-design reader指摘への作者修正後、全公開入力/四候補/全採点理由/current metaを独立全文fresh再読。Aは引受けへの礼を残し、未提示の発言をさせた因果を除いて完璧さの約束という一貫した過剰応答へ自然化。礼と配慮の部分価値.5と気楽さを失う不足を区別。B/D自然な練習の受諾は満点、C異議を封じる.25。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000663",
+          "reviewed_hash": "dd672fe1b58ec99295129ab8e76d6a5d3d624512aa2a639738e3311c980a4414",
+          "judgment": "accept",
+          "basis": "全公開欄/全得点理由/current meta全文実読。礼と気軽な練習/相手の不明点を伝える自由を両立するB/Dを支持。Aは礼と配慮を保つ一方絶対の約束で気楽さを失い.5、Cは文句を封じ本人が避けたい雑さへ.25。全候補が礼付き返答で、失敗しない保証を適切さの条件にしない。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after root fresh surface-design review; root follow-up still required"
+    },
+    {
+      "id": "ja-conversation-rs-000664",
+      "reviewed_hash": "07a968566835a187c818bee7f6de30cd47999747199e807528daa5939838cc7e",
+      "judgment": "accept",
+      "basis": "追加surface-design reader指摘への作者修正後、全公開入力/四候補/全採点理由/current metaを独立全文fresh再読。旧Cの自然な内面拍手の成立読みを排除した採点は撤回履歴を保持。新Cは内面も静まる穏やかな鑑賞となり、盛大な内心の拍手という中心の創作条件を満たさない.25。Aの客席が立つ比喩を満点のまま維持し、逐語一致や誇張自体は減点しない。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000664",
+          "reviewed_hash": "4ab788e453396bc4119890a52de6eb6d43c84f7f8a653349a4f87d4b7fc531be",
+          "judgment": "revise",
+          "basis": "全公開欄/全得点理由/current meta全文実読。Dは無音の内面の盛大な拍手に適合。Aの胸の中の満員の客席が立つ描写も、スタンディングオベーションという自然な創作的含意を持つ。拍手の逐語使用を要求して.75にするのは依頼にない狭い基準。Aも1を提案。B外的手たたき.25、C内面の拍手自体を飲む.5は保持情報に対応。",
+          "issues": [
+            {
+              "fields": [
+                "evaluation.option_scores.a",
+                "evaluation.correct_option_ids",
+                "evaluation.option_explanations.a",
+                "authoring.author_self_check"
+              ],
+              "proposal": "Aを1、正答A/D。内面のスタンディングオベーションという自然な創作的別表現を認め、拍手の逐語使用を必須にしない理由へ。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000664",
+          "reviewed_hash": "756075d9eb6f7f9148a44826414374a023a4250551a35e74f85779ecafe947d5",
+          "judgment": "accept",
+          "basis": "修正版の全入力/四候補/全点数理由/current meta全文再読。Aの無音の内面の満員客席が立つ見立てを、拍手の語の一致で排除せず自然な創作として1にした修正を支持。Dの直接的比喩も1、B/Cの外的行為/内面反応抑制との区別を保つ。",
+          "issues": []
+        }
+      ],
+      "additional_review_stage": "owner revision after root fresh surface-design review; root follow-up still required"
+    },
+    {
+      "id": "ja-conversation-rs-000665",
+      "reviewed_hash": "5d6a686146f1e9b7c12ba0c512e8d366a8102bd83dd8a189a698aa9083576baa",
+      "judgment": "accept",
+      "basis": "修正版の全入力/四候補/全点数理由/current meta全文再読。Bの寂しさが和らぐ読みは公開の逆接に基づく弱い共感として1が妥当。Cの直接受容も1とし、Aの負の焦点/対策への転換やDの十分との評価固定とは区別される。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000665",
+          "reviewed_hash": "c9911823f1cfa27c7d684a459a0f33b1b873389d1641437dc503264eedec999f",
+          "judgment": "revise",
+          "basis": "全公開欄/全得点理由/current meta全文実読。Cは声から参加の実感を受ける自然な返事。Bも全然映ってなくて/でも/自分もちゃんといたという公開の逆接から、寂しさが少し和らぐという弱い共感的補完は自然で、主要な肯定的意味を保つ。.5は明示感情だけを許す隠れ基準となるためBも1を提案。Aは寂しさへ戻して対策を中心化.25、Dはもう気にしなくてよいと評価を閉じる.5は別の問題として区別。",
+          "issues": [
+            {
+              "fields": [
+                "evaluation.option_scores.b",
+                "evaluation.correct_option_ids",
+                "evaluation.option_explanations.b",
+                "authoring.difficulty_basis"
+              ],
+              "proposal": "Bを1、正答B/C。公開の逆接に沿う弱い共感的補完を適切な別応答として許容する理由に更新。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "8810545992f8a2a38fac00d0957bc9176ce112a1552a441e73316d3d0692b746",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

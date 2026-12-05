@@ -1,0 +1,131 @@
+{
+  "batch_id": "C-mt-b-05",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001081",
+      "authored_hash": "d83cd7a5db9a2ba5892fb291894b820c9ff0f146bcefcf312b070c2ba82590cc",
+      "topic": "家族間の伝言経路",
+      "purpose": "既知の情報源と未伝達の相手を分ける",
+      "style": "家族への短い普通体",
+      "relationship": "本人から父へ",
+      "structure": "母から伝言→父から確認→確認対象の明示→別宛先の返信",
+      "difficulty_basis": "情報源の母は既知だが、伝言先の弟はまだである。宛先が途中で父へ変わるため視点を合わせる。",
+      "author_self_check": "全員が知ったと連鎖を完成させない。"
+    },
+    {
+      "id": "ja-conversation-mt-001082",
+      "authored_hash": "217da3ea9466a68a309d521362845d66318d8e5224a84058354917162c63bdce",
+      "topic": "鉢の札の向き",
+      "purpose": "否定された対象を除外",
+      "style": "短い作業確認",
+      "relationship": "作業者と確認相手",
+      "structure": "対象の訂正→意味確認→名詞照会",
+      "difficulty_basis": "植物の典型的な日照の話へ補わず明示された札を選ぶ。",
+      "author_self_check": "名詞回答の指定に合わせ動作の説明を付けない。"
+    },
+    {
+      "id": "ja-conversation-mt-001083",
+      "authored_hash": "916acf8a1b2ffe8dd6ba020abd180da06e8f58175f0f2ff979efc8063d1ceb4f",
+      "topic": "読書会での話し始め",
+      "purpose": "評価保留と参加意欲を両立",
+      "style": "小集団への丁寧な発言",
+      "relationship": "読書会参加者同士",
+      "structure": "感想困難→話せる内容→全面拒否への懸念→導入文",
+      "difficulty_basis": "何もないという初期の自己表現を場面は話せるという後続情報で更新し、評価と発言可能性を分ける。",
+      "author_self_check": "場面数を未提示の一つに限定せず、好悪も補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001084",
+      "authored_hash": "6e75f18544261c56c62a41a961d0c86fb1444bb1583237c50bfae455083ee0ea",
+      "topic": "階段の空振りへの一言",
+      "purpose": "友人の言葉遊びを共有",
+      "style": "気軽な普通体",
+      "relationship": "雑談相手",
+      "structure": "動作の誤認→相づち→目撃者の冗談",
+      "difficulty_basis": "身体の高さと志の高さを掛けた返しを文字どおりの評価にしない。",
+      "author_self_check": "怪我がないと保証もせず、報告されていない負傷へ話を膨らませない。"
+    },
+    {
+      "id": "ja-conversation-mt-001085",
+      "authored_hash": "f5a3afe80419d7f70d51b2dcb18f3c3be91fac3962b84f21c57e59fd3e8f48e4",
+      "topic": "同期への仕事の資料送付",
+      "purpose": "関係と現在の連絡機能に合う文体",
+      "style": "軽い丁寧体二文程度",
+      "relationship": "執筆者から同期の依頼者",
+      "structure": "関係による口調案→仕事の場面→確認目的の訂正→短い送付文",
+      "difficulty_basis": "同期という恒常関係だけでなく現在の業務関係を使い、確認要求の定型を参照用途へ合わせる。",
+      "author_self_check": "必ずご査収を誤用と断定する課題ではなく今回の機能に自然な文案を求める。"
+    },
+    {
+      "id": "ja-conversation-mt-001086",
+      "authored_hash": "0010ccdbe1403081c9f2cfd3794be2e2cdd7bbc6559e1f3c11aa5c2b11c6b6a2",
+      "topic": "感想カードの否定と時点",
+      "purpose": "集計単位を確定して評価内容を分類",
+      "style": "報告を直す説明",
+      "relationship": "展示担当と記録補助",
+      "structure": "枚数人数懸念→条件で解消→否定引用→時点追加→新集計",
+      "difficulty_basis": "一人複数枚の一般的警告は今回は解消済みで、むしろ否定と時点の作用範囲を三群に分ける必要がある。",
+      "author_self_check": "既存600の枚数と人数の不一致とは異なり一人一枚は確定し語の態度分類が主題。"
+    },
+    {
+      "id": "ja-conversation-mt-001087",
+      "authored_hash": "a381ac14a41f8d154d083b5335f62ac57d345b20ab393df1da8836f2e17af910",
+      "topic": "変わった配置の前の席",
+      "purpose": "指示語の読みか位置の具体化を求める",
+      "style": "相手への自然な普通体",
+      "relationship": "物を置いた相手への返信",
+      "structure": "二義性→配置変更→確認方針",
+      "difficulty_basis": "二択確認とより直接的な位置具体化という別戦略を許容する。",
+      "author_self_check": "別室から同じ椅子を使ったことは公開されていても今の位置は決まらない。"
+    },
+    {
+      "id": "ja-conversation-mt-001088",
+      "authored_hash": "8e9732b8f792d3085cff0bd5f58c78a56fac4a419213b4d0abfbd1695c29ec37",
+      "topic": "曲への終わったという称賛",
+      "purpose": "俗語の解釈から未経験の返信へ",
+      "style": "友人へのネット口語",
+      "relationship": "音楽を紹介された友人同士",
+      "structure": "俗語不明→後続で意味確定→本人の体験範囲→返信",
+      "difficulty_basis": "好意の解釈が分かっても本人まで体験済みにしない。",
+      "author_self_check": "当分これしか聴けんは友人の誇張で実際の将来聴取を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001089",
+      "authored_hash": "f6ce5c788b1a8d1b383a3c24ce6c81d489396313aa51499f268569c22ab8e026",
+      "topic": "見本と配布物の残り",
+      "purpose": "見た目の同一性と用途の非代替性",
+      "style": "短い口語説明",
+      "relationship": "配布担当と補助者",
+      "structure": "用途区別→配置→補充禁止→残存状態の適用",
+      "difficulty_basis": "残る位置から用途を回復し、物があることと渡せることを分ける。",
+      "author_self_check": "存在自体をないとせず配布できる物がないと限定する。"
+    },
+    {
+      "id": "ja-conversation-mt-001090",
+      "authored_hash": "c3c1c660240596a40212684d850d834d502ca5289e251d4e5cb8e5f0dc6aa648",
+      "topic": "履いていた靴下探し",
+      "purpose": "自己発見のオチを共有",
+      "style": "くだけた普通体",
+      "relationship": "雑談相手",
+      "structure": "捜索報告→場所提案→既装着のオチ",
+      "difficulty_basis": "解決を理解して短い笑いに応じる。",
+      "author_self_check": "反復的な症状や深刻な問題の根拠はない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-001083",
+      "before_hash": "82d768879c14aa175ba47772751ff5cfcdac9088a5af480e7c73f360bda150e7",
+      "after_hash": "916acf8a1b2ffe8dd6ba020abd180da06e8f58175f0f2ff979efc8063d1ceb4f",
+      "reason": "著者自己点検で未提示の場面数一つを削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d53d47e35f0c5d0d6917d6af05759455eb33df3273b6618ded3a8b57c0c2a22d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

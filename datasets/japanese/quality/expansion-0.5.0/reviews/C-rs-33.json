@@ -1,0 +1,62 @@
+{
+  "batch_id": "C-rs-33",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public fields, scores, explanations and current metadata independently read. No empirical or surface-gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000621",
+      "reviewed_hash": "73f10c16165980890a769b50e77366732e1c4cffc6f6127fc03e703353fb8ad5",
+      "judgment": "accept",
+      "basis": "Cは各日人数の積算を説明し、重複参加の実在は仮定しない。A片日のみ/B実人数/D両日のみは計数対象を変更し.25。全候補同じ人数説明で33妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000622",
+      "reviewed_hash": "9d83f66e593efa9c65c6df3e6948ddbd4567ee3f5ef6da85e3b8ceaeddfab902",
+      "judgment": "accept",
+      "basis": "B/Dの候補追加は自然な同義説明。A順番/C他案断念の条件は列挙にないので.25。選言の反復が直接支援する37を支持し、決定済みとはしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000623",
+      "reviewed_hash": "687ed35e2d101900bddb10559c6a20b27a0f2e8e176970942db753b19bc4280b",
+      "judgment": "accept",
+      "basis": "修正後全公開欄・全候補得点理由・current metaを全文再読。更新後の西口を復元するcontext_understanding/reference分類が中心能力に一致。A/D同等の自然な確認、B/C旧案内維持と巡回追加の主誤り.25は引続き妥当。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000623",
+          "reviewed_hash": "d2e0df0553eff74c172d6e88b7e29cc59249bf2a90dd2f3a64778f3ca9d1f702",
+          "judgment": "revise",
+          "basis": "A/Dは最新西口の自然な念押しで両満点。B旧場所継続/C巡回創作は中心内容の誤り.25。主要能力は丁寧さでなく変更後情報の保持なのでcategoryをcontext_understanding、subcategoryをreferenceへ変更推奨。",
+          "issues": [
+            {
+              "field": "category_id/subcategory_id",
+              "proposed_value": "context_understanding/reference",
+              "basis": "評価の中心は旧案内から更新した集合場所の復元。丁寧さによる候補差はない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000624",
+      "reviewed_hash": "60436a9d027983899ddfffeae1130447f340af32e52c26d69d9e66a92fadb53d",
+      "judgment": "accept",
+      "basis": "Cは現場で対応を選ぶ方針を保ち、完全無準備や無責任とはしない。A固定計画/B中止/D他人委任は異なる方針.25。四候補同じ進め方説明、34支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000625",
+      "reviewed_hash": "b2dcf045dc1f3889cb4215381b43e9b7e342357d43ae45822fe55a2a3e758f7f",
+      "judgment": "accept",
+      "basis": "置換後全文を初読。A同日往復は日帰りの基本語義を簡潔に保つ。B一泊/C昼出発で宿泊未定/D複数日滞在は時間範囲を変え.25。旧小満足受容から別の目的となり、24の基礎語義説明として適合。作者比較履歴は独立比較の代用とはしていない。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "14babb75c7c9ce4b948e501700193efd4bea73a210d4cf42d0513473b62fe62e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

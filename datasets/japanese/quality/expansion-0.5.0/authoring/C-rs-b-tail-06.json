@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-b-tail-06",
+  "kind": "response_selection",
+  "author": "audit_st_b RS tail",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000731",
+      "authored_hash": "12ef925e75546d7cb8a453627182d23180188426d9cf9a13385cb59708829bc6",
+      "topic": "親子席の総数上限と同伴人数",
+      "purpose": "二つの規定の片方だけで可否を決めない",
+      "style": "案内文の適用相談",
+      "relationship": "催しへ予約する人",
+      "structure": "総席数は満たすが同伴人数を超える組合せ",
+      "difficulty_basis": "二規定が明示された44。簡単な数量適用であり難度を条件数だけで上げない。",
+      "author_self_check": "親子席/子ども一人につきの事前入力一致なし。この催し固有規定を使うのでprovided_knowledge。全候補は規定からの可否説明で、Cだけ質問や助言を付けない。 peerが旧Dは誤規則の内部でも結論が合わない不自然さを指摘。大人一人に子ども一人までという主客逆転の誤規則に一貫した可の判断へ自然化した。"
+    },
+    {
+      "id": "ja-conversation-rs-000732",
+      "authored_hash": "22691660044b56feb2ff71130c437856d961e4efd193d4e93dfd6b2ed5d352cd",
+      "topic": "断る選択ができたことへの驚き",
+      "purpose": "相手の反応より自分の選択へ向く焦点を受ける",
+      "style": "自分でも意外な報告",
+      "relationship": "頼まれごとを断った人",
+      "structure": "外的反応の安心から自己選択の驚きへ焦点移動",
+      "difficulty_basis": "主焦点が本人から明示された35。成功を人生全般の成長保証にしない。",
+      "author_self_check": "断る方を選べた/断ったら分かった等を入力検索し同場面なし。A反映とD任意の傾聴は自然な別方針。Bは話題の一致だけで独立した正答部分とはせず、本人が優先外へ置いた相手の反応を最大の喜びへ逆転する中心誤りとして.25。旧.5判断はrevision履歴に保持。"
+    },
+    {
+      "id": "ja-conversation-rs-000733",
+      "authored_hash": "e97adfe21194177f0dd3379029864a8d4360a2ad7b6516c2b24a560e8972c804",
+      "topic": "即応できる便利さと即応圧力",
+      "purpose": "諸刃の剣の両面性を量的均等や全面否定にしない",
+      "style": "先輩の評価を確かめる会話",
+      "relationship": "仕組みの使い方を話す人同士",
+      "structure": "同じ特性が利益と負担に作用する",
+      "difficulty_basis": "本人が具体的両面を述べる40。技術の善悪一般を論じる必要はない。",
+      "author_self_check": "諸刃の事前入力一致なし。先輩だけから職場に限定しない。全候補が評価の説明で、Bの比喩理解とDの量的強化の差を個別に配点する。"
+    },
+    {
+      "id": "ja-conversation-rs-000734",
+      "authored_hash": "7eb3b464326a4faf8a34db30ec27eb1459ab9d184e9ef26a55c439762ed6ae75",
+      "topic": "夜に起きている小さい店としての自販機",
+      "purpose": "光への見立てを人の実在や買物の発生へ変えない",
+      "style": "夜道の印象を共有する短文",
+      "relationship": "風景を見た人と聞き手",
+      "structure": "無人でも明かりがあるという像",
+      "difficulty_basis": "本人の比喩に沿う23。機械の仕様や深夜の危険を論じない。",
+      "author_self_check": "自販機/起きている等の入力検索に同場面なし。A/Dは見立てと情景への感覚という別方針。比喩の顔や居場所を字義の新事実として罰せず、B/Cの観測の反転を区別する。"
+    },
+    {
+      "id": "ja-conversation-rs-000735",
+      "authored_hash": "7714fcbe95e0156fd271e11b190e8359bbd7ad88df12421d37cb02d0e32aec13",
+      "topic": "後から最後と分かった店への訪問",
+      "purpose": "当時知らなかった日常の帰り際への回想を受ける",
+      "style": "静かな近況の共有",
+      "relationship": "閉店を後から知った客",
+      "structure": "出来事の当時認識と後知識のずれ",
+      "difficulty_basis": "主な回想の対象を本人が示す39。知らずにいたことを選択としない。",
+      "author_self_check": "最後だと知ら/閉店の事前検索に同じ入力なし。Bの反映とDの傾聴をともに許容し、感傷的な長さを要求しない。Cは閉店という話題だけ一致しても、本人が優先外へ置いた最終日の後悔を最大とする主焦点の反転なので.25。旧判断はrevision履歴に保持。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "dfc276d1712aae5f8482f2f1f34307fd86e7498f385b332add07c369a1b29f36",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

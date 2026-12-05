@@ -1,0 +1,72 @@
+{
+  "source_evidence": "reviews/C-final5000-cross-st-b-pair-72.json",
+  "source_evidence_hash": "8a945fbe2ce7a834da4a261ae7d14fdeb8e7d88bf32c54e27cac9d4cd1abfbe2",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "pair_index": 72,
+    "snapshot": {
+      "index": 72,
+      "score": 0.135,
+      "a": "ja-conversation-rs-000596",
+      "b": "ja-conversation-st-001048",
+      "kind_a": "response_selection",
+      "kind_b": "single_turn",
+      "input_a": "「雨が降った」と言うのと、どこが違う感じ?",
+      "input_b": "文章で「ので」と「のに」を入れ替えたら、事実は同じでも感じが違った。例として「雨が降ったので、出かけなかった」と「雨が降ったのに、出かけなかった」で教えて。"
+    },
+    "sides": [
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-28/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-rs-000596",
+          "original_record_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-rs-28/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-rs-000596",
+              "authored_hash": "464fb30117f874075aa4542b1c9610f293145370e3eae55502eadbab41083976",
+              "topic": "雨が降る出来事と雨に降られる本人の視点",
+              "purpose": "出来事を受ける側からの表現の違いを説明する",
+              "style": "友人の言い方の比較説明",
+              "relationship": "外出から戻った友人について話す人",
+              "structure": "天候の出来事とその影響を受ける本人側の視点",
+              "difficulty_basis": "受け身表現の視点の違いを説明する43。雨に遭った主旨は明瞭だが、どれほど困ったかや中止行動まで補わない。",
+              "author_self_check": "全候補同じ言い方の説明。衣服が濡れた程度や被害の具体物を創作せず、迷惑の強さを必須にしない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      },
+      {
+        "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-10/draft.jsonl",
+        "record": {
+          "problem_id": "ja-conversation-st-001048",
+          "original_record_hash": "ca8eedba732adbac66039a23eb832caf76f2b5e16bfda9f41be71b283486e5e2",
+          "historical_payload_omitted": true
+        },
+        "current_hash": "ca8eedba732adbac66039a23eb832caf76f2b5e16bfda9f41be71b283486e5e2",
+        "authoring": [
+          {
+            "source": "/workspace/benchmark-forge-authoring-0.5.0/batches/C-st-a-10/authoring.json",
+            "metadata": {
+              "id": "ja-conversation-st-001048",
+              "authored_hash": "ca8eedba732adbac66039a23eb832caf76f2b5e16bfda9f41be71b283486e5e2",
+              "topic": "のでとのにの接続",
+              "purpose": "事実と期待関係の違い",
+              "style": "文章学習の相談",
+              "relationship": "接続の働きを知りたい人",
+              "structure": "同じ命題を違う論理関係で結ぶ",
+              "difficulty_basis": "後者の期待が一般常識と逆になる点を例で説明する中程度。",
+              "author_self_check": "雨景色は仮の文脈で本人の実体験にしない。"
+            }
+          }
+        ],
+        "metadata_available": true
+      }
+    ]
+  }
+}

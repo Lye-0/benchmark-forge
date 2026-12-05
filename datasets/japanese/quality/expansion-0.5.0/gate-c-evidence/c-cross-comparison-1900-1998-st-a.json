@@ -1,0 +1,36 @@
+{
+  "source_evidence": "reviews/c-cross-comparison-1900-1998-st-a.json",
+  "source_evidence_hash": "5900c9bc50005fbddccb0da8b0112ec4c28ec4bb74b201bdefb94c6177e415bc",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "/root/audit_st_a",
+    "model": "GPT-6-astra (medium)",
+    "scope": "両組の現行全公開欄および全現行authoring metadataを実読比較。",
+    "comparisons": [
+      {
+        "ids": [
+          "ja-conversation-st-001900",
+          "ja-conversation-mp-000487"
+        ],
+        "hashes": {
+          "ja-conversation-st-001900": "b86ab2cc74b90483fbba52709f34d9499f710c4fb442b5f734e02987a710a072",
+          "ja-conversation-mp-000487": "8cac74184aaa0bbecbdd71afb3261e540da9d4619df352330fb09984075395ed"
+        },
+        "judgment": "retain_distinct",
+        "basis": "MP487は玄関でします/しましたを入場/退出に対応させる時制の最小対比。ST1900は帰る場面が既知で、邪魔の字義を挨拶の配慮と区別し子どもへ平易に説明する操作。時制解決を繰り返す課題ではない。"
+      },
+      {
+        "ids": [
+          "ja-conversation-st-001998",
+          "ja-conversation-mt-001445"
+        ],
+        "hashes": {
+          "ja-conversation-st-001998": "a71f743fc3f3122aaa3f1918c1d30076d0a2e9e8d9f333075b448f13275750fb",
+          "ja-conversation-mt-001445": "eee5351437bb80845c8dd633d8554e49b87f284a33b46a6981ee3b2c40a72643"
+        },
+        "judgment": "retain_distinct",
+        "basis": "MT1445は理解済みの内容を記録するために同じ説明を丁寧に再依頼する文案。ST1998は一度で頭に入らない相手の反復へのためらいを受け、未知の過去回答を再現せず継続を許容する応答。説明粒度変更も任意に許され、保持すべき動機と出力行為が異なる。"
+      }
+    ]
+  }
+}

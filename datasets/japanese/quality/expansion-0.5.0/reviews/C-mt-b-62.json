@@ -1,0 +1,58 @@
+{
+  "batch_id": "C-mt-b-62",
+  "reviewer": "audit_mt (independent AI reviewer)",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Actual full reading of all five histories, all references, criteria, provenance and authoring metadata.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001396",
+      "reviewed_hash": "52f42910fb3554e374883ac7088bb9e4516baf20770a6ad4ac8fe01719737769",
+      "judgment": "accept",
+      "basis": "49への修正後を全17発言・参考・条件・metadataで再読。最終userの明示内容を友人向けの短い返事にする負荷として、途中の含意推論を加算しないbasisへ更新された。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001397",
+      "reviewed_hash": "ae0c36c68cbc837872834bdd2330e714455a2b3529539c16e9557fddb571a82d",
+      "judgment": "accept",
+      "basis": "成立する反例を認めつつ最初の用例の成立まで撤回せず、同義性の一般化を用例の範囲へ狭める。伏せた二語や新しい用例を作らない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001398",
+      "reviewed_hash": "85e9cfbfd2cd8f6da46ee34bf470c9c271ce54b066590b94aba636e99b22ca6d",
+      "judgment": "accept",
+      "basis": "みかん一個を欲しいという後続で目的語を解決し、最初から皿との曖昧さがなかったとしない。全員の食べたい数へ広げず省略の説明にする。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001399",
+      "reviewed_hash": "36f33d505d4a91506e252a506d94448974631977fb86d65536c5954c791b0f50",
+      "judgment": "accept",
+      "basis": "本人だけの無言の読書会という比喩を受け、相互の感想交換や相手の喜びを未提示に足さない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001400",
+      "reviewed_hash": "2d1a5f3e8f788deb351993f1a4e573df1a7386071a75039c8d58e70913a578c2",
+      "judgment": "accept",
+      "basis": "植物の変化でなく撮影者が反対側へ動いた事実だけを記録し、鉢の回転や生育変化を補わない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001396",
+      "reviewed_hash": "837cc5cda770a9b62d84dd26dc8f9c3ff0767f82527a70b6c54f9a982886eaf2",
+      "judgment": "revise",
+      "basis": "17発言の準備相談と後続の会話希望を全て照合。参考内容は適切。ただ最終userが了承/お茶/ゆっくり話す楽しみを全て明示し、参考はほぼその再出力なので68の最終負荷を再検討したい。",
+      "issues": [
+        "最終userが参考の必要内容を全て明示済みで、残る負荷はほぼ自然な短い返事への整形です。途中の含意解釈を難度へ加算せずtarget_difficulty/basisを再検討願います。本文追加は不要です。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "bdab776de2259c83c38464051742e968455a220a4da38088e8f69fc69510ce5d",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

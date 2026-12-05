@@ -1,0 +1,113 @@
+{
+  "batch_id": "C-mp-33",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000676",
+      "authored_hash": "3d083aaeae59acb27c25c07095ff1ee8c389225351e381d01d657c6506a0ba7a",
+      "topic": "費用負担と一時的支払い",
+      "purpose": "精算の予定と精算相手を分ける",
+      "style": "共同制作の買い物の確認",
+      "relationship": "材料を使う本人と友人",
+      "structure": "負担者と一時的支払者",
+      "difficulty_basis": "両方自分の金を出す点だけで同一化せず、Bでも返済者の未特定を残す。",
+      "author_self_check": "金額や事前合意を追加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000677",
+      "authored_hash": "5c2a8ee5338687f67ff2a2cd67edf54f0b5e347a97e4ffa55655bd2aad0b1ae6",
+      "topic": "言葉の流通と説明の不整合",
+      "purpose": "文脈が慣用義を支える場合と矛盾を確認する場合を区別",
+      "style": "広報会議の発言の確認",
+      "relationship": "広報担当同士",
+      "structure": "安定した比喩義と矛盾する公開状況",
+      "difficulty_basis": "Bを正解に合わせて比喩の意味を反転せず、公開された不整合を確認する。",
+      "author_self_check": "Bの発言者が誤ったと一意に断定せず、未提示の別流通経路の可能性は確認対象に残す。"
+    },
+    {
+      "id": "ja-conversation-mp-000678",
+      "authored_hash": "2deb37fae20d47f99fbf21d962558a07789e9b936236fbd8b3399d25e76d3311",
+      "topic": "鵜呑みを避ける注意の言換え",
+      "purpose": "受容への慎重さを逆の断定へ変えない",
+      "style": "友人への言い方の確認",
+      "relationship": "噂を聞いた友人と本人",
+      "structure": "無批判受容の否定と虚偽判断の別",
+      "difficulty_basis": "慣用句を説明的表現にしても依頼の方向と留保は同じ。",
+      "author_self_check": "噂の真偽や情報源の信用度を作らない。"
+    },
+    {
+      "id": "ja-conversation-mp-000679",
+      "authored_hash": "51a4cf271ec7334f2d3696a14bafc350174ef2d3ac5ac99f0d20e620aa6d833a",
+      "topic": "見込み違いと意図的な虚偽",
+      "purpose": "言い換えに対して未提示の意図を加えない",
+      "style": "同僚への質問の推敲",
+      "relationship": "見積もりを話す同僚と本人",
+      "structure": "結果不一致と欺く意図の別",
+      "difficulty_basis": "質問自体が予想の失敗と意図的な嘘という適切な区別を提示しており、目算/予想という言換えの両方でその区別を直接確認する課題。",
+      "author_self_check": "計算ミスだったと原因を固定しない。",
+      "author_revisions": [
+        {
+          "reason": "Peer: question explicitly supplies core contrast; difficulty recalibration hypothesis",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000679",
+            "original_record_hash": "116fb577d2d7273e81253d0fb03af0873e3797abb34e92d90a735f8de0ae8a52",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "116fb577d2d7273e81253d0fb03af0873e3797abb34e92d90a735f8de0ae8a52",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000679",
+            "authored_hash": "116fb577d2d7273e81253d0fb03af0873e3797abb34e92d90a735f8de0ae8a52",
+            "topic": "見込み違いと意図的な虚偽",
+            "purpose": "言い換えに対して未提示の意図を加えない",
+            "style": "同僚への質問の推敲",
+            "relationship": "見積もりを話す同僚と本人",
+            "structure": "結果不一致と欺く意図の別",
+            "difficulty_basis": "目算も予想も結果との不一致を述べ、意図的虚偽の告白とはならない。",
+            "author_self_check": "計算ミスだったと原因を固定しない。"
+          },
+          "after_hash": "51a4cf271ec7334f2d3696a14bafc350174ef2d3ac5ac99f0d20e620aa6d833a"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000680",
+      "authored_hash": "a2264610b0e5b032fe1519347ca3063c6f623facb192edc2c0ac13ee0f6ba4d9",
+      "topic": "初使用と要領の知識",
+      "purpose": "初めて使うことを何も知らないことへ自動変換しない",
+      "style": "友人の料理の報告確認",
+      "relationship": "友人同士",
+      "structure": "初使用という共通事実と普段との要領の比較",
+      "difficulty_basis": "初使用という共通事実だけから不慣れを断定せず、本人が述べる普段との比較を読む。直接の比較語があり推論負荷は限定的。",
+      "author_self_check": "保存直後の自己点検で戸惑いの肯否という第二要因を除去。比較の同異だけを変え、感情や成否を推定しない。",
+      "author_revisions": [
+        {
+          "reason": "Author self-check: remove second emotional polarity contrast",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000680",
+            "original_record_hash": "0f3898273367e56e65ecbe293e06886e3847335dbeb30478d28552c424467eca",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "0f3898273367e56e65ecbe293e06886e3847335dbeb30478d28552c424467eca",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000680",
+            "authored_hash": "0f3898273367e56e65ecbe293e06886e3847335dbeb30478d28552c424467eca",
+            "topic": "初使用と要領の知識",
+            "purpose": "初めて使うことを何も知らないことへ自動変換しない",
+            "style": "友人の料理の報告確認",
+            "relationship": "友人同士",
+            "structure": "初使用という共通事実と実際の習熟感",
+            "difficulty_basis": "Aの普段との違いとBの知識を読む。Bが説明を受けた事実を断定せず可能例に留める。",
+            "author_self_check": "料理の成否や台所の所有者を補わない。"
+          },
+          "after_hash": "a2264610b0e5b032fe1519347ca3063c6f623facb192edc2c0ac13ee0f6ba4d9"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "27c6bd5e9329c1848ff13f183f7ec16e6b044f4f87193867c0c691831b018f24",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

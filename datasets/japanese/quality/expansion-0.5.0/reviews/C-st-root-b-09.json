@@ -1,0 +1,96 @@
+{
+  "batch_id": "C-st-root-b-09",
+  "author": "root (AI)",
+  "reviewer": "/root/audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "empirically_calibrated": 0,
+  "scope": "全5の全公開欄と全metadata実読。1945比較対象MT1394も全欄/meta実読。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-001941",
+      "reviewed_hash": "0a4c58569640d5fc1ace3be7e6a219beeaff9b0f41c1b2a7e072d87f3bcdf643",
+      "judgment": "accept",
+      "basis": "現行全欄/meta再読。可能性の制限と行為選択を主題とするタグへ修正。本人の反対しない選択を積極賛成にしない参考・43と整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001942",
+      "reviewed_hash": "5168e3c7d11dda85ee135e6b3690ec8c8714e09d13a89f758f758e182d31fbcf",
+      "judgment": "accept",
+      "basis": "便利という一面の評価を使用判断と分ける本人の気づきを受け、理由や不便と思う内心を補わない37の応答に適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001943",
+      "reviewed_hash": "9bf77a59d3893061debc7dafb3edb52dedc62ef292b5b39d2733514eb298187f",
+      "judgment": "accept",
+      "basis": "新書式の適用開始時期へ省略対象を戻し、今回全体の免除と広げない参考が適合。別文脈の許しを全面否定せず46に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001944",
+      "reviewed_hash": "21edb813de8653bad47d94f36a76552766d96238b0d7b4662940c209b5efcda2",
+      "judgment": "accept",
+      "basis": "現行全欄/meta再読。軽く受け流された反応へ限定され、打切りの事実追加が除かれた。希望を推測として受ける参考と大騒ぎを望まない範囲が整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-001945",
+      "reviewed_hash": "9007d1f8953e931dcd9c1303ccc416d943328197b0bcc12ca1905d99684b3675",
+      "judgment": "accept",
+      "basis": "MT1394全欄/meta比較。未依頼の資料共有を作る側で待機前提を補わない判断に対し、本件は店員の定型句を受け取る側の返礼。字義訂正を必須にせず丁寧な別返しを認めるため、目的が異なり21の参考が適合。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reviewer": "/root/audit_st_a",
+      "reviewer_model": "GPT-6-astra (medium)",
+      "reason": "指定修正版の全公開欄と全現行metadataを独立再読。",
+      "final_records": [
+        {
+          "id": "ja-conversation-st-001941",
+          "reviewed_hash": "24c5050225522301eecf122adbcdbe7126de0c6c86719bb3ae97c83bb737ae57",
+          "judgment": "revise",
+          "basis": "しないという選択とできないの制限を分ける内容・43は適合。ただ主な差は可能形と行為選択で、否定の作用域の差を扱わないためnegation_scopeタグは不適合。",
+          "issues": [
+            "negation_scopeを除去等。選択/可能性という形の違いで、否定範囲の差は主題ではない。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001942",
+          "reviewed_hash": "5168e3c7d11dda85ee135e6b3690ec8c8714e09d13a89f758f758e182d31fbcf",
+          "judgment": "accept",
+          "basis": "便利という一面の評価を使用判断と分ける本人の気づきを受け、理由や不便と思う内心を補わない37の応答に適合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001943",
+          "reviewed_hash": "9bf77a59d3893061debc7dafb3edb52dedc62ef292b5b39d2733514eb298187f",
+          "judgment": "accept",
+          "basis": "新書式の適用開始時期へ省略対象を戻し、今回全体の免除と広げない参考が適合。別文脈の許しを全面否定せず46に整合。",
+          "issues": []
+        },
+        {
+          "id": "ja-conversation-st-001944",
+          "reviewed_hash": "05af83e43d50f2c9b018b007f0c02d17d00c215b6395dab9146726f9e0eaa402",
+          "judgment": "revise",
+          "basis": "控えめな前置きを受容不要にしない感情応答の方針は適合。ただ参考とmetadataの聞かなくていいという打切りは、本文の流されたという低反応からやや強い行為を補うため最小修正を推奨。",
+          "issues": [
+            "参考の「聞かなくていいという打ち切りにされる」およびmetadata structure「聞かなくてよいと扱われる」を、軽く流された/十分受け止められなかったという入力の範囲へ。相手が会話を打ち切った事実は未提示。"
+          ]
+        },
+        {
+          "id": "ja-conversation-st-001945",
+          "reviewed_hash": "9007d1f8953e931dcd9c1303ccc416d943328197b0bcc12ca1905d99684b3675",
+          "judgment": "accept",
+          "basis": "MT1394全欄/meta比較。未依頼の資料共有を作る側で待機前提を補わない判断に対し、本件は店員の定型句を受け取る側の返礼。字義訂正を必須にせず丁寧な別返しを認めるため、目的が異なり21の参考が適合。",
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "18486da21ab2cb5d0c177e51563bc1c7cb55bb38908bdfa9b47f7a378ac959a8",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

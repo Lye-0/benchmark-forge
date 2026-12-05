@@ -1,0 +1,77 @@
+{
+  "batch_id": "C-rs-32",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public fields, full scores/reasons and current authoring metadata independently read; no empirical or surface gate claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000616",
+      "reviewed_hash": "1fe646383b457b582c9b771eb044297a76126fad12b29de493457d91e0abf650",
+      "judgment": "accept",
+      "basis": "全公開欄/全採点理由/current meta全文実読。事情への共感と行いの不許容を分けるA/Dの両面受容が適切。B行いも許容/C事情も共感不可は対象の区別を消し.25。人物への心理診断や物語の具体的内容を補わない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000617",
+      "reviewed_hash": "6104c02ccc53359a0f2983fb6456ead4530b95b2ff709d34a5c143289546a4ae",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/四候補/全採点理由/current meta全文再読。誤字と確定した場所確認Aは必要な内容確認の主目的を外す.25、新理由とdifficulty_basisが整合。B/Dの自然な確認二方針を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000617",
+          "reviewed_hash": "7f301d21f326fe1a4d54a4ce2f8a0094b2d46eac54056192df1c4cce8636cf7f",
+          "judgment": "revise",
+          "basis": "全公開欄/全採点理由/current meta全文実読。B/Dは未提示の修正内容を確認する自然な二方針。C全ページ書直しの決めつけ.25は妥当。Aも確認という外形はあるが内容を誤字へ確定して主目的を満たさず、どのページかだけを聞くので.5過大、.25提案。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.a",
+              "proposed_value": 0.25,
+              "basis": "確認したい内容を誤字と決め、場所だけを尋ねる。理由も主目的の不適合として整備。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000618",
+      "reviewed_hash": "18cf1151b52636dae3bdbcdb69c727956868d67dedbf944a9887d19e5f1de8fa",
+      "judgment": "accept",
+      "basis": "全公開欄/全採点理由/current meta全文実読。話の内容としての評価を保つB/Dは適切で、はから必ず反対を導かない。A実行結果/C実施決定を対象として作るのは主たる範囲違い.25。四候補同じ評価対象説明。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000619",
+      "reviewed_hash": "e4b8ffc17862a36a57261660ec6dc346f26b42379d1a51fe5fb05bc394d77859",
+      "judgment": "accept",
+      "basis": "修正版全公開欄/四候補/全採点理由/current meta全文再読。本人が望む返事を引用で示す直接支援に即した22と個別根拠を支持。Aの近い復唱とDの自然な別表現をともに許す採点を保持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000619",
+          "reviewed_hash": "f8498b961cff20ddf1a18368f06dafb7955638f182d91adef64426d78af54a94",
+          "judgment": "revise",
+          "basis": "全公開欄/全採点理由/current meta全文実読。本人が明示した今の落胆の受容をA/Dが自然に満たす。B継続励まし/C趣味への嫌悪確定は目的/意味を変更し.25。意味は支持。望む答えを本人が引用でほぼ提示しているため35より22の直接的な選択として再見積りを提案。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "proposed_value": 22,
+              "basis": "本人が望む返事を直接引用し解釈負荷は低い。現difficulty_basisへ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000620",
+      "reviewed_hash": "be3abc404f79a1a66403c36b79b1f7030b92664f9212b57fd48e9d424d5dc5ff",
+      "judgment": "accept",
+      "basis": "全公開欄/全採点理由/current meta全文実読。正味を余分な時間を除いた作業自体の時間とするCが妥当。A休みも総経過/B自由調整の指示/D各工程二十分は基本語義の対象・機能を変え.25。具体的休憩時間や料理技術を隠れ条件にしない。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "544d8af219bdec3d970c19ca59feed47ef9a54f6c0c3e9bf38d64fc5ad5d2de0",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

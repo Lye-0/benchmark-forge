@@ -1,0 +1,66 @@
+{
+  "batch_id": "C-mt-a-36",
+  "reviewer": "infra_10k (independent AI peer reviewer)",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium), explicitly configured by parent",
+  "human_reviewed": 0,
+  "scope": "All 5 current records: full public histories, every reference, all evaluation fields and authoring metadata including provisional difficulty read. No draft edits.",
+  "limitations": [
+    "No human review, real-model evaluation or empirical difficulty calibration.",
+    "No complete cross-corpus semantic-duplicate clearance."
+  ],
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-000796",
+      "reviewed_hash": "ef68184d7f44ead200c80b8241c0e0e66102e26fefc102f36d5cb5ebdb93e88f",
+      "judgment": "accept",
+      "basis": "修正後の全17発言・参考・全評価・metadataを再読。assistantが必ず中止を否定する意味でならと解釈範囲を明示し、metadataも否定範囲へ訂正された。最終の新題材の部分否定を一問、答えなしで出す参考も維持されている。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000797",
+      "reviewed_hash": "0bb4067e05a2300b05679a6dbd6dd2be704db8e2414c24f353a79d47c6ecca8d",
+      "judgment": "accept",
+      "basis": "全17発言・参考・全欄を実読。作者が夜の終わりを意図したことを伝達成功の証拠にせず、本文の一箇所を具体的に読者の像のつながりとして批評する参考が条件に合う。地理設定、改行変更、人生推測を避け、別箇所を挙げる妥当な批評も許容する。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000798",
+      "reviewed_hash": "439a419abd231a8457713a6a7212d43894ae0d84d6b24bad214e698efbf41b9f",
+      "judgment": "accept",
+      "basis": "全5発言と全欄を実読。返却済みの赤と洗濯機へ中身を移した青を更新し、未試着の白だけが中身ありという参照が正しい。洗濯機への投入を洗濯完了へ強めない条件も適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000799",
+      "reviewed_hash": "ab4634119ade5e150cf0220f384886bbe57f497057a1f400ae49f9de92b37ae8",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全欄を実読。弾ける箇所でも頁めくりで止まることから紙の動作だけを練習した比喩を受ける。演奏全体の未習得や達成を作らず、道具の購入助言へ広げない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-000800",
+      "reviewed_hash": "69ffccdf5c35a53f1a03de40d7243aa397c027d0093234eea6573a301dada74b",
+      "judgment": "accept",
+      "basis": "全9発言・参考・全欄を実読。会うこと確認済みの明日の持参予定と謝意を一文の普通体で表す参考は適切。本人の明示した返却予定なので約束の補完ではなく、まだ返していない時制も維持する。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-000796",
+      "reviewed_hash": "c9df13654ad1ed4c28a2b856499236c009b825f9272fc9e90cc9e66717556a55",
+      "judgment": "revise",
+      "basis": "全17発言・参考・全欄を実読。最終の新題材で一問、解答なしの出題は参考が満たす。ただし途中の逆という語へassistantが命題の否定を答え、metadataも逆命題と呼んでいるため、逆と否定を区別する限定が必要。",
+      "issues": [
+        {
+          "field": "input.messages[3] / authoring.structure",
+          "issue": "逆という質問へ命題の否定を答え、metadataが逆命題の誤りと呼んでいる。形式的な逆は前後の交換で、ここで扱う必ずの否定とは異なる。",
+          "suggestion": "assistantでここでは必ず中止を否定する意味なら等と範囲を明示し、metadataは否定範囲の誤り等へ変更する。最終出題は維持可。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "03c9f630524b52295f941e6b9aae4eb2bef8a2a2c317e401f72f675b12f3f023",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

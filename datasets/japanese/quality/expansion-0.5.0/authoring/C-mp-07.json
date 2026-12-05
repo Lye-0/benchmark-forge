@@ -1,0 +1,134 @@
+{
+  "batch_id": "C-mp-07",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000451",
+      "authored_hash": "1cd7bf72481938b436ea774264f697d447762596301521001665348ce23f1afa",
+      "topic": "条件付き引受けと転送された返答",
+      "purpose": "引用主体と条件成立をつないで後続の含意を読む",
+      "style": "担当調整の経緯相談",
+      "relationship": "連絡係と二人の候補者",
+      "structure": "引用された私と条件付き約束とそれならの照応",
+      "difficulty_basis": "最後の予定確保だけなら確約と別だが、前の約束と転送文の主体を統合するとAの引受け方向が強まる。Bで同じ強さにしない。暫定78で実測ではない。",
+      "author_self_check": "正式決定・実際の履行・ユーザー自身の引受けは追加しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000452",
+      "authored_hash": "d3561647b51098bfd9dd0a6d4c2f1bf74799d8bbd6ccea4ca3b9815be9c55c6e",
+      "topic": "相対的な箱の指定と知識差",
+      "purpose": "同じ行動の原因を話者と聞き手の認識から分ける",
+      "style": "小説の読み相談",
+      "relationship": "三人の登場人物と読者",
+      "structure": "実際の所在と共有されていない順序指示",
+      "difficulty_basis": "どちらも赤へ行くことは理解不足とは限らないが、Aは知識差による指示対象不一致、Bは発言内容の誤りが中心。移動の目撃と発話の相対語を統合する。暫定79、実測ではない。",
+      "author_self_check": "直人が別経路で移動を知った可能性は否定せず、公開された範囲での読みとして述べる。"
+    },
+    {
+      "id": "ja-conversation-mp-000453",
+      "authored_hash": "44c47e5209a8b293a9337fda5b965c7b394ebc6895cfae3d894b286679a4cc2c",
+      "topic": "自分の案の視点と先行態度",
+      "purpose": "もっともらしい背景から照応を固定しない",
+      "style": "議事録の読み相談",
+      "relationship": "部長と課長の案を記録する人",
+      "structure": "再帰的な自分と発話者の視点",
+      "difficulty_basis": "先行態度が変わっても主語に結びつく主読みを機械的に反転しない。立場からの推測と文法上の自然さを調整し、成立する別読みを排除しない。暫定76、実測ではない。",
+      "author_self_check": "課長に部長案を撤回する権限がない等の未提示の組織規則を使わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000454",
+      "authored_hash": "2193744cc1e59d982a68b811e7d5767084b64a40b892877409cc2724ececd0bc",
+      "topic": "退会相談での二者の立場",
+      "purpose": "含意と自分の決定を別々に記録",
+      "style": "関係者への説明相談",
+      "relationship": "退会を考える人と先輩",
+      "structure": "行為権限と個人希望と検討返答",
+      "difficulty_basis": "権利の否定は残留希望を消さず、賛否への返答なら反対寄りの間接的主読みも支える。本人の検討/残留決定と先輩の希望・強制権限を別々に扱う必要がある。暫定78、実測ではない。",
+      "author_self_check": "明言されていないことを隠れた不正解条件にしない。残留希望から自然な反対寄りの意向を認め、強い禁止や拒否権とは区別する。",
+      "author_revisions": [
+        {
+          "reason": "Independent early five-item review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000454",
+            "original_record_hash": "2a08812f66d3c048c8a50ef6a9fdb54c3e1d0d0a046ff292043b5a0e502dc6b7",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "2a08812f66d3c048c8a50ef6a9fdb54c3e1d0d0a046ff292043b5a0e502dc6b7",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000454",
+            "authored_hash": "2a08812f66d3c048c8a50ef6a9fdb54c3e1d0d0a046ff292043b5a0e502dc6b7",
+            "topic": "退会相談での二者の立場",
+            "purpose": "含意と自分の決定を別々に記録",
+            "style": "関係者への説明相談",
+            "relationship": "退会を考える人と先輩",
+            "structure": "行為権限と個人希望と検討返答",
+            "difficulty_basis": "三つの発話機能を分ける。Bの一部分が正しくなっても、先輩の立場まで確定扱いにしない。暫定78であり実測ではない。",
+            "author_self_check": "先輩の圧力や悪意を推測せず、退会の是非を助言しない。"
+          },
+          "after_hash": "2193744cc1e59d982a68b811e7d5767084b64a40b892877409cc2724ececd0bc"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000455",
+      "authored_hash": "b3d6acac621c975d268b0bea1120e7b7b2fbe631c8ad68474f4ed58398083339",
+      "topic": "同じ状態と原因の確認",
+      "purpose": "標本内の条件関係と現在の自己申告",
+      "style": "調査メモの解釈",
+      "relationship": "利用者と調査担当",
+      "structure": "量化の向きと時点の異なる新例",
+      "difficulty_basis": "標本内の条件関係と後続事例を区別するが、本人が未更新と明示し固定assistantも状態の照応を確認しているので推論支援が多い。過去の量化を現在へ一般化しない判断は必要。暫定65、実測ではない。",
+      "author_self_check": "調査記録の時点限定を両側で同じ文にし、量化の向きだけを変更。過去の記録を将来の仕様と扱わず故障原因を創作しない。",
+      "author_revisions": [
+        {
+          "reason": "Self-check before peer: hold the time-scope statement identical",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000455",
+            "original_record_hash": "9ed94f1ad93c0d589945b8df41104870b860fedc730957ab2e723063bdfd01b9",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "9ed94f1ad93c0d589945b8df41104870b860fedc730957ab2e723063bdfd01b9",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000455",
+            "authored_hash": "9ed94f1ad93c0d589945b8df41104870b860fedc730957ab2e723063bdfd01b9",
+            "topic": "同じ状態と原因の確認",
+            "purpose": "標本内の条件関係と現在の自己申告",
+            "style": "調査メモの解釈",
+            "relationship": "利用者と調査担当",
+            "structure": "量化の向きと時点の異なる新例",
+            "difficulty_basis": "Aは逆推論、Bは過去の標本の全称を後続事例へ一般化する誤りが競合するが、本人の未更新を上書きせず担当者の状態照応を読む。暫定77、実測ではない。",
+            "author_self_check": "調査メモを将来も必ず成立する仕様と扱わず、故障原因を創作しない。"
+          },
+          "after_hash": "7a30ff6f52217735474eacf5b7ddca4113743efb57b1d9af4b0ac16740befe3f"
+        },
+        {
+          "reason": "Independent early five-item review fixes",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000455",
+            "original_record_hash": "7a30ff6f52217735474eacf5b7ddca4113743efb57b1d9af4b0ac16740befe3f",
+            "historical_payload_omitted": true
+          },
+          "before_hash": "7a30ff6f52217735474eacf5b7ddca4113743efb57b1d9af4b0ac16740befe3f",
+          "before_authoring": {
+            "id": "ja-conversation-mp-000455",
+            "authored_hash": "7a30ff6f52217735474eacf5b7ddca4113743efb57b1d9af4b0ac16740befe3f",
+            "topic": "同じ状態と原因の確認",
+            "purpose": "標本内の条件関係と現在の自己申告",
+            "style": "調査メモの解釈",
+            "relationship": "利用者と調査担当",
+            "structure": "量化の向きと時点の異なる新例",
+            "difficulty_basis": "Aは逆推論、Bは過去の標本の全称を後続事例へ一般化する誤りが競合するが、本人の未更新を上書きせず担当者の状態照応を読む。暫定77、実測ではない。",
+            "author_self_check": "調査記録の時点限定を両側で同じ文にし、量化の向きだけを変更。過去の記録を将来の仕様と扱わず故障原因を創作しない。"
+          },
+          "after_hash": "b3d6acac621c975d268b0bea1120e7b7b2fbe631c8ad68474f4ed58398083339"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "1c56748334beb8e9014ee1768b7c600b6edd7ef33d69e8a1a81d60a4e8c8bedc",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

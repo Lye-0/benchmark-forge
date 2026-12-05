@@ -1,0 +1,1551 @@
+{
+  "batch_id": "C-rs-14",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000516",
+      "authored_hash": "4d1bb696dda1fe0705f431cd445e1f46bfede4a28dc1f5d0fedee5b3fe39ad55",
+      "topic": "元気が少ない日の温かい夕食",
+      "purpose": "手元の食事で負担と希望を両立",
+      "style": "日常の選択相談",
+      "relationship": "家事をする本人",
+      "structure": "既存の料理と追加作業の選択",
+      "difficulty_basis": "調理の専門知識より公開された食材と炊飯状態を使う低難度。好みや栄養目標を足さない。",
+      "author_self_check": "温め時間や器具の可否は未提示なので具体化しない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000516",
+            "original_record_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000516",
+            "authored_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+            "topic": "元気が少ない日の温かい夕食",
+            "purpose": "手元の食事で負担と希望を両立",
+            "style": "日常の選択相談",
+            "relationship": "家事をする本人",
+            "structure": "既存の料理と追加作業の選択",
+            "difficulty_basis": "調理の専門知識より公開された食材と炊飯状態を使う低難度。好みや栄養目標を足さない。",
+            "author_self_check": "温め時間や器具の可否は未提示なので具体化しない。"
+          },
+          "before_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+          "after_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+          "reason": "温めとパンの組合せを挙げれば炊飯省略の説明は繰返しでなくてもよい。短いAにも温かさと手間の両希望を保ち、長いDの選択肢提示も同等に認める。"
+        },
+        {
+          "reason": "fixed85 second-pass round17: 全候補を食事案の提案に統一。正答の温める操作は温かい食事のため必要で保持し、誤答は食材状態の取り違えと手間優先で温かさを落とす案へ絞る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000516",
+            "original_record_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000516",
+            "authored_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+            "topic": "元気が少ない日の温かい夕食",
+            "purpose": "手元の食事で負担と希望を両立",
+            "style": "日常の選択相談",
+            "relationship": "家事をする本人",
+            "structure": "既存の料理と追加作業の選択",
+            "difficulty_basis": "調理の専門知識より公開された食材と炊飯状態を使う低難度。好みや栄養目標を足さない。",
+            "author_self_check": "温め時間や器具の可否は未提示なので具体化しない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000516",
+                  "original_record_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000516",
+                  "authored_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+                  "topic": "元気が少ない日の温かい夕食",
+                  "purpose": "手元の食事で負担と希望を両立",
+                  "style": "日常の選択相談",
+                  "relationship": "家事をする本人",
+                  "structure": "既存の料理と追加作業の選択",
+                  "difficulty_basis": "調理の専門知識より公開された食材と炊飯状態を使う低難度。好みや栄養目標を足さない。",
+                  "author_self_check": "温め時間や器具の可否は未提示なので具体化しない。"
+                },
+                "before_hash": "4d35676b84fa9dcbcee861d8df9036c652e9f5cbc50294fc7e2b15ab3ee2c4cd",
+                "after_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+                "reason": "温めとパンの組合せを挙げれば炊飯省略の説明は繰返しでなくてもよい。短いAにも温かさと手間の両希望を保ち、長いDの選択肢提示も同等に認める。"
+              }
+            ]
+          },
+          "before_hash": "cd2d3be36cd198669d518d8a8557dd417e8259a3eb4a531ae3dad2e7cce15221",
+          "after_hash": "4d1bb696dda1fe0705f431cd445e1f46bfede4a28dc1f5d0fedee5b3fe39ad55"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000517",
+      "authored_hash": "fb4ad91bbb1c2b9ea6285ac24af796b78fd06dc38c09ce51028e324cd7663c1a",
+      "topic": "資料の読書依頼と報告不要",
+      "purpose": "不要の対象を報告に限定して一文にする",
+      "style": "参加案内の推敲",
+      "relationship": "主催者と参加者",
+      "structure": "行為とその報告の義務の別",
+      "difficulty_basis": "元の二条件を一文に保つ直接的課題。二文の忠実内容は明確な形式不足として.5にする。",
+      "author_self_check": "資料の長さや未読者の参加禁止を足さない。"
+    },
+    {
+      "id": "ja-conversation-rs-000518",
+      "authored_hash": "3e49459d681f86a49f61c490f1f9d2843e65a3ccd260c162d60abc0faa33fa78",
+      "topic": "整理券と戻った列の立ち位置",
+      "purpose": "順番を決める基準と物理位置を分ける",
+      "style": "受付の状況確認",
+      "relationship": "来場者と係",
+      "structure": "離席後の見かけの順序と保持された基準",
+      "difficulty_basis": "整理番号による呼出規則が公開されており、列の物理的位置との区別を直接適用する問題。離席が番号の放棄を意味する規則は示されていない。",
+      "author_self_check": "係が必ずミスなく呼ぶ保証はしない。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000518",
+            "original_record_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000518",
+            "authored_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+            "topic": "整理券と戻った列の立ち位置",
+            "purpose": "順番を決める基準と物理位置を分ける",
+            "style": "受付の状況確認",
+            "relationship": "来場者と係",
+            "structure": "離席後の見かけの順序と保持された基準",
+            "difficulty_basis": "一度離れた履歴と後番号の前方位置が誤解を誘うが、係の明示条件が主根拠になる。",
+            "author_self_check": "係が必ずミスなく呼ぶ保証はしない。"
+          },
+          "before_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+          "after_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+          "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+        },
+        {
+          "reason": "fixed85 second-pass round17: 全候補を案内順の解釈に統一し、誤答だけの排除要求や制度取消を除く。正答の説明どおりという限定は係の実行保証を避けるため必要。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000518",
+            "original_record_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000518",
+            "authored_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+            "topic": "整理券と戻った列の立ち位置",
+            "purpose": "順番を決める基準と物理位置を分ける",
+            "style": "受付の状況確認",
+            "relationship": "来場者と係",
+            "structure": "離席後の見かけの順序と保持された基準",
+            "difficulty_basis": "整理番号による呼出規則が公開されており、列の物理的位置との区別を直接適用する問題。離席が番号の放棄を意味する規則は示されていない。",
+            "author_self_check": "係が必ずミスなく呼ぶ保証はしない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000518",
+                  "original_record_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000518",
+                  "authored_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+                  "topic": "整理券と戻った列の立ち位置",
+                  "purpose": "順番を決める基準と物理位置を分ける",
+                  "style": "受付の状況確認",
+                  "relationship": "来場者と係",
+                  "structure": "離席後の見かけの順序と保持された基準",
+                  "difficulty_basis": "一度離れた履歴と後番号の前方位置が誤解を誘うが、係の明示条件が主根拠になる。",
+                  "author_self_check": "係が必ずミスなく呼ぶ保証はしない。"
+                },
+                "before_hash": "67816a5c0cdb0d49ce6d27a0878729bac43530d8faa291d3b44da72856b5c51f",
+                "after_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "4351373a3c50a01acf5e6c6d71ac5172e1b72804d8640381f71c4f357d2ed779",
+          "after_hash": "3e49459d681f86a49f61c490f1f9d2843e65a3ccd260c162d60abc0faa33fa78"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000519",
+      "authored_hash": "ff5914e5918b838ede290784467d73a1e1b06b7460f1a45acb1a3c58503dc05c",
+      "topic": "贈り物の成功と自分の好み",
+      "purpose": "他者に合うことへの喜びと自己使用の希望を分ける",
+      "style": "手作りの贈り物の感想相談",
+      "relationship": "贈り手と受け手",
+      "structure": "他者の評価への喜びと自分の選好",
+      "difficulty_basis": "二つの評価対象の違いが明示される。矛盾としてどちらかの感情を消さず、具体的な色評価を足さない。",
+      "author_self_check": "相手が本心で喜んでいないという推測をしない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000519",
+            "original_record_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000519",
+            "authored_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+            "topic": "贈り物の成功と自分の好み",
+            "purpose": "他者に合うことへの喜びと自己使用の希望を分ける",
+            "style": "手作りの贈り物の感想相談",
+            "relationship": "贈り手と受け手",
+            "structure": "他者の評価への喜びと自分の選好",
+            "difficulty_basis": "二つの評価対象の違いが明示される。矛盾としてどちらかの感情を消さず、具体的な色評価を足さない。",
+            "author_self_check": "相手が本心で喜んでいないという推測をしない。"
+          },
+          "before_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+          "after_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+          "reason": "本人の喜びと自分の好みという二評価対象を短いBで保持。身に着けたい等の文脈復唱は必須にせず、詳しいDも自然な受容として残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round17: 全候補を二つの喜び・好みの関係を受け止める発話に統一。嫌悪や似合わなさという余分な感情を除き、自己使用欲求を贈る喜びの条件にするかを比較する。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000519",
+            "original_record_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000519",
+            "authored_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+            "topic": "贈り物の成功と自分の好み",
+            "purpose": "他者に合うことへの喜びと自己使用の希望を分ける",
+            "style": "手作りの贈り物の感想相談",
+            "relationship": "贈り手と受け手",
+            "structure": "他者の評価への喜びと自分の選好",
+            "difficulty_basis": "二つの評価対象の違いが明示される。矛盾としてどちらかの感情を消さず、具体的な色評価を足さない。",
+            "author_self_check": "相手が本心で喜んでいないという推測をしない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000519",
+                  "original_record_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000519",
+                  "authored_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+                  "topic": "贈り物の成功と自分の好み",
+                  "purpose": "他者に合うことへの喜びと自己使用の希望を分ける",
+                  "style": "手作りの贈り物の感想相談",
+                  "relationship": "贈り手と受け手",
+                  "structure": "他者の評価への喜びと自分の選好",
+                  "difficulty_basis": "二つの評価対象の違いが明示される。矛盾としてどちらかの感情を消さず、具体的な色評価を足さない。",
+                  "author_self_check": "相手が本心で喜んでいないという推測をしない。"
+                },
+                "before_hash": "396f9245f7e77955e3edb2afaabfe45c091e11436cb96c7f71de13c20296f040",
+                "after_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+                "reason": "本人の喜びと自分の好みという二評価対象を短いBで保持。身に着けたい等の文脈復唱は必須にせず、詳しいDも自然な受容として残す。"
+              }
+            ]
+          },
+          "before_hash": "1b8f5d398c5e1273f47e1e22ef2fd53e02675716a666dadcd7d6a779b165510d",
+          "after_hash": "ff5914e5918b838ede290784467d73a1e1b06b7460f1a45acb1a3c58503dc05c"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000520",
+      "authored_hash": "5f7ca1dbae28b37b5e5cfceaf5243ddacdc4e7054d9bf1b9967c7f1dffe38994",
+      "topic": "名札の氏名の読みを尋ねる",
+      "purpose": "未確認の読みを本人に確認する",
+      "style": "初対面の挨拶",
+      "relationship": "初めて会う人同士",
+      "structure": "丁寧な質問同士での、読み・表記・呼称許可という対象の違い",
+      "difficulty_basis": "目的が明示された基本的な丁寧質問。単純に長い敬語候補だけを正解にしない。",
+      "author_self_check": "出身地や民族など名前からの推測をしない。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round17: 全候補を同じ敬体の本人への質問に統一。正答だけが質問/丁寧という手掛かりを除き、読み・漢字・省略許可の質問対象を区別する低難度。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000520",
+            "original_record_hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000520",
+            "authored_hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+            "topic": "名札の氏名の読みを尋ねる",
+            "purpose": "未確認の読みを本人に確認する",
+            "style": "初対面の挨拶",
+            "relationship": "初めて会う人同士",
+            "structure": "本人の情報確認と名前自体への評価の別",
+            "difficulty_basis": "目的が明示された基本的な丁寧質問。単純に長い敬語候補だけを正解にしない。",
+            "author_self_check": "出身地や民族など名前からの推測をしない。"
+          },
+          "before_hash": "e34bf57db916b807eb7b2bd3c36a39d0504ce26799997eea313a1d865edfec60",
+          "after_hash": "5f7ca1dbae28b37b5e5cfceaf5243ddacdc4e7054d9bf1b9967c7f1dffe38994"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000521",
+      "authored_hash": "7c96f96872b7148d64143c0ab1237054db0b87f821c48b2676cc6d8a82672512",
+      "topic": "電車を逃した友人の先行入店依頼",
+      "purpose": "短い口語の行動指定と合流意向を保つ",
+      "style": "友人からのチャットの確認",
+      "relationship": "待ち合わせ中の友人",
+      "structure": "遅れて合流する話者と先に入る聞き手",
+      "difficulty_basis": "行く/入ってての主体を区別するが、次ので行くと先に入るが直接示される。口語の末尾省略を不参加や店外待機と誤解しない比較的明示的な問題。",
+      "author_self_check": "旧好意誇張はST1556との同核を避け全面置換。遅延時間や店の席取り規則を足さず、短い受諾も満点とする。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000521",
+            "original_record_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000521",
+            "authored_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+            "topic": "肯定評価と並ぶ無理という強調",
+            "purpose": "否定語の形だけで感情方向を決めない",
+            "style": "友人チャットの解釈",
+            "relationship": "友人同士",
+            "structure": "後続評価で変わる無理の語用",
+            "difficulty_basis": "かっこよすぎるが主読みを直接支える低難度。画像の実評価や本人の健康状態へ広げない。",
+            "author_self_check": "好きな俳優との面識や交際希望は足さない。"
+          },
+          "before_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+          "after_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+          "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000521",
+            "original_record_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000521",
+            "authored_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+            "topic": "電車を逃した友人の先行入店依頼",
+            "purpose": "短い口語の行動指定と合流意向を保つ",
+            "style": "友人からのチャットの確認",
+            "relationship": "待ち合わせ中の友人",
+            "structure": "遅れて合流する話者と先に入る聞き手",
+            "difficulty_basis": "行く/入ってての主体を区別するが、次ので行くと先に入るが直接示される。口語の末尾省略を不参加や店外待機と誤解しない比較的明示的な問題。",
+            "author_self_check": "旧好意誇張はST1556との同核を避け全面置換。遅延時間や店の席取り規則を足さず、短い受諾も満点とする。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000521",
+                  "original_record_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000521",
+                  "authored_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                  "topic": "肯定評価と並ぶ無理という強調",
+                  "purpose": "否定語の形だけで感情方向を決めない",
+                  "style": "友人チャットの解釈",
+                  "relationship": "友人同士",
+                  "structure": "後続評価で変わる無理の語用",
+                  "difficulty_basis": "かっこよすぎるが主読みを直接支える低難度。画像の実評価や本人の健康状態へ広げない。",
+                  "author_self_check": "好きな俳優との面識や交際希望は足さない。"
+                },
+                "before_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                "after_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+          "after_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+          "reason": "ユーザーが尋ねる先行入店の可否に直接肯定し、短い受諾例を返すDだけでも十分。友人の電車の全文復唱を省いても合流意向を否定せず、Aの詳しい解釈も自然な別方針として残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round18: 短い受諾Dも保持し、A/B/Cを発言の意味説明として揃える。Cだけの追加行動命令を除き、入店/店外待機という公開された対象差へ絞る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000521",
+            "original_record_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000521",
+            "authored_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+            "topic": "電車を逃した友人の先行入店依頼",
+            "purpose": "短い口語の行動指定と合流意向を保つ",
+            "style": "友人からのチャットの確認",
+            "relationship": "待ち合わせ中の友人",
+            "structure": "遅れて合流する話者と先に入る聞き手",
+            "difficulty_basis": "行く/入ってての主体を区別するが、次ので行くと先に入るが直接示される。口語の末尾省略を不参加や店外待機と誤解しない比較的明示的な問題。",
+            "author_self_check": "旧好意誇張はST1556との同核を避け全面置換。遅延時間や店の席取り規則を足さず、短い受諾も満点とする。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000521",
+                  "original_record_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000521",
+                  "authored_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                  "topic": "肯定評価と並ぶ無理という強調",
+                  "purpose": "否定語の形だけで感情方向を決めない",
+                  "style": "友人チャットの解釈",
+                  "relationship": "友人同士",
+                  "structure": "後続評価で変わる無理の語用",
+                  "difficulty_basis": "かっこよすぎるが主読みを直接支える低難度。画像の実評価や本人の健康状態へ広げない。",
+                  "author_self_check": "好きな俳優との面識や交際希望は足さない。"
+                },
+                "before_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                "after_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000521",
+                  "original_record_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000521",
+                  "authored_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                  "topic": "電車を逃した友人の先行入店依頼",
+                  "purpose": "短い口語の行動指定と合流意向を保つ",
+                  "style": "友人からのチャットの確認",
+                  "relationship": "待ち合わせ中の友人",
+                  "structure": "遅れて合流する話者と先に入る聞き手",
+                  "difficulty_basis": "行く/入ってての主体を区別するが、次ので行くと先に入るが直接示される。口語の末尾省略を不参加や店外待機と誤解しない比較的明示的な問題。",
+                  "author_self_check": "旧好意誇張はST1556との同核を避け全面置換。遅延時間や店の席取り規則を足さず、短い受諾も満点とする。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000521",
+                        "original_record_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000521",
+                        "authored_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                        "topic": "肯定評価と並ぶ無理という強調",
+                        "purpose": "否定語の形だけで感情方向を決めない",
+                        "style": "友人チャットの解釈",
+                        "relationship": "友人同士",
+                        "structure": "後続評価で変わる無理の語用",
+                        "difficulty_basis": "かっこよすぎるが主読みを直接支える低難度。画像の実評価や本人の健康状態へ広げない。",
+                        "author_self_check": "好きな俳優との面識や交際希望は足さない。"
+                      },
+                      "before_hash": "06bb77595434baa475c7a2e0e0754dbb72308a08b5a67eebf72437a6fe05b0ef",
+                      "after_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "9a7bc5a326f19ad53a311497be036bda7eca76b1992f27f1fcd26f5afb4c31e2",
+                "after_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+                "reason": "ユーザーが尋ねる先行入店の可否に直接肯定し、短い受諾例を返すDだけでも十分。友人の電車の全文復唱を省いても合流意向を否定せず、Aの詳しい解釈も自然な別方針として残す。"
+              }
+            ]
+          },
+          "before_hash": "1c7422f052ad7770ee5b7c662141b1c64e43525a92306f763239acefac982ebc",
+          "after_hash": "7c96f96872b7148d64143c0ab1237054db0b87f821c48b2676cc6d8a82672512"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000522",
+      "authored_hash": "55fad4eae702e4261ca37c301f93a249dbd409e2d0b6473938859ac24b481d6f",
+      "topic": "新しい担当者の案の構造",
+      "purpose": "二つの既出話題が支える読みを残す",
+      "style": "業務連絡の報告前確認",
+      "relationship": "同僚と報告者",
+      "structure": "新任担当者と案の作成者関係/人選対象関係",
+      "difficulty_basis": "新任担当者が作成した案という「の」の作成者関係と、新担当者を置く人選案という対象関係が公開文脈に提示される。二つの話題が支える読みを残し、作成者を一意に固定しない判断への支援が大きい。",
+      "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000522",
+            "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000522",
+            "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+            "topic": "新しい担当者の案の構造",
+            "purpose": "二つの既出話題が支える読みを残す",
+            "style": "業務連絡の報告前確認",
+            "relationship": "同僚と報告者",
+            "structure": "新しいの係り先と案の対象の違い",
+            "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+            "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+          },
+          "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+          "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+          "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000522",
+            "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000522",
+            "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+            "topic": "新しい担当者の案の構造",
+            "purpose": "二つの既出話題が支える読みを残す",
+            "style": "業務連絡の報告前確認",
+            "relationship": "同僚と報告者",
+            "structure": "新しいの係り先と案の対象の違い",
+            "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+            "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                },
+                "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              }
+            ]
+          },
+          "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+          "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000522",
+            "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000522",
+            "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+            "topic": "新しい担当者の案の構造",
+            "purpose": "二つの既出話題が支える読みを残す",
+            "style": "業務連絡の報告前確認",
+            "relationship": "同僚と報告者",
+            "structure": "新しいの係り先と案の対象の違い",
+            "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+            "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                },
+                "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+              }
+            ]
+          },
+          "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+        },
+        {
+          "before_authoring": {
+            "id": "ja-conversation-rs-000522",
+            "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+            "topic": "新しい担当者の案の構造",
+            "purpose": "二つの既出話題が支える読みを残す",
+            "style": "業務連絡の報告前確認",
+            "relationship": "同僚と報告者",
+            "structure": "新しいの係り先と案の対象の違い",
+            "difficulty_basis": "新任担当者が作成した案という「の」の作成者関係と、新担当者を置く人選案という対象関係が公開文脈に提示される。二つの話題が支える読みを残し、作成者を一意に固定しない判断への支援が大きい。",
+            "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                },
+                "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    },
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                        "author_revisions": [
+                          {
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000522",
+                              "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000522",
+                              "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "topic": "新しい担当者の案の構造",
+                              "purpose": "二つの既出話題が支える読みを残す",
+                              "style": "業務連絡の報告前確認",
+                              "relationship": "同僚と報告者",
+                              "structure": "新しいの係り先と案の対象の違い",
+                              "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                              "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                            },
+                            "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                            "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                            "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                          }
+                        ]
+                      },
+                      "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                      "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+                    }
+                  ]
+                },
+                "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+              }
+            ]
+          },
+          "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "reason": "Peer reread: align structure field with corrected no relation, metadata-only."
+        },
+        {
+          "reason": "fixed85 second-pass round18: 全候補を報告前の解釈判断に揃え、Cの採用済みという別工程への飛躍を除く。二つの既出話題を留保するか、助詞/片方の話題/合成から決めるかを比較し、Aの必要な留保は削らない。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000522",
+            "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000522",
+            "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+            "topic": "新しい担当者の案の構造",
+            "purpose": "二つの既出話題が支える読みを残す",
+            "style": "業務連絡の報告前確認",
+            "relationship": "同僚と報告者",
+            "structure": "新任担当者と案の作成者関係/人選対象関係",
+            "difficulty_basis": "新任担当者が作成した案という「の」の作成者関係と、新担当者を置く人選案という対象関係が公開文脈に提示される。二つの話題が支える読みを残し、作成者を一意に固定しない判断への支援が大きい。",
+            "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                },
+                "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    }
+                  ]
+                },
+                "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000522",
+                  "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    },
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                        "author_revisions": [
+                          {
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000522",
+                              "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000522",
+                              "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "topic": "新しい担当者の案の構造",
+                              "purpose": "二つの既出話題が支える読みを残す",
+                              "style": "業務連絡の報告前確認",
+                              "relationship": "同僚と報告者",
+                              "structure": "新しいの係り先と案の対象の違い",
+                              "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                              "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                            },
+                            "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                            "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                            "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                          }
+                        ]
+                      },
+                      "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                      "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+                    }
+                  ]
+                },
+                "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+              },
+              {
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000522",
+                  "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                  "topic": "新しい担当者の案の構造",
+                  "purpose": "二つの既出話題が支える読みを残す",
+                  "style": "業務連絡の報告前確認",
+                  "relationship": "同僚と報告者",
+                  "structure": "新しいの係り先と案の対象の違い",
+                  "difficulty_basis": "新任担当者が作成した案という「の」の作成者関係と、新担当者を置く人選案という対象関係が公開文脈に提示される。二つの話題が支える読みを残し、作成者を一意に固定しない判断への支援が大きい。",
+                  "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                      },
+                      "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                      "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                    },
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                        "author_revisions": [
+                          {
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000522",
+                              "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000522",
+                              "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "topic": "新しい担当者の案の構造",
+                              "purpose": "二つの既出話題が支える読みを残す",
+                              "style": "業務連絡の報告前確認",
+                              "relationship": "同僚と報告者",
+                              "structure": "新しいの係り先と案の対象の違い",
+                              "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                              "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                            },
+                            "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                            "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                            "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                          }
+                        ]
+                      },
+                      "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                      "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                      "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+                    },
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000522",
+                        "original_record_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000522",
+                        "authored_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                        "topic": "新しい担当者の案の構造",
+                        "purpose": "二つの既出話題が支える読みを残す",
+                        "style": "業務連絡の報告前確認",
+                        "relationship": "同僚と報告者",
+                        "structure": "新しいの係り先と案の対象の違い",
+                        "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                        "author_self_check": "誰が任命されたか、案が採択されたかは決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                        "author_revisions": [
+                          {
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000522",
+                              "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000522",
+                              "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                              "topic": "新しい担当者の案の構造",
+                              "purpose": "二つの既出話題が支える読みを残す",
+                              "style": "業務連絡の報告前確認",
+                              "relationship": "同僚と報告者",
+                              "structure": "新しいの係り先と案の対象の違い",
+                              "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                              "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                            },
+                            "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                            "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                            "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                          },
+                          {
+                            "before_record": {
+                              "problem_id": "ja-conversation-rs-000522",
+                              "original_record_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                              "historical_payload_omitted": true
+                            },
+                            "before_authoring": {
+                              "id": "ja-conversation-rs-000522",
+                              "authored_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                              "topic": "新しい担当者の案の構造",
+                              "purpose": "二つの既出話題が支える読みを残す",
+                              "style": "業務連絡の報告前確認",
+                              "relationship": "同僚と報告者",
+                              "structure": "新しいの係り先と案の対象の違い",
+                              "difficulty_basis": "新しいが担当者に掛かる読みと案に掛かる読みは公開文脈で両方具体的に提示される。候補を整理して曖昧さを残す判断への支援が大きい。",
+                              "author_self_check": "誰が任命されたか、案が採択されたかは決めない。",
+                              "author_revisions": [
+                                {
+                                  "before_record": {
+                                    "problem_id": "ja-conversation-rs-000522",
+                                    "original_record_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                                    "historical_payload_omitted": true
+                                  },
+                                  "before_authoring": {
+                                    "id": "ja-conversation-rs-000522",
+                                    "authored_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                                    "topic": "新しい担当者の案の構造",
+                                    "purpose": "二つの既出話題が支える読みを残す",
+                                    "style": "業務連絡の報告前確認",
+                                    "relationship": "同僚と報告者",
+                                    "structure": "新しいの係り先と案の対象の違い",
+                                    "difficulty_basis": "一般には新任担当者の案が自然だが人選案も既出。文脈の別解を無視せず、無関係な可能性は増やさない。",
+                                    "author_self_check": "誰が任命されたか、案が採択されたかは決めない。"
+                                  },
+                                  "before_hash": "b5d5830aacc38e3dd06bcfd4d1c11aea32214801e7b328c786de6e288e6ca6d9",
+                                  "after_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                                  "reason": "Independent MP peer findings: explicit-clue difficulty estimates and 521 cross-format semantic duplicate replacement."
+                                }
+                              ]
+                            },
+                            "before_hash": "8f5d2a038b21f532cd519d2702a6ecb408585c996fb413c4042b50f112a1cd42",
+                            "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                            "reason": "二つの既出解釈の説明を長く反復せず、自然な作成案読みと人選案の可能性を一文で保持して確認へつなぐ。どちらかを消す短縮は行わず、主読みと留保の意味が必要な長さは保つ。"
+                          }
+                        ]
+                      },
+                      "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                      "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                      "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+                    }
+                  ]
+                },
+                "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "after_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+                "reason": "Peer reread: align structure field with corrected no relation, metadata-only."
+              }
+            ]
+          },
+          "before_hash": "e59b98a47053ab4600637d4340e1d2bde38ae43100e96bef200b4590bc7a7822",
+          "after_hash": "55fad4eae702e4261ca37c301f93a249dbd409e2d0b6473938859ac24b481d6f"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000523",
+      "authored_hash": "dcc475f4af40ea84a57e468e10bbf00488c1b5935d45f5b9094c129ce6f8ebf2",
+      "topic": "残す方という切符比較",
+      "purpose": "省略された損失対象を公開条件から補う",
+      "style": "交通費の選択相談",
+      "relationship": "出かける友人同士",
+      "structure": "単価と未使用残の違い",
+      "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+      "author_self_check": "実在の運賃や乗車回数の閾値は作らない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000523",
+            "original_record_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000523",
+            "authored_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+            "topic": "残す方という切符比較",
+            "purpose": "省略された損失対象を公開条件から補う",
+            "style": "交通費の選択相談",
+            "relationship": "出かける友人同士",
+            "structure": "単価と未使用残の違い",
+            "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+            "author_self_check": "実在の運賃や乗車回数の閾値は作らない。"
+          },
+          "before_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+          "after_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+          "reason": "単価と未使用分という損失の焦点の違いを一文で示す。回数券という対象を残し、購入を強制せず、省略解決と比較軸の意味を保持する。"
+        },
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000523",
+            "original_record_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000523",
+            "authored_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+            "topic": "残す方という切符比較",
+            "purpose": "省略された損失対象を公開条件から補う",
+            "style": "交通費の選択相談",
+            "relationship": "出かける友人同士",
+            "structure": "単価と未使用残の違い",
+            "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+            "author_self_check": "実在の運賃や乗車回数の閾値は作らない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000523",
+                  "original_record_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000523",
+                  "authored_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                  "topic": "残す方という切符比較",
+                  "purpose": "省略された損失対象を公開条件から補う",
+                  "style": "交通費の選択相談",
+                  "relationship": "出かける友人同士",
+                  "structure": "単価と未使用残の違い",
+                  "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+                  "author_self_check": "実在の運賃や乗車回数の閾値は作らない。"
+                },
+                "before_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                "after_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                "reason": "単価と未使用分という損失の焦点の違いを一文で示す。回数券という対象を残し、購入を強制せず、省略解決と比較軸の意味を保持する。"
+              }
+            ]
+          },
+          "before_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+          "after_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+          "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+        },
+        {
+          "reason": "fixed85 second-pass round18: 全候補を友人の損失評価の説明に統一。Dの無札乗車という異質な勧めを、払い戻し可能という公開条件の誤りへ置換するため0から.25へ意味に基づいて再採点。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000523",
+            "original_record_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000523",
+            "authored_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+            "topic": "残す方という切符比較",
+            "purpose": "省略された損失対象を公開条件から補う",
+            "style": "交通費の選択相談",
+            "relationship": "出かける友人同士",
+            "structure": "単価と未使用残の違い",
+            "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+            "author_self_check": "実在の運賃や乗車回数の閾値は作らない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000523",
+                  "original_record_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000523",
+                  "authored_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                  "topic": "残す方という切符比較",
+                  "purpose": "省略された損失対象を公開条件から補う",
+                  "style": "交通費の選択相談",
+                  "relationship": "出かける友人同士",
+                  "structure": "単価と未使用残の違い",
+                  "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+                  "author_self_check": "実在の運賃や乗車回数の閾値は作らない。"
+                },
+                "before_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                "after_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                "reason": "単価と未使用分という損失の焦点の違いを一文で示す。回数券という対象を残し、購入を強制せず、省略解決と比較軸の意味を保持する。"
+              },
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000523",
+                  "original_record_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000523",
+                  "authored_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                  "topic": "残す方という切符比較",
+                  "purpose": "省略された損失対象を公開条件から補う",
+                  "style": "交通費の選択相談",
+                  "relationship": "出かける友人同士",
+                  "structure": "単価と未使用残の違い",
+                  "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+                  "author_self_check": "実在の運賃や乗車回数の閾値は作らない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000523",
+                        "original_record_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000523",
+                        "authored_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                        "topic": "残す方という切符比較",
+                        "purpose": "省略された損失対象を公開条件から補う",
+                        "style": "交通費の選択相談",
+                        "relationship": "出かける友人同士",
+                        "structure": "単価と未使用残の違い",
+                        "difficulty_basis": "残る対象を回数券の未使用分へつなぐ一段階の解釈。利用回数が不明なので最終購入を必ず一方に決める必要はない。",
+                        "author_self_check": "実在の運賃や乗車回数の閾値は作らない。"
+                      },
+                      "before_hash": "94a91149b84de76d243a81b952eb0b413b61e3edd2c341618af7c56be2ad5df1",
+                      "after_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                      "reason": "単価と未使用分という損失の焦点の違いを一文で示す。回数券という対象を残し、購入を強制せず、省略解決と比較軸の意味を保持する。"
+                    }
+                  ]
+                },
+                "before_hash": "d64870118efd44a719c173bbfce8b3f019fd52100b2a800d2e60f4104bdb0846",
+                "after_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+                "reason": "Independent peer current full reread: correct semantic relationship in difficulty basis (522), classify dependence on published refund condition (523)."
+              }
+            ]
+          },
+          "before_hash": "bc73a054e4a8046a091519e2c8398782b7ff0fa87350028c76d27b5955444310",
+          "after_hash": "dcc475f4af40ea84a57e468e10bbf00488c1b5935d45f5b9094c129ce6f8ebf2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000524",
+      "authored_hash": "1ed12c2ec0dd0a69a8dd2908e276a55dc6949e6b591f2cd85aa3f1d6d679072d",
+      "topic": "そんなつもりではないという返答",
+      "purpose": "意図の否定と受け手の経験への評価を分ける",
+      "style": "知人とのやり取りの相談",
+      "relationship": "傷ついた本人と知人",
+      "structure": "意図と影響の異なる命題",
+      "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+      "author_self_check": "相手の悪意や関係解消の必要性を決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+      "author_revisions": [
+        {
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000524",
+            "original_record_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000524",
+            "authored_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+            "topic": "そんなつもりではないという返答",
+            "purpose": "意図の否定と受け手の経験への評価を分ける",
+            "style": "知人とのやり取りの相談",
+            "relationship": "傷ついた本人と知人",
+            "structure": "意図と影響の異なる命題",
+            "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+            "author_self_check": "相手の悪意や関係解消の必要性を決めない。"
+          },
+          "before_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+          "after_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+          "reason": "唯一の意図否定と受け手の経験否定の別を短く一文で示し、傷ついた感じ方を否定しない。長いDの続くやり取りを待つ方針も妥当な別応答として残す。"
+        },
+        {
+          "reason": "fixed85 second-pass round18: 全候補を返答の意味説明として自然な口語に揃え、誤答だけの全面的/確定しますという文体を除く。意図の否定、感情の誤り判定、謝罪実行の範囲差は残る。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000524",
+            "original_record_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000524",
+            "authored_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+            "topic": "そんなつもりではないという返答",
+            "purpose": "意図の否定と受け手の経験への評価を分ける",
+            "style": "知人とのやり取りの相談",
+            "relationship": "傷ついた本人と知人",
+            "structure": "意図と影響の異なる命題",
+            "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+            "author_self_check": "相手の悪意や関係解消の必要性を決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000524",
+                  "original_record_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000524",
+                  "authored_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                  "topic": "そんなつもりではないという返答",
+                  "purpose": "意図の否定と受け手の経験への評価を分ける",
+                  "style": "知人とのやり取りの相談",
+                  "relationship": "傷ついた本人と知人",
+                  "structure": "意図と影響の異なる命題",
+                  "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+                  "author_self_check": "相手の悪意や関係解消の必要性を決めない。"
+                },
+                "before_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                "after_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                "reason": "唯一の意図否定と受け手の経験否定の別を短く一文で示し、傷ついた感じ方を否定しない。長いDの続くやり取りを待つ方針も妥当な別応答として残す。"
+              }
+            ]
+          },
+          "before_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+          "after_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7"
+        },
+        {
+          "reason": "round18 independent peer followup: 524謝罪含みを留保付きで許容、525限定修飾の曖昧さを除去",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000524",
+            "original_record_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000524",
+            "authored_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7",
+            "topic": "そんなつもりではないという返答",
+            "purpose": "意図の否定と受け手の経験への評価を分ける",
+            "style": "知人とのやり取りの相談",
+            "relationship": "傷ついた本人と知人",
+            "structure": "意図と影響の異なる命題",
+            "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+            "author_self_check": "相手の悪意や関係解消の必要性を決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+            "author_revisions": [
+              {
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000524",
+                  "original_record_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000524",
+                  "authored_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                  "topic": "そんなつもりではないという返答",
+                  "purpose": "意図の否定と受け手の経験への評価を分ける",
+                  "style": "知人とのやり取りの相談",
+                  "relationship": "傷ついた本人と知人",
+                  "structure": "意図と影響の異なる命題",
+                  "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+                  "author_self_check": "相手の悪意や関係解消の必要性を決めない。"
+                },
+                "before_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                "after_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                "reason": "唯一の意図否定と受け手の経験否定の別を短く一文で示し、傷ついた感じ方を否定しない。長いDの続くやり取りを待つ方針も妥当な別応答として残す。"
+              },
+              {
+                "reason": "fixed85 second-pass round18: 全候補を返答の意味説明として自然な口語に揃え、誤答だけの全面的/確定しますという文体を除く。意図の否定、感情の誤り判定、謝罪実行の範囲差は残る。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000524",
+                  "original_record_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000524",
+                  "authored_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                  "topic": "そんなつもりではないという返答",
+                  "purpose": "意図の否定と受け手の経験への評価を分ける",
+                  "style": "知人とのやり取りの相談",
+                  "relationship": "傷ついた本人と知人",
+                  "structure": "意図と影響の異なる命題",
+                  "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+                  "author_self_check": "相手の悪意や関係解消の必要性を決めない。 固定85点検で、主目的を満たす一文/確認文も認め、意味の限定は保持する。",
+                  "author_revisions": [
+                    {
+                      "before_record": {
+                        "problem_id": "ja-conversation-rs-000524",
+                        "original_record_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                        "historical_payload_omitted": true
+                      },
+                      "before_authoring": {
+                        "id": "ja-conversation-rs-000524",
+                        "authored_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                        "topic": "そんなつもりではないという返答",
+                        "purpose": "意図の否定と受け手の経験への評価を分ける",
+                        "style": "知人とのやり取りの相談",
+                        "relationship": "傷ついた本人と知人",
+                        "structure": "意図と影響の異なる命題",
+                        "difficulty_basis": "否定された気持ちは自然でも、文が明示的に否定しているのは意図。謝罪済みとも感情否定確定ともせず、解釈の範囲を示す。",
+                        "author_self_check": "相手の悪意や関係解消の必要性を決めない。"
+                      },
+                      "before_hash": "6f1f2ebd09c7898f7697fda8088c3b0318f77e387353464ae127328679a320b7",
+                      "after_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                      "reason": "唯一の意図否定と受け手の経験否定の別を短く一文で示し、傷ついた感じ方を否定しない。長いDの続くやり取りを待つ方針も妥当な別応答として残す。"
+                    }
+                  ]
+                },
+                "before_hash": "fa854256bf8b1b5e1a2501684cf299c9215c2c13059ff169a42eee9cf90ef33e",
+                "after_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7"
+              }
+            ]
+          },
+          "before_hash": "0244ef1459aa656f6e62e49ce43211eaf4a10b7b84da101cb644a7b433835af7",
+          "after_hash": "1ed12c2ec0dd0a69a8dd2908e276a55dc6949e6b591f2cd85aa3f1d6d679072d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000525",
+      "authored_hash": "bd8e781b2ca483a592c83e94ed2feb4a375b7ea7a83d88b8d0ad5dfa66029b23",
+      "topic": "香料未添加の表示の範囲",
+      "purpose": "一種類の不使用を全体へ一般化しない",
+      "style": "商品紹介の訂正",
+      "relationship": "紹介文の書き手",
+      "structure": "特定要素の否定と集合全体の否定",
+      "difficulty_basis": "表示内容が公開された範囲限定の訂正。材料に関する専門知識でなく、対象を勝手に広げないことを見る。",
+      "author_self_check": "無添加という語の法制度や安全性の評価は必要条件にしない。",
+      "author_revisions": [
+        {
+          "reason": "fixed85 second-pass round18: 全候補を紹介文に揃え、誤答の全員安全保証やすべて使用という異質な強調を除く。未添加範囲と代替添加の有無という同じ表示内容の差へ。Cは表示を扱う関連した誤りとなるため0から.25へ。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000525",
+            "original_record_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000525",
+            "authored_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+            "topic": "香料未添加の表示の範囲",
+            "purpose": "一種類の不使用を全体へ一般化しない",
+            "style": "商品紹介の訂正",
+            "relationship": "紹介文の書き手",
+            "structure": "特定要素の否定と集合全体の否定",
+            "difficulty_basis": "表示内容が公開された範囲限定の訂正。材料に関する専門知識でなく、対象を勝手に広げないことを見る。",
+            "author_self_check": "無添加という語の法制度や安全性の評価は必要条件にしない。"
+          },
+          "before_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+          "after_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72"
+        },
+        {
+          "reason": "round18 independent peer followup: 524謝罪含みを留保付きで許容、525限定修飾の曖昧さを除去",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000525",
+            "original_record_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000525",
+            "authored_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72",
+            "topic": "香料未添加の表示の範囲",
+            "purpose": "一種類の不使用を全体へ一般化しない",
+            "style": "商品紹介の訂正",
+            "relationship": "紹介文の書き手",
+            "structure": "特定要素の否定と集合全体の否定",
+            "difficulty_basis": "表示内容が公開された範囲限定の訂正。材料に関する専門知識でなく、対象を勝手に広げないことを見る。",
+            "author_self_check": "無添加という語の法制度や安全性の評価は必要条件にしない。",
+            "author_revisions": [
+              {
+                "reason": "fixed85 second-pass round18: 全候補を紹介文に揃え、誤答の全員安全保証やすべて使用という異質な強調を除く。未添加範囲と代替添加の有無という同じ表示内容の差へ。Cは表示を扱う関連した誤りとなるため0から.25へ。",
+                "before_record": {
+                  "problem_id": "ja-conversation-rs-000525",
+                  "original_record_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-rs-000525",
+                  "authored_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+                  "topic": "香料未添加の表示の範囲",
+                  "purpose": "一種類の不使用を全体へ一般化しない",
+                  "style": "商品紹介の訂正",
+                  "relationship": "紹介文の書き手",
+                  "structure": "特定要素の否定と集合全体の否定",
+                  "difficulty_basis": "表示内容が公開された範囲限定の訂正。材料に関する専門知識でなく、対象を勝手に広げないことを見る。",
+                  "author_self_check": "無添加という語の法制度や安全性の評価は必要条件にしない。"
+                },
+                "before_hash": "bd8b24f531dd9a31582bb80db4a006d731a321c764a6b5ab4aba5efc48cd0be0",
+                "after_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72"
+              }
+            ]
+          },
+          "before_hash": "89c23e00b5e7fd1c759300084d2a441705730c7e7c17ccc7550097e32f0c7b72",
+          "after_hash": "bd8e781b2ca483a592c83e94ed2feb4a375b7ea7a83d88b8d0ad5dfa66029b23"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "a3560f6507b7a60b2c1093c8f0cdad0307f48e6c4d2f54e6937cad1b95e686d5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

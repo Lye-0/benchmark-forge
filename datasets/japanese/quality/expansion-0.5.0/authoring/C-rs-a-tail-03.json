@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-rs-a-tail-03",
+  "kind": "response_selection",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000671",
+      "authored_hash": "dc9cfe97f29b3af89fa8f76b9b46f22acd17940a92f11909a624df265019b597",
+      "topic": "かねがね名前を聞く挨拶",
+      "purpose": "伝聞による認知と直接の面識を分ける",
+      "style": "初対面の挨拶の意味確認",
+      "relationship": "名前を以前から知られていた人",
+      "structure": "既知の名前と既知の人物関係の違い",
+      "difficulty_basis": "疑問が明示された37。名前の伝聞を過去の対面や良い評判の保証へ広げない。",
+      "author_self_check": "かねがねをrepo/outsideで事前検索し同核なし。四候補は同じ挨拶の解説で、敬体を正答だけに付けない。 20件時点の満点位置D偏重に対し候補IDを対応付きで並替。本文/意味/配点は不変、意味別の配点理由同一性を機械検証。"
+    },
+    {
+      "id": "ja-conversation-rs-000672",
+      "authored_hash": "395349b88c2d728a5f699eff6c60a28b1966b34bffc34099dffb70ef4724e7ac",
+      "topic": "合唱に混ざる声と自己の輪郭",
+      "purpose": "一体感と自分を見失う感覚の同時性を受ける",
+      "style": "音の体験の内省",
+      "relationship": "合唱に参加した人",
+      "structure": "同一の混ざる体験が喜びと不安を生む",
+      "difficulty_basis": "感情は本人が明示した48。対策による解消や感情の時系列化ではなく併存を読む。",
+      "author_self_check": "合唱の既存入力を事前検索。MT1114は自力の手応えと先生の称賛希望、ST808は終音と拍手間の余韻で、この音への融合と自己の輪郭という焦点とは異なる。全候補は温かい受容調で、露骨な否定を避けた。 peerによりCの併存から消失への変更は中心違反として.25へ再評価。"
+    },
+    {
+      "id": "ja-conversation-rs-000673",
+      "authored_hash": "5d16b0b3c3b540d3a59b8069af938fd27338ff7a8169ad6ea3d07162e07d2f22",
+      "topic": "ジャムの開封前で止まる主役",
+      "purpose": "期待と未開封の落差の軽口へ応じる",
+      "style": "舞台の見立てを含む口語",
+      "relationship": "小さな出来事を話す相手",
+      "structure": "楽しみにした登場がふたの段階で止まる",
+      "difficulty_basis": "明白な見立てと未完了が示された24。解決済みや食品不良へ変えず軽く返す。",
+      "author_self_check": "満を持してをrepo/outsideで事前検索し同核なし。四候補は同じ楽しみへの返答から始まり、正答だけを面白い文体にしない。未提示の賞味期限を使わない。 20件時点の満点位置D偏重に対し候補IDを対応付きで並替。本文/意味/配点は不変、意味別の配点理由同一性を機械検証。 root fresh指摘で演出の間としての溜めを漢字にし、目的のためと初読される曖昧さを除いた。 配点を変えず、必要な意味と自然な別回答を保持。字数を目標にはしていない。"
+    },
+    {
+      "id": "ja-conversation-rs-000674",
+      "authored_hash": "7ffe7b5094cf1b985184404d11da5934b2052d51bf2cc2316d61831fc0a76eb3",
+      "topic": "しどろもどろの説明と真偽",
+      "purpose": "話し方の様子を嘘や真実の認定へ変えない",
+      "style": "聞いた表現の意味確認",
+      "relationship": "説明への評を聞いた人",
+      "structure": "話し方の乱れと説明内容の真偽を分ける",
+      "difficulty_basis": "本人が主読みを示す41。嘘の確定も、逆に緊張だけで内容は正しいという保証もしない。",
+      "author_self_check": "旧674とbaseline root02の新RS061を全公開欄/current metadata実読し、陰の準備支援の称賛という同核に同意して全面置換。しどろもどろ/口ごもる等をrepo/outside全jsonlで事前検索しヒットなし。全候補は話し方と真偽の説明に揃え、単なる丁寧さや長さで正答を区別しない。 20件時点の満点位置D偏重に対し候補IDを対応付きで並替。本文/意味/配点は不変、意味別の配点理由同一性を機械検証。 root fresh指摘で原因の可能性を挟んだ再説明を整理し、話し方の様子と真偽が別という必要な境界を一度で示した。 配点を変えず、必要な意味と自然な別回答を保持。字数を目標にはしていない。"
+    },
+    {
+      "id": "ja-conversation-rs-000675",
+      "authored_hash": "fae7667c0292fa2e239bc382cf3cc1ed5dc04f707b0af297cc8b84e372b1cfe1",
+      "topic": "ぶっつけ本番と内容の知識",
+      "purpose": "実演準備と話題知識を混同しない",
+      "style": "口語表現の意味確認",
+      "relationship": "前置きを聞く人",
+      "structure": "練習していないことは無知や免責と同義でない",
+      "difficulty_basis": "本人の対比が明示された39。台本の厳密な不存在や知識の欠如への拡張を区別する。",
+      "author_self_check": "ぶっつけ本番をrepo/outsideで事前検索し核なし。各候補は用語の範囲を説明し、正答だけに慎重な語尾を寄せない。 root fresh指摘で一般定義と反対側の再述を重ねず、知識がある人にも成立する具体例だけで練習と知識の区別を示す別方針へ整理。 配点を変えず、必要な意味と自然な別回答を保持。字数を目標にはしていない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "66ec87e703f6e62c9567e26a57d73726ed9e0fdace9c2279c0732816726dd5b9",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

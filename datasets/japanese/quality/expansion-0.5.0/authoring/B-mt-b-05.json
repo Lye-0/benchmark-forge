@@ -18,13 +18,13 @@
     },
     {
       "id": "ja-conversation-mt-000487",
-      "authored_hash": "1836cacff21358291f108785aac2094eb7d2e49435fdea482465a14ed74ea8f3",
+      "authored_hash": "01f61d31f3d2bf4147f64a916f834482a1a6df80c9fc956ac2045969d6830c4e",
       "topic": "校内サウンド展示",
       "purpose": "長い運営相談から入口カードの役割を選別",
       "style": "来場者向けの平易な丁寧体",
       "relationship": "文化祭運営と来場者",
       "structure": "体験設計・公開と許可・道具運用・見出し決定・媒体別情報分担",
-      "difficulty_basis": "多数の有効ルールを理解しても全部出力せず、最終媒体に必要な情報だけを選び、撤回された自動公開を復活させない。",
+      "difficulty_basis": "最終までに見出しは採用済みで、本文へ入れる展示内容・聞くだけの参加・先に受付の三点も本人が指定済み。長い運営相談の理解を再加算せず、解決済みの媒体別情報分担に沿い入口カードを簡潔に作る最終生成の負荷として62。",
       "author_self_check": "音や個人情報の実データは扱わない。規則を省略することと規則を否定することを採点で区別。"
     },
     {
@@ -69,8 +69,20 @@
       "after_hash": "a3682e49223d16c99075b7676005b8de2cd6b9053c0ba85a2778cdfd243b82df",
       "reason": "新問題不要と全質問禁止は異なるためno_questionsタグを外す。",
       "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000487",
+      "before_hash": "1836cacff21358291f108785aac2094eb7d2e49435fdea482465a14ed74ea8f3",
+      "after_hash": "01f61d31f3d2bf4147f64a916f834482a1a6df80c9fc956ac2045969d6830c4e",
+      "before_record": {
+        "problem_id": "ja-conversation-mt-000487",
+        "original_record_hash": "1836cacff21358291f108785aac2094eb7d2e49435fdea482465a14ed74ea8f3",
+        "historical_payload_omitted": true
+      },
+      "reason": "knowledge分類の全欄再読で難度82を自己再検討。最後の出力内容と見出しは明示済みであり、途中の複数ルール検討や33発言の長さを最終負荷へ加算しない62へ調整。本文を難しくする追記なし。",
+      "independent_review": "pending"
     }
   ],
-  "source_evidence_hash": "4c9ff539a45f8686bae87bb7fe6c07304b6552cfd0f7b3de729e9d93b3ae3b26",
+  "source_evidence_hash": "243f132b6e142bd6520ed4b08280e564012df15f67d13ec8b44bf075f523d21a",
   "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
 }

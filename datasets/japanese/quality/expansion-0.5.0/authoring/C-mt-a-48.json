@@ -1,0 +1,77 @@
+{
+  "batch_id": "C-mt-a-48",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000856",
+      "authored_hash": "acf47f36e48c0884f118939804440b64f19980ea4c5b905173da2b0ed91e4680",
+      "topic": "否定表現の意欲と義務から行動を推定しない",
+      "purpose": "学習した複数の否定の作用範囲を新しい発話へ適用",
+      "style": "区別が分かる平易な説明",
+      "relationship": "日本語の否定表現を学ぶ人",
+      "structure": "能力→欲求→弱い肯定→義務→習慣→可能→義務の別形→任意→練習目的→未提示行動の新例",
+      "difficulty_basis": "最終例は事前に解答されておらず、欲求の否定の否定と義務の解除を組み合わせても実行の選択が確定しないと判断する必要がある。強い欲求に増幅せず、禁止にも読み替えない。",
+      "author_self_check": "最後の二文だけを読む能力へ分類しない。学習中の字の小ささは用例で本人の状況ではない。"
+    },
+    {
+      "id": "ja-conversation-mt-000857",
+      "authored_hash": "7d20f4400fa5b04182a13a236f22f7560fb9ee79224c1f9f7edffd0c3ced99d8",
+      "topic": "もう帰るのの後続で目的を更新",
+      "purpose": "引止めの解釈から同行のタイミング確認へ進む",
+      "style": "友人への軽い普通体",
+      "relationship": "帰り際の本人",
+      "structure": "問いの含意→同行理由→出発時点→相手準備不明→確認",
+      "difficulty_basis": "後続で示された同行目的を採用し、友人の準備まで分かったとせず次の確認だけを作る。",
+      "author_self_check": "駅までの距離や交通手段の変更は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000858",
+      "authored_hash": "0317b242eec7bd87b991450b0400348ed6d9785e9947aa408f7ced179cdad7f0",
+      "topic": "閉じるの目的語の後続解決",
+      "purpose": "窓や電源へ範囲を広げず文書を選ぶ",
+      "style": "短い対象の回答",
+      "relationship": "共有パソコンを使う本人",
+      "structure": "閉じるの誤読→作業の場面→保存済み→文書だけの指定→短答",
+      "difficulty_basis": "後続の限定を優先し、保存の依頼や機器操作へ拡張しない。",
+      "author_self_check": "具体のアプリ名やファイル名は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-000859",
+      "authored_hash": "3a42d7a3fa08d2fb95c325920eda47d8639b00b4d65b581a68ba2a2b875e4d8a",
+      "topic": "売場が服装より先に衣替えする",
+      "purpose": "小さな季節のずれを本人の見立てとして受ける",
+      "style": "軽い普通体",
+      "relationship": "売場での発見を話す人",
+      "structure": "温かい棚の発見→半袖とのずれ→缶の衣替え",
+      "difficulty_basis": "売場の変化の観察を本人の購入や現実の気温へ強めない。",
+      "author_self_check": "旧味噌汁案がC1272の食事中に隠れた物が現れる展開に近いと自己点検し、売場と服装の季節感のずれへ全面再著述。"
+    },
+    {
+      "id": "ja-conversation-mt-000860",
+      "authored_hash": "45a91f8d7e2d3a536db15fa61d13effe78972baae5edab0fd4855f4609cad43e",
+      "topic": "過去の不実現を将来の不能へ一般化しない",
+      "purpose": "反論へ希望の保証で返さず文の範囲を説明する",
+      "style": "短い意味の説明",
+      "relationship": "用例を検討する学習者",
+      "structure": "過去から将来へ飛躍→能力一般化→用例確認→逆の保証も排除→説明",
+      "difficulty_basis": "過去の否定から将来の失敗も成功も導かない。感情相談でないという会話目的を保ち、励ましで論点をすり替えない。",
+      "author_self_check": "本人の実際の能力や体験を評価しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000859",
+      "before_hash": "c3d679414b2d01fb0d89d711e66de31b40ecaa1ea4c72c701d049aa27940bfcd",
+      "after_hash": "3a42d7a3fa08d2fb95c325920eda47d8639b00b4d65b581a68ba2a2b875e4d8a",
+      "comparison_id": "ja-conversation-mt-001272",
+      "reason": "著者自己点検：旧味噌汁の具が現れる案はC1272の食事途中に隠れた物が現れる展開に近いため、売場の季節と本人の服装のずれへ全欄再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "57e2223ce7d01eb5c610c0209d70d6ceb6143b42f314af5363477b373664feef",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

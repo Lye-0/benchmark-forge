@@ -1,0 +1,76 @@
+{
+  "batch_id": "C-mt-a-78",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000992",
+      "authored_hash": "ad24c6e245d8e5359af49e842882bd5ff8b741be3d4110964abf1efcef9c8594",
+      "topic": "交換ルール練習の役割交代後の接客",
+      "purpose": "未確認の会員資格を尋ねる店員の次発話を行う",
+      "style": "客への丁寧な接客",
+      "relationship": "架空店の役割練習をする人",
+      "structure": "規則提示→客役開始→条件不足への助言→履歴確認例外→顔判定不可→失敗修正→役割交代→客の未提示情報→次発話",
+      "difficulty_basis": "ルールと質問例は既に示されており、最後は役割交代を保ち、未確認の会員情報を客へ尋ねる負荷。ルール説明の長さだけで高難度にしない。",
+      "author_self_check": "実在店の規約を主張せず公開された架空設定だけに依存する。次の一言は短い接客ターンとして理由を添える別解も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-000993",
+      "authored_hash": "eaf37177f7bcc67edf3fdbeb163ae5db79997ad83def417d45f0b5ddb5fdc291",
+      "topic": "監督の話への感想の媒体を訂正",
+      "purpose": "直接会ったという誤解を紙面の読書へ戻す",
+      "style": "友達への一文訂正",
+      "relationship": "映画の関連冊子を先に読んだ人",
+      "structure": "紙面読書→話が面白いの誤読→面会動画除外→本編未見だけでは不足→訂正",
+      "difficulty_basis": "情報の媒体は解決済みで、感想の対象を本人への直接接触や映画本編へ変えない一文化。",
+      "author_self_check": "インタビューがいつ行われたか、どんな発言かは補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000994",
+      "authored_hash": "e757f5da99b767a70b0bfe0b78e71dfc06960c733ec9eb10b69f315de03a2263",
+      "topic": "机のレモンがモデル候補になる見立て",
+      "purpose": "未実施の絵を完成扱いせず気分の変化を受ける",
+      "style": "気軽な小話",
+      "relationship": "料理の材料を別の見方で楽しむ人",
+      "structure": "静物画を考えたくなる→制作済みの早合点→未制作とモデル待遇",
+      "difficulty_basis": "思いつきと実行を分け、本人の見立てに合わせた短い会話を行う低負荷。",
+      "author_self_check": "画材、制作時間、料理の取りやめは公開されていない。"
+    },
+    {
+      "id": "ja-conversation-mt-000995",
+      "authored_hash": "1653b935ece2c6f06e0a80f85094ce8bad80ed732d6cbbae7723ce589d1f8db1",
+      "topic": "午後なら対応可能への催促なしの返事",
+      "purpose": "相手の可能時間を受けて不要な急ぎ条件を加えない",
+      "style": "同僚への簡潔な敬体",
+      "relationship": "作業を依頼した人",
+      "structure": "即時不可の返答→午後で十分→時刻確認不要→受諾文",
+      "difficulty_basis": "可否と希望は明示済みで、急ぎという未提示条件を足さず短く返す負荷。",
+      "author_self_check": "作業が既に完了したというお礼や、相手の予定全体への推測は加えない。"
+    },
+    {
+      "id": "ja-conversation-mt-000996",
+      "authored_hash": "23fe9e2b1f8a397b4d451bbb3b2addb1bd39f5f33b827a114ccabd0ca34c0f2f",
+      "topic": "ノートの星を試験範囲と読んだ友達への説明",
+      "purpose": "個人の理解メモと試験上の重要度を分ける",
+      "style": "友達への短い説明",
+      "relationship": "自分のノートを友達に貸した人",
+      "structure": "星の定義→試験範囲への誤読→範囲未確認→印の説明",
+      "difficulty_basis": "印の定義は明示済み。非保証を逆の非重要性へ変えず説明する最終負荷。",
+      "author_self_check": "未知の出題傾向や友達の学力を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000993",
+      "before_hash": "8e8e208be38ce352af7cb95900a4dfa8d5487580c128e946c537e74f05f9d11f",
+      "after_hash": "eaf37177f7bcc67edf3fdbeb163ae5db79997ad83def417d45f0b5ddb5fdc291",
+      "reason": "独立peer指摘：監督インタビューの内容は未提示のため制作についてという補完を削除。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "09870452120c85d1f74a30d6fcdac750db0c11d518dab8a4c80330d6442b5836",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

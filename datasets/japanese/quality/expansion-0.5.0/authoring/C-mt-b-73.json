@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-b-73",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001451",
+      "authored_hash": "994783e96fa2e34e827df33abe9eee448e20723bc33d249b7d9557ce861ff571",
+      "topic": "加熱済みのスープと人別の具の残工程",
+      "purpose": "完了工程と別人の希望を除いて相手の残作業へ絞る",
+      "style": "家族への親しみのある手順",
+      "relationship": "先に食べる家族へ訂正する人",
+      "structure": "混ぜる誤り→盛付け→表示→スープ加熱済→器の制約→本人だけ別添え→本人分準備不要→名前別容器→残手順",
+      "difficulty_basis": "直前に全文の手順は提示されておらず、工程の更新と人別条件を統合して相手の今の手順を組む。長さ自体は加点しない。",
+      "author_self_check": "食品安全の専門助言を求める課題ではなく公開された手順の更新。温度や時間は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001452",
+      "authored_hash": "3fd55f2dd5eb13049217a157d4cfd875c3a027a5eb3e5b4cc6ec40a3dd3c52f1",
+      "topic": "反省が終わっても残るしょんぼり",
+      "purpose": "責任の認識と前向きな感情への整理を同一にしない",
+      "style": "穏やかな普通体",
+      "relationship": "反省後の気持ちを話す人",
+      "structure": "教訓化への違和感→自己責任認識→対策の場と分離→返信不要→反省会終了",
+      "difficulty_basis": "本人が求める場の機能は明示済みで、過剰な免責も再教育もせず受ける負荷。",
+      "author_self_check": "無条件に励ますことを唯一解にせず短い了承も許容。"
+    },
+    {
+      "id": "ja-conversation-mt-001453",
+      "authored_hash": "e362b730c0ad91a70999c43f9d959be9f1f83be13470ea0ac1afcba633f4caeb",
+      "topic": "本の重さと感想への心理的負担の取り違え",
+      "purpose": "省略した対象を実物の本と机へ戻す",
+      "style": "友人への短い声かけ",
+      "relationship": "本を受け取る友人",
+      "structure": "重量の省略→心理的誤読→机の指定→代行不要→言い直し",
+      "difficulty_basis": "取り違えは解決済みで、最終は本と机の動作だけを自然に言い直す。",
+      "author_self_check": "机を見たと主張せず提示された指示語としてこの机を使う。"
+    },
+    {
+      "id": "ja-conversation-mt-001454",
+      "authored_hash": "4ec1ce780ddc31e12dfbc96b27fd8637a5c21cceb4637af1fcee900ca73d27ba",
+      "topic": "列に加わりつつ輪郭からはみ出す皿",
+      "purpose": "物の差を性格に見立てる軽口を受ける",
+      "style": "軽い普通体",
+      "relationship": "片付け中の小話の相手",
+      "structure": "重ねる→サイズ差→所属と輪郭の比喩",
+      "difficulty_basis": "皿についての見立てを人間関係の実話に置き換えない低い負荷。",
+      "author_self_check": "積み方の安全性や破損の状態は未提示。"
+    },
+    {
+      "id": "ja-conversation-mt-001455",
+      "authored_hash": "73f8c58df9de0342125862742158d4830c735969c76d473c41ff2979c8f3c3fa",
+      "topic": "討論中の部分的納得と練習役の交換",
+      "purpose": "本人の本心を決めず最新の配役で反論に応じる",
+      "style": "討論練習の丁寧な応答",
+      "relationship": "架空学校の施策を論じる練習相手",
+      "structure": "反対役→具体反論→納得と立場の区別→役交換→元の反論をuserが使用",
+      "difficulty_basis": "役交換は明示済みだが、最新の反論へ賛成側として応答する内容は未提示。別案を提案として述べれば現実の設備を補わない。",
+      "author_self_check": "参考の別室案だけを唯一解とせず、負担を認めた他の賛成側の調整案や理由も許容する。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e4b84521bf118b8189d02a5718f2411f0bd54c2823c7382da92d2b5b54d4b7c0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

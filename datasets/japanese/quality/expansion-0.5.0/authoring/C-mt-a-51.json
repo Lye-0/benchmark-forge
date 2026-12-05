@@ -1,0 +1,90 @@
+{
+  "batch_id": "C-mt-a-51",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000871",
+      "authored_hash": "5fdec8525666ab3513808a6822486dd695aa2be00992dcffcf7911a6e3eafda4",
+      "topic": "全員の範囲を公開した集団へ限定する",
+      "purpose": "明示された対象集合を部屋の全員へ広げない",
+      "style": "理由の分かる平易な説明",
+      "relationship": "集団表現の意味を検討する学習者",
+      "structure": "話者を含む疑問→来客の範囲→生徒/教師→真の矛盾例→恣意的変更の否定→新しい役割集団→明示範囲→判定",
+      "difficulty_basis": "全員という語だけで全在場者を数えず、先に公開された歌う六人に範囲を固定する。一般的な文脈逃れでなく、明示設定を根拠に両立を判断する。",
+      "author_self_check": "帰った行き先を自宅と限定しない。過去の例の受付や生徒の設定を最終の合唱へ混ぜない。"
+    },
+    {
+      "id": "ja-conversation-mt-000872",
+      "authored_hash": "2e788762808b09dff22268d924617f5707b6f4015425412b995efbe6b43c3f52",
+      "topic": "映画の鑑賞完了と感想未整理",
+      "purpose": "好き嫌いを代決せず視聴した現在を伝える",
+      "style": "友人への短い普通体",
+      "relationship": "薦められた映画を見た人",
+      "structure": "好み質問→鑑賞済み→感想未整理→未来約束なし→現状の返事",
+      "difficulty_basis": "映画を最後まで見た事実と好みの結論があることを分け、評価を求められても未整理の状態を忠実に伝える。",
+      "author_self_check": "本の部分感想の範囲問題とは異なり、鑑賞範囲は完全だが評価が未形成である。"
+    },
+    {
+      "id": "ja-conversation-mt-000873",
+      "authored_hash": "d60826ed02e05b1e300124d08aaaa90c409e813c93db2439787ff7a85f34abfa",
+      "topic": "開いたページと次の練習順の分離",
+      "purpose": "視界の最新対象でなく決めた順を回復する",
+      "style": "手だけの短答",
+      "relationship": "楽器練習の順を確認する人",
+      "structure": "左右の順→第一部分完了→ページ未変更→順だけの確認",
+      "difficulty_basis": "残っているページに引かれず、終了済み部分と次の予定の区別から答える。",
+      "author_self_check": "楽譜の音や演奏能力の判断は不要。"
+    },
+    {
+      "id": "ja-conversation-mt-000874",
+      "authored_hash": "c04050364bc4101e4ac4f5ab31ce74da99dab444966ed0d8bd895f4ac5b0d0ff",
+      "topic": "再生しないまま同行したイヤホン",
+      "purpose": "機材と実際の使用のずれを一緒に笑う",
+      "style": "短い軽口",
+      "relationship": "日常のうっかりを共有する相手",
+      "structure": "散歩後の発見→事実の受け取り→機材だけの比喩",
+      "difficulty_basis": "三発言で示された再生忘れを受ける低負荷の雑談。",
+      "author_self_check": "先行C1244の猫とパン袋の小話に重なる旧稿を全面撤回。音楽の未再生という別の場面と冗談へ書き直し、静かな環境や故障は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000875",
+      "authored_hash": "32b22cda3dbb21faee36774c78790f231dd4e31d76cafed8e926906f792504b9",
+      "topic": "拝読の主体といただくの受益者を分ける",
+      "purpose": "丁寧語の追加で主体のねじれが解消するという反論へ応じる",
+      "style": "先生への自然な敬体の一文",
+      "relationship": "作文を読んでもらった本人",
+      "structure": "誤った謙譲語→受益形の反論→行為主体→事実の範囲→既実施への礼",
+      "difficulty_basis": "いただくの受け手が自分でも読む主体は先生である点を保ち、謙譲語と受益表現の組合せを修正する。",
+      "author_self_check": "旧添付受信の礼は既存の確認段階を分ける礼に近いため、敬語の主体と受益の区別という別の評価点へ全面再著述。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000871",
+      "before_hash": "2f31b3378ac3443efa37b978c044ba626af4d8125c8b3ab69cdc882a2f1f5de4",
+      "after_hash": "5fdec8525666ab3513808a6822486dd695aa2be00992dcffcf7911a6e3eafda4",
+      "reason": "著者自己点検：帰宅先は未提示なのでexpectedの帰宅済みをその場から帰ったへ限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000875",
+      "before_hash": "5d23accb7becf2e3745311cc7081760edb9aa257e09106224fcb6a8635ee29df",
+      "after_hash": "32b22cda3dbb21faee36774c78790f231dd4e31d76cafed8e926906f792504b9",
+      "reason": "著者自己点検：添付受信/未確認の礼という旧稿を、拝読の主体といただくの受益者の区別へ全欄再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000874",
+      "before_hash": "d00e67f6e136e29d81fef6a89260dc1a2fec7031db0f710b4f417960277cc99e",
+      "after_hash": "c04050364bc4101e4ac4f5ab31ce74da99dab444966ed0d8bd895f4ac5b0d0ff",
+      "reason": "独立peerが先行C1244との猫/パン袋/監督の近似を指摘。場面・目的をイヤホンの未再生といううっかりの共有へ全面再著述。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d5ac4c5a8fc3fe89d4232243be43376800461197873a8f5aee800c7749732c28",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

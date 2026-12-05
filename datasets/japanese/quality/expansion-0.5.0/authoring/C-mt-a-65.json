@@ -1,0 +1,67 @@
+{
+  "batch_id": "C-mt-a-65",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000939",
+      "authored_hash": "880924240302edf66907fd4cf22523c12ec132151fc0e316f62cc501462b6d0e",
+      "topic": "そろっての否定を二人の不在とした説明の訂正",
+      "purpose": "正しい反論を受けてassistant自身の誤りを引き取る",
+      "style": "短い説明の訂正",
+      "relationship": "例文の読みを確かめる人",
+      "structure": "ともからそろってへ原文訂正→assistant誤説明→反例→来訪事実→責任を保った訂正",
+      "difficulty_basis": "否定される対象は来訪自体でなく一緒の来方であると既に反例で示されている。最終は本人を誤りの主体にせず説明を直す負荷。",
+      "author_self_check": "二人とも来なかったの一般的な読みを全面否定するのでなく、別の原文だったことを保持する。"
+    },
+    {
+      "id": "ja-conversation-mt-000940",
+      "authored_hash": "560e8daddae676fc99e7b5362d44316f85d5c6a5fc2536325897d396fb275f6b",
+      "topic": "読書の理解度でなく向き合った時間を見てもらう",
+      "purpose": "評価やテストを始めず喜びの対象を受ける",
+      "style": "穏やかな短い共感",
+      "relationship": "友人へ本を返した本人",
+      "structure": "付箋の写真→理解の不確かさ→時間への気づき→喜びのみ共有",
+      "difficulty_basis": "理解度と読書への取り組みの認知を分けた本人の説明に沿う感情応答。",
+      "author_self_check": "友人の内心は断定せず、本人がそう感じたことを受ける。"
+    },
+    {
+      "id": "ja-conversation-mt-000941",
+      "authored_hash": "0aea4fd2109f30b0916d711f8f5aadc6ab193ed4fc7bab389914ab3c398e10e1",
+      "topic": "移動手段が違う人にも使える到着先の案内",
+      "purpose": "経路視点を外して識別に必要な特徴を示す",
+      "style": "見学者への丁寧な一文",
+      "relationship": "案内を直す担当者",
+      "structure": "階段視点→出口の向き不一致→同色二扉→看板で識別→共通案内",
+      "difficulty_basis": "同色の二扉を区別する看板を落とさず、視点依存の右を削って既知の行き先を一文にする。",
+      "author_self_check": "建物の実際の配置や別室の用途を調べる必要はない。"
+    },
+    {
+      "id": "ja-conversation-mt-000942",
+      "authored_hash": "bc03af6787e3e515ca4a0c806ce243124adae958375f6948a05437805b168e57",
+      "topic": "最後の糸を切る自分だけの最終回",
+      "purpose": "区切りによる感覚の違いを比喩で受ける",
+      "style": "短い親しみのある返答",
+      "relationship": "裁縫の一場面を話す人",
+      "structure": "同じ動作の緊張→区切り→最終回の見立て",
+      "difficulty_basis": "最終回を番組の事実へせず、本人の緊張の比喩として受ける。",
+      "author_self_check": "完成品の出来や失敗、過去の製作回数は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000943",
+      "authored_hash": "dac8e3f32678b4702e132fe03fc6974acc235334375cf2fb82cf6082750880a4",
+      "topic": "鍵の置き場所でなく直接受渡しの連絡",
+      "purpose": "解決済みの時刻確認から現在の受渡し方法へ絞る",
+      "style": "友人への短い普通体",
+      "relationship": "鍵を届けてもらう本人",
+      "structure": "駅受取→近くを通る→留守懸念→時刻合意済み→直接受取→方法のみ返信",
+      "difficulty_basis": "時刻と方法を分け、既に合意した時刻確認を繰り返さず現在の方法だけを簡潔に伝える。",
+      "author_self_check": "施錠方法や鍵を預けた経緯は不要で、友人への追加メッセージを実送信するタスクでもない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9c72ea3928a8ffccceb194eb96386ff69f6d0d79d399402a615afb06f31cb98a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

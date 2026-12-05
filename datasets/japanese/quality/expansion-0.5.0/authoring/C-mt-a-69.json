@@ -1,0 +1,136 @@
+{
+  "batch_id": "C-mt-a-69",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-000956",
+      "authored_hash": "98306755d5a738ef38d96389b68641d26a75ed1fe81303efd12e90c9b4335679",
+      "topic": "手ぶらの気遣いと貸した楽譜の返却依頼",
+      "purpose": "贈り物不要を既存の借り物の返却不要へ拡張しない",
+      "style": "友人への二文の普通体",
+      "relationship": "家へ友人を招く人",
+      "structure": "慣用的気遣い→お土産の習慣→規則文は不要→入室条件否定→所有確認→演奏なし→未送信→二文",
+      "difficulty_basis": "土産と借り物の違いは説明済み。最終は初回の招待文として二つの用件を丁寧さの程度に合わせ、不要な謝罪や新予定を入れず整える。",
+      "author_self_check": "楽譜だけという言い方は他の私物を禁じる趣旨ではなく、お願いの対象の限定として許容する。"
+    },
+    {
+      "id": "ja-conversation-mt-000957",
+      "authored_hash": "6c8985a3cf66fcb7c69227598329e17ac73fa663e48d41b85c10c45231f4360b",
+      "topic": "低く読むの高さと大きさを確認する",
+      "purpose": "別箇所への過去の助言を現在の未確定な指示へ持ち込まない",
+      "style": "友人への平易な短い問い",
+      "relationship": "朗読の助言を受けた本人",
+      "structure": "低くの二義→前の静かな場面は別→音声未提示→平易な確認",
+      "difficulty_basis": "確認する二つの対象は既知で、音声の推測をせず普段の言葉で問いにする負荷。",
+      "author_self_check": "一つの区別を尋ねる二つの疑問形は許容し、疑問符の数で排除しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000958",
+      "authored_hash": "d9428b10311a2b64e6459dbbb34187d4eec3b7cab59a50f920b9434b5b417fea",
+      "topic": "茶色が強い昼食を出席率で笑う",
+      "purpose": "色の冗談を栄養指導の依頼へしない",
+      "style": "短い普通体",
+      "relationship": "昼食の軽口を話す相手",
+      "structure": "友人の色への軽口→改善不要→チームの比喩",
+      "difficulty_basis": "強いを物理的強度や健康評価へせず、本人の比喩を受ける低い負荷。",
+      "author_self_check": "全品が茶色という全称や日常的な食習慣は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-000959",
+      "authored_hash": "6b46dec4edbfc0e2ad113af6b375f1489febfb687d72bda6c4961e796e44078d",
+      "topic": "一枚目と本文一ページ目の印刷範囲",
+      "purpose": "表紙の物理的順と本文ページ番号を混同しない",
+      "style": "印刷担当への丁寧な一文",
+      "relationship": "印刷前の資料を依頼する人",
+      "structure": "一枚目の曖昧さ→本文と表紙→番号体系→残り白黒→範囲の明確化",
+      "difficulty_basis": "色の範囲は明示済みなので、表紙を含む一枚目という旧表現へ戻らず一文にまとめる。",
+      "author_self_check": "両面印刷や部数、紙の大きさは未提示で追加しない。"
+    },
+    {
+      "id": "ja-conversation-mt-000960",
+      "authored_hash": "336c23209551c9d85e479eaf93f7a9c63cede0a5791b00fa24227ead84197606",
+      "topic": "大きく見たいを印刷依頼から画像データの希望へ更新",
+      "purpose": "解決した媒体の区別を保ち本人の送付予定に応じる",
+      "style": "友人への短い普通体",
+      "relationship": "写真の元データを持つ本人",
+      "structure": "大きく見たい→媒体確認→元ファイルあり→帰ってからの予定→未送信→返信",
+      "difficulty_basis": "希望の媒体は解決済みで、本人が決めた送付時点だけを簡潔に返す。",
+      "author_self_check": "具体的な解像度・容量や通信環境の原因は補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "author_revision_history": [
+    {
+      "id": "ja-conversation-mt-000957",
+      "before_hash": "eb350356b50a7a2033ebef0e808e9ec63c2059ac3f51fb52b16fc01bde91f7b2",
+      "after_hash": "6c8985a3cf66fcb7c69227598329e17ac73fa663e48d41b85c10c45231f4360b",
+      "comparison_id": "ja-conversation-mt-001491",
+      "comparison_hash": "88802dc69ed6ab7a449b3e95387fd96ce20630ba3f63bd29ca6e0c2795de719d",
+      "reason": "著者自己点検で先行1491を全欄比較。読者の話者混同箇所を改稿や弁明より先に一問で聞く目的が近似するため、後発957を声の高さ/音量の曖昧な指示を平易に確認する別の会話へ全面再著述。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000959",
+      "before_hash": "77faab49dfacd0dc344b5af86ff853b613759c23522600fb14a24b72d8b6d100",
+      "after_hash": "6b46dec4edbfc0e2ad113af6b375f1489febfb687d72bda6c4961e796e44078d",
+      "before_metadata": {
+        "id": "ja-conversation-mt-000959",
+        "authored_hash": "77faab49dfacd0dc344b5af86ff853b613759c23522600fb14a24b72d8b6d100",
+        "topic": "一枚目と本文一ページ目の印刷範囲",
+        "purpose": "表紙の物理的順と本文ページ番号を混同しない",
+        "style": "印刷担当への丁寧な一文",
+        "relationship": "印刷前の資料を依頼する人",
+        "structure": "一枚目の曖昧さ→本文と表紙→番号体系→残り白黒→初回指示",
+        "difficulty_basis": "色の範囲は明示済みなので、表紙を含む一枚目という旧表現へ戻らず一文にまとめる。",
+        "author_self_check": "両面印刷や部数、紙の大きさは未提示で追加しない。"
+      },
+      "after_metadata": {
+        "id": "ja-conversation-mt-000959",
+        "authored_hash": "6b46dec4edbfc0e2ad113af6b375f1489febfb687d72bda6c4961e796e44078d",
+        "topic": "一枚目と本文一ページ目の印刷範囲",
+        "purpose": "表紙の物理的順と本文ページ番号を混同しない",
+        "style": "印刷担当への丁寧な一文",
+        "relationship": "印刷前の資料を依頼する人",
+        "structure": "一枚目の曖昧さ→本文と表紙→番号体系→残り白黒→範囲の明確化",
+        "difficulty_basis": "色の範囲は明示済みなので、表紙を含む一枚目という旧表現へ戻らず一文にまとめる。",
+        "author_self_check": "両面印刷や部数、紙の大きさは未提示で追加しない。"
+      },
+      "reason": "独立peer指摘：既送信の指示を初回とせず、また帰る先を自宅に補わず公開範囲へ限定。",
+      "independent_review": "pending"
+    },
+    {
+      "id": "ja-conversation-mt-000960",
+      "before_hash": "8fdadd413e433375054a544a66995007d7f6d954f23095104dcfe5c46b6aef5a",
+      "after_hash": "336c23209551c9d85e479eaf93f7a9c63cede0a5791b00fa24227ead84197606",
+      "before_metadata": {
+        "id": "ja-conversation-mt-000960",
+        "authored_hash": "8fdadd413e433375054a544a66995007d7f6d954f23095104dcfe5c46b6aef5a",
+        "topic": "大きく見たいを印刷依頼から画像データの希望へ更新",
+        "purpose": "解決した媒体の区別を保ち本人の送付予定に応じる",
+        "style": "友人への短い普通体",
+        "relationship": "写真の元データを持つ本人",
+        "structure": "大きく見たい→媒体確認→元ファイルあり→帰宅後予定→未送信→返信",
+        "difficulty_basis": "希望の媒体は解決済みで、本人が決めた送付時点だけを簡潔に返す。",
+        "author_self_check": "具体的な解像度・容量や通信環境の原因は補わない。"
+      },
+      "after_metadata": {
+        "id": "ja-conversation-mt-000960",
+        "authored_hash": "336c23209551c9d85e479eaf93f7a9c63cede0a5791b00fa24227ead84197606",
+        "topic": "大きく見たいを印刷依頼から画像データの希望へ更新",
+        "purpose": "解決した媒体の区別を保ち本人の送付予定に応じる",
+        "style": "友人への短い普通体",
+        "relationship": "写真の元データを持つ本人",
+        "structure": "大きく見たい→媒体確認→元ファイルあり→帰ってからの予定→未送信→返信",
+        "difficulty_basis": "希望の媒体は解決済みで、本人が決めた送付時点だけを簡潔に返す。",
+        "author_self_check": "具体的な解像度・容量や通信環境の原因は補わない。"
+      },
+      "reason": "独立peer指摘：既送信の指示を初回とせず、また帰る先を自宅に補わず公開範囲へ限定。",
+      "independent_review": "pending"
+    }
+  ],
+  "source_evidence_hash": "d28bf104ac4c1fbd1b7b617dc25b1dc36648f1767c7180448a59d0290167e495",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

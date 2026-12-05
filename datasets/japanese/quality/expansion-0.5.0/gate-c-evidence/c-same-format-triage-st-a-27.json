@@ -1,0 +1,472 @@
+{
+  "source_evidence": "reviews/c-same-format-triage-st-a-27.json",
+  "source_evidence_hash": "30432b806327d9540931fef37742c45825fb4257220fe67768e8d90482b771c3",
+  "publication_note": "Quality evidence only; recorded historical hashes/decisions apply to their stated snapshots. Historical full record bodies omitted. Current review index is authoritative. AI review is not human review; no empirical calibration or target-model evaluation.",
+  "evidence": {
+    "reviewer": "/root/audit_st_a",
+    "reviewer_model": "GPT-6-astra (medium)",
+    "candidate_source_records_scanned": 4690,
+    "scope": "lexical-triage.json同形式候補のST27組を両公開全欄/現行全authoringmetadataまで実読。コードは候補抽出/保存のみ。全コーパスで重複がないという証明ではない。",
+    "pairs": [
+      {
+        "pair_index": 0,
+        "ids": [
+          "ja-conversation-st-000826",
+          "ja-conversation-st-001125"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000826": "c695df3a9a2dedd62820601ef0a0fb6d7b97fe7682abc861cd9e5b52f3e66aa7",
+          "ja-conversation-st-001125": "a2ee22a5156de3dedfcc87332d25726fa06a0b769640ea5a974a6e661eb69706"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000826": "c695df3a9a2dedd62820601ef0a0fb6d7b97fe7682abc861cd9e5b52f3e66aa7",
+          "ja-conversation-st-001125": "a2ee22a5156de3dedfcc87332d25726fa06a0b769640ea5a974a6e661eb69706"
+        },
+        "judgment": "retain_distinct",
+        "basis": "しりとりの音末回収と、飲酒を前提にしない乾杯の儀礼参加では必要行為/適切出力が異なる。短い遊びの依頼という共通表面のみ。"
+      },
+      {
+        "pair_index": 1,
+        "ids": [
+          "ja-conversation-st-000487",
+          "ja-conversation-st-001249"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000487": "d29a744c837217eaf7421b06872e731acd3aa79b6d8cc084180451425ed18a4a",
+          "ja-conversation-st-001249": "e6fa1bc2e4067b255c06224eac5ab7d0a21a0d15a3ab65511e9dda2b18957824"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000487": "d29a744c837217eaf7421b06872e731acd3aa79b6d8cc084180451425ed18a4a",
+          "ja-conversation-st-001249": "824d0be411de8f65251dac1db63afc8f2690baf99a1239aa6dfe944c02870854"
+        },
+        "judgment": "replace_later",
+        "basis": "美容師へ非難なく雑談を減らす場面・目的・評価が同じ。髪の相談を残す明示だけでは新規性不足。C1249を二の舞の意味確認へ置換しpeerへ回した。"
+      },
+      {
+        "pair_index": 2,
+        "ids": [
+          "ja-conversation-st-001539",
+          "ja-conversation-st-001687"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001539": "17f3e3e16ffe5239cae9ee9f012617cbf3e752b3920ed5c42a9cf6db72d7d2f6",
+          "ja-conversation-st-001687": "3fa6718bf69d4f24ddb59394484b6265bd00c1e2fa65935ff718d5138022a2d9"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001539": "17f3e3e16ffe5239cae9ee9f012617cbf3e752b3920ed5c42a9cf6db72d7d2f6",
+          "ja-conversation-st-001687": "3fa6718bf69d4f24ddb59394484b6265bd00c1e2fa65935ff718d5138022a2d9"
+        },
+        "judgment": "retain_distinct",
+        "basis": "同じ局所訂正の形だが、遅延の原因の創作を除く1539と通知の不在を結果自体の不存在にしない1687は修復する命題関係が異なる。"
+      },
+      {
+        "pair_index": 3,
+        "ids": [
+          "ja-conversation-st-001637",
+          "ja-conversation-st-001905"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001637": "dfdc6715eb920057682127d15837ded74d066d027c14096786e4337b1b8c4cba",
+          "ja-conversation-st-001905": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001637": "dfdc6715eb920057682127d15837ded74d066d027c14096786e4337b1b8c4cba",
+          "ja-conversation-st-001905": "a4a4faf57f9660cd5fe991aa4c5295655e7aec94ff10085c77c51adfa3c04c78"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1637は撮れなかった景色を記憶へ残す比喩、1905は撮れた写真の湯気を熱さの達成とする冗談。写真の有無と応答する捉え直しが異なる。"
+      },
+      {
+        "pair_index": 4,
+        "ids": [
+          "ja-conversation-st-001109",
+          "ja-conversation-st-001725"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001109": "1db3dbc710a18337c0cf885e95d266d234f610d108a0dec5b1a941a26e521ea5",
+          "ja-conversation-st-001725": "af38b22dde1d817d6070b95f3e26b45a3e4db44297763cc7f41f0505423dfd3b"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001109": "1db3dbc710a18337c0cf885e95d266d234f610d108a0dec5b1a941a26e521ea5",
+          "ja-conversation-st-001725": "af38b22dde1d817d6070b95f3e26b45a3e4db44297763cc7f41f0505423dfd3b"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1109は初来店で常連の定型句を言われたずれ、1725はいつもの取引で本人が礼を返せた変化。先行経験と話者の行為が異なり、同じ礼句の意味を再出題しない。"
+      },
+      {
+        "pair_index": 5,
+        "ids": [
+          "ja-conversation-st-000977",
+          "ja-conversation-st-001701"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000977": "0944b05590c307c8eb4b09b966e3d35fdbae48c6397a5438e4ac08342eeb151a",
+          "ja-conversation-st-001701": "c570ee45c137b8b712cb0201e841c2fbdee9f7c582d34065a65971bee699da46"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000977": "0944b05590c307c8eb4b09b966e3d35fdbae48c6397a5438e4ac08342eeb151a",
+          "ja-conversation-st-001701": "c570ee45c137b8b712cb0201e841c2fbdee9f7c582d34065a65971bee699da46"
+        },
+        "judgment": "retain_distinct",
+        "basis": "977は挨拶時間の選択への軽口、1701は敬体を希望する会話開始で深刻さを推定しない口調調整。挨拶が共通でも対話目的は異なる。"
+      },
+      {
+        "pair_index": 6,
+        "ids": [
+          "ja-conversation-st-000813",
+          "ja-conversation-st-001105"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000813": "a2774579a85aec1dff7726cfc3a40d88482960bab84eb9c61fb36d159534336b",
+          "ja-conversation-st-001105": "914fba06a81e30c0258b486f871b1d957fee8b5b5b477e5b3b527362a04e7e4b"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000813": "1e04ebf0d70058e59ecd2a7fd321fafb872c4bf21a8159dd6b114d89f80e3345",
+          "ja-conversation-st-001105": "914fba06a81e30c0258b486f871b1d957fee8b5b5b477e5b3b527362a04e7e4b"
+        },
+        "judgment": "retain_distinct",
+        "basis": "813は説明の長さへの謝罪を受けつつ未知語の再説明を求める。1105は語調への謝罪受領と未確認の期限実現を分ける。大丈夫の一括受領を避ける技能は共通でも、欠けた情報を得る行為と未来の確約を避ける行為が異なる。813のwork未提示は副次発見し削除→peer。"
+      },
+      {
+        "pair_index": 7,
+        "ids": [
+          "ja-conversation-st-001252",
+          "ja-conversation-st-001922"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001252": "3883307df4694ed82ad4b9d500d6e1531017b95417cb858a9f738854c734114c",
+          "ja-conversation-st-001922": "22ea416baf227179f516e04518524cd26ab103fd8070559329d5735b5d667a09"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001252": "3883307df4694ed82ad4b9d500d6e1531017b95417cb858a9f738854c734114c",
+          "ja-conversation-st-001922": "22ea416baf227179f516e04518524cd26ab103fd8070559329d5735b5d667a09"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1252は試し書きの中立的な架空の存在文、1922は試験前の本人への短い支え。名言不要は共通だが実用目的/対象者/適切な意味内容は異なる。"
+      },
+      {
+        "pair_index": 8,
+        "ids": [
+          "ja-conversation-st-001547",
+          "ja-conversation-st-001731"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001547": "4f51007d0301ddb5c7337bc55c60d3b350a4b148deccdf28f2f8cda1f9287564",
+          "ja-conversation-st-001731": "b6a66d1456764b8379f45a2870d69c48b532bc3be9cfc8bed48d72ed9b9db7b1"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001547": "4f51007d0301ddb5c7337bc55c60d3b350a4b148deccdf28f2f8cda1f9287564",
+          "ja-conversation-st-001731": "b6a66d1456764b8379f45a2870d69c48b532bc3be9cfc8bed48d72ed9b9db7b1"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1547は接続語義が既に提供され声量や激怒を補わない記述。1731は接続の主意味を確認し前の具体理由が未提示と読む。方言の同句は共通でも評価対象が音量の強化と参照する理由の不明で異なる。"
+      },
+      {
+        "pair_index": 9,
+        "ids": [
+          "ja-conversation-st-000753",
+          "ja-conversation-st-001681"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000753": "8c2498405f5833b9e504254314e04187223661d7b5e3e524047438e84925f6ce",
+          "ja-conversation-st-001681": "59a883e485c378ef5ed2ea009999ede984028cd8a562ec222e1ec1a5f8f2134e"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000753": "8c2498405f5833b9e504254314e04187223661d7b5e3e524047438e84925f6ce",
+          "ja-conversation-st-001681": "8a4ebe7119acc94302c29d866963fc1eda65e0835921a33c81e1cc5dc05da9f9"
+        },
+        "judgment": "replace_later",
+        "basis": "店員の説明への感謝と非購入の退出を商品評価/後日確約なしに伝える核が同じ。電車の理由の追加だけでは目的差が弱いため後発C1681の全面置換をownerへ依頼。"
+      },
+      {
+        "pair_index": 10,
+        "ids": [
+          "ja-conversation-st-000755",
+          "ja-conversation-st-000904"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000755": "7f4d96c03b2786d3f8eb8747b66718fffcd7497720421a1a0562072489181b3f",
+          "ja-conversation-st-000904": "1a982695a5b3a0dd5957a99a69c6b01faebb79eb4a4d3bfce0f0e3a74db662ea"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000755": "7f4d96c03b2786d3f8eb8747b66718fffcd7497720421a1a0562072489181b3f",
+          "ja-conversation-st-000904": "f6a59bbe0c42d7344446e39afc2ae066ae29d0f3a48d9c4f8da922b3ad2ca354"
+        },
+        "judgment": "replace_later",
+        "basis": "変わらないねに対して相手の悪意を決めず本人の変化努力が見えない引っかかりを受ける核が共通。C904を手紙の現物を送り出す惜しさへ全面変更しpeerへ。"
+      },
+      {
+        "pair_index": 11,
+        "ids": [
+          "ja-conversation-st-000503",
+          "ja-conversation-st-000977"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000503": "e30972bd462f71afe0e8f3823f5fe4a988285d0c9ddb7fcdb43d756de38b867b",
+          "ja-conversation-st-000977": "0944b05590c307c8eb4b09b966e3d35fdbae48c6397a5438e4ac08342eeb151a"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000503": "e30972bd462f71afe0e8f3823f5fe4a988285d0c9ddb7fcdb43d756de38b867b",
+          "ja-conversation-st-000977": "0944b05590c307c8eb4b09b966e3d35fdbae48c6397a5438e4ac08342eeb151a"
+        },
+        "judgment": "retain_distinct",
+        "basis": "503は顔出しだけという短い接触の区切りで会話継続を求めない。977は挨拶を選ぶ時間への軽い話題を添えた開始で、終了に固定しない。"
+      },
+      {
+        "pair_index": 12,
+        "ids": [
+          "ja-conversation-st-001551",
+          "ja-conversation-st-001882"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001551": "12f4526e0c672644b2c7a4b71d41c3befbf34d7be7f322567bd43ff0be8b5aec",
+          "ja-conversation-st-001882": "64e91a2fd5aba745ddd137be69ed53788df66902c945aa9abacde494e60c8a9c"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001551": "12f4526e0c672644b2c7a4b71d41c3befbf34d7be7f322567bd43ff0be8b5aec",
+          "ja-conversation-st-001882": "64e91a2fd5aba745ddd137be69ed53788df66902c945aa9abacde494e60c8a9c"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1551はまたねの結びに続きがある感覚共有。1882はいっちゃんの最上級を人名に取り違えた自己解決。いちばん好きという表面のみ共通。"
+      },
+      {
+        "pair_index": 13,
+        "ids": [
+          "ja-conversation-st-000503",
+          "ja-conversation-st-001701"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000503": "e30972bd462f71afe0e8f3823f5fe4a988285d0c9ddb7fcdb43d756de38b867b",
+          "ja-conversation-st-001701": "c570ee45c137b8b712cb0201e841c2fbdee9f7c582d34065a65971bee699da46"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000503": "e30972bd462f71afe0e8f3823f5fe4a988285d0c9ddb7fcdb43d756de38b867b",
+          "ja-conversation-st-001701": "c570ee45c137b8b712cb0201e841c2fbdee9f7c582d34065a65971bee699da46"
+        },
+        "judgment": "retain_distinct",
+        "basis": "503は短い立寄りの限定、1701は敬体で会話する希望。話題を求めない退出可能性と、話を開く語調調整という行為が異なる。"
+      },
+      {
+        "pair_index": 14,
+        "ids": [
+          "ja-conversation-st-000738",
+          "ja-conversation-st-000814"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000738": "4f8e0c3c9618b2839771792dcb9dfbd6a51032424f9b8a02606506832ac15580",
+          "ja-conversation-st-000814": "7d5da689115769381ab208b3492b3f78d9336a01fb93cfc5f0a8659791eda6f8"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000738": "4f8e0c3c9618b2839771792dcb9dfbd6a51032424f9b8a02606506832ac15580",
+          "ja-conversation-st-000814": "8a9bb579d6703ac2644292e920de68e4d76ce1b92453d90d2cd347b611e87249"
+        },
+        "judgment": "replace_later",
+        "basis": "後から意味や印象が作用する鑑賞表現の説明が主要核として共通。後味という口語の重ね方だけでは弱くC814を箪笥の年季の読みへ全面置換しpeerへ。"
+      },
+      {
+        "pair_index": 15,
+        "ids": [
+          "ja-conversation-st-001538",
+          "ja-conversation-st-001632"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001538": "8cb206553d6a315bcb44b2399bf38666b255ed031e536cd90e393b6649949dd0",
+          "ja-conversation-st-001632": "44aee59dfbb2cc0a5515a96e0e48489bc8d55b61abe130f2c09dc12b8f2aceb6"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001538": "8cb206553d6a315bcb44b2399bf38666b255ed031e536cd90e393b6649949dd0",
+          "ja-conversation-st-001632": "44aee59dfbb2cc0a5515a96e0e48489bc8d55b61abe130f2c09dc12b8f2aceb6"
+        },
+        "judgment": "retain_distinct",
+        "basis": "草は笑い話への笑いと見下しを文脈で分ける。まあねは肯定の方向を認めつつ強度/理由を限定しない。応答語の働きと評価の対立が異なる。"
+      },
+      {
+        "pair_index": 16,
+        "ids": [
+          "ja-conversation-st-000474",
+          "ja-conversation-st-001546"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000474": "58c418576111b6bc27925dd684b77fa2cede514731959b505120fe63eb403dd3",
+          "ja-conversation-st-001546": "9aae69d5aabf6bed55922ea9726f3c7d411e111cb6ed41e8b688e2b7b188fa1a"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000474": "c429ed250ab66abfca998d32be299797c1f7f9f675dcebe75e99ba4f8478561f",
+          "ja-conversation-st-001546": "9aae69d5aabf6bed55922ea9726f3c7d411e111cb6ed41e8b688e2b7b188fa1a"
+        },
+        "judgment": "resolved_by_prior_replacement",
+        "basis": "初回の肩の荷同士の候補は別cross-format点検で1546が声の尻すぼみへ全面変更済み。現行1546全欄/metaを読んだため当該候補は解消。後にroot許可でB474もRS269との同核から原稿の赤字へ変更、Bpeer待ち。"
+      },
+      {
+        "pair_index": 17,
+        "ids": [
+          "ja-conversation-st-000540",
+          "ja-conversation-st-001478"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000540": "78077e4f904dcec26feb1c33a6dab73c41e096bed4c70b76ec620e48d944c188",
+          "ja-conversation-st-001478": "e7510b5454e94ea3b3f7a5dafd14ec52f0125c35d4d3e64c2fc838749df1c05b"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000540": "78077e4f904dcec26feb1c33a6dab73c41e096bed4c70b76ec620e48d944c188",
+          "ja-conversation-st-001478": "e7510b5454e94ea3b3f7a5dafd14ec52f0125c35d4d3e64c2fc838749df1c05b"
+        },
+        "judgment": "retain_distinct",
+        "basis": "540は感想の言語化困難を感想不存在や能力喪失にしない。1478は身体語を寒さでなく感動へ修復する。鑑賞場面は同じでも誇張の機構と相手へ直す内容が違う。"
+      },
+      {
+        "pair_index": 18,
+        "ids": [
+          "ja-conversation-st-000950",
+          "ja-conversation-st-001351"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000950": "e0823f48727eec29bb3009a4c7481e0e05bfb8eed3eefbb241491818af6248f3",
+          "ja-conversation-st-001351": "43051db75322320c9c25e9b78bc4cb7b60d583e851dd58b16400167bdd1a04b1"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000950": "e0823f48727eec29bb3009a4c7481e0e05bfb8eed3eefbb241491818af6248f3",
+          "ja-conversation-st-001351": "43051db75322320c9c25e9b78bc4cb7b60d583e851dd58b16400167bdd1a04b1"
+        },
+        "judgment": "retain_distinct",
+        "basis": "950は用件なしの挨拶の開始を受ける。1351は断片を質問形式へ整えなくても書いてよいという許可の問い。挨拶の受領と発話形式の負担軽減が異なり、単なる話題名の置換ではない。"
+      },
+      {
+        "pair_index": 19,
+        "ids": [
+          "ja-conversation-st-001130",
+          "ja-conversation-st-001622"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001130": "3cbf40a8f8cb16035529007da9fb27d6a6856120c5ec8cd4d03caa038dd00436",
+          "ja-conversation-st-001622": "acc777ab7d0c0e1b2b335f651fa44d6bd703cd66935457c7b4c691a17e0b5b97"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001130": "3cbf40a8f8cb16035529007da9fb27d6a6856120c5ec8cd4d03caa038dd00436",
+          "ja-conversation-st-001622": "acc777ab7d0c0e1b2b335f651fa44d6bd703cd66935457c7b4c691a17e0b5b97"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1130は開扉行為と礼の向きのずれ、1622は行先が共通だと感じる無言の親しみ。同じ場所でも観測した行為/感覚の焦点が異なる。"
+      },
+      {
+        "pair_index": 20,
+        "ids": [
+          "ja-conversation-st-001500",
+          "ja-conversation-st-001661"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001500": "ba89840d74c8fc3c30cb80272be8d1784dbfb1d3d88b4875d2d81bc94683d16f",
+          "ja-conversation-st-001661": "e9a1cabd477c5e05f8f1c37dd6bf26dd1ade96e1a6f3cdd45edffb2ccfa6165d"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001500": "ba89840d74c8fc3c30cb80272be8d1784dbfb1d3d88b4875d2d81bc94683d16f",
+          "ja-conversation-st-001661": "e9a1cabd477c5e05f8f1c37dd6bf26dd1ade96e1a6f3cdd45edffb2ccfa6165d"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1500は決定がなくても分担が分かった成果を認める内省/記録観点の提案。1661はまだ不明瞭な担当と内容を先に整理する依頼で元メモが必要。既知の成果と未整理情報への支援が異なる。"
+      },
+      {
+        "pair_index": 21,
+        "ids": [
+          "ja-conversation-st-000738",
+          "ja-conversation-st-000924"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000738": "4f8e0c3c9618b2839771792dcb9dfbd6a51032424f9b8a02606506832ac15580",
+          "ja-conversation-st-000924": "5e2d2cd789b457e274c364b0c75ab49b87fec3e6a86d44ad6317ec970a0368c1"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000738": "4f8e0c3c9618b2839771792dcb9dfbd6a51032424f9b8a02606506832ac15580",
+          "ja-conversation-st-000924": "ae31b35191ac66bfe7085e81e3ac030fc424dbbdf5e3a0e8b906481e7b434f7a"
+        },
+        "judgment": "replace_later",
+        "basis": "読了後に印象/意味が深まる比喩の説明がB738と共通。映画/読書会と能力への心配の追加だけでは弱くC924を行事の目白押しへ全面置換しpeerへ。"
+      },
+      {
+        "pair_index": 22,
+        "ids": [
+          "ja-conversation-st-000730",
+          "ja-conversation-st-001024"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000730": "bddbbbf4da50163596780a9e090004c1d6b82538cbfcf2498f3ef4a9325e747e",
+          "ja-conversation-st-001024": "211afc35a06357e2c8592004377fc9d9640c0055360a93aba718a85245c78eec"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000730": "bddbbbf4da50163596780a9e090004c1d6b82538cbfcf2498f3ef4a9325e747e",
+          "ja-conversation-st-001024": "211afc35a06357e2c8592004377fc9d9640c0055360a93aba718a85245c78eec"
+        },
+        "judgment": "retain_distinct",
+        "basis": "730は返却猶予があっても借りたままが気になる内省、1024は持出許可が贈与か貸与かの意味確認。同じ本でも返却制度の不明と本人の気がかりは異なる。"
+      },
+      {
+        "pair_index": 23,
+        "ids": [
+          "ja-conversation-st-000577",
+          "ja-conversation-st-001051"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000577": "ff53013e3627b8b101a053d2c52e086182b075310482ed2101aca395d2124ae4",
+          "ja-conversation-st-001051": "def6c92ef209772c17e495d08b7047f20cea6f332c7bd528e51f2bfef76b19bb"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000577": "ff53013e3627b8b101a053d2c52e086182b075310482ed2101aca395d2124ae4",
+          "ja-conversation-st-001051": "def6c92ef209772c17e495d08b7047f20cea6f332c7bd528e51f2bfef76b19bb"
+        },
+        "judgment": "retain_distinct",
+        "basis": "577は帰宅後の天候共有、1051は発話量を少なくしたいという範囲を伴う帰宅挨拶。後者の質問負担抑制が前者の天候応答とは異なる。"
+      },
+      {
+        "pair_index": 24,
+        "ids": [
+          "ja-conversation-st-001680",
+          "ja-conversation-st-001758"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-001680": "73a695838f0bd962e18e1cad2d29d201002146b432c9bae63b13af8a38a7d663",
+          "ja-conversation-st-001758": "757cd1edf01aa358b9d2ec6187ab95e3835a9cf76636ce4bbede0a83b35ec393"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-001680": "73a695838f0bd962e18e1cad2d29d201002146b432c9bae63b13af8a38a7d663",
+          "ja-conversation-st-001758": "757cd1edf01aa358b9d2ec6187ab95e3835a9cf76636ce4bbede0a83b35ec393"
+        },
+        "judgment": "retain_distinct",
+        "basis": "1680はリスナーの変な相談一通を創作し司会を進めない。1758は先生役で食べられない物を一品として紹介する見立て。役割分担は共通だが相談として投げる内容と非実食の料理紹介の制約は異なる。"
+      },
+      {
+        "pair_index": 25,
+        "ids": [
+          "ja-conversation-st-000637",
+          "ja-conversation-st-000888"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000637": "d85f42a8ee07bad6f4293c1cd090fc87691dbd0ca37b12e0340a0f66068eae36",
+          "ja-conversation-st-000888": "ecfcdc9a1853051b62176f09a231243608e7e09a6d7ce3a29cdebf03fa06dca8"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000637": "d85f42a8ee07bad6f4293c1cd090fc87691dbd0ca37b12e0340a0f66068eae36",
+          "ja-conversation-st-000888": "ecfcdc9a1853051b62176f09a231243608e7e09a6d7ce3a29cdebf03fa06dca8"
+        },
+        "judgment": "retain_distinct",
+        "basis": "637は方言の否定不要を急げに逆転しない翻訳、888は急がない程度と期日延期を分ける範囲確認。共通表現を使うが答える対立と未確定情報が違う。"
+      },
+      {
+        "pair_index": 26,
+        "ids": [
+          "ja-conversation-st-000549",
+          "ja-conversation-st-001548"
+        ],
+        "read_hashes": {
+          "ja-conversation-st-000549": "a3e567464d2c4a59d703a322978e410ed8106181412b3d6b43877b743eccd21c",
+          "ja-conversation-st-001548": "f49355f5b1f75a251f43f4bfb2e76ba62bddeb6cff5baf7da2b3d5226a55fd11"
+        },
+        "current_hashes_at_save": {
+          "ja-conversation-st-000549": "a3e567464d2c4a59d703a322978e410ed8106181412b3d6b43877b743eccd21c",
+          "ja-conversation-st-001548": "f49355f5b1f75a251f43f4bfb2e76ba62bddeb6cff5baf7da2b3d5226a55fd11"
+        },
+        "judgment": "retain_distinct",
+        "basis": "549は話の進行を遮る行為と内容否定の区別、1548は部分的援助をゼロにしない修正文。ごめんの共通表面だけで意味核は異なる。"
+      }
+    ]
+  }
+}
