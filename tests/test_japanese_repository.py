@@ -25,11 +25,11 @@ from llm_benchmark.japanese_repository import (
 from llm_benchmark.japanese_schema import JapaneseConfig, Manifest
 from llm_benchmark.storage import Store
 
-CURRENT = "ja-conversation@0.5.3"
-CURRENT_COUNT = 5483
-CURRENT_INFERENCE_CASES = 6303
-CURRENT_MANIFEST = "9008852c598119480994d1642023891c1ca5b9b206c0d125e58a60d564d3c952"
-CURRENT_FREEZE = "14f1fd28e19a4c7c2e46d7431ff2db06ec77b5bc3362b26045ff85f471873050"
+CURRENT = "ja-conversation@0.5.4"
+CURRENT_COUNT = 5969
+CURRENT_INFERENCE_CASES = 6863
+CURRENT_MANIFEST = "88a83b608ffb844bb0c65a0eca5608862f1a121132550b93160471c3a4aa6c67"
+CURRENT_FREEZE = "eb14fdf80293fb7f01aaeaa2914a0467a1e9973736fe36ad07843ac9eddc01ba"
 OLD_FREEZE = "e08b17f5ecbc2184d2a9f6d583ecbb4693e9270a9d42df8f1c1ee02411ae8abd"
 LEGACY = [
     (
@@ -132,10 +132,10 @@ def test_release_identity_schema_parity_and_freeze(tmp_path, historical_releases
     result = import_repository_corpus(db)
     assert result == import_repository_corpus(db)
     assert result["report"]["types"] == {
-        "single_turn": 2207,
-        "multi_turn": 1639,
-        "minimal_pair": 820,
-        "response_selection": 817,
+        "single_turn": 2406,
+        "multi_turn": 1783,
+        "minimal_pair": 894,
+        "response_selection": 886,
     }
     frozen = build_japanese_set(
         db,
