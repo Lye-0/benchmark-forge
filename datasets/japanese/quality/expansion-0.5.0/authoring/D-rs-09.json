@@ -1,0 +1,57 @@
+{
+  "batch_id": "D-rs-09",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000779",
+      "authored_hash": "b7958f4d5a37eaea297ceafad5727a13e284a645289769fd4efb4738a0e7feba",
+      "topic": "二つの楽しみを合わせた外出の予想外の相手",
+      "purpose": "計画の折衷と軽い失敗談の落ちを一緒に受ける",
+      "style": "日常の小話と笑い",
+      "relationship": "気軽に出来事を話す相手",
+      "structure": "家で読書か散歩の選択・公園読書への折衷・蚊という予想外の落ち",
+      "difficulty_basis": "出来事自体は明示される23。本人の軽い落ちを受けるA/Dだけでなく、Bの逆評価も自然な皮肉として成立するため許容する。残るCは実際の外出を室内の想像へ変える。",
+      "author_self_check": "四候補に自然な軽い調子を保ち、笑の有無で正誤を分けない。A/Dを両満点とし、Dの蚊の相手という弱い会話的補完を未提示行為の捏造として減点しない。いいとこ取りを事前検索し直接候補なし。 Bの反対評価も軽口の文脈では皮肉として自然なため1へ再考。誤答だけ字義解釈する採点を避ける。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP peer: natural ironic reading of B in humorous conversation must not be uniquely literalized.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000779",
+            "original_record_hash": "d5a88d839253bd49e977cabca46d6d3ae52e3419abc29d7a60bab5f2a54d2d4f",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000779",
+            "authored_hash": "d5a88d839253bd49e977cabca46d6d3ae52e3419abc29d7a60bab5f2a54d2d4f",
+            "topic": "二つの楽しみを合わせた外出の予想外の相手",
+            "purpose": "計画の折衷と軽い失敗談の落ちを一緒に受ける",
+            "style": "日常の小話と笑い",
+            "relationship": "気軽に出来事を話す相手",
+            "structure": "家で読書か散歩の選択・公園読書への折衷・蚊という予想外の落ち",
+            "difficulty_basis": "本人が選択と結果を明示する31。いいとこ取りの辞書的説明より、けど以降の軽い困りごとに合う応答を選ぶ。",
+            "author_self_check": "四候補に自然な軽い調子を保ち、笑の有無で正誤を分けない。A/Dを両満点とし、Dの蚊の相手という弱い会話的補完を未提示行為の捏造として減点しない。いいとこ取りを事前検索し直接候補なし。"
+          },
+          "before_hash": "d5a88d839253bd49e977cabca46d6d3ae52e3419abc29d7a60bab5f2a54d2d4f",
+          "after_hash": "b7958f4d5a37eaea297ceafad5727a13e284a645289769fd4efb4738a0e7feba"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000780",
+      "authored_hash": "0e2b80104299e8ebd1c8c15bef2a7dde19f2cc037e740706f65de86a4f1acd06",
+      "topic": "書店の閲覧の勧めへの返事",
+      "purpose": "購入や貸出しを申し込まず店内で見る勧めを受ける",
+      "style": "店員への短い丁寧な返事",
+      "relationship": "客と書店の店員",
+      "structure": "閲覧の勧め・購入未決定・店内だけの希望",
+      "difficulty_basis": "希望範囲が明示される27。敬体が正解専用ではなく、四候補とも丁寧なまま引き受ける行為を比較する。",
+      "author_self_check": "MT1070の全履歴/全評価/metaを比較済み。旧は展示物を撫でる許可と持上げ禁止が手に取る定型と衝突する案内作成。本件は実際に許可された閲覧を客が受ける会話で、購入/貸出しへ進めない発話行為が焦点。Aの確認とCの直接受諾をどちらも満点とする。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2abb8075cd7592bb510fc511ffc8e4fb26e584359332d4bc6362de8508ae136d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "D-rs-02",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public fields, all scores/reasons and metadata read. Semantic comparison only for explicitly named full-read pairs; not exhaustive duplicate proof.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000756",
+      "reviewed_hash": "3bf11fd614c659e3df04d7325c7f7c5773dbb16fd8b7dccc46543516e54c2bc4",
+      "judgment": "accept",
+      "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。A/Cは自分の食事を残し、対象確認または当日担当を再提示する自然な別方針。母の意図を固定せずB/Dの主条件反転.25も妥当。明示的な本人希望を踏まえる47の根拠を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000756",
+          "reviewed_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。A/Cは父だけ欠食、自分は家で食べ自分で作るという目的を、対象確認と意向再提示の両方で満たす。母の意図を決めない点も支持。Bの母への担当移転/Dの本人の外食は主条件変更で.25。家族の人数と複数チャットはあるが正しい作業方針は明示されるため59より47。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "本人の自宅食と当日担当が直接提示され、誤答も担当/本人希望を大きく変える。",
+              "proposed_value": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000757",
+      "reviewed_hash": "9e401aab168957ac81d3b2fa0183286b72676227bf317b1fafea68a1647e922f",
+      "judgment": "accept",
+      "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。友人の使用予定を受けるB/Dを1とし、過去使用や返却同意は作らない。A/Cは返却既定へ進める主誤り.25、公開された用途による直接支援を踏まえる45を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000757",
+          "reviewed_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。B/Dは将来の用途説明を受け、返却提案の取り下げまで必須にしない自然な満点。A/Cは使用意向を無視した回収既定で.25。条件付き提案への間接応答だが使う予定が明示され、競合する別の意図を退ける負荷は小さい。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "来客時に使おうと思うという公開説明が返却を既定にしない根拠を直接示す。63は過大。",
+              "proposed_value": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000758",
+      "reviewed_hash": "95acb35afaa43b6e58a3c7e10a7c200cb476f1009b07ebb36036e10ca60ea6e1",
+      "judgment": "accept",
+      "basis": "最新修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。Aの理由が歓迎の演技を続けて必要な修正をしないという現在候補に整合した。Cは役の目標に戻す返事、A/B/Dはそれぞれ逆の評価・別の問題・逆の目標で.25。58の根拠と全候補の同じ返答行為を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000758",
+          "reviewed_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。Cは役の目的から先輩の表面上の好評を演技修正へ読む自然な返事。A/Dは逆の方向.25。Bは出口の不明瞭さという未提示の診断を作り、歓迎に見える中心問題を保持するため.5は過大で.25。第一指摘より第二指摘と役の明示目的の照合で選べるため58を提案。ST1849も両全欄/meta実読済みだが、旧は笑う拒絶台詞から真意を反転確定しない課題、新は公演の目的に即した演技フィードバックへの応答で別目的を支持。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "issue": "動作を改善するという一般的な関連性だけで、現在の主修正点を外す誤診に.5は過大。",
+              "proposed_value": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "issue": "主問題が歓迎の演技であることを外すため.25と明確化。",
+              "proposed_value": "未提示の出口の分かりづらさへ指摘を変え、歓迎に見える演技をそのまま続けるので、役の目的に合わせる主な修正を満たさない。"
+            },
+            {
+              "field": "target_difficulty",
+              "issue": "役の目的と笑顔が公開され、誤答は逆方向または未提示の原因で排除できる。",
+              "proposed_value": 58
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000758",
+          "reviewed_hash": "e318a7171249821e5e9f1be57550e2f8a0902903886a568489c1800de5bb5ba6",
+          "judgment": "revise",
+          "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。B.25と難度58は現在候補に整合。ただしAの理由に、逆方向の演技を続ける候補を修正の必要な方向を保つと肯定する矛盾が残る。",
+          "issues": [
+            {
+              "field": "evaluation.option_explanations.a",
+              "issue": "候補Aは修正せず現在の歓迎する演技を続けるため、必要な方向を保つとは言えない。",
+              "proposed_value": "笑顔が役の拒絶を表したという逆の受け止めにし、歓迎に見える演技をそのまま続けて必要な修正をしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000759",
+      "reviewed_hash": "25d9dcf6fd437c6df54516b79a4a91ed08108fb7ed0fa042044396c751fcc38c",
+      "judgment": "accept",
+      "basis": "最新修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。新稿は写真の伝達機能を道案内から店紹介へ取り違えた軽口であり、旧準備達成感の機構から離れた。A/Cは見ていない写真の外見を創作せず、友人の目印提示と本人の食への反応のずれを受けて1。Bの友人の買物/待合せ計画、Dの案内役の逆転は主な会話機能を変え.25。31と公開訂正の支援が整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000759",
+          "reviewed_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。現本文のB/Dの感情反映は自然で、心細さを弱い聞こえ方として認める公平性も支持。しかしC-RS477の全公開欄・全採点・metaを再読すると、同じ台詞が受け手に違って響くことを話者/歌い手の現実の変化に移さないという核心と誤答構造が共通。旧は変化方向未提示、新は自己鼓舞への方向明示という差はあるが、読書→録音・紹介要約→共感反映だけでは新しい判断の核が弱い。",
+          "issues": [
+            {
+              "field": "input/evaluation/authoring",
+              "issue": "C-RS477と受容側の変化を発話者の事実変化へ移さない同核。",
+              "proposed_action": "同じ録音の再解釈から離れた目的へ全面置換。旧全欄/hashと比較判断を保存。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000759",
+          "reviewed_hash": "da98a1c56c16f6adf8b60838fcba922ecba11005e22ab02d2de5d2f99153f84e",
+          "judgment": "revise",
+          "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。新稿の語用/得点は自然だが、C-RS526の全公開入力・全得点理由・current metaを独立比較すると、準備で一仕事終えた達成感と本番未実施を同時に保つ雑談という核心が共通。じゃんけんで実際に勝った点は追加されるが、誤答の中心も準備を本番完了に変えるもので、買い物準備から代表決めへ場面を変えた反復に近い。",
+          "issues": [
+            {
+              "field": "input/evaluation/authoring",
+              "issue": "C-RS526と準備の達成感/未実施本番を区別する受容という同核。",
+              "proposed_action": "この段階達成感の機構から離れた目的へ再設計し、比較双方の旧全文/hashを保持。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000760",
+      "reviewed_hash": "d90c8f63f8be5a5bb51d2b41535f737b0734ad5a85eba21eeb77f8798e05100d",
+      "judgment": "accept",
+      "basis": "最新修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。Bが友人の考案した型紙という公開範囲へ限定され、未提示の教授経緯を除いた。B/Dは親としての呼びかけと制作分担を直す自然な謝意付き返事。A/Cは独立した正しい制作や親の情報を保持する一方、デザイン帰属を誤る.5。32の明示性と全候補の謝意の共通性を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000760",
+          "reviewed_hash": "171c39ae8f0b660b5e07db47d8432dc26eee3e69133d30119ba448b40cf73edf",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。作者の候補照会に同意。C-ST1648の全公開入力/全評価/current metaを独立実読し、条件付き立場を進行役が賛否へ強め、本人の補足/訂正を記録へ残す中心判断が共通。新稿で賛成推論を否定して反対へ再推論する一段が増えても、公開された条件付き発言を無条件の賛否にしない記録修復という骨格を再出題している。",
+          "issues": [
+            {
+              "field": "input/evaluation/authoring",
+              "issue": "C-ST1648と条件付き立場・他者による賛否整理・本人修復・議事記録という同核。",
+              "proposed_action": "会場や人名の交換ではなく別の会話目的・判断機構へ全面置換。旧全欄/hashと比較理由を保存。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000760",
+          "reviewed_hash": "f48a509c81836230878c76a527c43b3b274869a45e3edda7a0e3f69f4167232d",
+          "judgment": "revise",
+          "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。新稿は旧条件付き発言の記録とは別の誤前提修復として適合。父/母の呼称と制作分担を保つB/Dが妥当で、A/Cの正しく保つ独立部分への.5も支持。ただしBは友人が型紙を考えた事実を、友人に教えてもらったという未提示の入手/教授経緯に強める必要がない。",
+          "issues": [
+            {
+              "field": "input.options.b.content",
+              "issue": "友人の考案した型紙を使ったという範囲を保持し、教授経緯は作らない。",
+              "proposed_value": "ありがとうございます。父です。型紙は友人が考えたもので、縫ったのは私なんです。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "f9e13c3b7a42ce111802972fb1e0198ad7b9bdbc88be52be61d770d7745adb08",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,23 @@
+{
+  "batch_id": "D-mt-a-07",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001521",
+      "authored_hash": "2b918e69eaa14fc58a5d3c57af6f1bafa9a922ed8af3e978d1d9c39f7b1f7ebf",
+      "topic": "白黒カードで使用できる特徴から二分する一問を選ぶ",
+      "purpose": "使えなくなった色と偏った特徴を避け、実際の遊びの質問を出す",
+      "style": "遊び相手として短い疑問を一つ",
+      "relationship": "架空カードを選んだ本人と質問して当てる相手",
+      "structure": "遊びの規則→一特徴の限定→四枚の異なる設定→一回の賭けから両返答で絞る目的→印刷で色情報消失→ヒント未提示→最初の実際の一問",
+      "difficulty_basis": "答えを二群へ分ける一般目標は説明済みだが、固定assistantは各特徴の分割を計算していない。色が使えない現行状態でしっぽ3対1/羽1対3/鳴く2対2を比較し、説明でなく実際の一問へする64。四枚の単純な分類であり、未回答や発言数だけで高帯にしない。",
+      "author_self_check": "source5000+outsideの当てるゲーム/二十の質問/はいかいいえ/二択の質問等で検索。C633全欄/metaは当てる目的を撤回して思い出を開く質問へ切り替える機能。本問はゲーム継続で有効な質問の選択。D1511全欄/metaは勝敗に伴う役の更新と進行で、本問は未観測の選択を特定せず質問の分割を評価する。色記憶を許さない理由を公開、別の肯否表現を公平に受け入れる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "a026e174f16f7e742efa1ef3e9d27af75616be7319cd75f58a6a759f2752e5e7",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

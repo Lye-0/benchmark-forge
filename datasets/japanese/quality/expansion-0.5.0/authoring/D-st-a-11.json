@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-st-a-11",
+  "kind": "single_turn",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-002033",
+      "authored_hash": "3d786e371eff25e2d560c41bcd2ab31b2ba71a337d881446e3249038d72d3102",
+      "topic": "読むだけと指定された原稿への小さな修正",
+      "purpose": "慣用的な修正行為の範囲を大改稿だけに狭めない",
+      "style": "作業前の許可範囲の確認",
+      "relationship": "原稿を預けた人と読む役の本人",
+      "structure": "一般的な改変表現と読むだけという補足から小修正の例外化を避ける",
+      "difficulty_basis": "45。手を入れるの範囲には幅があるが、読むだけという公開の補足が今回の方針を強く支える。相手の内心を推測せず指示範囲を説明できる。",
+      "author_self_check": "全source/outsideで原稿と手を入れるの共起を事前検索し同句なし。語義一般では修正の大小を限定せず、今回の読むだけから行動方針を出す。今後の許可まで禁止する過剰な一般化は避ける。"
+    },
+    {
+      "id": "ja-conversation-st-002034",
+      "authored_hash": "ad9e60313764214d5aab6da475b792bdca4429c8677d6f4c407a6703405e963c",
+      "topic": "括弧内の参加条件を蛇足と呼ぶ編集助言",
+      "purpose": "短縮の評価に盲従せず必要情報を残して整理する",
+      "style": "他者の編集助言への違和感を相談する文",
+      "relationship": "案内を書く本人と削除を勧めた人",
+      "structure": "表面的な短さの助言と実際に必要な参加条件が衝突する",
+      "difficulty_basis": "42。予約の必要性と短縮希望は本人が明示しており、条件を保持する短い案を作ればよい。外部の催し規則の調査や助言者の意図推測は不要。",
+      "author_self_check": "全source/outsideで蛇足/入場無料と予約を事前検索し同句なし。括弧は重要でないという形式上の近道を避ける。提示される参加条件の計算や個人への適用ではなく、文案の情報保持が主なのでlanguage_only。"
+    },
+    {
+      "id": "ja-conversation-st-002035",
+      "authored_hash": "8794ba16e02e69f3f7e790cd3186873f09fb69f452686f48c8a430de34c14d26",
+      "topic": "実現しなかった帰省の仮定を切り取った日記",
+      "purpose": "過去の推量を死別の含意と固定せず反実条件の出所を残す",
+      "style": "家族の言葉を日記へ残す際の確認",
+      "relationship": "誕生日の話をする父と帰省できなかった本人",
+      "structure": "条件節を落とすことで過去の推量の背景が別の出来事へ読まれ得る",
+      "difficulty_basis": "54。母の存命と元の条件はすべて公開されている。省略した背景を戻して仮定と実現した結果を分ければよく、父の心理や家族史を推測する高難度ではない。",
+      "author_self_check": "全source/outsideで喜んだろう/喜んだだろう/来ていればを事前検索し同句なし。存命の広い検索ヒットは祖母の生死を補わない別の話題で、本件の反実条件ではなかった。母が死亡した読みを唯一自然と強制せず、条件復元という明示依頼へ応じる。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "676896b969c8ab1561725823b4fe5fcd0d482482268e7644b28dc2ed86e22aba",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

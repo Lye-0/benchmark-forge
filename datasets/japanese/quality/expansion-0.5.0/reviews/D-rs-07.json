@@ -1,0 +1,41 @@
+{
+  "batch_id": "D-rs-07",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public records/options/scores/reasons and metadata independently read; uncalibrated judgments.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000775",
+      "reviewed_hash": "4fe4d611156bb433a12b577a9e11123d648eaa4fa3f608e04461d1414a438ba3",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力/四候補/全配点理由/current metaを独立全文再読。Dの質問対象の転換を.25とし、謝意の外形のみで主目的の半達成にしない現理由/selfcheckを確認。A/Cの長短の自然な確認は1、Bの予想一致創作.25、公開支援に即した40を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000775",
+          "reviewed_hash": "8da57d1938e56ef66a204ef0bfe3c7037634e44f04c310bd2f5cc711d81a6563",
+          "judgment": "revise",
+          "basis": "全公開入力/四候補/全配点理由/current metaを独立全文実読。A/Cは褒めを受けつつ本人が知りたい相手の予想へ自然に問いを返す1。Cに候補列挙や長い謝意を要求しない。Bは自分も似合わないと思ったことと相手との一致を創作して.25。Dは礼そのものは自然だが、本人の中心要求である意外という予想への質問を次の帽子選びへ変更するため、独立した質問目的の達成がない。謝意という周辺の正しさだけで.5へ引き上げない。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.d",
+              "issue": "中心の確認対象を別の助言依頼へ変える。褒めを受ける礼だけでは独立した主目的の部分達成でない。",
+              "proposed_value": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000776",
+      "reviewed_hash": "5cd6fb9369d1ffaec2c2f921db99487238485f92a1afae9c8482d60729d07eaa",
+      "judgment": "accept",
+      "basis": "全公開入力/四候補/全配点理由/current metaを独立全文実読。味見したとの返答と薄さの報告、塩の容器の移動から調整依頼の主読みを採るA、確認しながら引き受けるCはともに自然1。Bは調整を飛ばす盛付け、Dは主担当を母へ返す中心変更.25で妥当。特定量や調理知識を隠れ条件にせず、強い動作の支援に即す44も支持。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "fa4c22493fc049f09f331123fc43d578d0d9800d57eba8e942a505b232b9a1f8",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

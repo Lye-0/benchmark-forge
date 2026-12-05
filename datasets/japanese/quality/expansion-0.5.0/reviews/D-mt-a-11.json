@@ -1,0 +1,44 @@
+{
+  "batch_id": "D-mt-a-11",
+  "reviewer": "infra_10k",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public and semantic authoring fields read; no human review or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001527",
+      "reviewed_hash": "6216fa9cdaffc4ebce02185661a4ac05a31a5c0c026baa1d5fdcbbdfcff50d59",
+      "reviewed_authoring_hash": "775e89e902b25e26ffd1e82378bb6be68b36e04b54fb67134c6c4705753977b1",
+      "judgment": "accept",
+      "basis": "修正版の全11発言・両参考・全条件・current metadataをfresh実読。53/basisは全て明示解決済みの謝罪対象と除外事項を二文化する実際の最終負荷へ合わせており、本文の水増しなし。人前への配慮不足を謝り、評価を嘘に反転せず、批評の再開や未提示の事前約束違反を作らない両参考を確認。指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001528",
+      "reviewed_hash": "05d11a00333af7292dd430ea3e8f6d052f5129a45bf586e8ce8251130fe184ae",
+      "reviewed_authoring_hash": "f5ec6752269d05004b4283cce0fda5d73f2ed25fde93b1707a9f66e584506e77",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全条件・current metadata実読。一本四片への変化を量や食事人数の増加へ混同せず、大家族の見立てとして軽く受ける両参考16は妥当。調理完了や廃棄を作らない。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001527",
+      "reviewed_hash": "6216fa9cdaffc4ebce02185661a4ac05a31a5c0c026baa1d5fdcbbdfcff50d59",
+      "reviewed_authoring_hash": "775e89e902b25e26ffd1e82378bb6be68b36e04b54fb67134c6c4705753977b1",
+      "judgment": "revise",
+      "basis": "全11発言・両参考・全評価・current metadata実読。率直な批評依頼と公開の場で話す了解を分け、未提示の事前約束を作らず謝罪する本文・参考は適切。評価維持を宣言して反論を再開する必要もない採点を支持。ただ全ての謝罪対象/除外事項が最終までに明示解決済みで、63は未出力文を二文化する負荷に合わせて再評価が必要。",
+      "issues": [
+        {
+          "field": "target_difficulty / authoring.difficulty_basis",
+          "issue": "謝罪対象と全除外事項が既に解決済み。63を最終の二文化の負荷として再検討。",
+          "proposal": "本文増補なしに最終生成負荷へdifficulty/basisを再判定。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "e9853a89fd7bc33709f0182e2ff86b4024137874eea431ed6cde94fcb9f319ea",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

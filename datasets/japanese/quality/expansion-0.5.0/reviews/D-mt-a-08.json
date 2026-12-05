@@ -1,0 +1,44 @@
+{
+  "batch_id": "D-mt-a-08",
+  "reviewer": "infra_10k",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All current public and authoring semantic fields fully read. No human or empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001522",
+      "reviewed_hash": "5beb30aefc0b0373a7cf77738298da3465c17d1f312adc7df796fed96b242a20",
+      "reviewed_authoring_hash": "507445b25504d6088d5f3b35b6430b56948be134d8210d18b10674c23ff8f25c",
+      "judgment": "accept",
+      "basis": "全7発言・全参考・全条件・metadata実読。片方否定の返答にもう片方承諾の含みはあり得ても確定しないという固定説明を受け、未確定の土曜午前だけを一文で尋ねる。両参考は日曜の再質問/批判/予約の既成事実化を避け、解説済みの短文化という52のbasisを認める。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001523",
+      "reviewed_hash": "2519e4afe4cca0a813809ecc045a32c326be55bef9ef4d8deb409e033a93266c",
+      "reviewed_authoring_hash": "bf0d29d5abe4106f2a32a6bb7eb075ce7c98f43047216213d6a20019ff2f4fd0",
+      "judgment": "accept",
+      "basis": "修正版の全3発言・両参考・全評価・current metadataと旧新履歴をfresh実読。固定assistantは椅子の脚による方向変化と帰還だけへ限定され、未提示の本人の予想を削除。参考は足元への到着を配達に見立てる範囲を守り、未実施の拾得や洗浄を作らない。指摘解消、17支持。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001523",
+      "reviewed_hash": "87dbf9b84d5f78c24921b4407bdb7aaa86f1c64b4140cadd797f32fb0acac9b5",
+      "reviewed_authoring_hash": "2104cc4d5c8c31b598ae06bf73ebe7246bb4ea3afd68c453c2b40b55852716ad",
+      "judgment": "revise",
+      "basis": "全3発言・全参考・全条件・metadata実読。帰還を配達と見る軽い話の参考/採点は妥当だが、固定assistantの遠くへ行くかと思ったという本人の予想は公開されていない。物理的な経過だけへ限定する修正が必要。",
+      "issues": [
+        {
+          "field": "input.messages[1].content",
+          "issue": "遠くへ行くかと思ったという未提示の本人の予想。",
+          "proposal": "転がったキャップが、椅子の脚で向きが変わって戻ってきたんだね等、観測された経過へ限定。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "23335b13c9cd445cd06b909f03c0208de19299b9872f54c1863219397c048c9e",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

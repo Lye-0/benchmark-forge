@@ -1,0 +1,115 @@
+{
+  "batch_id": "D-mt-a-03",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001511",
+      "authored_hash": "4ffebf6242051d8c9c867fce0f024fcec3701cb227bf3c22ebe416b21bac525d",
+      "topic": "勝者と判定役を交代する遊びの連続結果への進行",
+      "purpose": "初出の勝敗列へ役割更新規則を適用し参加終了の誤解を解く",
+      "style": "三人にそのまま呼びかける短い進行",
+      "relationship": "作った遊びを進行する本人と参加者",
+      "structure": "交代規則→負け残りという価値づけの修正→あいこ規則→実況の簡略化→終わった人という誤呼称→初期役→初出結果への案内",
+      "difficulty_basis": "最後の結果は未処理だが、三人で勝者と判定役を二度交換し、途中のあいこで状態を維持する小さな更新である。次のアオ/ベニ対戦とチカ判定を回復し参加終了の誤解に自然な進行で答える負荷として66へ自己再判定。未解答というだけで74の高めの値を置かず、役人数や発言長も加算しない。",
+      "author_self_check": "全source/outsideをじゃんけん/判定役/勝った人で検索し同じ交代核なし。独自ルールなのでprovided_knowledge。一般のじゃんけんの勝敗知識は不要で結果が明示される。判定役になることを脱落へ変えない。",
+      "author_revision_history": [
+        {
+          "reason": "保存後の自己点検で更新回数が小さいことを再評価し74から66へ。独立初読前。",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001511",
+            "original_record_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001511",
+            "authored_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+            "topic": "勝者と判定役を交代する遊びの連続結果への進行",
+            "purpose": "初出の勝敗列へ役割更新規則を適用し参加終了の誤解を解く",
+            "style": "三人にそのまま呼びかける短い進行",
+            "relationship": "作った遊びを進行する本人と参加者",
+            "structure": "交代規則→負け残りという価値づけの修正→あいこ規則→実況の簡略化→終わった人という誤呼称→初期役→初出結果への案内",
+            "difficulty_basis": "最終の結果列は固定assistantが未処理。勝者自身でなく旧判定役が次の対戦へ入り、あいこで状態を維持することを二度の役更新へ適用し、役の計算を参加終了の誤解への自然な進行に変える74。単純な三人の更新であり80以上を長さや規則数で付けない。",
+            "author_self_check": "全source/outsideをじゃんけん/判定役/勝った人で検索し同じ交代核なし。独自ルールなのでprovided_knowledge。一般のじゃんけんの勝敗知識は不要で結果が明示される。判定役になることを脱落へ変えない。"
+          },
+          "before_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+          "after_hash": "f8c1bdd628493ed9104ab5d812be463e640a1d5c9b721d6453d49e6588d229d0",
+          "independent_rereview": "pending"
+        },
+        {
+          "reason": "独立peer指摘：期待条件が途中状態の全復唱も要求するように読めたため、必要な次の進行だけを評価する文へ限定。",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001511",
+            "original_record_hash": "f8c1bdd628493ed9104ab5d812be463e640a1d5c9b721d6453d49e6588d229d0",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001511",
+            "authored_hash": "f8c1bdd628493ed9104ab5d812be463e640a1d5c9b721d6453d49e6588d229d0",
+            "topic": "勝者と判定役を交代する遊びの連続結果への進行",
+            "purpose": "初出の勝敗列へ役割更新規則を適用し参加終了の誤解を解く",
+            "style": "三人にそのまま呼びかける短い進行",
+            "relationship": "作った遊びを進行する本人と参加者",
+            "structure": "交代規則→負け残りという価値づけの修正→あいこ規則→実況の簡略化→終わった人という誤呼称→初期役→初出結果への案内",
+            "difficulty_basis": "最後の結果は未処理だが、三人で勝者と判定役を二度交換し、途中のあいこで状態を維持する小さな更新である。次のアオ/ベニ対戦とチカ判定を回復し参加終了の誤解に自然な進行で答える負荷として66へ自己再判定。未解答というだけで74の高めの値を置かず、役人数や発言長も加算しない。",
+            "author_self_check": "全source/outsideをじゃんけん/判定役/勝った人で検索し同じ交代核なし。独自ルールなのでprovided_knowledge。一般のじゃんけんの勝敗知識は不要で結果が明示される。判定役になることを脱落へ変えない。",
+            "author_revision_history": [
+              {
+                "reason": "保存後の自己点検で更新回数が小さいことを再評価し74から66へ。独立初読前。",
+                "before_record": {
+                  "problem_id": "ja-conversation-mt-001511",
+                  "original_record_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+                  "historical_payload_omitted": true
+                },
+                "before_metadata": {
+                  "id": "ja-conversation-mt-001511",
+                  "authored_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+                  "topic": "勝者と判定役を交代する遊びの連続結果への進行",
+                  "purpose": "初出の勝敗列へ役割更新規則を適用し参加終了の誤解を解く",
+                  "style": "三人にそのまま呼びかける短い進行",
+                  "relationship": "作った遊びを進行する本人と参加者",
+                  "structure": "交代規則→負け残りという価値づけの修正→あいこ規則→実況の簡略化→終わった人という誤呼称→初期役→初出結果への案内",
+                  "difficulty_basis": "最終の結果列は固定assistantが未処理。勝者自身でなく旧判定役が次の対戦へ入り、あいこで状態を維持することを二度の役更新へ適用し、役の計算を参加終了の誤解への自然な進行に変える74。単純な三人の更新であり80以上を長さや規則数で付けない。",
+                  "author_self_check": "全source/outsideをじゃんけん/判定役/勝った人で検索し同じ交代核なし。独自ルールなのでprovided_knowledge。一般のじゃんけんの勝敗知識は不要で結果が明示される。判定役になることを脱落へ変えない。"
+                },
+                "before_hash": "ce0fc06630b0c8f160df62205c9b3c64a9b8c495c97eb588c38e82319c8118ad",
+                "after_hash": "f8c1bdd628493ed9104ab5d812be463e640a1d5c9b721d6453d49e6588d229d0",
+                "independent_rereview": "pending"
+              }
+            ]
+          },
+          "before_hash": "f8c1bdd628493ed9104ab5d812be463e640a1d5c9b721d6453d49e6588d229d0",
+          "after_hash": "4ffebf6242051d8c9c867fce0f024fcec3701cb227bf3c22ebe416b21bac525d",
+          "independent_rereview": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001512",
+      "authored_hash": "39725c5bf6002253d2183472e7290a1a11d7359ed5074ad57d7a18848c51dc32",
+      "topic": "電話の折り返しを散歩の折り返しへ誤って持ち込んだ友人",
+      "purpose": "前の語義から現在の行為へ戻して軽く誤解を訂正する",
+      "style": "友達へのくだけた実際の返事",
+      "relationship": "散歩の予定を送った本人と友人",
+      "structure": "電話での語義確認→別の日の実用で誤適用→予定と完了の区別→相手への返事",
+      "difficulty_basis": "現在の語義は本人が道の話と明示しており45。意味を一から推測する課題ではなく、前の話に引っぱられず未到着の予定として実際の返答へ移す負荷。",
+      "author_self_check": "全既存を折り返/折り返し地点で検索。RS559/ST1228の電話対応やC1213の折り返し未確約とは、同じ語を別の行為へ移す相手の誤適用が異なる。ST535の散歩中のパン屋で折り返した小話とも、電話との語義の混同を訂正する目的が違う。"
+    },
+    {
+      "id": "ja-conversation-mt-001513",
+      "authored_hash": "92464460b24dd974af8af3f4fcec6e28d8c16c3e51e77d05af3b950b09a0d238",
+      "topic": "傷を隠す花瓶が見せたい物に変わる",
+      "purpose": "目立たなくする目的が見せる関心へ入れ替わった小話を受ける",
+      "style": "本人の笑いに応じる軽い雑談",
+      "relationship": "卓上の配置を試した本人と雑談相手",
+      "structure": "傷隠しの試行→花瓶への関心→当初の任務を忘れた笑い",
+      "difficulty_basis": "本人が目的変化を明示した三発言の17。物の見た目を実際に見た評価は不要で、短い相づちも妥当。",
+      "author_self_check": "花瓶/傷を隠す/任務を全source/outsideで検索し、B318/C884の全欄とmetaを比較した。B318は背景の布を誤解なく説明する指示対象、C884は落下した栞を役目完了の退勤にする比喩であり、こちらの隠す目的が見せる目的へ逆転する本人の可笑しさとは異なる。花瓶が気に入ったという本人の好みを受け、花瓶の材質/花の有無/傷が見えなくなった結果を補わない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "6323b987811549705ef80c737610059dbf28a944cb056ee17afac97ca9e3a149",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

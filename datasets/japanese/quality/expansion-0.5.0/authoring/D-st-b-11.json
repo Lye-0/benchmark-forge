@@ -1,0 +1,34 @@
+{
+  "batch_id": "D-st-b-11",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-003033",
+      "authored_hash": "773207dbf11a5d02aae82bd47198e9f697456ace023db4adf8430d3fa0f41706",
+      "topic": "母の幼少時の手紙の比較対象と役割",
+      "purpose": "家族内の相対呼称を人物の同一性や別の役割の願望へ変えず要約する",
+      "style": "紹介文の意味を確認する相談",
+      "relationship": "子の視点で母と祖母を紹介する書き手",
+      "structure": "あなたという宛先、子から見た祖母、母が目指す母親役を区別する",
+      "difficulty_basis": "48。手紙の宛先と筆者の時点が明示され、ようなの比較を落とした要約の意味変化を戻せばよい。未知の家族史の推論は不要。",
+      "author_self_check": "全source/outsideであなたのような母/母になりたかった/祖母になりたかったを事前検索し同核候補なし。類似する家族呼称だけでなく、比較標識を落とすことによる目標人物と役割の混同を目的とする。 peer指摘で、手紙の相手が母自身の母親とは未提示であるため、期待条件を語り手から見た祖母という関係に限定。"
+    },
+    {
+      "id": "ja-conversation-st-003034",
+      "authored_hash": "4cd66a5f8302d575059f1f8cf17e4984c35a131d52e4955d4c11a114694367fe",
+      "topic": "料理の手伝いを全部引き受けた後の振り返り",
+      "purpose": "作業達成への援助と作る体験への参加を同一にしない受容",
+      "style": "後から友人の言葉を思い返す非質問の内省",
+      "relationship": "料理を頼んだ友人とほぼ全工程をした本人",
+      "structure": "事後の感謝と途中の作る楽しみの発話を併置して援助の意味を見直す",
+      "difficulty_basis": "57。二つの発話と本人の疑問は明示されるため、相手の内心を深く推理する課題ではない。感謝を取り消さず、達成以外の参加目的の可能性も残して応じる。",
+      "author_self_check": "全source/outsideで手伝うと全部を事前検索。C1715公開入力は同僚の全部やるという公的発話が実際の共同作業への貢献を消す懸念で、今回は公的手柄でなく頼んだ人自身の調理体験と成果の二目的。RS330も授受表現の訂正で別目的。友人の怒りを隠れた唯一解にしない。 保存後にC1715（hash16ddd475…）とRS330（hash51899205…）の全公開欄/現metadataも実読。前者は作業前の貢献の表明、後者は謝意の向きで、作業後に依頼者の参加体験を見直す本件の内省とは採点目的が異なる。 参考第二例の一緒に作る時間を、公開された作る楽しみへ限定。友人が共同作業そのものを望んだという推測を足さない。 peer再指摘により第一参考末尾も共同作業の希望を補わず、相手が自分で作る範囲の確認へ限定した。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8589e190c7b1c486480453ebd574bc2ccb403640f65058317cf8404f0a9f0332",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

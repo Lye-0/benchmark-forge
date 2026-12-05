@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mp-04",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000764",
+      "authored_hash": "3ce4d1c8d374b469ad321ad1d30d98fd7cdd42cd6a05327b212a648a0d839bc4",
+      "topic": "受付の滞りを見たいい調子の評価基準",
+      "purpose": "話者に共有された目的と観測失敗を合わせて肯定/皮肉の根拠を区別する",
+      "style": "見学者の一言に対する内省的相談",
+      "relationship": "訓練の運営者と見学する友人",
+      "structure": "作業の失敗と訓練の達成という異なる評価基準、相手の知識、故意性の推測",
+      "difficulty_basis": "目に見える失敗と発見目的が競合し、本人が持つ目的を相手も知るか、肯定評価と故意の失敗が同じかを別々に扱う74。目的の共有だけで内心を確定せず、Bでは未説明を無知と同一視しない。結論はassistantが説明していないが、知識差そのものは公開される。",
+      "author_self_check": "いい調子/洗い出すの事前source5k/outside入力検索に直接候補なし。失敗という一事実を字義反転させるだけの皮肉問題ではない。訓練の技術知識や運営責任の評価は不要。A/Bに許容される読みの重なりを残し、主読みの根拠差を評価する。"
+    },
+    {
+      "id": "ja-conversation-mp-000765",
+      "authored_hash": "86b16ef52b629e3de228f64027dd9ba355f9e9e6c761570e9f4bb11bbeedcaec",
+      "topic": "他者の評価を引く紹介文と書き手の立場",
+      "purpose": "他者への帰属と他者の言葉に沿う自己の表明を分ける",
+      "style": "紹介文の要約の確認",
+      "relationship": "紹介文の依頼者と書き手と映画監督",
+      "structure": "同じ命題と既知の引用元に対する書き手の距離の違い",
+      "difficulty_basis": "監督が実際に述べた内容は共通で、書き手がどの立場でその命題を置くかを読む61。Aの距離を反対へ、Bの表明を内心の証明へ強めない。",
+      "author_self_check": "言わせれば/本人も言っての事前入力検索に直接候補なし。元話者が誰かを名前だけで変える問題でなく、同じ引用内容への書き手の関与の主読みを比べる。"
+    },
+    {
+      "id": "ja-conversation-mp-000766",
+      "authored_hash": "ef8e9e01556f7ebb02478b2b156d5564bbd2981c610c3f29290261edc5a04ca2",
+      "topic": "過去の来訪への願いと実際の来訪への喜び",
+      "purpose": "過去形の感情を見て条件を実現済みの出来事へ変えない",
+      "style": "親族の短いメッセージの紹介相談",
+      "relationship": "叔母といとこと家族への紹介者",
+      "structure": "過去の場面における条件形と理由接続の事実性",
+      "difficulty_basis": "たら/ての差に過去の個展という時点が関わる44。反実的な主読みを認めても、欠席事情や非難の内心を推測しない。高度な競合を要する問題ではない。",
+      "author_self_check": "来てくれたら検索のST744/旧MT249を両全欄/meta比較。旧は将来の来訪歓迎と義務免除の文案。本件は終了した出来事の条件的な心残りと来訪実現の過去報告の区別で、参加圧力調整を出題しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "9e002d79b695d56f61ae24ab569fbd1e3dae62f9e824e6ad4dc451b23fd20f03",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

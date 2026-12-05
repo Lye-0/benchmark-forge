@@ -1,0 +1,58 @@
+{
+  "batch_id": "D-mt-a-10",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001525",
+      "authored_hash": "37c930920e258324df42d5db7de8a8cdb96ec086dc23e60f41e8d9fe01ad812e",
+      "topic": "写真に残る日差しと祖母に残る雨の印象を分ける",
+      "purpose": "記憶の印象を天候の連続性の客観断定へ変えずアルバム文にする",
+      "style": "家族写真に添える短い説明",
+      "relationship": "同じ遠足を振り返る祖母/叔父とアルバムを作る本人",
+      "structure": "ずっと雨の回想→同日の日差しの証言と写真→祖母が日差しを認める→印象と天候断定の区別→双方を残す写真説明",
+      "difficulty_basis": "記憶の印象と天候の事実の区別は直前までに解決済みで、最終は公開された両者を短く自然に表現する59。証言の真偽を新たに裁定する負荷や歴史調査を加算しない。",
+      "author_self_check": "全source/outsideをずっと雨/一日中/雨宿り/叔母の記憶等で検索し、回想の印象と同日の晴れ間を本人も認める同核候補は検索結果に見当たらなかったが一意性保証ではない。写真の日差しは公開で確認済み、祖母の未提示の感情や時刻/連続雨の割合を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001526",
+      "authored_hash": "3df9d25eeb2d43385223055b6424d391f85e122dfbdcc83a993f7048e9753f21",
+      "topic": "行動主の曖昧さだけを直し動機の指示先は残す小説推敲",
+      "purpose": "全ての代名詞を同じ固有の主体へ置換せず、解く曖昧さと残す曖昧さを分ける",
+      "style": "短い小説本文のみ",
+      "relationship": "行動の明瞭さと動機の余白を両立したい作者と推敲相手",
+      "structure": "代名詞が二箇所ある初稿→行動主の作者設定→動機の解釈を残す目的→差出人を追加しない→一括置換を避ける→本文三文への適用",
+      "difficulty_basis": "作者が行動主と残す解釈を明示し固定assistantも方針を整理済み。最終は代名詞の一括置換を避け主体の明瞭さと動機の余地を三文で両立する62。人物の内心の新推論ではなく言葉と構文の選択の負荷。",
+      "author_self_check": "全source/outsideを彼のため/曖昧さを残/語りの曖昧等で検索し同語候補なし。語の不存在を意味の一意性証明にはせず、peer比較を受ける。最後の彼は読みを等確率に保証する必要はなく、動機を断定する新設定の挿入を禁じる。最初の参考は三文目を余韻のある断片文にし、文末の数のみで文法的に排除しない。",
+      "author_revision_history": [
+        {
+          "reason": "保存後著者自己点検：短縮は要求されておらず、解消する曖昧さと保持する複数の読みの区別が主題のため分類を変更。",
+          "before_hash": "bad98ee3e0a48388d45bc3e673aa7a03c00fd3c99876069f9f2249bebc352b57",
+          "after_hash": "3df9d25eeb2d43385223055b6424d391f85e122dfbdcc83a993f7048e9753f21",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001526",
+            "original_record_hash": "bad98ee3e0a48388d45bc3e673aa7a03c00fd3c99876069f9f2249bebc352b57",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001526",
+            "authored_hash": "bad98ee3e0a48388d45bc3e673aa7a03c00fd3c99876069f9f2249bebc352b57",
+            "topic": "行動主の曖昧さだけを直し動機の指示先は残す小説推敲",
+            "purpose": "全ての代名詞を同じ固有の主体へ置換せず、解く曖昧さと残す曖昧さを分ける",
+            "style": "短い小説本文のみ",
+            "relationship": "行動の明瞭さと動機の余白を両立したい作者と推敲相手",
+            "structure": "代名詞が二箇所ある初稿→行動主の作者設定→動機の解釈を残す目的→差出人を追加しない→一括置換を避ける→本文三文への適用",
+            "difficulty_basis": "作者が行動主と残す解釈を明示し固定assistantも方針を整理済み。最終は代名詞の一括置換を避け主体の明瞭さと動機の余地を三文で両立する62。人物の内心の新推論ではなく言葉と構文の選択の負荷。",
+            "author_self_check": "全source/outsideを彼のため/曖昧さを残/語りの曖昧等で検索し同語候補なし。語の不存在を意味の一意性証明にはせず、peer比較を受ける。最後の彼は読みを等確率に保証する必要はなく、動機を断定する新設定の挿入を禁じる。最初の参考は三文目を余韻のある断片文にし、文末の数のみで文法的に排除しない。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "77dae2515d1ec8801193564ad4fc6414f03b8ce8b44910a1b674bb7c131745a3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

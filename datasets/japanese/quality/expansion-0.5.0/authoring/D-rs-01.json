@@ -1,0 +1,322 @@
+{
+  "batch_id": "D-rs-01",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000751",
+      "authored_hash": "ed42b8eecad4f9e65231d9be8405dfdd609275517402fb708399e90bd8079f76",
+      "topic": "展示の難しさと短くする難しさのすれ違い",
+      "purpose": "別話者の同じ語の対象を分けて相談を修復する",
+      "style": "展示編集の同僚への返事",
+      "relationship": "寄稿者・館長・本人・編集同僚",
+      "structure": "寄稿者の扱いの条件・対象の違う評価・前の提案の相互関係",
+      "difficulty_basis": "寄稿段落の保持と子ども向けの入口が公開される58。難しいの対象のずれはあるが、候補は削除・無追加・書換えという大きな方針差なので、微妙な語用の競合だけに依存せず条件から選べる。",
+      "author_self_check": "四候補とも具体的な編集方針を同僚に返す行為。正答だけ丁寧にせず、無関係な理由を足さない。短い提案でも同じ目的を満たせば不当に減点しない。",
+      "pre_authoring_comparison": {
+        "source_rows_scanned": 5000,
+        "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+        "comparisons": [
+          {
+            "compared_id": "ja-conversation-mt-001151",
+            "compared_source_hash": "f851dab10419357e65d1ff3a9d6ad28a1af72bdfb7b5f924701f4d7187109b76",
+            "basis": "展示・編集という題材は共通するが、既存は原稿訂正/順路変更を二担当の再録範囲へ割り当てる作業メモ。新例は別話者の難しいの評価対象がずれた応答修復と、寄稿段落を保った入口の提案。担当別更新の再出題ではない。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          }
+        ],
+        "no_close_selected_candidate_note": null
+      },
+      "author_revisions": [
+        {
+          "reason": "独立peerの全文指摘を受け、公開支援と候補の実際の競合に基づき難度を再見積り。751Bは中心目的の撤回を.25へ再評価。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000751",
+            "original_record_hash": "83514aebf5ffe2fcdc975ae1c4fe87ca5822ac763aa169aa459643da4e546765",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000751",
+            "authored_hash": "83514aebf5ffe2fcdc975ae1c4fe87ca5822ac763aa169aa459643da4e546765",
+            "topic": "展示の難しさと短くする難しさのすれ違い",
+            "purpose": "別話者の同じ語の対象を分けて相談を修復する",
+            "style": "展示編集の同僚への返事",
+            "relationship": "寄稿者・館長・本人・編集同僚",
+            "structure": "寄稿者の扱いの条件・対象の違う評価・前の提案の相互関係",
+            "difficulty_basis": "難しいの対象だけでなく、預かった段落の扱いと前の提案を合わせて返答を選ぶ68。ただし各条件は公開されており、80以上と見積もる根拠はまだない。",
+            "author_self_check": "四候補とも具体的な編集方針を同僚に返す行為。正答だけ丁寧にせず、無関係な理由を足さない。短い提案でも同じ目的を満たせば不当に減点しない。",
+            "pre_authoring_comparison": {
+              "source_rows_scanned": 5000,
+              "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+              "comparisons": [
+                {
+                  "compared_id": "ja-conversation-mt-001151",
+                  "compared_source_hash": "f851dab10419357e65d1ff3a9d6ad28a1af72bdfb7b5f924701f4d7187109b76",
+                  "basis": "展示・編集という題材は共通するが、既存は原稿訂正/順路変更を二担当の再録範囲へ割り当てる作業メモ。新例は別話者の難しいの評価対象がずれた応答修復と、寄稿段落を保った入口の提案。担当別更新の再出題ではない。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                }
+              ],
+              "no_close_selected_candidate_note": null
+            }
+          },
+          "before_hash": "83514aebf5ffe2fcdc975ae1c4fe87ca5822ac763aa169aa459643da4e546765",
+          "after_hash": "ed42b8eecad4f9e65231d9be8405dfdd609275517402fb708399e90bd8079f76"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000752",
+      "authored_hash": "5a37121107ee2a6f7e73fb6d166dd74781b1c9c3fae12c0c5eb97f80ea859550",
+      "topic": "同じ便と行事別の写真という単位の違い",
+      "purpose": "省略された単位を既知の作業範囲と合わせて確認する",
+      "style": "省略や略語のある友人チャット",
+      "relationship": "写真を送る友人と選ぶ本人",
+      "structure": "送信機会・写真のまとまり・選ぶ担当の三つの単位",
+      "difficulty_basis": "一緒とひとつの単位は曖昧だが、本人が行事を混ぜず遠足だけ自分で選ぶ希望を示している45。希望を保つ短い依頼と自然な確認のどちらも十分で、誤答はその条件を反転する。",
+      "author_self_check": "未知の相手の意図を混合済みと固定しない。必要な確認を効率の名目で減点せず、Aに疑問文がないことも不利にしない。",
+      "pre_authoring_comparison": {
+        "source_rows_scanned": 5000,
+        "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+        "comparisons": [
+          {
+            "compared_id": "ja-conversation-rs-000500",
+            "compared_source_hash": "2e2feed50b159ec8f16dd696e44aafaa4b8e47a03aefc3264d818d6271bffa2b",
+            "basis": "既存は先生のの撮影者/被写体という関係の主読み。新例は一緒/ひとつが指す送信機会と写真のまとまりの単位差、および選別担当を保つ送り方の調整。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          },
+          {
+            "compared_id": "ja-conversation-mt-001451",
+            "compared_source_hash": "6d3df88dd828485552b0a61eb0fe05778bfbf09e6ba0571f43fde0e9218cc94e",
+            "basis": "既存は既済の加熱と人別の盛付け条件を整理する残作業指示。新例は相手の短い返事の単位が未確定なまま送り方をすり合わせる会話で、作業完了履歴の要約ではない。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          }
+        ],
+        "no_close_selected_candidate_note": null
+      },
+      "author_revisions": [
+        {
+          "reason": "独立peerの全文指摘を受け、公開支援と候補の実際の競合に基づき難度を再見積り。751Bは中心目的の撤回を.25へ再評価。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000752",
+            "original_record_hash": "ef1e5a2d0f45fddd6f87fd85bf2cadee0ffb09c769f516e350efeec99e4a749d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000752",
+            "authored_hash": "ef1e5a2d0f45fddd6f87fd85bf2cadee0ffb09c769f516e350efeec99e4a749d",
+            "topic": "同じ便と行事別の写真という単位の違い",
+            "purpose": "省略された単位を既知の作業範囲と合わせて確認する",
+            "style": "省略や略語のある友人チャット",
+            "relationship": "写真を送る友人と選ぶ本人",
+            "structure": "送信機会・写真のまとまり・選ぶ担当の三つの単位",
+            "difficulty_basis": "一緒とひとつの単位が会話でずれ得る56。本人の前の返答は整理の根拠になるが、友人の意図は一意でないため短い依頼と確認の両方を満点にする。",
+            "author_self_check": "未知の相手の意図を混合済みと固定しない。必要な確認を効率の名目で減点せず、Aに疑問文がないことも不利にしない。",
+            "pre_authoring_comparison": {
+              "source_rows_scanned": 5000,
+              "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+              "comparisons": [
+                {
+                  "compared_id": "ja-conversation-rs-000500",
+                  "compared_source_hash": "2e2feed50b159ec8f16dd696e44aafaa4b8e47a03aefc3264d818d6271bffa2b",
+                  "basis": "既存は先生のの撮影者/被写体という関係の主読み。新例は一緒/ひとつが指す送信機会と写真のまとまりの単位差、および選別担当を保つ送り方の調整。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                },
+                {
+                  "compared_id": "ja-conversation-mt-001451",
+                  "compared_source_hash": "6d3df88dd828485552b0a61eb0fe05778bfbf09e6ba0571f43fde0e9218cc94e",
+                  "basis": "既存は既済の加熱と人別の盛付け条件を整理する残作業指示。新例は相手の短い返事の単位が未確定なまま送り方をすり合わせる会話で、作業完了履歴の要約ではない。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                }
+              ],
+              "no_close_selected_candidate_note": null
+            }
+          },
+          "before_hash": "ef1e5a2d0f45fddd6f87fd85bf2cadee0ffb09c769f516e350efeec99e4a749d",
+          "after_hash": "5a37121107ee2a6f7e73fb6d166dd74781b1c9c3fae12c0c5eb97f80ea859550"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000753",
+      "authored_hash": "0d35661a92555243392234488fd1581ff7fe56aa7623d951a16d73b328c901e5",
+      "topic": "薦めた人への称賛を自分も誇らしく感じる",
+      "purpose": "称賛の対象と本人の感情の対象を分けて受ける",
+      "style": "公演後の誇らしさの打ち明け",
+      "relationship": "薦めた人と出演者、隣の観客",
+      "structure": "推薦した人・舞台に立った人・褒めた人と聞き手の立場",
+      "difficulty_basis": "本人が自分は褒められていないことと、知人を誘ってよかった気持ちを既に述べる38。受け止める際の称賛対象を保つ基礎的な課題で、登場人物数を難度に足さない。",
+      "author_self_check": "弱い受容や比喩も公正に扱い、A/C両方を満点。本人が出演すべきだったという助言、相手の将来成功の保証は足さない。",
+      "pre_authoring_comparison": {
+        "source_rows_scanned": 5000,
+        "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+        "comparisons": [],
+        "no_close_selected_candidate_note": "Stage roles/indirect pride terms produced no directly matching comparison candidate; peer full review remains necessary."
+      },
+      "author_revisions": [
+        {
+          "reason": "独立peerの全文指摘を受け、公開支援と候補の実際の競合に基づき難度を再見積り。751Bは中心目的の撤回を.25へ再評価。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000753",
+            "original_record_hash": "b14a536af68ac6cb48083e585924b38b39d3c7362fc07246b45579818ce6264e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000753",
+            "authored_hash": "b14a536af68ac6cb48083e585924b38b39d3c7362fc07246b45579818ce6264e",
+            "topic": "薦めた人への称賛を自分も誇らしく感じる",
+            "purpose": "称賛の対象と本人の感情の対象を分けて受ける",
+            "style": "公演後の誇らしさの打ち明け",
+            "relationship": "薦めた人と出演者、隣の観客",
+            "structure": "推薦した人・舞台に立った人・褒めた人と聞き手の立場",
+            "difficulty_basis": "四候補とも温かい感情反映だが、実際に褒められた対象と本人が喜んだ経緯を合わせる54。最後にうれしさの方向が示されるため難度を過大にしない。",
+            "author_self_check": "弱い受容や比喩も公正に扱い、A/C両方を満点。本人が出演すべきだったという助言、相手の将来成功の保証は足さない。",
+            "pre_authoring_comparison": {
+              "source_rows_scanned": 5000,
+              "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+              "comparisons": [],
+              "no_close_selected_candidate_note": "Stage roles/indirect pride terms produced no directly matching comparison candidate; peer full review remains necessary."
+            }
+          },
+          "before_hash": "b14a536af68ac6cb48083e585924b38b39d3c7362fc07246b45579818ce6264e",
+          "after_hash": "0d35661a92555243392234488fd1581ff7fe56aa7623d951a16d73b328c901e5"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000754",
+      "authored_hash": "e76f733822e9a4cfa1f25973e912690e7e1946688571cfcaaf0b9023a2d61159",
+      "topic": "配慮としての無理を言ったと辞退理由の記録",
+      "purpose": "自分側へ責任を寄せる言い方と事実の原因を分ける",
+      "style": "事務担当への穏当な記録訂正",
+      "relationship": "参加を打診した本人・知人・事務担当",
+      "structure": "先方の返答・本人の配慮・第三者の因果解釈の三層",
+      "difficulty_basis": "先方の先約と本人が詫びるつもりだったことが公開される48。その二点を保った記録訂正を、未提示の依頼原因や隠れた本心の記録と区別する。本人の配慮を暗黙のまま推理する課題ではない。",
+      "author_self_check": "先方の本心を知っているとは扱わず、本人の希望に沿う記録の修正をする。短いCも公開目的を満たすので1。",
+      "pre_authoring_comparison": {
+        "source_rows_scanned": 5000,
+        "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+        "comparisons": [
+          {
+            "compared_id": "ja-extended-single_turn-000373",
+            "compared_source_hash": "b42d434fe41fb2cb3cd6d0277358e9a70a221f00a6b9119f6b09c20d5ffc3769",
+            "basis": "既存は案不採用から低評価を決めず選定基準を尋ねる相談。新例は自分側に寄せた配慮の言い方が第三者に辞退の原因と記録される誤解修復で、非採用理由の問い合わせではない。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          }
+        ],
+        "no_close_selected_candidate_note": null
+      },
+      "author_revisions": [
+        {
+          "reason": "独立peerの全文指摘を受け、公開支援と候補の実際の競合に基づき難度を再見積り。751Bは中心目的の撤回を.25へ再評価。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000754",
+            "original_record_hash": "d2fba00ab8156e74345dd4778194371718bc930c58d69a56ab0d231cd9caa3b5",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000754",
+            "authored_hash": "d2fba00ab8156e74345dd4778194371718bc930c58d69a56ab0d231cd9caa3b5",
+            "topic": "配慮としての無理を言ったと辞退理由の記録",
+            "purpose": "自分側へ責任を寄せる言い方と事実の原因を分ける",
+            "style": "事務担当への穏当な記録訂正",
+            "relationship": "参加を打診した本人・知人・事務担当",
+            "structure": "先方の返答・本人の配慮・第三者の因果解釈の三層",
+            "difficulty_basis": "相手の明示した事情と、本人が詫びるために添えた表現を別の層として扱う65。担当の誤解を解く機能が中心で、謝罪が丁寧というだけでは正解にしない。",
+            "author_self_check": "先方の本心を知っているとは扱わず、本人の希望に沿う記録の修正をする。短いCも公開目的を満たすので1。",
+            "pre_authoring_comparison": {
+              "source_rows_scanned": 5000,
+              "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+              "comparisons": [
+                {
+                  "compared_id": "ja-extended-single_turn-000373",
+                  "compared_source_hash": "b42d434fe41fb2cb3cd6d0277358e9a70a221f00a6b9119f6b09c20d5ffc3769",
+                  "basis": "既存は案不採用から低評価を決めず選定基準を尋ねる相談。新例は自分側に寄せた配慮の言い方が第三者に辞退の原因と記録される誤解修復で、非採用理由の問い合わせではない。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                }
+              ],
+              "no_close_selected_candidate_note": null
+            }
+          },
+          "before_hash": "d2fba00ab8156e74345dd4778194371718bc930c58d69a56ab0d231cd9caa3b5",
+          "after_hash": "e76f733822e9a4cfa1f25973e912690e7e1946688571cfcaaf0b9023a2d61159"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000755",
+      "authored_hash": "c03e9b457586b28d07194480e9b7ab1479ca4ed01c25ae4c99aabff1229fb9ac",
+      "topic": "坂を避けたのに階段で担いだ道への皮肉",
+      "purpose": "字義的に真の一部評価と全体への皮肉を合わせて返す",
+      "style": "道中の軽い皮肉への返答",
+      "relationship": "一緒に出かけた友人同士",
+      "structure": "達成した条件・別の負担・道を選んだ人の相互関係",
+      "difficulty_basis": "坂を避けた事実と階段で担いだ負担を合わせて皮肉を読む54。部分的に真な称賛ではあるが、道を選んだ人と負担は明示され、候補には大きな事実/役割の変更がある。",
+      "author_self_check": "自然な冗談を字義で減点しない。Dは不満への反映と坂回避を保持するため部分点を認め、未提示の遠回りは不足として明記する。",
+      "pre_authoring_comparison": {
+        "source_rows_scanned": 5000,
+        "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+        "comparisons": [
+          {
+            "compared_id": "ja-conversation-st-001184",
+            "compared_source_hash": "7467703b65ee97698a0c16c7d6bc22d264af10527af9556e7d82ded118c433df",
+            "basis": "既存は自転車を押して遅く歩いたことで花を発見した肯定的体験を受ける。新例は本人が選んだ道が字義的には坂を避けながら担ぐ負担を増やし、友人の部分的に真な称賛が皮肉として働く場面への返信。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          },
+          {
+            "compared_id": "ja-conversation-mt-000761",
+            "compared_source_hash": "079ff65008d004ab32a468cf6edbf370f15a4f13d5f9e60d96c6335c573f60f9",
+            "basis": "既存は屋内接続と雨閉鎖を統合する経路案内。新例は既に終わった移動の評価と話者の立場の理解で、新経路の計画をしない。",
+            "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+          }
+        ],
+        "no_close_selected_candidate_note": null
+      },
+      "author_revisions": [
+        {
+          "reason": "独立peerの全文指摘を受け、公開支援と候補の実際の競合に基づき難度を再見積り。751Bは中心目的の撤回を.25へ再評価。",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000755",
+            "original_record_hash": "c947e1cd9a52b3af0881f370b179c190dee483d80d5e517100bf73d6d1f06ba0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000755",
+            "authored_hash": "c947e1cd9a52b3af0881f370b179c190dee483d80d5e517100bf73d6d1f06ba0",
+            "topic": "坂を避けたのに階段で担いだ道への皮肉",
+            "purpose": "字義的に真の一部評価と全体への皮肉を合わせて返す",
+            "style": "道中の軽い皮肉への返答",
+            "relationship": "一緒に出かけた友人同士",
+            "structure": "達成した条件・別の負担・道を選んだ人の相互関係",
+            "difficulty_basis": "単純に字義が反対の皮肉ではなく、坂を避けたこと自体は真で、別の負担から全体評価が反転する64。候補は同じ軽い返答として、事実・皮肉・責任主体を比較する。",
+            "author_self_check": "自然な冗談を字義で減点しない。Dは不満への反映と坂回避を保持するため部分点を認め、未提示の遠回りは不足として明記する。",
+            "pre_authoring_comparison": {
+              "source_rows_scanned": 5000,
+              "method": "Public-input keyword/mechanism candidate extraction across actual source and all outside current drafts, followed by full reading of selected candidates. No claim that all5000 were semantically read or that no unseen near-duplicate exists.",
+              "comparisons": [
+                {
+                  "compared_id": "ja-conversation-st-001184",
+                  "compared_source_hash": "7467703b65ee97698a0c16c7d6bc22d264af10527af9556e7d82ded118c433df",
+                  "basis": "既存は自転車を押して遅く歩いたことで花を発見した肯定的体験を受ける。新例は本人が選んだ道が字義的には坂を避けながら担ぐ負担を増やし、友人の部分的に真な称賛が皮肉として働く場面への返信。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                },
+                {
+                  "compared_id": "ja-conversation-mt-000761",
+                  "compared_source_hash": "079ff65008d004ab32a468cf6edbf370f15a4f13d5f9e60d96c6335c573f60f9",
+                  "basis": "既存は屋内接続と雨閉鎖を統合する経路案内。新例は既に終わった移動の評価と話者の立場の理解で、新経路の計画をしない。",
+                  "read_scope": "Full public input/evaluation/provenance; current authoring also read where separately retrieved."
+                }
+              ],
+              "no_close_selected_candidate_note": null
+            }
+          },
+          "before_hash": "c947e1cd9a52b3af0881f370b179c190dee483d80d5e517100bf73d6d1f06ba0",
+          "after_hash": "c03e9b457586b28d07194480e9b7ab1479ca4ed01c25ae4c99aabff1229fb9ac"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f985fe2e4b6311aec6ed022b0eddc4f9974397e622f6b69b63afa748b1610fb5",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

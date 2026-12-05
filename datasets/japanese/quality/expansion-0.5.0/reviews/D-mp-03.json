@@ -1,0 +1,75 @@
+{
+  "batch_id": "D-mp-03",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five current complete cases, references, expected, contrast, classifications/provenance and current authoring fields read. No empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000759",
+      "reviewed_hash": "491461a9debc5b3197a2d1a708324ef9ab488c96b729ff25ae7bdb1933374c98",
+      "judgment": "accept",
+      "basis": "両3発話/全期待・参考・対照/current metaを全文実読。残すなら書直しと書直すなら保持という条件方向一要因を保つ。削除の際に書直し必須ではないという共通結論だけでsameにせず、Bでは書き直してから削ることが指示と反する違いも説明する採点が妥当。削除承認を勝手に確定しない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000760",
+      "reviewed_hash": "89d7be0a147a09278ffc55750e06444302afca86f3a28fd85bb88fcb475218f5",
+      "judgment": "accept",
+      "basis": "両3発話/全期待・参考・対照/current metaを全文実読。どうせなら/どうせの差が、選択機会の利用と不可避感の響きに影響する一方、本人の展示への関心と他の候補の存在を保つ。Bの聞こえ方を実際の押付けや本人の不満に逆算しない点を支持。本人の真意を変えるのでなく発話が誘う含意の差としてdifferentを支持する。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000761",
+      "reviewed_hash": "6af4d52169393ae2f8eb223cefe7392422d6a3b5cfce3971fa8ad30ee79a0e40",
+      "judgment": "accept",
+      "basis": "両3発話/全期待・参考・対照/current metaを全文実読。何とかしますは行為主体の意向を明瞭にし、なりますも本人への依頼に応じる文脈から引受け含みが自然。Bを単なる無関係な予想とせず、必要なら確認という許容案に留め、確認のみ唯一解としない採点を支持。双方で完成保証とは分ける。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000762",
+      "reviewed_hash": "dd127090c2a47415ae666599cc1c96357c4c86021f2c4ff225d4a0038b2eaaa2",
+      "judgment": "accept",
+      "basis": "修正版の両全入力・全期待/参考/対照・分類/provenance/current metaをfresh全文再読。今後写真不使用と決めない意味条件は維持し、後続条件・assistantの整理・本人の解釈という三つの直接支援を明記した28へ変更された。既知指摘解消。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000762",
+          "reviewed_hash": "31c2cac18d620fa52c0f7347c1f6ed789a0ed73bc10d13a30e4a3f0270833b97",
+          "judgment": "revise",
+          "basis": "両3発話/全期待・参考・対照/current metaを全文実読。差し当たり/ひとまずのsame、今の作業と将来の写真採否の区別は妥当。ただし後続に写真は返事が来てから、assistantに順番、最終本人にも本文を今進める主解釈が直接提示される。43は残る解釈負荷より高く、確認課題として28へ再見積りを提案。",
+          "issues": [
+            "主解釈の三重の直接支援に対し暫定難度が高い。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "target_difficulty",
+              "proposed": 28,
+              "reason": "後半・assistant・本人が暫定的作業の解答方向を明示。"
+            },
+            {
+              "field": "authoring.difficulty_basis",
+              "proposed": "写真は返事が来てからという後半、assistantの順番という整理、本人の今本文を進める読みが重なり、解答支援が大きい28。段階副詞の同意図を確認する課題。",
+              "reason": "現入力の実際の支援を根拠にする。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000763",
+      "reviewed_hash": "b98d8f865d4c784c5e1461a179e6816a46b1a3ba9a4910f6f772c94c90313e77",
+      "judgment": "accept",
+      "basis": "両3発話/全期待・参考・対照/current metaを全文実読。ならともかくの相対許容と、はともかくの話題保留という重点差を認めつつ、Bにも仮設に好意的な含みがあり得ると明記される点が妥当。両方の正式許可未確定という共通結論だけに縮めず、含みの支持の強さとしてdifferentを支持。必須の反対評価をBへ押し付けない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "352226e12db11e87519cc394a59636106a579df2214c5e8a5e77d8e9f7ea32e0",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

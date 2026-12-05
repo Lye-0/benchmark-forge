@@ -1,0 +1,57 @@
+{
+  "batch_id": "D-rs-10",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000781",
+      "authored_hash": "6877cf52932b6fe03d7ad220542add8afab0de1ad0db470187babb9008497ccf",
+      "topic": "他客がいる食堂を貸し切りみたいと表す比較",
+      "purpose": "比喩の字義と客の存在を矛盾として扱わず文脈の比較基準を読む",
+      "style": "友人の大げさな感想を読む質問",
+      "relationship": "同じ店へ二度来た友人二人",
+      "structure": "前回の長い待ち時間・今回は他客もいる即着席・貸し切りにたとえる発言",
+      "difficulty_basis": "他客の存在を消さず前回との比較から主読みを取る45。前回との対比が強いため、高い隠れた皮肉推論を要求する課題ではない。",
+      "author_self_check": "ST1512全入力/評価/provenanceを実読。旧は実際に乗客が一人の時間が終わるバスの軽口で、一時的な独占気分を受ける。本件は最初から他客のいる状況でも成立する程度の比較を問い、物理的な不在を作らず主読みを選ぶ。語は共通なのでpeerにも独立性を確認依頼する。"
+    },
+    {
+      "id": "ja-conversation-rs-000782",
+      "authored_hash": "30a5cb504b0768c681621d7e3eba79c19e3640c5700f9fc0149ae4d58de33ea8",
+      "topic": "料理の外見と食べた後の量の印象の更新",
+      "purpose": "見た目からの初期評価を実体験で修正した感想を書く",
+      "style": "食後の短い感想文",
+      "relationship": "料理を食べた本人と感想の読み手",
+      "structure": "商品名への期待・器の見た目による仮評価・食べた量による更新",
+      "difficulty_basis": "両時点の情報が公開される34。最終量の単語一致だけでなく、初期評価が変わったという中心関係を保つかを読む。文の長さでは優劣を付けない。",
+      "author_self_check": "名前負け/豪快/器と中身/見た目と量をsource5k/outsideへ事前検索。玉ねぎの加熱でかさが変わるRS391や方言こわいの量の負担MT372と違い、物理量の変化や方言解釈でなく評価者の初期判断の更新が核。Dの短い対比も満点。 Aは最終量の一致のみでは印象更新という主目的を果たさず、中心関係を反転する重大不足として.25。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP peer: unchanged first impression reverses the central requested relation, not an independent half-target achievement.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000782",
+            "original_record_hash": "837eda035dd67e8450a5b9e7adbfc42ac2aa5a5647bd0b70db2488f542433bcb",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000782",
+            "authored_hash": "837eda035dd67e8450a5b9e7adbfc42ac2aa5a5647bd0b70db2488f542433bcb",
+            "topic": "料理の外見と食べた後の量の印象の更新",
+            "purpose": "見た目からの初期評価を実体験で修正した感想を書く",
+            "style": "食後の短い感想文",
+            "relationship": "料理を食べた本人と感想の読み手",
+            "structure": "商品名への期待・器の見た目による仮評価・食べた量による更新",
+            "difficulty_basis": "両時点の情報が公開される34。中身の量を正しく保つ部分と最初の印象を誤る部分を分け、文が長いから高得点とはしない。",
+            "author_self_check": "名前負け/豪快/器と中身/見た目と量をsource5k/outsideへ事前検索。玉ねぎの加熱でかさが変わるRS391や方言こわいの量の負担MT372と違い、物理量の変化や方言解釈でなく評価者の初期判断の更新が核。Dの短い対比も満点。"
+          },
+          "before_hash": "837eda035dd67e8450a5b9e7adbfc42ac2aa5a5647bd0b70db2488f542433bcb",
+          "after_hash": "30a5cb504b0768c681621d7e3eba79c19e3640c5700f9fc0149ae4d58de33ea8"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "294c1f3bc18e1f61bac32d473de877428154b4ea82a553e348ef57a7e80fc0a0",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

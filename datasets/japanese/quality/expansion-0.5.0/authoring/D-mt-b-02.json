@@ -1,0 +1,113 @@
+{
+  "batch_id": "D-mt-b-02",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002256",
+      "authored_hash": "5c99c9aedad05883f1eb284ad0777584b793b9591fb58f6501b6b52de9ae278a",
+      "topic": "交換日記に残る代筆の字と願いの主体",
+      "purpose": "筆跡から本人の意向へ飛躍した独白を物語内の出所に沿って直す",
+      "style": "過去の日記を読む人物の短い文学的独白",
+      "relationship": "代筆したミツと文を言ったレン、現在はミツ一人",
+      "structure": "日記再発見→筆跡→代筆の由来→文内の明日の基準→途切れた記録→触覚描写→未採用の締め→誤った独白の初提示",
+      "difficulty_basis": "代筆の主体と海へ行ったか不明という点は公開会話で既に解決し、本人も自分の願いという締めを疑っている。最終はそれらを短い文学的独白へ回復する生成であり、主体の未知推理ではないため64へ再判定。人物の普通の行為と発言の設定で、架空の固有定義や運用規則は適用しないのでlanguage_only。",
+      "author_self_check": "五月五日の明日は五月六日だが数字を答えに強制しない。実際の海行きの有無とレンの生死は補わない。私の字という事実は残してよい。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘に同意。解決済み主体を高い推理負荷へ二重計上せず、普通の創作人物の行為設定を固有規則と扱わない。",
+          "before_hash": "6c1c1bd2b2b636d68b83e1a80487569f46c46f49c13a8395d92326ec965e6985",
+          "after_hash": "5c99c9aedad05883f1eb284ad0777584b793b9591fb58f6501b6b52de9ae278a",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002256",
+            "original_record_hash": "6c1c1bd2b2b636d68b83e1a80487569f46c46f49c13a8395d92326ec965e6985",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002256",
+            "authored_hash": "6c1c1bd2b2b636d68b83e1a80487569f46c46f49c13a8395d92326ec965e6985",
+            "topic": "交換日記に残る代筆の字と願いの主体",
+            "purpose": "筆跡から本人の意向へ飛躍した独白を物語内の出所に沿って直す",
+            "style": "過去の日記を読む人物の短い文学的独白",
+            "relationship": "代筆したミツと文を言ったレン、現在はミツ一人",
+            "structure": "日記再発見→筆跡→代筆の由来→文内の明日の基準→途切れた記録→触覚描写→未採用の締め→誤った独白の初提示",
+            "difficulty_basis": "筆跡という現在の証拠を発話主体の証拠と取り違えず、当時の意向と実際の実行の未知を分けた独白へ改める。主体の違い自体は説明済みなのでそれを未知推論として加算せず、最終初出の誤草稿へ複数の出所/時点を適用し文学的に直す負荷として77。",
+            "author_self_check": "五月五日の明日は五月六日だが数字を答えに強制しない。実際の海行きの有無とレンの生死は補わない。私の字という事実は残してよい。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002257",
+      "authored_hash": "cd351ab37062533ff6d4432549fc52d79c196415273c94adb40fa6ed91c21e25",
+      "topic": "までの人の追加と時間の区切り",
+      "purpose": "前の語用を継承せず時間の文から後続事実を確定しない",
+      "style": "学習者向けの平易な説明",
+      "relationship": "日本語の用例を比べる相手",
+      "structure": "人に付くまでの理解→時間に付く新例→境界以後の出来事への問い",
+      "difficulty_basis": "付く語が人から時刻へ変わることはassistantが指摘済み。残るのはその時までの不在と後続到着を分ける平易な説明で56。新しい時刻例だけを理由に高帯にはしない。",
+      "author_self_check": "三時の瞬間の厳密な数学的開区間を要求せず、三時ちょうどの来訪を保証しない普通の言語理解を評価する。"
+    },
+    {
+      "id": "ja-conversation-mt-002258",
+      "authored_hash": "c2953416a865dd0ec87d43717f843f075e2fdef03db26a9e318bec6edde48b41",
+      "topic": "忘れた財布を届けた友人の貸し一つ",
+      "purpose": "借金や精算予定にせず冗談を受け感謝する",
+      "style": "友人へのくだけた軽い返答",
+      "relationship": "忘れ物を届けてくれた友人",
+      "structure": "助けと貸しの冗談→意味確認→本人の冗談明示→返答の軽さと予定化しない目的",
+      "difficulty_basis": "冗談だと本人が明示し、最新意図も明瞭。助けを認めて軽く返す低中負荷34。",
+      "author_self_check": "参考の救われたは誇張した謝意で危険や損害の事実追加ではない。将来何でも引き受ける約束を必須にしない。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘。友人の忘れ物と読める連体修飾を避け、忘れた本人と届けた友人を明確に分ける。",
+          "before_hash": "5c3be698c6e0cb582d33162ab2b6b18d0062c6b7f05e4375f422222a5a43b1bc",
+          "after_hash": "c2953416a865dd0ec87d43717f843f075e2fdef03db26a9e318bec6edde48b41",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002258",
+            "original_record_hash": "5c3be698c6e0cb582d33162ab2b6b18d0062c6b7f05e4375f422222a5a43b1bc",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002258",
+            "authored_hash": "5c3be698c6e0cb582d33162ab2b6b18d0062c6b7f05e4375f422222a5a43b1bc",
+            "topic": "忘れた財布を届けた友人の貸し一つ",
+            "purpose": "借金や精算予定にせず冗談を受け感謝する",
+            "style": "友人へのくだけた軽い返答",
+            "relationship": "忘れ物を届けてくれた友人",
+            "structure": "助けと貸しの冗談→意味確認→本人の冗談明示→返答の軽さと予定化しない目的",
+            "difficulty_basis": "冗談だと本人が明示し、最新意図も明瞭。助けを認めて軽く返す低中負荷34。",
+            "author_self_check": "参考の救われたは誇張した謝意で危険や損害の事実追加ではない。将来何でも引き受ける約束を必須にしない。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002259",
+      "authored_hash": "09d075f5250de712bba295240106f5186763ed4575d27efa1c98c867ade51dfa",
+      "topic": "退職した先生への呼称だけ残る教室の感覚",
+      "purpose": "礼儀相談へ戻さず本人の可笑しさを受ける",
+      "style": "本人の見立てに合う軽い会話",
+      "relationship": "昔の先生と再会した本人と聞き手",
+      "structure": "呼称変更の許可→慣れの説明→拒否ではないと感情補足→マナー判断でなく昔とのずれの共有",
+      "difficulty_basis": "最終目的と感情が明示済みで43。敬称の正解ではなく、現在の親しさと残る呼び慣れの違いへ自然に応じる。",
+      "author_self_check": "先生の性格や当時の授業の具体的事件は足さない。参考の出席は教室の比喩で実際の出席確認の出来事を主張するものではない。"
+    },
+    {
+      "id": "ja-conversation-mt-002260",
+      "authored_hash": "49a4d9b7fa1b4f7cdf46a1bb8fb00a17946e8c22e1c2c1d91aad2b7cbcc181d1",
+      "topic": "オルゴールの停止を連載の引きに見立てる",
+      "purpose": "続き直前で止まった可笑しさを共有する",
+      "style": "軽い雑談",
+      "relationship": "音楽を聞いていた本人との雑談",
+      "structure": "好きな部分直前の停止→聞きたかった点の受け→連載の比喩",
+      "difficulty_basis": "最終の見立てが直接提示されており18。部品の解説や修理知識は不要。",
+      "author_self_check": "ねじが切れるは文脈上巻きが尽きることとして読む。本人が再度巻いた実行は未提示なので断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "372989ed5947716f1245f7714f5c71af626397e83a328a57bb854b4ff0520d1a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

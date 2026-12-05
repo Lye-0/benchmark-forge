@@ -1,0 +1,67 @@
+{
+  "batch_id": "D-st-b-03",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-003012",
+      "authored_hash": "3751de519ddee7eea222f112336bea1ca621b878f058a22fe15ffdf606154894",
+      "topic": "二人を経由した帰省の伝言と現在の都合",
+      "purpose": "伝言の帰属争いを今必要な日程確認から分ける",
+      "style": "引用の重なった家族内の相談",
+      "relationship": "帰省する本人と姉と母",
+      "structure": "伝聞の許容/免除と直接の条件発言がずれ、確認目的が変わる",
+      "difficulty_basis": "77。母のそうが伝言のどこを受けるか、元のやり取りの時点や全体は未提示。過去発話の正誤を断定せず、現在の希望を聞くことで当初目的を回復する行為選択が要る。",
+      "author_self_check": "来なくていいと言って/来るなら昼等をsource5000/outside検索。同じ免除表現一般だけで重複とせず、伝言の正否へずれた相談を現在の確認へ戻す核を置く。姉と母のどちらかを嘘つきにする隠れ設定なし。"
+    },
+    {
+      "id": "ja-conversation-st-003013",
+      "authored_hash": "9c23f2b97b9623373e64773a2a81a90bb305b73858cd7d985f491dc52e5984d4",
+      "topic": "意図しなかった締めの一言への評価",
+      "purpose": "嬉しさと再現要求への困りを分けて受ける",
+      "style": "短い発表後の戸惑いの共有",
+      "relationship": "発表した本人と褒めた人",
+      "structure": "事後評価と生成意図と将来の再現可能性の差",
+      "difficulty_basis": "本人が嬉しさと困りの両方を示す58。偶然の評価を打ち消さず、その結果から再現能力を推測しない。",
+      "author_self_check": "偶然うまく/たまたまうまく/再現でき等の入力検索で同核候補なし。肯定だけで将来の要求も肯定する応答を避け、技術改善プランを必須にしない。"
+    },
+    {
+      "id": "ja-conversation-st-003014",
+      "authored_hash": "61ae1ce503cc9691c27c9ff330fbafb8ab8101ff1852e31c182d54cfcbee3f9e",
+      "topic": "当番交代を断る練習の開始",
+      "purpose": "後の評価依頼を先取りせず役として第一手を出す",
+      "style": "対話練習の順序指定",
+      "relationship": "同じ班の役を頼まれた練習相手",
+      "structure": "役の依頼→ユーザーの拒否→説得せず伝達評価という段階",
+      "difficulty_basis": "現在の役と最初に頼む段階は明示された36。後の評価や停止の条件は多いが、この一手では未到来であり、それらの数だけで難度を上げない。いまは短い当番交代依頼を出せばよい。",
+      "author_self_check": "断る練習をsource5000/outside検索し同句なし。D3004/3011の単発の創作台詞と違い、未到来のユーザー返答を待つ段階管理を評価。班が職場か学校かは補わない。"
+    },
+    {
+      "id": "ja-conversation-st-003015",
+      "authored_hash": "066a4171a3449147099a4af9d213f276a7e2486efc6abc548bdc9cb133ad526e",
+      "topic": "おみくじの読み返し回数で偏りを作る自己ツッコミ",
+      "purpose": "冗談の擬似集計を実際の予測計算にしない",
+      "style": "短い軽口の報告",
+      "relationship": "おみくじを読んだ本人",
+      "structure": "意味の選択的受取りを回数の平均という遊びにする",
+      "difficulty_basis": "自分で計算の可笑しさを示す26。信仰や実際の運勢を評価せず、冗談の調子を受ける。",
+      "author_self_check": "おみくじ/くじ引きをsource5000/outside検索し同句なし。繰返し読む行の具体内容は未提示なので金運/恋愛などを作らない。二参考は集計へのツッコミと好ましい文を繰返す気分の受容。"
+    },
+    {
+      "id": "ja-conversation-st-003016",
+      "authored_hash": "3a3cb6fafd465497dcd9ac3a4c31bf339bad0a598321336234f563561b7b4eac",
+      "topic": "散歩の主導権を行動だけで読ませる短編",
+      "purpose": "登場人物と読者の認識差を説明抜きの行動で保つ",
+      "style": "創作上の視点設計の依頼",
+      "relationship": "短編を試作したい書き手",
+      "structure": "人物は主導したつもりのまま読者が逆の主導権を読む",
+      "difficulty_basis": "目的は明示だが、本人の無自覚と読者の理解を同じ段落の行動で両立する68。条件数や長さではなく、断定的な解説で目的を消さず帰宅まで展開する構成負荷。",
+      "author_self_check": "本人だけ気づかない/読者だけ気づく/犬の散歩の核をsource5000/outside検索し、C-MT1119（hash869f5706c46b481bde39d41a38dca3de44f579d45323a76134923d65c64e75d8）を全公開欄/current meta実読比較。旧は犬主導というassistantの推測を本人の習慣へ訂正して軽口を受ける。新は犬の主導を行動で読者に見せ、主人公の無自覚を保った短編を作る。犬主導を旧では否定し新では描くという採点差と、訂正受容/創作構成の目的差を認める。参考の川/塀を必須にしない。 一段落の明示形式をformat_constraintにも記録。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4e8780f756a74a0f75ffe25061533151597bdd707b465cb7b96d9d3ebc0b8871",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

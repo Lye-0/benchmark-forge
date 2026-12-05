@@ -1,0 +1,69 @@
+{
+  "batch_id": "D-mp-10",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000778",
+      "authored_hash": "fb486622b13270b1de314274dc5b6897cccf0c1643bb7b815bc6fe67f3ed7900",
+      "topic": "招待人数の限定と招待属性の限定",
+      "purpose": "だけの作用域を既招待者と全体範囲の質問に照らして読む",
+      "style": "招待担当の実務上の確認",
+      "relationship": "招待状の担当者と座談会の責任者",
+      "structure": "学生の未送付と研究員の既招待が併存する場面での人数/対象の限定",
+      "difficulty_basis": "だけの位置を読み、問いが全体範囲であること、責任者も既招待を知ることを統合する61。Bの除外の主読みは示すが、取消し連絡まで無確認で要求する強い結論を避ける。",
+      "author_self_check": "学生だけ/三人だけ招/だけを三人を事前検索し直接候補なし。MPのだけと位置/人数/数量を含む対照候補も抽出し、既存183はで/にの行為者と相手、292はと/のの人数復元、704は人数への包含と人数計測で、本件の限定位置ではないと公開入力/contrastで確認した。Bの自然な今後のみの読みは参考で許容する。"
+    },
+    {
+      "id": "ja-conversation-mp-000779",
+      "authored_hash": "209d4dc18b580e2947936bdd7dfc7a621d84166c85de8689120de4a6b41fc9f6",
+      "topic": "自明だという返しと発言をたしなめる返し",
+      "purpose": "発話内容への態度と発言行為への態度を分ける",
+      "style": "同僚の短い反応を理解する相談",
+      "relationship": "同僚二人と話題になった別の人",
+      "structure": "同一の評価発話を受ける自明性の表明と規範的なたしなめ",
+      "difficulty_basis": "似た言う/ないを含む形でも内容を当然とするか発言自体を止めるかが異なる45。Bのたしなめを内容への反対と同一にしない。",
+      "author_self_check": "言うまでも/言うものでは/そんなことを言うをsource5k/outside current inputへ事前検索しヒットなし。批判内容が客観的に正しいかや同僚の人柄は評価しない。"
+    },
+    {
+      "id": "ja-conversation-mp-000780",
+      "authored_hash": "c474e4f7a174b8808431475cea642d56a4d63f2e9a8a7845257a912014a8eb6c",
+      "topic": "二つの笑い方の描写が読者へ与える印象",
+      "purpose": "表情の違いを説明しながら内心や手紙の内容を捏造しない",
+      "style": "小説の描写を読む質問",
+      "relationship": "小説を読む人と描写された兄",
+      "structure": "同一行動中の笑顔について明るさと含みの印象を対照する",
+      "difficulty_basis": "擬態語の典型的な印象を区別する38。Bの負の連想を唯一の動機とせず、表情の描写と内心の証拠を分ける。",
+      "author_self_check": "にこにこ/にやにやをsource5k/outside current inputへ事前検索しヒットなし。にやり検索の候補は一緒にやります/教えた相手にやり方等の文字列部分一致で、該当箇所を確認して除外。どちらも嬉しい可能性があるからsameとせず、求められた描写の主な印象差を保つ。",
+      "author_revisions": [
+        {
+          "id": "ja-conversation-mp-000780",
+          "reason": "Author pre-peer check: task explains descriptive expressions; it does not assess empathic response proportion.",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000780",
+            "original_record_hash": "9f8b2d4a3ed473d33e33188dbf2f3735e8df5525c2cceeed298fa7a678fac18d",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mp-000780",
+            "authored_hash": "9f8b2d4a3ed473d33e33188dbf2f3735e8df5525c2cceeed298fa7a678fac18d",
+            "topic": "二つの笑い方の描写が読者へ与える印象",
+            "purpose": "表情の違いを説明しながら内心や手紙の内容を捏造しない",
+            "style": "小説の描写を読む質問",
+            "relationship": "小説を読む人と描写された兄",
+            "structure": "同一行動中の笑顔について明るさと含みの印象を対照する",
+            "difficulty_basis": "擬態語の典型的な印象を区別する38。Bの負の連想を唯一の動機とせず、表情の描写と内心の証拠を分ける。",
+            "author_self_check": "にこにこ/にやにやをsource5k/outside current inputへ事前検索しヒットなし。にやり検索の候補は一緒にやります/教えた相手にやり方等の文字列部分一致で、該当箇所を確認して除外。どちらも嬉しい可能性があるからsameとせず、求められた描写の主な印象差を保つ。"
+          },
+          "before_hash": "9f8b2d4a3ed473d33e33188dbf2f3735e8df5525c2cceeed298fa7a678fac18d",
+          "after_hash": "c474e4f7a174b8808431475cea642d56a4d63f2e9a8a7845257a912014a8eb6c"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "ae363119219f88f9d6378f78658d9433a10897e9586eaf98625a557d7a5261eb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

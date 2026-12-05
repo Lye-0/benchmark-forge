@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mp-02",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000756",
+      "authored_hash": "1d664a9d6a721b4a9cf46e725fffa9fbce04111303b98beb1b28de8fb93bdd8b",
+      "topic": "転送された確認済みの発話元と確認方法",
+      "purpose": "転送者の確認行為を引用元から自動的に引き継がせない",
+      "style": "取引の返信を記録する相談",
+      "relationship": "購入者と販売店と仕入先",
+      "structure": "引用内外の発話元と確認という行為の具体的方法を分離",
+      "difficulty_basis": "確認した主体と確認方法の二段階を別に扱う62。文の帰属は明示されるので引用があるだけで高難度にしない。Bでも物理的計数に強めない。",
+      "author_self_check": "事前こちらで確認/確認済み検索のMT1319全欄/meta比較済み。旧は後続でチームを明示する担当復元。本件は転送された根拠の帰属と独立検品への過剰具体化の二層を扱う。未確認という共通回答だけでsameにしない。"
+    },
+    {
+      "id": "ja-conversation-mp-000757",
+      "authored_hash": "f302b42cd1793c7d625462ef9c144a3837b7de3054b19d4eb3fde0280acfdf17",
+      "topic": "はずという表現の後から明かされた根拠",
+      "purpose": "表面のモダリティだけで報告可能な根拠を捨てない",
+      "style": "家族間の連絡の言い直し相談",
+      "relationship": "母と叔母と連絡係",
+      "structure": "同じ確信表現に予定推論/受取報告という異なる情報源",
+      "difficulty_basis": "はずの通常の推測用法と後続で明かされた受取報告を統合する57。根拠が明示されるため直接的な部分も多く、具体配送知識は不要。",
+      "author_self_check": "今頃は/今ごろはを含む初期案の事前検索に候補なし。最終は相対日付の置換ではなく情報源の種類の対照。語を削除しただけの機械的減点をせず、出所と確度を意味で評価する。"
+    },
+    {
+      "id": "ja-conversation-mp-000758",
+      "authored_hash": "ac19eb7e4ac26e6bd70fc010583b678376ca22410f4fc02bdbd3f5abce6b6eae",
+      "topic": "回答の留保を引受け確認とする伝聞",
+      "purpose": "無回答と否定不在を肯定の確認にしない",
+      "style": "噂を他人へ伝える前の相談",
+      "relationship": "同じ編集部の関係者",
+      "structure": "発話を控える二表現と現実の真偽の非同一性",
+      "difficulty_basis": "否定しないことから肯定へ飛ぶ読みを避ける45。両表現の回答留保は直接的で、秘密の理由や実際の未決定を考え出す難問ではない。",
+      "author_self_check": "ノーコメントのrepo/outside入力検索に一致なし。検討返答を決定にしないMP454は全欄/meta比較済みだが、本件は検討の約束すらしない真偽への回答拒否と噂の伝達。丁寧さで意図ラベルを変えない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2ac4640ce38d0344a93d4218f9d2cd340f207f93d6b807d2af4f2f9a733b3fbd",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

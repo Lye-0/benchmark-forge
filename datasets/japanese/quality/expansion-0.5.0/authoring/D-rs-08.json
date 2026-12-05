@@ -1,0 +1,34 @@
+{
+  "batch_id": "D-rs-08",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000777",
+      "authored_hash": "6238faabca245e76bb4e319c7241d282f4fa48454bb7a80ba510061a3893e8a2",
+      "topic": "洗濯中の予備を追加購入する説明",
+      "purpose": "買い替えと洗い替えの会話上の誤解を解く",
+      "style": "家族への短い返事",
+      "relationship": "生活用品の購入を話す家族",
+      "structure": "追加購入・既存品を捨てるかの問い・継続使用の意向",
+      "difficulty_basis": "継続使用の事実が明示される28。専門的な衣服知識でなく買い方の意図を短い文へ反映する基本課題。",
+      "author_self_check": "洗い替え/洗濯と予備の組合せをsource5k/outsideへ事前検索し同核の直接候補なし。全候補は家族への購入意図の説明。Dの自然な短い比喩も十分適切。検索は網羅的な独立性保証ではない。"
+    },
+    {
+      "id": "ja-conversation-rs-000778",
+      "authored_hash": "44ebf982dd28b672bb753684bac2d6c0ea99ec5f91c83fa68026aeef3b4fc130",
+      "topic": "答えを知る友人が集まりで質問する働き",
+      "purpose": "情報取得以外の質問の役割を会話の停止と聴衆の知識から読む",
+      "style": "集まりのあとに質問の意味を振り返る口語",
+      "relationship": "発表者と練習相手の友人、初めて聞くメンバー",
+      "structure": "質問者は既知・聴衆は未知・本人の発話停止・理由を問う質問",
+      "difficulty_basis": "複数の公開手掛かりから質問の機能を読む55。回答を知ることと質問が無意味なことを混同しないが、友人の真意を唯一の確定事実にする課題ではない。",
+      "author_self_check": "質問と知識を含む入力をsource5k/outsideへ検索。創作の人物知識を問うMT1423は質問自体から所持の知識を証明できるかであり、本件の発表場面で既知の質問が果たす援助機能とは異なる。C/Dの焦点差を同程度に妥当と認め、説明の長さで優劣を付けない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "375fc5ca208a09e57f0392e3217ee0efc1b8d5bca9786c128f2d5b43781c7240",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

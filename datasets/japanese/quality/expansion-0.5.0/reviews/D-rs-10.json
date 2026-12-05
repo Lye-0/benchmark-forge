@@ -1,0 +1,47 @@
+{
+  "batch_id": "D-rs-10",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public records/options/scores/reasons and current metadata independently read; uncalibrated judgments.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000781",
+      "reviewed_hash": "6877cf52932b6fe03d7ad220542add8afab0de1ad0db470187babb9008497ccf",
+      "judgment": "accept",
+      "basis": "全公開入力/四候補/全配点理由/current metaを独立全文実読し、C-ST1512の全入力/全評価/current metaも全文比較した。旧は物理的に他乗客がいなかった時間とその終了を営業に見立てた軽口を受ける。本問は他客が最初からいる事実を保ったまま、前回満席との相対的な空き具合を読むことが主判断。契約を作らない条件は共通でも、他客の存在と表現の成立の比較が新たな核であり保持を支持。A1、B客を関係者へ/C契約創作/D混雑苦情への反転.25、文脈支援のある45を支持。",
+      "issues": [],
+      "semantic_triage": {
+        "compared_id": "ja-conversation-st-001512",
+        "compared_hash": "1b706055de8e9ae245133abfe7a8eae27e3cecd91eef811786521035bc5e051a",
+        "scope": "Both full public records/all evaluation/current authoring metadata read",
+        "judgment": "retain distinct focus: relative low occupancy despite visible others versus literal sole occupancy moment and end"
+      }
+    },
+    {
+      "id": "ja-conversation-rs-000782",
+      "reviewed_hash": "30a5cb504b0768c681621d7e3eba79c19e3640c5700f9fc0149ae4d58de33ea8",
+      "judgment": "accept",
+      "basis": "修正版全公開入力/四候補/全理由/current metaを独立全文再読。Aの最初の印象どおりという主目的の反転を.25とする現理由/metaを確認。B/Dは外見と実食の対比を十分表し、Dに商品名の復唱を要求しない1。Cの逆方向の更新.25、明示された両時点に即した34を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000782",
+          "reviewed_hash": "837eda035dd67e8450a5b9e7adbfc42ac2aa5a5647bd0b70db2488f542433bcb",
+          "judgment": "revise",
+          "basis": "全公開入力/四候補/全配点理由/current metaを独立全文実読。B/Dは見た目と実食の対比を保持し、Dの短い説明でも十分1。Cは見た目/中身と変化の向きを全て変え.25。Aは量が多いという最終情報は正しいが、最初から豪快・印象どおりとすることで、本人の明示した中心目的である印象が変わったという感想を反転する。独立した二対象の一方の回答ではなく、求められた時間的関係の欠落なので.5は過大。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.a",
+              "issue": "最終的な量の周辺一致があっても、印象どおりという結論は依頼の中心である評価の更新を反転する。",
+              "proposed_value": 0.25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "5c53c39460e73d0412967b540e8cea4b5587fe02934696c0eb1f0c11d68b5e60",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

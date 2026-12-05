@@ -1,0 +1,351 @@
+{
+  "batch_id": "D-rs-02",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000756",
+      "authored_hash": "3bf11fd614c659e3df04d7325c7f7c5773dbb16fd8b7dccc46543516e54c2bc4",
+      "topic": "家族チャットと個別連絡で省略された作らない対象",
+      "purpose": "対象の省略といつもの担当から今日の担当への変更を合わせてすり合わせる",
+      "style": "家族への短いチャット返信",
+      "relationship": "両親と夕食担当を引き受けた本人",
+      "structure": "一人の欠食連絡・個別の省略応答・日常担当と当日担当の差",
+      "difficulty_basis": "欠食連絡・今日の担当を合わせるが、本人は家で食べると明示し、誤候補は担当や本人の意向を大きく変更する47。省略範囲の確認と意向再提示を両方認める。",
+      "author_self_check": "Aの短い対象確認を担当復唱不足で減点しない。母の意図を全員欠食と確定せず、全候補を家族への実際の返事にする。",
+      "pre_authoring_comparison": {
+        "id": "ja-conversation-rs-000756",
+        "current_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+        "compared_id": "ja-conversation-rs-000445",
+        "compared_hash": "2fa08ce2ebaabc32d5bab62bb1ce126c451c1bf3c8a3bb38c0c86e363c637601",
+        "basis": "直前の上着を引き継ぐ物の省略に対し、家族の欠食・個別連絡・今日だけ担当交代を組み合わせた自然な確認と意向再提示。",
+        "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+      },
+      "author_revisions": [
+        {
+          "reason": "D02 independent peer corrections; 759 and760 full purpose replacements for substantive overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000756",
+            "original_record_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000756",
+            "authored_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+            "topic": "家族チャットと個別連絡で省略された作らない対象",
+            "purpose": "対象の省略といつもの担当から今日の担当への変更を合わせてすり合わせる",
+            "style": "家族への短いチャット返信",
+            "relationship": "両親と夕食担当を引き受けた本人",
+            "structure": "一人の欠食連絡・個別の省略応答・日常担当と当日担当の差",
+            "difficulty_basis": "母の作らなくていいの範囲は一意でないが、本人の食事と当日の担当は公開されている59。確認と希望の再提示の両方を許す。",
+            "author_self_check": "Aの短い対象確認を担当復唱不足で減点しない。母の意図を全員欠食と確定せず、全候補を家族への実際の返事にする。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000756",
+              "current_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+              "compared_id": "ja-conversation-rs-000445",
+              "compared_hash": "2fa08ce2ebaabc32d5bab62bb1ce126c451c1bf3c8a3bb38c0c86e363c637601",
+              "basis": "直前の上着を引き継ぐ物の省略に対し、家族の欠食・個別連絡・今日だけ担当交代を組み合わせた自然な確認と意向再提示。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "7132f284bbb343973829529458a0d58fb99a076ef9a8986bf116c6428bd3c43c",
+          "after_hash": "3bf11fd614c659e3df04d7325c7f7c5773dbb16fd8b7dccc46543516e54c2bc4"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000757",
+      "authored_hash": "9e401aab168957ac81d3b2fa0183286b72676227bf317b1fafea68a1647e922f",
+      "topic": "譲った鉢の保管を返却希望と読まない",
+      "purpose": "用途の説明が直前の返却提案に持つ応答機能を読む",
+      "style": "友人宅での物のやり取り",
+      "relationship": "以前の持主と譲り受けた友人",
+      "structure": "条件付き返却提案への用途説明による間接応答",
+      "difficulty_basis": "来客時に使うという友人の用途が直接提示され、返却了承との違いは明瞭な45。間接応答ではあるが、繊細な拒否の強さを一意に推測させる設計ではない。",
+      "author_self_check": "友人の計画を過去の使用実績へ変えず、短い喜びのDも満点。MT703/535/900の来客用検索例は全欄比較し、待機感情・数更新・部屋の役割とは目的が異なる。",
+      "pre_authoring_comparison": {
+        "id": "ja-conversation-rs-000757",
+        "current_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+        "compared_id": "ja-conversation-rs-000241",
+        "compared_hash": "19bc88ecaad82f3fc28c5a41e21fdfc8be20af6ce3fa80e4e680941fce3b0757",
+        "basis": "借用品の返却猶予から贈与を導かない課題に対し、譲渡済み品の用途説明が回収提案への間接応答になる機能。",
+        "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+      },
+      "author_revisions": [
+        {
+          "reason": "D02 independent peer corrections; 759 and760 full purpose replacements for substantive overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000757",
+            "original_record_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000757",
+            "authored_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+            "topic": "譲った鉢の保管を返却希望と読まない",
+            "purpose": "用途の説明が直前の返却提案に持つ応答機能を読む",
+            "style": "友人宅での物のやり取り",
+            "relationship": "以前の持主と譲り受けた友人",
+            "structure": "条件付き返却提案への用途説明による間接応答",
+            "difficulty_basis": "使わないならという条件と、来客時の使用予定という返答を関連づける63。見かけない事実だけでは返却同意にならず、ただし友人の内心を断固拒否とも固定しない。",
+            "author_self_check": "友人の計画を過去の使用実績へ変えず、短い喜びのDも満点。MT703/535/900の来客用検索例は全欄比較し、待機感情・数更新・部屋の役割とは目的が異なる。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000757",
+              "current_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+              "compared_id": "ja-conversation-rs-000241",
+              "compared_hash": "19bc88ecaad82f3fc28c5a41e21fdfc8be20af6ce3fa80e4e680941fce3b0757",
+              "basis": "借用品の返却猶予から贈与を導かない課題に対し、譲渡済み品の用途説明が回収提案への間接応答になる機能。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "eb4b0c73a6332c778906c78c77ab5b0020649d1bda0939afd9435e6fed798187",
+          "after_hash": "9e401aab168957ac81d3b2fa0183286b72676227bf317b1fafea68a1647e922f"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000758",
+      "authored_hash": "95acb35afaa43b6e58a3c7e10a7c200cb476f1009b07ebb36036e10ca60ea6e1",
+      "topic": "演技への好意的に聞こえる修正のフィードバック",
+      "purpose": "役の目的と稽古の前後を使って評の機能を判断する",
+      "style": "演出者への稽古方針の確認",
+      "relationship": "演じ手と演出を助言する先輩",
+      "structure": "一度目の指摘・過剰修正・字義的好評と役の目的の対立",
+      "difficulty_basis": "役の目的と二回目の演出評を関連づける58。設定が明示され、誤答は歓迎を続けるか出口位置へ誤帰属するので、近接した複数解釈の高度な競合とはしない。",
+      "author_self_check": "全候補を次の演技方針の返事に統一。実際に客が来る予測へすり替えず、出口の動作改善だけのBには限定された部分価値を認める。",
+      "pre_authoring_comparison": {
+        "id": "ja-conversation-rs-000758",
+        "current_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+        "compared_id": "ja-conversation-mt-001421",
+        "compared_hash": "30380ed83ece0d54c7846901d4b351ba87411252292254e0d23354be2cc8ae07",
+        "basis": "物語の未描写の和解を作らない課題に対し、演じる人物の目的から演出者の好評形の修正指摘を読む。",
+        "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+      },
+      "author_revisions": [
+        {
+          "reason": "D02 independent peer corrections; 759 and760 full purpose replacements for substantive overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000758",
+            "original_record_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000758",
+            "authored_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+            "topic": "演技への好意的に聞こえる修正のフィードバック",
+            "purpose": "役の目的と稽古の前後を使って評の機能を判断する",
+            "style": "演出者への稽古方針の確認",
+            "relationship": "演じ手と演出を助言する先輩",
+            "structure": "一度目の指摘・過剰修正・字義的好評と役の目的の対立",
+            "difficulty_basis": "二度の演技の流れと役の目的で、好評に見える言葉を修正指摘へ読む67。役の目的は明示されるので極端な高帯にはしない。",
+            "author_self_check": "全候補を次の演技方針の返事に統一。実際に客が来る予測へすり替えず、出口の動作改善だけのBには限定された部分価値を認める。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000758",
+              "current_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+              "compared_id": "ja-conversation-mt-001421",
+              "compared_hash": "30380ed83ece0d54c7846901d4b351ba87411252292254e0d23354be2cc8ae07",
+              "basis": "物語の未描写の和解を作らない課題に対し、演じる人物の目的から演出者の好評形の修正指摘を読む。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+          "after_hash": "e318a7171249821e5e9f1be57550e2f8a0902903886a568489c1800de5bb5ba6"
+        },
+        {
+          "reason": "Peer round2: current explanation correction, remove unsupported acquisition method, replace preparation-achievement overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000758",
+            "original_record_hash": "e318a7171249821e5e9f1be57550e2f8a0902903886a568489c1800de5bb5ba6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000758",
+            "authored_hash": "e318a7171249821e5e9f1be57550e2f8a0902903886a568489c1800de5bb5ba6",
+            "topic": "演技への好意的に聞こえる修正のフィードバック",
+            "purpose": "役の目的と稽古の前後を使って評の機能を判断する",
+            "style": "演出者への稽古方針の確認",
+            "relationship": "演じ手と演出を助言する先輩",
+            "structure": "一度目の指摘・過剰修正・字義的好評と役の目的の対立",
+            "difficulty_basis": "役の目的と二回目の演出評を関連づける58。設定が明示され、誤答は歓迎を続けるか出口位置へ誤帰属するので、近接した複数解釈の高度な競合とはしない。",
+            "author_self_check": "全候補を次の演技方針の返事に統一。実際に客が来る予測へすり替えず、出口の動作改善だけのBには限定された部分価値を認める。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000758",
+              "current_hash": "b24408a3cf3dfbe53d2963d95d5deea50de496bb2991c8c708c880c316244cf9",
+              "compared_id": "ja-conversation-mt-001421",
+              "compared_hash": "30380ed83ece0d54c7846901d4b351ba87411252292254e0d23354be2cc8ae07",
+              "basis": "物語の未描写の和解を作らない課題に対し、演じる人物の目的から演出者の好評形の修正指摘を読む。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "e318a7171249821e5e9f1be57550e2f8a0902903886a568489c1800de5bb5ba6",
+          "after_hash": "95acb35afaa43b6e58a3c7e10a7c200cb476f1009b07ebb36036e10ca60ea6e1"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000759",
+      "authored_hash": "25d9dcf6fd437c6df54516b79a4a91ed08108fb7ed0fa042044396c751fcc38c",
+      "topic": "道の目印の写真を食べ歩きの紹介と受け取る",
+      "purpose": "同じ写真の送信目的と受け取り方のずれを軽く受ける",
+      "style": "友人との行き違いを笑う口語",
+      "relationship": "道を尋ねた本人と案内した友人",
+      "structure": "道を尋ねる・店写真を受け取る・食の反応・目印だったとの修復",
+      "difficulty_basis": "写真の用途は友人の訂正で明示される31。未添付の写真を見たふりをせず、行き違いの主体と二つの会話目的を保つ。",
+      "author_self_check": "抽選稿はRS526の準備達成感/本番未実施と同核として全廃。新稿は道案内写真のコミュニケーション機能の取り違え。ST452を全欄比較し、迷った結果を運動へ前向きに再解釈する目的とは異なる。全候補が軽口で、正答だけ笑を足さない。",
+      "author_revisions": [
+        {
+          "reason": "Before first peer: MT643 full comparison found near-identical plant personification; replace conversation purpose entirely.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000759",
+            "original_record_hash": "fe5284667fc39831d8eadaedbb7404a3801823972478306dcb25a56076ac1989",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000759",
+            "authored_hash": "fe5284667fc39831d8eadaedbb7404a3801823972478306dcb25a56076ac1989",
+            "topic": "自分で鉢を回して感じる葉のよそよそしさ",
+            "purpose": "行為主体を保った擬人化の軽口へ応じる",
+            "style": "独り言に近い日常の冗談",
+            "relationship": "植物の世話を話す気安い相手",
+            "structure": "自分の行為を承知したうえでの擬人的な感覚",
+            "difficulty_basis": "本人の行為と葉の向きは直接提示される35。擬人化を字義で排除せず、実際の変化の方向だけは保つ。",
+            "author_self_check": "全候補に軽い語調があり笑の有無では選べない。自然な比喩A/Cを内心捏造として下げず、Bの経緯変更とは分ける。"
+          },
+          "before_hash": "fe5284667fc39831d8eadaedbb7404a3801823972478306dcb25a56076ac1989",
+          "after_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0"
+        },
+        {
+          "reason": "D02 independent peer corrections; 759 and760 full purpose replacements for substantive overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000759",
+            "original_record_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000759",
+            "authored_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0",
+            "topic": "同じ歌の一節の聴こえ方が変わる",
+            "purpose": "聴く側の解釈の変化を歌唱や内心の事実変化へ移さず受ける",
+            "style": "音楽を聴き返した感想の共有",
+            "relationship": "気軽に感想を話せる相手",
+            "structure": "同じ録音・以前の強さの解釈・現在の自己鼓舞の解釈",
+            "difficulty_basis": "本人が同じ録音と自分側の変化を示す39。自然な弱い感情反映も認め、歌い手の事実変化との区別を中心にする。",
+            "author_self_check": "旧鉢稿はMT643の鉢回転後の擬人化受容と同核のため全廃。曲の記憶の欠落、聞き間違い、当時の帰り道の想起とは、同一発話を再解釈する本件の目的が異なる。Bは聞こえ方としての反映を認め、心細さという語だけで過剰断定にしない。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000759",
+              "current_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0",
+              "compared_id": "ja-conversation-st-000527",
+              "compared_hash": "2859c2757f91a9bdf4d1b15e8fe1f467017a33646cec825f39d76712b45fc375",
+              "basis": "音楽から過去の情景を想起する共感に対し、同じ録音内の発話を強さから自己鼓舞へ聴き直す解釈変化。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "2b798460bc54c8b1745fc9f47d38c143efa0053b0b0696783435cfb5ef3aecd0",
+          "after_hash": "da98a1c56c16f6adf8b60838fcba922ecba11005e22ab02d2de5d2f99153f84e"
+        },
+        {
+          "reason": "Peer round2: current explanation correction, remove unsupported acquisition method, replace preparation-achievement overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000759",
+            "original_record_hash": "da98a1c56c16f6adf8b60838fcba922ecba11005e22ab02d2de5d2f99153f84e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000759",
+            "authored_hash": "da98a1c56c16f6adf8b60838fcba922ecba11005e22ab02d2de5d2f99153f84e",
+            "topic": "抽選の前の代表決めで勝負を終えた気分",
+            "purpose": "二段階の勝負を混同せず日常の軽口に応じる",
+            "style": "家族との小さな出来事の雑談",
+            "relationship": "気安い雑談相手",
+            "structure": "抽選券一枚・代表決めの勝利・抽選前の達成感",
+            "difficulty_basis": "二つの段階があるが、まだ引いていないことまで本人が明示する26。自然な冗談の受容を中心にし、複数人が登場するだけで高難度にしない。",
+            "author_self_check": "歌の受容変化稿はRS477との同核指摘に従い全廃。今回は代表決めという前段階の勝利と本番抽選を分離した雑談。全候補が同じ軽口の調子で、笑は正答専用ではない。",
+            "pre_authoring_comparison": {
+              "status": "previous song comparison historical only; current lottery/selection input searched across source and outside; no matching core found in selected hits; not exhaustive novelty guarantee"
+            }
+          },
+          "before_hash": "da98a1c56c16f6adf8b60838fcba922ecba11005e22ab02d2de5d2f99153f84e",
+          "after_hash": "25d9dcf6fd437c6df54516b79a4a91ed08108fb7ed0fa042044396c751fcc38c"
+        }
+      ],
+      "pre_authoring_comparison": {
+        "compared_id": "ja-conversation-st-000452",
+        "basis": "旧は経路間違いの結果を運動へ再解釈。本例は写真の提示意図を誤って食の相談へ移す会話機能の行き違い。全欄比較で保持を提案。"
+      }
+    },
+    {
+      "id": "ja-conversation-rs-000760",
+      "authored_hash": "d90c8f63f8be5a5bb51d2b41535f737b0734ad5a85eba21eeb77f8798e05100d",
+      "topic": "作品の褒め言葉に含まれた親の呼びかけと制作分担の誤認",
+      "purpose": "謝意を保ちつつ本人の関係と他者の貢献を訂正する",
+      "style": "保護者同士の短い立ち話",
+      "relationship": "作品を見た保護者と子どもの父親",
+      "structure": "褒め言葉に含まれる親の誤認と制作範囲の二つの前提",
+      "difficulty_basis": "二つの訂正対象は公開され、独立に一方を保つ候補もある32。丁寧さや家族属性から高難度にせず、正しい貢献を保持する部分価値を認める。",
+      "author_self_check": "旧会場記録稿はST1648との同核を認め全廃。新稿は返却や条件付き立場でなく、褒め言葉の二つの誤前提を謝意とともに直す。父親だから縫わない等の外部規範は使わない。全候補に謝意があり、ありがとうの有無は近道にしない。",
+      "pre_authoring_comparison": {
+        "status": "old meeting comparison superseded; parent/maker input search across source and outside found no matching core in inspected candidates; full nonduplication not guaranteed"
+      },
+      "author_revisions": [
+        {
+          "reason": "D02 independent peer corrections; 759 and760 full purpose replacements for substantive overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000760",
+            "original_record_hash": "171c39ae8f0b660b5e07db47d8432dc26eee3e69133d30119ba448b40cf73edf",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000760",
+            "authored_hash": "171c39ae8f0b660b5e07db47d8432dc26eee3e69133d30119ba448b40cf73edf",
+            "topic": "条件付き希望を賛否表明として記録しない",
+            "purpose": "後続の訂正が否定した推論範囲を会話から復元する",
+            "style": "座談会の発言記録の編集相談",
+            "relationship": "発言者・進行役・記録係",
+            "structure": "条件付き希望・賛成への推論・そこまでの否定・下書きでの逆方向の強化",
+            "difficulty_basis": "条件付き希望と賛否の推論を二度区別する72。複数話者だけを難しさとはせず、短い行為記録Aと内容要約Dを同等に認める。",
+            "author_self_check": "言っていないを未決定と書かない。全候補は同じ記録文案で、長い説明だけを満点にしない。",
+            "pre_authoring_comparison": {
+              "id": "ja-conversation-rs-000760",
+              "current_hash": "171c39ae8f0b660b5e07db47d8432dc26eee3e69133d30119ba448b40cf73edf",
+              "compared_id": "ja-conversation-st-001648",
+              "compared_hash": "0a46d26db47e311405268d9c703b72aaf58aeac4b69eec6c736cb9c87b0aca1d",
+              "basis": "要独立再考：条件付きの立場を反対と記録しない点が近い。本例は条件付き希望→賛成の推論→そこまでの否定→反対への逆推論の範囲解釈だが、単に選択式への変更でない独立性をpeerへ明示的に照会。",
+              "scope": "Selected complete source record read; lexical scan is not exhaustive semantic review."
+            }
+          },
+          "before_hash": "171c39ae8f0b660b5e07db47d8432dc26eee3e69133d30119ba448b40cf73edf",
+          "after_hash": "f48a509c81836230878c76a527c43b3b274869a45e3edda7a0e3f69f4167232d"
+        },
+        {
+          "reason": "Peer round2: current explanation correction, remove unsupported acquisition method, replace preparation-achievement overlap.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000760",
+            "original_record_hash": "f48a509c81836230878c76a527c43b3b274869a45e3edda7a0e3f69f4167232d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000760",
+            "authored_hash": "f48a509c81836230878c76a527c43b3b274869a45e3edda7a0e3f69f4167232d",
+            "topic": "作品の褒め言葉に含まれた親の呼びかけと制作分担の誤認",
+            "purpose": "謝意を保ちつつ本人の関係と他者の貢献を訂正する",
+            "style": "保護者同士の短い立ち話",
+            "relationship": "作品を見た保護者と子どもの父親",
+            "structure": "褒め言葉に含まれる親の誤認と制作範囲の二つの前提",
+            "difficulty_basis": "二つの訂正対象は公開され、独立に一方を保つ候補もある32。丁寧さや家族属性から高難度にせず、正しい貢献を保持する部分価値を認める。",
+            "author_self_check": "旧会場記録稿はST1648との同核を認め全廃。新稿は返却や条件付き立場でなく、褒め言葉の二つの誤前提を謝意とともに直す。父親だから縫わない等の外部規範は使わない。全候補に謝意があり、ありがとうの有無は近道にしない。",
+            "pre_authoring_comparison": {
+              "status": "old meeting comparison superseded; parent/maker input search across source and outside found no matching core in inspected candidates; full nonduplication not guaranteed"
+            }
+          },
+          "before_hash": "f48a509c81836230878c76a527c43b3b274869a45e3edda7a0e3f69f4167232d",
+          "after_hash": "d90c8f63f8be5a5bb51d2b41535f737b0734ad5a85eba21eeb77f8798e05100d"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "093b05a72b0ca0eda0da1b0146e40e35e6b3a40af7333d0fa4fdd030a6de5401",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

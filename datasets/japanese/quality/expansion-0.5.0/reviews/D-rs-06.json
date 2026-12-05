@@ -1,0 +1,63 @@
+{
+  "batch_id": "D-rs-06",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public input, four candidates, all scores/reasons and metadata independently read; uncalibrated judgments.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000772",
+      "reviewed_hash": "7a6dcb20e92c19c31052324fe4120a0b1f9def9ea5f226a4eb39899cfdb720a9",
+      "judgment": "accept",
+      "basis": "修正版全公開入力/四候補/全配点理由/current metaを独立全文再読。二連絡から兄の車と運転/本人助手席の主読みを採るC1、Aの運転者と乗車位置保持.5、B/Dの中心的変更.25を確認。公に示した所有/座席の支援に即した54の新根拠を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000772",
+          "reviewed_hash": "50c28b0c195fce1d21a98a4becb9d863177ab5c1b0132d86bfb6cd9346099b26",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全理由・current metaを独立全文実読。兄の車出すという申し出と母が本人に前席を指定する連絡からCを主読みとするのは自然。通常の省略を全て未知として確認必須にしない。Aは兄の運転と本人助手席を保つ独立部分があり.5、Bは母の指定と本人の役割を反転し.25、Dは二台という新段取りを作り.25。複数の発言を統合するが、誤答には明白な主体/車所有の変更があり高い曖昧性ではない。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "二者の省略の統合はあるが、候補差は明示の前席指定や所有者を変えるもの。",
+              "proposed_value": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000773",
+      "reviewed_hash": "34af08869406cd9e6c10801fcd1fb4d3c52fc5af68abcec20b6f9f88b765cc28",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全理由・current metaを独立全文実読。Bは予定消失で空いた時間と既存の用事への切替を自然に受け、修理完了とはしない。A中止消去/C因果逆転/D不具合の新原因はいずれも主経緯に反し.25。本人が機会利用を明示する33を支持。誤答の行為も状況の反映に揃う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000774",
+      "reviewed_hash": "6e66084d10cda45f16a4837b9b144a531fd2eff71e1bda7bde0e06abfb589e67",
+      "judgment": "accept",
+      "basis": "全面再設計後の全公開入力/四候補/全配点理由/current metaを独立全文再読。問いを依頼の根拠確認とし、全候補が同じ約束の内容説明へ揃い、軽口の字義を不当に実行意図へ固定する問題を解消。Aは勝者と全道具を保持1、B勝敗逆転/C指名権限化.25、D駒担当の独立部分.5は公平。局所規則providedと直接適用25も整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000774",
+          "reviewed_hash": "ed0e4dd23df97a2a9b572c19840636044f3558420981f9790d37a18c239cd035",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全理由・current metaを独立全文実読。Aの軽い受諾1は妥当、駒/盤という二作業のBを字義的提案と取る場合の独立部分.5も理解できる。ただし友人と約束を思い出して笑うという公的文脈で、Cの勝った方は休憩でしょという茶番の抗議も、実際に約束を守るつもりと両立する自然な冗談になり得る。本人が行うつもりという情報は、発言の字義を実行宣言にする条件ではない。初稿Bの自嘲だけ許してCを文字通りの拒否に固定する採点は狭い。Dも引分けと言い張る軽口の成立余地を再考する必要がある。",
+          "issues": [
+            {
+              "field": "input.messages / input.options / evaluation",
+              "issue": "実行は約束どおりでも、Cの笑を伴う抗議を遊びとして言う自然さは残る。Dの勝敗を言い張る冗談も字義固定のみでは排除できない。",
+              "proposed_action": "自然な冗談として成立する現候補には満点を認めるか、公開の問いを軽口そのものの生成から、友人が片付けよろしくと言う根拠/担当の理解などへ再設計し、全候補を同じ意味説明の行為へ揃える。単に笑を消して誤答化せず、意味から新たに全点数を検討。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "db4c9bb71652f5f4f8c308d55de970fe2e1721847abe69f403128a17dac448c2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

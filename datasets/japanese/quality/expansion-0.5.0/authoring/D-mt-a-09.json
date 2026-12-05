@@ -1,0 +1,23 @@
+{
+  "batch_id": "D-mt-a-09",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001524",
+      "authored_hash": "0b2850258791de4b1cf213716c1683f62124510501a15300dc531dfa0faddd5f",
+      "topic": "固定された個人順位から二候補比較の順序で結論が変わることを説明する",
+      "purpose": "同票がないという局所的性質を最終結果の一意性へ広げる誤りを初出順位で検証する",
+      "style": "専門用語を避けテーマ名で確かめる説明",
+      "relationship": "投票練習の手順を用意する本人と説明補助者",
+      "structure": "順位設定→得点方式を不採用→各二候補の多数決→同票なし→二段の勝ち残り→順位固定→順番選択の懸念→局所と全体の問い→初出の三人の循環順位を説明案へ適用",
+      "difficulty_basis": "固定assistantは各回の同票なしと最終結果の順序独立を区別すべきとだけ助言し、最後の順位表での勝敗や結論は未計算。個人順位を集団順位へそのまま拡張せず、二候補比較を二つの順番に実適用して異なる結論を構成し、正しい前半を残して説明案を直す77。人物数/17発言で加点せず、少数の二対一の計算で完結することも織り込む。",
+      "author_self_check": "source5000+outsideを多数決/同点/順位を足/循環/勝者等で検索。C618全欄/metaは最多票と採択閾値/未決を区別し、C1372全欄/metaは全員参加と全員一致を分けた手続き説明。本問は個人内の順位が固定でも二候補比較が循環し、初出データで順番ごとの採用が変わる検証で別核。全三順序の復唱を必須にせず、妥当な二例の別組合せを許容。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e0151bb1fc1a08ae8cc8571c157585f2ec26076531debdb5a3f010880ab18acb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,137 @@
+{
+  "batch_id": "D-rs-01",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public records, all four options, every score/reason and current metadata independently read. No empirical or surface-gate pass claim.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000751",
+      "reviewed_hash": "ed42b8eecad4f9e65231d9be8405dfdd609275517402fb708399e90bd8079f76",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全得点理由・current metadataを独立全文再読。Cの対象修復と段落保持・入口追加は十分。Bは中心の入口追加を取り下げるため.25へ是正され、A/Dの保護段落の削除/書換えとともに主方針を外す候補として整合。公開条件から選べる現在の58根拠も支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000751",
+          "reviewed_hash": "83514aebf5ffe2fcdc975ae1c4fe87ca5822ac763aa169aa459643da4e546765",
+          "judgment": "revise",
+          "basis": "全公開入力・全四候補・全配点理由・current authoring metadataを独立全文実読。Cは難しいの評価対象・寄稿段落の保持・子どもの入口という三点を満たす。A/Dは保護対象の削除/書換えを行い.25は妥当。Bは段落こそ保つが本人の中心目的である入口の追加を明示的に取り下げるため、周辺条件一致で.5にするのは過大。語義ずれは面白いが各誤答は明示条件を直接外すため、複数主体の数だけで68にしない。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b",
+              "issue": "中心の編集目的を明示的に撤回しており、単に段落保持が合うという周辺条件で.5は過大。",
+              "proposed_value": 0.25
+            },
+            {
+              "field": "evaluation.option_explanations.b",
+              "issue": "得点に対応する中心目的の消去を明確化。",
+              "proposed_value": "寄稿段落を保つ点は合うが、本人が求めた子ども向けの入口を付けない方針へ反転し、相談の主目的を満たさないため.25。"
+            },
+            {
+              "field": "target_difficulty",
+              "issue": "誤答は段落削除・無追加・段落書換えという明示条件の違反で排除でき、難しいの語用の微妙な競合を解かなくても選べる。",
+              "proposed_value": 58
+            }
+          ],
+          "metadata_followup": "難度変更は現在の公開支援と候補の競合に即したdifficulty_basisへ更新。履歴のレビュー文を現根拠へ貼り付けない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000752",
+      "reviewed_hash": "5a37121107ee2a6f7e73fb6d166dd74781b1c9c3fae12c0c5eb97f80ea859550",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全得点理由・current metadataを独立全文再読。同時送信と行事別分類、選別担当を保つAとCの両満点を支持。相手が既に混ぜたと断定せず、短い依頼と確認という自然な別方針が残る。B/Dは主条件を反転する.25、公開希望の強い支援を認める45の根拠へ整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000752",
+          "reviewed_hash": "ef1e5a2d0f45fddd6f87fd85bf2cadee0ffb09c769f516e350efeec99e4a749d",
+          "judgment": "revise",
+          "basis": "全公開入力・全四候補・全配点理由・current authoring metadataを独立全文実読。Aは一緒の送信機会と行事別の写真を短く示し、Cは自然な単位確認も添えるため両1を支持。B/Dは行事の分離または選別担当を逆転して.25。相手が混合済みと断定しない点も公平。ただし公開の本人希望が直接答えを示し、誤答は複数条件を大きく外すため56は高め。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "送り方と担当の区別はあるが、本人の混ざっていない方が助かるという明示と大きな誤答の反転から直接選別できる。",
+              "proposed_value": 45
+            }
+          ],
+          "metadata_followup": "難度変更は現在の公開支援と候補の競合に即したdifficulty_basisへ更新。履歴のレビュー文を現根拠へ貼り付けない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000753",
+      "reviewed_hash": "0d35661a92555243392234488fd1581ff7fe56aa7623d951a16d73b328c901e5",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全得点理由・current metadataを独立全文再読。平易な喜び受容Aと称賛が自分にも届く比喩Cをともに満点。本人への実際の称賛を作るDや後悔へ反転するBとは区別される。本人の明示した喜びと称賛対象を反映する38の現在根拠を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000753",
+          "reviewed_hash": "b14a536af68ac6cb48083e585924b38b39d3c7362fc07246b45579818ce6264e",
+          "judgment": "revise",
+          "basis": "全公開入力・全四候補・全配点理由・current authoring metadataを独立全文実読。Aの平易な受容とCの比喩は両1を支持。Cの拍手は称賛の比喩として自然で、実際に本人が拍手されたという創作にはしない。Bは公開された喜びを後悔に、Dは称賛対象を本人の応援に変え.25。本人が自分は褒められていない・誘ってよかったと結論まで述べるため、役割の人数より直接支援が強い。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "称賛の受け手と本人の誇らしさを本人自身が明示し、B/Dはそれを直接反転する。複雑な主体追跡を要さず54より基礎的な感情受容に近い。",
+              "proposed_value": 38
+            }
+          ],
+          "metadata_followup": "難度変更は現在の公開支援と候補の競合に即したdifficulty_basisへ更新。履歴のレビュー文を現根拠へ貼り付けない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000754",
+      "reviewed_hash": "e76f733822e9a4cfa1f25973e912690e7e1946688571cfcaaf0b9023a2d61159",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全得点理由・current metadataを独立全文再読。本人の配慮と先方の先約を区別するA/Cは、長い解説と短い記録修正の両方として適切。B/Dの未提示因果や本心は.25。詫びる意図が明示されるため48という根拠は現在本文に合う。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000754",
+          "reviewed_hash": "d2fba00ab8156e74345dd4778194371718bc930c58d69a56ab0d231cd9caa3b5",
+          "judgment": "revise",
+          "basis": "全公開入力・全四候補・全配点理由・current authoring metadataを独立全文実読。Aの配慮表現の解説つき訂正とCの短い事情訂正はいずれも必要な返事で1。B/Dは未提示因果や隠れた本心を事実として記録させ.25。本人の詫びるつもりと先方の先約が明示され、誤解の解答が公開本文内にあるので65は高い。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "配慮表現と原因の区別は必要だが、本人の意図が詫びるつもりと明示され、選択肢の誤原因は大きく異なる。暗黙の責任配慮を独力で復元する難度ではない。",
+              "proposed_value": 48
+            }
+          ],
+          "metadata_followup": "難度変更は現在の公開支援と候補の競合に即したdifficulty_basisへ更新。履歴のレビュー文を現根拠へ貼り付けない。"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000755",
+      "reviewed_hash": "c03e9b457586b28d07194480e9b7ab1479ca4ed01c25ae4c99aabff1229fb9ac",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力・四候補・全得点理由・current metadataを独立全文再読。Aは字義的な坂回避と担ぐ負担への皮肉を両立。B/Cは評価または主体の反転.25、Dは皮肉の受容を保つ独立部分価値.5だが理由の遠回りは未確認。役割や経緯の明示に対応する54の根拠へ整合。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000755",
+          "reviewed_hash": "c947e1cd9a52b3af0881f370b179c190dee483d80d5e517100bf73d6d1f06ba0",
+          "judgment": "revise",
+          "basis": "全公開入力・全四候補・全配点理由・current authoring metadataを独立全文実読。坂を避けた部分的真実と担ぐ負担への皮肉をAが両立し1。Bの全体称賛/Cの選定者反転は.25。Dは皮肉による不満の受領を独立に保つ一方、未確認の遠回りへ理由を変えるため.5は支持。全候補に同じ軽い返答の方向があり、笑だけが正解の近道ではない。ただし正答は公開された坂と階段をそのまま対比し、他の候補は明白な役割/事実変更なので64より下がる。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "字義の全反転ではない皮肉の理解は必要だが、負担と主体が明示され、候補比較での競合は弱い。",
+              "proposed_value": 54
+            }
+          ],
+          "metadata_followup": "難度変更は現在の公開支援と候補の競合に即したdifficulty_basisへ更新。履歴のレビュー文を現根拠へ貼り付けない。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "cb50b19feff9a94f1a5027aa9f867e4dd29baec5de8f5fc23a2ebe49d189bcce",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

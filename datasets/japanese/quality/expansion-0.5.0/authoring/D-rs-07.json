@@ -1,0 +1,57 @@
+{
+  "batch_id": "D-rs-07",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000775",
+      "authored_hash": "4fe4d611156bb433a12b577a9e11123d648eaa4fa3f608e04461d1414a438ba3",
+      "topic": "褒め言葉に含まれる予想のずれを相手に尋ねる",
+      "purpose": "好意的な評価を受けながら未提示の予想を確認する",
+      "style": "友人との服装の会話",
+      "relationship": "気軽に好みを話す友人",
+      "structure": "肯定的評価と意外という修飾・本人の確認意図・未公開の相手の予想",
+      "difficulty_basis": "確認したい対象と敵対しない意向が明示される40。褒めへの礼と質問の向きを両立するが、細かな人間関係を推測する課題にはしない。",
+      "author_self_check": "全候補は相手への返事。短いCも満点。MT1077の全履歴/全評価/metaと比較済みで、旧は作文への面白さと母の別発言への引っかかりを聴き返信を停止する課題。本件は一つの褒め発言の予想を相手に質問する会話行為の選択で、二感情を復唱する問題ではない。意外を悪意や過去の服の否定へ固定しない。 Dの謝意だけを中心質問の半達成とせず、質問対象の転換という重大不足で.25。",
+      "author_revisions": [
+        {
+          "reason": "Independent MP peer: central question replaced by future shopping advice; peripheral thanks alone not half fulfillment.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000775",
+            "original_record_hash": "8da57d1938e56ef66a204ef0bfe3c7037634e44f04c310bd2f5cc711d81a6563",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000775",
+            "authored_hash": "8da57d1938e56ef66a204ef0bfe3c7037634e44f04c310bd2f5cc711d81a6563",
+            "topic": "褒め言葉に含まれる予想のずれを相手に尋ねる",
+            "purpose": "好意的な評価を受けながら未提示の予想を確認する",
+            "style": "友人との服装の会話",
+            "relationship": "気軽に好みを話す友人",
+            "structure": "肯定的評価と意外という修飾・本人の確認意図・未公開の相手の予想",
+            "difficulty_basis": "確認したい対象と敵対しない意向が明示される40。褒めへの礼と質問の向きを両立するが、細かな人間関係を推測する課題にはしない。",
+            "author_self_check": "全候補は相手への返事。短いCも満点。MT1077の全履歴/全評価/metaと比較済みで、旧は作文への面白さと母の別発言への引っかかりを聴き返信を停止する課題。本件は一つの褒め発言の予想を相手に質問する会話行為の選択で、二感情を復唱する問題ではない。意外を悪意や過去の服の否定へ固定しない。"
+          },
+          "before_hash": "8da57d1938e56ef66a204ef0bfe3c7037634e44f04c310bd2f5cc711d81a6563",
+          "after_hash": "4fe4d611156bb433a12b577a9e11123d648eaa4fa3f608e04461d1414a438ba3"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000776",
+      "authored_hash": "5cd6fb9369d1ffaec2c2f921db99487238485f92a1afae9c8482d60729d07eaa",
+      "topic": "味見後の動作に支えられた省略依頼",
+      "purpose": "直前の質問だけでなく返答と道具の移動から依頼を読む",
+      "style": "家族の共同調理の短い返事",
+      "relationship": "母と一緒に夕飯を作る本人",
+      "structure": "味見の確認・薄さの報告・塩容器の移動・省略された依頼",
+      "difficulty_basis": "味見という直前の話題を機械的に繰り返さず、返答と塩を寄せる動作から次の調整を読む44。動作の手掛かりが強く、込み入った意図の競合までは残らない。",
+      "author_self_check": "料理知識の正解ではなく公開された会話と動作の依頼理解。MP153の両全文/全期待参考/contrast/metaを比較済み。旧は少しだけの量の対象を直前質問だけで切替える。本件は味見後の評価と道具の受渡しから誰にどの次行為が依頼されたかを応答に反映するため、量の対象を問う置換ではない。四候補は共同作業の次の行動の返事に統一。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "3b9bafb14b08411bd9f94973aaea586495bc67a6c46b1ba53cebb4b0a407dab3",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

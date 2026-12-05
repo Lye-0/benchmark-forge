@@ -1,0 +1,90 @@
+{
+  "batch_id": "D-mp-01",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "timestamp_utc": "2026-12-05T00:22:36.073940+00:00",
+  "scope": "All current public inputs, both cases, all reference/expected/contrast fields, classification/provenance and current semantic authoring fields fully read. Historical recursive revisions not claimed reread.",
+  "design_limitations": "These five do not establish high-difficulty coverage or authorize larger D batches. No human or empirical calibration. 755 main-read difference is graded with overlapping valid responses, not forced opposite feelings.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000751",
+      "reviewed_hash": "98462d304a15e28c2af59ab4a4ce5909c2ec8c7fa8f483c3e47d89ce73734725",
+      "judgment": "accept",
+      "basis": "修正版の両5発話・全期待/参考/対照・分類/provenance/current著述metaを全文fresh再読。固定assistantが「どの文への返信かも分かるのですね」と自然化され、引用先一要因と旧案を最終確定しない留保、改案承諾の主読みは維持。既知指摘解消。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000751",
+          "reviewed_hash": "7e51a9eee0459caa7dbc657849a18a7eb8ed287ac55a8422035bd9c050f7eee9",
+          "judgment": "revise",
+          "basis": "両5発話、二caseの採点/全参考/current metaを全文実読。変更は承諾が引用した案のみ。Aは旧案への応答という主読みを認めつつ旧案への最終確定も強制せず、Bは改案への承諾を通常どおり採れる設計が適切。C627も両全欄/metaを再読し、指差した内容の復元と、撤回後の非同期了承の共有可能性という核心差を確認。固定assistantの宛先になった文という言い方だけは通常の宛先と紛れるので自然化を提案。",
+          "issues": [
+            "両側同一修正。文を返信の宛先と呼ぶ不自然さを避け、引用先を明確にする。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[*].messages[3].content",
+              "proposed": "どの文への返信かも分かるのですね。",
+              "reason": "両側同一修正。文を返信の宛先と呼ぶ不自然さを避け、引用先を明確にする。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000752",
+      "reviewed_hash": "d49cdbaa93a2676f20f207e47fd9600c6b6ec427c28a2ab6c5d610efc0d262fd",
+      "judgment": "accept",
+      "basis": "修正版の両3発話・全期待/参考/対照・分類/provenance/current著述metaを全文fresh再読。「配布用の原稿に残す箇所」の格関係が自然になり、朗読対象選択対配布本文編集という一要因を維持。配布版からの省略と原本恒久削除も分離され、既知指摘解消。",
+      "issues": [],
+      "proposed_field_fixes": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-mp-000752",
+          "reviewed_hash": "a2f4c709ab59243fb6c1ce078fee780264780327403954a04174a10c05fb5995",
+          "judgment": "revise",
+          "basis": "両3発話、全期待/参考/contrast/current metaを全文実読。朗読選択と配布本文編集という一つの作業対象差で、同じ飛ばすの適切な実行が変わる。Aは原稿を残す、Bは配布版から外すという主読みが妥当で、原本の恒久削除を要求しない。B冒頭の配布する原稿から残す箇所という連体/格のつながりを自然化する軽微修正を提案。",
+          "issues": [
+            "配布する原稿から残す箇所より、配布用の原稿に残す箇所が自然。作業対象という一要因を保つ。"
+          ],
+          "proposed_field_fixes": [
+            {
+              "field": "input.cases[1].messages[0].content",
+              "proposed": "私の原稿には、本文の途中に、背景を説明する長い段落がある。先輩にその原稿を渡した。今日は配布用の原稿に残す箇所を決める打合せで、朗読で読む箇所は今は決めない。",
+              "reason": "配布する原稿から残す箇所より、配布用の原稿に残す箇所が自然。作業対象という一要因を保つ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000753",
+      "reviewed_hash": "683723a5b9eefaec25aa5cea22910713b668d868143168608600ffe038747212",
+      "judgment": "accept",
+      "basis": "両5発話、全採点/参考/current metaを全文実読。外側の言うと思う/言っただけが変更され、予測と実発言の報告を分ける。両側とも引用内の私が母、外の私が妹であり、兄がいいと言ってもから母が兄の実発言を聞いた経緯を作らないという別の負荷を保つ。Bも妹による報告という出所を参考に明示し直接検証扱いにしない。複数根拠を要するが主モダリティは明示され、69を実測や高帯保証とはしない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000754",
+      "reviewed_hash": "d0c375ce9cffd01193017376ef7863131107360ba8028a31a424d2a8b7b9afdd",
+      "judgment": "accept",
+      "basis": "両3発話、全採点/参考/current metaを全文実読。私のと/私とが所有物表示と相手表示で異なるが、差し出した細いペン・持ちにくい太いペンという公的動作と会話から同じ交換申し出を補えるためsame_intentは妥当。人や名札の交換を不必要な同程度の主読みにせず、借用品の恒久譲渡も作らない。37の直接支援に即した低〜中程度課題。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000755",
+      "reviewed_hash": "b2483031ecf0f6800ae75fa1f14e29508755e8ba9b4c2ddf1f37f5ffa84963de",
+      "judgment": "accept",
+      "basis": "両3発話、全採点/全参考/current metaを全文実読し、C332も両公開case/全採点/current metaを全文比較。C332は探し続けていた対象の発見完了を両副詞で同じと読む課題。新例は引継ぎ成功後の役割離脱への感情受容で、やっとの待望寄りの主読みととうとうの評価方向の幅を比べる。A/Bで適切応答が重なることを参考が許し、Bの肯定受容やAの混合感情を一律排除しないので機能差として保持可能。differentは互いに排他的な感情のラベルではなく主読みの支えの差としてのみ支持。これを語の置換だけで別場面へ繰り返すことは認めない。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "source_evidence_hash": "26c5f8449d2e4ba62a6f6b9c192643e4beb199f993e9e60a37b303c05374b5d2",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

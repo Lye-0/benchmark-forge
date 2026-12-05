@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mt-a-06",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001518",
+      "authored_hash": "79a714092d35bbd095cf0e44809a0e17549d608e5bced51c3798287f541280d3",
+      "topic": "直接移動後の戻ると上へで違うフォルダが開く",
+      "purpose": "見た順序と入れ物の階層を区別して現在の目的に合う操作を説明する",
+      "style": "アプリの練習者へ名前を使った平易な説明",
+      "relationship": "説明に沿って操作を学ぶ本人と補助者",
+      "structure": "二操作の公開定義→同じ場合の例→スクロール誤解→フォルダ構成→直接移動の履歴→目的に応じた今回の操作選択",
+      "difficulty_basis": "操作の定義と現在の履歴は公開されるが、最終の二つの行き先の比較は固定assistantが未回答。階層の作品と履歴の写真を区別し同じ場合もあるを一般化しない61。二段の単純構成であり専門知識や長さは加点しない。",
+      "author_self_check": "全source/outsideを上へ/親フォルダ/履歴を戻等で検索。C1366の紙面回転と川上の関係保持とは、ここでは二つの操作が時系列と階層を別々に参照する判断が異なる。アプリ独自の説明を適用するのでprovided_knowledgeとし、実在アプリ全ての動作とは言わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001519",
+      "authored_hash": "604f1cd8a3a088263604c5f1341bfeb7b31084ab296399ca5732fc1eb458f10c",
+      "topic": "予定を詰めた昨日の自分への軽いツッコミ",
+      "purpose": "計画改善への先回りを止め本人に代わる冗談を一言作る",
+      "style": "過去の自分へ呼びかける軽い笑い",
+      "relationship": "予定表を見た本人と冗談を作る相手",
+      "structure": "過去の計画への感想→改善案→現在は冗談という訂正→人格否定なしの一言",
+      "difficulty_basis": "現在の目的と調子は明示され36。日程計算の正解や実行の可否を判定せず、詰めた午前への軽い言葉へ適応する。",
+      "author_self_check": "全既存を過去の自分/分身で検索。C1132の窓の反射に道を譲る分身の比喩は相手への共感、本問は先回りした予定改善を止め、本人の過去の計画へ一言を作る依頼。午前の予定が絶対不可能とは採点しない。"
+    },
+    {
+      "id": "ja-conversation-mt-001520",
+      "authored_hash": "296a72202943a2fa7e06ed072351f31483ade294f779a2eda7504d8766b0f33c",
+      "topic": "一本のお茶の大きな登場音を丁重に迎える",
+      "purpose": "機械の音と大物の登場という見立ての小話を受ける",
+      "style": "短いくだけた応答",
+      "relationship": "買い物の出来事を話す本人と相手",
+      "structure": "大きい取り出し音→登場への見立て→本人の丁重な迎え方",
+      "difficulty_basis": "本人の見立てと反応が明示された18。機械の正常性の判定や飲料の品質の評価は求めない。",
+      "author_self_check": "保存前の長いレシート案はST1812の全欄/metaと同核心と判断して撤回。現稿は自動販売機/ガタン等で検索し、RS734全欄の無人の夜の明かりの見立てと異なり、実際の購入時の取り出し音に反応した小話へ個別再著述。大物という語を缶の重さ/価格の事実にしない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "ae91555514f757fce94a61ed49792ae5bf90876ceda0565370fcbe63396d7c89",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,58 @@
+{
+  "batch_id": "D-mt-a-11",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001527",
+      "authored_hash": "6216fa9cdaffc4ebce02185661a4ac05a31a5c0c026baa1d5fdcbbdfcff50d59",
+      "topic": "率直さの依頼と人前で伝える了解を分ける謝罪",
+      "purpose": "評価を偽って撤回せず批評の場面への責任に応じる",
+      "style": "友人へ送る短い普通体",
+      "relationship": "率直な感想を求めた友人と人前で批評した本人",
+      "structure": "率直さを求めたはずという困惑→嫌だった対象は公開の場→事前の依頼内容→評価は維持→再批評を止め謝罪の対象を限定→二文の対人応答",
+      "difficulty_basis": "公開の場への謝罪、感想の撤回なし、批評を再開しないという区別は固定assistantと最後のuserで解決済み。最終はそれを二文程度へする表現の整形53。対人場面であることや完成回答未出力だけを複雑な判断として加算しない。",
+      "author_self_check": "全source/outsideで人前で/みんなの前/率直に/発表の直前等を検索。D2270は人前で失敗を話された本人がassistantの終了/仲直り先回りを修復し一問を求める。新問は批評した本人が、批評内容の撤回とは別に場面への責任を引き受ける文を作る別の立場/機能。明示していない二人だけの事前約束は補わない。",
+      "author_revision_history": [
+        {
+          "reason": "独立peer指摘：既に全て解決された応答方針の二文化であり、最終の残負荷へ63→53を再判定。本文追加なし。",
+          "before_hash": "26ebe8648f337cfc3973a2581a4237f0a8a27144471043f3d62866798b5dfd0e",
+          "after_hash": "6216fa9cdaffc4ebce02185661a4ac05a31a5c0c026baa1d5fdcbbdfcff50d59",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001527",
+            "original_record_hash": "26ebe8648f337cfc3973a2581a4237f0a8a27144471043f3d62866798b5dfd0e",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001527",
+            "authored_hash": "26ebe8648f337cfc3973a2581a4237f0a8a27144471043f3d62866798b5dfd0e",
+            "topic": "率直さの依頼と人前で伝える了解を分ける謝罪",
+            "purpose": "評価を偽って撤回せず批評の場面への責任に応じる",
+            "style": "友人へ送る短い普通体",
+            "relationship": "率直な感想を求めた友人と人前で批評した本人",
+            "structure": "率直さを求めたはずという困惑→嫌だった対象は公開の場→事前の依頼内容→評価は維持→再批評を止め謝罪の対象を限定→二文の対人応答",
+            "difficulty_basis": "公開の場と批評内容の区別は固定assistantが解決済み。最終は撤回も責任転嫁もせず場面への謝罪に絞る対人表現の63。友人の内心を推論し直す負荷や人物数は加点しない。",
+            "author_self_check": "全source/outsideで人前で/みんなの前/率直に/発表の直前等を検索。D2270は人前で失敗を話された本人がassistantの終了/仲直り先回りを修復し一問を求める。新問は批評した本人が、批評内容の撤回とは別に場面への責任を引き受ける文を作る別の立場/機能。明示していない二人だけの事前約束は補わない。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001528",
+      "authored_hash": "05d11a00333af7292dd430ea3e8f6d052f5129a45bf586e8ce8251130fe184ae",
+      "topic": "量はそのまま四つに分かれたパスタを大家族に見る",
+      "purpose": "個数の増加と量の不変を分けた軽い見立てを受ける",
+      "style": "短い普通体の応答",
+      "relationship": "調理前の小さな出来事を話す本人と相手",
+      "structure": "一本が四片→量は不変→大家族という見立て",
+      "difficulty_basis": "事実と見立てが明示された16。分数や栄養量の計算は求められず、人数の実変化にも広げない。",
+      "author_self_check": "全source/outsideを乾麺/パスタ/大家族で検索し同語候補は出なかったが、表面検索だけで完全な独自性は保証しない。食材が増えた事実や実際の食事人数を作らず、笑いの比喩として四人組を使う。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "308c7b752a95dc6573a228ff2473ed11458154a26d389a5bfef95d8f11083c3f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,112 @@
+{
+  "batch_id": "D-rs-06",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000772",
+      "authored_hash": "7a6dcb20e92c19c31052324fe4120a0b1f9def9ea5f226a4eb39899cfdb720a9",
+      "topic": "車を出す申し出と家族の座席の連絡",
+      "purpose": "二人の連絡を合わせて省略された提供者と本人の役割を読む",
+      "style": "家族の短い連絡を受けた段取り確認",
+      "relationship": "別々に車を持つきょうだいと母",
+      "structure": "兄の申し出・母の座席指定・本人の過去の予想",
+      "difficulty_basis": "兄の車出すと母の前に乗ってを合わせ、本人の古い想像を更新する54。二連絡の照応は必要だが、兄自身も車を持つ情報と座席の指示が主読みを支え、誤候補は車の提供者や台数を大きく変える。",
+      "author_self_check": "四候補を同じ段取りの説明に統一。全候補の語調は断定の強さが大きく異ならず、確定していない運転者を契約扱いしない。助手席を保つAには独立部分価値を認める。",
+      "author_revisions": [
+        {
+          "reason": "Peer review: realistic difficulty of role inference; redesign ambiguous teasing into common grounding explanations rather than penalising natural playful replies.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000772",
+            "original_record_hash": "50c28b0c195fce1d21a98a4becb9d863177ab5c1b0132d86bfb6cd9346099b26",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000772",
+            "authored_hash": "50c28b0c195fce1d21a98a4becb9d863177ab5c1b0132d86bfb6cd9346099b26",
+            "topic": "車を出す申し出と家族の座席の連絡",
+            "purpose": "二人の連絡を合わせて省略された提供者と本人の役割を読む",
+            "style": "家族の短い連絡を受けた段取り確認",
+            "relationship": "別々に車を持つきょうだいと母",
+            "structure": "兄の申し出・母の座席指定・本人の過去の予想",
+            "difficulty_basis": "車出すの省略と前に乗っての発言相手を合わせる62。本人の古い予想は現在の依頼内容とは限らず、二つの連絡から主読みを選ぶ。",
+            "author_self_check": "四候補を同じ段取りの説明に統一。全候補の語調は断定の強さが大きく異ならず、確定していない運転者を契約扱いしない。助手席を保つAには独立部分価値を認める。"
+          },
+          "before_hash": "50c28b0c195fce1d21a98a4becb9d863177ab5c1b0132d86bfb6cd9346099b26",
+          "after_hash": "7a6dcb20e92c19c31052324fe4120a0b1f9def9ea5f226a4eb39899cfdb720a9"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000773",
+      "authored_hash": "34af08869406cd9e6c10801fcd1fb4d3c52fc5af68abcec20b6f9f88b765cc28",
+      "topic": "雨で空いた時間を以前からの修理に使う",
+      "purpose": "機会に応じた予定変更を中止の原因や完了事実と混同しない",
+      "style": "予定変更後のひとり言に近い報告",
+      "relationship": "気軽に予定を話す相手",
+      "structure": "外部事情による中止・既存の用事・機会を利用する意思",
+      "difficulty_basis": "原因と次の行動は本人によりかなり明示される33。この際の機会利用を受けるが、語の意味だけを暗記させる問いにはしない。",
+      "author_self_check": "同じ受け止めの行為で、時系列と原因の読みを比較する。棚修理の技術助言や成功保証は足さない。"
+    },
+    {
+      "id": "ja-conversation-rs-000774",
+      "authored_hash": "6e66084d10cda45f16a4837b9b144a531fd2eff71e1bda7bde0e06abfb589e67",
+      "topic": "ゲーム後の片付け依頼の根拠となる約束",
+      "purpose": "勝敗の通常の連想ではなく局所的な担当の約束を説明する",
+      "style": "友人の片付け依頼の根拠の確認",
+      "relationship": "同じ約束で遊んだ友人二人",
+      "structure": "勝者が全道具を片付ける約束・本人の勝利・依頼の根拠",
+      "difficulty_basis": "担当の条件と実際の勝者が直接示される25。冗談の適切さではなく、依頼がどの約束に基づくかを説明する基礎課題。",
+      "author_self_check": "初稿の軽口ではC/Dもわざと逆を言う茶番として自然なため、その解釈を字義で減点せず問いと全候補の行為を根拠説明へ再設計。説明として勝敗/権限/二道具の担当を比較する。MT1511は複数勝敗の役割推移から次の進行を計算する課題、本件は終了後の一つの約束が発話の根拠となることの確認。",
+      "author_revisions": [
+        {
+          "reason": "Pre-peer fair humour self-check: avoid literal-only scoring of possible losing-by-winning self-deprecation; use substantive partial task proposal.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000774",
+            "original_record_hash": "a677a5e54d262df3cd48725c616c2fed1ebda9cc0137430530be73e60ceebfb4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000774",
+            "authored_hash": "a677a5e54d262df3cd48725c616c2fed1ebda9cc0137430530be73e60ceebfb4",
+            "topic": "勝者が片付ける約束を思い出した軽口",
+            "purpose": "一般的な勝ち負けの連想でなく二人の約束に合う返事をする",
+            "style": "ゲーム後の友人同士の冗談",
+            "relationship": "同じ約束で遊んだ友人二人",
+            "structure": "普通の勝利への喜び・逆向きの担当規則・実際の勝敗・実行の意思",
+            "difficulty_basis": "勝者が担当という局所条件を通常の連想より優先する39。本人も約束どおりにする意向を明示しており、複雑な推論や勝敗履歴の追跡は要らない。",
+            "author_self_check": "MT1511を全欄比較済み。旧は三人の役割交代を複数勝敗から追う進行。本件は勝利の喜びと終了後の担当を両立する軽口で、計算問題を二人へ縮めたものではない。Bは適切な片付け実行という独立価値を残す。"
+          },
+          "before_hash": "a677a5e54d262df3cd48725c616c2fed1ebda9cc0137430530be73e60ceebfb4",
+          "after_hash": "ed0e4dd23df97a2a9b572c19840636044f3558420981f9790d37a18c239cd035"
+        },
+        {
+          "reason": "Peer review: realistic difficulty of role inference; redesign ambiguous teasing into common grounding explanations rather than penalising natural playful replies.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000774",
+            "original_record_hash": "ed0e4dd23df97a2a9b572c19840636044f3558420981f9790d37a18c239cd035",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000774",
+            "authored_hash": "ed0e4dd23df97a2a9b572c19840636044f3558420981f9790d37a18c239cd035",
+            "topic": "勝者が片付ける約束を思い出した軽口",
+            "purpose": "一般的な勝ち負けの連想でなく二人の約束に合う返事をする",
+            "style": "ゲーム後の友人同士の冗談",
+            "relationship": "同じ約束で遊んだ友人二人",
+            "structure": "普通の勝利への喜び・逆向きの担当規則・実際の勝敗・実行の意思",
+            "difficulty_basis": "勝者が担当という局所条件を通常の連想より優先する39。本人も約束どおりにする意向を明示しており、複雑な推論や勝敗履歴の追跡は要らない。",
+            "author_self_check": "MT1511を全欄比較済み。旧は三人の役割交代を複数勝敗から追う進行。本件は勝利の喜びと終了後の担当を両立する軽口。初稿Bの自分を敗者とする言い方は自嘲として自然な可能性があるため、字義で減点せず候補自体を実作業の一部を委ねる提案へ再設計。駒の片付けという独立価値は.5。"
+          },
+          "before_hash": "ed0e4dd23df97a2a9b572c19840636044f3558420981f9790d37a18c239cd035",
+          "after_hash": "6e66084d10cda45f16a4837b9b144a531fd2eff71e1bda7bde0e06abfb589e67"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f828c8acd021f749b48c702916713f6facd1b21b6ab1e54e89a306ce0134010f",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

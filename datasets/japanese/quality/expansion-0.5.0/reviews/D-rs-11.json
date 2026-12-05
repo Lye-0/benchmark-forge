@@ -1,0 +1,70 @@
+{
+  "batch_id": "D-rs-11",
+  "reviewer": "root (AI; model identifier not exposed)",
+  "reviewer_model": "model identifier not exposed in this environment",
+  "author": "audit_rs",
+  "human_reviewed": 0,
+  "review_history": [
+    {
+      "reviewer": "external_chatgpt_handoff_01",
+      "reviewer_model": "ChatGPT (model identifier not specified in returned archive)",
+      "source": "handoffs/chatgpt-handoff-01/review-decisions.template.json",
+      "final_records": [
+        {
+          "id": "ja-conversation-rs-000783",
+          "reviewed_hash": "0a934b1f1c0b08ff503875a660662b8fe96987d67f2a20a350ff2910e7403058",
+          "judgment": "revise",
+          "basis": "友人と受付担当の役割差という公開手掛かりに基づくa/dは同等に妥当。b/cは忘却・関係終了という根拠のない説明が中心で、可能性表現だけでは有用な部分回答にならない。両者0を提案。難度42も実測ではないが多義性を考慮した設計値として維持。",
+          "issues": [
+            "友人と受付担当の役割差という公開手掛かりに基づくa/dは同等に妥当。b/cは忘却・関係終了という根拠のない説明が中心で、可能性表現だけでは有用な部分回答にならない。両者0を提案。難度42も実測ではないが多義性を考慮した設計値として維持。"
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000784",
+          "reviewed_hash": "ad256b4d428333313af367baafd1dc0269b063fc7ff71671de574231095a3f93",
+          "judgment": "revise",
+          "basis": "関西方言の『自分』を聞かれた側と捉えるa/cは満点。bは先輩自身の帰宅を作り、質問への返事になっていないので0を提案。dは本人の帰る方向は残すが条件・同行を足すため.25維持。36は妥当。",
+          "issues": [
+            "関西方言の『自分』を聞かれた側と捉えるa/cは満点。bは先輩自身の帰宅を作り、質問への返事になっていないので0を提案。dは本人の帰る方向は残すが条件・同行を足すため.25維持。36は妥当。"
+          ]
+        },
+        {
+          "id": "ja-conversation-rs-000785",
+          "reviewed_hash": "52e217f553a3680a108312b37b63f9a7baa4fe44cf39f6b4d97ff1f83d3a2a21",
+          "judgment": "revise",
+          "basis": "歌と手拍子の場面でaだけが掛け声（合いの手）の機能を捉える。b/c/dはいずれも別の会話機能を誤って割り当て、主な働きの説明として有用な部分を残していない。すべて0を提案。低〜中難度29を維持。",
+          "issues": [
+            "歌と手拍子の場面でaだけが掛け声（合いの手）の機能を捉える。b/c/dはいずれも別の会話機能を誤って割り当て、主な働きの説明として有用な部分を残していない。すべて0を提案。低〜中難度29を維持。"
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence_source": "Root full reread of the revised exact-hash candidates supplied by ChatGPT handoff 01.",
+  "scope": "Re-read all three complete response-selection records, contexts, options, correct IDs, explanations and score vectors after the reviewer-requested revisions.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000783",
+      "reviewed_hash": "c6ec592672bc4771cbec057fce9f6ca48481024eee03187eda9fd4b39168bad5",
+      "judgment": "accept",
+      "basis": "医院の患者案内という公開役割に沿うa/dが妥当。b/cは忘却・関係終了の内心を追加し、根拠に沿う有用部分がない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000784",
+      "reviewed_hash": "3be4ce38f1466cf2fa4091f22f1c056a47fb5c20f5cd6bed34e55fe7d02ac500",
+      "judgment": "accept",
+      "basis": "関西方言の「自分」は相手を指す文脈。a/cは本人の予定を答える。bは主語を先輩へ入れ替え、dは条件と同行を加える。提案スコアは区別に合う。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000785",
+      "reviewed_hash": "f06090898be284137267164a4283e367894a1fb8f4e7fc313da733b2b7485bfb",
+      "judgment": "accept",
+      "basis": "歌と手拍子の場面でaのみが合いの手の機能を説明。他の三択は終了要求・事実確認・依頼承諾へ機能を入れ替えるため0点が妥当。",
+      "issues": []
+    }
+  ],
+  "source_evidence_hash": "dfc65f7160623dfc7f91a69ba6b86b2e87464f41418508164cd963693b1803a1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

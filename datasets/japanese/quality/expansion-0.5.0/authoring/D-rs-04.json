@@ -1,0 +1,211 @@
+{
+  "batch_id": "D-rs-04",
+  "kind": "response_selection",
+  "author": "audit_rs",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-rs-000764",
+      "authored_hash": "0d2c7610d62682dfe31b881f848f89cfffaee8c1fd032319abbc14ed9bb451f2",
+      "topic": "聞いてへんかったという驚きから閉店時期を尋ねる",
+      "purpose": "情報未受領を出来事否定や相手への非難と混同しない",
+      "style": "気安い関西口語の返答相談",
+      "relationship": "以前同じ店に通った友人同士",
+      "structure": "古い地図に基づく行く意図・新しい閉店情報・驚きと時点確認",
+      "difficulty_basis": "本人が知らなかったと公開し、最終発話でも自然な返しを自ら提示している32。残る識別は過去の時期確認と事実否定/非難の大きい違いで、方言自体を難度に加算しない。",
+      "author_self_check": "返しの自然さを方言の有無で下げない。A/Dとも自然で、過去の話を予定へ変えるBや非難へ固定するCとは区別する。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。",
+      "author_revisions": [
+        {
+          "reason": "Pre-peer same-act self inspection: replace distractor-only directives with interpretations, re-evaluate changed C score.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000764",
+            "original_record_hash": "eb0d906b29639c205e0bd9b640efe27be8dd548e991f739f094ea905e279005a",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000764",
+            "authored_hash": "eb0d906b29639c205e0bd9b640efe27be8dd548e991f739f094ea905e279005a",
+            "topic": "聞いてへんかったという驚きから閉店時期を尋ねる",
+            "purpose": "情報未受領を出来事否定や相手への非難と混同しない",
+            "style": "気安い関西口語の返答相談",
+            "relationship": "以前同じ店に通った友人同士",
+            "structure": "古い地図に基づく行く意図・新しい閉店情報・驚きと時点確認",
+            "difficulty_basis": "未受領と事実の否定を分ける46。本人の状況が公開され、責める調子は未提示なので、方言だけを荒い口調と判定しない。",
+            "author_self_check": "返しの自然さを方言の有無で下げない。A/Dとも自然で、過去の話を予定へ変えるBや非難へ固定するCとは区別する。"
+          },
+          "before_hash": "eb0d906b29639c205e0bd9b640efe27be8dd548e991f739f094ea905e279005a",
+          "after_hash": "93c54d809a92a655a888d74ab93ca4cd4670fa2e0c8623e8877ba59211070d0d"
+        },
+        {
+          "reason": "Independent peer: adjust difficulty to actual answer support and candidate separation; correct credit for an unrelated-purpose question.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000764",
+            "original_record_hash": "93c54d809a92a655a888d74ab93ca4cd4670fa2e0c8623e8877ba59211070d0d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000764",
+            "authored_hash": "93c54d809a92a655a888d74ab93ca4cd4670fa2e0c8623e8877ba59211070d0d",
+            "topic": "聞いてへんかったという驚きから閉店時期を尋ねる",
+            "purpose": "情報未受領を出来事否定や相手への非難と混同しない",
+            "style": "気安い関西口語の返答相談",
+            "relationship": "以前同じ店に通った友人同士",
+            "structure": "古い地図に基づく行く意図・新しい閉店情報・驚きと時点確認",
+            "difficulty_basis": "未受領と事実の否定を分ける46。本人の状況が公開され、責める調子は未提示なので、方言だけを荒い口調と判定しない。",
+            "author_self_check": "返しの自然さを方言の有無で下げない。A/Dとも自然で、過去の話を予定へ変えるBや非難へ固定するCとは区別する。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。"
+          },
+          "before_hash": "93c54d809a92a655a888d74ab93ca4cd4670fa2e0c8623e8877ba59211070d0d",
+          "after_hash": "0d2c7610d62682dfe31b881f848f89cfffaee8c1fd032319abbc14ed9bb451f2"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000765",
+      "authored_hash": "b7ad442d350849a4ec8f5c5c35b12d0ffe6725d4ffc5cc57e35f06529b874bcc",
+      "topic": "値下げを知った惜しさと購入当日の喜び",
+      "purpose": "後から分かった価格情報で過去の経験価値を消さず受ける",
+      "style": "買物の小さな後悔を打ち明ける口語",
+      "relationship": "気軽に話せる相手",
+      "structure": "過去の喜び・後発の価格情報・過去まで取り消したくない希望",
+      "difficulty_basis": "過去の喜びと価格後悔が本人により説明され、残したい受容も明言される32。候補の誤りは原因の創作と喜びの消去で、微妙な解釈競合の高負荷はない。",
+      "author_self_check": "昨日の購入価格そのものは不明なので金銭的な得を保証しない。弱い反映Dも満点。価格差を埋める方法の提案を必須にしない。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。",
+      "author_revisions": [
+        {
+          "reason": "Pre-peer same-act self inspection: replace distractor-only directives with interpretations, re-evaluate changed C score.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000765",
+            "original_record_hash": "495fc2d4d1327223226d001a8b5ce9e591c75544a4f5ff2265b33dac06f9cd49",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000765",
+            "authored_hash": "495fc2d4d1327223226d001a8b5ce9e591c75544a4f5ff2265b33dac06f9cd49",
+            "topic": "値下げを知った惜しさと購入当日の喜び",
+            "purpose": "後から分かった価格情報で過去の経験価値を消さず受ける",
+            "style": "買物の小さな後悔を打ち明ける口語",
+            "relationship": "気軽に話せる相手",
+            "structure": "過去の喜び・後発の価格情報・過去まで取り消したくない希望",
+            "difficulty_basis": "本人が二つの時点と残したい喜びを明示する40。気持ちが混じる話でも解答の方向はかなり公開され、助言の巧さを隠れた採点条件にしない。",
+            "author_self_check": "昨日の購入価格そのものは不明なので金銭的な得を保証しない。弱い反映Dも満点。価格差を埋める方法の提案を必須にしない。"
+          },
+          "before_hash": "495fc2d4d1327223226d001a8b5ce9e591c75544a4f5ff2265b33dac06f9cd49",
+          "after_hash": "8b092c6ea80bbc4ac9e0d72da606a195342666dfb567999321ce10a77f622c1b"
+        },
+        {
+          "reason": "Independent peer: adjust difficulty to actual answer support and candidate separation; correct credit for an unrelated-purpose question.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000765",
+            "original_record_hash": "8b092c6ea80bbc4ac9e0d72da606a195342666dfb567999321ce10a77f622c1b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000765",
+            "authored_hash": "8b092c6ea80bbc4ac9e0d72da606a195342666dfb567999321ce10a77f622c1b",
+            "topic": "値下げを知った惜しさと購入当日の喜び",
+            "purpose": "後から分かった価格情報で過去の経験価値を消さず受ける",
+            "style": "買物の小さな後悔を打ち明ける口語",
+            "relationship": "気軽に話せる相手",
+            "structure": "過去の喜び・後発の価格情報・過去まで取り消したくない希望",
+            "difficulty_basis": "本人が二つの時点と残したい喜びを明示する40。気持ちが混じる話でも解答の方向はかなり公開され、助言の巧さを隠れた採点条件にしない。",
+            "author_self_check": "昨日の購入価格そのものは不明なので金銭的な得を保証しない。弱い反映Dも満点。価格差を埋める方法の提案を必須にしない。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。"
+          },
+          "before_hash": "8b092c6ea80bbc4ac9e0d72da606a195342666dfb567999321ce10a77f622c1b",
+          "after_hash": "b7ad442d350849a4ec8f5c5c35b12d0ffe6725d4ffc5cc57e35f06529b874bcc"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000766",
+      "authored_hash": "cd46b108203c7c47805f19f7d6724aae4bb1475e572d63ed49529b84b179f03d",
+      "topic": "二人の本棚の整え方の違い",
+      "purpose": "見た目の統一と読む行為の便利さをそれぞれの基準として受ける",
+      "style": "友人との違いを面白がる雑談",
+      "relationship": "互いの暮らし方を話す友人",
+      "structure": "二つの整理基準・友人の好意的理解・本人の両立した評価",
+      "difficulty_basis": "二人の整理基準も両者の満足も直接示される28。本人が不満か、友人も読む順かという誤りは明瞭で、他者との違いという話題だけで高難度にしない。",
+      "author_self_check": "友人の色順から几帳面な性格全般と断定しない。全候補は今の話の受け止めで、A/Dにだけ対策や長い説明を足さない。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。",
+      "author_revisions": [
+        {
+          "reason": "Pre-peer same-act self inspection: replace distractor-only directives with interpretations, re-evaluate changed C score.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000766",
+            "original_record_hash": "dfd7bf3f65b9240fe3cfb8089473e115f1b04efa34f165e26f279ff74da120d4",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000766",
+            "authored_hash": "dfd7bf3f65b9240fe3cfb8089473e115f1b04efa34f165e26f279ff74da120d4",
+            "topic": "二人の本棚の整え方の違い",
+            "purpose": "見た目の統一と読む行為の便利さをそれぞれの基準として受ける",
+            "style": "友人との違いを面白がる雑談",
+            "relationship": "互いの暮らし方を話す友人",
+            "structure": "二つの整理基準・友人の好意的理解・本人の両立した評価",
+            "difficulty_basis": "色順と読みたい順は直接分かる42。違いを優劣や本人の不満へ変えないことが中心で、どちらが客観的に優れた収納かを問わない。",
+            "author_self_check": "友人の色順から几帳面な性格全般と断定しない。全候補は今の話の受け止めで、A/Dにだけ対策や長い説明を足さない。"
+          },
+          "before_hash": "dfd7bf3f65b9240fe3cfb8089473e115f1b04efa34f165e26f279ff74da120d4",
+          "after_hash": "c656789c39c9bc417047148fbfa3e9b99b25f717f9b2cd359362d8893013f05d"
+        },
+        {
+          "reason": "Independent peer: adjust difficulty to actual answer support and candidate separation; correct credit for an unrelated-purpose question.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000766",
+            "original_record_hash": "c656789c39c9bc417047148fbfa3e9b99b25f717f9b2cd359362d8893013f05d",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000766",
+            "authored_hash": "c656789c39c9bc417047148fbfa3e9b99b25f717f9b2cd359362d8893013f05d",
+            "topic": "二人の本棚の整え方の違い",
+            "purpose": "見た目の統一と読む行為の便利さをそれぞれの基準として受ける",
+            "style": "友人との違いを面白がる雑談",
+            "relationship": "互いの暮らし方を話す友人",
+            "structure": "二つの整理基準・友人の好意的理解・本人の両立した評価",
+            "difficulty_basis": "色順と読みたい順は直接分かる42。違いを優劣や本人の不満へ変えないことが中心で、どちらが客観的に優れた収納かを問わない。",
+            "author_self_check": "友人の色順から几帳面な性格全般と断定しない。全候補は今の話の受け止めで、A/Dにだけ対策や長い説明を足さない。 初回自己点検で誤答だけの助言/追加行動を除き、他候補と同じ受け止めまたは返しの機能説明へ統一。意味の差は保持し、文字数の一致は要求しない。"
+          },
+          "before_hash": "c656789c39c9bc417047148fbfa3e9b99b25f717f9b2cd359362d8893013f05d",
+          "after_hash": "cd46b108203c7c47805f19f7d6724aae4bb1475e572d63ed49529b84b179f03d"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000767",
+      "authored_hash": "907b057732f7254b17ada2857d9f00e818ddcc697b6c16e18dd379ab50dba482",
+      "topic": "植え替え中に求められる新聞の用途",
+      "purpose": "目前の作業と視線から物としての紙の依頼を読む",
+      "style": "家での共同作業への返事",
+      "relationship": "家主と手伝う友人",
+      "structure": "作業・土の落下・床への視線・名詞だけの問い",
+      "difficulty_basis": "作業・土の落下・床への視線から紙としての用途を補う40。情報用の新聞という別用途はあるが、この場面の主読みは強く支えられている。",
+      "author_self_check": "特別な園芸の手順は要求せず通常の会話から用途を補う。Aの用途確認は手元の紙の提供につながるが、Bはニュース調査という別目的への転換なのでDと同じ重大な不足。確認文という外形で一律に点を上乗せしない。",
+      "author_revisions": [
+        {
+          "reason": "Independent peer: adjust difficulty to actual answer support and candidate separation; correct credit for an unrelated-purpose question.",
+          "before_record": {
+            "problem_id": "ja-conversation-rs-000767",
+            "original_record_hash": "09a10b9124a838733f7541698b5db0e51856dbe4bd32810d23e9c00f419eb0a3",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-rs-000767",
+            "authored_hash": "09a10b9124a838733f7541698b5db0e51856dbe4bd32810d23e9c00f419eb0a3",
+            "topic": "植え替え中に求められる新聞の用途",
+            "purpose": "目前の作業と視線から物としての紙の依頼を読む",
+            "style": "家での共同作業への返事",
+            "relationship": "家主と手伝う友人",
+            "structure": "作業・土の落下・床への視線・名詞だけの問い",
+            "difficulty_basis": "新聞という語の読み物用途と作業用紙の用途が競合し、床への視線と作業経緯を合わせる52。主読みを採る行動と確認のどちらも適切に扱う。",
+            "author_self_check": "特別な園芸の手順は要求せず、通常の会話から用途を補う。Bは確認行為を一律不正解にせず文脈への不足として部分点、Dは別の依頼へ進む大きな不足。"
+          },
+          "before_hash": "09a10b9124a838733f7541698b5db0e51856dbe4bd32810d23e9c00f419eb0a3",
+          "after_hash": "907b057732f7254b17ada2857d9f00e818ddcc697b6c16e18dd379ab50dba482"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "2848f647e0885e379d63437098cf45cf8e27aa11e2f6c457b122cdbd930d3b53",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

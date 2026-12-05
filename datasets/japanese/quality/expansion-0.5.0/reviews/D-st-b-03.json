@@ -1,0 +1,65 @@
+{
+  "batch_id": "D-st-b-03",
+  "reviewer": "audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_st_b",
+  "human_reviewed": 0,
+  "scope": "全5件の全公開欄と全current authoring metadataを独立全文実読。3014は36への自己修正後を読了。schema/hash検査は意味レビューの代用ではない。",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-003012",
+      "reviewed_hash": "3751de519ddee7eea222f112336bea1ca621b878f058a22fe15ffdf606154894",
+      "judgment": "accept",
+      "basis": "伝言の免除表現、直接の条件付き時間指定、姉の正確に伝えたとの主張がそろっても元発話の真相は復元できない。現在の訪問可否/都合の確認へ戻す二方針は目的に合い、誰かの嘘を固定しない。77は争点となった過去の正誤から今の行為へ移る暫定負荷として支持。A2004は私的な第三者の心理解釈を公の本人希望へ格上げしない課題で、本件の発話復元の争いから日程相談へ戻す目的とは区別できる。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003013",
+      "reviewed_hash": "9c23f2b97b9623373e64773a2a81a90bb305b73858cd7d985f491dc52e5984d4",
+      "judgment": "accept",
+      "basis": "評価された一言を偶然ゆえ無価値とせず、同じものを狙って出せる保証ともせず、受容と相手への任意の伝え方を許す二参考が自然。公開の喜びと困りを保ち、医学的説明を補わない58の根拠・分類・タグ・軸は整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003014",
+      "reviewed_hash": "61ae1ce503cc9691c27c9ff330fbafb8ab8101ff1852e31c182d54cfcbee3f9e",
+      "judgment": "accept",
+      "basis": "現在版36の根拠を全読。将来の拒否/評価はこの回答で実行せず、今は班員役として短い当番依頼をする段階だけなので、現在の要求と参考が一致。具体日付は設定不要で、実物へのアクセス制約と架空の練習を混同しない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003015",
+      "reviewed_hash": "066a4171a3449147099a4af9d213f276a7e2486efc6abc548bdc9cb133ad526e",
+      "judgment": "accept",
+      "basis": "好都合な行を多く読む軽口に、集計へのツッコミと繰返しの気分を受ける別方針で応じる。実際の運勢やおみくじの項目を作らず、計算依頼にも信仰批評にも変えない。26・language_onlyと口語の自己ツッコミの分類は適合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003016",
+      "reviewed_hash": "3a3cb6fafd465497dcd9ac3a4c31bf339bad0a598321336234f563561b7b4eac",
+      "judgment": "accept",
+      "basis": "犬の行動に従う人物が自分の選択として語る段落は、読者/人物の認識差を説明で消さず帰宅まで保ち適合。創作に必要な細部は未提示事実の捏造とせず許容、68は行動による視点の表現という構成負荷として支持。一段落の明示制約はタグにも反映したい。 再読: format_constraint追加後の全公開欄と全metadataをfresh全文実読。一段落の形式が分類にも反映され、本文の認識差と帰宅までの創作構成を保持。指摘解消。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "round": "3016_initial_full_read",
+      "previous_final_record": {
+        "id": "ja-conversation-st-003016",
+        "reviewed_hash": "cb723b152dfa23ef8dc14c0883a2633b1e0d22501136e5236c6954f6accda234",
+        "judgment": "revise",
+        "basis": "犬の行動に従う人物が自分の選択として語る段落は、読者/人物の認識差を説明で消さず帰宅まで保ち適合。創作に必要な細部は未提示事実の捏造とせず許容、68は行動による視点の表現という構成負荷として支持。一段落の明示制約はタグにも反映したい。",
+        "issues": [
+          {
+            "field": "tags",
+            "issue": "一段落でという明示形式が評価にも入っているが、format_constraintタグがない。",
+            "requested_change": "format_constraintを追加しmetadata/hashを更新してください。本文の変更は不要です。"
+          }
+        ]
+      }
+    }
+  ],
+  "source_evidence_hash": "bd75a642c66898e4d4383d3d2a790d8e7eeaa9131cffd931b2eee970917be83f",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

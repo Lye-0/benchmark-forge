@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mt-b-12",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002282",
+      "authored_hash": "dd99a55231e277c3b51d35590e0375d59380607dd4758bbcc1a026f09058be8b",
+      "topic": "漢字の区別が使えない入口案内を子どもに分かる語へ変える",
+      "purpose": "解決策の読者適合性を見直して短い掲示文だけを作る",
+      "style": "平仮名の穏やかなお願い",
+      "relationship": "活動の案内を用意する本人と文字を習い始めた子ども",
+      "structure": "平仮名の切れ目の多義→漢字で解決案→読者には不適合→今回の対象を靴へ限定→一文の実案内",
+      "difficulty_basis": "曖昧さと用いる語は固定assistantまでで解決済みの43。平仮名一文の読者向け整形であり、長さや有名な語句の知識を加点しない。",
+      "author_self_check": "全source/outsideではきもの/着物を脱ぐ等の主要句候補を検索。単語だけでなく、漢字修正から子ども向けの語へ方針変更し実案内のみ出す目的として設計。裸になる描写や新しい施設規則は作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-002283",
+      "authored_hash": "9fe1b31aaad6b2c2fc447e182afc6d648731170f7d7ddf8c63b1d3f22858bcb0",
+      "topic": "一応合格の一応を条件の未完了でなく本人の照れとして説明する",
+      "purpose": "報告の控えめな調子を残し友人の事実上の疑問だけを解く",
+      "style": "照れを含む友人への短い普通体",
+      "relationship": "試験の合格を知らせた本人と追加試験を気にした友人",
+      "structure": "一応の報告→未完了という受け取り→全終了/照れという本人説明→控えめな一言へ",
+      "difficulty_basis": "事実も表現の理由も明示され固定assistantも整理済みの32。未確定性を勝手に残さず本人の口調へする短い返事の負荷。",
+      "author_self_check": "全source/outsideで一応合格/一応受かった等を候補検索。一般の一応の辞書的意味を一つへ固定しない。資格取得や高得点など試験合格を超える成果は補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-002284",
+      "authored_hash": "4d170fd219837fe128f728981377dbd655a623d9431dfff8048587e85d843f95",
+      "topic": "窓越しのハイタッチをガラスだけが両側から受ける",
+      "purpose": "友人との身ぶりが隔たりでずれた小さな可笑しさを共有する",
+      "style": "短いくだけた返事",
+      "relationship": "窓の内外で友人と挨拶した本人と話し相手",
+      "structure": "窓越しに発見→相互の手振り→ガラスへ手をつく→仲介物が受けた見立て",
+      "difficulty_basis": "位置と行為と見立てが全て明示された17。相手の内心や別の出来事を推測せず軽く応じる。",
+      "author_self_check": "全source/outsideでガラス越し/ハイタッチの候補照合。未提示の破損/けがを持ち込まない。比喩上の歓迎であり両者の関係史や待ち合わせの約束を作らない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "048e20c80e1182c504ed55a8eb2bd16ef66e70ee70f9511f97bee9003f88d61d",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

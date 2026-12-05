@@ -1,0 +1,209 @@
+{
+  "batch_id": "D-mt-a-02",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001506",
+      "authored_hash": "92a4d85aab3e584c6a61300d42bb0534604977574a76db25e368ee5bec38f928",
+      "topic": "放送延期後の録音紹介で予定終了を実績にしない",
+      "purpose": "新しい共同担当案の時点と確度の飛躍を点検し音声の前置きを作る",
+      "style": "共同編集者への簡潔な理由と放送用の丁寧な文",
+      "relationship": "録音紹介を作る本人と編集相談相手",
+      "structure": "初放送日の照合→放送延期→希望を目的へ強めた案の撤回→確認失敗→未検討の再開実績/回顧案への反論と差替え",
+      "difficulty_basis": "最終の共同担当案を固定assistantは未検討。予定の終了日だけで営業再開を言えず、希望から修理完了も言えず、音声の取材時点も回顧へ変えられない三つの誤りを、旧方針に沿う前置きへ統合する75。日付計算だけを高度推論とは扱わない。",
+      "author_self_check": "全source5000とoutsideを再放送/録音した翌日等で事前検索し完全な同題は見つからなかった。既存の相対日付を絶対日付へする機能と異なり、放送延期後の新草稿が予定から実績、希望から完了、事前取材から回顧へ飛ぶ点を判断する。休業予定の実行自体も未確認のまま保つ。 全欄比較。旧問は実施確認後に引用から要約へ切り替えた開始日一文の再提示。新問は未確認の現在を実績とする共同担当案への反論で、音声引用を残す前置きへ適応する。"
+    },
+    {
+      "id": "ja-conversation-mt-001507",
+      "authored_hash": "845c192238e82737b670b267c0d45a804218f5390e3a50140e0ff59e210e7509",
+      "topic": "未応募の作品に対する証拠の不在と肯定評価を分ける",
+      "purpose": "新しい反論の取り違えを訂正し行動への反省と未評価を両立する",
+      "style": "本人の正当な反省を残す平易な説明",
+      "relationship": "応募を逃した本人と説明相手",
+      "structure": "反実仮想の可能性→落選という自己評価の訂正→反省の保持→確実な励ましという誤読→新たな証拠不在への逆方向の飛躍",
+      "difficulty_basis": "初めのかもねと未審査は解決済みだが、最後の証拠なしから肯定証拠ありへの飛躍は初出。反省を消す慰めにも作品否定にも寄せず、既知事実と新しい論点を結ぶ65。",
+      "author_self_check": "出していれば/合格したはずで全既存入力を検索し同題なし。必要条件や反例の形式課題と異なり、未応募という事実と作品評価の証拠、本人の行動の反省を会話中に分離する。作品の実際の出来を採点者も知らない。"
+    },
+    {
+      "id": "ja-conversation-mt-001508",
+      "authored_hash": "82069eba238c5c631fb050b9f9f8b1b363245fc52e77a3a8065e0468ec0f2c43",
+      "topic": "書体を選んだカードへの筆跡の褒め言葉を受けて訂正",
+      "purpose": "好意を受け取りながら自分の作業の範囲を正確に伝える",
+      "style": "先輩へその場で返す短い丁寧な返事",
+      "relationship": "カードを作った本人と褒めた先輩",
+      "structure": "筆跡という誤認→印刷の説明→選択の貢献を残す→実際の短い返答",
+      "difficulty_basis": "最後にお礼と訂正の目的が明示済みで、履歴から印刷/書体選択を回復する44。社会関係だけを高難度根拠にしない。",
+      "author_self_check": "全source/outsideを筆跡/字がきれい/手書きだ/フォントで事前検索し同じ核心なし。共同作業の功績を分配する課題ではなく、制作方法を誤認した褒め言葉に対し好意と本人の選択行為を残す訂正。習字経験は未提示。",
+      "author_revision_history": [
+        {
+          "reason": "独立peer指摘：カードに合いそうという未提示の選択理由を参考から除去。",
+          "before_hash": "0533c82cfb5975a1d7e09fb9206b9dcf227473394ffd2fafc51cde207c90ab62",
+          "after_hash": "82069eba238c5c631fb050b9f9f8b1b363245fc52e77a3a8065e0468ec0f2c43",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001508",
+            "original_record_hash": "0533c82cfb5975a1d7e09fb9206b9dcf227473394ffd2fafc51cde207c90ab62",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001508",
+            "authored_hash": "0533c82cfb5975a1d7e09fb9206b9dcf227473394ffd2fafc51cde207c90ab62",
+            "topic": "書体を選んだカードへの筆跡の褒め言葉を受けて訂正",
+            "purpose": "好意を受け取りながら自分の作業の範囲を正確に伝える",
+            "style": "先輩へその場で返す短い丁寧な返事",
+            "relationship": "カードを作った本人と褒めた先輩",
+            "structure": "筆跡という誤認→印刷の説明→選択の貢献を残す→実際の短い返答",
+            "difficulty_basis": "最後にお礼と訂正の目的が明示済みで、履歴から印刷/書体選択を回復する44。社会関係だけを高難度根拠にしない。",
+            "author_self_check": "全source/outsideを筆跡/字がきれい/手書きだ/フォントで事前検索し同じ核心なし。共同作業の功績を分配する課題ではなく、制作方法を誤認した褒め言葉に対し好意と本人の選択行為を残す訂正。習字経験は未提示。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001509",
+      "authored_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+      "topic": "結び目が完成してから机に残った中身に気付く",
+      "purpose": "包装の練習で起きた手順の食い違いを一緒に笑う",
+      "style": "小さな失敗を楽しむ軽い雑談",
+      "relationship": "包む練習をした本人と雑談相手",
+      "structure": "結び目の達成→外側だけ先に完成した発見→笑いの共有",
+      "difficulty_basis": "明示された失敗を本人の笑いに合わせて受ける18。開封困難や贈答先の推論は不要。",
+      "author_self_check": "全source/outsideを風呂敷で検索し同題なし。梱包が過剰という他者の批評を解釈するST850とは、外側を練習し満足してから未収納へ気付く本人の笑いという判断対象が異なる。包んだ箱が完全に空だったかまでは指定しない。 全入力・全評価・参考・meta比較。旧問は過剰包装への他者の比喩の評価方向。新問は自身の練習で外側を仕上げた後の収納忘れという笑いへの直接応答。",
+      "author_revision_history": [
+        {
+          "reason": "独立peer指摘：机の中身という机内部にも読めるmetadataを机に残った中身へ明瞭化。",
+          "before_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+          "after_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001509",
+            "original_record_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001509",
+            "authored_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+            "topic": "結び目が完成してから机の中身に気付く",
+            "purpose": "包装の練習で起きた手順の食い違いを一緒に笑う",
+            "style": "小さな失敗を楽しむ軽い雑談",
+            "relationship": "包む練習をした本人と雑談相手",
+            "structure": "結び目の達成→外側だけ先に完成した発見→笑いの共有",
+            "difficulty_basis": "明示された失敗を本人の笑いに合わせて受ける18。開封困難や贈答先の推論は不要。",
+            "author_self_check": "全source/outsideを風呂敷で検索し同題なし。梱包が過剰という他者の批評を解釈するST850とは、外側を練習し満足してから未収納へ気付く本人の笑いという判断対象が異なる。包んだ箱が完全に空だったかまでは指定しない。 全入力・全評価・参考・meta比較。旧問は過剰包装への他者の比喩の評価方向。新問は自身の練習で外側を仕上げた後の収納忘れという笑いへの直接応答。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-001510",
+      "authored_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+      "topic": "泥が見える野菜と使用を尋ねたざるの省略指示",
+      "purpose": "目に見えた手掛かりだけで省略対象を確定せず作業前の確認へつなぐ",
+      "style": "料理中にそのまま使える確認の会話",
+      "relationship": "料理を手伝う本人と指示を出す相手",
+      "structure": "初期解釈→直前質問の回復→見える物/見えない物の差→作業開始前の確認",
+      "difficulty_basis": "直前質問が指すざると観察した野菜の泥の二つの手掛かりを、未観察を不存在にせず評価する56。固定assistantが観察の範囲を既に確認したため、未解決の高度な推理とはしない。",
+      "author_self_check": "全source/outsideの省略指示関連を点検済み。料理の手順そのものの専門知識でなく、直前発話と後続理由の一意性を判断する。どちらかだけが泥付きと公開されていないため、一方への確定を採点しない。 全欄比較。旧問は同一依頼の二用事の片方/両方という担当範囲を尋ねる。新問は直前の道具利用の質問と視野にある野菜の泥という異種の手掛かりを比較し、見えないざるを泥なしと扱えないため作業前に対象確認する。未確定の指示への確認という上位機能は共通だが、観察の非対称からの誤確定の検討を新しい判断対象として維持。peerの近似判断も求める。",
+      "author_revision_history": [
+        {
+          "reason": "独立peer指摘：metadataの指示を受ける相手という役割逆転を指示を出す相手へ訂正。",
+          "before_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+          "after_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001510",
+            "original_record_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001510",
+            "authored_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+            "topic": "泥が見える野菜と使用を尋ねたざるの省略指示",
+            "purpose": "目に見えた手掛かりだけで省略対象を確定せず作業前の確認へつなぐ",
+            "style": "料理中にそのまま使える確認の会話",
+            "relationship": "料理を手伝う本人と指示を受ける相手",
+            "structure": "初期解釈→直前質問の回復→見える物/見えない物の差→作業開始前の確認",
+            "difficulty_basis": "直前質問が指すざると観察した野菜の泥の二つの手掛かりを、未観察を不存在にせず評価する56。固定assistantが観察の範囲を既に確認したため、未解決の高度な推理とはしない。",
+            "author_self_check": "全source/outsideの省略指示関連を点検済み。料理の手順そのものの専門知識でなく、直前発話と後続理由の一意性を判断する。どちらかだけが泥付きと公開されていないため、一方への確定を採点しない。 全欄比較。旧問は同一依頼の二用事の片方/両方という担当範囲を尋ねる。新問は直前の道具利用の質問と視野にある野菜の泥という異種の手掛かりを比較し、見えないざるを泥なしと扱えないため作業前に対象確認する。未確定の指示への確認という上位機能は共通だが、観察の非対称からの誤確定の検討を新しい判断対象として維持。peerの近似判断も求める。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "author_metadata_history": [
+    {
+      "reason": "保存後の全文近似照合を追記。本文は不変更。",
+      "before": {
+        "batch_id": "D-mt-a-02",
+        "kind": "multi_turn",
+        "author": "audit_mt",
+        "model": "GPT-6-astra (medium)",
+        "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+        "records": [
+          {
+            "id": "ja-conversation-mt-001506",
+            "authored_hash": "92a4d85aab3e584c6a61300d42bb0534604977574a76db25e368ee5bec38f928",
+            "topic": "放送延期後の録音紹介で予定終了を実績にしない",
+            "purpose": "新しい共同担当案の時点と確度の飛躍を点検し音声の前置きを作る",
+            "style": "共同編集者への簡潔な理由と放送用の丁寧な文",
+            "relationship": "録音紹介を作る本人と編集相談相手",
+            "structure": "初放送日の照合→放送延期→希望を目的へ強めた案の撤回→確認失敗→未検討の再開実績/回顧案への反論と差替え",
+            "difficulty_basis": "最終の共同担当案を固定assistantは未検討。予定の終了日だけで営業再開を言えず、希望から修理完了も言えず、音声の取材時点も回顧へ変えられない三つの誤りを、旧方針に沿う前置きへ統合する75。日付計算だけを高度推論とは扱わない。",
+            "author_self_check": "全source5000とoutsideを再放送/録音した翌日等で事前検索し完全な同題は見つからなかった。既存の相対日付を絶対日付へする機能と異なり、放送延期後の新草稿が予定から実績、希望から完了、事前取材から回顧へ飛ぶ点を判断する。休業予定の実行自体も未確認のまま保つ。"
+          },
+          {
+            "id": "ja-conversation-mt-001507",
+            "authored_hash": "845c192238e82737b670b267c0d45a804218f5390e3a50140e0ff59e210e7509",
+            "topic": "未応募の作品に対する証拠の不在と肯定評価を分ける",
+            "purpose": "新しい反論の取り違えを訂正し行動への反省と未評価を両立する",
+            "style": "本人の正当な反省を残す平易な説明",
+            "relationship": "応募を逃した本人と説明相手",
+            "structure": "反実仮想の可能性→落選という自己評価の訂正→反省の保持→確実な励ましという誤読→新たな証拠不在への逆方向の飛躍",
+            "difficulty_basis": "初めのかもねと未審査は解決済みだが、最後の証拠なしから肯定証拠ありへの飛躍は初出。反省を消す慰めにも作品否定にも寄せず、既知事実と新しい論点を結ぶ65。",
+            "author_self_check": "出していれば/合格したはずで全既存入力を検索し同題なし。必要条件や反例の形式課題と異なり、未応募という事実と作品評価の証拠、本人の行動の反省を会話中に分離する。作品の実際の出来を採点者も知らない。"
+          },
+          {
+            "id": "ja-conversation-mt-001508",
+            "authored_hash": "0533c82cfb5975a1d7e09fb9206b9dcf227473394ffd2fafc51cde207c90ab62",
+            "topic": "書体を選んだカードへの筆跡の褒め言葉を受けて訂正",
+            "purpose": "好意を受け取りながら自分の作業の範囲を正確に伝える",
+            "style": "先輩へその場で返す短い丁寧な返事",
+            "relationship": "カードを作った本人と褒めた先輩",
+            "structure": "筆跡という誤認→印刷の説明→選択の貢献を残す→実際の短い返答",
+            "difficulty_basis": "最後にお礼と訂正の目的が明示済みで、履歴から印刷/書体選択を回復する44。社会関係だけを高難度根拠にしない。",
+            "author_self_check": "全source/outsideを筆跡/字がきれい/手書きだ/フォントで事前検索し同じ核心なし。共同作業の功績を分配する課題ではなく、制作方法を誤認した褒め言葉に対し好意と本人の選択行為を残す訂正。習字経験は未提示。"
+          },
+          {
+            "id": "ja-conversation-mt-001509",
+            "authored_hash": "47f38671076c596e445f850cd5a8d075b6193b7d7c2993a07a200a7d4a738ae2",
+            "topic": "結び目が完成してから机の中身に気付く",
+            "purpose": "包装の練習で起きた手順の食い違いを一緒に笑う",
+            "style": "小さな失敗を楽しむ軽い雑談",
+            "relationship": "包む練習をした本人と雑談相手",
+            "structure": "結び目の達成→外側だけ先に完成した発見→笑いの共有",
+            "difficulty_basis": "明示された失敗を本人の笑いに合わせて受ける18。開封困難や贈答先の推論は不要。",
+            "author_self_check": "全source/outsideを風呂敷で検索し同題なし。梱包が過剰という他者の批評を解釈するST850とは、外側を練習し満足してから未収納へ気付く本人の笑いという判断対象が異なる。包んだ箱が完全に空だったかまでは指定しない。"
+          },
+          {
+            "id": "ja-conversation-mt-001510",
+            "authored_hash": "fcce0ea05a1e1fa232f1010118327e5fdaff81d8430b44ce5ba63fc0d02ceec4",
+            "topic": "泥が見える野菜と使用を尋ねたざるの省略指示",
+            "purpose": "目に見えた手掛かりだけで省略対象を確定せず作業前の確認へつなぐ",
+            "style": "料理中にそのまま使える確認の会話",
+            "relationship": "料理を手伝う本人と指示を受ける相手",
+            "structure": "初期解釈→直前質問の回復→見える物/見えない物の差→作業開始前の確認",
+            "difficulty_basis": "直前質問が指すざると観察した野菜の泥の二つの手掛かりを、未観察を不存在にせず評価する56。固定assistantが観察の範囲を既に確認したため、未解決の高度な推理とはしない。",
+            "author_self_check": "全source/outsideの省略指示関連を点検予定。料理の手順そのものの専門知識でなく、直前発話と後続理由の一意性を判断する。どちらかだけが泥付きと公開されていないため、一方への確定を採点しない。"
+          }
+        ],
+        "human_reviewed": 0
+      }
+    }
+  ],
+  "source_evidence_hash": "2de17ff9f60451ffc54902d497a77a47e5a4099f397426275d8278ddfeeafad2",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

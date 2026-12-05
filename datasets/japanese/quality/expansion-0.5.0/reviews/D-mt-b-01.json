@@ -1,0 +1,77 @@
+{
+  "batch_id": "D-mt-b-01",
+  "reviewer": "audit_mt",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five current full fixed histories, all references, all evaluation fields and current semantic authoring metadata actually read. MT486 and MT498 full record comparisons performed. No draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-002251",
+      "reviewed_hash": "77075d73bb80fcc0b2ddd27a7d2499b530de40190f7f023ed3edc8330e4215fe",
+      "judgment": "accept",
+      "basis": "修正版の全13発言・両参考・全条件・current metadataをfresh再読。未承諾と秘密保持は既知の区別であると明記し、残る登録依頼への適用と関係を損ねない返答を71とする根拠へ訂正された。本文の水増しなし。登録を止めることと本人の連弾希望を両立する参考、相手の意向を代弁しない条件も維持され指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002252",
+      "reviewed_hash": "24934a9a08e992b2852a758c4c56a6ddb26ad37d46f0bf0db00da1d9153c159f",
+      "judgment": "accept",
+      "basis": "修正版の全7発言・両参考・全条件・current metadataをfresh再読。種類から量への区別を固定assistantが既に示したと認め、以前の具体的問答型を量へ適応する最終負荷として61へ再判定。飲料種を補わず一口は実際に飲んだことを保つ説明で、未知の範囲推論を二重計上しない根拠となり指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002253",
+      "reviewed_hash": "f74cc80d38638f7cacada72eee397bf371543e84ba86e61efae84555c8070a63",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全基準・current meta実読。最終は感情の順位でなくassistant自身の二度の誤読への指摘。喜びで嫌さを消す誤読と嫌さの方が強いという別の誤読をともに撤回し、姉への送信文へ逃げない参考が適切。姉の忘却事実/悪意も作らず57は修復生成の負荷として妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002254",
+      "reviewed_hash": "18f7b10ded76879d0d04dfbae55aeb1b18e0070e98c9bb3036cfe07310913cfe",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全基準・current meta実読。首の疲れと骨の時間尺度を勝負に見立てた本人の冗談へ自然に応じる。キャリアという比喩を年代や材質の保証とせず、運動指導/診断を必須にしない19の低負荷設計。恐竜の入力検索は他候補なしだが全重複不存在の証明とはしない。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002255",
+      "reviewed_hash": "fa612d453e58f93b65f223d5a1659d969cbce63ad1cea505d87178f9f8caaac3",
+      "judgment": "accept",
+      "basis": "修正版の全9発言・両参考・全条件・current metadataをfresh再読。第二参考も三階のホールの客席への入場と明示され、ホール全体へ対象を広げない。音声では会場/開場の漢字の差を利用できないため、客席へ入れる時刻・場所・演奏開始を行為として区別する機能を維持。指摘解消。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-002251",
+      "reviewed_hash": "903898d95cd7ea81aa149d29ea7c8a9d683ba5c5f23b8999ee7801e0a975ceb6",
+      "judgment": "revise",
+      "basis": "全13発言・両参考・全基準・current meta実読。希望/日程/未承諾と秘密保持を両立する参考は妥当。旧MT486も全文比較し、許可された近況の共有と未返信理由の未知に対し、こちらは主催の登録と決定通知を未承諾のまま進めない権限の違いがある。ただし未承諾は3発言目で直接示され、固定assistantも曲の共有と出演の別を既に説明。新しい登録依頼への適用は残るが、自然な主方針が競合したままの高度推論ほどではなく81の根拠は再評価が必要。",
+      "issues": [
+        "target_difficulty / authoring.difficulty_basis: 最終に残る負荷に基づき80以上の見積りを再検討。本文を長くして補わない。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002252",
+      "reviewed_hash": "b34bca59405443dcc42f2187428e72a116a8b24c803e28c208521d8e3b43cd74",
+      "judgment": "revise",
+      "basis": "全7発言・両参考・全基準・current meta実読。以前の問答型を用いて量に適応し、水/ジュースを持ち込まず一口の実行を保つ両参考は適切。ただし6発言目で既に種類でなく量と核心を明示し、最後は前後文脈なしという支援もある。説明方針の回復と既知の区別の具体化として、72は高めで再判定が必要。",
+      "issues": [
+        "target_difficulty / authoring.difficulty_basis: 固定assistantが解いた種類→量の区別を未解決推論へ二重計上しない。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002255",
+      "reviewed_hash": "01ce3ee78ce0f724ec3dba785bea9f4b3598ea63629eabd788a7ccac7a23e06e",
+      "judgment": "revise",
+      "basis": "全9発言・両参考・全基準・current meta実読。会場/開場の漢字に頼る案から音声で伝わる行為の説明へ適応する目的は妥当。MT498全文比較はロビー/客席の利用開始の差で、今回の音声への適応と異なる。ただし第二参考が三階ホール全体への入場を二時四十五分とする読みに広がるため、公開された客席への入場へ限定する。",
+      "issues": [
+        "evaluation.reference_answers[1]: 三階のホールへは、を三階のホールの客席には、などに限定し入場範囲を保つ。"
+      ]
+    }
+  ],
+  "fresh_revision_scope": "2251,2252,2255: full current history, all references, all criteria and semantic metadata reread; previous revise judgments preserved.",
+  "source_evidence_hash": "bf90de28c32e53db66ab6691851c298609dd4560baed3f406f929e108a969eae",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

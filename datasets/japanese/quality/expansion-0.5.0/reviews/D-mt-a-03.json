@@ -1,0 +1,48 @@
+{
+  "batch_id": "D-mt-a-03",
+  "reviewer": "infra_10k",
+  "author": "audit_mt",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All full current histories, references, criteria and semantic authoring metadata actually read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-001511",
+      "reviewed_hash": "4ffebf6242051d8c9c867fce0f024fcec3701cb227bf3c22ebe416b21bac525d",
+      "reviewed_authoring_hash": "cc9e4b32479ca3be5ad9c6899c60db864f04a14d4c99f3f15270a4e9ae3612eb",
+      "judgment": "accept",
+      "basis": "修正後の全13発言・両参考・全評価・current metadataをfresh再読。expectedが結果を追跡した最終のアオ/ベニ対戦・チカ判定の案内へ限定され、途中状態の復唱を不要と明示。両参考と本人の短い進行目的が一致し指摘解消。独自規則の追算結果も再確認。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001512",
+      "reviewed_hash": "39725c5bf6002253d2183472e7290a1a11d7359ed5074ad57d7a18848c51dc32",
+      "reviewed_authoring_hash": "1395d785e76dcc6c7b424fee4b51dfc84a9cae36c46c59cbb5fff405925d4675",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全評価・metadata実読。電話の折返しを散歩の引き返しへ誤適用した友人に現在の行為を軽く訂正し、まだ未到着の予定を完了へ変えない。両参考は道の話として正しく、帰宅や電話する約束も補わず45適切。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-001513",
+      "reviewed_hash": "92464460b24dd974af8af3f4fcec6e28d8c16c3e51e77d05af3b950b09a0d238",
+      "reviewed_authoring_hash": "763351db325e02969fab6b5c4903f4f28f1aea3c167ff87d6f780b7c8e2a3c64",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全評価・metadata実読。傷隠しの補助物が見せたい主役へ変わる本人の目的逆転を軽く受け、傷の消失/隠れた結果/花の有無を補わない。短い共感や冗談を許し17妥当。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-001511",
+      "reviewed_hash": "4ffebf6242051d8c9c867fce0f024fcec3701cb227bf3c22ebe416b21bac525d",
+      "reviewed_authoring_hash": "cc9e4b32479ca3be5ad9c6899c60db864f04a14d4c99f3f15270a4e9ae3612eb",
+      "judgment": "revise",
+      "basis": "全13発言・両参考・全評価・current metadataを実読。勝者/判定役の交換を追算すると、アオ勝利でアオ判定、ベニ/チカのあいこで不変、チカ勝利でチカ判定・アオ/ベニ対戦。両参考は正しく短い次の進行を案内し66も妥当。ただ第一expectedが途中の各状態も案内すると読めるため最終の必須出力と参考に合わせた限定が必要。",
+      "issues": [
+        "expected_features[0]: 途中状態の全案内を必須にせず、追跡後の次の対戦者/判定役の案内へ限定。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "320fecf947ebd2774789dcf55b98327b57fd8142259c7abb57d05d47847989f4",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

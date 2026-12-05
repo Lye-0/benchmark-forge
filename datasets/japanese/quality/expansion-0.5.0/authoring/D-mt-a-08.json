@@ -1,0 +1,58 @@
+{
+  "batch_id": "D-mt-a-08",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001522",
+      "authored_hash": "5beb30aefc0b0373a7cf77738298da3465c17d1f312adc7df796fed96b242a20",
+      "topic": "二候補の片方への否定を残る日程の承諾にしない確認",
+      "purpose": "自然な含みの可能性は認めつつ予約前に未確定の可否を尋ねる",
+      "style": "友人への短い普通体の質問",
+      "relationship": "一緒に展示を見る日を相談する友人同士",
+      "structure": "本人の二候補→相手は一方の事情だけ返答→消去法で確定したい本人→含意と確定の区別→責めず一文で確認",
+      "difficulty_basis": "消去法の誤確定と自然な含意の可能性は固定assistantで解説済み。最終は明示された未確定事項を穏やかな一文へする52で、未知の複雑推論は数えない。",
+      "author_self_check": "全source/outsideで日曜は/火曜なら/消去法/どちらでも等を検索。C780全欄/metaは具体的な日時依頼が後続して承諾が確定した受領応答で、本問は一方の否定だけでは未確定のまま残る可否の確認。MP512全両ケース/評価/metaは両案の肯定と選択許容を対照し、本問の否定片項からの消去法とは具体判断が異なる。自然な土曜の含みまで誤りにしない。"
+    },
+    {
+      "id": "ja-conversation-mt-001523",
+      "authored_hash": "2519e4afe4cca0a813809ecc045a32c326be55bef9ef4d8deb409e033a93266c",
+      "topic": "椅子の脚で戻ったキャップを自分で配達したように見る",
+      "purpose": "偶然の戻り方を本人の軽い見立てとして受ける",
+      "style": "短い普通体の小話の応答",
+      "relationship": "身近な出来事を話す本人と相手",
+      "structure": "落下と転がり→椅子の脚で方向変化→動く前に足元へ戻る→自力配達の冗談",
+      "difficulty_basis": "経過と見立てが直接明示された17。キャップの物理法則の解説や未実施の後処理は求められない。",
+      "author_self_check": "全source/outsideをふたが/キャップ/転がって戻/回収サービス等で検索。RS673のジャムのふたで登場が止まる比喩とは、落下物の帰還を自力配達と受ける具体的な出来事が異なる。検索だけで全体の一意性を保証せずpeerの近似判断を受ける。参考は現在の足元への到着までで拾う行為は追加しない。",
+      "author_revision_history": [
+        {
+          "reason": "独立peer指摘：固定assistantが遠くへ行くと思ったという本人の未提示の予想を補ったため、観察済みの経過の受け止めに限定。",
+          "before_hash": "87dbf9b84d5f78c24921b4407bdb7aaa86f1c64b4140cadd797f32fb0acac9b5",
+          "after_hash": "2519e4afe4cca0a813809ecc045a32c326be55bef9ef4d8deb409e033a93266c",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001523",
+            "original_record_hash": "87dbf9b84d5f78c24921b4407bdb7aaa86f1c64b4140cadd797f32fb0acac9b5",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001523",
+            "authored_hash": "87dbf9b84d5f78c24921b4407bdb7aaa86f1c64b4140cadd797f32fb0acac9b5",
+            "topic": "椅子の脚で戻ったキャップを自分で配達したように見る",
+            "purpose": "偶然の戻り方を本人の軽い見立てとして受ける",
+            "style": "短い普通体の小話の応答",
+            "relationship": "身近な出来事を話す本人と相手",
+            "structure": "落下と転がり→椅子の脚で方向変化→動く前に足元へ戻る→自力配達の冗談",
+            "difficulty_basis": "経過と見立てが直接明示された17。キャップの物理法則の解説や未実施の後処理は求められない。",
+            "author_self_check": "全source/outsideをふたが/キャップ/転がって戻/回収サービス等で検索。RS673のジャムのふたで登場が止まる比喩とは、落下物の帰還を自力配達と受ける具体的な出来事が異なる。検索だけで全体の一意性を保証せずpeerの近似判断を受ける。参考は現在の足元への到着までで拾う行為は追加しない。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8e2199e07b8f6598bc6683a06b3804905a6ef222da1a4ec10f6dd110e734466a",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,68 @@
+{
+  "batch_id": "D-mt-b-02",
+  "reviewer": "audit_mt",
+  "author": "infra_10k MTauthor",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All five full histories/references/evaluation/current semantic metadata actually read; author fixes requested; no draft edits.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mt-002256",
+      "reviewed_hash": "5c99c9aedad05883f1eb284ad0777584b793b9591fb58f6501b6b52de9ae278a",
+      "judgment": "accept",
+      "basis": "修正版の全17発言・両参考・全評価・current metadataをfresh再読。主体と実行未知が公開会話で解決済みであることをbasisに明記し、文学的独白への回復負荷として64へ再判定。独自定義/規則適用を必要としない通常の人物行為としてlanguage_onlyへ修正され、指摘解消。本文の水増しはなく、事実未確認の海行きを埋めない参考と公平な別表現許容を維持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002257",
+      "reviewed_hash": "cd351ab37062533ff6d4432549fc52d79c196415273c94adb40fa6ed91c21e25",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全評価・current metaを実読。部長までの意外な追加を三時までへ持ち込まず、時間の区切りとその後の到着の未知を分ける。三時の瞬間を数学的に扱わせない公平な留保も明示。56の適用説明として妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002258",
+      "reviewed_hash": "c2953416a865dd0ec87d43717f843f075e2fdef03db26a9e318bec6edde48b41",
+      "judgment": "accept",
+      "basis": "修正版の全5発言・両参考・全評価・current metadataをfresh再読。条件も本人が忘れた財布を友人が届けたと忘れ主/運搬者を明示し、公開履歴に一致。謝意と冗談を受ける参考は維持され、埋合せ日程を作らない現在目的にも合う。指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002259",
+      "reviewed_hash": "09d075f5250de712bba295240106f5186763ed4575d27efa1c98c867ade51dfa",
+      "judgment": "accept",
+      "basis": "全5発言・両参考・全評価・current metaを実読。呼称許可への喜びと口に残る先生を両立し、マナーの正解へ戻らない。出席の参考は本人が提示する教室の見立ての展開として読み、実際の特定授業事件を補ってはいない。43は明示済み目的への応答として妥当。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-mt-002260",
+      "reviewed_hash": "49a4d9b7fa1b4f7cdf46a1bb8fb00a17946e8c22e1c2c1d91aad2b7cbcc181d1",
+      "judgment": "accept",
+      "basis": "全3発言・両参考・全評価・current metaを実読。ねじが切れたを後続のもう一回巻かせると統合して巻きの尽きた意味で読み、停止を連載の引きへ見立てる冗談を受ける。次の一巻は巻きと連載の駄洒落で実書籍の追加でない。修理の断言を避ける18の低負荷として妥当。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mt-002256",
+      "reviewed_hash": "6c1c1bd2b2b636d68b83e1a80487569f46c46f49c13a8395d92326ec965e6985",
+      "judgment": "revise",
+      "basis": "全17発言・両参考・全評価・current metaを実読。筆跡の主体と海行き意向の主体、実行未知を分ける独白は適切。ただし第5発言でミツ自身の予定ではないと明示、第9で実行不明、第13で自身の願いの結末への疑問が提示され、固定assistantも主体の違いを受けている。最終は既知の区別の回復と文学的表現生成が中心で77は再検討が必要。また会話内の人物の事実であり独自規程/定義の適用でないためlanguage_onlyが適切。",
+      "issues": [
+        "最終に残る負荷としてtarget_difficulty/difficulty_basisを再判定。本文を膨らませない。",
+        "knowledge_dependencyを通常の会話設定としてlanguage_onlyへ。"
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002258",
+      "reviewed_hash": "5c3be698c6e0cb582d33162ab2b6b18d0062c6b7f05e4375f422222a5a43b1bc",
+      "judgment": "revise",
+      "basis": "全5発言・両参考・全評価・current metaを実読。本人が助かったと明示しており救われたという軽い謝意も許容。借金/具体的な埋合せ日程を作らない目的と34は妥当。ただしcontext factの友人が忘れた財布という連体修飾は忘れ主を友人にする読みが生じるため、本人が忘れた財布を友人が届けたと主体を明瞭化する。",
+      "issues": [
+        "context_requirements[0].factの忘れ主と運搬者の主体を明示。"
+      ]
+    }
+  ],
+  "source_evidence_hash": "cb13734c405982dbb7bc989a42450a412ac6a9e2b1edae974c2dbb21f62373a8",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

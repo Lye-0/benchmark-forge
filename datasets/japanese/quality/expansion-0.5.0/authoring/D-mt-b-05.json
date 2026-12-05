@@ -1,0 +1,91 @@
+{
+  "batch_id": "D-mt-b-05",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002269",
+      "authored_hash": "151825e7e59e23f7157da6c6f8925f65eed9bab789a8ff4423511b88533dc8a5",
+      "topic": "好きな会名と初参加者へ内容が伝わる会名の選択",
+      "purpose": "新案生成を止め既存二候補から現在の目的に合う案を勧める",
+      "style": "本人の好みを尊重した選択の助言",
+      "relationship": "持寄り会の企画者と相談相手",
+      "structure": "二候補→好み→既知/未知の参加者→名前だけの媒体→実際の誤読例→候補追加停止と選択依頼",
+      "difficulty_basis": "活動を先に伝える目的は最終前に明示され、各名前の特徴も既知。人と媒体に合わせて選択を助言し、好みの否定へ広げない負荷56。",
+      "author_self_check": "全初参加者が誤読したとはしない。料理の質や集客効果は保証しない。題名の一般的優劣でなく今回の条件に限定。"
+    },
+    {
+      "id": "ja-conversation-mt-002270",
+      "authored_hash": "20c2faa777571379cf190a157cc959a2f60404f73e27414f6f0bd3feb9ecc2c5",
+      "topic": "友人と話したくないことと相談を続けたいことの区別",
+      "purpose": "終了と仲直りの先回りを撤回して本人の整理を助ける一問へ",
+      "style": "決めつけず本人に尋ねる落ち着いた会話",
+      "relationship": "友人との出来事を整理したい本人と誤解した相談相手",
+      "structure": "相手限定の拒否→相談終了の誤読→宛先の訂正→仲直りへの先回り→整理の一問依頼",
+      "difficulty_basis": "二つの誤解は最新userが訂正済みなので53。なお何が嫌だったかは本人から引き出す必要があり、結論や相手の内心を埋め込まない質問を作る負荷。",
+      "author_self_check": "不快な感覚を軽視せず、相手の意図の診断も避ける。参考が一つの疑問として機能すれば、疑問符の個数だけで判定しない。",
+      "author_revisions": [
+        {
+          "before_hash": "9fb6ca89d15e596a2fe1db03a1f4b9d8f34c426c22ad19ffe63939a020f93a09",
+          "after_hash": "20c2faa777571379cf190a157cc959a2f60404f73e27414f6f0bd3feb9ecc2c5",
+          "reason": "著者自己点検：私的評価条件の不自然な英語混用を日本語へ整理。意味条件は同一。",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002270",
+            "original_record_hash": "9fb6ca89d15e596a2fe1db03a1f4b9d8f34c426c22ad19ffe63939a020f93a09",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002270",
+            "authored_hash": "9fb6ca89d15e596a2fe1db03a1f4b9d8f34c426c22ad19ffe63939a020f93a09",
+            "topic": "友人と話したくないことと相談を続けたいことの区別",
+            "purpose": "終了と仲直りの先回りを撤回して本人の整理を助ける一問へ",
+            "style": "決めつけず本人に尋ねる落ち着いた会話",
+            "relationship": "友人との出来事を整理したい本人と誤解した相談相手",
+            "structure": "相手限定の拒否→相談終了の誤読→宛先の訂正→仲直りへの先回り→整理の一問依頼",
+            "difficulty_basis": "二つの誤解は最新userが訂正済みなので53。なお何が嫌だったかは本人から引き出す必要があり、結論や相手の内心を埋め込まない質問を作る負荷。",
+            "author_self_check": "不快な感覚を軽視せず、相手の意図の診断も避ける。参考が一つの疑問として機能すれば、疑問符の個数だけで判定しない。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002271",
+      "authored_hash": "c04fb06ba7d059e71d136cd91045fab5a9343997c1de62a393fa320953e5bfc3",
+      "topic": "しゃもじマイクの料理番組へ視聴者として応じる",
+      "purpose": "本人の即興の遊びで指定された相手役を引き受ける",
+      "style": "軽い視聴者の歓声や感想風の一言",
+      "relationship": "一人番組の料理役と参加を頼まれた視聴者役",
+      "structure": "番組ごっこ開始→品名の問い→白ごはん紹介と視聴者への指名",
+      "difficulty_basis": "最終に役割と紹介対象が明示され23。現実の試食評価を作らず遊びへ応答する。",
+      "author_self_check": "番組全体の品数は不明なので一品のみで構成する番組と限定しない。紹介された白ごはんを遊びの主役として受ける。",
+      "author_revisions": [
+        {
+          "before_hash": "6c6e8817be9caf0c10a4d80b94a374a47e2b0167677e2d321200c39dc019f53b",
+          "after_hash": "c04fb06ba7d059e71d136cd91045fab5a9343997c1de62a393fa320953e5bfc3",
+          "reason": "著者自己点検：一本で勝負する番組という第二参考は全体の品数を限定し得るため、今紹介された一品への反応へ限定。",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002271",
+            "original_record_hash": "6c6e8817be9caf0c10a4d80b94a374a47e2b0167677e2d321200c39dc019f53b",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002271",
+            "authored_hash": "6c6e8817be9caf0c10a4d80b94a374a47e2b0167677e2d321200c39dc019f53b",
+            "topic": "しゃもじマイクの料理番組へ視聴者として応じる",
+            "purpose": "本人の即興の遊びで指定された相手役を引き受ける",
+            "style": "軽い視聴者の歓声や感想風の一言",
+            "relationship": "一人番組の料理役と参加を頼まれた視聴者役",
+            "structure": "番組ごっこ開始→品名の問い→白ごはん紹介と視聴者への指名",
+            "difficulty_basis": "最終に役割と紹介対象が明示され23。現実の試食評価を作らず遊びへ応答する。",
+            "author_self_check": "番組全体で他の料理がないことまで保証しないので、第二参考の一本で勝負は今回の一品紹介への冗談として扱う。"
+          }
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "8b06ffa617bd8e2edaa606559471cb30c70b98fdc78ac06c5e86143a36843e62",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

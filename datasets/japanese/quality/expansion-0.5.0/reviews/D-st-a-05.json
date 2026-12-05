@@ -1,0 +1,46 @@
+{
+  "batch_id": "D-st-a-05",
+  "reviewer": "audit_st_b (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All three full current public records, all reference/criteria/axes/provenance and complete current authoring metadata actually read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-002020",
+      "reviewed_hash": "a920b552226c21d582f7ddb2de365f188a3bb84ea2e16bc20346555a37544173",
+      "judgment": "accept",
+      "basis": "全公開欄/全meta実読。悪役が憎たらしく見えたという終演後の評価を根拠に本人の悲しさを不適格とせず、役への効果と身体的に受けた反応の感情を分ける。演技の実際の質や全観客の動機を保証せず、受容/任意の振返りの二方針と53に整合。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-002021",
+      "reviewed_hash": "6d9f1423037f7ea87e159e2a963de239f118b86b8b4270bbbcaf48bf3e6973aa",
+      "judgment": "accept",
+      "basis": "全公開欄/全meta実読。録音にも述部がないという証拠を用いて、自然に見える言えなかった事情という補完を事実の復元と区別する。中断と話題移行の観測は文章化でき、理由や続く内容を作らない参考が適合。57は明示された証拠範囲での編集判断として支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-002022",
+      "reviewed_hash": "ae6f326588482d962f58859011733819df72c8e1de1552c0ee3d6405680bfabf",
+      "judgment": "accept",
+      "basis": "現在の全公開欄と全metadataをfresh実読。relationshipは友人の作成物を本人が見たという公開された片方向の関係へ限定され、相互の見せ合いを補わなくなった。いちいちかわいいの肯定用法と相手の応答という根拠、参考、40は引き続き整合。本文hash不変。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-st-002022",
+      "reviewed_hash": "ae6f326588482d962f58859011733819df72c8e1de1552c0ee3d6405680bfabf",
+      "judgment": "revise",
+      "basis": "全公開欄/全meta実読。いちいちの否定的な共起だけでなく、かわいいと相手の細部への応答を読んで自然な褒めを認める。未提示の怒りを裏に作らず40/本文採点は適合。metadata relationshipだけは互いに小物を見せたことが未提示なので片方向の観察へ限定したい。",
+      "issues": [
+        {
+          "field": "authoring.relationship",
+          "suggestion": "手作り小物を見せ合う友人→友人の手作り小物を見た人とその友人等。相互の見せ合いは未提示。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "f3af399d39bac0ce6c4357c4348e579e45a0a8159d89938544d5a5189931e185",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

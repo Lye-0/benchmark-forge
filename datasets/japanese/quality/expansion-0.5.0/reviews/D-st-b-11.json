@@ -1,0 +1,57 @@
+{
+  "batch_id": "D-st-b-11",
+  "reviewer": "audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_st_b",
+  "human_reviewed": 0,
+  "scope": "Both current full public records and complete current metadata read;3034 before and after self-revision both read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-003033",
+      "reviewed_hash": "773207dbf11a5d02aae82bd47198e9f697456ace023db4adf8430d3fa0f41706",
+      "judgment": "accept",
+      "basis": "修正後全欄/metaをfresh再読。期待条件が母方祖母を確定せず、語り手から見た祖母という提示関係と母親としての理想の比較を保つ形に解消した。参考/48/その他の条件との整合を確認。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003034",
+      "reviewed_hash": "4cd66a5f8302d575059f1f8cf17e4984c35a131d52e4955d4c11a114694367fe",
+      "judgment": "accept",
+      "basis": "修正後全欄/metaをfresh再読。両参考とも共同作業自体を望んだとせず、本人が調理する楽しみの可能性と達成への感謝を両立させている。任意確認の範囲も明確で、怒り/失敗の断定をせず57を含め整合。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reason": "Fresh full current public records and complete metadata reread after owner fixes.",
+      "records": [
+        {
+          "id": "ja-conversation-st-003033",
+          "reviewed_hash": "ba8cf352b70c5161b92cd567567527848e7bb55318935ae8a3c81adc293cf9a3",
+          "judgment": "revise",
+          "basis": "比較対象と母親役を保つ本文/参考/48は適合。ただexpected先頭の自分の母親は未提示。私の祖母が母方か父方かは明記されず、母が子ども時代に父方祖母となる人を知っていた可能性等も排除できない。課題に不要な家系を採点条件へ加えない最小修正を求める。",
+          "issues": [
+            {
+              "field": "evaluation.expected_features[0]",
+              "suggestion": "母が手紙の相手（語り手から見た祖母）のような母親になりたいと願った、へ限定。自分の母親と確定しない。"
+            }
+          ]
+        },
+        {
+          "id": "ja-conversation-st-003034",
+          "reviewed_hash": "44321d9ef5047870a4143f241d71654552334b4b1ffade111afd49ca601a8a7e",
+          "judgment": "revise",
+          "basis": "旧版と自己修正後をそれぞれ全公開欄/meta実読。感謝と作る楽しみの両立を残し、怒りを確定しない主設計と57は支持。第二参考は共同作業の願いを補わない形へ解消したが、第一参考末尾のどの部分を一緒にやりたかったかには同じ限定が残る。本人の調理参加の希望を確かめる形へ揃えれば十分。",
+          "issues": [
+            {
+              "field": "evaluation.reference_answers[0]",
+              "suggestion": "相手がどの部分を自分でやりたかったのか、等として共同作業自体への希望を前提にしない。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "1081d26be53fb388e6a8389e41aaa022741ce7b5cce02975c1f301af8e533b9a",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

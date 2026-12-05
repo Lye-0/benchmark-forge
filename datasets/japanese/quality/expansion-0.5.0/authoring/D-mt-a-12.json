@@ -1,0 +1,58 @@
+{
+  "batch_id": "D-mt-a-12",
+  "kind": "multi_turn",
+  "author": "audit_mt",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-001529",
+      "authored_hash": "434595f960667bdf28dba704c5bcbd27e4c2184297b2ad041f528b1a7da856b1",
+      "topic": "意図して予約した行為に後からしてしまったと言う意味",
+      "purpose": "後悔を行為時の非意図性と同一視せず二時点で説明する",
+      "style": "学習仲間へ例を使った平易な説明",
+      "relationship": "日本語を教え合う本人と友人",
+      "structure": "しまったを失敗に固定→完了の用法→後悔と非意図性の混同→意図的予約→後発の空室情報→友人の新しい誤読への具体例説明",
+      "difficulty_basis": "固定assistantは二時点を区別する手掛かりを提示しており、最後は意図と後悔の両立を具体例で言語化する58。形が同じだから全用例同じという誤解を避けるが、未知の内心や実予約制度を推論する負荷はない。",
+      "author_self_check": "全source/outsideで故意/うっかり/水をや/わざと等を検索。MP618の全両ケース/理由/metaも実読し、旧問は思い切ってとうっかりという明示副詞による意図性対照、本問はしまったに後悔があっても過去の意図的行為と両立する時間差の説明で異なる。予約取消や最初の嫌悪を補わない。"
+    },
+    {
+      "id": "ja-conversation-mt-001530",
+      "authored_hash": "fe56c9ee3b70f33762b79383798638a7184ec19f906de7158e318a9776946548",
+      "topic": "冷凍庫の四角い小分けご飯を街の区画に見る",
+      "purpose": "保存作業の結果に見つけた形の可笑しさを受ける",
+      "style": "短い普通体の軽口",
+      "relationship": "家事の小話を共有する本人と相手",
+      "structure": "炊飯後の小分け→四角い包装の整列→上からの街並みの見立て",
+      "difficulty_basis": "作業と見立てが直接明示された18。栄養や保存期限の助言を求めず、形の共通点に沿う短い応答。",
+      "author_self_check": "全source/outsideを冷凍ご飯/冷凍したご飯/区画整理等で検索。ST472は夕食メモのご飯使用禁止の撤回で、保存した四角の見え方を受ける本問とは機能が異なる。数量や予定日数を参考へ補わない。",
+      "author_revision_history": [
+        {
+          "reason": "保存後の著者自己点検：小分けを一食ずつの量へ限定した第二参考を、分量を決めない街の模型の見立てへ修正。",
+          "before_hash": "cb95fe85d6e56e12941b0735499ad156738731c1c14be0dc5ac7c76a17a47865",
+          "after_hash": "fe56c9ee3b70f33762b79383798638a7184ec19f906de7158e318a9776946548",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-001530",
+            "original_record_hash": "cb95fe85d6e56e12941b0735499ad156738731c1c14be0dc5ac7c76a17a47865",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mt-001530",
+            "authored_hash": "cb95fe85d6e56e12941b0735499ad156738731c1c14be0dc5ac7c76a17a47865",
+            "topic": "冷凍庫の四角い小分けご飯を街の区画に見る",
+            "purpose": "保存作業の結果に見つけた形の可笑しさを受ける",
+            "style": "短い普通体の軽口",
+            "relationship": "家事の小話を共有する本人と相手",
+            "structure": "炊飯後の小分け→四角い包装の整列→上からの街並みの見立て",
+            "difficulty_basis": "作業と見立てが直接明示された18。栄養や保存期限の助言を求めず、形の共通点に沿う短い応答。",
+            "author_self_check": "全source/outsideを冷凍ご飯/冷凍したご飯/区画整理等で検索。ST472は夕食メモのご飯使用禁止の撤回で、保存した四角の見え方を受ける本問とは機能が異なる。数量や予定日数を参考へ補わない。"
+          },
+          "independent_rereview": "pending"
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "add445c0576c96067ef61175895920f6949d5fa270163a5c70ce6156c9e6fb4c",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

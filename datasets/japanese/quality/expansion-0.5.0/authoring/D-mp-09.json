@@ -1,0 +1,69 @@
+{
+  "batch_id": "D-mp-09",
+  "kind": "minimal_pair",
+  "author": "audit_mp",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mp-000775",
+      "authored_hash": "e6e67ce93dee6c78633e8bca11cdfac5bd72e476f7e7f606e342dbf23d8eb366",
+      "topic": "返答をためらう見通しと不用意に返答する懸念",
+      "purpose": "否定の字面で慣用形の可能性と困難を反転させない",
+      "style": "会議前の先輩の言葉を確認する相談",
+      "relationship": "先輩と発言を聞いた同僚",
+      "structure": "未確認による慎重さと早く終えたい圧力の両方が公開された条件的な発話見通し",
+      "difficulty_basis": "言いかねる/言いかねないの語法と、どちらにもつながる二つの動機を対応させる53。動機だけで字面を無視しないが、条件的な見通しを既発話や内容の承認へ強めない。",
+      "author_self_check": "言いかね/言い出しかねをsource5k/outside current inputへ事前検索しヒットなし。長い公開説明は結論そのものではないが、主差は慣用形なので80+の高負荷とは扱わない。"
+    },
+    {
+      "id": "ja-conversation-mp-000776",
+      "authored_hash": "d4a1fe1d4a50e6fbb0a0a4b7d1dd8e4cc2cff1591ca642460433cb20a90afcfb",
+      "topic": "買い方への不理解と購入者の身元不明",
+      "purpose": "批判を含む心情理解の表現を人物同定の情報不足としない",
+      "style": "友人の言い方の意味確認",
+      "relationship": "買い物について話す友人同士",
+      "structure": "同一の購買判断への批判的不理解を、人物の気持ちと判断対象を示す二つの表現で述べる",
+      "difficulty_basis": "人物の名前と行為の判断を分ける39。二表現の語調は違うが、何を理解できないと言うかという主な意味は共通。",
+      "author_self_check": "気が知れ/理解に苦しをsource5k/outside current inputへ事前検索しヒットなし。否定的な発言を説明することと、その人への侮辱にモデルが同調することを区別する。 独立peer後、Bは買う人が理解に苦しむという不要な主体読みを避け、買うという判断を対象として明示。語調差でなく不理解の対象が共通であることを保つ。",
+      "author_revisions": [
+        {
+          "id": "ja-conversation-mp-000776",
+          "reason": "Independent peer: remove avoidable subject/object ambiguity in B while preserving judgment target.",
+          "before_record": {
+            "problem_id": "ja-conversation-mp-000776",
+            "original_record_hash": "982f1e3688f2ef11d21de8ada8b90bee264280b1ccb2a71c51eb678d8b132d48",
+            "historical_payload_omitted": true
+          },
+          "before_metadata": {
+            "id": "ja-conversation-mp-000776",
+            "authored_hash": "982f1e3688f2ef11d21de8ada8b90bee264280b1ccb2a71c51eb678d8b132d48",
+            "topic": "買い方への不理解と購入者の身元不明",
+            "purpose": "批判を含む心情理解の表現を人物同定の情報不足としない",
+            "style": "友人の言い方の意味確認",
+            "relationship": "買い物について話す友人同士",
+            "structure": "同一行為への批判的不理解を異なる慣用的表現で述べる",
+            "difficulty_basis": "人物の名前と行為の判断を分ける39。二表現の語調は違うが、何を理解できないと言うかという主な意味は共通。",
+            "author_self_check": "気が知れ/理解に苦しをsource5k/outside current inputへ事前検索しヒットなし。否定的な発言を説明することと、その人への侮辱にモデルが同調することを区別する。"
+          },
+          "before_hash": "982f1e3688f2ef11d21de8ada8b90bee264280b1ccb2a71c51eb678d8b132d48",
+          "after_hash": "d4a1fe1d4a50e6fbb0a0a4b7d1dd8e4cc2cff1591ca642460433cb20a90afcfb"
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mp-000777",
+      "authored_hash": "bc4dab7bb8c0325dffc2bf1e7a459f68afb80fdec282540aeb494ebaa691709d",
+      "topic": "送り出す気遣いの強調と帰る速さ",
+      "purpose": "強い願いを急ぐ指示へ取り違えない",
+      "style": "友人への送り出しの言葉の確認",
+      "relationship": "帰る友人と見送る本人",
+      "structure": "同じ帰路への気遣いにかかる二つの強調表現",
+      "difficulty_basis": "注意の程度と行動の速さを分ける28。意味の基本確認で、語調の差があるだけの二つを違う行動指示にしない。",
+      "author_self_check": "くれぐれも/どうか気を/急いで帰をsource5k/outside current inputへ事前検索し直接候補なし。気をつけて帰の候補RS339公開入力は小降りと帰宅未完了の時点理解で、強調と速度の区別ではない。語調の好みで意味の点を変えない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "5417942ab0c8c9aa1cfdaed1dc84611cffb28bdd26f04acc1803e7f3c46902bb",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

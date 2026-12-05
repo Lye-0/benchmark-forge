@@ -1,0 +1,34 @@
+{
+  "batch_id": "D-st-a-09",
+  "kind": "single_turn",
+  "author": "audit_st_a",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-002029",
+      "authored_hash": "6413c0bc009aa0193cf71dc5782488eae114fe56dca3f0f4adbd4ea6cb9a0fd9",
+      "topic": "自由な受取りの案内と部数制限の併記",
+      "purpose": "許可の範囲を無制限の数量と同一視せず案内を整える",
+      "style": "実際の掲示文への指摘を受けた相談",
+      "relationship": "冊子の配布者と掲示を読んだ人",
+      "structure": "歓迎の定型的な自由と明示された数量条件が別の範囲を受け持つ",
+      "difficulty_basis": "35。本人は数量制限の維持を明示し、一般的な掲示の語用を説明すればよい。数量計算や隠れた配布規則の推理は不要。",
+      "author_self_check": "全source/outsideでご自由に/一人一つ等を事前照合。MT1070は作品を触ってよいが持ち上げないという動作範囲を文案化する入力で、ここは自由という語の無制限読みに対する併記の説明。個別利用者に規則を適用する計算ではなく掲示表現の語用が主なのでlanguage_only。"
+    },
+    {
+      "id": "ja-conversation-st-002030",
+      "authored_hash": "ee77dc4639263087000727a11c2c8b506df030d8dfd4eb7069a08974c5fb3a94",
+      "topic": "レシピの残りが指す材料内の個数",
+      "purpose": "分けた一個を材料外への追加と扱わず残部を解く",
+      "style": "読みながらの短い確認",
+      "relationship": "レシピを見て買い物メモを作る本人",
+      "structure": "総数の提示、部分の取り分け、省略された残部というつながり",
+      "difficulty_basis": "24。本人が主読みを既に示し、材料数と一個の取り分けは明示される。基本的な残部照応を確認する低負荷の課題で、料理知識を要求しない。",
+      "author_self_check": "全source/outsideで卵と別皿/個分を事前検索し同じ手順の入力なし。提示レシピの材料と手順を適用するprovided_knowledge。一般的な料理の完成形や小鉢の用途を参考へ補わず、本人の確認に短く答える。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "c11d5262b693b472b5fb5bee5b3fecb2a4b64832fac7874640a83ae63d3897dc",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

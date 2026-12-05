@@ -1,0 +1,46 @@
+{
+  "batch_id": "D-mt-b-13",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002285",
+      "authored_hash": "786196f933cdc37c868a0f52dbff2b320ea24acc86ee232df9565ebc946a5f18",
+      "topic": "新品化から見た目の保持へ変わった中古椅子の修理希望",
+      "purpose": "当初の広い依頼を見積もり段階で修正し必要時の相談を残す",
+      "style": "修理店への丁寧な返信",
+      "relationship": "中古椅子の修理を相談する本人と見積もりを用意する店",
+      "structure": "新品化の初期希望→機能と外観の分離→清掃で好み変化→由来の未知を維持→店へ出した旧依頼→店の全体という広い返答→現在の希望と必要変更の事前相談→見積もり向け返信",
+      "difficulty_basis": "希望変更と必要変更の相談という応答方針は固定assistantで解決済みの55。最終は見積もり依頼の段階を保ち、故障診断や着手許可に広げず丁寧な文へする負荷。17発言や修理の専門性を難度に加算しない。",
+      "author_self_check": "legacyMT260/C717/D1501を全欄、後二件はmetaも比較。旧260は修理完了後の終話、717は友人の処分口出しと助力の混合感情、1501は父の許可後に一脚を残す理由を取材する一問。本問は外観の希望が変わった依頼者が店の見積もり範囲を修正する実際の文案で別機能。ネジ等の原因や前の持ち主の思い出を補わない。",
+      "author_revisions": [
+        {
+          "reason": "著者自己点検：先に送った以上の近接過去を先ほどで補わない。以前へ限定。",
+          "before_hash": "af87f481f3e28cc575923bb419e413687e6b8e22cd6e01763527e7678d3598c6",
+          "after_hash": "786196f933cdc37c868a0f52dbff2b320ea24acc86ee232df9565ebc946a5f18",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002285",
+            "original_record_hash": "af87f481f3e28cc575923bb419e413687e6b8e22cd6e01763527e7678d3598c6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002285",
+            "authored_hash": "af87f481f3e28cc575923bb419e413687e6b8e22cd6e01763527e7678d3598c6",
+            "topic": "新品化から見た目の保持へ変わった中古椅子の修理希望",
+            "purpose": "当初の広い依頼を見積もり段階で修正し必要時の相談を残す",
+            "style": "修理店への丁寧な返信",
+            "relationship": "中古椅子の修理を相談する本人と見積もりを用意する店",
+            "structure": "新品化の初期希望→機能と外観の分離→清掃で好み変化→由来の未知を維持→店へ出した旧依頼→店の全体という広い返答→現在の希望と必要変更の事前相談→見積もり向け返信",
+            "difficulty_basis": "希望変更と必要変更の相談という応答方針は固定assistantで解決済みの55。最終は見積もり依頼の段階を保ち、故障診断や着手許可に広げず丁寧な文へする負荷。17発言や修理の専門性を難度に加算しない。",
+            "author_self_check": "legacyMT260/C717/D1501を全欄、後二件はmetaも比較。旧260は修理完了後の終話、717は友人の処分口出しと助力の混合感情、1501は父の許可後に一脚を残す理由を取材する一問。本問は外観の希望が変わった依頼者が店の見積もり範囲を修正する実際の文案で別機能。ネジ等の原因や前の持ち主の思い出を補わない。"
+          }
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "b73a9b9a329c7b0d4896fa7fea76c5f85a693655fd0b23a8ab70a88c5b0dbbba",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mt-b-07",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002273",
+      "authored_hash": "e0816b03162996182cd2610036f0e0b3a06ef4759ea0bde345939b9459608c85",
+      "topic": "固定した球の見え方の変化を移動と捉えた子への説明",
+      "purpose": "観察を否定せず模型を使う再確認へ誘う説明を作る",
+      "style": "子どもへ直接話す平易な言葉",
+      "relationship": "模型を作って見せる説明者と見え方を疑問にした子ども",
+      "structure": "模型の配置と観察→実星の話を除く→図の線の誤解を解決→視点移動の新しい誤解→単なる否定を避け再確認へ",
+      "difficulty_basis": "最終まで球の固定と観察差は明示されるが、本人の知覚を認めて観測位置の変化へ結ぶ言葉と実際の確認動作は未提示。二つを子ども向けに統合する65。用語知識や11発言の長さを加点しない。",
+      "author_self_check": "全source/outsideで星座/星の並び/星を結等を検索し入力近似を点検。検索語不一致を不存在証明としない。模型の配置/見え方は公開されprovided_knowledge。反射や球の運動を発明しない。参考外の確認の仕方も条件を満たせば許容。"
+    },
+    {
+      "id": "ja-conversation-mt-002274",
+      "authored_hash": "3e7cf03613da68aa7cb08bc318835c51f81a3cb71fc87bff6edbcebab285d911",
+      "topic": "電話で決着したと思う本人とメールを待つ友人の行き違い",
+      "purpose": "存在しない返信約束違反を作らず認識のずれを短く伝える",
+      "style": "友人に送る穏やかな普通体",
+      "relationship": "会う場所を電話で決めた友人同士",
+      "structure": "メールの問い→電話で決定→メール待ちの連絡→返信約束はないが責めない→短い修復文",
+      "difficulty_basis": "事情と応答方針は解決済みなので48。二つの認識を短く表し、未提示の失念や約束違反を補わない対人表現の負荷。",
+      "author_self_check": "電話/メール/返事の共起を全source/outsideで候補検索。連絡手段が未定のC1014や未返信でも電話する順序のST1940とは、今回は既に行った会話を返信と数えた認識差の修復で異なる。検索結果の短い抜粋だけで全件の不存在を保証しない。"
+    },
+    {
+      "id": "ja-conversation-mt-002275",
+      "authored_hash": "5343e7358e59a1b587463068eaf71e83fa58514b6d83a08c69bdd0027ff8724d",
+      "topic": "歌の合間の手拍子を曲の裏口からの参加に見立てる",
+      "purpose": "修正相談にせず本人の参加の仕方の可笑しさを受ける",
+      "style": "短いくだけた軽口",
+      "relationship": "家で音楽に合わせた出来事を話す本人と相手",
+      "structure": "合間を狙う動作→気づき→裏口の参加という自分への笑い",
+      "difficulty_basis": "見立てと修正不要の意向は明示され18。音楽理論を判断せず短く応じる。",
+      "author_self_check": "手拍子/裏拍/手をたた等で全source/outside候補検索。無音の心内拍手RS664とは実際に歌の合間で鳴らす参加の見立てで異なる。裏拍という技術的判定は公開から不要なのでタグや条件でも断定しない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e990da030b790ae57ea049b3c15dce7ad422fb792c09be452b16ca82b9a2d623",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

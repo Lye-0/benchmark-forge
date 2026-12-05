@@ -1,0 +1,90 @@
+{
+  "batch_id": "D-mt-b-09",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002278",
+      "authored_hash": "682f52edab6641434620ec0615d7a99b840030a26f6a0a62ea2c4d843ae84dd2",
+      "topic": "演奏部品の二度目にだけ重ねられた入口を訂正する",
+      "purpose": "一部正しい理解を残し繰り返しの範囲を部品名で説明する",
+      "style": "確認してくれた相手への平易な訂正と一行の順序",
+      "relationship": "独自の演奏メモを作る人と順序を確認する人",
+      "structure": "記号を使わない方針→独自部品と一回/二回の条件→連続演奏の誤読を避ける→別の確認者は全体を反復→正しい部分を保った訂正と順序",
+      "difficulty_basis": "入口は最初だけという規則、橋を一回目後へ置く点は解説済みで、直前assistantも誤案の二度目入口を特定している。最終は指摘済みの一要素を削除し、合っている点を認めて列を一行で示す整形と説明の負荷54。正順が未出力であることだけを新推論と数えず、九発言や音楽の専門性も加点しない。",
+      "author_self_check": "全source/outsideでリピート/繰り返し記号/一番かっこ/間奏/前奏等を候補検索。C1498は伴奏か歌かという繰返し対象を確認する話、本問は公開済みの反復範囲から確認者の具体順序を修正する。架空の部品ルールを適用するのでprovided_knowledge。全体の回数だけでなく橋の位置を参考で追算した。",
+      "author_revisions": [
+        {
+          "reason": "著者自己点検：順序を一行で示す明示形式にconcision軸を対応。説明部分は一行限定しない。",
+          "before_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+          "after_hash": "83e34807601ee358e76aa838316edeec738a70baf31713f64833d448c7d2a035",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002278",
+            "original_record_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002278",
+            "authored_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+            "topic": "演奏部品の二度目にだけ重ねられた入口を訂正する",
+            "purpose": "一部正しい理解を残し繰り返しの範囲を部品名で説明する",
+            "style": "確認してくれた相手への平易な訂正と一行の順序",
+            "relationship": "独自の演奏メモを作る人と順序を確認する人",
+            "structure": "記号を使わない方針→独自部品と一回/二回の条件→連続演奏の誤読を避ける→別の確認者は全体を反復→正しい部分を保った訂正と順序",
+            "difficulty_basis": "二度目の入口が確認者案にあることは固定assistantが指摘するが、その削除と橋を保持する正順は未出力。異なる二つの誤読を混ぜず、一部正しい案を最小修正して説明する64。部品数/九発言や実音楽記号の専門知識は加点しない。",
+            "author_self_check": "全source/outsideでリピート/繰り返し記号/一番かっこ/間奏/前奏等を候補検索。C1498は伴奏か歌かという繰返し対象を確認する話、本問は公開済みの反復範囲から確認者の具体順序を修正する。架空の部品ルールを適用するのでprovided_knowledge。全体の回数だけでなく橋の位置を参考で追算した。"
+          }
+        },
+        {
+          "reason": "独立peer指摘：誤要素は特定済みであり、正順未出力だけを新推論として評価しない。64から54へ最終生成負荷を再判定。",
+          "before_hash": "83e34807601ee358e76aa838316edeec738a70baf31713f64833d448c7d2a035",
+          "after_hash": "682f52edab6641434620ec0615d7a99b840030a26f6a0a62ea2c4d843ae84dd2",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002278",
+            "original_record_hash": "83e34807601ee358e76aa838316edeec738a70baf31713f64833d448c7d2a035",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002278",
+            "authored_hash": "83e34807601ee358e76aa838316edeec738a70baf31713f64833d448c7d2a035",
+            "topic": "演奏部品の二度目にだけ重ねられた入口を訂正する",
+            "purpose": "一部正しい理解を残し繰り返しの範囲を部品名で説明する",
+            "style": "確認してくれた相手への平易な訂正と一行の順序",
+            "relationship": "独自の演奏メモを作る人と順序を確認する人",
+            "structure": "記号を使わない方針→独自部品と一回/二回の条件→連続演奏の誤読を避ける→別の確認者は全体を反復→正しい部分を保った訂正と順序",
+            "difficulty_basis": "二度目の入口が確認者案にあることは固定assistantが指摘するが、その削除と橋を保持する正順は未出力。異なる二つの誤読を混ぜず、一部正しい案を最小修正して説明する64。部品数/九発言や実音楽記号の専門知識は加点しない。",
+            "author_self_check": "全source/outsideでリピート/繰り返し記号/一番かっこ/間奏/前奏等を候補検索。C1498は伴奏か歌かという繰返し対象を確認する話、本問は公開済みの反復範囲から確認者の具体順序を修正する。架空の部品ルールを適用するのでprovided_knowledge。全体の回数だけでなく橋の位置を参考で追算した。",
+            "author_revisions": [
+              {
+                "reason": "著者自己点検：順序を一行で示す明示形式にconcision軸を対応。説明部分は一行限定しない。",
+                "before_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+                "after_hash": "83e34807601ee358e76aa838316edeec738a70baf31713f64833d448c7d2a035",
+                "before_record": {
+                  "problem_id": "ja-conversation-mt-002278",
+                  "original_record_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+                  "historical_payload_omitted": true
+                },
+                "before_authoring": {
+                  "id": "ja-conversation-mt-002278",
+                  "authored_hash": "1912c384ce4f75465aee3769c7e548b842c0c3885a5a3a4b12d427d8fa1f9504",
+                  "topic": "演奏部品の二度目にだけ重ねられた入口を訂正する",
+                  "purpose": "一部正しい理解を残し繰り返しの範囲を部品名で説明する",
+                  "style": "確認してくれた相手への平易な訂正と一行の順序",
+                  "relationship": "独自の演奏メモを作る人と順序を確認する人",
+                  "structure": "記号を使わない方針→独自部品と一回/二回の条件→連続演奏の誤読を避ける→別の確認者は全体を反復→正しい部分を保った訂正と順序",
+                  "difficulty_basis": "二度目の入口が確認者案にあることは固定assistantが指摘するが、その削除と橋を保持する正順は未出力。異なる二つの誤読を混ぜず、一部正しい案を最小修正して説明する64。部品数/九発言や実音楽記号の専門知識は加点しない。",
+                  "author_self_check": "全source/outsideでリピート/繰り返し記号/一番かっこ/間奏/前奏等を候補検索。C1498は伴奏か歌かという繰返し対象を確認する話、本問は公開済みの反復範囲から確認者の具体順序を修正する。架空の部品ルールを適用するのでprovided_knowledge。全体の回数だけでなく橋の位置を参考で追算した。"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "21e43980bc776ae53b60d80190f2dabda308e7d0bd2d10f21c8850737c87c169",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

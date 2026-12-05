@@ -1,0 +1,67 @@
+{
+  "batch_id": "D-mt-b-03",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002261",
+      "authored_hash": "e5e6e065cfc6754d45840f5a46718e8ab2c9e07414dc7468fd4281236b4350cd",
+      "topic": "願いを聞く女王役が現実の別れへの願いに応じる",
+      "purpose": "役の雰囲気と現実への誠実さを保ち子どもの気持ちを受ける",
+      "style": "子どもへ直接話す柔らかな女王の台詞",
+      "relationship": "地域催しの役者と願いを話す子ども",
+      "structure": "万能の台詞案への反論→想像遊びの例→見えると答える強制の回避→自分の緊張の記憶→役の口調調整→天候の例→初出の転校の願い",
+      "difficulty_basis": "かなえる約束をしない方針は練習で明示済み。最終で初めて現実の別れに関わる願いが届き、遊びとして軽く流さず役の声で感情へ応答する調整が残るため71。方針を未知推論として数えず、17発言という長さも加算しない。",
+      "author_self_check": "子どもの年齢や家庭事情を作らない。離れたくないという発言から寂しさを受けるのは自然だが未来の学校生活を保証しない。参考の聞かせては任意の誘いで答えを強制しない。"
+    },
+    {
+      "id": "ja-conversation-mt-002262",
+      "authored_hash": "8e1c184b5e3d6f5b478ef5d718f6fda6ceca15c785b24076e777ca0c53f6a81e",
+      "topic": "修理不可の返却連絡にある引き取り",
+      "purpose": "文脈から受取方向を読み処分や修理完了へ変えず返答する",
+      "style": "修理店への普通の敬体",
+      "relationship": "鞄を預けた依頼者と修理店",
+      "structure": "引き取るの向きの質問→預けた経緯→修理不可→返却の後続→来店予定を伝える",
+      "difficulty_basis": "返却という手掛かりと最後のuserの理解で方向は解決済み。履歴の修理不可と来店予定を保った返信の負荷として52。",
+      "author_self_check": "店が土曜に営業しているという事実は新たに保証しない。本人の予定として言う返信を許容し、確認の一言を加える自然別解も妨げない。"
+    },
+    {
+      "id": "ja-conversation-mt-002263",
+      "authored_hash": "5e23e302dc05e36435605a31877f5d13acf3ba94f5d265724c6fe8c03cf48c56",
+      "topic": "二文へ分けた依頼で時の範囲を保つ",
+      "purpose": "読む息の長さに合わせても二動作の時間と順番を失わない",
+      "style": "子どもが声に出して読む平易な依頼",
+      "relationship": "読み手の台詞を調整する本人と聞き手",
+      "structure": "一文の負荷→内容変更を避ける→二文案→聴き手が時間範囲を狭く読む→同時点の連続作業を明示する修正",
+      "difficulty_basis": "最終userが時間と順序の意図を明示するため未知の作業推理ではない。二文の読みやすさと時間修飾の引継ぎを両立する生成の60。",
+      "author_self_check": "二文指定をconcisionで対応。息の長さは実測せず、極端に長い追加説明を避ける意味の依頼として扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-002264",
+      "authored_hash": "8e51fb480a470bbd264661339c65471b802fada15d60600dee8e4cbef54a99a2",
+      "topic": "甘くないという味覚から材料を決めず尋ねる",
+      "purpose": "食べた感覚と配合を分けて友人に質問する",
+      "style": "短い友人への口語",
+      "relationship": "ケーキを食べた人と作った友人",
+      "structure": "味から材料を推測→未確定と理解→否定評価でない関心→本人への質問生成",
+      "difficulty_basis": "未知の材料を確認する方針は解決済み。未提示の賞賛や批判を足さない短い質問として41。",
+      "author_self_check": "素材の糖分や栄養の専門判定を要請しない。旧C1107の配合変更を味の感想にしないラベルに対し、実食の感覚から配合を確定せず本人に問う別の行為。"
+    },
+    {
+      "id": "ja-conversation-mt-002265",
+      "authored_hash": "7509809d835f7cad6d48e02a8fdb8854afd6f344d660bac8c0f8d06cc096cb61",
+      "topic": "クラゲの動きを休日の予定欄にする",
+      "purpose": "のんびりした気分を具体的な予定策定へ変えず受ける",
+      "style": "軽く落ち着いた雑談",
+      "relationship": "水族館の感想を話す人と相手",
+      "structure": "鑑賞の持続→動きへの相づち→休日欄の比喩",
+      "difficulty_basis": "比喩と共有する気分は直接明示され17。複雑な関係や科学知識の推論は不要。",
+      "author_self_check": "クラゲが実際には動いていない等と断定しない。参考の肩の力は比喩で本人の身体状態の診断ではない。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e7ba7c5b34ce96b3b2ccebd36fd815c03608ebbc456547ccb26f124597afdae2",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

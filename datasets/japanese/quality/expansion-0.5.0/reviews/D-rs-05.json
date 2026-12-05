@@ -1,0 +1,93 @@
+{
+  "batch_id": "D-rs-05",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public records, options, scores/reasons and current metadata independently read; uncalibrated judgments.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000768",
+      "reviewed_hash": "ecd58a4711579103e7189be9509e0fdb06853917cb81dd9b1c49e20bc2b00704",
+      "judgment": "accept",
+      "basis": "全公開入力・四候補・全配点理由・current metaを独立全文実読。Bの平易反映とCの道草比喩がともに自然、意図した手紙本文と迷う声の同時入力を保つ。Aは一人を友人との共同作業へ変え、Dは記録を省略へ反転し.25。書き直しや技術対策を必須とせず34を支持。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-rs-000769",
+      "reviewed_hash": "7bd532d6356db5e157722b35083e0691eb0a5dfe4d1e34c00548316608733094",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力/四候補/全得点理由/current metaを独立全文再読。Bは実費・使用場所・見学者を全て満たす1、Cは唯一案という誤解を含む一方全員無料の実用価値.5、A/Dは用途条件違反.25を支持。直接示された条件と実際の候補距離を踏まえる52の新根拠を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000769",
+          "reviewed_hash": "76579f7cd2ae3efe007b1afa0e7dba6900c5930114df7f0e9598b403fd8d9924",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metaを独立全文実読。実費/会場使用/見学者を適用するBは1。A/Dの名目だけの例外適用は.25。Cは例外を消し唯一案とする誤りがあるが、提案する全員無料案自体が施設規則を守るという独立した価値を.5で認める。provided分類適切。複数条件の適用は必要だがBが規則の主要条件をそのまま満たし、他案は名称変更や全否定に寄るため近接する高負荷の競合は少ない。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "三条件の適用は必要だが、正答は公開規則をそのまま適用し誤答は名目のみ/原則だけへの寄り。",
+              "proposed_value": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000770",
+      "reviewed_hash": "5a0d8e524f1194c6ba05deff58e875e3084d4fd4a8abe1f94a2e578bdb5d3d9a",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力/四候補/全得点理由/current metaを独立全文再読。A/Cは受諾を立替え/割勘へ変更する中心目的の不足.25へ是正、現説明も礼の有無と区別。Bの受諾1とDの範囲拡張.25を確認。支払いと受諾意向の明示支援に対応した32を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000770",
+          "reviewed_hash": "40cac9240b7889dc4a4c6ff96be89043d622705c0c214aabe6860c25912ec645",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metaを独立全文実読。財布/伝票/誘った私が/ここは出させての複数公開手掛かりで支払いの申し出は明瞭、本人も今回は甘えると明示している。B受諾は自然、D第三者への拡張.25も妥当。一方Aは奢りを立替えへ、Cは受諾を割勘へ変え、ありがとうという周辺の礼だけでは今回の中心目的を半分果たしたとは言えない。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.a / evaluation.option_scores.c",
+              "issue": "礼という周辺の適切さだけで、今回奢ってもらう受諾という中心目的の変更を.5へ引き上げない。",
+              "proposed_value": {
+                "a": 0.25,
+                "c": 0.25
+              }
+            },
+            {
+              "field": "target_difficulty",
+              "issue": "省略はあるが支払うという発話も添えられ、本人の選択が明示済み。",
+              "proposed_value": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000771",
+      "reviewed_hash": "685899b8783d30270f815005cf985858f5267887b33e246635b5fd66c6e253cb",
+      "judgment": "accept",
+      "basis": "修正版の全公開入力/四候補/全得点理由/current metaを独立全文再読。A機会の消失/C誘われた価値という自然な受け止めの多様性を1で保持。Bの決定創作.25、Dの未返信と原因の反転0を支持。本人の併存感情の明示と遠い誤答に即した36の根拠を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000771",
+          "reviewed_hash": "5dcb5980b1cf27079c87d830bd8ae03137b458779ec57b350b5dd5320114421b",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metaを独立全文実読。参加意向と誘われること/選択機会の価値を区別するA/Cはいずれも自然。Cの穏当な可能性を非明示として排除しない。B決定創作.25、Dは未返信なのに自分の辞退による中止とする複数の事実反転0を支持。本人が矛盾に見える感情を明示しており誤答との差も明確。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "感情の併存は自然だが、競合候補は決定創作や原因反転という明確な差。",
+              "proposed_value": 36
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "d659590f0d0603ea6e75a1962a0054100a08193a1be7905a3864211ac6ba1fad",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

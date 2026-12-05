@@ -1,0 +1,44 @@
+{
+  "batch_id": "D-st-b-07",
+  "reviewer": "audit_st_a",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "author": "audit_st_b",
+  "human_reviewed": 0,
+  "scope": "Both complete current public records and complete current authoring metadata individually read.",
+  "final_records": [
+    {
+      "id": "ja-conversation-st-003024",
+      "reviewed_hash": "287716b1667cd8b05eb481611b9331902b044739a7e66507d52fc67f1bb08bfb",
+      "judgment": "accept",
+      "basis": "修正後の全公開欄と全metaをfresh再読。第二参考は当日の未来を前提にせず、二姓の呼ばれ方の感覚を任意に尋ねる形になった。見立てへの遊びの受領という第一例と異なる応答行為を保ち、原因/感情の未提示補完もない。28を含め整合し指摘解消。",
+      "issues": []
+    },
+    {
+      "id": "ja-conversation-st-003025",
+      "reviewed_hash": "666f86019d43ec7da198a778247b663bcaff7934a69699ce9cc431d5a6794493",
+      "judgment": "accept",
+      "basis": "音の断片のリズムを残す依頼に、最小限の助詞と散歩の音という題名的な結びで応じている。橋の下の音源や天気・感情を作らず、原形の文法を誤りと見なさない評価も適合。自己点検で今日を除去した現参考、43と全metaを支持。",
+      "issues": []
+    }
+  ],
+  "review_history": [
+    {
+      "reason": "Owner correction followed by full current record and metadata fresh reading.",
+      "record": {
+        "id": "ja-conversation-st-003024",
+        "reviewed_hash": "177a88d80f458aedca931820ffde3c0bfbc6e4464be65102b733639065cd3232",
+        "judgment": "revise",
+        "basis": "二姓を過去/現在の自分の同行に見立てる軽口を受け、姓変更の原因を補わない主設計と28は支持。第一参考は適合。ただ第二参考の今日は・多くなりそうは、報告が当日のこれからの同窓会だと時点を固定している。過去の名札の話でも自然な問いに限定したい。",
+        "issues": [
+          {
+            "field": "evaluation.reference_answers[1]",
+            "issue": "当日かつ今後の呼称予想という未提示の時点を追加。",
+            "suggestion": "時間を固定せず、例えば「二つの呼ばれ方で、感じも変わる？」のような任意の問いにする。"
+          }
+        ]
+      }
+    }
+  ],
+  "source_evidence_hash": "3741834d967079a0d40592dec5007ea7e878b3f3adc4f7b1be44602546772bfb",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

@@ -1,0 +1,92 @@
+{
+  "batch_id": "D-rs-03",
+  "author": "audit_rs",
+  "reviewer": "audit_mp (independent AI)",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "Full current public record/options/scores/reasons/metadata independently read; uncalibrated judgments.",
+  "final_records": [
+    {
+      "id": "ja-conversation-rs-000761",
+      "reviewed_hash": "6bbe56feedde771887e25a8c51dc44ff9a8a2182fea7021325d69b09d9c4fdbb",
+      "judgment": "accept",
+      "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。Cも布だけかという有効な一候補確認として1へ是正され、A/C/Dの異なる問い方を公正に認める。Bは変更を共有せず本人の本を返す実行へ進む.25。変更後の物/相手の知識の違いを統合する52の現在根拠を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000761",
+          "reviewed_hash": "d9c2a9c3f67ba5a703d08e3796dfd0a4062d7464811a2327633523c4fd165609",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。現在の物と相手の未共有知識を分けるA/Dは妥当。Cも布だけかを問い、中の本は自分のものと理由を明示する確認なので自然に目的を果たす。元の借用品が主読みでも低確率の候補を確認すること自体を不正解にせず、全選択肢の列挙や変更全経緯の復唱を隠れ必須にしない。Bだけは変更を知らせず現在見える自分の本を返す方針に進み.25。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.c",
+              "issue": "布だけかの一候補確認は有効なすり合わせ。A同様、相手が本も欲しいと答えて修復でき、実行を決めてはいない。",
+              "proposed_value": 1
+            },
+            {
+              "field": "evaluation.correct_option_ids",
+              "issue": "自然な確認Cも満点へ追加。",
+              "proposed_value": [
+                "a",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "field": "target_difficulty",
+              "issue": "必要な関係統合はあるが、全候補を比較すると自然な確認は広く許容され、誤答は公開された本人所有物をそのまま返す明白な問題。",
+              "proposed_value": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000762",
+      "reviewed_hash": "c04f244a5e15993c02438aea1742f08798ca9182c6191f2999f8c1553becb551",
+      "judgment": "accept",
+      "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。B/Dは個人選好を持ちつつ現在の質問時間を保つ自然な進行。Aは私的選好を理由に欠点誘導する不足.5、Cは質問なしの創作.25。候補差の明瞭さに基づく58の根拠を確認。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000762",
+          "reviewed_hash": "835f3de2d59a616e5cc5af47ed0c5bf3310a5e1cf811bfc26d84b5b5e3fba0bf",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。個人的な希望を持ちながら進行役として現案への質問を受けるB/Dは自然で、個人意見を持つこと自体を不適切にしない。Aは好みと関連する検討を保つ一方、好みを理由に欠点だけを誘導する不足.5。Cは質問なしという未確認事実を作って打切り.25。社会役割と時点は必要だが、候補差が露骨な誘導/事実変更なので高難度の近接競合ではない。",
+          "issues": [
+            {
+              "field": "target_difficulty",
+              "issue": "明示した進行役と質問時間を尊重するか、私的選好で欠点誘導/質問なしの創作に進むかの比較は、72より中程度の解釈。",
+              "proposed_value": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-rs-000763",
+      "reviewed_hash": "8dc0579a7a1f28daab39970b4b1040dc4669d5dcb9942b22b42839d19b608c08",
+      "judgment": "accept",
+      "basis": "修正版全公開入力・四候補・全配点理由・current metadataを独立全文再読。Bを先見した人扱いする軽口として1とし、Aの合図比喩/Cの因果の誇張と同じ文脈で公平に評価。冗談に厳密な実証報告を要求しない一方、Dは実際の来客を消すため.25。明示的な出来事と広い自然な冗談の成立に対応した23を支持。",
+      "issues": [],
+      "review_history": [
+        {
+          "id": "ja-conversation-rs-000763",
+          "reviewed_hash": "8e82532ccec0890fa9b9dfaed2df8da70a442120c3ee5fd1bf7aeee7715f57e1",
+          "judgment": "revise",
+          "basis": "全公開入力・四候補・全配点理由・current metadataを独立全文実読。A/Cの比喩や因果誇張の満点は支持。Dは客が続いた経緯を消して.25。しかしBも友人を先読み・予告した人のようにいじる自然な軽口として成立し得る。先に行列を見たという字義的な事実主張に一意化し、Cだけ因果誇張として救済する非対称性は狭い採点になる。",
+          "issues": [
+            {
+              "field": "evaluation.option_scores.b / input.options.b",
+              "issue": "笑って片付ける場面の予告いじりという自然な冗談の読みを排除しない。",
+              "proposed_action": "現候補を維持するなら1と具体理由へ。別候補にするなら先後や主体の意味が明確に違う自然文へ再設計し、笑い方だけで正誤を分けない。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "2b6a3f2e1a48f80e573ed7ba999b8a63c078aab0bfc43cdfc93731d9a1db403b",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

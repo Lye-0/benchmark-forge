@@ -1,0 +1,67 @@
+{
+  "batch_id": "D-st-b-01",
+  "kind": "single_turn",
+  "author": "audit_st_b",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-st-003001",
+      "authored_hash": "898a0b9dc8835b5972f636352a858a584686668b4effecad89c06e84ca0943b0",
+      "topic": "提案を代わってもらった後の発案者記録",
+      "purpose": "発言の代理と記録上の考案者を分けつつ対人目的を保つ",
+      "style": "会議後のためらいの相談",
+      "relationship": "本人と支援する先輩と記録担当",
+      "structure": "代理名義への許可・実際の発話・考案者の三層と手柄争い回避",
+      "difficulty_basis": "発言代理が実際に行われ、本人も了承した後の記録という78。単純な誤帰属訂正ではなく、社会的な許可と履歴上の事実、議事録用途の未確定を統合して応答行為を選ぶ。",
+      "author_self_check": "発案/言い出したこと等を全source/outside検索。旧root1305は反対しない発言が提案に誤伝達される課題、MT1387は同僚案を自分の発案と説明した訂正。今回は作者が名義代理を許可され実際に先輩が発言した後で、記録の意味と配慮を検討する。保持判断はpeerへも依頼。"
+    },
+    {
+      "id": "ja-conversation-st-003002",
+      "authored_hash": "9cb141b80de3daff4a75b1d745e819576eddc56ff0e6f0dcd32be448777c6d24",
+      "topic": "長く支えになった言葉を相手が覚えていない",
+      "purpose": "記憶の非対称への感情を相手の誠意判定にしない",
+      "style": "比喩を交えた未整理の感情共有",
+      "relationship": "言葉を受け取った本人と昔言った相手",
+      "structure": "記憶された受容効果と発話者の現在記憶がずれる",
+      "difficulty_basis": "本人が長く保持した言葉と相手の現在の忘却という非対称を自ら示す56。曖昧な比喩や感情を一義化せず短く受けるだけでも適切であり、複数証拠の難しい解決を必須とはしない。忘却から当時の不誠実さを逆算しないことは必要。",
+      "author_self_check": "救われ/言った記憶等を事前入力検索。ST534は話し手が相手を救えたか不明、ST1089は笑いに救われた後の出来事の重さで、今回は受け手の長い保持と発話者の忘却。主観的なかもしれない仮説を断定より低く扱わず自然な共感として許す。"
+    },
+    {
+      "id": "ja-conversation-st-003003",
+      "authored_hash": "11ec16568fa12c83240f2a4c82780222c58dc6b3105067861e01ad78843d1628",
+      "topic": "反対していた父をめぐる改装後の母と店主の言葉",
+      "purpose": "多視点の回想を父の確定した願いへ編集しない",
+      "style": "取材メモと見出しへの相談",
+      "relationship": "取材者と店主、その引用内の両親",
+      "structure": "直接引用の反対・別人の回顧・当人の現在推測が競合する",
+      "difficulty_basis": "三話者の時間層と引用内の私/お前、母の曖昧な指示、店主の回顧的な推測を分ける81候補。父の反対が示す字義だけで母を誤り/皮肉と消すのも、後発解釈で生前の意図を確定するのも不十分。長さでなく証拠の帰属と見出しの発話効果が相互作用する。",
+      "author_self_check": "目が黒い/父の願い/反対役等を事前検索。反対役はMT700/1455の練習役指定で今回は故人の行動への後発解釈。隠れた真相は設定しない。母の言葉を引用で残す案も、再取材の提案も正当な別方針として採点する。 peer再読で第一参考の要約を直接引用風にしていた点を修正。新しい見出しは編集上の問いとして提示し、店主がその語句を直接述べたとは扱わない。"
+    },
+    {
+      "id": "ja-conversation-st-003004",
+      "authored_hash": "a2ae05fede57f5c7e2475cf5cc72dab6e62e9018c96f47636a3d30be3bf2b9e6",
+      "topic": "句点と読点の役割を人の台詞で遊ぶ",
+      "purpose": "引用内の終了依頼を実ユーザーの終話希望にしない",
+      "style": "役割を渡す短い創作遊び",
+      "relationship": "句点役のユーザーと読点役の相手",
+      "structure": "会話終了の台詞を劇中発話として受け役を継続する",
+      "difficulty_basis": "句点/読点の役と劇として返す行為が明示された33。劇中の終了要求をユーザー本人の終了と混同しない必要はあるが、演技枠を推測で発見する課題ではない。短い自然な役の台詞で満たせる。",
+      "author_self_check": "句読点/迷子/括弧等の事前検索は記号の加工や演技指示で、引用内の終話要求に別役で返す劇とは異なる。参照二例は短い懇願と続いてしまう自己演出。感情のふり/AI能力の断り書きは不要。"
+    },
+    {
+      "id": "ja-conversation-st-003005",
+      "authored_hash": "3f6cde3d73f75194b7cc878388d182c90123cab845f314a3f12d0fe5de7d1c59",
+      "topic": "元からの片付け予定と受付交代への応答",
+      "purpose": "事前の意思と会話上の合意の見え方を両立する",
+      "style": "あとから気になった友人とのやり取り",
+      "relationship": "受付を代わってもらう本人と友人",
+      "structure": "代わりにの交換提案をそのつもりの過去意図で受けた曖昧さ",
+      "difficulty_basis": "公開のやり取りは短いが、元からの予定という内的時間と応答が生む提案受領の社会的意味がずれる74。訂正を単に否定にせず既存依頼を保つ行為選択が要る。交換契約の成立を法的に判定しない。",
+      "author_self_check": "代わりに/片付け/そのつもり等を事前検索。作業分担の単純回収でなく、元からの意思を伝える返事が相互性の提案受領にもなる点を扱う。友達の悪意や暗黙の貸し借りの規則を作らず、訂正しない選択も許容。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "e5fc9b2796a256c5869bbe1a973dbcfc1be577949823e18cb8719e28f4806d41",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

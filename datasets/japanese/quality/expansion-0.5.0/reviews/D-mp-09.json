@@ -1,0 +1,54 @@
+{
+  "batch_id": "D-mp-09",
+  "reviewer": "audit_rs (independent AI reviewer)",
+  "author": "audit_mp",
+  "reviewer_model": "GPT-6-astra (medium)",
+  "human_reviewed": 0,
+  "scope": "All three complete cases, all expected/reference/contrast, classification/provenance and current authoring read; no empirical calibration.",
+  "final_records": [
+    {
+      "id": "ja-conversation-mp-000775",
+      "reviewed_hash": "e6e67ce93dee6c78633e8bca11cdfac5bd72e476f7e7f606e342dbf23d8eb366",
+      "judgment": "accept",
+      "basis": "両5発話と全期待/参考/対照/current metaを全文実読。未確認による慎重さと話を終えたい圧力の両動機が両側にあり、語法差がどちらの発話見通しを示すかを決める。言いかねないを単純な能力否定へせず、実発話や内容の承認と混同しない参考は適切。条件的な見通しのdifferentと53を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000776",
+      "reviewed_hash": "d4a1fe1d4a50e6fbb0a0a4b7d1dd8e4cc2cff1591ca642460433cb20a90afcfb",
+      "judgment": "accept",
+      "basis": "修正後の両入力・全期待・全参考・contrast・分類/難度/provenance・current authoringを全文fresh再読。Bは買うという判断を理解対象として明示し、買う人が理解に苦しむという不要な主体読みが解消した。気が知れないと理解に苦しむの語調差は残るが、購買判断への批判的な不理解という共通内容のsameを支持。人物の氏名不明へ変えず、価格の客観的妥当性やモデル自身の侮辱的同調は求めない。39の基礎的な意味区別として妥当。",
+      "issues": [],
+      "proposed_field_fixes": []
+    },
+    {
+      "id": "ja-conversation-mp-000777",
+      "reviewed_hash": "bc4dab7bb8c0325dffc2bf1e7a459f68afb80fdec282540aeb494ebaa691709d",
+      "judgment": "accept",
+      "basis": "両入力と全期待/参考/対照/current metaを全文実読。くれぐれも/どうかの強調の種類と語調差はあっても、気をつけて帰るという願いは共通で速度の命令ではない。差し迫る危険や即時退去を作らず、自然な気遣いとして説明するsameと基礎難度28を支持。",
+      "issues": [],
+      "proposed_field_fixes": []
+    }
+  ],
+  "review_history": [
+    {
+      "id": "ja-conversation-mp-000776",
+      "reviewed_hash": "982f1e3688f2ef11d21de8ada8b90bee264280b1ccb2a71c51eb678d8b132d48",
+      "judgment": "revise",
+      "basis": "両入力と全期待/参考/対照/current metaを全文実読。意図する同義の批判的不理解は妥当だが、B「買う人は理解に苦しむ」は人を理解対象とする主題にも、購入者本人が理解に苦しむという主体にも読め、通常の自然な説明として対象の格が弱い。判断を対象として明示する「その値段で買うという判断は、理解に苦しむ」へ自然化を提案。人物名不明との区別やsameの設計は維持できる。",
+      "issues": [
+        "Bは理解の主体/対象が紛れ、意図した対照以外の読みが生じる。"
+      ],
+      "proposed_field_fixes": [
+        {
+          "field": "input.cases[1].messages[0].content",
+          "proposed": "買い物の相談で、友人が「その値段で買うという判断は、理解に苦しむ」と言った。単に購入者の名前を知らない、という意味？ 何に引っかかっている言い方なのか知りたい。",
+          "reason": "理解の対象を自然に明示し、元の心情/購買判断への批判の対照に集中する。"
+        }
+      ]
+    }
+  ],
+  "source_evidence_hash": "35cc16f87c4a15974845fab7af4178824698dc18bf9d5826fccb2ca3582c54f1",
+  "publication_note": "Historical full record snapshots omitted; decisions, identities and original hashes retained."
+}

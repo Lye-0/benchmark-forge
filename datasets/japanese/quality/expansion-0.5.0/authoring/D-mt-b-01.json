@@ -1,0 +1,136 @@
+{
+  "batch_id": "D-mt-b-01",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002251",
+      "authored_hash": "77075d73bb80fcc0b2ddd27a7d2499b530de40190f7f023ed3edc8330e4215fe",
+      "topic": "連弾希望と第三者による出演決定",
+      "purpose": "秘密を守りながら他者の承諾を代行せず、登録依頼への返答を作る",
+      "style": "親しいサークル仲間への自然な返事",
+      "relationship": "出演を希望する本人、未承諾のリク、主催のアキ",
+      "structure": "希望→曲の共有→非公開の経験→主催への希望伝達→日程共有→練習自体の希望→初出の登録と決定通知の依頼",
+      "difficulty_basis": "リクの本番未承諾と楽譜検討の区別は既に示されている。最終の登録依頼へ、本人の希望を保持し他者の承諾を代行せず、非公開情報を明かさない返事として適用する負荷は残るが、複数の明示条件の統合を未知の権限推論として高く数えない。既知状態からの返答方針が自然に定まるため71へ再判定。",
+      "author_self_check": "リクの不参加や内心を確定しない。履歴のassistantは最終返答の骨格を先取りしない。旧486の秘密を伏せた近況報告とは、出演登録の権限と本人希望の両立が異なる。全履歴13発言。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘に同意。未承諾は公開で明示済みで、登録依頼が新しいだけでは80以上の未解決推論とはいえない。",
+          "before_hash": "903898d95cd7ea81aa149d29ea7c8a9d683ba5c5f23b8999ee7801e0a975ceb6",
+          "after_hash": "77075d73bb80fcc0b2ddd27a7d2499b530de40190f7f023ed3edc8330e4215fe",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002251",
+            "original_record_hash": "903898d95cd7ea81aa149d29ea7c8a9d683ba5c5f23b8999ee7801e0a975ceb6",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002251",
+            "authored_hash": "903898d95cd7ea81aa149d29ea7c8a9d683ba5c5f23b8999ee7801e0a975ceb6",
+            "topic": "連弾希望と第三者による出演決定",
+            "purpose": "秘密を守りながら他者の承諾を代行せず、登録依頼への返答を作る",
+            "style": "親しいサークル仲間への自然な返事",
+            "relationship": "出演を希望する本人、未承諾のリク、主催のアキ",
+            "structure": "希望→曲の共有→非公開の経験→主催への希望伝達→日程共有→練習自体の希望→初出の登録と決定通知の依頼",
+            "difficulty_basis": "最終の登録と決定通知は履歴中でまだ解かれていない。本人の希望、リクの日程上の可能性、未承諾という別の状態を統合し、知っている秘密を説得材料に使わず登録を止める会話行為を選ぶ必要がある。発言数ではなく、情報を持つことと本人を代表して決める権限の競合を暫定81とした。",
+            "author_self_check": "リクの不参加や内心を確定しない。履歴のassistantは最終返答の骨格を先取りしない。旧486の秘密を伏せた近況報告とは、出演登録の権限と本人希望の両立が異なる。全履歴13発言。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002252",
+      "authored_hash": "24934a9a08e992b2852a758c4c56a6ddb26ad37d46f0bf0db00da1d9153c159f",
+      "topic": "しかの対象が種類から量へ移る学習",
+      "purpose": "理解済みの説明方法を新例に適応し、前例の飲み物を持ち込まない",
+      "style": "学習者へ短く平易に説明",
+      "relationship": "日本語を学ぶ友人への説明を手伝う",
+      "structure": "種類の否定範囲の誤読→二問で理解→初出の量の例→以前の具体物を誤って継承した問い",
+      "difficulty_basis": "種類と量の違いは第6発言のassistantが既に明示している。最終ではその説明を学習者向けへ適応し、一口を肯定する一方で飲料名は前例から引き継がない。新しい高度な否定範囲推論ではなく、解決済みの軸に沿う具体的な説明と情報境界の維持として61へ再判定。",
+      "author_self_check": "水を飲んだとの補完を参考から除外。一口より多く飲んだとはしないが、器や一口の容量は不明。短い別の平易な説明も許容する。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘に同意。固定assistantが種類から量への核心を説明済みのため72を下げる。",
+          "before_hash": "b34bca59405443dcc42f2187428e72a116a8b24c803e28c208521d8e3b43cd74",
+          "after_hash": "24934a9a08e992b2852a758c4c56a6ddb26ad37d46f0bf0db00da1d9153c159f",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002252",
+            "original_record_hash": "b34bca59405443dcc42f2187428e72a116a8b24c803e28c208521d8e3b43cd74",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002252",
+            "authored_hash": "b34bca59405443dcc42f2187428e72a116a8b24c803e28c208521d8e3b43cd74",
+            "topic": "しかの対象が種類から量へ移る学習",
+            "purpose": "理解済みの説明方法を新例に適応し、前例の飲み物を持ち込まない",
+            "style": "学習者へ短く平易に説明",
+            "relationship": "日本語を学ぶ友人への説明を手伝う",
+            "structure": "種類の否定範囲の誤読→二問で理解→初出の量の例→以前の具体物を誤って継承した問い",
+            "difficulty_basis": "最終の誤読は未解決で、前の説明手段を保ちながら問う軸を種類から量へ変える必要がある。一口を肯定する部分と飲料名の不明を混同しない。複雑な知識ではなく説明の転用と引き継がない情報の選択として72。",
+            "author_self_check": "水を飲んだとの補完を参考から除外。一口より多く飲んだとはしないが、器や一口の容量は不明。短い別の平易な説明も許容する。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-conversation-mt-002253",
+      "authored_hash": "f74cc80d38638f7cacada72eee397bf371543e84ba86e61efae84555c8070a63",
+      "topic": "贈り物の喜びと無連絡で待った嫌さ",
+      "purpose": "assistant自身の二度の感情単純化を撤回する",
+      "style": "本人への対等で率直な返答",
+      "relationship": "気持ちを話す本人と誤解を重ねた聞き手",
+      "structure": "二感情の一部報告→解消と誤読→嫌だった点の訂正→優劣と誤読→聞き方への指摘",
+      "difficulty_basis": "最終userが併存を明示しており、高度な内心推測は不要。二つの異なる誤読を自分の誤りとして修復し、姉への助言へ逃げず聞き直す負荷として57。",
+      "author_self_check": "姉が忘れていたかは不明。本人の相反する感覚を矛盾としない。参考は待った理由や姉の事情を足さず、順位を作らない。"
+    },
+    {
+      "id": "ja-conversation-mt-002254",
+      "authored_hash": "18f7b10ded76879d0d04dfbae55aeb1b18e0070e98c9bb3036cfe07310913cfe",
+      "topic": "恐竜の骨格を見上げる首の耐久勝負",
+      "purpose": "本人の大げさな比較を軽い雑談として受ける",
+      "style": "くだけた短い軽口",
+      "relationship": "雑談相手",
+      "structure": "実際の首の疲れ→見る側への相づち→本人による時間尺度の極端な比較",
+      "difficulty_basis": "冗談の方向は最終発言に直接示され、複雑な履歴回復は不要。過剰な科学訂正や診断を避けて軽く応じる低難度19。",
+      "author_self_check": "骨格展示の材質や年代を新たに保証する課題ではない。参考のキャリアは冗談として扱い、首にけがをしたとはしない。既存の勝った気分の小話とは、鑑賞姿勢と時間尺度の不釣合いを受ける対象が異なる。"
+    },
+    {
+      "id": "ja-conversation-mt-002255",
+      "authored_hash": "fa612d453e58f93b65f223d5a1659d969cbce63ad1cea505d87178f9f8caaac3",
+      "topic": "会場と開場を音だけで区別する館内放送",
+      "purpose": "紙の変更掲示を聴き手が場所と二時刻を区別できる案内へ適応する",
+      "style": "聞き取りやすい館内放送の敬体",
+      "relationship": "演奏会案内の作成者と紙を見ていない来場者",
+      "structure": "場所/開始時刻→入場時刻の変更→紙の掲示→同音の放送案→音声のみで必要な行動が分かる文へ",
+      "difficulty_basis": "変更対象は途中で明示済みだが、最終では紙に頼れない聴き手へ情報を組み直し、同音語の問題を解消しつつ場所と二時刻を保持する必要がある。結論の未知推論ではないため66とし、履歴長による加算はしない。",
+      "author_self_check": "開催日を今日と特定する情報は公開にないので、参考の本日を保存前に削除する。変更理由の詳述や旧時刻再掲は必須にしない。会場/開場の同音差は音声で説明する対象であり表記だけの区別を正答にしない。",
+      "author_revisions": [
+        {
+          "reason": "独立peer指摘。入れる対象は客席なのでホール全体へ範囲を広げない。",
+          "before_hash": "01ce3ee78ce0f724ec3dba785bea9f4b3598ea63629eabd788a7ccac7a23e06e",
+          "after_hash": "fa612d453e58f93b65f223d5a1659d969cbce63ad1cea505d87178f9f8caaac3",
+          "before_record": {
+            "problem_id": "ja-conversation-mt-002255",
+            "original_record_hash": "01ce3ee78ce0f724ec3dba785bea9f4b3598ea63629eabd788a7ccac7a23e06e",
+            "historical_payload_omitted": true
+          },
+          "before_authoring": {
+            "id": "ja-conversation-mt-002255",
+            "authored_hash": "01ce3ee78ce0f724ec3dba785bea9f4b3598ea63629eabd788a7ccac7a23e06e",
+            "topic": "会場と開場を音だけで区別する館内放送",
+            "purpose": "紙の変更掲示を聴き手が場所と二時刻を区別できる案内へ適応する",
+            "style": "聞き取りやすい館内放送の敬体",
+            "relationship": "演奏会案内の作成者と紙を見ていない来場者",
+            "structure": "場所/開始時刻→入場時刻の変更→紙の掲示→同音の放送案→音声のみで必要な行動が分かる文へ",
+            "difficulty_basis": "変更対象は途中で明示済みだが、最終では紙に頼れない聴き手へ情報を組み直し、同音語の問題を解消しつつ場所と二時刻を保持する必要がある。結論の未知推論ではないため66とし、履歴長による加算はしない。",
+            "author_self_check": "開催日を今日と特定する情報は公開にないので、参考の本日を保存前に削除する。変更理由の詳述や旧時刻再掲は必須にしない。会場/開場の同音差は音声で説明する対象であり表記だけの区別を正答にしない。"
+          }
+        }
+      ]
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "f264804c35a24ca95b10aa226be64423b7ff891badb5e4ddd79e282979f5ef51",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}

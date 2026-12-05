@@ -1,0 +1,45 @@
+{
+  "batch_id": "D-mt-b-04",
+  "kind": "multi_turn",
+  "author": "infra_10k MTauthor",
+  "model": "GPT-6-astra (medium)",
+  "meaning_authoring": "Individual explicit inputs/references/criteria; this helper only serializes and validates",
+  "records": [
+    {
+      "id": "ja-conversation-mt-002266",
+      "authored_hash": "0e1da3ca2c086e8f493545a38958b3e3a119a39e155d656b888de6d2755fa72d",
+      "topic": "作品ごとの支持と一人の全作品支持の違い",
+      "purpose": "ペアごとの共通点を一人による全体支持へ強める誤推論を説明する",
+      "style": "名前を使った具体的な学習説明",
+      "relationship": "日本語の量化範囲を練習する本人と説明役",
+      "structure": "二文の読みの比較→曖昧さを固定→未発言と嫌いを分離→説明手段の選択→初出の循環した支持一覧と二人組からの推論",
+      "difficulty_basis": "二文の定義は既知だが、最新の一覧に対し絵ごとの支持と二人組の共通性の両方を認めた上で、一人を固定する全作品支持への飛躍だけを退ける適用が残る。発言の不在を好悪の否定に変えず具体名で説明する74。三人という人数自体で高帯化しない。",
+      "author_self_check": "アサ/キヨは川、キヨ/スズは月、アサ/スズは森が共通。一人が全三枚へ好きと発言してはいない。本人の観察を丸ごと否定しない。特殊な読みの合意と全一覧の問題設定を適用するためprovided_knowledge。"
+    },
+    {
+      "id": "ja-conversation-mt-002267",
+      "authored_hash": "a08707feaa6eb04664b58c467522b58f68f3a0a3587e9ec62ecd9cc27334e455",
+      "topic": "生放送と録音された生の声",
+      "purpose": "語の時間的意味を別の慣用的な結び付きへ過剰適用しない説明",
+      "style": "日本語学習者への平易な説明",
+      "relationship": "番組の表現を一緒に考える友人",
+      "structure": "同時放送の語義→録音インタビューへの誤適用→本人の声と編集の別→その場の生の意味を説明",
+      "difficulty_basis": "録音/本人の声/編集未知は最後までに明示済み。生の声という表現に合わせて語義を選び、同時性も無編集も保証しない説明の54。",
+      "author_self_check": "番組の実在名や報道方針を使わない。録音が完全な直接体験の証明だと広げず、確認された本人発言として扱う。"
+    },
+    {
+      "id": "ja-conversation-mt-002268",
+      "authored_hash": "b7a9da47a506ed1c1984de63444a2ed0c76f128fe1836086458165e02368ec20",
+      "topic": "役柄の二枚目と二番目の写真",
+      "purpose": "学習した慣用的語義を離れ写真の順序への指示を訂正する",
+      "style": "友人への軽い言い直し",
+      "relationship": "同じ俳優の写真を見て話す友人同士",
+      "structure": "慣用的用法の確認→写真順への発言→友人の取り違え→ポーズの好みを伝え直す",
+      "difficulty_basis": "本人が意味を明示済みで38。以前の語義を引きずらず、人物評価ではなく写真のポーズへ対象を戻す生成。",
+      "author_self_check": "顔立ちや衣装を評価する文へ変えない。二枚目という表記を使うこと自体は禁じず、写真と分かる修飾で解消すればよい。"
+    }
+  ],
+  "human_reviewed": 0,
+  "source_evidence_hash": "4eb70b9b1b67a438cd905d0d1c6df8c8272318d8b25878a06d66a3bb7d3974ef",
+  "publication_note": "Historical full record snapshots omitted; original hashes and review history retained. Authoring-time pending notes are historical; current review index is authoritative."
+}
